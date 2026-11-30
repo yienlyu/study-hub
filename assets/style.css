@@ -1611,6 +1611,11 @@ body.cbt-on .bd-fab, body.cbt-on .bd-pop, body.cbt-on .mx-nudge, body.cbt-on .mx
 .lab-miss { padding: 12px; display: grid; gap: 10px; align-content: start; }
 /* 跑台生活史題 */
 .lab-qt-note { margin: 6px 0 0; font-size: .88rem; }
+.lab-size { margin: 4px 0 10px; font-size: .9rem; display: flex; gap: 6px; align-items: baseline; flex-wrap: wrap; }
+.lab-size svg { width: 14px; height: 14px; align-self: center; }
+.lab-eggs svg { width: 100%; height: auto; display: block; }
+.lab-eggs text { font-size: 11px; fill: var(--muted, #666); }
+.lab-eggs ellipse { fill: none; stroke: currentColor; stroke-width: 1.2; }
 .lab-verdict.info { background: var(--paper-2, transparent); }
 .lab-cyc { margin-top: 12px; padding: 12px 14px; border-radius: 12px; border: 1px dashed var(--rule); display: grid; gap: 10px; }
 .lab-cyc.ok { border-style: solid; border-color: color-mix(in srgb, var(--good) 55%, transparent); }

@@ -7047,9 +7047,8 @@
       icon: "target",
       h: "跑台：看標本答選擇題",
       lede: "看顯微鏡下的實體標本答選擇題（蟲卵另外考，在「混合蟲卵」，那場才要手寫學名）。",
-      rule: "跑台考的是<b>選擇題</b>：看顯微鏡下的實體標本（蟲體、幼蟲、體節、原蟲、節肢動物、中間宿主；寄生蟲蟲卵歸混合蟲卵）作答。練習預設是選擇題、自動對答案；想練得更熟可以切到「手寫」（屬名可縮寫、部分寫 spp. 即可）。要手寫英文學名的考試是混合蟲卵。這裡的照片來自 I'm@TMU 寄生蟲學的線蟲／吸蟲／絛蟲／原蟲圖檔與節肢動物圖檔（已去掉生活史圖、手繪圖和電顯圖），另外加上百十三考古「109 成蟲線上考試」的照片，以及衛生福利部疾病管制署《人體腸道寄生蟲圖譜》《人體血液寄生蟲圖譜》裡會考的蟲體、幼蟲、原蟲與血液寄生蟲（出處：疾病管制署 寄生蟲圖譜）。寄生蟲蟲卵不在這裡，在「混合蟲卵」練。<br>老師說跑台「不會問你這是什麼，會問你其他的問題」：生活史、診斷期、特殊病名（VLM、CLM）等；109 成蟲線上考試也有問感染期、寄生器官、檢驗材料、傳播疾病。所以預設是「學名＋生活史」，生活史答案依網站比較大表、蟲卡、絛蟲／原蟲章節與節肢動物圖檔整理。選完學名後會附詳解：怎麼從照片判斷、和相似的蟲怎麼分辨。",
+      rule: "跑台考的是<b>選擇題</b>：看顯微鏡下的實體標本（蟲體、幼蟲、體節、原蟲、節肢動物、中間宿主；寄生蟲蟲卵歸混合蟲卵）作答。選完學名後會附詳解：怎麼從照片判斷、和相似的蟲怎麼分辨。",
       srcs: [
-        ["", "全部"],
         ["deck", "上課圖檔"],
         ["exam", "考古照片"],
         ["cdc", "疾管署圖譜"],
@@ -7060,11 +7059,10 @@
       icon: "search",
       h: "混合蟲卵：找蟲卵寫學名",
       lede: "在玻片裡找蟲卵寫學名，和跑台是不同場考試。",
-      rule: "考試時在玻片裡找蟲卵，寫出學名，答案範圍是「寄生蟲學 實驗考試 Mixed ova 學名」的 25 種，寫法照學名表：蛔蟲要標受孕 (f)／未受孕 (uf)，鉤蟲寫 Hook worm，犬蛔蟲寫 <i>Toxocara</i> spp.，肉絛蟲寫 <i>Taenia</i> spp.。圖譜的藍 7（<i>Raillietina</i>）、綠 4（<i>Dicrocoelium</i>）沒有玻片，不會考；綠 2 泰國肝吸蟲也不在學名表。照片來自 Mixed ova 圖譜、上課圖檔的蟲卵，以及百十三考古「混合蟲卵工作坊」「109 混合蟲卵線上考試」的玻片照與「109 成蟲線上考試」的蟲卵題，另外加上衛生福利部疾病管制署《人體腸道寄生蟲圖譜》裡學名表上的蟲卵（出處：疾病管制署 寄生蟲圖譜）。",
+      rule: "考試時在玻片裡找蟲卵，寫出學名，答案範圍是「寄生蟲學 實驗考試 Mixed ova 學名」的 25 種，寫法照學名表：蛔蟲要標受孕 (f)／未受孕 (uf)，鉤蟲寫 Hook worm，犬蛔蟲寫 <i>Toxocara</i> spp.，肉絛蟲寫 <i>Taenia</i> spp.。圖譜的藍 7（<i>Raillietina</i>）、綠 4（<i>Dicrocoelium</i>）沒有玻片，不會考；綠 2 泰國肝吸蟲也不在學名表。照片來自 Mixed ova 圖譜、上課圖檔的蟲卵，以及百十三考古「混合蟲卵工作坊」「109 混合蟲卵線上考試」的玻片照與「109 成蟲線上考試」的蟲卵題。衛生福利部疾病管制署《人體腸道寄生蟲圖譜》裡學名表上的蟲卵另外列一個來源，在「圖檔來源」勾選「疾管署圖譜」就會加進來（可複選）（出處：疾病管制署 寄生蟲圖譜）。",
       srcs: [
-        ["", "全部"],
         ["exam", "考古玻片照"],
-        ["atlas", "圖譜"],
+        ["atlas", "Mixed ova 圖譜"],
         ["deck", "上課圖檔"],
         ["cdc", "疾管署圖譜"],
       ],
@@ -7179,6 +7177,47 @@
       x.sci === "Hook worm" ? a : `<i>${a}</i>${b || ""}`,
     );
 
+  // 大小提示：照片看不出實際大小，作答時標出來（考試時實體標本、固定倍率的顯微鏡看得出大小）
+  function labSizeHint(lab, it) {
+    const ts = labTaxa(lab, it);
+    const parts = it.size
+      ? [esc(it.size)]
+      : ts
+          .map((t, i) =>
+            lab.taxa[t]?.eggTxt
+              ? `${it.labels ? `${esc(it.labels[i])}：` : ""}${esc(lab.taxa[t].eggTxt)}`
+              : "",
+          )
+          .filter(Boolean);
+    return parts.length
+      ? `<p class="muted lab-size">${ic("search")}<b>實際大小</b> ${parts.join("；")}</p>`
+      : "";
+  }
+  // 混合蟲卵等比例大小圖：每種卵畫成橢圓（長、寬取範圍中間值），由大到小排
+  function labEggChart(lab) {
+    const ids = lab.ovaList.filter((t) => lab.taxa[t]?.egg);
+    if (!ids.length) return "";
+    const mid = (t) => {
+      const [a, b, c, d] = lab.taxa[t].egg;
+      return [(a + b) / 2, (c + d) / 2];
+    };
+    ids.sort((x, y) => mid(y)[0] - mid(x)[0]);
+    const k = 0.9,
+      cols = 5,
+      cw = 150,
+      ch = 150;
+    const cells = ids
+      .map((t, i) => {
+        const [L, W] = mid(t);
+        const cx = (i % cols) * cw + cw / 2,
+          cy = Math.floor(i / cols) * ch + 70;
+        return `<g><ellipse cx="${cx}" cy="${cy}" rx="${(L * k) / 2}" ry="${(W * k) / 2}"/><text x="${cx}" y="${cy + 62}" text-anchor="middle">${esc(lab.taxa[t].sci)}</text><text x="${cx}" y="${cy + 76}" text-anchor="middle">${Math.round(L)} × ${Math.round(W)} μm</text></g>`;
+      })
+      .join("");
+    const rows = Math.ceil(ids.length / cols);
+    const bar = `<g><line x1="10" y1="${rows * ch + 14}" x2="${10 + 50 * k}" y2="${rows * ch + 14}" stroke="currentColor" stroke-width="2"/><text x="${16 + 50 * k}" y="${rows * ch + 18}">50 μm</text></g>`;
+    return `<div class="lab-eggs"><h3>蟲卵等比例大小</h3><p class="muted lab-qt-note">每顆卵畫成橢圓（長 × 寬取範圍中間值），彼此大小比例正確，形狀只是示意。${lab.taxa.dipylidium ? "犬複殖絛蟲畫的是單顆卵，照片常見的卵囊可達約 200 μm。" : ""}</p><svg viewBox="0 0 ${cols * cw} ${rows * ch + 26}" role="img" aria-label="混合蟲卵 25 種等比例大小圖">${cells}${bar}</svg></div>`;
+  }
   async function pageLab(subj, q) {
     const sid = subj.meta.id;
     const m = subj.meta;
@@ -7189,18 +7228,29 @@
     const miss = new Set(store.get(missKey, []));
     const all = lab[mode];
     const g = q.g || "";
-    const src = q.src || "";
+    // 圖檔來源（可複選）：src＝逗號分隔；空的＝預設，老師給的（上課圖檔／考古／Mixed ova 圖譜），疾管署圖譜要另外勾
+    const srcKeysAll = M.srcs.map(([k]) => k);
+    const srcDef = srcKeysAll.filter((k) => k !== "cdc");
+    const srcParse = (v) => {
+      const xs = (v || "").split(",").filter((k) => srcKeysAll.includes(k));
+      return xs.length ? srcKeysAll.filter((k) => xs.includes(k)) : srcDef;
+    };
+    const srcSet = srcParse(q.from === "cdc" ? "cdc" : q.src);
+    const srcStr = (xs) =>
+      xs.length === srcDef.length && xs.every((k) => srcDef.includes(k))
+        ? ""
+        : xs.join(",");
+    const src = srcStr(srcSet);
     const qt = mode === "station" ? (LAB_QT[q.qt] ? q.qt : "mix") : "name";
     const am = mode === "station" && q.am === "write" ? "write" : "mc";
     const pick = (o = {}) => {
       const gg = o.g ?? g,
-        ss = o.src ?? src;
+        ss = srcParse(o.src ?? src);
       return all.filter(
         (it) =>
           (gg === "miss"
             ? miss.has(it.id)
-            : !gg || labGroupOf(lab, it) === gg) &&
-          (!ss || labSrcOf(it) === ss),
+            : !gg || labGroupOf(lab, it) === gg) && ss.includes(labSrcOf(it)),
       );
     };
     if (q.play) {
@@ -7213,12 +7263,12 @@
       return runLab(subj, lab, pool, q, missKey);
     }
     const href = (o) =>
-      `#/s/${sid}/sheet/${labTab(mode)}?${qs({ g, src, qt: q.qt || "", am: q.am || "", ...o })}`;
+      `#/s/${sid}/sheet/${labTab(mode)}?${qs({ g, src, qt: q.qt || "", am: q.am || "", sz: q.sz || "", ...o })}`;
     const groups = lab.groups.filter((x) =>
       all.some((it) => labGroupOf(lab, it) === x),
     );
     const chip = (key, val, label, n) =>
-      `<a class="chip" href="${href({ [key]: val })}"${{ g, src, qt, am: am === "write" ? "write" : "" }[key] === val ? ' aria-current="true"' : ""}>${esc(label)}${n == null ? "" : `<span class="n">${n}</span>`}</a>`;
+      `<a class="chip" href="${href({ [key]: val })}"${{ g, src, qt, am: am === "write" ? "write" : "", sz: q.sz === "0" ? "0" : "" }[key] === val ? ' aria-current="true"' : ""}>${esc(label)}${n == null ? "" : `<span class="n">${n}</span>`}</a>`;
     const pool = pick();
     const missN = all.filter((it) => miss.has(it.id)).length;
     // 答案範圍：混合蟲卵＝學名表 25 種；跑台＝圖檔裡出現的所有學名，依類別
@@ -7270,7 +7320,20 @@
                   )}</div><p class="muted lab-qt-note">${esc(LAB_QT_NOTE[qt])}</p></div>`
               : ""
           }
-          <div class="lab-filter"><span class="eyebrow">照片來源</span><div class="chips">${M.srcs.map(([k, t]) => chip("src", k, t, pick({ src: k }).length)).join("")}</div></div>
+          <div class="lab-filter"><span class="eyebrow">圖檔來源 · 可複選</span><div class="chips">${M.srcs
+            .map(([k, t]) => {
+              const on = srcSet.includes(k);
+              const next = on ? srcSet.filter((x) => x !== k) : [...srcSet, k];
+              // 至少留一個來源：唯一勾著的那個不能取消
+              const nx = next.length
+                ? srcStr(srcKeysAll.filter((x) => next.includes(x)))
+                : src;
+              return `<a class="chip lab-src-chip" role="checkbox" aria-checked="${on}" href="${href({ src: nx })}"${on ? ' aria-current="true"' : ""}>${on ? ic("check") : ""}${esc(t)}<span class="n">${pick({ src: k }).length}</span></a>`;
+            })
+            .join(
+              "",
+            )}</div><p class="muted lab-qt-note">預設只勾老師給的圖檔（上課圖檔、考古照片${mode === "ova" ? "、Mixed ova 圖譜" : ""}），和考試最接近。疾管署圖譜（衛生福利部疾病管制署《人體腸道寄生蟲圖譜》${mode === "station" ? "《人體血液寄生蟲圖譜》" : ""}，只收會考的種類）和考試的玻片、標本不一定長得一樣，想多練再勾。</p></div>
+          <div class="lab-filter"><span class="eyebrow">大小提示</span><div class="chips">${chip("sz", "", "顯示")}${chip("sz", "0", "不顯示")}</div><p class="muted lab-qt-note">照片看不出實際大小，作答時在照片上方標出${mode === "ova" ? "蟲卵的長 × 寬（μm）；下面的學名表附等比例大小圖" : "標本的實際大小（蟲體 cm／mm、原蟲 μm）"}。考試時看得到實體標本與固定倍率，所以預設顯示；想練更難就關掉。</p></div>
           <div class="toolbar" style="margin-top:6px">
             ${
               pool.length
@@ -7289,6 +7352,7 @@
         <details class="card lab-key"${mode === "ova" ? " open" : ""}>
           <summary><b>${mode === "ova" ? "Mixed ova 學名表（答案範圍）" : "跑台會出現的學名"}</b><span class="muted"> · ${keyIds.length} 種</span></summary>
           <div class="lab-key-body">${keyHTML}</div>
+          ${mode === "ova" ? labEggChart(lab) : ""}
         </details>
       </div>`,
     );
@@ -7298,7 +7362,7 @@
     const sid = subj.meta.id;
     const mode = LAB_MODE[q.mode] ? q.mode : "station";
     const qt = mode === "station" ? (LAB_QT[q.qt] ? q.qt : "mix") : "name";
-    const back = `#/s/${sid}/sheet/${labTab(mode)}?${qs({ g: q.g || "", src: q.src || "", qt: q.qt || "", am: q.am || "" })}`;
+    const back = `#/s/${sid}/sheet/${labTab(mode)}?${qs({ g: q.g || "", src: q.from === "cdc" ? "cdc" : q.src || "", qt: q.qt || "", am: q.am || "", sz: q.sz || "" })}`;
     if (!pool.length) {
       render(
         emptyState(
@@ -7429,6 +7493,7 @@
         <div class="flash-bar" aria-hidden="true"><i style="width:${(t.y / n) * 100}%;background:var(--good)"></i><i style="width:${(t.n / n) * 100}%;background:var(--bad)"></i></div>
         <section class="card lab-stage" data-sid="${esc(sid)}">
           <p class="q-stem">${stem}</p>
+          ${q.sz === "0" ? "" : labSizeHint(lab, it)}
           <div class="lab-split">
           <button type="button" class="lab-photo" data-zoom="lab:${esc(it.id)}" aria-label="放大照片"><img src="${esc(subj.path)}/${esc(it.src)}" width="${it.w}" height="${it.h}" alt="第 ${S.i + 1} 張練習照片" decoding="async"></button>
           <form class="lab-form" autocomplete="off">
@@ -7598,7 +7663,7 @@
       const t = tally();
       const bad = pool.filter((_, k) => done(S.res[k]) && !S.res[k].ok);
       const again = (o) =>
-        `#/s/${sid}/sheet/${labTab(mode)}?${qs({ g: q.g || "", src: q.src || "", qt: q.qt || "", am: q.am || "", n: q.n || "", play: 1, ...o })}`;
+        `#/s/${sid}/sheet/${labTab(mode)}?${qs({ g: q.g || "", src: q.from === "cdc" ? "cdc" : q.src || "", qt: q.qt || "", am: q.am || "", sz: q.sz || "", n: q.n || "", play: 1, ...o })}`;
       render(`<div class="wrap"><div class="result">
         <div class="card result-hero">
           <div class="score-ring" style="--p:${pct(t.y, t.y + t.n)}"><div><b>${t.y}<small style="font-size:.4em"> / ${t.y + t.n}</small></b><span>答對</span></div></div>
