@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "quiz-gf-01",
+    "source": "I'm@TMU 練習題",
+    "section": "11/12 gel filtration 實驗",
+    "num": 1,
+    "chapter": "gel-filtration",
+    "stem": "關於 Sepharose 的敘述，下列何者正確？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "它是從洋菜（Agar）純化出的中性多醣製成的珠狀膠體"
+      },
+      {
+        "k": "B",
+        "t": "它具有大量的殘留帶電基團"
+      },
+      {
+        "k": "C",
+        "t": "它適合用於極小分子的分離（如鹽類）"
+      },
+      {
+        "k": "D",
+        "t": "它必須在熱溶液中持續加熱才能維持膠體狀態"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "Sepharose 是由 agarose 製成，而 agarose 是從洋菜中移除帶電多醣後的純化物。\n\n**Sepharose＝agarose 做成的珠狀膠**，特點是**幾乎沒有殘留電荷**（所以不會有離子交換的副作用）、孔徑大，適合分離**大分子**；而且是靠氫鍵自行成膠，**室溫就維持膠狀**。\n\n📍 gel-filtration 章 膠體材質。",
+    "topics": [
+      "膠體過濾"
+    ]
+  },
+  {
+    "id": "quiz-gf-02",
+    "source": "I'm@TMU 練習題",
+    "section": "11/12 gel filtration 實驗",
+    "num": 2,
+    "chapter": "gel-filtration",
+    "stem": "在膠體過濾實驗中，較大的分子與較小的分子相比，其流出管柱的順序為何？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "兩者同時流出"
+      },
+      {
+        "k": "B",
+        "t": "取決於緩衝液的離子強度"
+      },
+      {
+        "k": "C",
+        "t": "小分子先流出，大分子後流出"
+      },
+      {
+        "k": "D",
+        "t": "大分子先流出，小分子後流出"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "大分子因為無法進入膠體顆粒內部的孔隙，僅在顆粒間隙移動，路徑較短，故最先流出。\n\n💡 一句話記：**大分子「進不去」孔洞，只能走顆粒之間的縫（void volume），路徑短 → 先出來。**\n\n📍 gel-filtration 章 分離原理。",
+    "topics": [
+      "膠體過濾"
+    ]
+  },
+  {
+    "id": "quiz-gf-03",
+    "source": "I'm@TMU 練習題",
+    "section": "11/12 gel filtration 實驗",
+    "num": 3,
+    "chapter": "gel-filtration",
+    "stem": "若想要將樣本中的蛋白質與小分子鹽類分開（脫鹽，Desalting），哪一種層析法最合適？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "Isoelectric focusing"
+      },
+      {
+        "k": "B",
+        "t": "Ion exchange chromatography"
+      },
+      {
+        "k": "C",
+        "t": "Gel filtration"
+      },
+      {
+        "k": "D",
+        "t": "Affinity chromatography"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "pattern": "臨床情境題",
+    "explain": "利用膠體過濾法中大分子（蛋白）走得快、小分子（鹽類）走得慢的特性，可有效達成脫鹽。\n\n脫鹽是膠體過濾最常見的應用之一（另一個是**估算分子量**）。\n\n📍 gel-filtration 章 應用；purification 章 四大分離維度。",
+    "topics": [
+      "膠體過濾"
+    ]
+  },
+  {
+    "id": "quiz-gf-04",
+    "source": "I'm@TMU 練習題",
+    "section": "11/12 gel filtration 實驗",
+    "num": 4,
+    "chapter": "gel-filtration",
+    "stem": "膠體過濾法（Gel Filtration）主要根據分子的哪項特性來分離蛋白質？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "分子的淨電荷量"
+      },
+      {
+        "k": "B",
+        "t": "分子的形狀與大小"
+      },
+      {
+        "k": "C",
+        "t": "分子對配體的專一結合力"
+      },
+      {
+        "k": "D",
+        "t": "分子的疏水性強度"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "膠體過濾法利用分子篩原理，讓不同大小的分子在穿過膠體孔隙時產生路徑長短差異，進而達成分離。\n\n⚠️ 四大分離維度別搞混：**大小→膠體過濾；淨電荷→離子交換；專一結合→親和層析；疏水性→HIC。**\n\n📍 gel-filtration 章 分離原理；purification 章 四大分離維度。",
+    "topics": [
+      "膠體過濾"
+    ]
+  },
+  {
+    "id": "quiz-sds-01",
+    "source": "I'm@TMU 練習題",
+    "section": "SDS_PAGE 平時考試",
+    "num": 1,
+    "chapter": "sds-page",
+    "stem": "What is the specific role of Tetramethylethylenediamine (TEMED) during gel preparation?",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "It acts as the tracking dye"
+      },
+      {
+        "k": "B",
+        "t": "It helps transfer electrons during polymerization"
+      },
+      {
+        "k": "C",
+        "t": "It denatures protein secondary structures"
+      },
+      {
+        "k": "D",
+        "t": "It increases sample density for loading"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "**TEMED 是催化劑，負責把 APS 產生的自由基傳遞下去**，加速 acrylamide 聚合。\n\n記法：**APS 產生自由基（起火），TEMED 傳遞自由基（助燃）**——兩者缺一不可。\n\n📍 sds-page 章 膠體聚合。",
+    "topics": [
+      "SDS-PAGE"
+    ]
+  },
+  {
+    "id": "quiz-sds-02",
+    "source": "I'm@TMU 練習題",
+    "section": "SDS_PAGE 平時考試",
+    "num": 2,
+    "chapter": "sds-page",
+    "stem": "Which of the following components is involved in gel polymerization rather than sample buffer preparation?",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "Glycerol"
+      },
+      {
+        "k": "B",
+        "t": "Beta-mercaptoethanol"
+      },
+      {
+        "k": "C",
+        "t": "Ammonium persulfate (APS)"
+      },
+      {
+        "k": "D",
+        "t": "Bromophenol blue"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "**APS（ammonium persulfate）屬於「鑄膠」的成分**，不是 sample buffer。\n\nSample buffer 四大成分：**SDS、β-mercaptoethanol（還原劑）、glycerol（增加密度）、bromophenol blue（追蹤染料）**，另加 Tris-HCl。\n\n📍 sds-page 章 Sample buffer vs 膠體成分。",
+    "topics": [
+      "SDS-PAGE"
+    ]
+  },
+  {
+    "id": "quiz-sds-03",
+    "source": "I'm@TMU 練習題",
+    "section": "SDS_PAGE 平時考試",
+    "num": 3,
+    "chapter": "sds-page",
+    "stem": "What does CBB stand for in the context of staining SDS-PAGE gels?",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "Chlorinated Bromophenol Base"
+      },
+      {
+        "k": "B",
+        "t": "Coomassie Brilliant Blue"
+      },
+      {
+        "k": "C",
+        "t": "Crosslinked Bis-acrylamide Buffer"
+      },
+      {
+        "k": "D",
+        "t": "Cationic Binding Blue"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "\n\n**CBB 有兩種：G-250（膠體態，用於 Bradford 定量與快染）與 R-250（用於膠體染色，靈敏度較高）。**\n\n📍 sds-page 章 染色。",
+    "topics": [
+      "SDS-PAGE"
+    ]
+  },
+  {
+    "id": "quiz-sds-04",
+    "source": "I'm@TMU 練習題",
+    "section": "SDS_PAGE 平時考試",
+    "num": 4,
+    "chapter": "sds-page",
+    "stem": "How are polyacrylamide gels formed?",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "By heating agarose in a Tris-HCl buffer"
+      },
+      {
+        "k": "B",
+        "t": "By polymerizing acrylamide in aqueous solution with a bifunctional crosslinker"
+      },
+      {
+        "k": "C",
+        "t": "By mixing glycerol with bromophenol blue in a boiling water bath"
+      },
+      {
+        "k": "D",
+        "t": "By oxidizing beta-mercaptoethanol with Coomassie dye"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "**Polyacrylamide gel ＝ acrylamide 單體 ＋ 雙功能交聯劑（bis-acrylamide）在水溶液中聚合**，形成三維網狀結構。\n\n⚠️ 別和**洋菜膠（agarose）**搞混——那是加熱融解再冷卻凝固的多醣，用於 DNA 電泳。\n\n📍 sds-page 章 膠體聚合。",
+    "topics": [
+      "SDS-PAGE"
+    ]
+  },
+  {
+    "id": "quiz-sds-05",
+    "source": "I'm@TMU 練習題",
+    "section": "SDS_PAGE 平時考試",
+    "num": 5,
+    "chapter": "sds-page",
+    "stem": "In Native PAGE, proteins are separated based on which factors?",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "Molecular weight only"
+      },
+      {
+        "k": "B",
+        "t": "Molecular weight, protein structure, and isoelectric point (pI)"
+      },
+      {
+        "k": "C",
+        "t": "Disulfide bond count only"
+      },
+      {
+        "k": "D",
+        "t": "Hydrophobicity and boiling point"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "**Native PAGE 不加 SDS 也不加熱，蛋白質保持天然構形與自身電荷**，所以遷移率同時受**分子量、形狀／結構與 pI（淨電荷）**影響。\n\n也因為沒有變性，**酵素活性得以保留**，可以做活性染色（zymography）。\n\n📍 sds-page 章 Native PAGE vs SDS-PAGE。",
+    "topics": [
+      "SDS-PAGE"
+    ]
+  },
+  {
+    "id": "quiz-sds-06",
+    "source": "I'm@TMU 練習題",
+    "section": "SDS_PAGE 平時考試",
+    "num": 6,
+    "chapter": "sds-page",
+    "stem": "What does the acronym SDS stand for?",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "Sodium Dodecyl Sulfate"
+      },
+      {
+        "k": "B",
+        "t": "Soluble Denaturing Solution"
+      },
+      {
+        "k": "C",
+        "t": "Standard Disulfide Solvent"
+      },
+      {
+        "k": "D",
+        "t": "Sulfated Dextran Substrate"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "\n\n**SDS＝十二烷基硫酸鈉**，是陰離子界面活性劑。\n\n📍 sds-page 章 SDS 的作用原理。",
+    "topics": [
+      "SDS-PAGE"
+    ]
+  },
+  {
+    "id": "quiz-sds-07",
+    "source": "I'm@TMU 練習題",
+    "section": "SDS_PAGE 平時考試",
+    "num": 7,
+    "chapter": "sds-page",
+    "stem": "What does the acronym PAGE stand for?",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "Protein Affinity Gel Extraction"
+      },
+      {
+        "k": "B",
+        "t": "Polyacrylamide Gel Electrophoresis"
+      },
+      {
+        "k": "C",
+        "t": "Polymerized Acrylamide Gradient Environment"
+      },
+      {
+        "k": "D",
+        "t": "Preparative Anionic Gel Electrophoresis"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "\n\n📍 sds-page 章 實驗目的。",
+    "topics": [
+      "SDS-PAGE"
+    ]
+  },
+  {
+    "id": "quiz-sds-08",
+    "source": "I'm@TMU 練習題",
+    "section": "SDS_PAGE 平時考試",
+    "num": 8,
+    "chapter": "sds-page",
+    "stem": "How are proteins separated in SDS-PAGE?",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "Exclusively by their native charge and tertiary structure"
+      },
+      {
+        "k": "B",
+        "t": "By molecular weight after being denatured by SDS and heating"
+      },
+      {
+        "k": "C",
+        "t": "By enzymatic activity in a non-denaturing buffer"
+      },
+      {
+        "k": "D",
+        "t": "By binding affinity to Coomassie Brilliant Blue"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "**SDS-PAGE 依「分子量」分離**：SDS 讓蛋白質變性成棒狀，並以約每 2 個胺基酸結合 1 個 SDS 的比例賦予**均一的負電荷密度**，使**電荷／質量比一致** → 遷移速度只剩分子量決定（小的跑得快）。\n\n📍 sds-page 章 SDS 的作用原理。",
+    "topics": [
+      "SDS-PAGE"
+    ]
+  },
+  {
+    "id": "quiz-sds-09",
+    "source": "I'm@TMU 練習題",
+    "section": "SDS_PAGE 平時考試",
+    "num": 9,
+    "chapter": "sds-page",
+    "stem": "Which two stains are listed for staining SDS-PAGE gels?",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "Ethidium bromide and SYBR Green"
+      },
+      {
+        "k": "B",
+        "t": "CBB G-250 and CBB R-250"
+      },
+      {
+        "k": "C",
+        "t": "Silver nitrate and Ponceau S"
+      },
+      {
+        "k": "D",
+        "t": "Methylene blue and Crystal violet"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "\n\n⚠️ **Ethidium bromide、SYBR Green 是染核酸的**，不是蛋白質。銀染（silver stain）靈敏度比 CBB 更高，但講義列的是 CBB 兩型。\n\n📍 sds-page 章 染色。",
+    "topics": [
+      "SDS-PAGE"
+    ]
+  },
+  {
+    "id": "quiz-sds-10",
+    "source": "I'm@TMU 練習題",
+    "section": "SDS_PAGE 平時考試",
+    "num": 10,
+    "chapter": "sds-page",
+    "stem": "What physical structure is produced when acrylamide polymerizes with its crosslinker?",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "A linear single-stranded chain"
+      },
+      {
+        "k": "B",
+        "t": "A two-dimensional flat lipid bilayer"
+      },
+      {
+        "k": "C",
+        "t": "A three-dimensional mesh-like network"
+      },
+      {
+        "k": "D",
+        "t": "A crystalline solid precipitate"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "Acrylamide 與交聯劑 bis 聚合後形成**三維網狀結構（mesh-like network）**，孔徑由**總濃度 %T 與交聯比 %C** 決定；濃度越高孔越小，適合分離小分子量蛋白。\n\n📍 sds-page 章 膠體聚合、膠濃度與分離範圍。",
+    "topics": [
+      "SDS-PAGE"
+    ]
+  },
+  {
+    "id": "quiz-sds-11",
+    "source": "I'm@TMU 練習題",
+    "section": "SDS_PAGE 平時考試",
+    "num": 11,
+    "chapter": "sds-page",
+    "stem": "What chemical is typically used as the bifunctional crosslinker in polyacrylamide gels?",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "Sodium dodecyl sulfate (SDS)"
+      },
+      {
+        "k": "B",
+        "t": "Methylenebisacrylamide (bis)"
+      },
+      {
+        "k": "C",
+        "t": "Bromophenol blue"
+      },
+      {
+        "k": "D",
+        "t": "Glycerol"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "**Methylenebisacrylamide（簡稱 bis）是雙功能交聯劑**，兩端都能參與聚合，把線性的 polyacrylamide 鏈接成網狀。\n\n沒有 bis 的話只會得到不成膠的線性聚合物。\n\n📍 sds-page 章 膠體聚合。",
+    "topics": [
+      "SDS-PAGE"
+    ]
+  },
+  {
+    "id": "quiz-sds-12",
+    "source": "I'm@TMU 練習題",
+    "section": "SDS_PAGE 平時考試",
+    "num": 12,
+    "chapter": "sds-page",
+    "stem": "Which of the following is listed as a source sample for protein separation in this experiment?",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "Genomic DNA libraries"
+      },
+      {
+        "k": "B",
+        "t": "Cell lysates and E. coli expression extracts"
+      },
+      {
+        "k": "C",
+        "t": "Purified RNA transcripts"
+      },
+      {
+        "k": "D",
+        "t": "Serum lipid fractions"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "講義列的樣品來源是**細胞裂解液（cell lysate）與大腸桿菌表現系統的萃取物（E. coli expression extracts）**——也就是重組蛋白表現後拿來檢查表現與純化效果。\n\n📍 sds-page 章 實驗流程；purification 章 純化後的 SDS-PAGE 檢查。",
+    "topics": [
+      "SDS-PAGE"
+    ]
+  },
+  {
+    "id": "quiz-sds-13",
+    "source": "I'm@TMU 練習題",
+    "section": "SDS_PAGE 平時考試",
+    "num": 13,
+    "chapter": "sds-page",
+    "stem": "Which type of PAGE maintains enzyme activity during separation?",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "SDS-PAGE"
+      },
+      {
+        "k": "B",
+        "t": "Gradient PAGE"
+      },
+      {
+        "k": "C",
+        "t": "Native PAGE"
+      },
+      {
+        "k": "D",
+        "t": "Denaturing PAGE"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "**Native PAGE 不變性、不加熱，所以酵素活性保留。**SDS-PAGE 與 denaturing PAGE 會破壞構形；gradient PAGE 只是改變孔徑梯度，仍可做成變性或非變性。\n\n📍 sds-page 章 Native PAGE vs SDS-PAGE。",
+    "topics": [
+      "SDS-PAGE"
+    ]
+  },
+  {
+    "id": "quiz-sds-14",
+    "source": "I'm@TMU 練習題",
+    "section": "SDS_PAGE 平時考試",
+    "num": 14,
+    "chapter": "sds-page",
+    "stem": "Alongside Sample Buffer components, what physical treatment is listed under sample preparation?",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "Sub-zero freezing"
+      },
+      {
+        "k": "B",
+        "t": "Boiling water bath"
+      },
+      {
+        "k": "C",
+        "t": "High-speed ultracentrifugation"
+      },
+      {
+        "k": "D",
+        "t": "UV light exposure"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "樣品前處理除了加 sample buffer，還要**沸水浴加熱（boiling water bath，約 95–100 °C、5 分鐘）**。\n\n目的：**加速變性、讓 SDS 充分結合、並配合 β-mercaptoethanol 打斷雙硫鍵**。\n\n📍 sds-page 章 Sample buffer 與樣品處理。",
+    "topics": [
+      "SDS-PAGE"
+    ]
+  },
+  {
+    "id": "quiz-sds-15",
+    "source": "I'm@TMU 練習題",
+    "section": "SDS_PAGE 平時考試",
+    "num": 15,
+    "chapter": "sds-page",
+    "stem": "What is a primary advantage of using Gradient PAGE?",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "It preserves native enzyme activity without using buffers"
+      },
+      {
+        "k": "B",
+        "t": "It eliminates the need for a crosslinker"
+      },
+      {
+        "k": "C",
+        "t": "It increases separation resolution using a gradient percentage of gel"
+      },
+      {
+        "k": "D",
+        "t": "It stains proteins automatically during electrophoresis"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "**Gradient PAGE 用的是「濃度梯度」膠**（例如 4–20%），孔徑由上而下漸小。\n\n好處：**一次電泳就能同時解析分子量範圍很廣的蛋白質**，而且條帶會被「卡住」而變得更銳利，解析度提高。\n\n📍 sds-page 章 膠濃度與分離範圍。",
+    "topics": [
+      "SDS-PAGE"
+    ]
+  },
+  {
+    "id": "quiz-sds-16",
+    "source": "I'm@TMU 練習題",
+    "section": "SDS_PAGE 平時考試",
+    "num": 16,
+    "chapter": "sds-page",
+    "stem": "What is the main purpose of the experiment described in the slides?",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "Quantifying DNA concentrations"
+      },
+      {
+        "k": "B",
+        "t": "Separating proteins from a sample"
+      },
+      {
+        "k": "C",
+        "t": "Synthesizing polyacrylamide monomers"
+      },
+      {
+        "k": "D",
+        "t": "Purifying small organic metabolites"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "本次實驗的目的就是**把樣品中的蛋白質分離開來**（依分子量），不是定量 DNA、也不是合成單體。\n\n📍 sds-page 章 實驗目的。",
+    "topics": [
+      "SDS-PAGE"
+    ]
+  },
+  {
+    "id": "quiz-sds-17",
+    "source": "I'm@TMU 練習題",
+    "section": "SDS_PAGE 平時考試",
+    "num": 17,
+    "chapter": "sds-page",
+    "stem": "Which reagent in the sample preparation list is a reducing agent used alongside SDS?",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "Glycerol"
+      },
+      {
+        "k": "B",
+        "t": "Beta-mercaptoethanol"
+      },
+      {
+        "k": "C",
+        "t": "Bromophenol blue"
+      },
+      {
+        "k": "D",
+        "t": "Ammonium persulfate"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "**β-mercaptoethanol 是還原劑**，負責**打斷雙硫鍵（−S−S−）**，讓多次單元解離、蛋白質完全攤平。\n\n⚠️ 分工要記清楚：**SDS 破壞非共價鍵並給負電；β-ME 打斷雙硫鍵；加熱幫兩者一把。**（DTT 可以取代 β-ME。）\n\n📍 sds-page 章 Sample buffer 成分表。",
+    "topics": [
+      "SDS-PAGE"
+    ]
+  },
+  {
+    "id": "quiz-sds-18",
+    "source": "I'm@TMU 練習題",
+    "section": "SDS_PAGE 平時考試",
+    "num": 18,
+    "chapter": "sds-page",
+    "stem": "Which buffer is listed as part of the sample preparation components?",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "Phosphate-buffered saline (PBS)"
+      },
+      {
+        "k": "B",
+        "t": "Tris-HCl buffer (written as Hris-HCl Buffer in the slide)"
+      },
+      {
+        "k": "C",
+        "t": "Citrate-phosphate buffer"
+      },
+      {
+        "k": "D",
+        "t": "HEPES buffer"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "Sample buffer 用的緩衝液是 **Tris-HCl**（講義上誤植為 Hris-HCl）。\n\nSDS-PAGE 全系統都靠 Tris：**stacking gel pH 6.8、resolving gel pH 8.8、running buffer 用 Tris-glycine**，這個 pH 落差正是 Laemmli 不連續系統能把樣品「壓成一條線」的原理。\n\n📍 sds-page 章 Sample buffer、不連續緩衝系統。",
+    "topics": [
+      "SDS-PAGE"
+    ]
+  },
+  {
+    "id": "quiz-sds-19",
+    "source": "I'm@TMU 練習題",
+    "section": "SDS_PAGE 平時考試",
+    "num": 19,
+    "chapter": "sds-page",
+    "stem": "Which of the following is included in the sample preparation components?",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "Methylenebisacrylamide"
+      },
+      {
+        "k": "B",
+        "t": "Bromophenol blue"
+      },
+      {
+        "k": "C",
+        "t": "CBB G-250"
+      },
+      {
+        "k": "D",
+        "t": "APS"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "**Bromophenol blue 屬於 sample buffer**（追蹤染料，跑在最前面當 dye front）。\n\n(A) bis、(D) APS 是鑄膠用；(C) CBB 是跑完之後的染色劑。\n\n📍 sds-page 章 Sample buffer 成分表。",
+    "topics": [
+      "SDS-PAGE"
+    ]
+  },
+  {
+    "id": "quiz-sds-20",
+    "source": "I'm@TMU 練習題",
+    "section": "SDS_PAGE 平時考試",
+    "num": 20,
+    "chapter": "sds-page",
+    "stem": "Which reagent produces free radicals to initiate acrylamide polymerization?",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "Tetramethylethylenediamine (TEMED)"
+      },
+      {
+        "k": "B",
+        "t": "Ammonium persulfate (APS)"
+      },
+      {
+        "k": "C",
+        "t": "Beta-mercaptoethanol"
+      },
+      {
+        "k": "D",
+        "t": "Tris-HCl buffer"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "**APS（ammonium persulfate）在水中分解產生自由基，啟動 acrylamide 聚合**；TEMED 則是催化它、加速自由基傳遞。\n\n⚠️ 和第 1 題剛好是一組對照題：**誰「產生」自由基（APS）、誰「傳遞」自由基（TEMED）。**\n\n📍 sds-page 章 膠體聚合。",
+    "topics": [
+      "SDS-PAGE"
+    ]
+  },
+  {
+    "id": "quiz-pq-01",
+    "source": "I'm@TMU 練習題",
+    "section": "protein quantification principle",
+    "num": 1,
+    "chapter": "protein-assay",
+    "stem": "蛋白質定量方法中的雙縮脲反應 (Biuret Reaction) 主要是與蛋白質的哪一種化學結構發生反應？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "肽鍵 (Peptide bonds)"
+      },
+      {
+        "k": "B",
+        "t": "二硫鍵 (Disulfide bonds)"
+      },
+      {
+        "k": "C",
+        "t": "羧基端 (C-terminus)"
+      },
+      {
+        "k": "D",
+        "t": "芳香族側鏈 (Aromatic side chains)"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "雙縮脲反應的原理是鹼性環境下的銅離子與蛋白質骨架上的氮原子（肽鍵）形成藍紫色複合物。\n\n⚠️ 因為認的是**肽鍵**，所以 Biuret 反應**不受胺基酸組成影響**，但也因此靈敏度最低（需 mg 等級）。\n\n📍 protein-assay 章 四種定量法對照表。",
+    "topics": [
+      "蛋白質定量"
+    ]
+  },
+  {
+    "id": "quiz-pq-02",
+    "source": "I'm@TMU 練習題",
+    "section": "protein quantification principle",
+    "num": 2,
+    "chapter": "protein-assay",
+    "stem": "BCA Assay 與 Lowry Assay 在化學原理上的共同點為何？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "皆只與蛋白質中的芳香族胺基酸反應"
+      },
+      {
+        "k": "B",
+        "t": "皆使用相同的 Folin-Ciocalteu 試劑顯色"
+      },
+      {
+        "k": "C",
+        "t": "皆不受到還原劑 (如 β-mercaptoethanol) 的干擾"
+      },
+      {
+        "k": "D",
+        "t": "皆涉及將蛋白質與二價銅離子反應還原成一價銅離子"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "這兩種方法的第一步都是基於蛋白質還原 Cu2+ 的能力，差別在於後續偵測 Cu1+ 的試劑不同。\n\n| | 偵測 Cu⁺ 的方式 |\n|---|---|\n| **Lowry** | Folin 試劑（再加上 Tyr／Trp 的貢獻） |\n| **BCA** | BCA 與 Cu⁺ 形成紫色錯合物 |\n\n**BCA 的優點是耐界面活性劑（可容忍 SDS），Lowry 則容易被還原劑干擾。**\n\n📍 protein-assay 章 四種定量法對照表。",
+    "topics": [
+      "蛋白質定量"
+    ]
+  },
+  {
+    "id": "quiz-pq-03",
+    "source": "I'm@TMU 練習題",
+    "section": "protein quantification principle",
+    "num": 3,
+    "chapter": "protein-assay",
+    "stem": "Lowry Assay\n的靈敏度遠高於 Biuret Reaction，其主要原因是在反應中加入了哪一種試劑？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "Folin-Ciocalteu reagent (磷鉬酸與磷鎢酸)"
+      },
+      {
+        "k": "B",
+        "t": "Coomassie Brilliant Blue"
+      },
+      {
+        "k": "C",
+        "t": "強酸性硫酸銅 (Acidic cupric sulfate)"
+      },
+      {
+        "k": "D",
+        "t": "Bicinchoninic acid (BCA)"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "Lowry 法結合了 Biuret 反應，並利用 Folin 試劑進一步與酪胺酸和色胺酸反應產生強烈的呈色，大幅提升靈敏度。\n\n📍 protein-assay 章 Lowry assay。",
+    "topics": [
+      "蛋白質定量"
+    ]
+  },
+  {
+    "id": "quiz-pq-04",
+    "source": "I'm@TMU 練習題",
+    "section": "protein quantification principle",
+    "num": 4,
+    "chapter": "protein-assay",
+    "stem": "紫外光光譜法 (UV Spectroscopy) 相較於化學反應法的優點為何？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "樣品具非破壞性 (non-destructive)"
+      },
+      {
+        "k": "B",
+        "t": "具有極高的靈敏度"
+      },
+      {
+        "k": "C",
+        "t": "不受任何化學物質干擾"
+      },
+      {
+        "k": "D",
+        "t": "反應速度最快且不需儀器"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "由於該方法直接利用蛋白質本身的吸光特性，不需添加化學試劑，因此樣品在測量後仍可回收使用。\n\n⚠️ UV 法的缺點：**靈敏度較低、而且會被核酸嚴重干擾**（核酸在 260 nm 強吸收，會讓蛋白質量被高估）——所以才要算 **A260/A280 比值**判斷純度。\n\n📍 protein-assay 章 UV 吸光法。",
+    "topics": [
+      "蛋白質定量"
+    ]
+  },
+  {
+    "id": "quiz-pq-05",
+    "source": "I'm@TMU 練習題",
+    "section": "protein quantification principle",
+    "num": 5,
+    "chapter": "protein-assay",
+    "stem": "在紫外光光譜法 (UV Spectroscopy) 中，哪一種胺基酸對 280 nm 波長的吸光貢獻最為顯著 (dominate)？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "色胺酸 (Tryptophan)"
+      },
+      {
+        "k": "B",
+        "t": "半胱胺酸 (Cysteine)"
+      },
+      {
+        "k": "C",
+        "t": "苯丙胺酸 (Phenylalanine)"
+      },
+      {
+        "k": "D",
+        "t": "組胺酸 (Histidine)"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "根據芳香族胺基酸吸光特性表，色胺酸在 280 nm 處的吸光能力最強，是決定該波長吸光度的主要成分。\n\n三個芳香族胺基酸在 280 nm 的貢獻：**Trp ≫ Tyr > Phe**（Phe 幾乎可忽略）。所以**不含 Trp／Tyr 的蛋白質用 UV 法會嚴重低估**。\n\n📍 protein-assay 章 UV 吸光法。",
+    "topics": [
+      "蛋白質定量"
+    ]
+  },
+  {
+    "id": "quiz-pq-06",
+    "source": "I'm@TMU 練習題",
+    "section": "protein quantification principle",
+    "num": 6,
+    "chapter": "protein-assay",
+    "stem": "根據講義中的 Bradford Assay 實驗範例，若加入 2 ul 的待測樣品進行反應後，透過標準曲線求得的濃度為 4.45 mg/ul，則原始單位濃度是多少？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "2.225 mg/ul"
+      },
+      {
+        "k": "B",
+        "t": "1.1125 mg/ul"
+      },
+      {
+        "k": "C",
+        "t": "8.90 mg/ul"
+      },
+      {
+        "k": "D",
+        "t": "4.45 mg/ul"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "pattern": "計算題",
+    "explain": "根據實驗數據處理說明，計算出的數值需除以樣品加入量（2 \\mul）才是原始單位的真實濃度。\n\n📍 protein-assay 章 Bradford assay 與標準曲線。",
+    "topics": [
+      "蛋白質定量"
+    ]
+  },
+  {
+    "id": "quiz-plas-01",
+    "source": "I'm@TMU 練習題",
+    "section": "質體 DNA 純化步驟測驗",
+    "num": 1,
+    "chapter": "plasmid",
+    "stem": "質體 DNA 純化步驟:\n\n1.取　＿＿＿ mL 隔夜培養菌液於\n13000 rpm (使用不同離心機有不同轉速選擇) 離心 ＿＿＿ 分鐘，將上清液集中於收集廢液的燒杯。",
+    "type": "short",
+    "answerText": "1.5、1",
+    "pattern": "填空／簡答題",
+    "explain": "質體 DNA 純化步驟:\n\n1.取 1.5 mL 隔夜培養菌液於 13000 or 10000 rpm 離心 1 分鐘，倒除上清液，將上清液集中於收集廢液的燒杯。",
+    "topics": [
+      "質體 DNA 萃取"
+    ]
+  },
+  {
+    "id": "quiz-plas-02",
+    "source": "I'm@TMU 練習題",
+    "section": "質體 DNA 純化步驟測驗",
+    "num": 2,
+    "chapter": "plasmid",
+    "stem": "２. 加入 ＿＿＿ μL S1 (resuspension solution) 與菌體混合均勻 ，",
+    "type": "short",
+    "answerText": "200",
+    "pattern": "填空／簡答題",
+    "explain": "2.加入 200μL S1 (resuspension solution) 與菌體混合均勻 ，",
+    "topics": [
+      "質體 DNA 萃取"
+    ]
+  },
+  {
+    "id": "quiz-plas-03",
+    "source": "I'm@TMU 練習題",
+    "section": "質體 DNA 純化步驟測驗",
+    "num": 3,
+    "chapter": "plasmid",
+    "stem": "3.再加入 ＿＿＿ μL S2 (lysis buffer) 與菌液輕輕搖晃混合均勻 (切勿劇烈震盪) 至呈現澄清狀 (勿超過 ＿＿＿ 分鐘)，",
+    "type": "short",
+    "answerText": "200、2",
+    "pattern": "填空／簡答題",
+    "explain": "3.再加入 200μL S2 (lysis buffer) 與菌液輕輕搖晃混合均勻 (切勿劇烈震盪) 至呈透明狀 (勿超過 2 分鐘)，",
+    "topics": [
+      "質體 DNA 萃取"
+    ]
+  },
+  {
+    "id": "quiz-plas-04",
+    "source": "I'm@TMU 練習題",
+    "section": "質體 DNA 純化步驟測驗",
+    "num": 4,
+    "chapter": "plasmid",
+    "stem": "4.再加入 ＿＿＿ μL S3 (neutralization solution)，輕輕混合均勻。",
+    "type": "short",
+    "answerText": "300",
+    "pattern": "填空／簡答題",
+    "explain": "4.再加入 300μLS3 (neutralization solution)，輕輕混合均勻。",
+    "topics": [
+      "質體 DNA 萃取"
+    ]
+  },
+  {
+    "id": "quiz-plas-05",
+    "source": "I'm@TMU 練習題",
+    "section": "質體 DNA 純化步驟測驗",
+    "num": 5,
+    "chapter": "plasmid",
+    "stem": "5.隨後以 ＿＿＿ rpm 離心 ＿＿＿ 分鐘，將上清液轉移至 spin column 中，並以 ＿＿＿ rpm 離心 ＿＿＿ 分鐘，",
+    "type": "short",
+    "answerText": "13000、10、10000、1",
+    "pattern": "填空／簡答題",
+    "explain": "5.隨後以 13000 rpm 離心 10 分鐘，將上清液轉移至 spin column 中，並以 10000 rpm 離心 1 分鐘，",
+    "topics": [
+      "質體 DNA 萃取"
+    ]
+  },
+  {
+    "id": "quiz-plas-06",
+    "source": "I'm@TMU 練習題",
+    "section": "質體 DNA 純化步驟測驗",
+    "num": 6,
+    "chapter": "plasmid",
+    "stem": "6.以 ＿＿＿ μL W1 buffer 沖洗 1 次，以 ＿＿＿ rpm 離心 ＿＿＿ 分鐘，",
+    "type": "short",
+    "answerText": "400、10000、1",
+    "pattern": "填空／簡答題",
+    "explain": "6.以 400μL WN buffer 沖洗 1 次，以 10000 rpm 離心 1 分鐘，",
+    "topics": [
+      "質體 DNA 萃取"
+    ]
+  },
+  {
+    "id": "quiz-plas-07",
+    "source": "I'm@TMU 練習題",
+    "section": "質體 DNA 純化步驟測驗",
+    "num": 7,
+    "chapter": "plasmid",
+    "stem": "7.接著以 ＿＿＿ μL WS buffer 沖洗 1 次 ＿＿＿ rpm 離心 ＿＿＿ 分鐘，",
+    "type": "short",
+    "answerText": "600、10000、1",
+    "pattern": "填空／簡答題",
+    "explain": "7.接著以 600μL WS buffer 沖洗 1 次 10000 rpm 離心 1 分鐘，",
+    "topics": [
+      "質體 DNA 萃取"
+    ]
+  },
+  {
+    "id": "quiz-plas-08",
+    "source": "I'm@TMU 練習題",
+    "section": "質體 DNA 純化步驟測驗",
+    "num": 8,
+    "chapter": "plasmid",
+    "stem": "8. 開蓋 ＿＿＿ rpm 空轉 ＿＿＿ 分鐘，將上方 spin column 移至新的 1.5mL 微量離心管上方 。",
+    "type": "short",
+    "answerText": "8000、3",
+    "pattern": "填空／簡答題",
+    "explain": "8. 開蓋 8000 rpm 空轉 3 分鐘，將上方 spin column 移至新的 1.5mL 微量離心管上方 。",
+    "topics": [
+      "質體 DNA 萃取"
+    ]
+  },
+  {
+    "id": "quiz-plas-09",
+    "source": "I'm@TMU 練習題",
+    "section": "質體 DNA 純化步驟測驗",
+    "num": 9,
+    "chapter": "plasmid",
+    "stem": "9. 最後加入 Elution buffer ＿＿＿μL，以 ＿＿＿ rpm 離心 ＿＿＿ 分鐘，收集純化後的質體 DNA，並置於架上，準備進行 DNA 電泳使用。",
+    "type": "short",
+    "answerText": "60、8000、3",
+    "pattern": "填空／簡答題",
+    "explain": "9.最後加入Elution buffer 60μl，以 8000 rpm 離心 3 分鐘，收集純化後的質體 DNA，並置於架上，準備進行 DNA 電泳使用。",
+    "topics": [
+      "質體 DNA 萃取"
+    ]
+  },
+  {
+    "id": "quiz-plas-10",
+    "source": "I'm@TMU 練習題",
+    "section": "質體 DNA 純化步驟測驗",
+    "num": 10,
+    "chapter": "plasmid",
+    "stem": "10.取 ＿＿＿ μL 萃取之質體 DNA 加入 ＿＿＿ μL ， ＿＿＿x DNA loading dye，然後進行洋菜膠膠體電泳分析。",
+    "type": "short",
+    "answerText": "3、3、2",
+    "pattern": "填空／簡答題",
+    "explain": "10.取 3μL 萃取之質體 DNA 加入 3μL， 2x DNA loading dye，然後進行洋菜膠膠體電泳分析。",
+    "topics": [
+      "質體 DNA 萃取"
+    ]
+  }
+]

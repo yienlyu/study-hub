@@ -1,0 +1,1087 @@
+[
+  {
+    "id": "k114a-01",
+    "source": "114 藥 A 期中",
+    "num": 1,
+    "chapter": "protein-assay",
+    "type": "mcq",
+    "stem": "使用布拉福德（Bradford）定量分析法時，尚未與蛋白質結合的游離態 CBB G-250 其外觀呈色與最大吸收波長為何？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Reddish-brown form with maximum absorption at 465 nm"
+      },
+      {
+        "k": "B",
+        "t": "Anionic dark blue form with maximum absorption at 595 nm"
+      },
+      {
+        "k": "C",
+        "t": "Yellowish transparent solution with maximum absorption at 280 nm"
+      },
+      {
+        "k": "D",
+        "t": "Colorless solution with maximum absorption at 340 nm"
+      }
+    ],
+    "answer": ["A"],
+    "explain": "游離（未結合）的 CBB G-250 在酸性溶液中是**紅棕色（cationic／紅色型）**，最大吸收 **465 nm**；與蛋白質結合後才轉成藍色的 595 nm。",
+    "topics": ["Bradford 原理"],
+    "pattern": "選正確／單一概念題",
+    "note": "原考古沒有附答案，此答案與詳解為依講義與共筆推導，請自行核對。"
+  },
+  {
+    "id": "k114a-02",
+    "source": "114 藥 A 期中",
+    "num": 2,
+    "chapter": "protein-assay",
+    "type": "mcq",
+    "stem": "當 Bradford 染劑（CBB G-250）與待測蛋白質分子發生結合後，溶液顏色會如何轉變，且其最大吸收光譜移至何處？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Shifts to a reddish-brown cationic form with peak absorbance at 465 nm"
+      },
+      {
+        "k": "B",
+        "t": "Shifts to a stable anionic blue form with maximum absorption at 595 nm"
+      },
+      {
+        "k": "C",
+        "t": "Turns bright green with maximum absorption at 650 nm"
+      },
+      {
+        "k": "D",
+        "t": "Shifts to ultraviolet spectrum with maximum absorbance at 280 nm"
+      }
+    ],
+    "answer": ["B"],
+    "explain": "結合蛋白質後染劑被穩定在**陰離子藍色型**，最大吸收移到 **595 nm**——這就是 Bradford 讀 OD595 的原因。",
+    "topics": ["Bradford 原理"],
+    "pattern": "選正確／單一概念題",
+    "note": "原考古沒有附答案，此答案與詳解為依講義與共筆推導，請自行核對。"
+  },
+  {
+    "id": "k114a-03",
+    "source": "114 藥 A 期中",
+    "num": 3,
+    "chapter": "protein-assay",
+    "type": "mcq",
+    "stem": "在 Bradford 顯色反應中，CBB G-250 染劑主要與蛋白質分子中哪一類帶正電性鹼性氨基酸進行強烈離子交互作用？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Alanine and Glycine"
+      },
+      {
+        "k": "B",
+        "t": "Proline and Valine"
+      },
+      {
+        "k": "C",
+        "t": "Glutamate and Aspartate"
+      },
+      {
+        "k": "D",
+        "t": "Arginine (along with Lysine residues)"
+      }
+    ],
+    "answer": ["D"],
+    "explain": "酸性環境下染劑帶負電，優先與**帶正電的鹼性胺基酸**結合：**arginine（最主要）、lysine、histidine**。\n(C) 的 Glu、Asp 是酸性胺基酸。",
+    "topics": ["Bradford 原理"],
+    "pattern": "選正確／單一概念題",
+    "note": "原考古沒有附答案，此答案與詳解為依講義與共筆推導，請自行核對。"
+  },
+  {
+    "id": "k114a-04",
+    "source": "114 藥 A 期中",
+    "num": 4,
+    "chapter": "protein-assay",
+    "type": "mcq",
+    "stem": "本實驗在建立蛋白質定量標準曲線時，所採用的標準蛋白質（standard protein）為何？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Chicken Egg White Lysozyme"
+      },
+      {
+        "k": "B",
+        "t": "Bovine Serum Albumin (BSA, stock concentration 1 µg/µL)"
+      },
+      {
+        "k": "C",
+        "t": "Human Serum Transferrin"
+      },
+      {
+        "k": "D",
+        "t": "Horse Heart Myoglobin"
+      }
+    ],
+    "answer": ["B"],
+    "explain": "標準蛋白質是 **BSA（牛血清白蛋白）**，母液 1 µg/µL，用來做不同濃度的標準曲線。",
+    "topics": ["標準曲線"],
+    "pattern": "選正確／單一概念題",
+    "note": "原考古沒有附答案，此答案與詳解為依講義與共筆推導，請自行核對。"
+  },
+  {
+    "id": "k114a-05",
+    "source": "114 藥 A 期中",
+    "num": 5,
+    "chapter": "protein-assay",
+    "type": "mcq",
+    "stem": "進行 Bradford 分析法之吸光度檢測時，實驗室所使用的微量光學測量儀器為何？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Microplate Reader / ELISA Reader measuring at OD595"
+      },
+      {
+        "k": "B",
+        "t": "Fluorescence Spectrophotometer measuring at 485/535 nm"
+      },
+      {
+        "k": "C",
+        "t": "High-Performance Liquid Chromatograph (HPLC)"
+      },
+      {
+        "k": "D",
+        "t": "Refractometer"
+      }
+    ],
+    "answer": ["A"],
+    "explain": "96 孔盤用 **microplate reader（ELISA reader）讀 OD595**。",
+    "topics": ["實驗操作"],
+    "pattern": "選正確／單一概念題",
+    "note": "原考古沒有附答案，此答案與詳解為依講義與共筆推導，請自行核對。"
+  },
+  {
+    "id": "k114a-06",
+    "source": "114 藥 A 期中",
+    "num": 6,
+    "chapter": "protein-assay",
+    "type": "mcq",
+    "stem": "在 96 孔微量盤（96-well plate）進行 Bradford 定量時，每一測試孔所加入樣品與染劑混合後之最終總體積約為多少？",
+    "options": [
+      {
+        "k": "A",
+        "t": "200 µL total volume per well"
+      },
+      {
+        "k": "B",
+        "t": "50 µL total volume per well"
+      },
+      {
+        "k": "C",
+        "t": "500 µL total volume per well"
+      },
+      {
+        "k": "D",
+        "t": "1000 µL total volume per well"
+      }
+    ],
+    "answer": ["A"],
+    "explain": "每孔最終總體積約 **200 µL**（96 孔盤單孔容量約 300–360 µL）。",
+    "topics": ["實驗操作"],
+    "pattern": "選正確／單一概念題",
+    "note": "原考古沒有附答案，此答案與詳解為依講義與共筆推導，請自行核對。"
+  },
+  {
+    "id": "k114a-07",
+    "source": "114 藥 A 期中",
+    "num": 7,
+    "chapter": "protein-assay",
+    "type": "mcq",
+    "stem": "為了防止在 96 孔盤加樣過程中產生氣泡而干擾吸光度測定，操作微量吸管（pipette）時建議採用何種技巧？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Fast blow-out method pressing down to the second stop"
+      },
+      {
+        "k": "B",
+        "t": "High-speed vortexing directly inside the test wells"
+      },
+      {
+        "k": "C",
+        "t": "Ultrasonic degassing during automated dispensing"
+      },
+      {
+        "k": "D",
+        "t": "Reverse pipetting technique (pre-pipetting method)"
+      }
+    ],
+    "answer": ["D"],
+    "explain": "**反向吸量（reverse pipetting）**：先按到第二段吸液、只按到第一段排液，多餘的留在 tip 裡 → 不會吹出氣泡，也適合黏稠或易起泡的液體。\n(A) 按到第二段吹出（blow-out）正是會產生氣泡的做法。",
+    "topics": ["實驗操作"],
+    "pattern": "選正確／單一概念題",
+    "note": "原考古沒有附答案，此答案與詳解為依講義與共筆推導，請自行核對。"
+  },
+  {
+    "id": "k114a-08",
+    "source": "114 藥 A 期中",
+    "num": 8,
+    "chapter": "protein-assay",
+    "type": "mcq",
+    "stem": "繪製蛋白質定量標準曲線（線性回歸方程式 Y = aX + b）時，X 軸與 Y 軸分別定義為哪些變數？",
+    "options": [
+      {
+        "k": "A",
+        "t": "X-axis represents OD595; Y-axis represents BSA concentration (µg/mL)"
+      },
+      {
+        "k": "B",
+        "t": "X-axis represents reaction time (minutes); Y-axis represents absorbance"
+      },
+      {
+        "k": "C",
+        "t": "X-axis represents volume of Bradford reagent (µL); Y-axis represents total protein mass"
+      },
+      {
+        "k": "D",
+        "t": "X-axis represents BSA concentration (µg/mL); Y-axis represents net absorbance (ΔOD595)"
+      }
+    ],
+    "answer": ["D"],
+    "explain": "標準曲線的 **X 是已知的 BSA 濃度（自變數）**，**Y 是扣掉 blank 的淨吸光度 ΔOD595（應變數）**。\n之後把未知樣品的 ΔOD595 代回方程式反推濃度。",
+    "topics": ["標準曲線"],
+    "pattern": "選正確／單一概念題",
+    "note": "原考古沒有附答案，此答案與詳解為依講義與共筆推導，請自行核對。"
+  },
+  {
+    "id": "k114a-09",
+    "source": "114 藥 A 期中",
+    "num": 9,
+    "chapter": "protein-assay",
+    "type": "mcq",
+    "stem": "評估蛋白質定量標準曲線擬合品質與數據可靠度時，決定係數 R² 之理想符合標準為何？",
+    "options": [
+      {
+        "k": "A",
+        "t": "R² ≥ 0.50 is sufficient for standard curves"
+      },
+      {
+        "k": "B",
+        "t": "R² ≥ 0.30 is sufficient for standard curves"
+      },
+      {
+        "k": "C",
+        "t": "R² ≥ 0.99 is sufficient for standard curves"
+      },
+      {
+        "k": "D",
+        "t": "R² is irrelevant to quantitative accuracy"
+      }
+    ],
+    "answer": ["C"],
+    "explain": "定量用的標準曲線要求 **R² ≥ 0.99**（線性良好）才算可靠。",
+    "topics": ["標準曲線"],
+    "pattern": "選正確／單一概念題",
+    "note": "原考古沒有附答案，此答案與詳解為依講義與共筆推導，請自行核對。"
+  },
+  {
+    "id": "k114a-10",
+    "source": "114 藥 A 期中",
+    "num": 10,
+    "chapter": "protein-assay",
+    "type": "mcq",
+    "stem": "在試管定量實驗中，作為空白對照（blank）的 Tube 1 僅包含 200 µL Bradford 試劑而不含 BSA，其設置之化學目的為何？",
+    "options": [
+      {
+        "k": "A",
+        "t": "To denature the target enzyme completely prior to color reaction"
+      },
+      {
+        "k": "B",
+        "t": "To shift the pH of reaction mixture into alkaline region"
+      },
+      {
+        "k": "C",
+        "t": "To eliminate temperature fluctuations during plate reading"
+      },
+      {
+        "k": "D",
+        "t": "To measure and subtract background absorbance contributed by the reagent itself"
+      }
+    ],
+    "answer": ["D"],
+    "explain": "Blank 測的是**試劑本身的背景吸光**，每個樣品都要扣掉它才得到淨吸光度（ΔOD595）。",
+    "topics": ["標準曲線"],
+    "pattern": "選正確／單一概念題",
+    "note": "原考古沒有附答案，此答案與詳解為依講義與共筆推導，請自行核對。"
+  },
+  {
+    "id": "k114a-11",
+    "source": "114 藥 A 期中",
+    "num": 11,
+    "chapter": "gel-filtration",
+    "type": "mcq",
+    "stem": "膠體過濾層析法（gel filtration / size exclusion chromatography）分離混合生物大分子的主要物理原理為何？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Differences in net surface charge under specific pH conditions"
+      },
+      {
+        "k": "B",
+        "t": "Molecular sieving based on differences in molecular size and hydrodynamic shape"
+      },
+      {
+        "k": "C",
+        "t": "Specific bioaffinity binding between receptor and ligand"
+      },
+      {
+        "k": "D",
+        "t": "Hydrophobic interactions with non-polar column matrix"
+      }
+    ],
+    "answer": ["B"],
+    "explain": "膠體過濾＝**分子篩**，依**分子大小與流體力學形狀**分離（B）。(A) 是離子交換、(C) 是親和層析、(D) 是疏水交互作用層析。",
+    "topics": ["原理：大分子先出來"],
+    "pattern": "選正確／單一概念題",
+    "note": "原考古沒有附答案，此答案與詳解為依講義與共筆推導，請自行核對。"
+  },
+  {
+    "id": "k114a-12",
+    "source": "114 藥 A 期中",
+    "num": 12,
+    "chapter": "gel-filtration",
+    "type": "mcq",
+    "stem": "本實驗膠體過濾管柱所充填之 Sephadex 基質，其高分子化學骨架成份為何？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Synthetic polyacrylamide gel mesh"
+      },
+      {
+        "k": "B",
+        "t": "Cross-linked dextran polysaccharide beads"
+      },
+      {
+        "k": "C",
+        "t": "Cross-linked agarose polymer"
+      },
+      {
+        "k": "D",
+        "t": "Porous silica gel matrix"
+      }
+    ],
+    "answer": ["B"],
+    "explain": "**Sephadex = 交聯的葡聚糖（dextran）**顆粒。(A) 是 Sephacryl／Bio-Gel P、(C) 是 Sepharose。",
+    "topics": ["Sephadex 基質"],
+    "pattern": "選正確／單一概念題",
+    "note": "原考古沒有附答案，此答案與詳解為依講義與共筆推導，請自行核對。"
+  },
+  {
+    "id": "k114a-13",
+    "source": "114 藥 A 期中",
+    "num": 13,
+    "chapter": "gel-filtration",
+    "type": "mcq",
+    "stem": "在 Sephadex 膠體之製造過程中，使葡聚糖（dextran）高分子鏈發生交聯（cross-linking）的關鍵化學試劑為何？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Bis-acrylamide"
+      },
+      {
+        "k": "B",
+        "t": "Formaldehyde"
+      },
+      {
+        "k": "C",
+        "t": "Epichlorohydrin"
+      },
+      {
+        "k": "D",
+        "t": "Glutaraldehyde"
+      }
+    ],
+    "answer": ["C"],
+    "explain": "Dextran 用 **epichlorohydrin（環氧氯丙烷）**交聯成 Sephadex；交聯程度決定孔徑（G 值）。\n(A) bis-acrylamide 是聚丙烯醯胺膠的交聯劑（SDS-PAGE 用）。",
+    "topics": ["Sephadex 基質"],
+    "pattern": "選正確／單一概念題",
+    "note": "原考古沒有附答案，此答案與詳解為依講義與共筆推導，請自行核對。"
+  },
+  {
+    "id": "k114a-14",
+    "source": "114 藥 A 期中",
+    "num": 14,
+    "chapter": "gel-filtration",
+    "type": "mcq",
+    "stem": "本實驗所使用的 Sephadex G-50 膠體，其對球狀蛋白質分子的排阻極限（fractionation / exclusion limit）設定約為何？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Excludes molecules with molecular weight exceeding 500 Da"
+      },
+      {
+        "k": "B",
+        "t": "Excludes molecules with molecular weight exceeding 500,000 Da"
+      },
+      {
+        "k": "C",
+        "t": "Excludes globular proteins with molecular weight exceeding 30,000 Da (30 kDa)"
+      },
+      {
+        "k": "D",
+        "t": "Excludes all small organic dye molecules"
+      }
+    ],
+    "answer": ["C"],
+    "explain": "Sephadex **G-50** 對球狀蛋白質的分離範圍約 1.5–30 kDa，**大於 30 kDa 就完全被排除**（走 void volume 最先流出）。",
+    "topics": ["Sephadex 基質"],
+    "pattern": "選正確／單一概念題",
+    "note": "原考古沒有附答案，此答案與詳解為依講義與共筆推導，請自行核對。"
+  },
+  {
+    "id": "k114a-15",
+    "source": "114 藥 A 期中",
+    "num": 15,
+    "chapter": "gel-filtration",
+    "type": "mcq",
+    "stem": "將包含 BSA（大分子蛋白質）與 methyl orange（甲基橙小分子染料）之混合樣品注入 Sephadex G-50 管柱，洗脫時何者會優先流出？",
+    "options": [
+      {
+        "k": "A",
+        "t": "BSA protein elutes first in early fractions"
+      },
+      {
+        "k": "B",
+        "t": "Methyl Orange dye elutes first in early fractions"
+      },
+      {
+        "k": "C",
+        "t": "Both compounds elute simultaneously in the exact same fraction"
+      },
+      {
+        "k": "D",
+        "t": "Neither compound elutes without adding high concentration NaCl"
+      }
+    ],
+    "answer": ["A"],
+    "explain": "BSA 約 66 kDa > G-50 的 30 kDa 排阻極限 → **進不去孔洞、走顆粒間空隙，最先出來**；小分子甲基橙會鑽進孔洞、路徑長，後出來。",
+    "topics": ["原理：大分子先出來"],
+    "pattern": "選正確／單一概念題",
+    "note": "原考古沒有附答案，此答案與詳解為依講義與共筆推導，請自行核對。"
+  },
+  {
+    "id": "k114a-16",
+    "source": "114 藥 A 期中",
+    "num": 16,
+    "chapter": "gel-filtration",
+    "type": "mcq",
+    "stem": "在膠體過濾層析中，為何高分子量之大分子（如 BSA）會比小分子化合物更早被洗脫出管柱？",
+    "options": [
+      {
+        "k": "A",
+        "t": "They bind tightly to outer bead surface and are pushed down by mobile phase"
+      },
+      {
+        "k": "B",
+        "t": "They are cleaved into smaller fragments by elution buffer"
+      },
+      {
+        "k": "C",
+        "t": "They cannot penetrate into internal pores of gel beads and travel rapidly around beads through interstitial void volume"
+      },
+      {
+        "k": "D",
+        "t": "They carry strong electrostatic repulsion against column matrix"
+      }
+    ],
+    "answer": ["C"],
+    "explain": "大分子**無法進入顆粒內部孔洞**，只能沿顆粒之間的**空隙體積（void volume）**流下，路徑最短 → 最先流出（C）。膠體過濾不靠吸附或電荷。",
+    "topics": ["原理：大分子先出來"],
+    "pattern": "選正確／單一概念題",
+    "note": "原考古沒有附答案，此答案與詳解為依講義與共筆推導，請自行核對。"
+  },
+  {
+    "id": "k114a-32",
+    "source": "114 藥 A 期中",
+    "num": 32,
+    "chapter": "sds-page",
+    "type": "mcq",
+    "stem": "在不連續 SDS-PAGE 電泳系統中，蛋白質樣品在進入分離膠（resolving gel）之前，先通過濃縮膠（stacking gel）的主要功能為何？",
+    "options": [
+      {
+        "k": "A",
+        "t": "To concentrate and compress dilute protein samples into a paper-thin, sharp starting band"
+      },
+      {
+        "k": "B",
+        "t": "To reduce disulfide bonds and break quaternary protein subunits"
+      },
+      {
+        "k": "C",
+        "t": "To stain protein bands dark blue prior to entry into resolving gel"
+      },
+      {
+        "k": "D",
+        "t": "To separate proteins strictly according to their native quaternary dimensions"
+      }
+    ],
+    "answer": ["A"],
+    "explain": "濃縮膠孔洞大（4% acrylamide）、pH 6.8，讓所有蛋白質在進入分離膠前**壓縮成一條極薄的起始帶**，band 才會整齊銳利。",
+    "topics": ["上膠與下膠"],
+    "pattern": "選正確／單一概念題",
+    "note": "原考古沒有附答案，此答案與詳解為依講義與共筆推導，請自行核對。"
+  },
+  {
+    "id": "k114a-33",
+    "source": "114 藥 A 期中",
+    "num": 33,
+    "chapter": "purification",
+    "type": "mcq",
+    "stem": "在離子交換層析（ion exchange chromatography）中，當環境 pH 低於蛋白質之等電點（pH < pI）時，該蛋白質分子會帶有何種淨電荷？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Net negative charge"
+      },
+      {
+        "k": "B",
+        "t": "Net positive charge"
+      },
+      {
+        "k": "C",
+        "t": "Zero net charge (isoelectric state)"
+      },
+      {
+        "k": "D",
+        "t": "Hydrophobic uncharged state"
+      }
+    ],
+    "answer": ["B"],
+    "explain": "**pH < pI → 帶正電**（溶液質子多，胺基被質子化）；pH > pI → 帶負電；pH = pI → 淨電荷為零。\n記法：pH 比 pI 小＝酸性＝搶到質子＝帶正電。",
+    "topics": ["離子交換層析"],
+    "pattern": "選正確／單一概念題",
+    "note": "原考古沒有附答案，此答案與詳解為依講義與共筆推導，請自行核對。"
+  },
+  {
+    "id": "k114a-34",
+    "source": "114 藥 A 期中",
+    "num": 34,
+    "chapter": "purification",
+    "type": "mcq",
+    "stem": "承上題，在 pH < pI 條件下欲純化帶正電之蛋白質，應選用何種離子交換層析膠體基質？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Anion exchange resin (carrying positively charged functional groups)"
+      },
+      {
+        "k": "B",
+        "t": "Hydrophobic interaction matrix (C8/C18 resin)"
+      },
+      {
+        "k": "C",
+        "t": "Cation exchange resin (carrying negatively charged functional groups)"
+      },
+      {
+        "k": "D",
+        "t": "Size exclusion Sephadex G-25 resin"
+      }
+    ],
+    "answer": ["C"],
+    "explain": "要抓**帶正電（陽離子）**的蛋白質，就要用**帶負電官能基的陽離子交換樹脂（cation exchanger）**（C）。\n名稱看的是**被交換的離子**：陽離子交換＝抓陽離子＝樹脂本身帶負電。",
+    "topics": ["離子交換層析"],
+    "pattern": "選正確／單一概念題",
+    "note": "原考古沒有附答案，此答案與詳解為依講義與共筆推導，請自行核對。"
+  },
+  {
+    "id": "k114a-35",
+    "source": "114 藥 A 期中",
+    "num": 35,
+    "chapter": "purification",
+    "type": "mcq",
+    "stem": "在離子交換層析中，通常採用何種洗脫（elution）策略來洗脫吸附在層析管柱上的目標蛋白質？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Applying a salt gradient (e.g., increasing NaCl concentration) to compete for charged binding sites"
+      },
+      {
+        "k": "B",
+        "t": "Adding organic solvents such as chloroform or acetone"
+      },
+      {
+        "k": "C",
+        "t": "Boiling the column matrix at 100°C"
+      },
+      {
+        "k": "D",
+        "t": "Adding reducing agents such as beta-mercaptoethanol"
+      }
+    ],
+    "answer": ["A"],
+    "explain": "用**鹽濃度梯度（如遞增的 NaCl）**：鹽類離子競爭樹脂上的帶電位置，把蛋白質換下來；結合越強的蛋白質需要越高鹽濃度才洗得下來，因此也達到分離效果。也可以改變 pH 讓蛋白質變號。",
+    "topics": ["離子交換層析"],
+    "pattern": "選正確／單一概念題",
+    "note": "原考古沒有附答案，此答案與詳解為依講義與共筆推導，請自行核對。"
+  },
+  {
+    "id": "k114a-36",
+    "source": "114 藥 A 期中",
+    "num": 36,
+    "chapter": "purification",
+    "type": "mcq",
+    "stem": "重組蛋白質純化常利用 His-tag 與 Ni-NTA 進行金屬螯合親和層析（IMAC），此層析法之核心分離機制為何？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Non-specific hydrophobic adsorption on aliphatic carbon chain"
+      },
+      {
+        "k": "B",
+        "t": "Size exclusion sieving through porous dextran mesh"
+      },
+      {
+        "k": "C",
+        "t": "Specific coordinate covalent binding between histidine imidazole rings and immobilized Ni²⁺ ions"
+      },
+      {
+        "k": "D",
+        "t": "Electrostatic repulsion between negatively charged tags and resin"
+      }
+    ],
+    "answer": ["C"],
+    "explain": "IMAC 靠 **His-tag 上組胺酸的 imidazole 環與固定在樹脂上的 Ni²⁺ 形成配位鍵**（coordinate bond）來專一吸附目標蛋白質。\nNTA 是螯合劑，負責把 Ni²⁺ 固定在樹脂上。",
+    "topics": ["親和層析（His-tag／IMAC）"],
+    "pattern": "選正確／單一概念題",
+    "note": "原考古沒有附答案，此答案與詳解為依講義與共筆推導，請自行核對。"
+  },
+  {
+    "id": "k114a-37",
+    "source": "114 藥 A 期中",
+    "num": 37,
+    "chapter": "purification",
+    "type": "mcq",
+    "stem": "在 His-tag 蛋白質純化採用之金屬螯合親和層析（IMAC）管柱中，基質上所固定的過渡金屬離子通常為何？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Sodium ion"
+      },
+      {
+        "k": "B",
+        "t": "Nickel ion"
+      },
+      {
+        "k": "C",
+        "t": "Calcium ion"
+      },
+      {
+        "k": "D",
+        "t": "Potassium ion"
+      }
+    ],
+    "answer": ["B"],
+    "explain": "最常用 **Ni²⁺（Ni-NTA）**，其次是 Co²⁺（TALON）；Na⁺、K⁺、Ca²⁺ 不是過渡金屬、也不與 imidazole 配位。",
+    "topics": ["親和層析（His-tag／IMAC）"],
+    "pattern": "選正確／單一概念題",
+    "note": "原考古沒有附答案，此答案與詳解為依講義與共筆推導，請自行核對。"
+  },
+  {
+    "id": "k114a-38",
+    "source": "114 藥 A 期中",
+    "num": 38,
+    "chapter": "purification",
+    "type": "mcq",
+    "stem": "進行 His-tag / Ni-NTA 親和層析時，用於競爭性洗脫（elute）目標蛋白質的關鍵小分子化合物為何？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Glycine"
+      },
+      {
+        "k": "B",
+        "t": "Urea"
+      },
+      {
+        "k": "C",
+        "t": "Sodium dodecyl sulfate (SDS)"
+      },
+      {
+        "k": "D",
+        "t": "Imidazole"
+      }
+    ],
+    "answer": ["D"],
+    "explain": "用高濃度 **imidazole（咪唑）**競爭 Ni²⁺ 的結合位，把 His-tag 蛋白質換下來（典型：結合時 10–20 mM，洗脫時 250 mM）。\n(B) urea、(C) SDS 會把蛋白質變性，不是競爭性洗脫。",
+    "topics": ["親和層析（His-tag／IMAC）"],
+    "pattern": "選正確／單一概念題",
+    "note": "原考古沒有附答案，此答案與詳解為依講義與共筆推導，請自行核對。"
+  },
+  {
+    "id": "k114a-39",
+    "source": "114 藥 A 期中",
+    "num": 39,
+    "chapter": "sds-page",
+    "type": "mcq",
+    "stem": "關於 Coomassie Brilliant Blue 染劑之化學結構，CBB G-250 與 CBB R-250 之間的主要結構差異為何？",
+    "options": [
+      {
+        "k": "A",
+        "t": "CBB G-250 possesses two additional methyl groups giving it a greenish hue"
+      },
+      {
+        "k": "B",
+        "t": "CBB R-250 contains an extra heavy metal ion in its core"
+      },
+      {
+        "k": "C",
+        "t": "CBB G-250 binds exclusively to carbohydrate chains"
+      },
+      {
+        "k": "D",
+        "t": "CBB R-250 lacks aromatic rings in its backbone"
+      }
+    ],
+    "answer": ["A"],
+    "explain": "**G-250 比 R-250 多兩個甲基**（G＝greenish 藍中帶綠；R＝reddish 藍中帶紅）。\n記法：G 多兩個甲基 → 偏綠；R 少兩個 → 偏紅。",
+    "topics": ["CBB 染色"],
+    "pattern": "選正確／單一概念題",
+    "note": "原考古沒有附答案，此答案與詳解為依講義與共筆推導，請自行核對。"
+  },
+  {
+    "id": "k114a-40",
+    "source": "114 藥 A 期中",
+    "num": 40,
+    "chapter": "purification",
+    "type": "mcq",
+    "stem": "在生物化學蛋白質純化技術中，四大核心分離維度（separation dimensions）不包含下列何者？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Molecular size (gel filtration)"
+      },
+      {
+        "k": "B",
+        "t": "Net molecular charge (ion exchange)"
+      },
+      {
+        "k": "C",
+        "t": "Bioaffinity recognition (affinity chromatography)"
+      },
+      {
+        "k": "D",
+        "t": "Radioactivity decay rate"
+      }
+    ],
+    "answer": ["D"],
+    "explain": "層析分離的四大維度是**大小（膠體過濾）、電荷（離子交換）、親和力（親和層析）、疏水性（疏水交互作用）**。\n**放射性衰變速率**不是分離維度（D）。",
+    "topics": ["純化策略"],
+    "pattern": "選錯誤／否定題",
+    "note": "原考古沒有附答案，此答案與詳解為依講義與共筆推導，請自行核對。"
+  },
+  {
+    "id": "k114a-41",
+    "source": "114 藥 A 期中",
+    "num": 41,
+    "chapter": "sds-page",
+    "type": "mcq",
+    "stem": "在 SDS-PAGE 蛋白質電泳中，陰離子去污劑 SDS（sodium dodecyl sulfate）的核心化學功能為何？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Denatures tertiary structures and imparts a uniform negative charge per unit mass to proteins"
+      },
+      {
+        "k": "B",
+        "t": "Cleaves covalent disulfide bonds between cysteine residues"
+      },
+      {
+        "k": "C",
+        "t": "Stains proteins blue during the electrophoretic run"
+      },
+      {
+        "k": "D",
+        "t": "Maintains native enzymatic quaternary structures"
+      }
+    ],
+    "answer": ["A"],
+    "explain": "SDS **破壞三級結構**並讓蛋白質帶上**與質量成正比的均勻負電** → 去掉電荷與形狀的影響，只剩分子量決定migration。\n(B) 打斷雙硫鍵的是 β-ME／DTT，不是 SDS。",
+    "topics": ["Sample buffer"],
+    "pattern": "選正確／單一概念題",
+    "note": "原考古沒有附答案，此答案與詳解為依講義與共筆推導，請自行核對。"
+  },
+  {
+    "id": "k114a-42",
+    "source": "114 藥 A 期中",
+    "num": 42,
+    "chapter": "sds-page",
+    "type": "mcq",
+    "stem": "蛋白質電泳樣品緩衝液（protein sample buffer）中加入 30% 甘油（glycerol）的主要物理目的為何？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Cleaves peptide backbone into small dipeptides"
+      },
+      {
+        "k": "B",
+        "t": "Serves as a tracking dye to monitor run progress"
+      },
+      {
+        "k": "C",
+        "t": "Increases sample density so it sinks into the gel well without spilling"
+      },
+      {
+        "k": "D",
+        "t": "Neutralizes excess alkaline buffer ions"
+      }
+    ],
+    "answer": ["C"],
+    "explain": "甘油**增加樣品的密度**，使樣品比上方的 running buffer 重 → 加樣時會**自己沉到 well 底部**、不會飄散或溢到旁邊的孔，tip 也不必硬插到底。\n113 共筆「問題與討論」第 1 題就是這題：「增加樣本的重量，方便 load sample 時不用把 tip 插到很下面，可藉由重力自然往下掉進 well 裡」。\n(B) 追蹤染料是 bromophenol blue。",
+    "topics": ["Sample buffer"],
+    "pattern": "選正確／單一概念題",
+    "note": "原考古沒有附答案，此答案與詳解為依講義與共筆推導，請自行核對。"
+  },
+  {
+    "id": "k114a-43",
+    "source": "114 藥 A 期中",
+    "num": 43,
+    "chapter": "sds-page",
+    "type": "mcq",
+    "stem": "樣品緩衝液中加入 β-巰基乙醇（β-ME）或 DTT（二硫蘇糖醇）的作用機制為何？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Phosphorylates serine and threonine side chains"
+      },
+      {
+        "k": "B",
+        "t": "Digests proteins into short peptide fragments"
+      },
+      {
+        "k": "C",
+        "t": "Reduces and breaks inter- and intra-molecular disulfide linkages (-S-S-)"
+      },
+      {
+        "k": "D",
+        "t": "Stabilizes tertiary salt bridges"
+      }
+    ],
+    "answer": ["C"],
+    "explain": "β-ME／DTT 是**還原劑**，打斷分子內與分子間的**雙硫鍵**，讓多次單元完全散開成單一多肽鏈。",
+    "topics": ["Sample buffer"],
+    "pattern": "選正確／單一概念題",
+    "note": "原考古沒有附答案，此答案與詳解為依講義與共筆推導，請自行核對。"
+  },
+  {
+    "id": "k114a-44",
+    "source": "114 藥 A 期中",
+    "num": 44,
+    "chapter": "sds-page",
+    "type": "mcq",
+    "stem": "蛋白質電泳樣品緩衝液中加入 0.02% 溴酚藍（bromophenol blue）的主要目的為何？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Fixes proteins into the polyacrylamide matrix"
+      },
+      {
+        "k": "B",
+        "t": "Acts as a tracking (stacking) dye to monitor the progress of the electrophoresis migration front"
+      },
+      {
+        "k": "C",
+        "t": "Stains protein bands dark blue after electrophoresis"
+      },
+      {
+        "k": "D",
+        "t": "Acts as a reducing agent for disulfide bonds"
+      }
+    ],
+    "answer": ["B"],
+    "explain": "溴酚藍是**追蹤染料（tracking dye）**：分子小、跑在最前面，用來看電泳跑到哪裡、何時該停；同時讓樣品有顏色、方便確認有沒有加進 well。\n電泳後染 band 的是 CBB，不是溴酚藍。",
+    "topics": ["Sample buffer"],
+    "pattern": "選正確／單一概念題",
+    "note": "原考古沒有附答案，此答案與詳解為依講義與共筆推導，請自行核對。 原照片此題選項被遮擋，選項文字依可辨識片段與講義補回；拍照者註記「講義說 bromophenol blue 的功能是 present blue color」。"
+  },
+  {
+    "id": "k114a-45",
+    "source": "114 藥 A 期中",
+    "num": 45,
+    "chapter": "sds-page",
+    "type": "mcq",
+    "stem": "進行聚丙烯醯胺膠體電泳（SDS-PAGE）時，外加電場之電極方向與帶電蛋白質分子之遷移方向為何？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Migrates from negative cathode (− at top) toward positive anode (+ at bottom)"
+      },
+      {
+        "k": "B",
+        "t": "Migrates from positive anode (+ at top) toward negative cathode (− at bottom)"
+      },
+      {
+        "k": "C",
+        "t": "Migrates horizontally toward negative electrode"
+      },
+      {
+        "k": "D",
+        "t": "Remains stationary due to zero net charge"
+      }
+    ],
+    "answer": ["A"],
+    "explain": "SDS 讓蛋白質**帶負電** → 往**正極（anode）**跑。垂直電泳槽的負極（cathode）在上、正極（anode）在下，所以樣品由上往下跑。",
+    "topics": ["電泳操作"],
+    "pattern": "選正確／單一概念題",
+    "note": "原考古沒有附答案，此答案與詳解為依講義與共筆推導，請自行核對。"
+  },
+  {
+    "id": "k114a-46",
+    "source": "114 藥 A 期中",
+    "num": 46,
+    "chapter": "sds-page",
+    "type": "mcq",
+    "stem": "在不連續 SDS-PAGE 系統中，濃縮膠（stacking gel）與分離膠（resolving gel）的 pH 值設定分別為何？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Stacking gel pH 8.8; Resolving gel pH 6.8"
+      },
+      {
+        "k": "B",
+        "t": "Stacking gel pH 6.8; Resolving gel pH 8.8"
+      },
+      {
+        "k": "C",
+        "t": "Both gels set at pH 7.4"
+      },
+      {
+        "k": "D",
+        "t": "Stacking gel pH 5.0; Resolving gel pH 10.0"
+      }
+    ],
+    "answer": ["B"],
+    "explain": "**上膠（stacking）pH 6.8、下膠（resolving）pH 8.8**（講義：Upper buffer 6.8、Lower buffer 8.8）。\n兩段 pH 不同正是「不連續（discontinuous）系統」名稱的由來，也是蛋白質能被壓成薄帶的原因。",
+    "topics": ["上膠與下膠"],
+    "pattern": "選正確／單一概念題",
+    "note": "原考古沒有附答案，此答案與詳解為依講義與共筆推導，請自行核對。"
+  },
+  {
+    "id": "k114a-47",
+    "source": "114 藥 A 期中",
+    "num": 47,
+    "chapter": "sds-page",
+    "type": "mcq",
+    "stem": "在 SDS-PAGE 電泳中，蛋白質之相對遷移率（relative mobility, Rf）與其分子量（molecular weight, MW）之間的數學關係為何？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Rf is directly proportional to MW"
+      },
+      {
+        "k": "B",
+        "t": "Rf is linearly proportional to −log MW (inversely proportional to log MW)"
+      },
+      {
+        "k": "C",
+        "t": "Rf is proportional to the square of MW"
+      },
+      {
+        "k": "D",
+        "t": "Rf is independent of MW"
+      }
+    ],
+    "answer": ["B"],
+    "explain": "**Rf 與 log MW 成線性反比**：分子量越大跑越慢、Rf 越小。所以標準曲線畫的是 **log MW（Y）對 Rf（X）**。",
+    "topics": ["估算分子量"],
+    "pattern": "選正確／單一概念題",
+    "note": "原考古沒有附答案，此答案與詳解為依講義與共筆推導，請自行核對。"
+  },
+  {
+    "id": "k114a-48",
+    "source": "114 藥 A 期中",
+    "num": 48,
+    "chapter": "sds-page",
+    "type": "mcq",
+    "stem": "SDS-PAGE 電泳結束後，最常用於蛋白質條帶顯色與背景去色的試劑組合為何？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Coomassie Brilliant Blue R-250 dissolved in methanol/acetic acid solution"
+      },
+      {
+        "k": "B",
+        "t": "Ethidium bromide in aqueous solution"
+      },
+      {
+        "k": "C",
+        "t": "Crystal violet in ethanol solution"
+      },
+      {
+        "k": "D",
+        "t": "Phenolphthalein in sodium hydroxide"
+      }
+    ],
+    "answer": ["A"],
+    "explain": "蛋白質膠用 **CBB R-250 配在甲醇／醋酸**中染色，再用同樣的甲醇／醋酸脫色液洗去背景。\n(B) EtBr 是染 **DNA** 的（洋菜膠電泳）。",
+    "topics": ["CBB 染色"],
+    "pattern": "選正確／單一概念題",
+    "note": "原考古沒有附答案，此答案與詳解為依講義與共筆推導，請自行核對。"
+  },
+  {
+    "id": "k114a-49",
+    "source": "114 藥 A 期中",
+    "num": 49,
+    "chapter": "sds-page",
+    "type": "mcq",
+    "stem": "在電泳過程中，預先標記之蛋白質分子量標準品（protein marker / ladder）的主要作用為何？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Accelerates the migration velocity of adjacent sample proteins"
+      },
+      {
+        "k": "B",
+        "t": "Supplies extra ions to maintain buffer conductivity"
+      },
+      {
+        "k": "C",
+        "t": "Blocks non-specific sites on the gel bed"
+      },
+      {
+        "k": "D",
+        "t": "Provides standard band positions to construct a log MW vs Rf curve for estimating sample MW"
+      }
+    ],
+    "answer": ["D"],
+    "explain": "Marker 提供**已知分子量的參考 band**，用來畫 log MW 對 Rf 的標準曲線，再推算樣品蛋白質的分子量。",
+    "topics": ["估算分子量"],
+    "pattern": "選正確／單一概念題",
+    "note": "原考古沒有附答案，此答案與詳解為依講義與共筆推導，請自行核對。"
+  },
+  {
+    "id": "k114a-50",
+    "source": "114 藥 A 期中",
+    "num": 50,
+    "chapter": "sds-page",
+    "type": "mcq",
+    "stem": "若一異二聚體蛋白質由 50 kDa 與 30 kDa 兩個亞基經雙硫鍵連結而成，經還原劑處理後進行 SDS-PAGE，膠體上會顯示何種電泳條帶？",
+    "options": [
+      {
+        "k": "A",
+        "t": "A single protein band at 80 kDa"
+      },
+      {
+        "k": "B",
+        "t": "Three protein bands at 100 kDa, 50 kDa, and 30 kDa"
+      },
+      {
+        "k": "C",
+        "t": "Two distinct protein bands appearing at 50 kDa and 30 kDa"
+      },
+      {
+        "k": "D",
+        "t": "Multiple bands due to total peptide degradation"
+      }
+    ],
+    "answer": ["C"],
+    "explain": "還原劑打斷連接兩個亞基的雙硫鍵 → 兩條鏈分開，各自依分子量跑 → **50 kDa 與 30 kDa 兩條 band**。\n若**不加**還原劑，才會看到 80 kDa 一條。",
+    "topics": ["估算分子量"],
+    "pattern": "選正確／單一概念題",
+    "note": "原考古沒有附答案，此答案與詳解為依講義與共筆推導，請自行核對。"
+  }
+]

@@ -13715,5 +13715,533 @@
     "explain": "超級抗原不需要 APC 處理，直接跨接 MHC II 與 TCR Vβ，非專一性活化大量 T 細胞 → 細胞激素風暴。",
     "topics": ["毒素（內/外毒素、AB toxin）", "超級抗原"],
     "pattern": "選錯誤（否定）題"
+  },
+  {
+    "id": "k113-bunya-01",
+    "source": "113 考古",
+    "section": "Bunyaviridae, Arenaviridae, Filoviridae, and GI Tract Viral Infection",
+    "num": 1,
+    "chapter": "filo-reo-bunya-arena",
+    "type": "mcq",
+    "stem": "The viral genomic RNAs are divided into several segments within the viral particle, EXCEPT ＿＿.",
+    "options": [
+      {
+        "k": "A",
+        "t": "Rotavirus"
+      },
+      {
+        "k": "B",
+        "t": "Hantavirus"
+      },
+      {
+        "k": "C",
+        "t": "Lassa fever virus"
+      },
+      {
+        "k": "D",
+        "t": "Ebola virus"
+      }
+    ],
+    "answer": ["D"],
+    "explain": "分段的：Rotavirus 11 段、Hantavirus L／M／S 三段、Lassa fever virus L／S 兩段。**伊波拉病毒（絲狀病毒）的基因體不分段**，是一條 (−) ssRNA。",
+    "topics": ["絲狀病毒", "四科比較"],
+    "pattern": "選錯誤（否定）題"
+  },
+  {
+    "id": "k113-bunya-02",
+    "source": "113 考古",
+    "section": "Bunyaviridae, Arenaviridae, Filoviridae, and GI Tract Viral Infection",
+    "num": 2,
+    "chapter": "filo-reo-bunya-arena",
+    "type": "mcq",
+    "stem": "The structure of Norovirus is much more similar to ＿＿.",
+    "options": [
+      {
+        "k": "A",
+        "t": "Rotavirus"
+      },
+      {
+        "k": "B",
+        "t": "Hepatitis A virus"
+      },
+      {
+        "k": "C",
+        "t": "Hepatitis B virus"
+      },
+      {
+        "k": "D",
+        "t": "Hepatitis D virus"
+      },
+      {
+        "k": "E",
+        "t": "Hepatitis E virus"
+      }
+    ],
+    "answer": ["E"],
+    "explain": "Norovirus 屬 Caliciviridae，**HEV 的形態與 Calicivirus 相似**：都是無套膜、(+) ssRNA、二十面體衣殼。\n對照：Rotavirus 無套膜但是 dsRNA；HAV 是 Picornaviridae；HBV 有套膜、部分雙股 DNA；HDV 是類病毒型。\n＊HEV 過去曾歸在 Caliciviridae，現已獨立出來。",
+    "topics": ["腸胃道病毒感染"],
+    "pattern": "配對題"
+  },
+  {
+    "id": "k113-bunya-03",
+    "source": "113 考古",
+    "section": "Bunyaviridae, Arenaviridae, Filoviridae, and GI Tract Viral Infection",
+    "num": 3,
+    "chapter": "filo-reo-bunya-arena",
+    "type": "mcq",
+    "stem": "The following viruses could be transmitted during sexual intercourse, EXCEPT ＿＿.",
+    "options": [
+      {
+        "k": "A",
+        "t": "Human papillomavirus (HPV)"
+      },
+      {
+        "k": "B",
+        "t": "HIV"
+      },
+      {
+        "k": "C",
+        "t": "Hepatitis B virus"
+      },
+      {
+        "k": "D",
+        "t": "Reovirus"
+      }
+    ],
+    "answer": ["D"],
+    "explain": "呼腸孤病毒是**糞口傳染**（Orthoreovirus、Rotavirus）或**節肢動物攜帶**（Orbivirus、Coltivirus），不是性傳染病；HPV、HIV、HBV 都可經性行為傳染。",
+    "topics": ["呼腸孤病毒總論"],
+    "pattern": "選錯誤（否定）題"
+  },
+  {
+    "id": "k113-bunya-04",
+    "source": "113 考古",
+    "section": "Bunyaviridae, Arenaviridae, Filoviridae, and GI Tract Viral Infection",
+    "num": 4,
+    "chapter": "filo-reo-bunya-arena",
+    "type": "mcq",
+    "stem": "Bats play important roles in the ecology of the following viruses EXCEPT ＿＿.",
+    "options": [
+      {
+        "k": "A",
+        "t": "Hantavirus"
+      },
+      {
+        "k": "B",
+        "t": "Ebola virus"
+      },
+      {
+        "k": "C",
+        "t": "Rabies virus"
+      },
+      {
+        "k": "D",
+        "t": "MERS-CoV (Middle East respiratory syndrome coronavirus)"
+      }
+    ],
+    "answer": ["A"],
+    "explain": "**漢他病毒的宿主是齧齒類（鼠），不是蝙蝠**，而且可由母鼠傳給小鼠。伊波拉（果蝠）、狂犬病與 MERS-CoV 的生態都與蝙蝠有關。",
+    "topics": ["本洋病毒與漢他病毒"],
+    "pattern": "選錯誤（否定）題"
+  },
+  {
+    "id": "k113-bunya-05",
+    "source": "113 考古",
+    "section": "Bunyaviridae, Arenaviridae, Filoviridae, and GI Tract Viral Infection",
+    "num": 5,
+    "chapter": "filo-reo-bunya-arena",
+    "type": "mcq",
+    "stem": "Which of the following viruses is a neurotropic virus, and is associated with human psychiatric disorders, including schizophrenia（精神分裂）?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Arenavirus"
+      },
+      {
+        "k": "B",
+        "t": "Rabies virus"
+      },
+      {
+        "k": "C",
+        "t": "Borna Disease Virus (BDV)"
+      },
+      {
+        "k": "D",
+        "t": "Measles virus"
+      },
+      {
+        "k": "E",
+        "t": "West Nile encephalitis virus"
+      }
+    ],
+    "answer": ["C"],
+    "explain": "**BDV（Borna disease virus）經中樞神經傳遞，與精神疾病相關**。\n(A) 沙狀病毒可感染巨噬細胞、誘發調控因子釋放造成血管損傷；(B) 狂犬病造成急性病毒性腦脊髓炎；(D) 麻疹是兒童急性傳染病（皮丘疹、發熱、呼吸道症狀）；(E) 西尼羅河病毒主要感染鳥，嚴重可致腦炎。",
+    "topics": ["沙狀病毒"],
+    "pattern": "配對題"
+  },
+  {
+    "id": "k113-bunya-06",
+    "source": "113 考古",
+    "section": "Bunyaviridae, Arenaviridae, Filoviridae, and GI Tract Viral Infection",
+    "num": 6,
+    "chapter": "filo-reo-bunya-arena",
+    "type": "mcq",
+    "stem": "Arenaviridae, Bunyaviridae, and Filoviridae are viruses with ＿＿.",
+    "options": [
+      {
+        "k": "A",
+        "t": "＋RNA"
+      },
+      {
+        "k": "B",
+        "t": "－RNA"
+      },
+      {
+        "k": "C",
+        "t": "＋/－RNA"
+      },
+      {
+        "k": "D",
+        "t": "All of the above"
+      },
+      {
+        "k": "E",
+        "t": "None of the above"
+      }
+    ],
+    "answer": ["B"],
+    "explain": "三科都是 **(−) ssRNA 病毒**，必須先轉錄出 mRNA 才能轉譯。\n＊註：部分 RNA segment 是 ambisense，但其中的 (+) region 並非直接轉譯，而是先複製出反義股再產生 mRNA。",
+    "topics": ["四科比較"],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113-bunya-07",
+    "source": "113 考古",
+    "section": "Bunyaviridae, Arenaviridae, Filoviridae, and GI Tract Viral Infection",
+    "num": 7,
+    "chapter": "filo-reo-bunya-arena",
+    "type": "mcq",
+    "stem": "In the family of Arenaviridae, several strains of virus are the Old World subgenus such as ＿＿.",
+    "options": [
+      {
+        "k": "A",
+        "t": "LCMV"
+      },
+      {
+        "k": "B",
+        "t": "Lassa virus"
+      },
+      {
+        "k": "C",
+        "t": "Lujo virus"
+      },
+      {
+        "k": "D",
+        "t": "All of the above"
+      },
+      {
+        "k": "E",
+        "t": "None of the above"
+      }
+    ],
+    "answer": ["D"],
+    "explain": "三者都屬舊大陸型沙狀病毒。LCMV 的宿主是遍布全球的家鼷鼠（*Mus musculus*），因此呈全球性分布、新舊大陸都有；拉薩熱主要在**西非**；Lujo virus 出現在**尚比亞與南非**。",
+    "topics": ["沙狀病毒"],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113-bunya-08",
+    "source": "113 考古",
+    "section": "Bunyaviridae, Arenaviridae, Filoviridae, and GI Tract Viral Infection",
+    "num": 8,
+    "chapter": "filo-reo-bunya-arena",
+    "type": "mcq",
+    "stem": "Hantavirus causes a life-threatening breathing problem called Hantavirus pulmonary syndrome. This virus is transmitted by ＿＿.",
+    "options": [
+      {
+        "k": "A",
+        "t": "Mosquitos"
+      },
+      {
+        "k": "B",
+        "t": "Tick"
+      },
+      {
+        "k": "C",
+        "t": "Sandfly"
+      },
+      {
+        "k": "D",
+        "t": "Rodent"
+      },
+      {
+        "k": "E",
+        "t": "Laboratory-acquired"
+      }
+    ],
+    "answer": ["D"],
+    "explain": "大部分本洋病毒科由節肢動物傳播，**例外是漢他病毒，由齧齒類（rodent）傳播**，人類主要經吸入受汙染鼠尿的氣膠而感染。",
+    "topics": ["本洋病毒與漢他病毒"],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113-bunya-09",
+    "source": "113 考古",
+    "section": "Bunyaviridae, Arenaviridae, Filoviridae, and GI Tract Viral Infection",
+    "num": 9,
+    "chapter": "filo-reo-bunya-arena",
+    "type": "mcq",
+    "stem": "Please answer the virus infection causing viral hemorrhagic fever.",
+    "options": [
+      {
+        "k": "A",
+        "t": "Hantavirus"
+      },
+      {
+        "k": "B",
+        "t": "Lassa virus"
+      },
+      {
+        "k": "C",
+        "t": "Ebola virus"
+      },
+      {
+        "k": "D",
+        "t": "All of the above"
+      },
+      {
+        "k": "E",
+        "t": "None of the above"
+      }
+    ],
+    "answer": ["D"],
+    "explain": "三種都會造成出血熱。會造成病毒性出血熱（VHF）的病毒科：**Arenaviruses、Bunyavirales order、Filoviruses、Flaviviruses、Paramyxoviruses**（課本列前四科）。",
+    "topics": ["病毒性出血熱"],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113-bunya-10",
+    "source": "113 考古",
+    "section": "Bunyaviridae, Arenaviridae, Filoviridae, and GI Tract Viral Infection",
+    "num": 10,
+    "chapter": "filo-reo-bunya-arena",
+    "type": "mcq",
+    "stem": "Rotavirus is in the Reoviridae family of viruses. Please answer which description is INCORRECT.",
+    "options": [
+      {
+        "k": "A",
+        "t": "Non-enveloped"
+      },
+      {
+        "k": "B",
+        "t": "Double capsid"
+      },
+      {
+        "k": "C",
+        "t": "＋/－RNA"
+      },
+      {
+        "k": "D",
+        "t": "Vaccine available"
+      },
+      {
+        "k": "E",
+        "t": "Non-fatal"
+      }
+    ],
+    "answer": ["E"],
+    "explain": "輪狀病毒造成的腹瀉與嘔吐若沒有妥善照顧，可能導致營養不良與脫水而**致死**（2016 年仍造成近 13 萬人死亡），所以 (E)「non-fatal」錯誤。\n(A)(C) 輪狀病毒是無套膜、dsRNA 的呼腸孤病毒；(B) 它有 core／inner capsid／outer capsid 三層，**capsid 本身是雙層**；(D) 有口服減毒疫苗。",
+    "topics": ["輪狀病毒"],
+    "pattern": "選錯誤（否定）題"
+  },
+  {
+    "id": "k113-bunya-11",
+    "source": "113 考古",
+    "section": "Bunyaviridae, Arenaviridae, Filoviridae, and GI Tract Viral Infection",
+    "num": 11,
+    "chapter": "filo-reo-bunya-arena",
+    "type": "mcq",
+    "stem": "Marburg virus is in the Filoviridae family of viruses. Please answer which description is INCORRECT.",
+    "options": [
+      {
+        "k": "A",
+        "t": "Helical nucleocapsid"
+      },
+      {
+        "k": "B",
+        "t": "Cause hemorrhagic fever"
+      },
+      {
+        "k": "C",
+        "t": "Vaccine available"
+      },
+      {
+        "k": "D",
+        "t": "RNA virus"
+      },
+      {
+        "k": "E",
+        "t": "Niemann-Pick C1 (NPC1) cholesterol transporter protein-mediated infection"
+      }
+    ],
+    "answer": ["C"],
+    "explain": "**馬堡病毒目前沒有可用的疫苗**（開發中）。其餘正確：核衣殼螺旋狀、造成出血熱、是 (−) ssRNA 病毒；絲狀病毒經 **NPC1（膽固醇轉運蛋白）**媒介進入細胞。",
+    "topics": ["絲狀病毒"],
+    "pattern": "選錯誤（否定）題"
+  },
+  {
+    "id": "k113-bunya-12",
+    "source": "113 考古",
+    "section": "Bunyaviridae, Arenaviridae, Filoviridae, and GI Tract Viral Infection",
+    "num": 12,
+    "chapter": "filo-reo-bunya-arena",
+    "type": "mcq",
+    "stem": "Different hemorrhagic fever viruses act on the body in different ways, resulting in different symptoms. Which virus may cause the hemorrhagic fever with renal syndrome (HFRS)?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Hantavirus"
+      },
+      {
+        "k": "B",
+        "t": "Lassa fever virus"
+      },
+      {
+        "k": "C",
+        "t": "Ebola virus"
+      },
+      {
+        "k": "D",
+        "t": "Yellow fever virus"
+      }
+    ],
+    "answer": ["A"],
+    "explain": "**Hantavirus 造成出血熱合併腎症候群（HFRS）**。對照：**Sin Nombre virus → 漢他病毒肺症候群（HPS）**。",
+    "topics": ["本洋病毒與漢他病毒"],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113-bunya-13",
+    "source": "113 考古",
+    "section": "Bunyaviridae, Arenaviridae, Filoviridae, and GI Tract Viral Infection",
+    "num": 13,
+    "chapter": "filo-reo-bunya-arena",
+    "type": "mcq",
+    "stem": "Due to the absence of a vaccine against the virus and the impractical control of the rodent host population, keeping rodents out of homes and improving food supplies are important for preventing the spread of ＿＿.",
+    "options": [
+      {
+        "k": "A",
+        "t": "Ebola virus"
+      },
+      {
+        "k": "B",
+        "t": "Norovirus"
+      },
+      {
+        "k": "C",
+        "t": "Lassa fever virus"
+      },
+      {
+        "k": "D",
+        "t": "Rotavirus"
+      }
+    ],
+    "answer": ["C"],
+    "explain": "**拉薩熱病毒由齧齒類傳播**，沒有疫苗，防治重點就是**阻隔鼠類與妥善儲存食物**。\n(A) 伊波拉由果蝠帶原；(B) 諾羅病毒糞口傳染；(D) 輪狀病毒糞口（也可能呼吸道）傳染且有疫苗。",
+    "topics": ["沙狀病毒"],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113-bunya-14",
+    "source": "113 考古",
+    "section": "Bunyaviridae, Arenaviridae, Filoviridae, and GI Tract Viral Infection",
+    "num": 14,
+    "chapter": "filo-reo-bunya-arena",
+    "type": "mcq",
+    "stem": "Which of the following viruses is the major cause of infantile gastroenteritis?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Adenovirus"
+      },
+      {
+        "k": "B",
+        "t": "Enterovirus"
+      },
+      {
+        "k": "C",
+        "t": "Norovirus"
+      },
+      {
+        "k": "D",
+        "t": "Rotavirus"
+      }
+    ],
+    "answer": ["D"],
+    "explain": "**輪狀病毒主要感染孩童**，佔嬰幼兒因嚴重腹瀉住院案例的 50% 以上；成人也會感染但症狀較輕。\n(A) 腺病毒可引起呼吸道或腸胃道疾病，好發於兒童、長者或免疫低下者；(B) 腸病毒很少造成腸道疾病；(C) 諾羅病毒可感染所有年齡層，是**成人**病毒性腸胃炎的主因。",
+    "topics": ["輪狀病毒", "腸胃道病毒感染"],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113-bunya-15",
+    "source": "113 考古",
+    "section": "Bunyaviridae, Arenaviridae, Filoviridae, and GI Tract Viral Infection",
+    "num": 15,
+    "chapter": "filo-reo-bunya-arena",
+    "type": "mcq",
+    "stem": "Virions are spherical to pleomorphic, with a lipid envelope. A variable number of ribosomes are generally present within virus particles. The viral genome consists of two single-stranded, ambisense RNA molecules, L and S. What is that virus?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Hantavirus"
+      },
+      {
+        "k": "B",
+        "t": "Lassa fever virus"
+      },
+      {
+        "k": "C",
+        "t": "Norovirus"
+      },
+      {
+        "k": "D",
+        "t": "Rotavirus"
+      }
+    ],
+    "answer": ["B"],
+    "explain": "關鍵字是**分兩段（L、S）且 ambisense、顆粒內含核糖體** → **沙狀病毒**；選項中只有 Lassa fever virus 是沙狀病毒。",
+    "topics": ["沙狀病毒"],
+    "pattern": "臨床情境題"
+  },
+  {
+    "id": "k113-bunya-16",
+    "source": "113 考古",
+    "section": "Bunyaviridae, Arenaviridae, Filoviridae, and GI Tract Viral Infection",
+    "num": 16,
+    "chapter": "filo-reo-bunya-arena",
+    "type": "mcq",
+    "stem": "下列何者病毒的核酸具有雙極性（ambisense）RNA 的特徵？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Hantavirus"
+      },
+      {
+        "k": "B",
+        "t": "Ebola virus"
+      },
+      {
+        "k": "C",
+        "t": "Lassa fever virus"
+      },
+      {
+        "k": "D",
+        "t": "Retrovirus"
+      }
+    ],
+    "answer": ["C"],
+    "explain": "雙極性（ambisense）指同一條 RNA 上有兩個方向相反的基因，**兩個方向都能做出蛋白**；具此特徵的病毒都屬於**分段的 (−) 股 RNA 病毒**，包含**沙狀病毒（Arenavirus）、Phlebovirus**（感染人）與 Tospovirus、Tenuivirus（感染植物），轉錄結束後會出現 **hairpin** 結構調控合成。",
+    "topics": ["沙狀病毒"],
+    "pattern": "選正確／單一概念題"
   }
 ]

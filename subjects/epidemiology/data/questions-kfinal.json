@@ -1,0 +1,2023 @@
+[
+  {
+    "id": "k113w12-f1",
+    "source": "113 週考古",
+    "num": 1,
+    "chapter": "measure-assoc",
+    "type": "short",
+    "stem": "Of 2,872 persons who had received radiation treatment in childhood because of an enlarged thymus, cancer of the thyroid developed in 24 and a benign thyroid tumor developed in 52. A comparison group consisted of 5,055 children who had received no such treatment (brothers and sisters of the children who had received radiation treatment). During the follow-up period, none of the comparison group developed thyroid cancer, but benign thyroid tumors developed in 6. Calculate the relative risk for benign thyroid tumors.",
+    "options": [],
+    "answer": [],
+    "answerText": "RR ≈ 15.25",
+    "explain": "世代研究：RR＝暴露組風險 ÷ 未暴露組風險＝(52/2,872) ÷ (6/5,055)＝0.01811 ÷ 0.00119 ≈ **15.25**。\n甲狀腺癌那組的數字（24 例 vs 0 例）是干擾資訊。",
+    "topics": [
+      "RR／IRR"
+    ],
+    "pattern": "計算題"
+  },
+  {
+    "id": "k113w12-f2",
+    "source": "113 週考古",
+    "num": 2,
+    "chapter": "measure-assoc",
+    "type": "short",
+    "stem": "Talbot and colleagues carried out a study of sudden unexpected death in women. Smoking history for cases of atherosclerotic heart disease (ASHD) sudden death and controls (current smokers, 1+ pack/day), matched pairs, Allegheny County, 1980:\n\n| Cases ＼ Controls | Smoking 1+ pack/day | Smoking <1 pack/day | Totals |\n|---|---|---|---|\n| Smoking 1+ pack/day | 2 | 36 | 38 |\n| Smoking <1 pack/day | 8 | 34 | 42 |\n| Totals | 10 | 70 | 80 |\n\nCalculate the matched-pairs odds ratio for these data.",
+    "options": [],
+    "answer": [],
+    "answerText": "Matched OR = 36 / 8 = 4.5",
+    "explain": "配對資料只看**不一致配對**：病例吸菸、對照不吸菸 36 對；病例不吸菸、對照吸菸 8 對 → matched OR＝36 ÷ 8＝**4.5**。\n兩者都吸菸（2 對）、都不吸菸（34 對）的配對不提供資訊。",
+    "topics": [
+      "配對 OR"
+    ],
+    "pattern": "計算題"
+  },
+  {
+    "id": "k113w12-f3",
+    "source": "113 週考古",
+    "num": 3,
+    "chapter": "measure-assoc",
+    "type": "short",
+    "stem": "Talbot and colleagues carried out a study of sudden unexpected death in women. Smoking history for cases of atherosclerotic heart disease (ASHD) sudden death and controls (current smokers, 1+ pack/day), matched pairs, Allegheny County, 1980:\n\n| Cases ＼ Controls | Smoking 1+ pack/day | Smoking <1 pack/day | Totals |\n|---|---|---|---|\n| Smoking 1+ pack/day | 2 | 36 | 38 |\n| Smoking <1 pack/day | 8 | 34 | 42 |\n| Totals | 10 | 70 | 80 |\n\nUsing data from the table, unmatch the pairs and calculate an unmatched odds ratio.",
+    "options": [],
+    "answer": [],
+    "answerText": "Unmatched OR = (38/42) ÷ (10/70) ≈ 6.333",
+    "explain": "把配對拆開：病例 80 人中吸菸 38、不吸菸 42；對照 80 人中吸菸 10、不吸菸 70。\nUnmatched OR＝(38/42) ÷ (10/70)＝0.905 ÷ 0.143 ≈ **6.333**（即 ad/bc＝38×70 ÷ 42×10）。",
+    "topics": [
+      "配對 OR"
+    ],
+    "pattern": "計算題"
+  },
+  {
+    "id": "k113w12-f4",
+    "source": "113 週考古",
+    "num": 4,
+    "chapter": "measure-assoc",
+    "type": "short",
+    "stem": "Talbot and colleagues carried out a study of sudden unexpected death in women. Smoking history for cases of atherosclerotic heart disease (ASHD) sudden death and controls (current smokers, 1+ pack/day), matched pairs, Allegheny County, 1980:\n\n| Cases ＼ Controls | Smoking 1+ pack/day | Smoking <1 pack/day | Totals |\n|---|---|---|---|\n| Smoking 1+ pack/day | 2 | 36 | 38 |\n| Smoking <1 pack/day | 8 | 34 | 42 |\n| Totals | 10 | 70 | 80 |\n\nWhat are the odds that the controls smoke 1+ pack/day?",
+    "options": [],
+    "answer": [],
+    "answerText": "10 / 70 ≈ 0.143",
+    "explain": "對照的暴露勝算＝對照中「有暴露 : 沒暴露」＝10 ÷ 70＝**0.143**（考古詳解內文誤打成 0.134）。病例的暴露勝算是 38 ÷ 42＝0.905，兩者相除就是第 3 題的 6.333。",
+    "topics": [
+      "勝算比（OR）"
+    ],
+    "pattern": "填充題"
+  },
+  {
+    "id": "k113w12-f5",
+    "source": "113 週考古",
+    "num": 5,
+    "chapter": "measure-assoc",
+    "type": "short",
+    "stem": "In a cohort study of smoking and lung cancer, the incidence of lung cancer among smokers was found to be 9/1,000 and the incidence among nonsmokers was 1/1,000. From another source we know that 45% of the total population were smokers. The incidence of lung cancer attributable to smoking in the total population is:",
+    "options": [],
+    "answer": [],
+    "answerText": "PAR = 4.6/1,000 − 1/1,000 = 3.6/1,000",
+    "explain": "族群發生率 Risk_pop＝0.45 × 9/1,000 ＋ 0.55 × 1/1,000＝4.6/1,000。\nPAR＝Risk_pop − Risk_Ē＝4.6/1,000 − 1/1,000＝**3.6/1,000**。",
+    "topics": [
+      "AR／PAR"
+    ],
+    "pattern": "計算題"
+  },
+  {
+    "id": "k113w12-f6",
+    "source": "113 週考古",
+    "num": 6,
+    "chapter": "measure-assoc",
+    "type": "short",
+    "stem": "In a cohort study of smoking and lung cancer, the incidence of lung cancer among smokers was found to be 9/1,000 and the incidence among nonsmokers was 1/1,000. From another source we know that 45% of the total population were smokers. The proportion of the risk in the total population that is attributable to smoking is:",
+    "options": [],
+    "answer": [],
+    "answerText": "PAR% = 3.6 / 4.6 ≈ 0.783（78.3%）",
+    "explain": "PAR%＝(Risk_pop − Risk_Ē) ÷ Risk_pop＝3.6/1,000 ÷ 4.6/1,000 ≈ **0.783**。分母是**族群**發生率，不是吸菸者的發生率。",
+    "topics": [
+      "AR／PAR"
+    ],
+    "pattern": "計算題"
+  },
+  {
+    "id": "k113w12-f7",
+    "source": "113 週考古",
+    "num": 7,
+    "chapter": "measure-assoc",
+    "type": "short",
+    "stem": "The results of a 10-year cohort study of smoking and coronary heart disease (CHD):\n\n| At beginning of the study | CHD developed | CHD did not develop |\n|---|---|---|\n| 2,000 healthy smokers | 65 | 1,935 |\n| 4,000 healthy nonsmokers | 20 | 3,980 |\n\nThe incidence of CHD in smokers that can be attributed to smoking is:",
+    "options": [],
+    "answer": [],
+    "answerText": "AR = 65/2,000 − 20/4,000 = 0.0275",
+    "explain": "AR＝Risk_E − Risk_Ē＝0.0325 − 0.005＝**0.0275**（每 1,000 名吸菸者 27.5 例）。",
+    "topics": [
+      "AR／PAR"
+    ],
+    "pattern": "計算題"
+  },
+  {
+    "id": "k113w12-f8",
+    "source": "113 週考古",
+    "num": 8,
+    "chapter": "measure-assoc",
+    "type": "short",
+    "stem": "The results of a 10-year cohort study of smoking and coronary heart disease (CHD):\n\n| At beginning of the study | CHD developed | CHD did not develop |\n|---|---|---|\n| 2,000 healthy smokers | 65 | 1,935 |\n| 4,000 healthy nonsmokers | 20 | 3,980 |\n\nThe proportion of the total incidence of CHD in smokers that is attributable to smoking is:",
+    "options": [],
+    "answer": [],
+    "answerText": "AR% = 0.0275 / 0.0325 ≈ 84.6%",
+    "explain": "AR%＝(Risk_E − Risk_Ē) ÷ Risk_E＝0.0275 ÷ 0.0325 ≈ **84.6%**。\n若問的是族群的 PAR%（吸菸比例 1/3）：Risk_pop＝1/3 × 0.0325 ＋ 2/3 × 0.005＝0.01417 → PAR%＝(0.01417 − 0.005) ÷ 0.01417 ≈ 64.7%。",
+    "topics": [
+      "AR／PAR"
+    ],
+    "pattern": "計算題"
+  },
+  {
+    "id": "k113w12-01",
+    "source": "113 週考古",
+    "num": 1,
+    "chapter": "measure-assoc",
+    "type": "mcq",
+    "stem": "Several studies have found that approximately 85% of cases of lung cancer are due to cigarette smoking. This measure is an example of:",
+    "options": [
+      {
+        "k": "A",
+        "t": "An incidence rate"
+      },
+      {
+        "k": "B",
+        "t": "An attributable risk"
+      },
+      {
+        "k": "C",
+        "t": "A relative risk"
+      },
+      {
+        "k": "D",
+        "t": "A prevalence risk"
+      },
+      {
+        "k": "E",
+        "t": "A proportionate mortality ratio"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "「85% 的病例是吸菸造成的」＝病例中可歸因於暴露的比例 → **attributable risk（%）**（B），回答「去除暴露可以預防多少」。\nRelative risk 是比值（幾倍），不是比例；PMR 是某死因占總死亡的比例。",
+    "topics": [
+      "AR／PAR"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113w12-02",
+    "source": "113 週考古",
+    "num": 2,
+    "chapter": "measure-assoc",
+    "type": "mcq",
+    "stem": "In a small pilot study, 12 women with uterine cancer and 12 with no apparent disease were contacted and asked whether they had ever used estrogen. Each woman with cancer was matched by age, race, weight, and parity to a woman without disease:\n\n| Pair | With uterine cancer | Without uterine cancer |\n|---|---|---|\n| 1 | user | nonuser |\n| 2 | nonuser | nonuser |\n| 3 | user | user |\n| 4 | user | user |\n| 5 | user | nonuser |\n| 6 | nonuser | nonuser |\n| 7 | user | nonuser |\n| 8 | user | nonuser |\n| 9 | nonuser | user |\n| 10 | nonuser | user |\n| 11 | user | nonuser |\n| 12 | user | nonuser |\n\nWhat is the estimated relative risk of cancer when analyzing this study as a matched-pairs study?",
+    "options": [
+      {
+        "k": "A",
+        "t": "0.25"
+      },
+      {
+        "k": "B",
+        "t": "0.33"
+      },
+      {
+        "k": "C",
+        "t": "1.00"
+      },
+      {
+        "k": "D",
+        "t": "3.00"
+      },
+      {
+        "k": "E",
+        "t": "4.20"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "配對表：病例用、對照不用＝6 對（1、5、7、8、11、12）；病例不用、對照用＝2 對（9、10）；兩者都用 2 對、都不用 2 對。\nMatched OR＝6 ÷ 2＝**3.00**（D），在罕見疾病下用來估計 RR。",
+    "topics": [
+      "配對 OR"
+    ],
+    "pattern": "計算題"
+  },
+  {
+    "id": "k113w12-03",
+    "source": "113 週考古",
+    "num": 3,
+    "chapter": "measure-assoc",
+    "type": "mcq",
+    "stem": "In a small pilot study, 12 women with uterine cancer and 12 with no apparent disease were contacted and asked whether they had ever used estrogen. Each woman with cancer was matched by age, race, weight, and parity to a woman without disease:\n\n| Pair | With uterine cancer | Without uterine cancer |\n|---|---|---|\n| 1 | user | nonuser |\n| 2 | nonuser | nonuser |\n| 3 | user | user |\n| 4 | user | user |\n| 5 | user | nonuser |\n| 6 | nonuser | nonuser |\n| 7 | user | nonuser |\n| 8 | user | nonuser |\n| 9 | nonuser | user |\n| 10 | nonuser | user |\n| 11 | user | nonuser |\n| 12 | user | nonuser |\n\nWhat is the estimated relative risk of cancer when analyzing this study as an unmatched study design?",
+    "options": [
+      {
+        "k": "A",
+        "t": "0.70"
+      },
+      {
+        "k": "B",
+        "t": "1.43"
+      },
+      {
+        "k": "C",
+        "t": "2.80"
+      },
+      {
+        "k": "D",
+        "t": "3.00"
+      },
+      {
+        "k": "E",
+        "t": "4.00"
+      }
+    ],
+    "answer": [
+      "E"
+    ],
+    "explain": "拆開配對：病例 12 人中用 estrogen 8 人、不用 4 人；對照 12 人中用 4 人、不用 8 人。\nUnmatched OR＝(8/4) ÷ (4/8)＝**4.00**（E）。",
+    "topics": [
+      "配對 OR"
+    ],
+    "pattern": "計算題"
+  },
+  {
+    "id": "k113w12-04",
+    "source": "113 週考古",
+    "num": 4,
+    "chapter": "measure-assoc",
+    "type": "mcq",
+    "stem": "In a study of a disease in which all cases that developed were ascertained, if the relative risk for the association between a factor and the disease is equal to or less than 1.0, then:",
+    "options": [
+      {
+        "k": "A",
+        "t": "There is no association between the factor and the disease"
+      },
+      {
+        "k": "B",
+        "t": "The factor protects against development of the disease"
+      },
+      {
+        "k": "C",
+        "t": "Either matching or randomization has been unsuccessful"
+      },
+      {
+        "k": "D",
+        "t": "The comparison group used was unsuitable, and a valid comparison is not possible"
+      },
+      {
+        "k": "E",
+        "t": "There is either no association or a negative association between the factor and the disease"
+      }
+    ],
+    "answer": [
+      "E"
+    ],
+    "explain": "RR＝1：無關聯；RR < 1：負相關（保護）。題目說「≤ 1」，兩種情況都包含 → (E)。\n(A) 只說對 = 1 的情況；(B) 只說對 < 1 的情況。",
+    "topics": [
+      "RR／IRR"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113w12-05",
+    "source": "113 週考古",
+    "num": 5,
+    "chapter": "measure-assoc",
+    "type": "mcq",
+    "stem": "Rates of ASHD per 10,000 population, by age and sex, Framingham, Massachusetts:\n\n| Age at beginning (yr) | Men: initial exam | Men: yearly follow-up (mean annual incidence) | Women: initial exam | Women: yearly follow-up |\n|---|---|---|---|---|\n| 29–34 | 76.7 | 19.4 | 0.0 | 0.0 |\n| 35–44 | 90.7 | 40.0 | 17.2 | 2.1 |\n| 45–54 | 167.6 | 106.5 | 111.1 | 29.4 |\n| 55–62 | 505.4 | 209.1 | 211.1 | 117.8 |\n\nThe relative risk for developing ASHD subsequent to entering this study in men as compared to women is:",
+    "options": [
+      {
+        "k": "A",
+        "t": "Approximately equal in all age groups"
+      },
+      {
+        "k": "B",
+        "t": "Highest in the oldest age group"
+      },
+      {
+        "k": "C",
+        "t": "Lowest in the youngest and oldest age groups, and highest at ages 35–44 and 45–54 years"
+      },
+      {
+        "k": "D",
+        "t": "Highest in the youngest and oldest age groups, and lowest at ages 35–44 and 45–54 years"
+      },
+      {
+        "k": "E",
+        "t": "Lowest in the oldest age group"
+      }
+    ],
+    "answer": [
+      "E"
+    ],
+    "explain": "「進入研究**之後**發生」→ 用追蹤的**發生率**算 RR（初次檢查是盛行率，已經生病的人沒有風險）。\n男 ÷ 女：29–34 歲 19.4/0＝∞；35–44 歲 40.0/2.1 ≈ 19.0；45–54 歲 106.5/29.4 ≈ 3.6；55–62 歲 209.1/117.8 ≈ 1.8 → 隨年齡下降，**最老那組最低**（E）。",
+    "topics": [
+      "RR／IRR"
+    ],
+    "pattern": "判讀題"
+  },
+  {
+    "id": "k113w12-06",
+    "source": "113 週考古",
+    "num": 6,
+    "chapter": "measure-assoc",
+    "type": "mcq",
+    "stem": "Rates of ASHD per 10,000 population, by age and sex, Framingham, Massachusetts:\n\n| Age at beginning (yr) | Men: initial exam | Men: yearly follow-up (mean annual incidence) | Women: initial exam | Women: yearly follow-up |\n|---|---|---|---|---|\n| 29–34 | 76.7 | 19.4 | 0.0 | 0.0 |\n| 35–44 | 90.7 | 40.0 | 17.2 | 2.1 |\n| 45–54 | 167.6 | 106.5 | 111.1 | 29.4 |\n| 55–62 | 505.4 | 209.1 | 211.1 | 117.8 |\n\nThe most likely explanation for the differences in rates of ASHD between the initial examination and the yearly follow-up examinations in men is:",
+    "options": [
+      {
+        "k": "A",
+        "t": "The prevalence and incidence of ASHD increase with age in men"
+      },
+      {
+        "k": "B",
+        "t": "Case-fatality of ASHD is higher at younger ages in men"
+      },
+      {
+        "k": "C",
+        "t": "A classic cohort effect explains these results"
+      },
+      {
+        "k": "D",
+        "t": "The case-fatality in ASHD is highest in the first 24 hours following a heart attack"
+      },
+      {
+        "k": "E",
+        "t": "The initial examination measures the prevalence of ASHD, whereas the subsequent examinations primarily measure the incidence of ASHD"
+      }
+    ],
+    "answer": [
+      "E"
+    ],
+    "explain": "初次檢查找到的是**本來就有病**的人（盛行率，累積多年），之後每年追蹤找到的才是**新病例**（發生率），所以初次檢查的數字大很多（E）。\n其他選項或許是事實，但解釋不了「初次 vs 追蹤」的差異。",
+    "topics": [
+      "研究設計辨認"
+    ],
+    "pattern": "判讀題"
+  },
+  {
+    "id": "k113w12-07",
+    "source": "113 週考古",
+    "num": 7,
+    "chapter": "measure-assoc",
+    "type": "mcq",
+    "stem": "An age-gender matched case-control study explored the association between cigarette smoking and lung cancer. The investigator recruited 200 pairs of cases and controls, including 40 pairs in which both were smokers, 35 pairs in which both were non-smokers, and 100 pairs in which the case was a smoker and the control was a non-smoker. Please calculate the odds ratio for the association between cigarette smoking and lung cancer (matched).",
+    "options": [
+      {
+        "k": "A",
+        "t": "0.56"
+      },
+      {
+        "k": "B",
+        "t": "2.15"
+      },
+      {
+        "k": "C",
+        "t": "2.21"
+      },
+      {
+        "k": "D",
+        "t": "4.00"
+      },
+      {
+        "k": "E",
+        "t": "4.85"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "剩下的不一致配對（病例不吸菸、對照吸菸）＝200 − 40 − 35 − 100＝25 對。\nMatched OR＝100 ÷ 25＝**4.00**（D）。",
+    "topics": [
+      "配對 OR"
+    ],
+    "pattern": "計算題"
+  },
+  {
+    "id": "k113w12-08",
+    "source": "113 週考古",
+    "num": 8,
+    "chapter": "measure-assoc",
+    "type": "mcq",
+    "stem": "An age-gender matched case-control study explored the association between cigarette smoking and lung cancer. The investigator recruited 200 pairs of cases and controls, including 40 pairs in which both were smokers, 35 pairs in which both were non-smokers, and 100 pairs in which the case was a smoker and the control was a non-smoker. For the matched association between cigarette smoking and lung cancer, which of the following is true?",
+    "options": [
+      {
+        "k": "A",
+        "t": "χ² = 43.81, a significant association"
+      },
+      {
+        "k": "B",
+        "t": "χ² = 43.81, no association"
+      },
+      {
+        "k": "C",
+        "t": "χ² = 56.29, a significant association"
+      },
+      {
+        "k": "D",
+        "t": "χ² = 56.29, no association"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "配對資料用 **McNemar 檢定**（只用不一致配對 b、c；連續性校正減 1）：χ²＝(|100 − 25| − 1)² ÷ (100 + 25)＝74² ÷ 125 ≈ **43.81**。\n遠大於 3.84（df＝1、α＝0.05）→ **顯著關聯**（A）。",
+    "topics": [
+      "配對 OR"
+    ],
+    "pattern": "計算題"
+  },
+  {
+    "id": "k113w12-09",
+    "source": "113 週考古",
+    "num": 9,
+    "chapter": "measure-assoc",
+    "type": "mcq",
+    "stem": "An age-gender matched case-control study explored the association between cigarette smoking and lung cancer. The investigator recruited 200 pairs of cases and controls, including 40 pairs in which both were smokers, 35 pairs in which both were non-smokers, and 100 pairs in which the case was a smoker and the control was a non-smoker. Please calculate the unmatched odds ratio for the association between cigarette smoking and lung cancer.",
+    "options": [
+      {
+        "k": "A",
+        "t": "0.56"
+      },
+      {
+        "k": "B",
+        "t": "2.15"
+      },
+      {
+        "k": "C",
+        "t": "2.21"
+      },
+      {
+        "k": "D",
+        "t": "4.00"
+      },
+      {
+        "k": "E",
+        "t": "4.85"
+      }
+    ],
+    "answer": [
+      "E"
+    ],
+    "explain": "拆開配對：病例吸菸 40 ＋ 100＝140、不吸菸 60；對照吸菸 40 ＋ 25＝65、不吸菸 135。\nUnmatched OR＝(140/60) ÷ (65/135)＝(140 × 135) ÷ (60 × 65) ≈ **4.85**（E）。",
+    "topics": [
+      "配對 OR"
+    ],
+    "pattern": "計算題"
+  },
+  {
+    "id": "k113w12-10",
+    "source": "113 週考古",
+    "num": 10,
+    "chapter": "measure-assoc",
+    "type": "mcq",
+    "stem": "A study explored the association between cigarette smoking and lung cancer and found the relative risk and 95% confidence interval was 2.1 (0.11–3.01). Which of the following is true?",
+    "options": [
+      {
+        "k": "A",
+        "t": "A significant association between cigarette smoking and lung cancer"
+      },
+      {
+        "k": "B",
+        "t": "No association between cigarette smoking and lung cancer"
+      },
+      {
+        "k": "C",
+        "t": "P < 0.05"
+      },
+      {
+        "k": "D",
+        "t": "Cannot be determined"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "95% CI（0.11–3.01）**包含 1** → p ≥ 0.05，無法拒絕虛無假設 → 沒有顯著關聯（B）。(A)、(C) 都相反。",
+    "topics": [
+      "信賴區間"
+    ],
+    "pattern": "判讀題"
+  },
+  {
+    "id": "k113w12-11",
+    "source": "113 週考古",
+    "num": 11,
+    "chapter": "measure-assoc",
+    "type": "mcq",
+    "stem": "Multivariate logistic regression was used to calculate odds ratios for the association between cardiovascular events and insulin exposure tertiles in models 1 to 3. Patients in the highest insulin exposure tertile had a 3.24-fold increased risk of cardiovascular events compared to patients in the lowest tertile after adjustment for sex, age at insulin initiation, cardiovascular history, use of antihypertensive drugs and lipid-lowering drugs, type of oral glucose-lowering drug and continuation of oral glucose-lowering drugs after initiation of insulin therapy.\n\n| | Low <24.2 U/day (n=278) | Intermediate 24.3–52.8 U/day (n=279) | High >52.9 U/day (n=274) | P for trend |\n|---|---|---|---|---|\n| No. of cases (%) | 59 (21.2) | 101 (36.2) | 127 (45.5) | – |\n| Crude | 1.00 (ref) | 2.09 (1.43–3.05) | 3.00 (2.07–4.37) | <0.001 |\n| Model 1 | 1.00 (ref) | 2.14 (1.42–3.22) | 3.24 (2.14–4.90) | <0.001 |\n| Model 2 | 1.00 (ref) | 1.94 (1.09–3.43) | 3.02 (1.68–5.44) | <0.001 |\n| Model 3 | 1.00 (ref) | 2.03 (1.17–3.52) | 3.00 (1.70–5.28) | <0.001 |\n\nValues are odds ratios (95% CI). Which of the following is incorrect?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Factors used for adjustment, such as sex, age at insulin initiation ... continuation of oral glucose-lowering drugs after initiation of insulin therapy, are confounding factors."
+      },
+      {
+        "k": "B",
+        "t": "Sex is a risk factor of cardiovascular events."
+      },
+      {
+        "k": "C",
+        "t": "The investigators have taken consideration of alternate explanations for judging the association."
+      },
+      {
+        "k": "D",
+        "t": "There is no significant dose-response relationship observed between insulin exposure and cardiovascular events."
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "各模型 **P for trend < 0.001**，而且劑量越高 OR 越大（1 → 2 → 3）→ **有顯著的劑量反應關係**，(D) 錯。\n(A) 校正的變項就是研究者認為的干擾因子；(B) 性別是心血管事件的危險因子；(C) 多模型校正＝考慮其他解釋。",
+    "topics": [
+      "信賴區間"
+    ],
+    "pattern": "判讀題"
+  },
+  {
+    "id": "k113w12-12",
+    "source": "113 週考古",
+    "num": 12,
+    "chapter": "measure-assoc",
+    "type": "mcq",
+    "stem": "A study of breast cancer in the Seattle-Puget Sound area compared 454 invasive ductal carcinoma (IDC) cases and 590 invasive lobular carcinoma (ILC) cases diagnosed between 2000 and 2004 with 469 control women aged 55–74. The cancer risk of bra-wearing:\n\n| Lifetime average hours/day wore a bra | Controls N (%) | Ductal N (%) | Ductal OR (95% CI) | Lobular N (%) | Lobular OR (95% CI) |\n|---|---|---|---|---|---|\n| ≤10.0 | 112 (25.1) | 117 (27.1) | Ref. | 152 (27.3) | Ref. |\n| 10.1–11.5 | 113 (25.3) | 99 (22.9) | 0.9 (0.6–1.3) | 115 (20.6) | 0.7 (0.5–1.0) |\n| 11.6–13.9 | 107 (24.0) | 117 (27.1) | 1.1 (0.7–1.6) | 151 (27.1) | 0.9 (0.7–1.4) |\n| ≥14 | 114 (25.6) | 99 (22.9) | 0.9 (0.6–1.3) | 139 (25.0) | 0.8 (0.6–1.2) |\n| P for trend | | | 0.801 | | 0.609 |\n\nWhich one is wrong?",
+    "options": [
+      {
+        "k": "A",
+        "t": "This is a case control study."
+      },
+      {
+        "k": "B",
+        "t": "Information on bra-wearing habits was collected from study participants through in-person interviews. It would have recall bias."
+      },
+      {
+        "k": "C",
+        "t": "The ILC risk is significantly lower than that of the reference group in women who wore a bra an average of 10.1–11.5 hours/day."
+      },
+      {
+        "k": "D",
+        "t": "These trends of average wearing hours per day to the IDC risk were not statistically significant."
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "ILC 10.1–11.5 小時組 OR 0.7（**0.5–1.0**）→ 95% CI **碰到 1**，不算顯著 → (C) 錯。\n(A) 從病例和對照出發＝病例對照；(B) 回頭訪談過去習慣 → 回憶偏差；(D) P for trend 0.801 → 不顯著。",
+    "topics": [
+      "信賴區間"
+    ],
+    "pattern": "判讀題"
+  },
+  {
+    "id": "k113w12-13",
+    "source": "113 週考古",
+    "num": 13,
+    "chapter": "measure-assoc",
+    "type": "mcq",
+    "stem": "A study reported chocolate consumption was associated with lower cardiac mortality in a dose-dependent manner in patients free of diabetes surviving their first acute myocardial infarction (AMI). Risk of nonfatal outcomes following AMI, per usual chocolate consumption:\n\n| Outcome | Never | Less than once/month | Up to once/week | Twice or more/week | P trend |\n|---|---|---|---|---|---|\n| Recurrent AMI, n (%) | 36 (21.7) | 51 (20.4) | 104 (23.0) | 59 (19.7) | |\n| Adjusted HR (95% CI) | 1.0 | 0.95 (0.61–1.49) | 1.02 (0.68–1.55) | 0.86 (0.54–1.37) | 0.38 |\n| Congestive heart failure, n (%) | 56 (33.7) | 63 (25.2) | 91 (20.1) | 69 (23.0) | |\n| Adjusted HR (95% CI) | 1.0 | 0.82 (0.56–1.19) | 0.68 (0.47–0.97) | 0.78 (0.52–1.16) | 0.78 |\n| Stroke, n (%) | 22 (13.3) | 24 (9.6) | 35 (7.7) | 30 (10.0) | |\n| Adjusted HR (95% CI) | 1.0 | 0.67 (0.36–1.23) | 0.54 (0.30–0.96) | 0.62 (0.33–1.16) | 0.65 |\n| Any nonfatal event, n (%) | 78 (47.0) | 103 (41.2) | 177 (39.1) | 113 (37.7) | |\n| Adjusted HR (95% CI) | 1.0 | 0.93 (0.68–1.26) | 0.89 (0.67–1.19) | 0.82 (0.59–1.14) | 0.30 |\n\nWhich statement is right?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Logistic models were used to examine the association by odds ratio between chocolate consumption and cardiac and all-cause mortality, new nonfatal AMI and hospitalization for stroke and heart failure."
+      },
+      {
+        "k": "B",
+        "t": "There was a significant trend in the inverse dose–response relationship between chocolate consumption and cardiac disease onset."
+      },
+      {
+        "k": "C",
+        "t": "Those consuming chocolate up to once per week had a substantially and significantly lower risk for stroke (HR 0.54) and congestive heart failure (HR 0.68)."
+      },
+      {
+        "k": "D",
+        "t": "Chocolate consumers tended to have significant and evidenced lower risk for these events."
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "(C) 對：每週最多一次組中風 HR 0.54（0.30–0.96）、心衰竭 HR 0.68（0.47–0.97），**95% CI 都不含 1** → 顯著較低。\n(A) 表上是 **HR**（Cox 比例風險模型、存活分析），不是 logistic 的 OR；(B) 所有 P trend（0.38、0.78、0.65、0.30）都 > 0.05 → 沒有顯著趨勢；(D) 其他組的 CI 大多含 1，不能說都顯著。",
+    "topics": [
+      "信賴區間"
+    ],
+    "pattern": "判讀題"
+  },
+  {
+    "id": "k113w12-14",
+    "source": "113 週考古",
+    "num": 14,
+    "chapter": "measure-assoc",
+    "type": "mcq",
+    "stem": "Select the type of epidemiological study design that is described below: Approximately 4,500 American Indian people who initially participated in 2002 in a comprehensive examination and interview concerning heart disease were followed through 2006 for a second examination to identify new cases of heart disease and relate risk of heart disease to baseline factors (e.g., cholesterol level, blood pressure) measured at the first examination.",
+    "options": [
+      {
+        "k": "A",
+        "t": "Ecologic study"
+      },
+      {
+        "k": "B",
+        "t": "Cross-sectional study"
+      },
+      {
+        "k": "C",
+        "t": "Case-control study"
+      },
+      {
+        "k": "D",
+        "t": "Prospective cohort study"
+      },
+      {
+        "k": "E",
+        "t": "Retrospective cohort study"
+      },
+      {
+        "k": "F",
+        "t": "Randomized clinical trial"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "2002 年先做基線檢查與訪談（測暴露），往後追蹤到 2006 年找**新病例**，再和基線因子做關聯 → **前瞻性世代研究**（D）。沒有介入、不是隨機分派。",
+    "topics": [
+      "研究設計辨認"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113w12-15",
+    "source": "113 週考古",
+    "num": 15,
+    "chapter": "measure-assoc",
+    "type": "mcq",
+    "stem": "Because estimating odds ratios (ORs) using logistic regression is straightforward, many cohort studies examine associations between exposures and outcomes using ORs and interpret them as risk ratios (RRs). Which statement is correct?",
+    "options": [
+      {
+        "k": "A",
+        "t": "For a disease with high prevalence, the OR is a good approximation of the RR."
+      },
+      {
+        "k": "B",
+        "t": "For a disease with low prevalence, the OR is a good approximation of the RR."
+      },
+      {
+        "k": "C",
+        "t": "For a disease with high prevalence, the OR always underestimates the RR."
+      },
+      {
+        "k": "D",
+        "t": "For a disease with low prevalence, the OR always overestimates the RR."
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "**罕見疾病假設**：疾病少見時 a + b ≈ b、c + d ≈ d → OR ≈ RR（B）。\n疾病常見時 OR 比 RR **離 1 更遠**（RR > 1 時 OR 更大、RR < 1 時 OR 更小），不是「always underestimate」；罕見時兩者接近，也不能說 always overestimate。",
+    "topics": [
+      "OR 與 RR"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113w12-16",
+    "source": "113 週考古",
+    "num": 16,
+    "chapter": "measure-assoc",
+    "type": "mcq",
+    "stem": "Several studies have found that approximately 85% of cases of lung cancer are due to cigarette smoking. Which statement is correct?",
+    "options": [
+      {
+        "k": "A",
+        "t": "This measure is an example of proportionate mortality ratio, which targets prevention."
+      },
+      {
+        "k": "B",
+        "t": "This measure is an example of proportionate mortality ratio, which targets the causality between smoking and lung cancer."
+      },
+      {
+        "k": "C",
+        "t": "This measure is an example of attributable risk, which targets the causality between smoking and lung cancer."
+      },
+      {
+        "k": "D",
+        "t": "This measure is an example of attributable risk, which targets prevention."
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "85% 的病例可歸因於吸菸 → **attributable risk（%）**；它回答「去除暴露可以預防多少」→ 目的是**預防**（D）。看因果強度用的是 RR。",
+    "topics": [
+      "AR／PAR"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113w12-17",
+    "source": "113 週考古",
+    "num": 17,
+    "chapter": "measure-assoc",
+    "type": "mcq",
+    "stem": "In a small pilot study, 15 women with uterine cancer and 15 with no apparent disease were asked whether they had ever used estrogen. Each woman with cancer was matched by age, race, weight, and parity to a woman without disease:\n\n| Pair | With uterine cancer | Without uterine cancer |\n|---|---|---|\n| 1 | user | nonuser |\n| 2 | nonuser | nonuser |\n| 3 | user | user |\n| 4 | user | user |\n| 5 | user | nonuser |\n| 6 | nonuser | nonuser |\n| 7 | user | nonuser |\n| 8 | user | nonuser |\n| 9 | nonuser | user |\n| 10 | nonuser | user |\n| 11 | user | nonuser |\n| 12 | user | nonuser |\n| 13 | nonuser | user |\n| 14 | user | user |\n| 15 | nonuser | nonuser |\n\nWhat is the estimated odds ratio of cancer when analyzing this study as a matched-pairs study?",
+    "options": [
+      {
+        "k": "A",
+        "t": "0.44"
+      },
+      {
+        "k": "B",
+        "t": "0.50"
+      },
+      {
+        "k": "C",
+        "t": "2.00"
+      },
+      {
+        "k": "D",
+        "t": "2.25"
+      },
+      {
+        "k": "E",
+        "t": "3.00"
+      },
+      {
+        "k": "F",
+        "t": "4.00"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "不一致配對：病例用、對照不用＝6 對（1、5、7、8、11、12）；病例不用、對照用＝3 對（9、10、13）。\nMatched OR＝6 ÷ 3＝**2.00**（C）。",
+    "topics": [
+      "配對 OR"
+    ],
+    "pattern": "計算題"
+  },
+  {
+    "id": "k113w12-18",
+    "source": "113 週考古",
+    "num": 18,
+    "chapter": "measure-assoc",
+    "type": "mcq",
+    "stem": "A study was based on a cohort of all live births in 2000–05, who were followed to the end of 2008. Cases were children who received ambulatory or inpatient care for T1D between date of birth and the last day of 2008. For each case, investigators randomly selected 10 controls who were matched on age, sex, index date and beneficiary (mother or father). Which study design did they use?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Cohort"
+      },
+      {
+        "k": "B",
+        "t": "Nested case control"
+      },
+      {
+        "k": "C",
+        "t": "Case cohort"
+      },
+      {
+        "k": "D",
+        "t": "Case-crossover"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "在一個**已知世代**裡找出追蹤中發生的病例，再**依 index date（時間）配對**抽對照 → **巢式病例對照**（B）。\nCase-cohort 的對照是基線隨機抽的子世代，不依時間配對；case-crossover 是病例自己當對照。",
+    "topics": [
+      "混合研究設計"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113w12-19",
+    "source": "113 週考古",
+    "num": 19,
+    "chapter": "measure-assoc",
+    "type": "mcq",
+    "stem": "A study used The Health Improvement Network (THIN) database between 2000 and 2007 longitudinally. Authors identified 2,049 cases of upper gastrointestinal bleeding (UGIB) and 20,000 controls, frequency matched to the cases on age, sex, and calendar year, who were subdivided into primary and secondary prevention populations. The relative risk of UGIB associated with low-dose aspirin was estimated by multivariate logistic regression. What kind of study design was used?",
+    "options": [
+      {
+        "k": "A",
+        "t": "A hospital-based retrospective cohort study"
+      },
+      {
+        "k": "B",
+        "t": "A population-based nested case control study"
+      },
+      {
+        "k": "C",
+        "t": "A cross sectional study"
+      },
+      {
+        "k": "D",
+        "t": "A randomized clinical trial"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "從長期追蹤的**族群資料庫（世代）**中找出病例，再從同一資料庫依年齡、性別、**日曆年**配對抽對照，用 logistic regression 算 OR 估 RR → **population-based 巢式病例對照**（B）。",
+    "topics": [
+      "混合研究設計"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113w12-20",
+    "source": "113 週考古",
+    "num": 20,
+    "chapter": "measure-assoc",
+    "type": "short",
+    "stem": "A research group conducted a nested case-control study within a cohort of individuals who started treatment with oral glucose-lowering drugs between January 1998 and December 2008. Within this cohort, they selected all individuals who were prescribed insulin during follow-up. Cases were patients hospitalized for a cardiovascular event (CVE) during follow-up. For each case, two controls without a CVE were included. Please list 3 advantages of this study design.",
+    "options": [],
+    "answer": [],
+    "answerText": "任三項：① 病例與對照來自同一世代，可比較性高；② 暴露在診斷前就記錄，時序確定；③ 避免回憶偏差（檢體／資料不受診斷後變化影響）；④ 只分析被選出的病例與對照，比整個世代都分析省錢、省實驗室成本；⑤ OR 可以解讀成 RR",
+    "explain": "講義 p.6「Advantages of embedding a case-control study in a defined cohort」：暴露資訊在診斷前取得、減少回憶偏差、較經濟（大幅減少實驗室負擔）、病例與對照來自同一原始世代所以可比較性較高、OR 可解讀為 RR。",
+    "topics": [
+      "混合研究設計"
+    ],
+    "pattern": "簡答題"
+  },
+  {
+    "id": "k114f-04",
+    "source": "114 期末考古",
+    "num": 4,
+    "chapter": "measure-assoc",
+    "type": "mcq",
+    "stem": "A study was conducted to investigate the association between temperature and preterm birth. A sampling was employed to select three control periods, one to three weeks before the event, where each case serves as her own matched control. What type of study design is this?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Nested case-control study"
+      },
+      {
+        "k": "B",
+        "t": "Case-crossover study"
+      },
+      {
+        "k": "C",
+        "t": "Prospective cohort study"
+      },
+      {
+        "k": "D",
+        "t": "Case-cohort study"
+      },
+      {
+        "k": "E",
+        "t": "Cross-sectional study"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "**每個病例當自己的對照**，比較發病前的時段與更早的對照時段（1–3 週前）→ **病例交叉研究**（B）；適合短期暴露（氣溫）與急性結果。",
+    "topics": [
+      "混合研究設計"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k114f-08",
+    "source": "114 期末考古",
+    "num": 8,
+    "chapter": "measure-assoc",
+    "type": "mcq",
+    "stem": "A study explored the association between maternal exposure to air pollution one week preceding birth and preterm birth using logistic regression to estimate the odds ratio (OR) and found this association was positive and significant. Which one of the OR (95% confidence intervals) agrees with the result?",
+    "options": [
+      {
+        "k": "A",
+        "t": "1.40 (1.28, 1.52)"
+      },
+      {
+        "k": "B",
+        "t": "1.20 (0.50, 1.90)"
+      },
+      {
+        "k": "C",
+        "t": "0.85 (0.78, 0.92)"
+      },
+      {
+        "k": "D",
+        "t": "0.95 (0.88, 1.02)"
+      },
+      {
+        "k": "E",
+        "t": "1.00 (0.98, 1.02)"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "**正相關**→ OR > 1；**顯著**→ 95% CI 不含 1 → 只有 (A)。\n(B) 含 1；(C) 顯著但是負相關（保護）；(D)、(E) 含 1。",
+    "topics": [
+      "信賴區間"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k114f-26",
+    "source": "114 期末考古",
+    "num": 26,
+    "chapter": "measure-assoc",
+    "type": "mcq",
+    "stem": "A case-control study was conducted to evaluate the effect of passive smoking on lower respiratory tract infections (LRTIs) in children 2–12 years. A total of 150 children with LRTIs and 150 healthy children (matched with cases according to age and sex) were included. There were 70 pairs with both cases and controls without exposure to passive smoking; however, 32 pairs with the cases were exposed to passive smoking, but the controls were not exposed. Calculate the matched odds ratio in this case-control study.",
+    "options": [
+      {
+        "k": "A",
+        "t": "0.56"
+      },
+      {
+        "k": "B",
+        "t": "0.68"
+      },
+      {
+        "k": "C",
+        "t": "1.50"
+      },
+      {
+        "k": "D",
+        "t": "1.78"
+      },
+      {
+        "k": "E",
+        "t": "3.65"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "Matched OR＝病例暴露、對照未暴露的對數 ÷ 病例未暴露、對照暴露的對數＝32 ÷ 18 ≈ **1.78**（D）。\n題目（百十三還原版）漏了「病例未暴露、對照暴露」的對數；由答案回推是 **18 對**（另 30 對兩者都暴露，70 ＋ 32 ＋ 18 ＋ 30＝150）。",
+    "topics": [
+      "配對 OR"
+    ],
+    "pattern": "計算題",
+    "note": "百十三還原的題目少了一個配對數；依答案 (D)，病例未暴露、對照暴露的配對是 18 對。"
+  },
+  {
+    "id": "k114f-39",
+    "source": "114 期末考古",
+    "num": 39,
+    "chapter": "measure-assoc",
+    "type": "short",
+    "stem": "There were 920 people who reported smoking regularly, and 2,000 people who reported no smoking in the community. They were recruited in a 5-year follow-up study. Investigators found that 120 people who reported smoking and 100 people without smoking were diagnosed with coronary heart disease during the follow-up. Please calculate and interpret the attributable risk proportion (AR%) of coronary heart disease for those people with smoking versus those without smoking.",
+    "options": [],
+    "answer": [],
+    "answerText": "AR% = (120/920 − 100/2000) ÷ (120/920) = (0.130 − 0.050) ÷ 0.130 ≈ 61.667%：吸菸者的冠心病風險中，約 61.7% 可歸因於吸菸。",
+    "explain": "Risk_E＝120/920＝0.1304；Risk_Ē＝100/2,000＝0.05。\nAR%＝(0.1304 − 0.05) ÷ 0.1304 ≈ **0.617**。考卷要寫計算過程和中文結論，四捨五入到小數第三位。",
+    "topics": [
+      "AR／PAR"
+    ],
+    "pattern": "計算題"
+  },
+  {
+    "id": "k114f-40",
+    "source": "114 期末考古",
+    "num": 40,
+    "chapter": "measure-assoc",
+    "type": "short",
+    "stem": "There were 920 people who reported smoking regularly, and 2,000 people who reported no smoking in the community. They were recruited in a 5-year follow-up study. Investigators found that 120 people who reported smoking and 100 people without smoking were diagnosed with coronary heart disease during the follow-up. Let's assume the proportion of smoking in this study reflects the total population; please calculate and interpret the etiological fraction of the total population (PAR%).",
+    "options": [],
+    "answer": [],
+    "answerText": "Risk_pop = 220/2920 = 0.075；PAR% = (0.075 − 0.050) ÷ 0.075 ≈ 33.636%：族群中約 33.6% 的冠心病風險可歸因於吸菸。",
+    "explain": "族群風險＝(120 ＋ 100) ÷ (920 ＋ 2,000)＝0.0753（也可用 0.1304 × 920/2920 ＋ 0.05 × 2000/2920）。\nPAR%＝(0.0753 − 0.05) ÷ 0.0753 ≈ **0.336**。",
+    "topics": [
+      "AR／PAR"
+    ],
+    "pattern": "計算題"
+  },
+  {
+    "id": "k108f-01",
+    "source": "108 期末考古",
+    "num": 1,
+    "chapter": "cohort-cc",
+    "type": "mcq",
+    "stem": "What is the key difference between cohort studies and randomized trials?",
+    "options": [
+      {
+        "k": "A",
+        "t": "No differences at all. The teachers worry too much."
+      },
+      {
+        "k": "B",
+        "t": "Absence of randomization may cause uncertainty in cohort studies."
+      },
+      {
+        "k": "C",
+        "t": "The length of follow-up required is greater with cohort studies."
+      },
+      {
+        "k": "D",
+        "t": "We can only determine a temporal relationship in randomized trials."
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "世代研究**沒有隨機分派**，暴露組與非暴露組可能在其他因子上不同（干擾）→ 結果有不確定性（B）。\n(C) 追蹤長短看疾病潛伏期，不是兩者的差別；(D) 兩者都是從暴露追到結果，**都能**建立時序。",
+    "topics": [
+      "世代研究特性"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k108f-02",
+    "source": "108 期末考古",
+    "num": 2,
+    "chapter": "cohort-cc",
+    "type": "mcq",
+    "stem": "A case-control study is characterized by all of the following except:",
+    "options": [
+      {
+        "k": "A",
+        "t": "Patients with the disease (cases) are compared with persons without the disease (controls)"
+      },
+      {
+        "k": "B",
+        "t": "Incidence/prevalence rates may be computed."
+      },
+      {
+        "k": "C",
+        "t": "Assessment of past exposure may be biased (so-called recall bias)."
+      },
+      {
+        "k": "D",
+        "t": "It is relatively inexpensive compared with most other epidemiologic study designs."
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "病例和對照的人數是研究者**自己決定**的，不代表族群 → **不能算發生率或盛行率**（B）；只能算 OR。",
+    "topics": [
+      "病例對照研究特性"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "k108f-03",
+    "source": "108 期末考古",
+    "num": 3,
+    "chapter": "ecologic-cross",
+    "type": "mcq",
+    "stem": "We surveyed a population in 2016–2017. For each participant, we determined serum cholesterol level (the exposure) and performed an ECG examination for evidence of CHD (the disease). What is the proper classification of this study?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Experimental study"
+      },
+      {
+        "k": "B",
+        "t": "Cross-sectional study"
+      },
+      {
+        "k": "C",
+        "t": "Concurrent cohort study"
+      },
+      {
+        "k": "D",
+        "t": "Case-based case-control study"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "每個人只在**同一個時間點**同時測暴露（膽固醇）與疾病（ECG），沒有追蹤 → **橫斷研究**（B）。花一年收案不代表有追蹤。",
+    "topics": [
+      "研究設計辨認"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k108f-04",
+    "source": "108 期末考古",
+    "num": 4,
+    "chapter": "ecologic-cross",
+    "type": "mcq",
+    "stem": "A study result describes the relationship between breast cancer incidence and average dietary fat consumption in each country. What kind of study design is it?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Cohort study"
+      },
+      {
+        "k": "B",
+        "t": "Case-control study"
+      },
+      {
+        "k": "C",
+        "t": "Ecological study"
+      },
+      {
+        "k": "D",
+        "t": "Cross-sectional study"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "分析單位是**國家（群體）**，用的是各國的平均脂肪攝取與乳癌發生率 → **生態研究**（C）。",
+    "topics": [
+      "研究設計辨認"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k108f-05",
+    "source": "108 期末考古",
+    "num": 5,
+    "chapter": "ecologic-cross",
+    "type": "mcq",
+    "stem": "A study describes the relationship between breast cancer incidence and average dietary fat consumption in each country. What problem may you have in interpreting the study findings?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Too many countries to calibrate"
+      },
+      {
+        "k": "B",
+        "t": "Too few countries to draw conclusion"
+      },
+      {
+        "k": "C",
+        "t": "Ecological fallacy"
+      },
+      {
+        "k": "D",
+        "t": "Selection bias"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "群體層級的關聯不一定在個人層級成立（不知道吃高脂的人是不是得乳癌的人）→ **生態謬誤**（C）。",
+    "topics": [
+      "生態謬誤"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k108f-06",
+    "source": "108 期末考古",
+    "num": 6,
+    "chapter": "measure-assoc",
+    "type": "mcq",
+    "stem": "Because we cannot calculate RR directly in a case-control study, we calculate OR instead. Please judge the following statement: In the situation of rare diseases, we can obtain an OR value pretty close to RR.",
+    "options": [
+      {
+        "k": "A",
+        "t": "Correct"
+      },
+      {
+        "k": "B",
+        "t": "Incorrect"
+      },
+      {
+        "k": "C",
+        "t": "Cannot be judged"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "罕見疾病假設：a ≪ b、c ≪ d → RR＝[a/(a+b)] ÷ [c/(c+d)] ≈ (a/b) ÷ (c/d)＝ad/bc＝OR → 正確（A）。",
+    "topics": [
+      "OR 與 RR"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k108f-07",
+    "source": "108 期末考古",
+    "num": 7,
+    "chapter": "measure-assoc",
+    "type": "mcq",
+    "stem": "Because we cannot calculate RR directly in a case-control study, we calculate OR instead. Please judge the following statement: However, the OR is always overestimated versus the true RR in the case-control study.",
+    "options": [
+      {
+        "k": "A",
+        "t": "Correct"
+      },
+      {
+        "k": "B",
+        "t": "Incorrect"
+      },
+      {
+        "k": "C",
+        "t": "Cannot be judged"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "考古答案 (A)：疾病不罕見時，OR 比 RR **離 1 更遠**，有害暴露（RR > 1）時 OR > RR，所以常說 OR 會「高估」RR。\n⚠️ 嚴格說：保護因子（RR < 1）時 OR 比 RR 更小（往 0 的方向更遠），所以「always overestimate」並不精確；百十三週考古 W12 第 15 題就把「罕見疾病時 OR always overestimates RR」當成錯的選項。",
+    "topics": [
+      "OR 與 RR"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "考古答案 A；「always」的說法有爭議，見詳解。"
+  },
+  {
+    "id": "k108f-08",
+    "source": "108 期末考古",
+    "num": 8,
+    "chapter": "measure-assoc",
+    "type": "mcq",
+    "stem": "Choose one measure for epidemiologists to calculate to address the question: \"What proportion of cases in a population would be prevented if the related factor were eliminated?\"",
+    "options": [
+      {
+        "k": "A",
+        "t": "RR"
+      },
+      {
+        "k": "B",
+        "t": "OR"
+      },
+      {
+        "k": "C",
+        "t": "HR (hazard ratio)"
+      },
+      {
+        "k": "D",
+        "t": "PAR (AR for total population)"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "「**族群**中可預防的病例比例」→ **population attributable risk（%）**（D）。RR、OR、HR 都是看關聯強度的比值。",
+    "topics": [
+      "AR／PAR"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k108f-09",
+    "source": "108 期末考古",
+    "num": 9,
+    "chapter": "cohort-cc",
+    "type": "mcq",
+    "stem": "根據《鏡報》報導，一項研究觀察十五年間中國大陸 4,582 名 55 歲以上的成年人，探討飲食習慣和記憶力之間的關係。飲食習慣包括辣椒（新鮮或乾燥）。結果顯示每天吃超過 50 g 辣椒的人，記憶力衰退和認知能力變差的機率是常人的 2 倍，而且身材愈瘦者越明顯（皆達統計顯著）。本研究屬於哪一種流行病學研究設計？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Case-control study"
+      },
+      {
+        "k": "B",
+        "t": "Cross-sectional study"
+      },
+      {
+        "k": "C",
+        "t": "Ecological study"
+      },
+      {
+        "k": "D",
+        "t": "Cohort study"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "追蹤 15 年，從飲食（暴露）看之後的記憶力衰退（結果）→ **世代研究**（D）。",
+    "topics": [
+      "研究設計辨認"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k108f-12",
+    "source": "108 期末考古",
+    "num": 12,
+    "chapter": "cohort-cc",
+    "type": "mcq",
+    "stem": "A figure showed the results of a Kaplan-Meier survival analysis on 1,526 Japanese patients by H. pylori-positive vs. negative. What is the proper classification of study design?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Cohort study"
+      },
+      {
+        "k": "B",
+        "t": "Cross-sectional study"
+      },
+      {
+        "k": "C",
+        "t": "Case-control study"
+      },
+      {
+        "k": "D",
+        "t": "Ecological study"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "Kaplan-Meier 存活分析＝依暴露（H. pylori 陽性／陰性）分組、**追蹤**到事件發生 → **世代研究**（A）。",
+    "topics": [
+      "研究設計辨認"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k108f-15",
+    "source": "108 期末考古",
+    "num": 15,
+    "chapter": "ecologic-cross",
+    "type": "mcq",
+    "stem": "哥本哈根一般人口研究的參與者進行了多探測器電腦斷層掃描，在同一次掃描中評估胸廓的骨礦物質密度和是否有冠狀動脈鈣化，目的是評估大樣本男性和女性的胸廓骨礦物質密度與冠狀動脈鈣化之間的潛在相關性。此研究最可能為哪種研究設計？",
+    "options": [
+      {
+        "k": "A",
+        "t": "病例對照研究（Case-control study）"
+      },
+      {
+        "k": "B",
+        "t": "橫斷式研究（Cross-sectional study）"
+      },
+      {
+        "k": "C",
+        "t": "世代研究（Cohort study）"
+      },
+      {
+        "k": "D",
+        "t": "病例交叉研究（Case crossover study）"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "**同一次掃描**同時得到暴露（骨密度）與結果（冠狀動脈鈣化），沒有追蹤 → **橫斷研究**（B）。",
+    "topics": [
+      "研究設計辨認"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k108f-16",
+    "source": "108 期末考古",
+    "num": 16,
+    "chapter": "ecologic-cross",
+    "type": "mcq",
+    "stem": "承上題（哥本哈根研究：同一次電腦斷層同時評估胸廓骨礦物質密度與冠狀動脈鈣化），以下哪一個敘述是正確的？",
+    "options": [
+      {
+        "k": "A",
+        "t": "相較於其他設計，研究花費及觀察時間成本最高"
+      },
+      {
+        "k": "B",
+        "t": "測量骨礦物質密度和冠狀動脈鈣化的資料有回憶性偏差（recall bias）"
+      },
+      {
+        "k": "C",
+        "t": "無法在暴露和結果變項之間建立時序關係（temporal relation）"
+      },
+      {
+        "k": "D",
+        "t": "以上皆非"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "橫斷研究暴露和結果同時測量 → **無法建立時序**（C）。\n(A) 成本最高的是世代研究；(B) 用影像測量，不靠回憶。",
+    "topics": [
+      "橫斷研究特徵"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k108f-18",
+    "source": "108 期末考古",
+    "num": 18,
+    "chapter": "measure-assoc",
+    "type": "mcq",
+    "stem": "使用基線（baseline）收集的生物樣本，分析當中的暴露量資訊，研究人員再比較病例組和對照組中的暴露頻率。哪一項**不是**使用這種暴露評估方法的疑慮？",
+    "options": [
+      {
+        "k": "A",
+        "t": "一次性測量"
+      },
+      {
+        "k": "B",
+        "t": "檢體冷凍保存條件"
+      },
+      {
+        "k": "C",
+        "t": "欲偵測物（暴露量）會隨時間蛻變或降解（degradation）"
+      },
+      {
+        "k": "D",
+        "t": "暴露錯誤分組"
+      },
+      {
+        "k": "E",
+        "t": "時序性（temporal sequence）較清楚"
+      }
+    ],
+    "answer": [
+      "E"
+    ],
+    "explain": "這是巢式病例對照／病例世代的做法。基線檢體在發病前採集 → **時序清楚**是**優點**，不是疑慮（E）。\n其他都是缺點：只測一次、冷凍保存與降解影響測值、因而可能錯誤分組。",
+    "topics": [
+      "混合研究設計"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "k108f-19",
+    "source": "108 期末考古",
+    "num": 19,
+    "chapter": "measure-assoc",
+    "type": "mcq",
+    "stem": "In a study of the association between nonsteroidal anti-inflammatory drugs and colorectal cancer, the authors identified patients diagnosed with colorectal cancer from 2005 to 2013 in the Registry of Catastrophic Illness Patient Database. They selected patients without colorectal cancer from the Longitudinal Health Insurance Database as the controls and matched them with cases. NSAID exposure was defined as at least two prescriptions 13 to 48 months prior to the index date. 請問上述的說明符合哪一種研究方法？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Retrospective cohort study"
+      },
+      {
+        "k": "B",
+        "t": "Prospective cohort study"
+      },
+      {
+        "k": "C",
+        "t": "Nested case-control study"
+      },
+      {
+        "k": "D",
+        "t": "Cross-sectional study"
+      },
+      {
+        "k": "E",
+        "t": "Case-control study"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "從健保**長期追蹤資料庫（世代）**中找病例、從同一資料庫配對抽對照、以 index date 前的處方定義暴露 → **巢式病例對照**（C）；原論文方法就寫 nested case-control。\n原考古答案給 (E)，百十三依原文獻校正為 (C)；廣義來說巢式也是病例對照的一種。",
+    "topics": [
+      "混合研究設計"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "原考古答案 (E)，百十三依原論文校正為 (C)。"
+  },
+  {
+    "id": "k108f-21",
+    "source": "108 期末考古",
+    "num": 21,
+    "chapter": "cohort-cc",
+    "type": "mcq",
+    "stem": "病例對照研究中，病例組應該選取哪種病人？",
+    "options": [
+      {
+        "k": "A",
+        "t": "新發病者"
+      },
+      {
+        "k": "B",
+        "t": "盛行病例"
+      },
+      {
+        "k": "C",
+        "t": "復發病者"
+      },
+      {
+        "k": "D",
+        "t": "發病後有改變"
+      },
+      {
+        "k": "E",
+        "t": "沒有特別限制，只要是該種疾病個案皆可以"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "選**新發病例（incident cases）**：確保暴露在疾病之前、減少病程影響回憶、避免存活偏差（盛行病例是活得比較久的人）、避免得病後改變行為影響暴露評估（A）。\n原考古答案給 (E)，百十三校正為 (A)。",
+    "topics": [
+      "病例的選擇"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "原考古答案 (E)，百十三校正為 (A)。"
+  },
+  {
+    "id": "k108f-23",
+    "source": "108 期末考古",
+    "num": 23,
+    "chapter": "rct",
+    "type": "mcq",
+    "stem": "Campos-Nonato et al. performed a randomized controlled trial in patients with metabolic syndrome in Mexico. Subjects randomly received protein-enriched diets and standard protein diets in a 1:1 ratio. 本研究者在規劃臨床試驗時，沒有使用哪一項技巧？",
+    "options": [
+      {
+        "k": "A",
+        "t": "使用隨機分派（random assigned）"
+      },
+      {
+        "k": "B",
+        "t": "介入組與非介入組同期收案（concurrent controlled design）"
+      },
+      {
+        "k": "C",
+        "t": "提供介入時，採取盲性（blinded）"
+      },
+      {
+        "k": "D",
+        "t": "分析時進行干擾校正（modeling or adjusted）"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "RCT 靠**隨機分派**讓已知與未知干擾因子在兩組平均分布，不一定要做統計校正，題幹也沒提到 adjusted analysis（D）。",
+    "topics": [
+      "RCT 設計"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k108f-24",
+    "source": "108 期末考古",
+    "num": 24,
+    "chapter": "measure-assoc",
+    "type": "mcq",
+    "stem": "Ananth et al. examined whether air pollution exposures immediately preceding delivery are associated with acute-onset placental abruption. 下面敘述何者為錯？",
+    "options": [
+      {
+        "k": "A",
+        "t": "比較病例婦女發生胎盤剝離前一天的 PM2.5 與同年同月但沒有發生胎盤剝離日期的 PM2.5，這是 case-control study"
+      },
+      {
+        "k": "B",
+        "t": "使用對照期暴露時，日期包含往前及往後的日子，這是 bidirectional"
+      },
+      {
+        "k": "C",
+        "t": "研究者將一年分成四個季節，這是 time stratified 技巧"
+      },
+      {
+        "k": "D",
+        "t": "研究者將兩週（前後一週）的污染暴露量取平均，作為每日平均暴露量"
+      }
+    ],
+    "answer": [
+      "A",
+      "D"
+    ],
+    "explain": "這是**病例交叉研究（case-crossover）**：病例自己發病前一天的暴露 vs 同年同月沒發病的日子。\n(A) 錯：應是 case-crossover（雖然它可視為自我配對的病例對照變體）——原考古答案。\n(D) 也錯：case-crossover 比的是特定日的短期暴露差異，前後兩週取平均會把要看的急性波動平滑掉；原論文用的是發病前 0–7 天的 lag 模型。百十三校正認為 (A)、(D) 都可算錯。\n(B) 雙向（bidirectional）對照期可校正長期趨勢；(C) 時間分層控制季節性。",
+    "topics": [
+      "混合研究設計"
+    ],
+    "pattern": "選錯誤／否定題",
+    "note": "原考古答案 (A)；百十三校正 (A)、(D) 皆可。"
+  },
+  {
+    "id": "k108f-27",
+    "source": "108 期末考古",
+    "num": 27,
+    "chapter": "cohort-cc",
+    "type": "mcq",
+    "stem": "Li et al. (2018) analyzed 82,737 women in the Nurses' Health Study II, a cohort established in 1989 with biennial follow-up surveys between 1991 and 2005; all analyses took place between June 2017 and June 2018. During 1,120,051 person-years of follow-up, 4,945 incident cases of rosacea were identified, and an inverse association between caffeine intake and rosacea was found. What was the study design?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Prospective cohort study"
+      },
+      {
+        "k": "B",
+        "t": "Retrospective cohort study"
+      },
+      {
+        "k": "C",
+        "t": "Nested case-control study"
+      },
+      {
+        "k": "D",
+        "t": "Case-based case-control study"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "考古答案 (B)：研究者在 2017–2018 年才回頭分析早已收集完成（1989–2005）的世代資料 → 以「研究開始時追蹤期已經發生」的定義是**回溯性世代**。\n注意：NHS II 本身是前瞻收集的世代，若從資料收集方式看也常被稱為 prospective；考試依考古答案 (B)。",
+    "topics": [
+      "研究設計辨認"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "考古答案 (B)；NHS II 原本是前瞻收集的世代，此題依「分析時追蹤已完成」判為回溯。"
+  },
+  {
+    "id": "k108f-28",
+    "source": "108 期末考古",
+    "num": 28,
+    "chapter": "measure-assoc",
+    "type": "mcq",
+    "stem": "Kojima et al. (2018) conducted an adiponectin–cancer association study within the NISSIN Project, a cohort of elderly Japanese established from 1996 through 2005. The study identified 282 death cases from the base cohort, and from the same cohort they randomly selected 717 participants for comparison. After excluding prevalent cancer patients, they compared cases of all-cause death (n=269) and cancer death (n=149) with the random sub-cohort (n=697) during a mean follow-up of 10.8 years. What is the proper classification for this study?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Prospective cohort study"
+      },
+      {
+        "k": "B",
+        "t": "Case-control study"
+      },
+      {
+        "k": "C",
+        "t": "Case-cohort study"
+      },
+      {
+        "k": "D",
+        "t": "Cross-sectional study"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "從同一世代**隨機抽子世代（random sub-cohort）**當比較組，和追蹤中發生的死亡病例比 → **病例世代研究**（C）。同一個子世代可同時對照全死因與癌症死亡兩種病例。",
+    "topics": [
+      "混合研究設計"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "new-ma-01",
+    "source": "模擬新題",
+    "num": 1,
+    "chapter": "measure-assoc",
+    "type": "mcq",
+    "stem": "關於巢式病例對照研究（nested case-control study）的密度取樣（density sampling），下列敘述何者**錯誤**？",
+    "options": [
+      {
+        "k": "A",
+        "t": "每出現一個病例，就從當時仍在追蹤、尚未發病的人中抽對照"
+      },
+      {
+        "k": "B",
+        "t": "對照依病例發生的時間（index date）配對"
+      },
+      {
+        "k": "C",
+        "t": "同一個人可能先被抽為對照，之後發病再成為病例"
+      },
+      {
+        "k": "D",
+        "t": "對照是在追蹤開始時從整個世代隨機抽出的子世代"
+      },
+      {
+        "k": "E",
+        "t": "暴露資訊在診斷前就已收集，可減少回憶偏差"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "(D) 是 **case-cohort** 的抽法（基線隨機子世代）。巢式的密度取樣（risk-set sampling）是**依時間配對**、從當時的 risk set 抽，同一人可被抽兩次（講義 p.3）。",
+    "topics": [
+      "混合研究設計"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "new-ma-02",
+    "source": "模擬新題",
+    "num": 2,
+    "chapter": "measure-assoc",
+    "type": "mcq",
+    "stem": "研究者想知道極端高溫是否會在幾天內誘發急性心肌梗塞。以下哪一種設計最能省去另外找對照族群的成本，並讓個人特質自動配對？",
+    "options": [
+      {
+        "k": "A",
+        "t": "生態研究"
+      },
+      {
+        "k": "B",
+        "t": "橫斷研究"
+      },
+      {
+        "k": "C",
+        "t": "病例交叉研究（case-crossover）"
+      },
+      {
+        "k": "D",
+        "t": "病例世代研究（case-cohort）"
+      },
+      {
+        "k": "E",
+        "t": "前瞻性世代研究"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "**急性結果＋短期暴露**，每個病例比較發病前的危險期與更早的對照期 → **病例交叉研究**（C）；病例自己當對照，省掉對照族群、可比較性高。限制是回憶偏差與季節等隨時間變動的因子。",
+    "topics": [
+      "混合研究設計"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "new-ma-03",
+    "source": "模擬新題",
+    "num": 3,
+    "chapter": "measure-assoc",
+    "type": "mcq",
+    "stem": "一個世代研究：運動不足 500 人中 40 人在 10 年內發生糖尿病；運動充足 1,500 人中 60 人發生。下列何者正確？",
+    "options": [
+      {
+        "k": "A",
+        "t": "RR = 2.0、AR = 0.04"
+      },
+      {
+        "k": "B",
+        "t": "RR = 2.0、AR = 0.08"
+      },
+      {
+        "k": "C",
+        "t": "RR = 0.5、AR = 0.04"
+      },
+      {
+        "k": "D",
+        "t": "RR = 2.09、AR = 0.04"
+      },
+      {
+        "k": "E",
+        "t": "RR = 3.0、AR = 0.06"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "Risk_E＝40/500＝0.08；Risk_Ē＝60/1,500＝0.04。\nRR＝0.08 ÷ 0.04＝**2.0**；AR＝0.08 − 0.04＝**0.04**（A）。(D) 的 2.09 是 OR＝(40×1440)÷(460×60)。",
+    "topics": [
+      "RR／IRR"
+    ],
+    "pattern": "計算題"
+  },
+  {
+    "id": "new-ma-04",
+    "source": "模擬新題",
+    "num": 4,
+    "chapter": "measure-assoc",
+    "type": "mcq",
+    "stem": "承上題（運動不足 500 人中 40 人、運動充足 1,500 人中 60 人發生糖尿病，假設研究族群的暴露比例代表全族群），PAR% 為：",
+    "options": [
+      {
+        "k": "A",
+        "t": "10%"
+      },
+      {
+        "k": "B",
+        "t": "20%"
+      },
+      {
+        "k": "C",
+        "t": "25%"
+      },
+      {
+        "k": "D",
+        "t": "50%"
+      },
+      {
+        "k": "E",
+        "t": "80%"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "暴露比例 p＝500/2,000＝0.25；Risk_pop＝0.08 × 0.25 ＋ 0.04 × 0.75＝**0.05**（＝100/2,000）。\nPAR%＝(0.05 − 0.04) ÷ 0.05＝**20%**（B）。對照：AR%＝(0.08 − 0.04) ÷ 0.08＝50%（D）——AR% 的分母是 Risk_E，PAR% 的分母是 Risk_pop。",
+    "topics": [
+      "AR／PAR"
+    ],
+    "pattern": "計算題"
+  },
+  {
+    "id": "new-ma-05",
+    "source": "模擬新題",
+    "num": 5,
+    "chapter": "measure-assoc",
+    "type": "mcq",
+    "stem": "某病例對照研究：病例 100 人中 60 人曾使用某藥，對照 200 人中 80 人曾使用。勝算比為何？",
+    "options": [
+      {
+        "k": "A",
+        "t": "1.25"
+      },
+      {
+        "k": "B",
+        "t": "1.50"
+      },
+      {
+        "k": "C",
+        "t": "2.00"
+      },
+      {
+        "k": "D",
+        "t": "2.25"
+      },
+      {
+        "k": "E",
+        "t": "3.00"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "病例暴露勝算＝60/40＝1.5；對照暴露勝算＝80/120＝0.667 → OR＝1.5 ÷ 0.667＝**2.25**（D）。也可用 ad/bc＝(60 × 120) ÷ (80 × 40)。",
+    "topics": [
+      "勝算比（OR）"
+    ],
+    "pattern": "計算題"
+  },
+  {
+    "id": "new-ma-06",
+    "source": "模擬新題",
+    "num": 6,
+    "chapter": "measure-assoc",
+    "type": "mcq",
+    "stem": "某研究報告 RR = 1.8（95% CI 0.9–3.6）。下列解讀何者最恰當？",
+    "options": [
+      {
+        "k": "A",
+        "t": "暴露使風險顯著增加 80%"
+      },
+      {
+        "k": "B",
+        "t": "95% CI 包含 1，關聯未達統計顯著，可能與樣本數小有關"
+      },
+      {
+        "k": "C",
+        "t": "暴露是保護因子"
+      },
+      {
+        "k": "D",
+        "t": "p < 0.05"
+      },
+      {
+        "k": "E",
+        "t": "95% CI 越寬代表精確度越高"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "CI 含 1 → p ≥ 0.05，**不顯著**；區間寬代表**精確度低**（常因樣本小）（B）。(A) 不能說顯著；(E) 剛好相反。",
+    "topics": [
+      "信賴區間"
+    ],
+    "pattern": "判讀題"
+  },
+  {
+    "id": "new-ma-07",
+    "source": "模擬新題",
+    "num": 7,
+    "chapter": "measure-assoc",
+    "type": "mcq",
+    "stem": "吸菸者與不吸菸者每 10 萬人的死亡率：肺癌 140 vs 10、冠心病 669 vs 413。下列敘述何者**錯誤**？",
+    "options": [
+      {
+        "k": "A",
+        "t": "吸菸與肺癌的 RR 大於吸菸與冠心病的 RR"
+      },
+      {
+        "k": "B",
+        "t": "吸菸對冠心病死亡的 AR 大於對肺癌死亡的 AR"
+      },
+      {
+        "k": "C",
+        "t": "肺癌的 AR% 大於冠心病的 AR%"
+      },
+      {
+        "k": "D",
+        "t": "若完全去除吸菸，可預防的肺癌死亡人數多於冠心病死亡人數"
+      },
+      {
+        "k": "E",
+        "t": "冠心病在不吸菸者的背景死亡率就很高"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "肺癌：RR 14.0、AR 130、AR% 93%；冠心病：RR 1.6、AR 256、AR% 38%。去除吸菸可預防的人數看 **AR**：冠心病 256 > 肺癌 130 → (D) 錯。\n重點：**RR 大不代表 AR 大**；冠心病背景死亡率高，所以 AR 大但 AR% 小。",
+    "topics": [
+      "AR／PAR"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "new-ma-08",
+    "source": "模擬新題",
+    "num": 8,
+    "chapter": "measure-assoc",
+    "type": "mcq",
+    "stem": "橫斷研究：吃過未煮熟羊肉的 600 人中 100 人有弓漿蟲抗體，沒吃過的 400 人中 25 人有。盛行率比（PPR）與盛行率勝算比（POR）分別為：",
+    "options": [
+      {
+        "k": "A",
+        "t": "PPR 2.67、POR 3.00"
+      },
+      {
+        "k": "B",
+        "t": "PPR 3.00、POR 2.67"
+      },
+      {
+        "k": "C",
+        "t": "PPR 2.67、POR 2.67"
+      },
+      {
+        "k": "D",
+        "t": "PPR 3.00、POR 3.00"
+      },
+      {
+        "k": "E",
+        "t": "PPR 4.00、POR 3.00"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "PPR＝(100/600) ÷ (25/400)＝0.167 ÷ 0.0625 ≈ **2.67**；POR＝(100/500) ÷ (25/375)＝0.2 ÷ 0.0667＝**3.00**（A）。\n講義 p.34 把這個例子的 PPR 寫成 3.0，其實 3.0 是 prevalence OR；PPR 算法同 RR、解讀不同。",
+    "topics": [
+      "PPR"
+    ],
+    "pattern": "計算題"
+  },
+  {
+    "id": "new-ma-09",
+    "source": "模擬新題",
+    "num": 9,
+    "chapter": "measure-assoc",
+    "type": "mcq",
+    "stem": "下列哪一種情況，病例對照研究算出的 OR 最能直接當作 RR 的估計？",
+    "options": [
+      {
+        "k": "A",
+        "t": "疾病盛行率約 40%"
+      },
+      {
+        "k": "B",
+        "t": "疾病罕見（發生率約 0.1%）"
+      },
+      {
+        "k": "C",
+        "t": "暴露非常罕見"
+      },
+      {
+        "k": "D",
+        "t": "樣本數很大"
+      },
+      {
+        "k": "E",
+        "t": "對照從醫院病人中選出"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "OR ≈ RR 的條件是**疾病罕見**（rare disease assumption）（B）；與暴露是否罕見、樣本數大小無關。巢式病例對照（密度取樣）則不需要罕見疾病假設也能把 OR 解讀成 RR。",
+    "topics": [
+      "OR 與 RR"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "new-ma-10",
+    "source": "模擬新題",
+    "num": 10,
+    "chapter": "measure-assoc",
+    "type": "mcq",
+    "stem": "18–39 歲男性追蹤 15 年：高膽固醇組 26 例冠心病死亡、36,581 人年；低膽固醇組 14 例、68,239 人年。發生率比（IRR）最接近：",
+    "options": [
+      {
+        "k": "A",
+        "t": "1.86"
+      },
+      {
+        "k": "B",
+        "t": "2.05"
+      },
+      {
+        "k": "C",
+        "t": "3.47"
+      },
+      {
+        "k": "D",
+        "t": "7.11"
+      },
+      {
+        "k": "E",
+        "t": "0.29"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "IR_E＝26/36,581＝7.11／萬人年；IR_Ē＝14/68,239＝2.05／萬人年 → **IRR＝3.47**（C）。分母是**人時**，所以是 rate ratio 不是 risk ratio。",
+    "topics": [
+      "RR／IRR"
+    ],
+    "pattern": "計算題"
+  }
+]

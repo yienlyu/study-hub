@@ -1,0 +1,1405 @@
+[
+  {
+    "id": "quiz-cocci-02",
+    "source": "I'm@TMU 練習題",
+    "section": "球菌練習題",
+    "num": 2,
+    "chapter": "neisseria",
+    "stem": "下列哪一項是淋病奈瑟菌（Neisseria gonorrhoeae）導致的主要疾病？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "肺炎"
+      },
+      {
+        "k": "B",
+        "t": "腦膜炎"
+      },
+      {
+        "k": "C",
+        "t": "尿道炎、宮頸炎"
+      },
+      {
+        "k": "D",
+        "t": "心內膜炎"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "**淋病奈瑟菌主要造成泌尿生殖道的化膿性感染**：男性尿道炎、女性子宮頸炎（女性常無症狀，所以容易傳播與上行感染造成 PID）。\n\n腦膜炎與敗血症是**腦膜炎奈瑟菌**；肺炎是肺炎鏈球菌。\n\n📍 neisseria 章 N. gonorrhoeae。",
+    "topics": [
+      "奈瑟氏菌"
+    ]
+  },
+  {
+    "id": "quiz-cocci-03",
+    "source": "I'm@TMU 練習題",
+    "section": "球菌練習題",
+    "num": 3,
+    "chapter": "neisseria",
+    "stem": "腦膜炎奈瑟菌最常見的傳播途徑是什麼？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "性接觸"
+      },
+      {
+        "k": "B",
+        "t": "污染水源"
+      },
+      {
+        "k": "C",
+        "t": "呼吸道飛沫"
+      },
+      {
+        "k": "D",
+        "t": "輸血"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "**腦膜炎奈瑟菌靠呼吸道飛沫傳播**，先在鼻咽帶菌（健康帶菌率可達 10%），在群聚環境（宿舍、軍營）容易爆發。\n\n⚠️ 同屬的**淋病奈瑟菌走性接觸**——兩者的傳播途徑是最常考的對比。\n\n📍 neisseria 章 N. meningitidis。",
+    "topics": [
+      "奈瑟氏菌"
+    ]
+  },
+  {
+    "id": "quiz-cocci-04",
+    "source": "I'm@TMU 練習題",
+    "section": "球菌練習題",
+    "num": 4,
+    "chapter": "neisseria",
+    "stem": "奈瑟菌屬的菌毛（pili）主要功能是什麼？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "抵抗吞噬作用"
+      },
+      {
+        "k": "B",
+        "t": "附著在宿主細胞上"
+      },
+      {
+        "k": "C",
+        "t": "產生毒素"
+      },
+      {
+        "k": "D",
+        "t": "抑制免疫細胞"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "**Pili（線毛）負責附著在宿主黏膜上皮**，是奈瑟菌的首要毒力因子；而且會進行**抗原變異（antigenic／phase variation）**，所以感染後無法產生持久免疫、疫苗也難做。\n\n抗吞噬靠**莢膜**（只有腦膜炎奈瑟菌有），IgA1 protease 負責分解黏膜 IgA。\n\n📍 neisseria 章 奈瑟氏菌毒力因子。",
+    "topics": [
+      "奈瑟氏菌"
+    ]
+  },
+  {
+    "id": "quiz-cocci-05",
+    "source": "I'm@TMU 練習題",
+    "section": "球菌練習題",
+    "num": 5,
+    "chapter": "staph-strep",
+    "stem": "下列那一項是Streptococcus pyogenes 的superantigen?",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "M-protein"
+      },
+      {
+        "k": "B",
+        "t": "F-protein"
+      },
+      {
+        "k": "C",
+        "t": "heat-labile toxin（speA）"
+      },
+      {
+        "k": "D",
+        "t": "Streptolysin S"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "**SpeA（streptococcal pyrogenic exotoxin A）是超級抗原**，由**溶原性噬菌體**帶入，造成猩紅熱與鏈球菌毒性休克症候群（STSS）。\n\n- **M protein**：抗吞噬、與風濕熱的分子模擬有關，不是超級抗原\n- **Streptolysin S**：氧穩定、造成血平板上的 β 溶血\n\n📍 staph-strep 章 S. pyogenes 毒力因子。",
+    "topics": [
+      "葡萄球菌／鏈球菌"
+    ]
+  },
+  {
+    "id": "quiz-cocci-06",
+    "source": "I'm@TMU 練習題",
+    "section": "球菌練習題",
+    "num": 6,
+    "chapter": "staph-strep",
+    "stem": "有關 A 群鏈球菌(Group A Streptococci)之溶血素 O (streptolysin O)的敘述，下列何者錯誤？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "對氧氣敏感(oxygen-labile)"
+      },
+      {
+        "k": "B",
+        "t": "其所引起的抗體(ASO)之效價，是診斷鏈球菌咽喉炎所引起的風濕熱(rheumatic fever)的重要依據"
+      },
+      {
+        "k": "C",
+        "t": "在此菌所引起的膿皮症(pyoderma)病患中容易測得高效價的抗體(ASO)"
+      },
+      {
+        "k": "D",
+        "t": "與肺炎鏈球菌(S. pneumoniae)所產生之對氧氣敏感的毒素之抗原性相關"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "pattern": "選錯誤／否定題",
+    "explain": "(C) 錯：**膿皮症（皮膚感染）病人的 ASO 效價通常不高**——皮膚的脂質會抑制 streptolysin O 的抗原性，所以皮膚感染後要改驗 **anti-DNase B**。\n\n(A) 對：**streptolysin O 對氧敏感（oxygen-labile）**，所以要看 β 溶血得把菌劃進培養基裡或厭氧培養。\n(B) 對：ASO 上升是診斷**風濕熱**的佐證。\n\n📍 staph-strep 章 streptolysin O vs S。",
+    "topics": [
+      "葡萄球菌／鏈球菌"
+    ]
+  },
+  {
+    "id": "quiz-cocci-07",
+    "source": "I'm@TMU 練習題",
+    "section": "球菌練習題",
+    "num": 7,
+    "chapter": "staph-strep",
+    "stem": "糞腸球菌(Enterococcus faecalis)最有可能引發下列那種疾病？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "肺炎(pneumonia)"
+      },
+      {
+        "k": "B",
+        "t": "腦膜炎(meningitis)"
+      },
+      {
+        "k": "C",
+        "t": "食物中毒(food poisoning)"
+      },
+      {
+        "k": "D",
+        "t": "泌尿道感染(urinary tract infection)"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "**腸球菌（*E. faecalis*）是腸道正常菌叢，最常造成泌尿道感染**，其次是腹腔感染、心內膜炎與導管相關菌血症。\n\n⚠️ 臨床重點是**抗藥性**：VRE（抗萬古黴素腸球菌）是院內感染大問題。\n\n📍 staph-strep 章 Enterococcus。",
+    "topics": [
+      "葡萄球菌／鏈球菌"
+    ]
+  },
+  {
+    "id": "quiz-cocci-08",
+    "source": "I'm@TMU 練習題",
+    "section": "球菌練習題",
+    "num": 8,
+    "chapter": "staph-strep",
+    "stem": "金黃色葡萄球菌(Staphylococcus aureus)最不可能產生下列那種酵素？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "玻尿酸酶(Hyaluronidase)"
+      },
+      {
+        "k": "B",
+        "t": "纖溶酶(Fibrinolysin)"
+      },
+      {
+        "k": "C",
+        "t": "凝固酶(Coagulase)"
+      },
+      {
+        "k": "D",
+        "t": "C5a 蛋白酶(C5a peptidase)"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "pattern": "選錯誤／否定題",
+    "explain": "C5a 蛋白酶(C5a peptidase)是GAS產生的\n\n**C5a peptidase 是 A 群鏈球菌（GAS）的毒力因子**，會切掉補體 C5a 以阻止嗜中性球被召募——金黃色葡萄球菌不產生它。\n\n金黃色葡萄球菌的酵素：**coagulase（鑑別關鍵）、catalase、hyaluronidase、fibrinolysin（staphylokinase）、lipase、β-lactamase**。\n\n📍 staph-strep 章 S. aureus 酵素與毒素。",
+    "topics": [
+      "葡萄球菌／鏈球菌"
+    ]
+  },
+  {
+    "id": "quiz-cocci-09",
+    "source": "I'm@TMU 練習題",
+    "section": "球菌練習題",
+    "num": 9,
+    "chapter": "staph-strep",
+    "stem": "下列有關 Scarlet fever 的敘述，何者錯誤？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "是 Group A Streptococci 引發咽喉炎之併發症"
+      },
+      {
+        "k": "B",
+        "t": "是由細菌感染之噬菌體溶解細菌後，釋放出 Pyrogenic exotoxin 所造成"
+      },
+      {
+        "k": "C",
+        "t": "臨床上可見病患口腔中產生 Strawberry tongue"
+      },
+      {
+        "k": "D",
+        "t": "臨床上可見病患皮膚上產生 Pastia’s lines"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "pattern": "選錯誤／否定題",
+    "explain": "(B) 錯在機制的描述：**猩紅熱的 pyrogenic exotoxin（SpeA／SpeC）確實是「溶原性噬菌體帶來的基因」所製造，但毒素是由活菌分泌的，不是靠噬菌體把細菌溶解後釋放出來。**\n\n(A)(C)(D) 都對：猩紅熱是 GAS 咽喉炎的併發症，典型表現**草莓舌（strawberry tongue）與 Pastia's lines（皺摺處的線狀紅疹）**。\n\n📍 staph-strep 章 猩紅熱。",
+    "topics": [
+      "葡萄球菌／鏈球菌"
+    ]
+  },
+  {
+    "id": "quiz-cocci-10",
+    "source": "I'm@TMU 練習題",
+    "section": "球菌練習題",
+    "num": 10,
+    "chapter": "staph-strep",
+    "stem": "下列關於Streptococcus pneumoniae的敘述，何者錯誤?",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "會產生capsule，且為重要致病因子"
+      },
+      {
+        "k": "B",
+        "t": "又稱Pneumococcus，是引發肺炎的致病菌，透過接觸醫療院所而感染到"
+      },
+      {
+        "k": "C",
+        "t": "常被感染的高危險群為嬰幼兒及大於60歲長者"
+      },
+      {
+        "k": "D",
+        "t": "是革蘭氏陽性球菌，常呈現雙球菌型態"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "pattern": "選錯誤／否定題",
+    "explain": "(B) 錯：**肺炎鏈球菌是社區型肺炎的首位病原，來自自身鼻咽部的帶菌**（約 5–70% 的人帶菌），不是「接觸醫療院所而感染」（那是院內感染菌如 MRSA、綠膿桿菌的描述）。\n\n(A)(C)(D) 都對：**莢膜是最重要的毒力因子**（疫苗就是針對莢膜多醣）、高危族群是**幼兒與 65 歲以上長者**、形態是**革蘭氏陽性雙球菌（矛頭狀）**。\n\n📍 staph-strep 章 S. pneumoniae。",
+    "topics": [
+      "葡萄球菌／鏈球菌"
+    ]
+  },
+  {
+    "id": "quiz-cocci-11",
+    "source": "I'm@TMU 練習題",
+    "section": "球菌練習題",
+    "num": 11,
+    "chapter": "neisseria",
+    "stem": "診斷淋病奈瑟菌感染的金標準測試方法是什麼？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "革蘭氏染色"
+      },
+      {
+        "k": "B",
+        "t": "培養"
+      },
+      {
+        "k": "C",
+        "t": "核酸擴增檢測（NAATs）"
+      },
+      {
+        "k": "D",
+        "t": "抗原檢測"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "**NAAT（核酸擴增檢測）是目前淋病診斷的 gold standard**：敏感度與專一性都高，而且可用尿液等非侵入性檢體。\n\n- **革蘭氏染色**只在**男性有症狀尿道炎**夠用（看到細胞內 G(−) 雙球菌）\n- **培養**仍不可取代的價值是**做抗藥性試驗**（但要特殊培養基 Thayer-Martin 與 CO₂）\n\n📍 neisseria 章 淋病診斷。",
+    "topics": [
+      "奈瑟氏菌"
+    ]
+  },
+  {
+    "id": "quiz-cocci-12",
+    "source": "I'm@TMU 練習題",
+    "section": "球菌練習題",
+    "num": 12,
+    "chapter": "staph-strep",
+    "stem": "下列何者非葡萄球菌菌種(Staphylococcus species)所造成的主要疾病？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "食物中毒(food poisoning)"
+      },
+      {
+        "k": "B",
+        "t": "膿皰瘡(impetigo)"
+      },
+      {
+        "k": "C",
+        "t": "胃潰瘍(gastric ulcer)"
+      },
+      {
+        "k": "D",
+        "t": "⽪膚燙傷樣綜合徵狀(scalded skin syndrome)"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "pattern": "選錯誤／否定題",
+    "explain": "**胃潰瘍是幽門螺旋桿菌（*H. pylori*）**，不是葡萄球菌。\n\n金黃色葡萄球菌的疾病分兩類：\n- **化膿性**：膿皰瘡（impetigo）、癤、蜂窩組織炎、骨髓炎、心內膜炎\n- **毒素性**：**食物中毒（enterotoxin）、燙傷樣皮膚症候群（SSSS，exfoliatin）、毒性休克症候群（TSST-1）**\n\n📍 staph-strep 章 S. aureus 疾病。",
+    "topics": [
+      "葡萄球菌／鏈球菌"
+    ]
+  },
+  {
+    "id": "quiz-cocci-13",
+    "source": "I'm@TMU 練習題",
+    "section": "球菌練習題",
+    "num": 13,
+    "chapter": "staph-strep",
+    "stem": "下列有關Staphylococcus aureus毒素的描述，何者錯誤？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "Enterotoxin具熱不穩定性，主要會引起細菌性中毒"
+      },
+      {
+        "k": "B",
+        "t": "β-toxin會分解membrane磷酯質構造而破壞細胞"
+      },
+      {
+        "k": "C",
+        "t": "γ-toxin為cytotoxin，會在人體細胞膜形成孔洞而破壞細胞"
+      },
+      {
+        "k": "D",
+        "t": "TSST-1是superantigen，嚴重時會引起系統性休克"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "pattern": "選錯誤／否定題",
+    "explain": "(A) 錯：**Enterotoxin 是「熱穩定（heat-stable）」的**——這正是金黃色葡萄球菌食物中毒的關鍵：**食物重新加熱可以殺死細菌，卻破壞不了毒素**，所以吃下去還是會在 2–6 小時內嘔吐。\n\n而且它也是**超級抗原**。\n\n(B)(C)(D) 都對（β-toxin 是 sphingomyelinase、γ-toxin 與 PVL 在膜上打洞、TSST-1 是超級抗原）。\n\n📍 staph-strep 章 S. aureus 毒素。",
+    "topics": [
+      "葡萄球菌／鏈球菌"
+    ]
+  },
+  {
+    "id": "quiz-cocci-14",
+    "source": "I'm@TMU 練習題",
+    "section": "球菌練習題",
+    "num": 14,
+    "chapter": "staph-strep",
+    "stem": "關於 Staphylococcus aureus 的特徵，下列何者錯誤?",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "Gram-positive cocci"
+      },
+      {
+        "k": "B",
+        "t": "菌落會產生溶血現象"
+      },
+      {
+        "k": "C",
+        "t": "Coagulase-negative"
+      },
+      {
+        "k": "D",
+        "t": "Catalase-positive"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "pattern": "選錯誤／否定題",
+    "explain": "(C) 錯：**金黃色葡萄球菌是 coagulase-「陽性」**——這是它和其他葡萄球菌（表皮葡萄球菌、腐生葡萄球菌等 CoNS）最重要的鑑別點。\n\n(A)(B)(D) 都對：革蘭氏陽性球菌（葡萄串狀）、血平板上 β 溶血並產生金黃色色素、**catalase 陽性**（用來和鏈球菌區分）。\n\n💡 兩步鑑別：**catalase 分葡萄球菌 vs 鏈球菌；coagulase 分金黃色 vs 其他葡萄球菌。**\n\n📍 staph-strep 章 葡萄球菌鑑別流程。",
+    "topics": [
+      "葡萄球菌／鏈球菌"
+    ]
+  },
+  {
+    "id": "quiz-cocci-15",
+    "source": "I'm@TMU 練習題",
+    "section": "球菌練習題",
+    "num": 15,
+    "chapter": "neisseria",
+    "stem": "下列哪項是腦膜炎奈瑟菌（Neisseria meningitidis）特有的毒力因子，但淋病奈瑟菌沒有？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "寡糖脂（LOS）"
+      },
+      {
+        "k": "B",
+        "t": "多醣莢膜"
+      },
+      {
+        "k": "C",
+        "t": "IgA蛋白酶"
+      },
+      {
+        "k": "D",
+        "t": "菌毛變異"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "**多醣莢膜是腦膜炎奈瑟菌有、淋病奈瑟菌沒有的毒力因子。**\n\n- 莢膜讓腦膜炎奈瑟菌能抗吞噬、在血流中存活 → 造成**敗血症與腦膜炎**\n- 疫苗（A、C、W、Y 四價；B 型另做）打的就是**莢膜多醣**\n- 淋病奈瑟菌沒有莢膜，所以停在局部黏膜，很少全身播散\n\n(A) LOS、(C) IgA 蛋白酶、(D) 菌毛變異**兩者都有**。\n\n📍 neisseria 章 兩種奈瑟菌對照表。",
+    "topics": [
+      "奈瑟氏菌"
+    ]
+  },
+  {
+    "id": "quiz-cocci-16",
+    "source": "I'm@TMU 練習題",
+    "section": "球菌練習題",
+    "num": 16,
+    "chapter": "staph-strep",
+    "stem": "某產婦分娩時發生早期破水，且產程長達30小時，胎兒出生1週發現罹患腦膜炎，腦脊髓液檢體培養出觸酶（catalase）陰性之革蘭氏陽性球菌，\n \n 在血液瓊脂平板上菌落呈現β溶血，且CAMP試驗為陽性。此新生兒最可能感染那一種病原菌？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "Staphylococcus aureus"
+      },
+      {
+        "k": "B",
+        "t": "Streptococcus algalactiae"
+      },
+      {
+        "k": "C",
+        "t": "Streptococcus pyogenes"
+      },
+      {
+        "k": "D",
+        "t": "Enterococcus faecalis"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "pattern": "臨床情境題",
+    "explain": "**早期破水 ＋ 產程過長 ＋ 新生兒腦膜炎 ＋ catalase 陰性 G(+) 球菌 ＋ β 溶血 ＋ CAMP 試驗陽性 → B 群鏈球菌（*Streptococcus agalactiae*, GBS）。**\n\n- **CAMP test 陽性是 GBS 的標誌**（與 S. aureus 的 β-lysin 協同，產生箭頭狀溶血）\n- 預防：孕婦 **35–37 週篩檢 GBS**，陽性者產程中給預防性抗生素\n- *S. pyogenes*（A 群）是 **bacitracin 敏感、CAMP 陰性**\n\n📍 staph-strep 章 B 群鏈球菌。",
+    "topics": [
+      "葡萄球菌／鏈球菌"
+    ]
+  },
+  {
+    "id": "quiz-cocci-17",
+    "source": "I'm@TMU 練習題",
+    "section": "球菌練習題",
+    "num": 17,
+    "chapter": "staph-strep",
+    "stem": "肺炎鏈球菌（Streptococcus pneumoniae）對青黴素（penicillin）產生抗性之原因，主要為下列何者？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "產生青黴素分解酶（penicillinase）"
+      },
+      {
+        "k": "B",
+        "t": "青黴素結合蛋⽩質（penicillin-binding protein）改變"
+      },
+      {
+        "k": "C",
+        "t": "阻擋青黴素進入菌體"
+      },
+      {
+        "k": "D",
+        "t": "細胞壁結構改變"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "**肺炎鏈球菌對 penicillin 的抗藥是「PBP（penicillin-binding protein）改變」**，使藥物結合力下降——**不是產生 β-lactamase**。\n\n⚠️ 這點和金黃色葡萄球菌不同：**S. aureus 靠 penicillinase（β-lactamase）**，而 MRSA 才是靠改變 PBP（mecA → PBP2a）。\n\n📍 staph-strep 章 S. pneumoniae 抗藥性。",
+    "topics": [
+      "葡萄球菌／鏈球菌"
+    ]
+  },
+  {
+    "id": "quiz-w1a-02",
+    "source": "I'm@TMU 練習題",
+    "section": "第一周第一堂 練習題",
+    "num": 2,
+    "chapter": "bact-structure",
+    "stem": "對於細菌莢膜（capsule）之敘述，下列何者正確？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "能幫助細菌抵抗吞噬作⽤（phagocytosis）"
+      },
+      {
+        "k": "B",
+        "t": "主要成分為胜肽聚醣（peptidoglycan）"
+      },
+      {
+        "k": "C",
+        "t": "所有細菌皆有多醣類莢膜"
+      },
+      {
+        "k": "D",
+        "t": "導致⾰蘭⽒染⾊（Gram stain）反應的主要原因"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "**莢膜（capsule）的主要功能是抗吞噬**，是重要的毒力因子。\n- 成分多為**多醣**（炭疽桿菌例外，是 D-glutamate 多胜肽）\n- **不是所有細菌都有**\n- 革蘭氏染色的差別來自**細胞壁（PDG 厚薄與外膜）**，不是莢膜\n\n📍 bact-structure 章 構造與功能表。",
+    "topics": [
+      "細菌構造與功能"
+    ]
+  },
+  {
+    "id": "quiz-w1a-03",
+    "source": "I'm@TMU 練習題",
+    "section": "第一周第一堂 練習題",
+    "num": 3,
+    "chapter": "bact-structure",
+    "stem": "Which stage of the bacterial growth curve will be used to measure its growth rate?",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "Lag phase"
+      },
+      {
+        "k": "B",
+        "t": "Log phase"
+      },
+      {
+        "k": "C",
+        "t": "Stationary phase"
+      },
+      {
+        "k": "D",
+        "t": "Dead phase"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "細菌生長曲線四期中，**只有對數期（log／exponential phase）的分裂速率固定**，所以要測生長速率（generation time）必須取這一段。\n\nlag 期在適應、stationary 期養分耗盡且產物堆積、death 期在死亡，都不適合。\n\n📍 bact-structure 章 細菌生長曲線。",
+    "topics": [
+      "細菌構造與功能"
+    ]
+  },
+  {
+    "id": "quiz-w1a-04",
+    "source": "I'm@TMU 練習題",
+    "section": "第一周第一堂 練習題",
+    "num": 4,
+    "chapter": "bact-structure",
+    "stem": "Which of the following structure shown in the picture is in response to bacterial mobility?",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "Structure 1"
+      },
+      {
+        "k": "B",
+        "t": "Structure 3"
+      },
+      {
+        "k": "C",
+        "t": "Structure 4"
+      },
+      {
+        "k": "D",
+        "t": "Structure 8"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "圖中**編號 8 是鞭毛（flagellum）**，是細菌運動的構造。\n\n其餘：1 莢膜、2／4／6 線毛（pili／fimbriae）、3 內含顆粒、5 核糖體、7 類核（nucleoid，染色體 DNA）。\n\n⚠️ **pili 負責附著與接合，不負責運動**；運動靠 flagella。\n\n📍 bact-structure 章 構造與功能表。",
+    "topics": [
+      "細菌構造與功能"
+    ],
+    "img": [
+      "figures/questions/quiz-w1a-04.webp"
+    ]
+  },
+  {
+    "id": "quiz-w1a-05",
+    "source": "I'm@TMU 練習題",
+    "section": "第一周第一堂 練習題",
+    "num": 5,
+    "chapter": "bact-structure",
+    "stem": "What is the scale for bacteria in general?",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "centimeter (cm)"
+      },
+      {
+        "k": "B",
+        "t": "millimeter (mm)"
+      },
+      {
+        "k": "C",
+        "t": "micrometer (μm)"
+      },
+      {
+        "k": "D",
+        "t": "nanometer (nm)"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "**一般細菌的大小是微米（μm）等級**（大腸桿菌約 1×2 μm）。\n\n對照：**病毒是奈米（nm）等級**（20–300 nm），所以光學顯微鏡看得到細菌、看不到病毒。\n\n📍 bact-structure 章 細菌簡介。",
+    "topics": [
+      "細菌構造與功能"
+    ]
+  },
+  {
+    "id": "quiz-w1a-06",
+    "source": "I'm@TMU 練習題",
+    "section": "第一周第一堂 練習題",
+    "num": 6,
+    "chapter": "bact-structure",
+    "stem": "下列那一項物質存在革蘭氏陰性細菌中而不存在革蘭氏陽性細菌?",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "Peptidoglycan"
+      },
+      {
+        "k": "B",
+        "t": "Lipid A"
+      },
+      {
+        "k": "C",
+        "t": "Capsule"
+      },
+      {
+        "k": "D",
+        "t": "Plasmid"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "**Lipid A 是 LPS（內毒素）的毒性核心，只存在於革蘭氏陰性菌的外膜。**\n\n- Peptidoglycan：兩者都有（G(+) 厚、G(−) 薄）\n- Capsule、Plasmid：兩者都可能有\n\n📍 bact-structure 章 G(+) vs G(−) 細胞壁對照。",
+    "topics": [
+      "細菌構造與功能"
+    ]
+  },
+  {
+    "id": "quiz-w1a-07",
+    "source": "I'm@TMU 練習題",
+    "section": "第一周第一堂 練習題",
+    "num": 7,
+    "chapter": "bact-structure",
+    "stem": "下列有關革蘭染色法的敘述，何者正確?",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "初染使用結晶紫染液（crystal violet），著色後不易褪色之細菌為陽性菌"
+      },
+      {
+        "k": "B",
+        "t": "初染使用沙紅染液（safranin），著色後不易褪色之細菌為陽性菌"
+      },
+      {
+        "k": "C",
+        "t": "初染使用結晶紫染液，不著色之細菌為陽性菌"
+      },
+      {
+        "k": "D",
+        "t": "初染使用沙紅染液，不著色之細菌為陽性菌"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "革蘭氏染色四步驟：**crystal violet（初染）→ 碘液（媒染）→ 酒精脫色 → safranin（複染）**。\n\n**G(+) 的厚 PDG 留得住 crystal violet－碘複合物 → 不易脫色 → 紫色**；G(−) 的薄 PDG 加外膜被酒精溶掉 → 脫色後被 safranin 染成紅色。\n\n📍 bact-structure 章 革蘭氏染色。",
+    "topics": [
+      "細菌構造與功能"
+    ]
+  },
+  {
+    "id": "quiz-w1a-08",
+    "source": "I'm@TMU 練習題",
+    "section": "第一周第一堂 練習題",
+    "num": 8,
+    "chapter": "bact-structure",
+    "stem": "下列那一項無法作為原核生物進行無氧呼吸（anaerobic respiration）時之最後的電子接受分子？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "Nitrate"
+      },
+      {
+        "k": "B",
+        "t": "Sulfate"
+      },
+      {
+        "k": "C",
+        "t": "Carbon dioxide"
+      },
+      {
+        "k": "D",
+        "t": "以上皆非"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "pattern": "選錯誤／否定題",
+    "explain": "答案是 **(D) 以上皆非**——意思是 **nitrate、sulfate、CO₂ 三者「都可以」當無氧呼吸的最終電子接受者**。\n\n- NO₃⁻ → 硝酸鹽還原菌\n- SO₄²⁻ → 硫酸鹽還原菌\n- CO₂ → 甲烷菌\n\n⚠️ 別和**發酵**搞混：發酵的最終電子接受者是**有機物**（如丙酮酸），而且不經電子傳遞鏈。\n\n📍 bact-structure 章 細菌代謝。",
+    "topics": [
+      "細菌構造與功能"
+    ]
+  },
+  {
+    "id": "quiz-w1a-09",
+    "source": "I'm@TMU 練習題",
+    "section": "第一周第一堂 練習題",
+    "num": 9,
+    "chapter": "bact-structure",
+    "stem": "Which of the following is TRUE for the contribution of Louis Pasteur?",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "Discover a new type of living organisms"
+      },
+      {
+        "k": "B",
+        "t": "Prove the germ theory of disease"
+      },
+      {
+        "k": "C",
+        "t": "Classify microorganisms by simple staining"
+      },
+      {
+        "k": "D",
+        "t": "Discover drugs against microorganisms"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "**Louis Pasteur 證實了疾病的細菌學說（germ theory）**，並推翻自然發生說（鵝頸瓶實驗）、發明巴斯德消毒法與狂犬病疫苗。\n\n對照：**Robert Koch** 提出 Koch's postulates 並發現炭疽桿菌與結核菌；**Leeuwenhoek** 第一個看到微生物；**Fleming** 發現 penicillin。\n\n📍 bact-structure 章 微生物學史。",
+    "topics": [
+      "細菌構造與功能"
+    ]
+  },
+  {
+    "id": "quiz-w1a-10",
+    "source": "I'm@TMU 練習題",
+    "section": "第一周第一堂 練習題",
+    "num": 10,
+    "chapter": "bact-structure",
+    "stem": "細菌的電子傳遞產生能量發生在何處？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "顆粒體（granules）"
+      },
+      {
+        "k": "B",
+        "t": "中間體（mesosome）"
+      },
+      {
+        "k": "C",
+        "t": "細胞質膜（cytoplasmic membrane）"
+      },
+      {
+        "k": "D",
+        "t": "細胞質（cytoplasm）內"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "**細菌沒有粒線體，電子傳遞鏈就長在細胞質膜（cytoplasmic membrane）上。**\n\n這也是細胞質膜被稱為細菌「能量工廠」的原因；mesosome 現在多被認為是製片時的假象。\n\n📍 bact-structure 章 細胞質膜的功能。",
+    "topics": [
+      "細菌構造與功能"
+    ]
+  },
+  {
+    "id": "quiz-w1a-11",
+    "source": "I'm@TMU 練習題",
+    "section": "第一周第一堂 練習題",
+    "num": 11,
+    "chapter": "bact-structure",
+    "stem": "下列有關革蘭氏陰性細菌之敘述，何者最適當？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "不具有胜肽聚醣（Peptidoglycan）之結構"
+      },
+      {
+        "k": "B",
+        "t": "革蘭氏染色結果呈紫藍色"
+      },
+      {
+        "k": "C",
+        "t": "不會產生孢子"
+      },
+      {
+        "k": "D",
+        "t": "利用有性生殖及無性生殖進行複製"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "pattern": "選錯誤／否定題",
+    "explain": "(C) 最適當：**細菌（包含 G(−)）絕大多數不產孢**——會產內孢子的是 G(+) 的 *Bacillus* 與 *Clostridium*。\n\n- (A) 錯：G(−) **有** PDG，只是較薄\n- (B) 錯：G(−) 染成**紅色**\n- (D) 錯：細菌靠**二分裂（無性）**，沒有有性生殖\n\n📍 bact-structure 章 G(+) vs G(−)。",
+    "topics": [
+      "細菌構造與功能"
+    ]
+  },
+  {
+    "id": "quiz-w1a-12",
+    "source": "I'm@TMU 練習題",
+    "section": "第一周第一堂 練習題",
+    "num": 12,
+    "chapter": "bact-structure",
+    "stem": "厭氧性細菌之所以無法在有氧氣的環境生長，主要的原因是",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "無法在無氧條件下產生能量"
+      },
+      {
+        "k": "B",
+        "t": "無法在無氧條件下合成巨分子"
+      },
+      {
+        "k": "C",
+        "t": "無法移除利用氧氣時所生成的氧化自由基"
+      },
+      {
+        "k": "D",
+        "t": "無法在無氧條件下進行氧化還原反應"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "**絕對厭氧菌缺少 superoxide dismutase 與 catalase**，無法清除氧代謝產生的**超氧自由基（O₂⁻）與過氧化氫**，所以一碰到氧就被自己產生的自由基毒死。\n\n📍 bact-structure 章 需氧性分類。",
+    "topics": [
+      "細菌構造與功能"
+    ]
+  },
+  {
+    "id": "quiz-w1b-02",
+    "source": "I'm@TMU 練習題",
+    "section": "第一周第二堂 練習題",
+    "num": 2,
+    "chapter": "sterilization",
+    "stem": "紫外光殺菌，主要是因為下列何種原因?",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "蛋白質因吸收了波長260奈米的紫外光而被分解"
+      },
+      {
+        "k": "B",
+        "t": "細胞壁被紫外光破壞"
+      },
+      {
+        "k": "C",
+        "t": "分解細胞膜"
+      },
+      {
+        "k": "D",
+        "t": "染色體DNA形成了pyrimidine dimer，因而影響其機能"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "**UV（約 260 nm）被 DNA 吸收，使相鄰的嘧啶形成 pyrimidine（thymine）dimer**，阻斷複製與轉錄。\n\n⚠️ 260 nm 是**核酸**的吸收峰，不是蛋白質（蛋白質是 280 nm）。\n\nUV 穿透力差，只能表面消毒。\n\n📍 sterilization 章 輻射滅菌。",
+    "topics": [
+      "滅菌消毒"
+    ]
+  },
+  {
+    "id": "quiz-w1b-03",
+    "source": "I'm@TMU 練習題",
+    "section": "第一周第二堂 練習題",
+    "num": 3,
+    "chapter": "sterilization",
+    "stem": "醫院內的毛巾被褥及衣服，用何種方法滅菌最適當?",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "噴灑70%酒精"
+      },
+      {
+        "k": "B",
+        "t": "紫外光照射"
+      },
+      {
+        "k": "C",
+        "t": "高壓蒸氣法，在121℃加熱十五分鐘"
+      },
+      {
+        "k": "D",
+        "t": "乾熱法，在180℃加熱六十分鐘"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "**布料、敷料這類耐熱耐濕的物品首選高壓蒸氣（autoclave）121 °C／15 分鐘。**\n\n- 酒精只能表面消毒，無法滅菌\n- UV 穿透不了布料纖維\n- 乾熱 180 °C 會把布燒壞（乾熱用於玻璃器皿、金屬、油脂、粉末）\n\n📍 sterilization 章 濕熱 vs 乾熱。",
+    "topics": [
+      "滅菌消毒"
+    ]
+  },
+  {
+    "id": "quiz-w1b-04",
+    "source": "I'm@TMU 練習題",
+    "section": "第一周第二堂 練習題",
+    "num": 4,
+    "chapter": "bact-genetics",
+    "stem": "下列哪種水平式基因轉移會發生細菌間直接接觸?",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "Transformation"
+      },
+      {
+        "k": "B",
+        "t": "Transduction"
+      },
+      {
+        "k": "C",
+        "t": "Conjugation"
+      },
+      {
+        "k": "D",
+        "t": "Transposition"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "**只有接合（conjugation）需要細菌「直接接觸」**，靠 sex pilus 把質體（如 F factor）送過去。\n\n- **Transformation**：吸收環境中的裸露 DNA\n- **Transduction**：靠**噬菌體**當媒介\n- **Transposition**：同一細胞內的跳躍基因，不是細菌間轉移\n\n📍 bact-genetics 章 水平基因轉移三方式。",
+    "topics": [
+      "細菌遺傳"
+    ]
+  },
+  {
+    "id": "quiz-w1b-05",
+    "source": "I'm@TMU 練習題",
+    "section": "第一周第二堂 練習題",
+    "num": 5,
+    "chapter": "bact-genetics",
+    "stem": "基因突變造成序列出現停止密碼（stop codon）而提早終止蛋白質的合成稱之為：",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "緘默突變（silent mutation）"
+      },
+      {
+        "k": "B",
+        "t": "無效突變（null mutation）"
+      },
+      {
+        "k": "C",
+        "t": "無意義突變（nonsense mutation）"
+      },
+      {
+        "k": "D",
+        "t": "錯義突變（missense mutation）"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "**Nonsense mutation ＝ 把密碼子改成終止密碼子 → 蛋白質提早截斷。**\n\n- **Silent**：鹼基換了但胺基酸不變\n- **Missense**：換成另一個胺基酸\n- **Frameshift**：插入／刪除造成讀框位移\n\n📍 bact-genetics 章 突變類型。",
+    "topics": [
+      "細菌遺傳"
+    ]
+  },
+  {
+    "id": "quiz-w1b-06",
+    "source": "I'm@TMU 練習題",
+    "section": "第一周第二堂 練習題",
+    "num": 6,
+    "chapter": "sterilization",
+    "stem": "高壓蒸氣滅菌法的條件是？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "160°C，10分鐘"
+      },
+      {
+        "k": "B",
+        "t": "121°C，15分鐘"
+      },
+      {
+        "k": "C",
+        "t": "115°C，20分鐘"
+      },
+      {
+        "k": "D",
+        "t": "100°C，30分鐘"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "**高壓蒸氣滅菌標準條件：121 °C、15 psi、15 分鐘**，可殺死**細菌內孢子**（這是「滅菌」而非「消毒」的門檻）。\n\n📍 sterilization 章 高壓蒸氣滅菌。",
+    "topics": [
+      "滅菌消毒"
+    ]
+  },
+  {
+    "id": "quiz-w1b-07",
+    "source": "I'm@TMU 練習題",
+    "section": "第一周第二堂 練習題",
+    "num": 7,
+    "chapter": "bact-genetics",
+    "stem": "關於細菌基因形成 operon 的敘述，何者錯誤？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "通常由數個相關基因組成"
+      },
+      {
+        "k": "B",
+        "t": "由一個 promoter 控制轉錄"
+      },
+      {
+        "k": "C",
+        "t": "轉錄後之 mRNA 通常包含數個基因"
+      },
+      {
+        "k": "D",
+        "t": "轉錄時不能同時進行基因的轉譯"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "pattern": "選錯誤／否定題",
+    "explain": "(D) 錯：**細菌沒有核膜，轉錄與轉譯可以同時進行（coupled transcription-translation）**——核糖體在 mRNA 還在合成時就接上去開始轉譯。\n\n(A)(B)(C) 都是 operon 的正確敘述：數個功能相關基因、共用一個 promoter、轉錄成**多順反子（polycistronic）mRNA**。\n\n📍 bact-genetics 章 operon。",
+    "topics": [
+      "細菌遺傳"
+    ]
+  },
+  {
+    "id": "quiz-w1b-08",
+    "source": "I'm@TMU 練習題",
+    "section": "第一周第二堂 練習題",
+    "num": 8,
+    "chapter": "sterilization",
+    "stem": "使用乙醇進行消毒，下列哪個濃度最適當？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "50%"
+      },
+      {
+        "k": "B",
+        "t": "75%"
+      },
+      {
+        "k": "C",
+        "t": "90%"
+      },
+      {
+        "k": "D",
+        "t": "95%"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "**乙醇的最佳消毒濃度是 70–75%。**\n\n濃度太高（95%）會讓表面蛋白**瞬間凝固結成殼**，酒精反而滲不進去；需要**水**當助手才能讓蛋白質變性。\n\n⚠️ 酒精對**無套膜病毒與細菌孢子無效**。\n\n📍 sterilization 章 化學消毒劑。",
+    "topics": [
+      "滅菌消毒"
+    ]
+  },
+  {
+    "id": "quiz-w1b-09",
+    "source": "I'm@TMU 練習題",
+    "section": "第一周第二堂 練習題",
+    "num": 9,
+    "chapter": "sterilization",
+    "stem": "醫材製造廠對於不耐熱之固體Plastic implants, contact lenses, surgical prostheses 等物質，用下列何種滅菌法最佳，其設備雖昂貴但滅菌後無殘留有毒物質。",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "UV radiation"
+      },
+      {
+        "k": "B",
+        "t": "gama-radiation"
+      },
+      {
+        "k": "C",
+        "t": "Formaldehyde"
+      },
+      {
+        "k": "D",
+        "t": "Phenol"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "**γ 射線（鈷-60）屬游離輻射，穿透力強、可低溫進行，滅菌後不留化學殘留**，適合已包裝好的不耐熱塑膠製品（隱形眼鏡、人工植入物、拋棄式醫材）。缺點是設備昂貴。\n\n- UV 穿透力差，只能表面\n- 甲醛、酚類會留下有毒殘留\n\n📍 sterilization 章 輻射滅菌。",
+    "topics": [
+      "滅菌消毒"
+    ]
+  },
+  {
+    "id": "quiz-w1b-10",
+    "source": "I'm@TMU 練習題",
+    "section": "第一周第二堂 練習題",
+    "num": 10,
+    "chapter": "sterilization",
+    "stem": "為了不破壞不耐熱之塑膠物品（例如：塑膠針筒），下列何種方法滅菌最適當?",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "Autoclave"
+      },
+      {
+        "k": "B",
+        "t": "Dry heat"
+      },
+      {
+        "k": "C",
+        "t": "Filtration"
+      },
+      {
+        "k": "D",
+        "t": "Ethylene oxide"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "**環氧乙烷（ethylene oxide, EtO）是低溫氣體滅菌法**，用於不耐熱的塑膠針筒、導管、內視鏡。\n\n⚠️ EtO **有毒、致癌且易燃**，滅菌後必須充分通氣（aeration）去除殘留——這正是它和 γ 射線的差別（上一題問「無殘留」就選 γ）。\n\n📍 sterilization 章 氣體滅菌。",
+    "topics": [
+      "滅菌消毒"
+    ]
+  },
+  {
+    "id": "quiz-w1b-11",
+    "source": "I'm@TMU 練習題",
+    "section": "第一周第二堂 練習題",
+    "num": 11,
+    "chapter": "bact-genetics",
+    "stem": "噬菌體DNA會藉由何者方式插入細菌染色體",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "Homologous recombination"
+      },
+      {
+        "k": "B",
+        "t": "Site-specific recombination"
+      },
+      {
+        "k": "C",
+        "t": "Non homologous end joining (NHEJ)"
+      },
+      {
+        "k": "D",
+        "t": "Replicative recombination"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "**溫和型噬菌體（如 λ）用 site-specific recombination，由 integrase 辨認 attP／attB 這段特定序列**把自己插入細菌染色體，形成 prophage。\n\n對照：**homologous recombination** 需要長段同源序列（轉形、接合後的重組走這條）。\n\n📍 bact-genetics 章 溶原性與 transduction。",
+    "topics": [
+      "細菌遺傳"
+    ]
+  },
+  {
+    "id": "quiz-w1b-12",
+    "source": "I'm@TMU 練習題",
+    "section": "第一周第二堂 練習題",
+    "num": 12,
+    "chapter": "sterilization",
+    "stem": "下列何者是常用的消毒牛乳方法?",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "高壓蒸氣法"
+      },
+      {
+        "k": "B",
+        "t": "紫外線照射法"
+      },
+      {
+        "k": "C",
+        "t": "過濾法"
+      },
+      {
+        "k": "D",
+        "t": "巴斯德法"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "**巴斯德消毒法（pasteurization）**：例如 63 °C／30 分鐘或 72 °C／15 秒，目的是**殺死致病菌又保留風味與營養**，屬於「消毒」不是「滅菌」（孢子仍在，所以牛奶要冷藏）。\n\n📍 sterilization 章 濕熱法。",
+    "topics": [
+      "滅菌消毒"
+    ]
+  },
+  {
+    "id": "quiz-w1b-13",
+    "source": "I'm@TMU 練習題",
+    "section": "第一周第二堂 練習題",
+    "num": 13,
+    "chapter": "bact-genetics",
+    "stem": "PCR技術所用到的是下列哪個原理?",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "蛋白質合成"
+      },
+      {
+        "k": "B",
+        "t": "核酸合成"
+      },
+      {
+        "k": "C",
+        "t": "蛋白質裂解"
+      },
+      {
+        "k": "D",
+        "t": "核酸裂解"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "**PCR 是在試管內反覆進行 DNA 複製（核酸合成）**：變性 → 引子黏合 → 延長，靠耐熱的 Taq polymerase。\n\n📍 bact-genetics 章 生物技術。",
+    "topics": [
+      "細菌遺傳"
+    ]
+  },
+  {
+    "id": "quiz-w1b-14",
+    "source": "I'm@TMU 練習題",
+    "section": "第一周第二堂 練習題",
+    "num": 14,
+    "chapter": "sterilization",
+    "stem": "開刀房或無菌室內常用何種方法使空間之細菌減少",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "UV radiation"
+      },
+      {
+        "k": "B",
+        "t": "Dry heat"
+      },
+      {
+        "k": "C",
+        "t": "Autoclave"
+      },
+      {
+        "k": "D",
+        "t": "Ethylene oxide"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "**開刀房、無菌操作台、病房空氣常用 UV（殺菌燈）降低空氣與表面菌量。**\n\n其他選項都是處理「物品」的方法，不能用來處理整個空間。\n\n⚠️ UV 對人體（眼角膜、皮膚）有害，照射時人不能在場。\n\n📍 sterilization 章 輻射滅菌。",
+    "topics": [
+      "滅菌消毒"
+    ]
+  }
+]

@@ -1,0 +1,1974 @@
+[
+  {
+    "id": "newf-01",
+    "source": "模擬新題",
+    "chapter": "papova-adeno-parvo",
+    "type": "mcq",
+    "stem": "High-risk HPV（如 HPV-16、18）的 E6 與 E7 蛋白分別讓哪兩個宿主蛋白失去功能？",
+    "options": [
+      {
+        "k": "A",
+        "t": "E6 → Rb；E7 → p53"
+      },
+      {
+        "k": "B",
+        "t": "E6 → p53；E7 → Rb"
+      },
+      {
+        "k": "C",
+        "t": "E6 → p16；E7 → cyclin D"
+      },
+      {
+        "k": "D",
+        "t": "E6 → TAP；E7 → MHC class I"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "**E6 → p53（促其被泛素化降解）；E7 → Rb（釋放 E2F 讓細胞進 S phase）。**\n\n兩個腫瘤抑制基因同時被幹掉 → 細胞不停增殖又不會凋亡 → 子宮頸上皮內贅瘤（CIN）→ 癌。\n\n💡 記法：**6 比 7 小，p53 比 Rb「數字小」→ E6 配 p53**。\n\n⚠️ SV40 的 **large T antigen 是「一個蛋白同時」綁 p53 與 Rb**；HPV 是兩個蛋白分工，這是常考的對照。\n\n📍 papova-adeno-parvo 章 §2 為什麼這幾個病毒跟癌症有關、§3 HPV。",
+    "topics": [
+      "HPV",
+      "E6／E7",
+      "腫瘤病毒"
+    ],
+    "pattern": "選正確／單一概念題",
+    "basedOn": "k113-hspx-02"
+  },
+  {
+    "id": "newf-02",
+    "source": "模擬新題",
+    "chapter": "papova-adeno-parvo",
+    "type": "mcq",
+    "stem": "下列 HPV 型別與疾病的配對，何者正確？",
+    "options": [
+      {
+        "k": "A",
+        "t": "HPV-6、11 → 子宮頸癌"
+      },
+      {
+        "k": "B",
+        "t": "HPV-16、18 → 尖銳濕疣（condyloma acuminatum）"
+      },
+      {
+        "k": "C",
+        "t": "HPV-6、11 → 尖銳濕疣與喉部乳突瘤"
+      },
+      {
+        "k": "D",
+        "t": "HPV-1、2 → 子宮頸上皮內贅瘤"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "- **低危型 HPV-6、11 → 尖銳濕疣（生殖器疣）與幼年型喉部乳突瘤**（產道感染）\n- **高危型 HPV-16、18 → 子宮頸癌、CIN**（也與口咽癌、肛門癌有關）\n- HPV-1、2、4 → **一般皮膚疣（verruca vulgaris、plantar wart）**\n\n⚠️ 口訣：**6、11 長疣不致癌；16、18 不長疣會致癌。**\n\n📍 papova-adeno-parvo 章 §3 Papillomavirus（HPV）。",
+    "topics": [
+      "HPV",
+      "HPV 型別"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "newf-03",
+    "source": "模擬新題",
+    "chapter": "papova-adeno-parvo",
+    "type": "mcq",
+    "stem": "一位長期使用免疫抑制劑的病人出現進行性的視野缺損、肢體無力與認知退化，腦部 MRI 顯示白質多發性去髓鞘病灶。最可能的病原是？",
+    "options": [
+      {
+        "k": "A",
+        "t": "BK virus"
+      },
+      {
+        "k": "B",
+        "t": "JC virus"
+      },
+      {
+        "k": "C",
+        "t": "SV40"
+      },
+      {
+        "k": "D",
+        "t": "Parvovirus B19"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "**JC virus → 進行性多發性白質腦病（PML）**：潛伏在腎臟／淋巴組織，免疫低下時再活化，**感染寡樹突細胞（oligodendrocyte）造成去髓鞘**。\n\n高危族群：**AIDS（CD4 很低）、使用 natalizumab 或 rituximab 等生物製劑、器官移植**。\n\n⚠️ 同屬的 **BK virus 打腎臟與泌尿道**：**腎移植後的 BK nephropathy**、骨髓移植後的**出血性膀胱炎**。\n\n💡 記法：**J 像 brain（JC→腦）、K 像 kidney（BK→腎）。**\n\n📍 papova-adeno-parvo 章 §4 Polyomavirus。",
+    "topics": [
+      "JC virus",
+      "PML",
+      "Polyomavirus"
+    ],
+    "pattern": "臨床情境題"
+  },
+  {
+    "id": "newf-04",
+    "source": "模擬新題",
+    "chapter": "papova-adeno-parvo",
+    "type": "mcq",
+    "stem": "關於 adenovirus 的敘述，下列何者錯誤？",
+    "options": [
+      {
+        "k": "A",
+        "t": "無套膜、線狀雙股 DNA、正二十面體 capsid，頂角有 fiber 突出"
+      },
+      {
+        "k": "B",
+        "t": "fiber 末端的 knob 負責與宿主受體結合，並決定組織專一性"
+      },
+      {
+        "k": "C",
+        "t": "因為有套膜，所以酒精性乾洗手液就能有效去活化"
+      },
+      {
+        "k": "D",
+        "t": "血清型 40、41 是嬰幼兒腸胃炎的重要原因"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "(C) 錯：**adenovirus 無套膜**，所以**耐酒精、耐乾燥**，在環境中可存活很久——這就是它容易在**游泳池、軍隊、托兒所、眼科診所**群聚流行的原因，消毒要用含氯漂白水。\n\nadenovirus 的疾病分工：\n| 症候群 | 常見血清型 |\n|---|---|\n| 急性呼吸道疾病（ARD，軍隊） | 4、7 |\n| **咽喉結膜熱（pharyngoconjunctival fever，游泳池）** | 3、7 |\n| **流行性角膜結膜炎（EKC）** | 8、19、37 |\n| **嬰幼兒腸胃炎** | **40、41** |\n| 出血性膀胱炎 | 11、21 |\n\n📍 papova-adeno-parvo 章 §5 Adenovirus。",
+    "topics": [
+      "Adenovirus",
+      "有無套膜整理"
+    ],
+    "pattern": "選錯誤／否定題",
+    "basedOn": "k113-hspx-21"
+  },
+  {
+    "id": "newf-05",
+    "source": "模擬新題",
+    "chapter": "papova-adeno-parvo",
+    "type": "mcq",
+    "stem": "Parvovirus B19 進入紅血球前驅細胞所用的受體是？",
+    "options": [
+      {
+        "k": "A",
+        "t": "CD4"
+      },
+      {
+        "k": "B",
+        "t": "ICAM-1"
+      },
+      {
+        "k": "C",
+        "t": "Erythrocyte P antigen（globoside）"
+      },
+      {
+        "k": "D",
+        "t": "CD21／CR2"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "**B19 的受體是紅血球上的 P antigen（globoside）**，所以它專一感染**骨髓的紅血球前驅細胞**。\n\n**缺乏 P antigen 的人天生對 B19 有抗性**（和 CCR5-Δ32 對 HIV 的概念一樣）。\n\n其他受體對照：**CD4→HIV**、**ICAM-1→rhinovirus**、**CD21/CR2→EBV**、**ACE2→SARS-CoV-2**、**SA α2,3/α2,6→流感**。\n\n📍 papova-adeno-parvo 章 §6 Parvovirus B19。",
+    "topics": [
+      "Parvovirus B19",
+      "病毒受體"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "newf-06",
+    "source": "模擬新題",
+    "chapter": "papova-adeno-parvo",
+    "type": "mcq",
+    "stem": "下列哪一個族群感染 parvovirus B19 後最可能出現「aplastic crisis（再生不良危機）」？",
+    "options": [
+      {
+        "k": "A",
+        "t": "健康的學齡兒童"
+      },
+      {
+        "k": "B",
+        "t": "鐮形血球貧血或遺傳性球形紅血球症的病人"
+      },
+      {
+        "k": "C",
+        "t": "接種過 MMR 的成人"
+      },
+      {
+        "k": "D",
+        "t": "服用 acyclovir 的病人"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "B19 會**暫時停止紅血球生成約一週**。\n\n- **紅血球壽命正常（120 天）的人** → 停一週沒感覺，只有出疹（第五病）或關節痛。\n- **本來就有溶血性疾病（鐮形血球、球形紅血球症、thalassemia）的人** → 紅血球壽命只有十幾天，一停工就**急性重度貧血 → aplastic crisis**。\n\nB19 的其他臨床：\n- 兒童 → **erythema infectiosum（第五病）**，臉頰 **slapped-cheek rash**\n- 成人（尤其女性）→ **對稱性多關節痛**\n- 孕婦 → **胎兒水腫（hydrops fetalis）、流產**\n- 免疫低下 → **慢性貧血**\n\n📍 papova-adeno-parvo 章 §6 Parvovirus B19。",
+    "topics": [
+      "Parvovirus B19",
+      "aplastic crisis"
+    ],
+    "pattern": "臨床情境題"
+  },
+  {
+    "id": "newf-07",
+    "source": "模擬新題",
+    "chapter": "papova-adeno-parvo",
+    "type": "mcq",
+    "stem": "Polyomavirus 感染 nonpermissive cell 時最可能的結果是？",
+    "options": [
+      {
+        "k": "A",
+        "t": "病毒大量複製並使細胞溶解死亡"
+      },
+      {
+        "k": "B",
+        "t": "病毒無法完成複製，但 T antigen 持續表現而造成細胞轉型（transformation）"
+      },
+      {
+        "k": "C",
+        "t": "病毒進入潛伏期，不表現任何基因"
+      },
+      {
+        "k": "D",
+        "t": "病毒基因體被完全降解，細胞不受影響"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "這是 papova 類病毒致癌的核心觀念：\n\n| 細胞 | 結果 |\n|---|---|\n| **permissive（容許型）** | 病毒**完成完整複製 → 細胞溶解（lytic）**，不致癌 |\n| **nonpermissive（非容許型）** | **晚期基因做不出來、病毒組不起來**，但**早期基因（large T antigen）持續表現 → 綁住 p53／Rb → 細胞轉型** |\n\n所以「**致癌是複製失敗的副產物**」——病毒複製成功時細胞已經死了，哪來腫瘤。\n\n📍 papova-adeno-parvo 章 §2 在 permissive vs nonpermissive 細胞。",
+    "topics": [
+      "Polyomavirus",
+      "病毒致癌機轉",
+      "permissive 細胞"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "newf-08",
+    "source": "模擬新題",
+    "chapter": "papova-adeno-parvo",
+    "type": "mcq",
+    "stem": "下列哪一組病毒「全部」都沒有套膜？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Adenovirus、Papillomavirus、Parvovirus、Polyomavirus"
+      },
+      {
+        "k": "B",
+        "t": "Adenovirus、Herpesvirus、Parvovirus、Poxvirus"
+      },
+      {
+        "k": "C",
+        "t": "Papillomavirus、Hepadnavirus、Polyomavirus、Parvovirus"
+      },
+      {
+        "k": "D",
+        "t": "Poxvirus、Polyomavirus、Adenovirus、Herpesvirus"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "**無套膜的 DNA 病毒只有四個：adenovirus、papillomavirus、polyomavirus、parvovirus**（口訣：**沒穿衣服的 A、PA、PO、PAR**）。\n\n**有套膜的 DNA 病毒：herpesvirus、poxvirus、hepadnavirus（HBV）。**\n\n為什麼要背：**無套膜 → 耐酒精、耐乾燥、耐酸、耐清潔劑**，常走糞口或接觸傳染；有套膜 → 酒精、肥皂、乾燥就殺得掉。\n\n📍 papova-adeno-parvo 章 §1 分類：四個科一張表、§7 Summary 表。",
+    "topics": [
+      "有無套膜整理",
+      "DNA 病毒分類"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "newf-09",
+    "source": "模擬新題",
+    "chapter": "papova-adeno-parvo",
+    "type": "mcq",
+    "stem": "為什麼 parvovirus B19 必須感染「正在分裂」的細胞？",
+    "options": [
+      {
+        "k": "A",
+        "t": "它需要宿主細胞的 DNA polymerase，而該酵素只在 S phase 大量表現"
+      },
+      {
+        "k": "B",
+        "t": "它需要宿主細胞的反轉錄酶"
+      },
+      {
+        "k": "C",
+        "t": "它的 capsid 只能在分裂中的細胞組裝"
+      },
+      {
+        "k": "D",
+        "t": "它需要宿主細胞進入 M phase 才能把基因體送進細胞核"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "**Parvovirus 的基因體只有約 5 kb 的單股 DNA，小到連自己的 DNA polymerase 都沒有**，必須借宿主在 **S phase** 表現的 DNA 聚合酶來把 ssDNA 複製成 dsDNA。\n\n所以它只能打**快速分裂的細胞**：**骨髓紅血球前驅細胞**（→ 貧血）、胎兒組織（→ hydrops fetalis）。\n\n⚠️ 對照：**poxvirus 什麼都自備**（連轉錄酶），所以能在細胞質複製；**parvovirus 什麼都靠宿主**，所以挑分裂中的細胞。兩個極端。\n\n📍 papova-adeno-parvo 章 §6 Parvovirus B19。",
+    "topics": [
+      "Parvovirus B19",
+      "病毒複製"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "newf-10",
+    "source": "模擬新題",
+    "chapter": "papova-adeno-parvo",
+    "type": "mcq",
+    "stem": "下列關於「最大」與「最小」病毒的敘述，何者正確？",
+    "options": [
+      {
+        "k": "A",
+        "t": "最大的 DNA 病毒是 herpesvirus，最小的是 parvovirus"
+      },
+      {
+        "k": "B",
+        "t": "最大的 DNA 病毒是 poxvirus，最小的是 parvovirus"
+      },
+      {
+        "k": "C",
+        "t": "最大的 DNA 病毒是 poxvirus，最小的是 polyomavirus"
+      },
+      {
+        "k": "D",
+        "t": "最大的 DNA 病毒是 adenovirus，最小的是 papillomavirus"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "**最大＝poxvirus（約 200×300 nm，光學顯微鏡下看得到）；最小＝parvovirus（約 18–26 nm）。**\n\n順便記其他極端：\n- **基因體最大的 RNA 病毒：coronavirus（約 30 kb）**\n- **唯一在細胞質複製的 DNA 病毒：poxvirus**\n- **唯一單股 DNA 的人類病毒：parvovirus**\n- **唯一部分雙股環狀 DNA：HBV**\n\n📍 papova-adeno-parvo 章 §1 分類表；herpes-pox 章 §10 痘病毒（Poxviruses）。",
+    "topics": [
+      "最大／最小病毒",
+      "Poxvirus",
+      "Parvovirus B19"
+    ],
+    "pattern": "選正確／單一概念題",
+    "basedOn": "k113-hepa-04"
+  },
+  {
+    "id": "newf-11",
+    "source": "模擬新題",
+    "chapter": "picorna-cov",
+    "type": "mcq",
+    "stem": "關於 rhinovirus 與 enterovirus 的比較，下列何者錯誤？",
+    "options": [
+      {
+        "k": "A",
+        "t": "rhinovirus 不耐酸（acid-labile），所以不能經胃到腸道"
+      },
+      {
+        "k": "B",
+        "t": "rhinovirus 的最適生長溫度約 33 °C，符合上呼吸道的溫度"
+      },
+      {
+        "k": "C",
+        "t": "rhinovirus 的主要受體是 ICAM-1"
+      },
+      {
+        "k": "D",
+        "t": "兩者都是分節的 (＋) ssRNA 病毒，所以都會發生基因重排"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "(D) 錯：**picornavirus 全部都「不分節」**，所以不會 reassortment（那是流感、bunyavirus、reovirus 的事）。\n\nrhinovirus vs enterovirus（老師愛考的三個差異）：\n| | Rhinovirus | Enterovirus |\n|---|---|---|\n| 耐酸 | **不耐酸** | **耐酸**（過得了胃） |\n| 最適溫度 | **33 °C**（鼻腔） | 37 °C |\n| 傳染途徑 | **飛沫／手接觸** | **糞口** |\n| 受體 | **ICAM-1** | 各型不同（EV71 用 SCARB2、PSGL-1） |\n| 血清型 | >100 → **沒有疫苗** | polio 3 型 → 有疫苗 |\n\n📍 picorna-cov 章 §3 Rhinovirus vs Enterovirus。",
+    "topics": [
+      "Rhinovirus",
+      "Enterovirus",
+      "Picornaviridae 分類"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "newf-12",
+    "source": "模擬新題",
+    "chapter": "picorna-cov",
+    "type": "mcq",
+    "stem": "關於小兒麻痺疫苗，下列何者錯誤？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Salk 疫苗（IPV）是不活化疫苗，用注射，不會造成疫苗相關麻痺"
+      },
+      {
+        "k": "B",
+        "t": "Sabin 疫苗（OPV）是口服減毒活疫苗，會誘發腸道黏膜 IgA"
+      },
+      {
+        "k": "C",
+        "t": "OPV 的缺點是可能發生 vaccine-associated paralytic polio（VAPP）"
+      },
+      {
+        "k": "D",
+        "t": "台灣目前的常規接種採用 OPV，因為它能形成群體免疫又最安全"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "(D) 錯：**台灣自 2010 年起常規改用 IPV（不活化）**，因為本土小兒麻痺已根除，此時 OPV 的 **VAPP 風險**反而大於好處。\n\n| | **IPV（Salk）** | **OPV（Sabin）** |\n|---|---|---|\n| 型態 | 不活化、**注射** | 減毒活、**口服** |\n| 抗體 | 血中 IgG | 血中 IgG ＋ **腸道 IgA** |\n| 阻斷腸道傳播 | 差 | **好** |\n| 風險 | 無 VAPP | **VAPP、疫苗衍生株（cVDPV）** |\n| 免疫低下者 | 可用 | **禁用** |\n\n📍 picorna-cov 章 §4 Poliovirus（小兒麻痺病毒）的疫苗。",
+    "topics": [
+      "Poliovirus",
+      "疫苗整理"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "newf-13",
+    "source": "模擬新題",
+    "chapter": "picorna-cov",
+    "type": "mcq",
+    "stem": "下列 coxsackievirus 與疾病的配對，何者正確？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Coxsackie A → 心肌炎與心包膜炎；Coxsackie B → 手足口病"
+      },
+      {
+        "k": "B",
+        "t": "Coxsackie A → 手足口病與咽峽炎；Coxsackie B → 心肌炎與 pleurodynia"
+      },
+      {
+        "k": "C",
+        "t": "兩者都只造成無症狀感染"
+      },
+      {
+        "k": "D",
+        "t": "Coxsackie B → 急性肢體麻痺；Coxsackie A → 無菌性腦膜炎"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "**A 打皮膚黏膜，B 打肌肉與心臟。**\n\n| | **Coxsackie A** | **Coxsackie B** |\n|---|---|---|\n| 代表疾病 | **herpangina（咽峽炎）、HFMD（A16）** | **pleurodynia（Bornholm disease）、心肌炎／心包膜炎** |\n| 其他 | 急性出血性結膜炎（A24） | 新生兒重症、胰臟炎 |\n\n（無菌性腦膜炎兩者都會；**急性肢體麻痺以 EV71／poliovirus 為主**。）\n\n📍 picorna-cov 章 §5 Enterovirus（腸病毒）臨床症候群。",
+    "topics": [
+      "Coxsackievirus",
+      "Enterovirus"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "newf-14",
+    "source": "模擬新題",
+    "chapter": "picorna-cov",
+    "type": "mcq",
+    "stem": "SARS-CoV-2 進入宿主細胞所用的受體與負責結合的病毒蛋白分別是？",
+    "options": [
+      {
+        "k": "A",
+        "t": "DPP4 與 spike protein"
+      },
+      {
+        "k": "B",
+        "t": "ACE2 與 spike protein"
+      },
+      {
+        "k": "C",
+        "t": "ACE2 與 nucleocapsid protein"
+      },
+      {
+        "k": "D",
+        "t": "ICAM-1 與 hemagglutinin"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "**SARS-CoV 與 SARS-CoV-2 都用 ACE2；MERS-CoV 用 DPP4（CD26）。**結合的都是**棘蛋白 spike（S）**。\n\nS 蛋白分 **S1（含 RBD，負責結合受體）與 S2（負責膜融合）**；SARS-CoV-2 的 S1/S2 交界有 **furin cleavage site**，是它傳播力強的原因之一，也是疫苗的主要抗原。\n\n📍 picorna-cov 章 §7 Coronavirus 基本病毒學、§8 SARS、MERS、COVID-19 比較。",
+    "topics": [
+      "Coronavirus",
+      "SARS-CoV-2",
+      "病毒受體"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "newf-15",
+    "source": "模擬新題",
+    "chapter": "picorna-cov",
+    "type": "mcq",
+    "stem": "關於 picornavirus 的轉譯與蛋白加工，下列何者錯誤？",
+    "options": [
+      {
+        "k": "A",
+        "t": "基因體 5′ 端沒有 cap，而是用 IRES 讓核糖體直接進入"
+      },
+      {
+        "k": "B",
+        "t": "基因體 5′ 端共價接著一個病毒蛋白 VPg"
+      },
+      {
+        "k": "C",
+        "t": "先轉譯出一條 polyprotein，再由病毒自己的蛋白酶（2A、3C）切成各個功能蛋白"
+      },
+      {
+        "k": "D",
+        "t": "因為基因體有 cap 結構，所以能和宿主 mRNA 競爭核糖體"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "(D) 錯：**picornavirus 的 mRNA「沒有 5′ cap」**，所以靠 **IRES（internal ribosome entry site）** 直接招募核糖體。\n\n更妙的是**病毒的 2A protease 會把宿主的 eIF4G 切斷** → 宿主依賴 cap 的轉譯全部停擺，而病毒自己用 IRES 不受影響 → **病毒專用核糖體**。這就是 picornavirus 的 host shutoff。\n\n(B) 對：5′ 端接 **VPg**（不是 cap），3′ 端有 poly(A)。\n\n📍 picorna-cov 章 §2 Picornavirus 的基因體與複製。",
+    "topics": [
+      "Picornaviridae",
+      "IRES",
+      "病毒轉譯"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "newf-16",
+    "source": "模擬新題",
+    "chapter": "picorna-cov",
+    "type": "mcq",
+    "stem": "MERS-CoV 的主要動物宿主（reservoir）是？",
+    "options": [
+      {
+        "k": "A",
+        "t": "果蝠（直接傳人）"
+      },
+      {
+        "k": "B",
+        "t": "單峰駱駝"
+      },
+      {
+        "k": "C",
+        "t": "果子狸"
+      },
+      {
+        "k": "D",
+        "t": "穿山甲"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "**MERS-CoV 的中間／擴大宿主是「單峰駱駝（dromedary camel）」**，人多半因接觸駱駝或生駝乳而感染（源頭仍推測為蝙蝠）。\n\n對照：\n| | SARS-CoV（2003） | MERS-CoV（2012） | SARS-CoV-2（2019） |\n|---|---|---|---|\n| 受體 | **ACE2** | **DPP4** | **ACE2** |\n| 中間宿主 | **果子狸** | **駱駝** | 未定論（穿山甲？） |\n| 致死率 | 約 10% | **約 35%（最高）** | 較低 |\n| 人傳人 | 強 | **弱（多為院內群聚）** | **最強** |\n\n📍 picorna-cov 章 §8 SARS、MERS、COVID-19 比較。",
+    "topics": [
+      "MERS",
+      "Coronavirus"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "newf-17",
+    "source": "模擬新題",
+    "chapter": "retro-prion",
+    "type": "mcq",
+    "stem": "HIV 的 gag、pol、env 三個結構基因分別編碼哪些蛋白？",
+    "options": [
+      {
+        "k": "A",
+        "t": "gag → 套膜醣蛋白；pol → capsid；env → 酵素"
+      },
+      {
+        "k": "B",
+        "t": "gag → capsid／matrix／nucleocapsid；pol → 反轉錄酶／整合酶／蛋白酶；env → gp120／gp41"
+      },
+      {
+        "k": "C",
+        "t": "gag → 反轉錄酶；pol → 套膜；env → 核酸結合蛋白"
+      },
+      {
+        "k": "D",
+        "t": "三者都只編碼調節蛋白，結構蛋白由宿主提供"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "所有反轉錄病毒的三個必備基因（口訣：**GAG 包、POL 酶、ENV 衣**）：\n\n| 基因 | 產物 |\n|---|---|\n| **gag** | **p24 capsid、p17 matrix、p7 nucleocapsid**（p24 是血清學早期抗原） |\n| **pol** | **reverse transcriptase（p66/p51）、integrase（p32）、protease（p10）** |\n| **env** | gp160 前驅物 → **gp120（結合）＋ gp41（融合）** |\n\n⚠️ **p24 抗原**在 window period（抗體還沒出來）就能驗到，是第四代篩檢的重點。\n\n📍 retro-prion 章 §3 病毒結構、§4 基因體：simple vs complex。",
+    "topics": [
+      "HIV 結構",
+      "反轉錄病毒基因"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "newf-18",
+    "source": "模擬新題",
+    "chapter": "retro-prion",
+    "type": "mcq",
+    "stem": "反轉錄病毒之所以能造成「終身感染、無法根治」，最關鍵的原因是？",
+    "options": [
+      {
+        "k": "A",
+        "t": "病毒有套膜，抗體認不到"
+      },
+      {
+        "k": "B",
+        "t": "整合酶把病毒 DNA 整合進宿主基因體，形成 provirus"
+      },
+      {
+        "k": "C",
+        "t": "反轉錄酶的錯誤率高"
+      },
+      {
+        "k": "D",
+        "t": "病毒只感染巨噬細胞"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "**integrase 把 cDNA 整合成 provirus → 病毒基因變成宿主染色體的一部分**，在潛伏的記憶 T 細胞裡**不表現、不複製 → 藥物與免疫都沒有標的**，這就是 **latent reservoir（潛伏庫）**，也是 HAART 無法根治 HIV 的根本原因。\n\n(C) 高錯誤率（約 10⁻⁴／bp）造成的是**抗藥性與免疫逃脫**（所以要雞尾酒療法），不是終身感染。\n\n⚠️ 對照：**HBV 有反轉錄酶但沒有 integrase**，所以不算反轉錄病毒。\n\n📍 retro-prion 章 §5 反轉錄病毒的七個獨特性質、§6 HIV 的複製與受體。",
+    "topics": [
+      "HIV 複製",
+      "provirus",
+      "反轉錄病毒定義"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "newf-19",
+    "source": "模擬新題",
+    "chapter": "retro-prion",
+    "type": "mcq",
+    "stem": "下列哪一個檢驗項目最適合用來診斷「剛感染 HIV 兩週、抗體尚未產生」的病人？",
+    "options": [
+      {
+        "k": "A",
+        "t": "anti-HIV IgG 的 ELISA"
+      },
+      {
+        "k": "B",
+        "t": "Western blot 確認試驗"
+      },
+      {
+        "k": "C",
+        "t": "p24 抗原或 HIV RNA（NAT）"
+      },
+      {
+        "k": "D",
+        "t": "CD4／CD8 比值"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "**window period（空窗期）＝ 已感染但抗體還驗不到**（傳統 ELISA 約 3 週–3 個月）。此時能驗到的是：\n1. **HIV RNA（NAT）**——最早，約 1–2 週\n2. **p24 抗原**——約 2–3 週（第四代 Ag/Ab combo 就是加測 p24）\n3. 抗體——最晚\n\n(D) CD4／CD8 比值是**追蹤病程**用的，不能診斷。\n\n📍 retro-prion 章 §7 病程分期（Fig. 54-8、54-9）。",
+    "topics": [
+      "HIV 診斷",
+      "空窗期",
+      "p24"
+    ],
+    "pattern": "臨床情境題"
+  },
+  {
+    "id": "newf-20",
+    "source": "模擬新題",
+    "chapter": "retro-prion",
+    "type": "mcq",
+    "stem": "HTLV-1 造成細胞轉型的關鍵病毒蛋白，以及它所引起的兩個疾病，分別是？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Tax；成人 T 細胞白血病（ATL）與 HTLV-1 相關脊髓病（HAM／TSP）"
+      },
+      {
+        "k": "B",
+        "t": "Nef；Kaposi's sarcoma 與 Burkitt's lymphoma"
+      },
+      {
+        "k": "C",
+        "t": "Tat；AIDS 與鼻咽癌"
+      },
+      {
+        "k": "D",
+        "t": "Large T antigen；PML 與腎病變"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "**HTLV-1 的 Tax 蛋白**是 transactivator：活化自己的 LTR，也活化宿主的 **NF-κB、IL-2／IL-2R、CREB** → **T 細胞自我刺激式增生**，加上抑制 p53 與 DNA 修復 → 轉型。\n\n兩個疾病：\n- **ATL（adult T-cell leukemia／lymphoma）**：潛伏期可達數十年、發生率僅約 2–5%\n- **HAM／TSP（HTLV-1-associated myelopathy／tropical spastic paraparesis）**：進行性下肢痙攣性無力\n\n⚠️ HTLV-1 **沒有攜帶 v-onc**，靠 Tax 反式活化致癌，和 Rous sarcoma virus 帶 **v-src** 的機制不同。\n\n📍 retro-prion 章 §11 HTLV-1 與致癌反轉錄病毒。",
+    "topics": [
+      "HTLV-1",
+      "Tax",
+      "腫瘤病毒"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "newf-21",
+    "source": "模擬新題",
+    "chapter": "retro-prion",
+    "type": "mcq",
+    "stem": "關於 PrP^Sc 與正常 PrP^C 的比較，下列何者錯誤？",
+    "options": [
+      {
+        "k": "A",
+        "t": "PrP^Sc 的 β-sheet 含量明顯增加"
+      },
+      {
+        "k": "B",
+        "t": "PrP^Sc 抗蛋白酶（protease-resistant）"
+      },
+      {
+        "k": "C",
+        "t": "PrP^Sc 由突變的病毒基因所編碼，與宿主基因無關"
+      },
+      {
+        "k": "D",
+        "t": "PrP^Sc 會以自身為模板誘導 PrP^C 改變構形，形成類澱粉斑塊"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "(C) 錯：**PrP 是「宿主自己的基因」PRNP 的產物**，普利昂疾病沒有任何外來核酸——這正是它顛覆傳統的地方（**只有蛋白質也能傳染**，Prusiner 1997 諾貝爾獎）。\n\n| | **PrP^C（正常）** | **PrP^Sc（致病）** |\n|---|---|---|\n| 構形 | 以 **α-helix** 為主 | **β-sheet** 大增 |\n| 溶解性 | 可溶 | 不可溶、會聚集成 amyloid |\n| 蛋白酶 | 會被分解 | **抗分解** |\n| 來源 | 宿主 PRNP 基因 | 同一基因產物**錯誤折疊** |\n\n📍 retro-prion 章 §12 普利昂（Prion）、PrP^Sc vs PrP^C（Table 56-2）。",
+    "topics": [
+      "Prion",
+      "PrP^Sc"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "newf-22",
+    "source": "模擬新題",
+    "chapter": "retro-prion",
+    "type": "mcq",
+    "stem": "要使污染普利昂的手術器械失去感染性，下列哪一種處理最有效？",
+    "options": [
+      {
+        "k": "A",
+        "t": "70% 酒精浸泡 30 分鐘"
+      },
+      {
+        "k": "B",
+        "t": "一般高壓滅菌 121 °C、15 分鐘"
+      },
+      {
+        "k": "C",
+        "t": "134 °C 延長高壓滅菌，或 1 N NaOH／次氯酸鈉處理"
+      },
+      {
+        "k": "D",
+        "t": "紫外線照射 1 小時"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "**普利昂沒有核酸，所以所有「破壞核酸」的方法都無效**：紫外線、游離輻射、福馬林、酒精、一般高壓滅菌（121 °C/15 min）都殺不死。\n\n有效的是**讓蛋白質徹底變性**：**134 °C 延長高壓滅菌（18 分鐘以上）、1 N NaOH、濃次氯酸鈉、焚化**。\n\n💡 這題是「病毒 vs 普利昂」對照表的經典考點：**普利昂無核酸、不引起發炎、不產生抗體、沒有發燒**。\n\n📍 retro-prion 章 §12 普利昂（Prion）、病毒 vs 普利昂（Table 56-1）。",
+    "topics": [
+      "Prion",
+      "滅菌消毒"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "newf-23",
+    "source": "模擬新題",
+    "chapter": "retro-prion",
+    "type": "mcq",
+    "stem": "下列抗 HIV 藥物與作用標的的配對，何者錯誤？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Zidovudine（AZT）→ 反轉錄酶"
+      },
+      {
+        "k": "B",
+        "t": "Raltegravir → 整合酶"
+      },
+      {
+        "k": "C",
+        "t": "Ritonavir → 蛋白酶"
+      },
+      {
+        "k": "D",
+        "t": "Maraviroc → 反轉錄酶"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "(D) 錯：**maraviroc 是 CCR5 拮抗劑（entry inhibitor）**，阻斷共受體，不是反轉錄酶抑制劑。\n\n抗 HIV 藥物六大類：\n| 類 | 標的 | 代表 |\n|---|---|---|\n| **NRTI** | RT（鏈終止） | zidovudine、tenofovir、lamivudine |\n| **NNRTI** | RT（非受質位） | efavirenz、nevirapine |\n| **PI** | 蛋白酶 | ritonavir、lopinavir |\n| **INSTI** | 整合酶 | raltegravir、dolutegravir |\n| **融合抑制劑** | gp41 | enfuvirtide |\n| **CCR5 拮抗劑** | CCR5 | **maraviroc** |\n\n⚠️ HAART（雞尾酒）通常是 **2 NRTI ＋ 1 個第三類藥**，目的是壓制高突變率造成的抗藥性。\n\n📍 retro-prion 章 §10 HIV 的治療與預防。",
+    "topics": [
+      "抗 HIV 藥物"
+    ],
+    "pattern": "選錯誤／否定題",
+    "basedOn": "k108f-78"
+  },
+  {
+    "id": "newf-24",
+    "source": "模擬新題",
+    "chapter": "retro-prion",
+    "type": "mcq",
+    "stem": "關於 HIV 的母嬰垂直傳染，下列何者錯誤？",
+    "options": [
+      {
+        "k": "A",
+        "t": "不治療時垂直傳染率約 15–40%，可發生在懷孕期、生產時與哺乳期"
+      },
+      {
+        "k": "B",
+        "t": "孕期給母親抗病毒藥、產後給新生兒預防性投藥，可把傳染率壓到 1–2% 以下"
+      },
+      {
+        "k": "C",
+        "t": "在有安全替代品的地區建議不要哺乳"
+      },
+      {
+        "k": "D",
+        "t": "剖腹產一定優於自然產，不論母親病毒量多少都應常規施行"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "(D) 錯：**剖腹產只在「病毒量未受控制（例如 >1000 copies/mL）」時才有額外保護效果**；若母親接受 ART 且病毒量測不到，自然產的傳染風險已很低，不需常規剖腹。\n\n垂直傳染的三個時間點：**子宮內（經胎盤）、生產時（接觸產道血液與分泌物，占最多）、哺乳（母乳）**。\n\n📍 retro-prion 章 §8 HIV 的流行病學與傳播、§10 HIV 的治療與預防。",
+    "topics": [
+      "HIV 傳播",
+      "垂直傳染"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "newf-25",
+    "source": "模擬新題",
+    "chapter": "retro-prion",
+    "type": "mcq",
+    "stem": "HIV-1 的附屬基因（accessory genes）中，哪一個的功能是「把宿主細胞表面的 CD4 與 MHC class I 往下調（downregulate）」？",
+    "options": [
+      {
+        "k": "A",
+        "t": "tat"
+      },
+      {
+        "k": "B",
+        "t": "rev"
+      },
+      {
+        "k": "C",
+        "t": "nef"
+      },
+      {
+        "k": "D",
+        "t": "vif"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "**Nef**：\n- **下調 CD4**（避免重複感染、也幫助病毒釋出）\n- **下調 MHC class I** → **躲過細胞毒殺 T 細胞**\n- 是 HIV 重要的**致病因子**（nef 缺陷的 SIV 毒性大降）\n\n其他六個附屬基因：\n| 基因 | 功能 |\n|---|---|\n| **tat** | transactivator，大幅增加 LTR 轉錄 |\n| **rev** | 把未剪接的 RNA 送出細胞核 |\n| **vif** | 拮抗宿主的 **APOBEC3G** |\n| **vpr** | 幫 pre-integration complex 進核、停在 G2 |\n| **vpu**（HIV-1 專有） | 拮抗 **tetherin**、促病毒釋出 |\n| **nef** | 下調 CD4／MHC I |\n\n📍 retro-prion 章 §4 HIV-1 的六個附屬基因（Table 54-2）、§7 免疫逃脫機制（Table 54-3）。",
+    "topics": [
+      "HIV 基因",
+      "Nef",
+      "免疫逃脫"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "newf-26",
+    "source": "模擬新題",
+    "chapter": "retro-prion",
+    "type": "mcq",
+    "stem": "下列哪一個惡性腫瘤「不是」AIDS 的指標性腫瘤？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Kaposi's sarcoma"
+      },
+      {
+        "k": "B",
+        "t": "原發性中樞神經淋巴瘤"
+      },
+      {
+        "k": "C",
+        "t": "侵襲性子宮頸癌"
+      },
+      {
+        "k": "D",
+        "t": "成人 T 細胞白血病（ATL）"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "**ATL 是 HTLV-1 造成的，與 HIV 無關。**\n\nAIDS 指標性腫瘤（AIDS-defining malignancies）：\n- **Kaposi's sarcoma（KSHV／HHV-8）**\n- **非何杰金氏淋巴瘤**，含**原發性中樞神經淋巴瘤（EBV）**\n- **侵襲性子宮頸癌（HPV）**\n\n💡 共同點：**都是另一隻病毒造成的腫瘤**，HIV 的角色是把免疫壓掉、讓那些病毒有機會致癌。\n\n📍 retro-prion 章 §9 惡性腫瘤、§11 HTLV-1 與致癌反轉錄病毒。",
+    "topics": [
+      "HIV／AIDS",
+      "AIDS 指標腫瘤",
+      "HTLV-1"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "newf-27",
+    "source": "模擬新題",
+    "chapter": "retro-prion",
+    "type": "mcq",
+    "stem": "下列普利昂疾病與來源的配對，何者錯誤？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Kuru → 新幾內亞 Fore 族的食人葬儀（獲得型）"
+      },
+      {
+        "k": "B",
+        "t": "variant CJD → 食入感染 BSE 的牛肉（獲得型）"
+      },
+      {
+        "k": "C",
+        "t": "散發型 CJD → 占人類 CJD 約 85%，原因不明（可能是自發性錯誤折疊或體細胞突變）"
+      },
+      {
+        "k": "D",
+        "t": "致死性家族性失眠症（FFI）→ 由牛傳人的獲得型疾病"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "(D) 錯：**FFI 是「遺傳型」**——PRNP 基因 **D178N ＋ 129M** 的體染色體顯性遺傳，不是從牛來的。\n\n人類普利昂疾病依來源分三類：\n| 來源 | 疾病 |\n|---|---|\n| **散發型（約 85%）** | sporadic CJD |\n| **遺傳型（約 10–15%）** | familial CJD、**GSS**、**FFI** |\n| **獲得型（<1%）** | **Kuru**（食人）、**vCJD**（BSE 牛肉）、**iatrogenic CJD**（硬腦膜移植、生長激素、角膜、電極） |\n\n📍 retro-prion 章 §12 普利昂疾病、傳染性海綿狀腦病（TSE）名單。",
+    "topics": [
+      "Prion",
+      "普利昂疾病"
+    ],
+    "pattern": "選錯誤／否定題",
+    "basedOn": "k108f-80"
+  },
+  {
+    "id": "newf-28",
+    "source": "模擬新題",
+    "chapter": "retro-prion",
+    "type": "mcq",
+    "stem": "未治療的 HIV 感染自然病程中，下列哪一項描述最正確？",
+    "options": [
+      {
+        "k": "A",
+        "t": "急性期病毒量低、CD4 不變，之後才慢慢上升"
+      },
+      {
+        "k": "B",
+        "t": "急性期病毒量高峰且 CD4 暫時下降，之後進入臨床潛伏期（病毒量降至 set point、CD4 緩慢下降），末期病毒量再上升、CD4 跌破 200"
+      },
+      {
+        "k": "C",
+        "t": "從感染到 AIDS 平均約 6 個月"
+      },
+      {
+        "k": "D",
+        "t": "潛伏期內病毒完全不複製，所以不需要治療"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "三階段（Fig. 54-8）：\n1. **急性期（2–4 週）**：病毒量**高峰**、CD4 暫降，像流感的 mononucleosis-like 症狀；此時傳染力最強而抗體還沒出來（**window period**）。\n2. **臨床潛伏期（平均 8–10 年）**：CTL 把病毒量壓到 **set point**，**CD4 每年掉約 50–100 /μL**。**病毒並沒有停止複製**（淋巴結內持續複製），所以 (D) 錯。\n3. **AIDS 期**：**CD4 < 200**、病毒量回升 → 伺機性感染與腫瘤。\n\n📍 retro-prion 章 §7 病程分期。",
+    "topics": [
+      "HIV 自然病程",
+      "CD4"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "newf-29",
+    "source": "模擬新題",
+    "chapter": "herpes-pox",
+    "type": "mcq",
+    "stem": "HSV-1 與 HSV-2 的潛伏部位分別是？",
+    "options": [
+      {
+        "k": "A",
+        "t": "HSV-1 → 薦腰神經節；HSV-2 → 三叉神經節"
+      },
+      {
+        "k": "B",
+        "t": "HSV-1 → 三叉神經節；HSV-2 → 薦腰神經節"
+      },
+      {
+        "k": "C",
+        "t": "兩者都潛伏在背根神經節"
+      },
+      {
+        "k": "D",
+        "t": "兩者都潛伏在記憶 B 細胞"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "**HSV-1 走上半身 → 三叉神經節（trigeminal ganglion）；HSV-2 走下半身 → 薦腰神經節（lumbosacral ganglion）。**\n\n| | **HSV-1** | **HSV-2** |\n|---|---|---|\n| 傳播 | 口／唾液 | 性行為 |\n| 疾病 | 唇疱疹、牙齦口腔炎、疱疹性咽喉炎、**疱疹性腦炎（顳葉）**、角膜炎 | **生殖器疱疹**、新生兒疱疹（較多） |\n| 潛伏 | **三叉神經節** | **薦腰神經節** |\n\n（VZV 則潛伏在**背根神經節與顱神經節**。）\n\n📍 herpes-pox 章 §4 HSV-1／HSV-2（單純疱疹病毒）。",
+    "topics": [
+      "HSV-1 vs HSV-2",
+      "病毒潛伏"
+    ],
+    "pattern": "選正確／單一概念題",
+    "basedOn": "k108f-67"
+  },
+  {
+    "id": "newf-30",
+    "source": "模擬新題",
+    "chapter": "herpes-pox",
+    "type": "mcq",
+    "stem": "下列關於先天性 CMV 感染的敘述，何者錯誤？",
+    "options": [
+      {
+        "k": "A",
+        "t": "是先天性感染中最常見的病毒原因"
+      },
+      {
+        "k": "B",
+        "t": "典型表現包括感覺神經性聽力喪失、腦室周圍鈣化、肝脾腫大與血小板低下"
+      },
+      {
+        "k": "C",
+        "t": "組織切片可見「貓頭鷹眼」核內包涵體"
+      },
+      {
+        "k": "D",
+        "t": "母親若在懷孕前已有 anti-CMV IgG，胎兒就完全不會被感染"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "(D) 錯：**母親有既存免疫只能「降低」風險，不能完全避免**——CMV 可以**再活化或被不同株再感染（reinfection）**而造成先天感染（雖然症狀通常較輕）。這點和 rubella 不同（rubella 的既存免疫保護力很好）。\n\n⚠️ 先天性 CMV 的聽力喪失**可能出生時正常、之後才出現（late-onset）**，所以需要追蹤。\n\n📍 herpes-pox 章 §7 CMV（巨細胞病毒）。",
+    "topics": [
+      "CMV",
+      "先天性感染 TORCH"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "newf-31",
+    "source": "模擬新題",
+    "chapter": "herpes-pox",
+    "type": "mcq",
+    "stem": "關於 VZV 的疫苗，下列何者錯誤？",
+    "options": [
+      {
+        "k": "A",
+        "t": "水痘疫苗是減毒活疫苗（Oka 株）"
+      },
+      {
+        "k": "B",
+        "t": "帶狀疱疹疫苗的目的是提升既有免疫力，降低再活化與疱疹後神經痛"
+      },
+      {
+        "k": "C",
+        "t": "減毒活疫苗可安全用於懷孕婦女與嚴重免疫低下者"
+      },
+      {
+        "k": "D",
+        "t": "接種水痘疫苗後，疫苗株本身也可能潛伏並在日後再活化"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "(C) 錯：**減毒活疫苗禁用於孕婦與嚴重免疫低下者**（可能造成疫苗株的散播性感染）。這些人暴露後要用 **VZIG（水痘帶狀疱疹免疫球蛋白）** 做被動免疫。\n\n(D) 對（而且常被當成冷知識考）：**疫苗株 Oka 也會潛伏**，少數人日後會有疫苗株造成的帶狀疱疹，但遠比野生株輕微。\n\n📍 herpes-pox 章 §5 VZV（水痘－帶狀疱疹病毒）。",
+    "topics": [
+      "VZV",
+      "疫苗整理"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "newf-32",
+    "source": "模擬新題",
+    "chapter": "herpes-pox",
+    "type": "mcq",
+    "stem": "EBV 進入 B 細胞所用的受體，以及 Burkitt's lymphoma 的典型染色體轉位分別是？",
+    "options": [
+      {
+        "k": "A",
+        "t": "CD4；t(9;22)"
+      },
+      {
+        "k": "B",
+        "t": "CD21（CR2）；t(8;14)"
+      },
+      {
+        "k": "C",
+        "t": "CD19；t(14;18)"
+      },
+      {
+        "k": "D",
+        "t": "P antigen；t(15;17)"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "- **受體：CD21（＝CR2，補體 C3d 受體）**——這也解釋為什麼 EBV 專打 B 細胞。\n- **Burkitt's lymphoma：t(8;14)**，把 **8 號染色體的 c-MYC** 接到 **14 號的 IgH 增強子**下 → MYC 大量表現。\n\n⚠️ 其他轉位別搞混：t(9;22)＝CML（BCR-ABL）、t(14;18)＝follicular lymphoma（BCL-2）、t(15;17)＝APL。\n\nEBV 相關腫瘤：**Burkitt's lymphoma（非洲型與瘧疾共因）、鼻咽癌（南中國／台灣）、Hodgkin's lymphoma、移植後淋巴增生疾病**。\n\n📍 herpes-pox 章 §6 EBV（Epstein-Barr virus）。",
+    "topics": [
+      "EBV",
+      "Burkitt's lymphoma",
+      "腫瘤病毒"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "newf-33",
+    "source": "模擬新題",
+    "chapter": "ortho-paramyxo",
+    "type": "mcq",
+    "stem": "下列三種 neuraminidase inhibitor 與給藥途徑的配對，何者正確？",
+    "options": [
+      {
+        "k": "A",
+        "t": "oseltamivir 吸入、zanamivir 口服、peramivir 靜脈"
+      },
+      {
+        "k": "B",
+        "t": "oseltamivir 口服、zanamivir 吸入、peramivir 靜脈"
+      },
+      {
+        "k": "C",
+        "t": "三者都是口服"
+      },
+      {
+        "k": "D",
+        "t": "oseltamivir 靜脈、zanamivir 口服、peramivir 吸入"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "| 藥 | 途徑 | 備註 |\n|---|---|---|\n| **Oseltamivir（克流感）** | **口服** | 最常用；是 prodrug，需肝臟活化 |\n| **Zanamivir（瑞樂沙）** | **吸入** | 口服吸收差；**氣喘／COPD 慎用**（可能支氣管痙攣） |\n| **Peramivir** | **靜脈** | 單次給藥，適合無法口服或重症者 |\n\n**NA inhibitor 對 influenza A 與 B 都有效**（因為兩者都有 NA），這是它優於 amantadine（只對 A，且抗藥普遍）的地方。發病 **48 小時內**投藥效果最好。\n\n📍 ortho-paramyxo 章 §7 流感治療與疫苗。",
+    "topics": [
+      "抗流感藥物",
+      "NA inhibitor"
+    ],
+    "pattern": "選正確／單一概念題",
+    "basedOn": "k113-opmx-10"
+  },
+  {
+    "id": "newf-34",
+    "source": "模擬新題",
+    "chapter": "ortho-paramyxo",
+    "type": "mcq",
+    "stem": "下列哪一個病毒蛋白是造成 syncytia（多核巨細胞）的直接原因？",
+    "options": [
+      {
+        "k": "A",
+        "t": "流感的 hemagglutinin（HA）"
+      },
+      {
+        "k": "B",
+        "t": "paramyxovirus 的 F protein"
+      },
+      {
+        "k": "C",
+        "t": "流感的 M2 離子通道"
+      },
+      {
+        "k": "D",
+        "t": "paramyxovirus 的 HN protein"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "**F（fusion）protein 讓被感染細胞的膜與鄰近細胞融合 → syncytium（多核巨細胞）。**\n\n臨床意義：\n- **RSV** 的名字就是從 **respiratory syncytial** 來的；重症可見**巨細胞肺炎（giant cell pneumonia）**\n- **麻疹**在淋巴組織形成 **Warthin–Finkeldey 多核巨細胞**\n- 融合讓病毒**細胞到細胞直接傳播，躲過抗體**\n\n⚠️ 分工要記清楚：**paramyxovirus 黏附用 HN／H／G，融合用 F；流感是 HA 一個蛋白兼辦兩件事。**\n\n📍 ortho-paramyxo 章 §8 副黏液病毒總論、§12 呼吸道融合病毒（RSV）。",
+    "topics": [
+      "F protein／HN protein",
+      "syncytia",
+      "RSV"
+    ],
+    "pattern": "選正確／單一概念題",
+    "basedOn": "k113-opmx-25"
+  },
+  {
+    "id": "newf-35",
+    "source": "模擬新題",
+    "chapter": "ortho-paramyxo",
+    "type": "mcq",
+    "stem": "一位 8 歲男童在 7 年前曾感染麻疹，近半年出現人格改變、學習退化、肌抽躍（myoclonic jerks）並逐漸惡化。最可能的診斷是？",
+    "options": [
+      {
+        "k": "A",
+        "t": "急性播散性腦脊髓炎（ADEM）"
+      },
+      {
+        "k": "B",
+        "t": "麻疹包涵體腦炎（MIBE）"
+      },
+      {
+        "k": "C",
+        "t": "亞急性硬化性全腦炎（SSPE）"
+      },
+      {
+        "k": "D",
+        "t": "急性麻疹腦炎（AME）"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "**潛伏 7–10 年 ＋ 人格與智能退化 ＋ 肌抽躍 → SSPE。**\n\n麻疹的四種神經併發症：\n| 名稱 | 發生時間 | 機制／族群 |\n|---|---|---|\n| **AME（急性麻疹腦炎）** | 出疹後數天 | 直接病毒侵犯 |\n| **ADEM** | 出疹後 1–2 週 | **免疫媒介的去髓鞘**（非病毒直接） |\n| **MIBE** | 數月內 | **免疫低下者**，腦內有包涵體 |\n| **SSPE** | **7–10 年後** | 缺陷病毒在腦內持續複製；**2 歲前感染風險最高**；幾乎必死 |\n\n💡 SSPE 是「打麻疹疫苗的最強理由」之一。\n\n📍 ortho-paramyxo 章 §9 麻疹（Measles）的神經併發症。",
+    "topics": [
+      "麻疹併發症",
+      "SSPE"
+    ],
+    "pattern": "臨床情境題"
+  },
+  {
+    "id": "newf-36",
+    "source": "模擬新題",
+    "chapter": "ortho-paramyxo",
+    "type": "mcq",
+    "stem": "Croup（急性喉氣管支氣管炎）的典型三症狀是？",
+    "options": [
+      {
+        "k": "A",
+        "t": "吠叫狀咳嗽、吸氣性哮鳴、聲音沙啞"
+      },
+      {
+        "k": "B",
+        "t": "高燒、流口水、不能平躺"
+      },
+      {
+        "k": "C",
+        "t": "陣發性咳嗽、吸氣哮喘聲、咳後嘔吐"
+      },
+      {
+        "k": "D",
+        "t": "乾咳、呼吸困難、杵狀指"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "**Croup triad ＝ barking cough（像海豹／狗叫）＋ inspiratory stridor（吸氣哮鳴）＋ hoarseness（沙啞）**，典型在夜間加劇；X 光頸部正面可見 **steeple sign（尖塔狀）**。病原首位是 **parainfluenza virus 1、2**。\n\n⚠️ 鑑別：\n- (B) **高燒 ＋ 流口水 ＋ 三腳架姿勢 → 急性會厭炎（Hib，細菌）**，是真正的急症\n- (C) **陣發咳 ＋ inspiratory whoop ＋ 咳後嘔吐 → 百日咳（Bordetella pertussis）**\n\n📍 ortho-paramyxo 章 §11 副流感病毒（HPIV）。",
+    "topics": [
+      "哮吼（croup）",
+      "副流感病毒"
+    ],
+    "pattern": "選正確／單一概念題",
+    "basedOn": "k113-opmx-01"
+  },
+  {
+    "id": "newf-37",
+    "source": "模擬新題",
+    "chapter": "ortho-paramyxo",
+    "type": "mcq",
+    "stem": "關於 MMR 疫苗，下列何者錯誤？",
+    "options": [
+      {
+        "k": "A",
+        "t": "是麻疹、腮腺炎、德國麻疹的三合一減毒活疫苗"
+      },
+      {
+        "k": "B",
+        "t": "懷孕婦女禁用，接種後建議避孕一段時間"
+      },
+      {
+        "k": "C",
+        "t": "嚴重免疫低下者（如正在化療）禁用"
+      },
+      {
+        "k": "D",
+        "t": "因為是減毒活疫苗，所以對雞蛋過敏者絕對禁用"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "(D) 錯：**MMR 是在「雞胚纖維母細胞」培養的，殘餘蛋白極少，對雞蛋過敏「不是」禁忌**；真正和雞蛋有關的是部分**流感疫苗**（而且現在連流感疫苗也不再把蛋過敏列為絕對禁忌，另有細胞培養或重組疫苗可選）。\n\nMMR 的真正禁忌：**懷孕、嚴重免疫低下、對疫苗成分（如 neomycin、gelatin）嚴重過敏**。\n\n📍 ortho-paramyxo 章 §7 流感治療與疫苗（今年的雞蛋培養 vs 細胞培養疫苗株）。",
+    "topics": [
+      "疫苗整理",
+      "MMR"
+    ],
+    "pattern": "選錯誤／否定題",
+    "basedOn": "k113-opmx-21"
+  },
+  {
+    "id": "newf-38",
+    "source": "模擬新題",
+    "chapter": "toga-flavi-hep",
+    "type": "mcq",
+    "stem": "HBV 的 P 蛋白（polymerase）具有多種酵素活性。下列哪一項「不是」它的活性？",
+    "options": [
+      {
+        "k": "A",
+        "t": "RNA-dependent DNA polymerase（反轉錄酶）"
+      },
+      {
+        "k": "B",
+        "t": "DNA-dependent DNA polymerase"
+      },
+      {
+        "k": "C",
+        "t": "RNase H"
+      },
+      {
+        "k": "D",
+        "t": "Integrase（整合酶）"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "**HBV 的 P 蛋白有「反轉錄酶 ＋ DNA 聚合酶 ＋ RNase H ＋ 自己當引子的 terminal protein」四種活性，但「沒有 integrase」。**\n\n這就是為什麼 HBV 雖然用反轉錄，卻**不算反轉錄病毒**——它的基因體在細胞核內以 **cccDNA（episome）**存在，不整合（偶發的整合是意外，與肝癌有關但不是複製必需）。\n\n⚠️ 也因為有反轉錄酶，**lamivudine、tenofovir、entecavir 這些「本來給 HIV 的 NRTI」才能拿來治 B 肝**。\n\n📍 toga-flavi-hep 章 §12 P 蛋白（DNA polymerase）的四種活性、§12 複製（為什麼 DNA 病毒要用反轉錄）。",
+    "topics": [
+      "HBV",
+      "反轉錄病毒定義"
+    ],
+    "pattern": "選錯誤／否定題",
+    "basedOn": "k113-hepa-12"
+  },
+  {
+    "id": "newf-39",
+    "source": "模擬新題",
+    "chapter": "toga-flavi-hep",
+    "type": "mcq",
+    "stem": "關於 HBcAg 與 HBeAg 的比較，下列何者錯誤？",
+    "options": [
+      {
+        "k": "A",
+        "t": "兩者由同一段 precore/core 基因編碼，只是加工與去向不同"
+      },
+      {
+        "k": "B",
+        "t": "HBcAg 是 nucleocapsid 的成分，包在表面抗原裡，所以血中「驗不到」游離的 HBcAg"
+      },
+      {
+        "k": "C",
+        "t": "HBeAg 是可分泌的，血中測得到，代表病毒活躍複製與高傳染力"
+      },
+      {
+        "k": "D",
+        "t": "B 肝疫苗同時含有 HBsAg 與 HBcAg，所以接種後 anti-HBc 會轉陽性"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "(D) 錯：**B 肝疫苗只含重組 HBsAg**，所以接種者**只有 anti-HBs，anti-HBc 永遠陰性**。這正是血清學上區分「打疫苗」與「自然感染痊癒」的關鍵。\n\n| | HBsAg | HBcAg | HBeAg |\n|---|---|---|---|\n| 位置 | 套膜 | **capsid（血中測不到）** | **可分泌** |\n| 意義 | 感染存在 | — | **活躍複製、高傳染力** |\n| 對應抗體的意義 | anti-HBs ＝**免疫** | **anti-HBc ＝ 曾被病毒感染過** | anti-HBe ＝ 複製減弱 |\n\n📍 toga-flavi-hep 章 §12 HBcAg vs HBeAg、§14 B 型肝炎的血清學標記。",
+    "topics": [
+      "HBV 血清學",
+      "HBV 疫苗"
+    ],
+    "pattern": "選錯誤／否定題",
+    "basedOn": "k113-hepa-18"
+  },
+  {
+    "id": "newf-40",
+    "source": "模擬新題",
+    "chapter": "toga-flavi-hep",
+    "type": "mcq",
+    "stem": "關於 C 型肝炎的治療，下列何者正確？",
+    "options": [
+      {
+        "k": "A",
+        "t": "目前仍以長效干擾素加 ribavirin 為首選，治癒率約 50%"
+      },
+      {
+        "k": "B",
+        "t": "直接作用抗病毒藥（DAA）口服 8–12 週可達 95% 以上的持續病毒反應（SVR），等於治癒"
+      },
+      {
+        "k": "C",
+        "t": "因為已有 HCV 疫苗，所以不需要治療"
+      },
+      {
+        "k": "D",
+        "t": "治癒後體內會產生終身保護性抗體，不會再感染"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "**DAA（direct-acting antivirals，如 sofosbuvir、ledipasvir、glecaprevir/pibrentasvir）口服 8–12 週，SVR12 >95%，副作用小**，已完全取代干擾素。台灣健保全面給付。\n\n其他選項為什麼錯：\n- (C) **HCV「沒有」疫苗**——它的 **E2 蛋白有 hypervariable region、而且準種（quasispecies）多變**，疫苗做不出來。\n- (D) **anti-HCV 沒有保護力**，治癒後**還是會再感染**（這也是和 HBV 最大的差別）。\n\n⚠️ HCV 的自然史：**約 70–85% 會慢性化**（比 HBV 高很多），再走向肝硬化與肝癌。\n\n📍 toga-flavi-hep 章 §16 C 型肝炎病毒（HCV）疾病與自然史、診斷治療。",
+    "topics": [
+      "HCV",
+      "抗病毒藥物"
+    ],
+    "pattern": "選正確／單一概念題",
+    "basedOn": "k113-hepa-02"
+  },
+  {
+    "id": "newf-41",
+    "source": "模擬新題",
+    "chapter": "toga-flavi-hep",
+    "type": "mcq",
+    "stem": "關於 E 型肝炎病毒（HEV）的敘述，下列何者錯誤？",
+    "options": [
+      {
+        "k": "A",
+        "t": "無套膜、(＋) ssRNA，糞口傳染，通常是急性自限性肝炎"
+      },
+      {
+        "k": "B",
+        "t": "基因型 3、4 是人畜共通，可經生食豬肉或豬內臟傳染"
+      },
+      {
+        "k": "C",
+        "t": "孕婦（尤其第三孕期）感染的死亡率可高達 20%"
+      },
+      {
+        "k": "D",
+        "t": "和 HBV 一樣會造成慢性帶原與肝癌"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "(D) 錯：**HEV 和 HAV 一樣只造成急性肝炎、不會慢性化、不會肝癌**（例外：器官移植等嚴重免疫低下者偶有慢性 HEV）。\n\nHEV 的兩個必考特點：\n1. **孕婦死亡率高（15–25%，第三孕期最嚴重）**——這是 HEV 最獨特的地方，HAV 沒有。\n2. **基因型 3、4 是人畜共通**（豬），所以先進國家的散發病例多來自生食豬肉／山豬肉；基因型 1、2 只感染人，造成開發中國家的水源性大流行。\n\n📍 toga-flavi-hep 章 §18 E 型肝炎病毒（HEV）、§10 五種肝炎病毒總表。",
+    "topics": [
+      "HEV",
+      "肝炎病毒對照"
+    ],
+    "pattern": "選錯誤／否定題",
+    "basedOn": "k113-hepa-14"
+  },
+  {
+    "id": "newf-42",
+    "source": "模擬新題",
+    "chapter": "toga-flavi-hep",
+    "type": "mcq",
+    "stem": "關於 Zika 病毒，下列何者錯誤？",
+    "options": [
+      {
+        "k": "A",
+        "t": "屬 Flaviviridae，主要由斑蚊（Aedes）傳播"
+      },
+      {
+        "k": "B",
+        "t": "孕婦感染可造成胎兒微腦症（microcephaly）與其他中樞神經異常"
+      },
+      {
+        "k": "C",
+        "t": "可經性行為與輸血傳播，這在蟲媒病毒中相當特殊"
+      },
+      {
+        "k": "D",
+        "t": "感染後必定出現高燒與嚴重出血，死亡率極高"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "(D) 錯：**Zika 約 80% 是無症狀**，有症狀也多半輕微（低燒、紅疹、結膜炎、關節痛），**不是出血熱、死亡率極低**。它可怕的地方在**胎兒影響**與**Guillain–Barré 症候群**，不在急性重症。\n\n(C) 對：**Zika 可經性行為（精液中可存留數月）與輸血傳播**，所以疫區回來的男性建議避孕／安全性行為一段時間——這在蟲媒病毒裡很特別。\n\n⚠️ 對照：**會造成出血熱的 flavivirus 是登革與黃熱病**，不是 Zika。\n\n📍 toga-flavi-hep 章 §8 Zika 病毒（ZIKV）。",
+    "topics": [
+      "Zika",
+      "Flaviviridae"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "newf-43",
+    "source": "模擬新題",
+    "chapter": "toga-flavi-hep",
+    "type": "mcq",
+    "stem": "一位住在養豬場附近的居民，下列哪一項是預防日本腦炎最有效的措施？",
+    "options": [
+      {
+        "k": "A",
+        "t": "接種日本腦炎疫苗並做好防蚊"
+      },
+      {
+        "k": "B",
+        "t": "避免生食豬肉"
+      },
+      {
+        "k": "C",
+        "t": "接種麻疹疫苗"
+      },
+      {
+        "k": "D",
+        "t": "感染後立即服用 oseltamivir"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "**JEV 沒有抗病毒藥，只能靠疫苗 ＋ 防蚊。**台灣的 JE 疫苗自 2017 年起改為**細胞培養活性減毒嵌合型疫苗（Imojev）**，滿 15 個月與 27 個月各一劑。\n\n為什麼不是 (B)：**JEV 不是吃進去的**——傳播鏈是**蚊（三斑家蚊等）↔ 豬（擴大宿主）／水鳥（保存宿主）→ 人**。人是**終端宿主（dead-end host）**，體內病毒量不足以再傳給蚊子。\n\n⚠️ JEV 感染者**大多無症狀（約 1/250 才發病）**，但一旦腦炎，死亡率 20–30%，存活者半數留下神經後遺症。\n\n📍 toga-flavi-hep 章 §6 日本腦炎病毒（JEV）、§9 Arbovirus 感染的治療與防治。",
+    "topics": [
+      "日本腦炎 JEV",
+      "疫苗整理",
+      "蟲媒病毒"
+    ],
+    "pattern": "臨床情境題",
+    "basedOn": "k113-hspx-28"
+  },
+  {
+    "id": "newf-44",
+    "source": "模擬新題",
+    "chapter": "hypersensitivity",
+    "type": "mcq",
+    "stem": "第一型過敏反應中，mast cell 去顆粒釋放的 histamine 對支氣管與血管的作用分別是？",
+    "options": [
+      {
+        "k": "A",
+        "t": "支氣管舒張、血管收縮"
+      },
+      {
+        "k": "B",
+        "t": "支氣管收縮、血管舒張且通透性增加"
+      },
+      {
+        "k": "C",
+        "t": "支氣管收縮、血管收縮"
+      },
+      {
+        "k": "D",
+        "t": "支氣管舒張、血管舒張"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "**支氣管「收縮」、血管「舒張」＋通透性增加** —— 兩個方向相反，是本章最常被考倒的地方。\n\n臨床對應：\n- 支氣管收縮 → **氣喘、呼吸困難**\n- 血管舒張 ＋ 通透性↑ → **低血壓、水腫、蕁麻疹** → 嚴重時 **anaphylactic shock**\n\n所以急救用 **adrenaline**：**β₂ 讓支氣管舒張、α₁ 讓血管收縮**，正好反轉這兩件事。\n\n介質三類：**histamine（預存顆粒）、prostaglandin／leukotriene（新合成，來自 arachidonic acid）、cytokine（晚期）**。\n\n📍 hypersensitivity 章 四型總表（第一型）。",
+    "topics": [
+      "第一型過敏",
+      "histamine"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "newf-45",
+    "source": "模擬新題",
+    "chapter": "hypersensitivity",
+    "type": "mcq",
+    "stem": "為了預防新生兒溶血症（HDN），anti-RhD 抗體（RhoGAM）應該給誰？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Rh(−) 的母親"
+      },
+      {
+        "k": "B",
+        "t": "Rh(＋) 的胎兒或新生兒"
+      },
+      {
+        "k": "C",
+        "t": "Rh(＋) 的母親"
+      },
+      {
+        "k": "D",
+        "t": "Rh(−) 的父親"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "**給 Rh(−) 的母親**（產前 28 週與產後 72 小時內各一劑）。\n\n原理：母親體內的胎兒 Rh(＋) 紅血球**在母親自己產生記憶 B 細胞之前，就先被外來的 anti-RhD 清掉／遮蔽** → 母親不會被致敏 → **下一胎**才安全。\n\n⚠️ 考試陷阱：**不是給胎兒**。給胎兒只會直接溶血，完全反了。\n\nHDN 屬**第二型（IgG 結合細胞表面抗原 → 補體／ADCC → 細胞破壞）**。同型還有**輸血反應、Graves' disease、myasthenia gravis、ITP**。\n\n📍 hypersensitivity 章 四型總表（第二型）、HDN 預防。",
+    "topics": [
+      "第二型過敏",
+      "HDN",
+      "anti-RhD"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "newf-46",
+    "source": "模擬新題",
+    "chapter": "hypersensitivity",
+    "type": "mcq",
+    "stem": "下列關於第三型過敏反應的敘述，何者錯誤？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Arthus reaction 是抗原局部注射後形成免疫複合體的局部反應"
+      },
+      {
+        "k": "B",
+        "t": "血清病（serum sickness）是全身性的免疫複合體疾病"
+      },
+      {
+        "k": "C",
+        "t": "鏈球菌感染後腎絲球腎炎（PSGN）與 SLE 都屬第三型"
+      },
+      {
+        "k": "D",
+        "t": "因為是抗體媒介，所以發病在接觸抗原後數分鐘內，和第一型一樣快"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "(D) 錯：**第三型要先「累積」足夠的抗原–抗體複合體再沉積下來，所以是數小時到數天**（Arthus 約 4–10 小時、血清病約 7–10 天）。只有**第一型是數分鐘**。\n\n四型的時間感：\n| 型 | 時間 |\n|---|---|\n| I | **數分鐘**（immediate） |\n| II | 數小時–數天 |\n| III | **數小時–數天** |\n| IV | **24–72 小時（delayed）** |\n\n第三型的沉積部位決定症狀：**腎（腎炎）、關節（關節痛）、皮膚（蕁麻疹／血管炎）、血管**；**持續性感染**（如 B 肝、瘧疾）也會因抗原不斷供應而造成第三型疾病。\n\n📍 hypersensitivity 章 四型總表（第三型）。",
+    "topics": [
+      "第三型過敏",
+      "免疫複合體"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "newf-47",
+    "source": "模擬新題",
+    "chapter": "hypersensitivity",
+    "type": "mcq",
+    "stem": "肉芽腫（granuloma）中圍繞病原的「epithelioid cell」實際上是哪一種細胞？",
+    "options": [
+      {
+        "k": "A",
+        "t": "上皮細胞"
+      },
+      {
+        "k": "B",
+        "t": "活化的巨噬細胞"
+      },
+      {
+        "k": "C",
+        "t": "漿細胞"
+      },
+      {
+        "k": "D",
+        "t": "肥大細胞"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "**epithelioid cell ＝ 被 TH1 的 IFN-γ 活化、外形變得像上皮的巨噬細胞**（名字只是形容外觀，不是真的上皮）。多個融合後成為 **multinucleated giant cell（Langhans giant cell）**。\n\n肉芽腫的意義：**病原（結核菌、真菌、異物）清不掉時，免疫系統選擇「圍起來」**，屬**第四型（delayed-type）**，由 **TH1 ＋ 巨噬細胞**主導。\n\n第四型的其他例子：**結核菌素皮膚試驗（PPD）、接觸性皮膚炎（鎳、漆樹）、移植排斥**。\n\n📍 hypersensitivity 章 四型總表（第四型）、granuloma。",
+    "topics": [
+      "第四型過敏",
+      "granuloma",
+      "TH1"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "newf-48",
+    "source": "模擬新題",
+    "chapter": "hypersensitivity",
+    "type": "mcq",
+    "stem": "過敏性氣喘的病人體內，哪一組「細胞激素 ＋ 抗體」最具代表性？",
+    "options": [
+      {
+        "k": "A",
+        "t": "IFN-γ ＋ IgG"
+      },
+      {
+        "k": "B",
+        "t": "IL-5 ＋ IgE"
+      },
+      {
+        "k": "C",
+        "t": "IL-2 ＋ IgM"
+      },
+      {
+        "k": "D",
+        "t": "TGF-β ＋ IgA"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "**TH2 路線：IL-4／IL-13 → B 細胞 class switch 成 IgE；IL-5 → 召募並活化嗜酸性球（eosinophil）。**\n\n氣喘的病理就是「**IgE 媒介的立即反應 ＋ eosinophil 造成的晚期發炎與氣道重塑**」，所以：\n- 測 **IgE 與 eosinophil** 當指標\n- 生物製劑直接打這條路：**omalizumab（anti-IgE）、mepolizumab（anti-IL-5）、dupilumab（anti-IL-4Rα）**\n\n⚠️ (A) IFN-γ 是 **TH1**，和過敏相反（TH1／TH2 互相抑制）。\n\n📍 hypersensitivity 章 四型總表（第一型，TH2：IL-4、IL-5、IL-13）。",
+    "topics": [
+      "第一型過敏",
+      "TH2",
+      "IgE"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "newf-49",
+    "source": "模擬新題",
+    "chapter": "hypersensitivity",
+    "type": "mcq",
+    "stem": "「衛生假說（hygiene hypothesis）」要解釋的現象是？",
+    "options": [
+      {
+        "k": "A",
+        "t": "都市環境太乾淨、幼年微生物刺激不足 → 免疫偏向 TH2 → 過敏疾病增加"
+      },
+      {
+        "k": "B",
+        "t": "抗生素濫用造成細菌抗藥性上升"
+      },
+      {
+        "k": "C",
+        "t": "疫苗接種率下降造成傳染病回升"
+      },
+      {
+        "k": "D",
+        "t": "空氣污染直接破壞呼吸道上皮造成氣喘"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "**衛生假說**：幼年期缺乏微生物（與寄生蟲）刺激 → **TH1／Treg 發育不足 → 免疫反應偏向 TH2 → IgE 與過敏疾病增加**。\n\n支持證據：**農場長大的小孩、兄弟姊妹多的小孩、有養寵物的小孩，過敏比例較低**；而都市化程度高的國家過敏盛行率持續上升。\n\n⚠️ 它解釋的是**過敏（與自體免疫）增加**，不是抗藥性或空污。\n\n📍 hypersensitivity 章 Hygiene hypothesis。",
+    "topics": [
+      "衛生假說",
+      "TH1／TH2"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "newf-50",
+    "source": "模擬新題",
+    "chapter": "hypersensitivity",
+    "type": "mcq",
+    "stem": "典型的過敏原（allergen）通常具有下列哪一組特性？",
+    "options": [
+      {
+        "k": "A",
+        "t": "大分子、脂溶性、不穩定、無酵素活性"
+      },
+      {
+        "k": "B",
+        "t": "小分子蛋白、水溶性、分子穩定、常帶酵素活性"
+      },
+      {
+        "k": "C",
+        "t": "多醣類、不可溶、需要 T 細胞協助才能被辨認"
+      },
+      {
+        "k": "D",
+        "t": "核酸、能自行複製"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "過敏原的四個特性（老師講義明列）：**小分子量的蛋白質、水溶性、結構穩定（耐乾燥耐消化）、常具酵素活性**。\n\n為什麼這些特性重要：\n- **小而水溶** → 能從黏膜溶出並穿過上皮\n- **穩定** → 在空氣、灰塵、食物裡存活久（塵蟎糞、花粉）\n- **酵素活性** → **破壞上皮緊密連接**，自己打開進入的路（Der p 1 就是半胱胺酸蛋白酶）\n\n📍 hypersensitivity 章 過敏原特性。",
+    "topics": [
+      "過敏原特性",
+      "第一型過敏"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "newf-51",
+    "source": "模擬新題",
+    "chapter": "hypersensitivity",
+    "type": "mcq",
+    "stem": "下列疾病與過敏反應型別的配對，何者錯誤？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Anaphylaxis → 第一型"
+      },
+      {
+        "k": "B",
+        "t": "Graves' disease → 第二型"
+      },
+      {
+        "k": "C",
+        "t": "鏈球菌感染後腎絲球腎炎（PSGN）→ 第三型"
+      },
+      {
+        "k": "D",
+        "t": "接觸性皮膚炎 → 第二型"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "(D) 錯：**接觸性皮膚炎是第四型（delayed-type）**——小分子（鎳、漆樹的 urushiol）當 **hapten** 接上皮膚蛋白，由 **CD4 TH1 與 CD8 T 細胞**在 **24–72 小時後**造成發炎。\n\n正確配對速記：\n| 型 | 關鍵字 | 例子 |\n|---|---|---|\n| **I** | IgE、mast cell | 氣喘、過敏性鼻炎、**anaphylaxis** |\n| **II** | IgG／IgM **打細胞表面** | 輸血反應、**HDN**、**Graves**、myasthenia gravis |\n| **III** | **免疫複合體沉積** | Arthus、serum sickness、**PSGN**、SLE |\n| **IV** | **T 細胞、延遲** | PPD 試驗、**接觸性皮膚炎**、granuloma、移植排斥 |\n\n📍 hypersensitivity 章 四型總表。",
+    "topics": [
+      "過敏四型",
+      "第四型過敏"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "newf-52",
+    "source": "模擬新題",
+    "chapter": "filo-reo-bunya-arena",
+    "type": "mcq",
+    "stem": "處理疑似伊波拉病毒感染的檢體，需要哪一等級的生物安全實驗室？",
+    "options": [
+      {
+        "k": "A",
+        "t": "BSL-1"
+      },
+      {
+        "k": "B",
+        "t": "BSL-2"
+      },
+      {
+        "k": "C",
+        "t": "BSL-3"
+      },
+      {
+        "k": "D",
+        "t": "BSL-4"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "**Filovirus（Ebola、Marburg）與 Lassa 都要 BSL-4**（最高等級，正壓防護衣、HEPA、獨立排氣）。\n\n⚠️ 百十三共筆特別標出來：**「處理伊波拉需要第三級生物安全實驗室」是錯的**，考過。\n\n對照：**BSL-3** 是結核菌、SARS-CoV-2、JEV、漢他病毒；**BSL-2** 是大多數一般病原。\n\n📍 filo-reo-bunya-arena 章 §3 絲狀病毒（Filoviridae）臨床與診斷。",
+    "topics": [
+      "Filoviridae",
+      "生物安全等級"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "newf-53",
+    "source": "模擬新題",
+    "chapter": "filo-reo-bunya-arena",
+    "type": "mcq",
+    "stem": "關於伊波拉病毒的敘述，下列何者錯誤？",
+    "options": [
+      {
+        "k": "A",
+        "t": "基因體為不分節的 (−) ssRNA，顆粒呈長絲狀"
+      },
+      {
+        "k": "B",
+        "t": "主要經接觸病人的血液、體液與屍體傳染，可以人傳人"
+      },
+      {
+        "k": "C",
+        "t": "顆粒呈子彈型，基因體為 (＋) RNA，主要經腸胃道傳染"
+      },
+      {
+        "k": "D",
+        "t": "感染內皮細胞造成血管通透性增加，並誘發細胞激素風暴"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "(C) 把三個錯誤疊在一起，是百十三共筆整理的考古陷阱大集合：\n- **子彈型是 Rhabdoviridae（狂犬病）**，filovirus 是**長絲狀、常呈 U 形或 6 字形**\n- 基因體是 **(−) ssRNA**，不是 (＋)\n- 主要經**體液接觸**（照顧病人、傳統葬儀擦拭遺體），**不是腸胃道**\n\n⚠️ 另兩個考過的地理陷阱：**「2018 年伊波拉大流行在海地」錯**（都在非洲）、**「南美洲的伊波拉病毒感染」錯**（這題考過兩次）。\n\n📍 filo-reo-bunya-arena 章 §3 絲狀病毒（Filoviridae）分類與結構、致病機轉、流行病學。",
+    "topics": [
+      "Ebola",
+      "Filoviridae"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "newf-54",
+    "source": "模擬新題",
+    "chapter": "filo-reo-bunya-arena",
+    "type": "mcq",
+    "stem": "輪狀病毒的 ISVP（infectious subviral particle）在感染過程中扮演什麼角色？",
+    "options": [
+      {
+        "k": "A",
+        "t": "它是病毒釋出時形成的空殼，沒有感染性"
+      },
+      {
+        "k": "B",
+        "t": "外層 capsid 被腸道蛋白酶部分切除後形成，具高度感染性，能穿入細胞"
+      },
+      {
+        "k": "C",
+        "t": "它是宿主抗體與病毒形成的免疫複合體"
+      },
+      {
+        "k": "D",
+        "t": "它是病毒在細胞核內組裝的中間產物"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "**ISVP ＝ 外層 capsid 的 VP4 被腸道內的蛋白酶（trypsin、chymotrypsin）切成 VP5 與 VP8\\* 之後形成的顆粒**，**感染性反而比完整病毒更高**，因為它更容易穿過細胞膜進入細胞質。\n\n這也解釋了為什麼輪狀病毒**特別適合感染小腸**——腸道的蛋白酶幫它「開鎖」。\n\n進入後：ISVP 把**內核（core）**釋到細胞質，核內的酵素開始轉錄 mRNA，而**雙股 RNA 全程留在 core 裡**（避免被宿主的 dsRNA 感測器發現）。\n\n📍 filo-reo-bunya-arena 章 §4 結構與 ISVP、附著、進入與複製。",
+    "topics": [
+      "Rotavirus",
+      "ISVP",
+      "Reoviridae"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "newf-55",
+    "source": "模擬新題",
+    "chapter": "filo-reo-bunya-arena",
+    "type": "mcq",
+    "stem": "下列 Bunyavirales 的屬與其病媒／疾病配對，何者錯誤？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Orthohantavirus → 齧齒類 → HFRS 與肺症候群"
+      },
+      {
+        "k": "B",
+        "t": "Nairovirus → 蜱 → 克里米亞-剛果出血熱（CCHF）"
+      },
+      {
+        "k": "C",
+        "t": "Phlebovirus → 沙蚅與蚊 → 裂谷熱（RVF）"
+      },
+      {
+        "k": "D",
+        "t": "Orthobunyavirus → 齧齒類 → 拉薩熱"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "(D) 錯兩個地方：**Orthobunyavirus 靠蚊子**（如 La Crosse、California encephalitis），而**拉薩熱是 Arenaviridae 的 Lassa virus（齧齒類）**，根本不在 Bunyavirales。\n\n整個目的大原則：**Bunyavirales 幾乎都是 arbovirus（節肢動物媒介），唯一例外是 Hantavirus（齧齒類）。**\n\n順便記 **Heartland virus**（2012，美國，蜱媒，Phlebovirus 近親），百十三與百十二共筆都有提。\n\n📍 filo-reo-bunya-arena 章 §8 本洋病毒科（Bunyaviridae）概述、流行病學、臨床症候群。",
+    "topics": [
+      "Bunyaviridae",
+      "病媒",
+      "Hantavirus"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "newf-56",
+    "source": "模擬新題",
+    "chapter": "filo-reo-bunya-arena",
+    "type": "mcq",
+    "stem": "沙狀病毒（Arenaviridae）的顆粒在電顯下可見什麼構造，使它得到「arena（沙）」這個名字？",
+    "options": [
+      {
+        "k": "A",
+        "t": "病毒自己編碼的顆粒狀聚合酶"
+      },
+      {
+        "k": "B",
+        "t": "包在顆粒內的宿主核糖體"
+      },
+      {
+        "k": "C",
+        "t": "表面突出的 spike 呈沙粒狀排列"
+      },
+      {
+        "k": "D",
+        "t": "核殼內的鈣鹽結晶"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "**顆粒內包進了宿主的核糖體**，電顯下像撒了沙 → *arena*（拉丁文「沙」）。這是 arenavirus 的**獨門辨識特徵**，也是它和 Bunyavirales 最好分的一點。\n\n百十三共筆的對照題就考這個：**「本洋 vs 沙狀」兩者都人畜共通、都分段、都可能出血熱，差別在沙狀病毒的顆粒內「有」核糖體。**\n\n📍 filo-reo-bunya-arena 章 §9 沙狀病毒（Arenaviridae）結構與複製。",
+    "topics": [
+      "Arenavirus",
+      "病毒構造"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "newf-57",
+    "source": "模擬新題",
+    "chapter": "filo-reo-bunya-arena",
+    "type": "mcq",
+    "stem": "Colorado tick fever（科羅拉多壁蝨熱）的病原及其一個特殊之處是？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Coltivirus；病毒躲在成熟紅血球內部而能長期存在、也能經輸血傳染"
+      },
+      {
+        "k": "B",
+        "t": "Orbivirus；病毒潛伏在神經節"
+      },
+      {
+        "k": "C",
+        "t": "Hantavirus；經齧齒類傳染"
+      },
+      {
+        "k": "D",
+        "t": "Orthoreovirus；經糞口傳染"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "**Coltivirus（Reoviridae）由硬蜱傳播**。特殊之處：**病毒感染紅血球前驅細胞，再留在成熟的紅血球裡**——紅血球沒有 MHC I、也不會凋亡，病毒因此**躲過免疫清除**，可在血中存在數週，**所以能經輸血傳染**。\n\n同科的 **Orbivirus** 則有藍舌病（綿羊）與非洲馬瘟，靠**庫蠓**傳播。\n\n📍 filo-reo-bunya-arena 章 §7 Coltivirus 與 Orbivirus、科羅拉多壁蝨熱、Reoviridae 總表。",
+    "topics": [
+      "Coltivirus",
+      "Reoviridae"
+    ],
+    "pattern": "選正確／單一概念題"
+  }
+]

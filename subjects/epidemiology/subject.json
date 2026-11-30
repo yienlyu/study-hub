@@ -12,10 +12,12 @@
   "questionFiles": [
     "data/questions-kaogu.json",
     "data/questions-k1151.json",
+    "data/questions-quiz.json",
     "data/questions-class.json",
     "data/questions-new.json",
     "data/questions-style.json",
-    "data/questions-k114final.json"
+    "data/questions-k114final.json",
+    "data/questions-kfinal.json"
   ],
   "sources": [
     {
@@ -23,6 +25,18 @@
       "label": "114 期末考古",
       "kind": "exam",
       "pill": "violet"
+    },
+    {
+      "key": "k108f",
+      "label": "108 期末考古",
+      "kind": "exam",
+      "pill": "line"
+    },
+    {
+      "key": "k113w",
+      "label": "113 週考古",
+      "kind": "exam",
+      "pill": "line"
     },
     {
       "key": "k114",
@@ -49,6 +63,12 @@
       "pill": "line"
     },
     {
+      "key": "quiz",
+      "label": "I'm@TMU 練習題",
+      "kind": "class",
+      "pill": "warn"
+    },
+    {
       "key": "class",
       "label": "2026 課堂題",
       "kind": "class",
@@ -70,7 +90,7 @@
   "groups": [
     {
       "title": "期末・分析性流行病學（陳偉仁）W10–",
-      "chapters": ["ecologic-cross", "cohort-cc"]
+      "chapters": ["ecologic-cross", "cohort-cc", "measure-assoc"]
     },
     {
       "title": "期中・概論與傳染病流病 W1–W2",
@@ -141,11 +161,11 @@
       "when": "期末考 12/21（一）9:00–10:20",
       "until": "2027-01-15T23:59+08:00",
       "minutes": 80,
-      "note": "陳偉仁老師 11/20 上課宣布期末考 12/21（一）早上 9:00–10:20（I'm@TMU 還沒公告範圍與配分）。W10–W15 都是分析性流行病學，期末考一定有計算題。目前出已上課的 W10 生態研究與橫斷研究、W11 世代研究與病例對照研究（百十三 114 期末考古＋模擬新題）；之後各章上課後再加入，配分屆時重估。",
+      "note": "陳偉仁老師 11/20 上課宣布期末考 12/21（一）早上 9:00–10:20（I'm@TMU 還沒公告範圍與配分）。W10–W15 都是分析性流行病學，期末考一定有計算題。目前出已上課的 W10 生態研究與橫斷研究、W11 世代研究與病例對照研究、W12 混合研究設計與關聯性測量（百十三 114／108 期末考古、百十三週考古＋模擬新題），三章暫時平均配分；之後各章上課後再加入，配分屆時重估。",
       "sections": [
         {
           "title": "陳偉仁：生態研究與橫斷研究",
-          "points": 50,
+          "points": 34,
           "n": 10,
           "from": [
             "ecologic-cross"
@@ -153,10 +173,18 @@
         },
         {
           "title": "陳偉仁：世代研究與病例對照研究",
-          "points": 50,
+          "points": 33,
           "n": 10,
           "from": [
             "cohort-cc"
+          ]
+        },
+        {
+          "title": "陳偉仁：混合研究設計、RR／OR、AR／PAR",
+          "points": 33,
+          "n": 10,
+          "from": [
+            "measure-assoc"
           ]
         }
       ],
@@ -234,6 +262,14 @@
       "en": "Cohort & Case-control Studies",
       "teacher": "陳偉仁",
       "week": "W11（11/20）",
+      "slides": true
+    },
+    {
+      "id": "measure-assoc",
+      "title": "混合研究設計與關聯性、可預防性的測量",
+      "en": "Hybrid Designs · Measuring Association & Potential for Prevention",
+      "teacher": "陳偉仁",
+      "week": "W12（11/27）",
       "slides": true
     }
   ],

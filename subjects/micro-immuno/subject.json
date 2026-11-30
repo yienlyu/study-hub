@@ -11,7 +11,10 @@
     "data/questions-kaogu.json",
     "data/questions-k114.json",
     "data/questions-kmid.json",
+    "data/questions-kfinal.json",
     "data/questions-new.json",
+    "data/questions-newfinal.json",
+    "data/questions-quiz.json",
     "data/questions-class.json",
     "data/questions-style.json"
   ],
@@ -23,6 +26,7 @@
         "papova-adeno-parvo",
         "picorna-cov",
         "ortho-paramyxo",
+        "filo-reo-bunya-arena",
         "toga-flavi-hep",
         "retro-prion"
       ]
@@ -198,8 +202,50 @@
       "when": "12/23（三）",
       "until": "2026-12-23",
       "minutes": 80,
-      "note": "I'm@TMU 還沒公告期末範圍與配分。依教務系統授課進度表，期末範圍是 W9–W15：病毒各論（11/4–11/20，12 小時）、細菌各論（11/25–12/4，8 小時）、免疫學（12/9–12/18：耐受性與自體免疫、移植、過敏、腫瘤免疫、疫苗，8 小時）。目前題庫只有過敏反應，其他單元上課後再補進來；配分先依時數估（過敏 2/28 小時≈7 分）。",
+      "note": "I'm@TMU 還沒公告期末範圍與配分。依教務系統授課進度表，期末範圍是 W9–W15：病毒各論（11/4–11/20，12 小時）、細菌各論（11/25–12/4，8 小時）、免疫學（12/9–12/18：耐受性與自體免疫、移植、過敏、腫瘤免疫、疫苗，8 小時）。配分先依時數估：病毒各論 12/28≈43 分（七章各約 6 分）、過敏 2/28≈7 分。細菌各論（嗜血桿菌、博德氏菌、分枝桿菌、放線菌、梭菌與厭氧菌、螺旋體／黴漿菌／立克次體／披衣菌）與免疫學其他單元（耐受性與自體免疫、移植、腫瘤免疫、疫苗）還沒有章節，上課後再補進來，所以目前這份模擬考只有 50 分。",
       "sections": [
+        {
+          "title": "疱疹病毒與痘病毒（林良宗）",
+          "points": 6,
+          "n": 6,
+          "from": ["herpes-pox"]
+        },
+        {
+          "title": "乳突、多瘤、腺病毒與微小病毒（林良宗）",
+          "points": 6,
+          "n": 5,
+          "from": ["papova-adeno-parvo"]
+        },
+        {
+          "title": "小 RNA 病毒與冠狀病毒（林良宗）",
+          "points": 6,
+          "n": 5,
+          "from": ["picorna-cov"]
+        },
+        {
+          "title": "正黏液與副黏液病毒（陳玫潔）",
+          "points": 6,
+          "n": 6,
+          "from": ["ortho-paramyxo"]
+        },
+        {
+          "title": "絲狀、呼腸孤、本洋與沙狀病毒（吳珊瑩）",
+          "points": 6,
+          "n": 6,
+          "from": ["filo-reo-bunya-arena"]
+        },
+        {
+          "title": "披衣病毒、黃病毒與肝炎病毒（林良宗）",
+          "points": 6,
+          "n": 6,
+          "from": ["toga-flavi-hep"]
+        },
+        {
+          "title": "反轉錄病毒與普利昂疾病（吳珊瑩）",
+          "points": 7,
+          "n": 6,
+          "from": ["retro-prion"]
+        },
         {
           "title": "過敏反應（李岳倫）",
           "points": 7,
@@ -388,11 +434,19 @@
       "slides": true
     },
     {
+      "id": "filo-reo-bunya-arena",
+      "title": "絲狀、呼腸孤、本洋與沙狀病毒",
+      "en": "Filoviruses, Reoviruses, Bunyaviridae & Arenaviridae",
+      "teacher": "吳珊瑩",
+      "week": "W10-2（11/13）",
+      "slides": true
+    },
+    {
       "id": "toga-flavi-hep",
       "title": "披衣病毒、黃病毒與肝炎病毒",
       "en": "Togaviruses, Flaviviruses & Hepatitis viruses",
       "teacher": "林良宗",
-      "week": "W11-1",
+      "week": "W11-1（11/18）",
       "slides": true
     },
     {
@@ -464,6 +518,12 @@
       "pill": "line"
     },
     {
+      "key": "k108f",
+      "label": "108 期末考古",
+      "kind": "exam",
+      "pill": "violet"
+    },
+    {
       "key": "k110",
       "label": "110 期中考古",
       "kind": "exam",
@@ -486,6 +546,12 @@
       "label": "111 期中考古",
       "kind": "exam",
       "pill": "line"
+    },
+    {
+      "key": "quiz",
+      "label": "I'm@TMU 練習題",
+      "kind": "class",
+      "pill": "warn"
     },
     {
       "key": "class",

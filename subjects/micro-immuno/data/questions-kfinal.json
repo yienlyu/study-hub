@@ -1,0 +1,4060 @@
+[
+  {
+    "id": "k113-opmx-01",
+    "source": "113 考古",
+    "section": "Orthomyxoviridae & Paramyxoviridae",
+    "num": 1,
+    "chapter": "ortho-paramyxo",
+    "type": "mcq",
+    "stem": "Croup with narrowing of airway and sudden swelling of epiglottis and vocal cords in children is usually caused by ＿＿＿.",
+    "options": [
+      {
+        "k": "A",
+        "t": "β-hemolytic streptococci"
+      },
+      {
+        "k": "B",
+        "t": "E. coli"
+      },
+      {
+        "k": "C",
+        "t": "Epstein-Barr virus"
+      },
+      {
+        "k": "D",
+        "t": "Measles virus"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "**答案卡給 (A)**。題幹的重點在 **sudden swelling of epiglottis（急性會厭炎）**——那是**細菌性**的急症，所以在這四個選項裡只有化膿性鏈球菌說得通。\n\n⚠️ 但 croup（哮吼）本身的典型病原是 **parainfluenza virus**（其次 RSV、流感、腺病毒），而這題選項裡根本沒有副流感病毒。百十三共筆的詳解自己也寫「Croup 主要由 Parainfluenza virus 造成」，卻又在 (A) 下面寫「β 溶血性鏈球菌……不會造成 Croup」，**答案卡與詳解互相矛盾**。考試真的遇到就照答案卡選 (A)；但觀念上要記得 croup＝副流感病毒。",
+    "topics": [
+      "哮吼（croup）",
+      "副流感病毒"
+    ],
+    "pattern": "臨床情境題",
+    "note": "百十三共筆答案卡給 (A)，但同一份詳解的敘述支持的是副流感病毒（選項中沒有）。此題答案與詳解在原檔中互相矛盾，請注意。"
+  },
+  {
+    "id": "k113-opmx-02",
+    "source": "113 考古",
+    "section": "Orthomyxoviridae & Paramyxoviridae",
+    "num": 2,
+    "chapter": "ortho-paramyxo",
+    "type": "mcq",
+    "stem": "Mumps is an infection of ＿＿＿.",
+    "options": [
+      {
+        "k": "A",
+        "t": "Parotid gland"
+      },
+      {
+        "k": "B",
+        "t": "Submandibular gland"
+      },
+      {
+        "k": "C",
+        "t": "Sublingual gland"
+      },
+      {
+        "k": "D",
+        "t": "Submandiliary gland"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "腮腺炎病毒（mumps virus）主要感染**腮腺（parotid gland）**，造成單側或雙側腮腺腫大。(B) 頷下腺、(C) 舌下腺也是唾腺，但不是 mumps 的主要位置；(D) 這個腺體名稱是拼錯的，不存在。\n\n📍 ortho-paramyxo 章 §10 腮腺炎（Mumps）。",
+    "topics": [
+      "腮腺炎病毒（mumps）"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "108 期末考古第 43 題同題。"
+  },
+  {
+    "id": "k113-opmx-03",
+    "source": "113 考古",
+    "section": "Orthomyxoviridae & Paramyxoviridae",
+    "num": 3,
+    "chapter": "ortho-paramyxo",
+    "type": "mcq",
+    "stem": "Which of the following diseases spread through respiratory route?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Mumps"
+      },
+      {
+        "k": "B",
+        "t": "Measles"
+      },
+      {
+        "k": "C",
+        "t": "All of the above"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "麻疹與腮腺炎**都是飛沫／呼吸道傳染**。麻疹傳染力極強（R₀ 12–18），腮腺炎靠飛沫與唾液。\n\n📍 ortho-paramyxo 章 §8 副黏液病毒總論。",
+    "topics": [
+      "麻疹",
+      "腮腺炎病毒（mumps）",
+      "傳染途徑"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "108 期末考古第 44 題同概念（選項多了 influenza，答案 D「以上皆是」）。"
+  },
+  {
+    "id": "k113-opmx-04",
+    "source": "113 考古",
+    "section": "Orthomyxoviridae & Paramyxoviridae",
+    "num": 4,
+    "chapter": "ortho-paramyxo",
+    "type": "mcq",
+    "stem": "Which member of the paramyxovirus family can cause very serious croup?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Measles"
+      },
+      {
+        "k": "B",
+        "t": "Metapneumovirus"
+      },
+      {
+        "k": "C",
+        "t": "Hendra"
+      },
+      {
+        "k": "D",
+        "t": "Respiratory syncytial virus（RSV）"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "Croup 最主要是 **parainfluenza virus**；選項裡沒有副流感病毒時，會造成嚴重哮吼的 paramyxovirus 就是 **RSV**（典型造成嬰幼兒細支氣管炎與肺炎，部分個案表現為 croup）。\n\n(A) 麻疹只有少數個案；(B) human metapneumovirus 症狀類似 RSV 但較輕；(C) Hendra 病毒典型是 flu-like、抽搐、昏迷，不是 croup。\n\n📍 ortho-paramyxo 章 §12 呼吸道融合病毒（RSV）、§11 副流感病毒（HPIV）。",
+    "topics": [
+      "RSV",
+      "哮吼（croup）"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "108 期末考古第 45 題同題。"
+  },
+  {
+    "id": "k113-opmx-05",
+    "source": "113 考古",
+    "section": "Orthomyxoviridae & Paramyxoviridae",
+    "num": 5,
+    "chapter": "ortho-paramyxo",
+    "type": "mcq",
+    "stem": "Which of the following lesions is caused by measles?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Koplik spot"
+      },
+      {
+        "k": "B",
+        "t": "Quinsy sore throat"
+      },
+      {
+        "k": "C",
+        "t": "Furuncle"
+      },
+      {
+        "k": "D",
+        "t": "Shingles"
+      },
+      {
+        "k": "E",
+        "t": "Gas gangrene"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "**Koplik spots（柯氏斑）**＝頰黏膜上的藍白色小點，是麻疹**出疹前**的特徵，考試最愛考。\n\n(B) Quinsy（扁桃腺周圍膿瘍）是 *S. pyogenes*；(C) 膿瘡是 *S. aureus*；(D) 帶狀疱疹是 VZV；(E) 氣性壞疽是 *C. perfringens*。\n\n📍 ortho-paramyxo 章 §9 麻疹（Measles）。",
+    "topics": [
+      "麻疹",
+      "Koplik spots"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113-opmx-06",
+    "source": "113 考古",
+    "section": "Orthomyxoviridae & Paramyxoviridae",
+    "num": 6,
+    "chapter": "ortho-paramyxo",
+    "type": "mcq",
+    "stem": "In general, RNA viruses replicate viral RNA in the host cell's cytoplasm EXCEPT ＿＿＿.",
+    "options": [
+      {
+        "k": "A",
+        "t": "Rubella virus"
+      },
+      {
+        "k": "B",
+        "t": "Orthomyxovirus"
+      },
+      {
+        "k": "C",
+        "t": "Paramyxovirus"
+      },
+      {
+        "k": "D",
+        "t": "Flavivirus"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "RNA 病毒**唯一在細胞核複製 RNA 的例外是 orthomyxovirus（流感）**——因為它的 mRNA 需要「搶」宿主 mRNA 的 cap（cap snatching），而宿主的轉錄在核內進行。\n\n⚠️ 這題和本單元第 28 題幾乎一樣，只差 (A) 換成 poliovirus。只要看到「RNA 病毒 … cytoplasm EXCEPT」就選流感。\n\n📍 ortho-paramyxo 章 §4 流感病毒複製。",
+    "topics": [
+      "流感病毒複製",
+      "細胞核 vs 細胞質"
+    ],
+    "pattern": "EXCEPT／除外題"
+  },
+  {
+    "id": "k113-opmx-07",
+    "source": "113 考古",
+    "section": "Orthomyxoviridae & Paramyxoviridae",
+    "num": 7,
+    "chapter": "ortho-paramyxo",
+    "type": "mcq",
+    "stem": "What are the type specific Ag of influenza virus?",
+    "options": [
+      {
+        "k": "A",
+        "t": "viral RNA"
+      },
+      {
+        "k": "B",
+        "t": "viral envelope"
+      },
+      {
+        "k": "C",
+        "t": "viral matrix protein"
+      },
+      {
+        "k": "D",
+        "t": "viral HA (hemagglutinin)"
+      },
+      {
+        "k": "E",
+        "t": "viral NA (neuraminidase)"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "**Type（A／B／C 型）specific antigen ＝ 內部的 M1（matrix）與 NP（nucleoprotein）**；HA／NA 是用來分 **subtype（H1N1、H3N2…）** 的 **strain/subtype specific antigen**。\n\n(B) 套膜來自宿主細胞膜，不是病毒抗原；(D) HA 很多病毒都有（麻疹的 H protein 也是 hemagglutinin）；(E) NA 只有流感有，但它分的是 subtype。\n\n📍 ortho-paramyxo 章 流感分型（type vs subtype）。",
+    "topics": [
+      "流感分型",
+      "M protein／NP"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113-opmx-08",
+    "source": "113 考古",
+    "section": "Orthomyxoviridae & Paramyxoviridae",
+    "num": 8,
+    "chapter": "ortho-paramyxo",
+    "type": "mcq",
+    "stem": "Paramyxoviridae include all the following viruses, EXCEPT ＿＿＿.",
+    "options": [
+      {
+        "k": "A",
+        "t": "Measles virus"
+      },
+      {
+        "k": "B",
+        "t": "German measles"
+      },
+      {
+        "k": "C",
+        "t": "Mumps virus"
+      },
+      {
+        "k": "D",
+        "t": "Respiratory syncytial virus"
+      },
+      {
+        "k": "E",
+        "t": "Nipah virus"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "**German measles＝rubella（德國麻疹）屬 Togaviridae 的 Rubivirus，不是 paramyxovirus。**這是本單元最高頻的陷阱：麻疹（measles／rubeola）是 paramyxovirus，德國麻疹（rubella）是 togavirus。\n\n(E) Nipah 與 Hendra 同屬 *Henipavirus*，是 paramyxovirus。\n\n📍 ortho-paramyxo 章 §8 副黏液病毒總論；麻疹 vs 德國麻疹對照。",
+    "topics": [
+      "Paramyxoviridae 分類",
+      "德國麻疹 rubella"
+    ],
+    "pattern": "EXCEPT／除外題"
+  },
+  {
+    "id": "k113-opmx-09",
+    "source": "113 考古",
+    "section": "Orthomyxoviridae & Paramyxoviridae",
+    "num": 9,
+    "chapter": "ortho-paramyxo",
+    "type": "mcq",
+    "stem": "All of the following viral infection can be prevented by vaccination EXCEPT ＿＿＿.",
+    "options": [
+      {
+        "k": "A",
+        "t": "Japanese encephalitis virus（JEV）"
+      },
+      {
+        "k": "B",
+        "t": "rhinovirus"
+      },
+      {
+        "k": "C",
+        "t": "influenza virus"
+      },
+      {
+        "k": "D",
+        "t": "mumps virus"
+      },
+      {
+        "k": "E",
+        "t": "rubella virus"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "**Rhinovirus 沒有疫苗**：血清型超過 100 種，而且是自限性的小感冒，做疫苗不划算。\n\n其他都有：JEV 疫苗、流感疫苗（每年）、MMR（麻疹／腮腺炎／德國麻疹）。\n\n📍 picorna-cov 章 Rhinovirus；ortho-paramyxo 章 §7 流感治療與疫苗。",
+    "topics": [
+      "疫苗整理",
+      "Rhinovirus"
+    ],
+    "pattern": "EXCEPT／除外題"
+  },
+  {
+    "id": "k113-opmx-10",
+    "source": "113 考古",
+    "section": "Orthomyxoviridae & Paramyxoviridae",
+    "num": 10,
+    "chapter": "ortho-paramyxo",
+    "type": "mcq",
+    "stem": "Amantadine has been used to treat influenza virus type A. What's the anti-viral mechanism?",
+    "options": [
+      {
+        "k": "A",
+        "t": "block viral adsorption"
+      },
+      {
+        "k": "B",
+        "t": "block viral uncoating"
+      },
+      {
+        "k": "C",
+        "t": "block viral RNA replication"
+      },
+      {
+        "k": "D",
+        "t": "block viral protein translation"
+      },
+      {
+        "k": "E",
+        "t": "block viral release and spreading"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "**Amantadine／rimantadine 阻斷 M2 離子通道 → 內體無法酸化 → 病毒無法脫殼（uncoating）**，只對 **influenza A** 有效（B 型沒有 M2）。\n\n⚠️ 別和 (E) 搞混：**阻斷釋出**的是 **neuraminidase inhibitor（oseltamivir／zanamivir／peramivir）**。\n\n⚠️ 百十三共筆的詳解把 (B) 寫成「阻止病毒釋出宿主細胞」，那是筆誤——答案卡選 (B) uncoating 才對。\n\n📍 ortho-paramyxo 章 §7 流感治療與疫苗。",
+    "topics": [
+      "抗流感藥物",
+      "M2 離子通道"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "原詳解把 amantadine 的機制誤寫成「阻止病毒釋出」；答案 (B) 指的是 uncoating（脫殼），這才是正確機制。"
+  },
+  {
+    "id": "k113-opmx-11",
+    "source": "113 考古",
+    "section": "Orthomyxoviridae & Paramyxoviridae",
+    "num": 11,
+    "chapter": "ortho-paramyxo",
+    "type": "mcq",
+    "stem": "Koplik's spots are the clinical symptom of ＿＿＿ infection:",
+    "options": [
+      {
+        "k": "A",
+        "t": "Enterovirus type 71"
+      },
+      {
+        "k": "B",
+        "t": "Measles virus"
+      },
+      {
+        "k": "C",
+        "t": "Dengue fever virus"
+      },
+      {
+        "k": "D",
+        "t": "Chikungunya virus"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "麻疹 = **3C ＋ 1P ＋ Koplik spots**：cough、coryza、conjunctivitis ＋ photophobia，再加頰黏膜的柯氏斑。\n\n📍 ortho-paramyxo 章 §9 麻疹（Measles）。",
+    "topics": [
+      "麻疹",
+      "Koplik spots"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "與本單元第 5 題同一觀念，反向問法。"
+  },
+  {
+    "id": "k113-opmx-12",
+    "source": "113 考古",
+    "section": "Orthomyxoviridae & Paramyxoviridae",
+    "num": 12,
+    "chapter": "ortho-paramyxo",
+    "type": "mcq",
+    "stem": "Animal reservoirs play an important role in the ecology of the following viruses EXCEPT ＿＿＿.",
+    "options": [
+      {
+        "k": "A",
+        "t": "JEV（Japanese encephalitis virus）"
+      },
+      {
+        "k": "B",
+        "t": "Influenza A virus"
+      },
+      {
+        "k": "C",
+        "t": "Influenza B virus"
+      },
+      {
+        "k": "D",
+        "t": "Rabies virus"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "**influenza B 以人為唯一宿主**，所以沒有動物庫、也**不會 antigenic shift**（沒有別的宿主可以重組）。\n\n(A) JEV 的 reservoir 是豬與水鳥；(B) influenza A 感染水禽、家禽、豬、馬、人；(D) 狂犬病是所有哺乳類。\n\n📍 ortho-paramyxo 章 §2 流感病毒簡介與分類。",
+    "topics": [
+      "流感 A／B／C 對照",
+      "人畜共通"
+    ],
+    "pattern": "EXCEPT／除外題"
+  },
+  {
+    "id": "k113-opmx-13",
+    "source": "113 考古",
+    "section": "Orthomyxoviridae & Paramyxoviridae",
+    "num": 13,
+    "chapter": "ortho-paramyxo",
+    "type": "mcq",
+    "stem": "A/Anhui/1/2013 (H7N9) is the subtype of influenza virus isolated in China. What's the original natural host of this influenza virus?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Human"
+      },
+      {
+        "k": "B",
+        "t": "Chicken"
+      },
+      {
+        "k": "C",
+        "t": "Duck"
+      },
+      {
+        "k": "D",
+        "t": "Pig"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "2013 年中國的 **H7N9 是禽（雞）傳人**，主要暴露史是活禽市場。\n\n順便記流感命名規則：**型別／分離地／流水號／年份（HxNx）**，所以 A/Anhui/1/2013 是 2013 年在安徽分離的第 1 株。\n\n📍 ortho-paramyxo 章 §6 抗原變異與命名。",
+    "topics": [
+      "禽流感",
+      "流感命名"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113-opmx-14",
+    "source": "113 考古",
+    "section": "Orthomyxoviridae & Paramyxoviridae",
+    "num": 14,
+    "chapter": "ortho-paramyxo",
+    "type": "mcq",
+    "stem": "The viral genomic RNAs are divided into several segments within the viral particle, EXCEPT:",
+    "options": [
+      {
+        "k": "A",
+        "t": "Influenza A virus"
+      },
+      {
+        "k": "B",
+        "t": "Hantavirus"
+      },
+      {
+        "k": "C",
+        "t": "Lassa fever virus"
+      },
+      {
+        "k": "D",
+        "t": "Ebola virus"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "**分節的負股 RNA 病毒**：influenza A（8 段）、Hantavirus／Bunyavirales（**L、M、S 三段**）、Lassa／Arenavirus（**L、S 兩段**）。**Filovirus（Ebola、Marburg）不分節**。\n\n記法：**絲狀病毒長長一條、不分節**。\n\n📍 ortho-paramyxo 章 §3 流感病毒結構。",
+    "topics": [
+      "分節 RNA 病毒",
+      "Ebola"
+    ],
+    "pattern": "EXCEPT／除外題"
+  },
+  {
+    "id": "k113-opmx-15",
+    "source": "113 考古",
+    "section": "Orthomyxoviridae & Paramyxoviridae",
+    "num": 15,
+    "chapter": "ortho-paramyxo",
+    "type": "mcq",
+    "stem": "Human Paramyxoviridae include all of the following viruses, EXCEPT ＿＿＿.",
+    "options": [
+      {
+        "k": "A",
+        "t": "Measles (Rubeola)"
+      },
+      {
+        "k": "B",
+        "t": "Rubella"
+      },
+      {
+        "k": "C",
+        "t": "Mumps"
+      },
+      {
+        "k": "D",
+        "t": "Parainfluenza virus type I"
+      },
+      {
+        "k": "E",
+        "t": "Respiratory syncytial virus"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "同第 8 題：**Rubella（德國麻疹）＝Togaviridae**，其餘四個都是 paramyxovirus。\n\n⚠️ 注意題目特別把麻疹寫成 **Measles (Rubeola)**，就是要你分清 **rubeola（麻疹）vs rubella（德國麻疹）**。\n\n📍 ortho-paramyxo 章 §8 副黏液病毒總論。",
+    "topics": [
+      "Paramyxoviridae 分類",
+      "rubeola vs rubella"
+    ],
+    "pattern": "EXCEPT／除外題",
+    "note": "與本單元第 8 題幾乎相同，只差選項順序。"
+  },
+  {
+    "id": "k113-opmx-16",
+    "source": "113 考古",
+    "section": "Orthomyxoviridae & Paramyxoviridae",
+    "num": 16,
+    "chapter": "toga-flavi-hep",
+    "type": "mcq",
+    "stem": "Which virus is classified in the same family with Chikungunya virus?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Measles (Rubeola)"
+      },
+      {
+        "k": "B",
+        "t": "DFV (Dengue Fever Virus)"
+      },
+      {
+        "k": "C",
+        "t": "Rubella virus"
+      },
+      {
+        "k": "D",
+        "t": "Lassa fever virus"
+      },
+      {
+        "k": "E",
+        "t": "HCV"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "**Chikungunya（屈公病）與 Rubella 同屬 Togaviridae**：前者是 *Alphavirus*，後者是 *Rubivirus*。\n\n(B) 登革與 (E) HCV 都是 **Flaviviridae**；(D) Lassa 是 Arenaviridae；(A) 麻疹是 Paramyxoviridae。\n\n📍 toga-flavi-hep 章 §1 Togaviridae 與 Flaviviridae 的共同特徵。",
+    "topics": [
+      "Togaviridae",
+      "屈公病",
+      "病毒分類"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113-opmx-17",
+    "source": "113 考古",
+    "section": "Orthomyxoviridae & Paramyxoviridae",
+    "num": 17,
+    "chapter": "toga-flavi-hep",
+    "type": "mcq",
+    "stem": "The infection route of rubella virus is ＿＿＿.",
+    "options": [
+      {
+        "k": "A",
+        "t": "Oral-fecal"
+      },
+      {
+        "k": "B",
+        "t": "Respiratory tract"
+      },
+      {
+        "k": "C",
+        "t": "Sexual activity"
+      },
+      {
+        "k": "D",
+        "t": "Blood infusion"
+      },
+      {
+        "k": "E",
+        "t": "Mosquito bite"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "**德國麻疹走呼吸道飛沫**，和麻疹一樣——這是 Togaviridae 裡的大例外：**同科的 alphavirus（屈公、EEE…）靠蚊子，只有 rubella 靠飛沫**。\n\n另外 rubella 可**垂直傳染**造成先天性德國麻疹症候群（CRS）。\n\n📍 toga-flavi-hep 章 §4 德國麻疹病毒（Rubella virus）。",
+    "topics": [
+      "德國麻疹 rubella",
+      "傳染途徑"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113-opmx-18",
+    "source": "113 考古",
+    "section": "Orthomyxoviridae & Paramyxoviridae",
+    "num": 18,
+    "chapter": "ortho-paramyxo",
+    "type": "mcq",
+    "stem": "Orthomyxovirus 與 Paramyxovirus 有何相同之處？",
+    "options": [
+      {
+        "k": "A",
+        "t": "二者病毒 RNA 皆在受感染的細胞核內製造"
+      },
+      {
+        "k": "B",
+        "t": "皆不具 envelope"
+      },
+      {
+        "k": "C",
+        "t": "皆為 negative RNA genome 病毒"
+      },
+      {
+        "k": "D",
+        "t": "以上皆非"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "兩者的共同點是 **(−) ssRNA ＋ 有套膜 ＋ helical nucleocapsid**。\n\n(A) 錯：**只有 orthomyxovirus 在細胞核**複製，paramyxovirus 在細胞質；(B) 錯：**兩者都有套膜**。\n\n差異點（必背）：orthomyxo **分節（7–8 段）**、有 **NA**、會 antigenic shift；paramyxo **不分節**、有 **F protein 造成 syncytia**、沒有 shift。\n\n📍 ortho-paramyxo 章 §1 兩科先分清楚。",
+    "topics": [
+      "正黏液 vs 副黏液",
+      "負股 RNA 病毒"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113-opmx-19",
+    "source": "113 考古",
+    "section": "Orthomyxoviridae & Paramyxoviridae",
+    "num": 19,
+    "chapter": "ortho-paramyxo",
+    "type": "mcq",
+    "stem": "下列對 orthomyxovirus 的敘述哪一項是錯誤的？",
+    "options": [
+      {
+        "k": "A",
+        "t": "A/Bangkok/1/79（H3N2）是代表 influenza A virus 於民國 79 年 1 月在曼谷分離出來"
+      },
+      {
+        "k": "B",
+        "t": "造成週期性的大流行（periodic pandemics）是因為病毒的 antigen drift（mutation）所造成"
+      },
+      {
+        "k": "C",
+        "t": "感染者體內會對抗病毒之中和性（neutralization）抗體，而此抗體主要為認知病毒上的 nonstructural protein"
+      },
+      {
+        "k": "D",
+        "t": "以上皆非"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "答案是 **(D) 以上皆非**——意思是 **(A)(B)(C) 三個敘述全都錯**：\n\n- (A) 錯兩個地方：**79 是西元 1979 年**（不是民國），而且流水號 1 不代表「1 月」。\n- (B) 錯：**pandemic（大流行）是 antigenic shift（整段 RNA 重組）**；antigenic drift（點突變）造成的是**每年的季節性流行（epidemic）**。\n- (C) 錯：中和抗體認的是**表面的結構蛋白 HA（與 NA）**，不是非結構蛋白。\n\n📍 ortho-paramyxo 章 §6 抗原變異與命名。",
+    "topics": [
+      "antigenic drift vs shift",
+      "流感命名"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "k113-opmx-20",
+    "source": "113 考古",
+    "section": "Orthomyxoviridae & Paramyxoviridae",
+    "num": 20,
+    "chapter": "ortho-paramyxo",
+    "type": "mcq",
+    "stem": "病人感染麻疹病毒（measles virus）時不會出現下列哪一項病症？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Viremia 病毒血症"
+      },
+      {
+        "k": "B",
+        "t": "Koplik spots 柯氏斑"
+      },
+      {
+        "k": "C",
+        "t": "CCC and P（cough, conjunctivitis, coryza, and photophobia）"
+      },
+      {
+        "k": "D",
+        "t": "Bronchitis 支氣管炎"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "麻疹的典型表現是 **3C＋1P → Koplik spots → 全身紅疹**，並經淋巴／血流造成 **viremia**；併發症是**肺炎、中耳炎、腦炎（ADEM／MIBE／SSPE）**。\n\n**「支氣管炎」不是麻疹的典型病症**（那比較像 RSV、副流感）。\n\n📍 ortho-paramyxo 章 §9 麻疹（Measles）。",
+    "topics": [
+      "麻疹",
+      "麻疹併發症"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "k113-opmx-21",
+    "source": "113 考古",
+    "section": "Orthomyxoviridae & Paramyxoviridae",
+    "num": 21,
+    "chapter": "ortho-paramyxo",
+    "type": "mcq",
+    "stem": "下列哪一種病毒無疫苗可用來預防其感染？",
+    "options": [
+      {
+        "k": "A",
+        "t": "respiratory syncytial virus"
+      },
+      {
+        "k": "B",
+        "t": "measles virus"
+      },
+      {
+        "k": "C",
+        "t": "mumps virus"
+      },
+      {
+        "k": "D",
+        "t": "rubella virus"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "(B)(C)(D) 就是 **MMR 三合一疫苗**。**RSV 在教科書上仍列為「無疫苗」**。\n\n⚠️ 但今年要補充：**已有孕婦用 RSV 疫苗（Abrysvo，建議 28–36 週接種）與長效單株抗體 nirsevimab（艾沛兒）**，31 週以下早產兒有健保給付、部分縣市另有補助。考古答案仍選 (A)，但老師上課有提到新進展。\n\n📍 ortho-paramyxo 章 §12 呼吸道融合病毒（RSV）。",
+    "topics": [
+      "RSV",
+      "疫苗整理"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "考古答案 (A) 依教科書「RSV 無疫苗」；實務上 2023 年起已有孕婦疫苗與單株抗體 nirsevimab，本章有補充。"
+  },
+  {
+    "id": "k113-opmx-22",
+    "source": "113 考古",
+    "section": "Orthomyxoviridae & Paramyxoviridae",
+    "num": 22,
+    "chapter": "ortho-paramyxo",
+    "type": "mcq",
+    "stem": "感染下列哪種病毒可能會造成病毒血症（viremia）？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Parainfluenza virus"
+      },
+      {
+        "k": "B",
+        "t": "Mumps virus"
+      },
+      {
+        "k": "C",
+        "t": "Influenza virus A"
+      },
+      {
+        "k": "D",
+        "t": "Respiratory syncytial virus"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "**腮腺炎病毒會造成 viremia**，所以病毒能散播到其他腺體與器官，造成**睪丸炎（orchitis）、卵巢炎、胰臟炎、腦膜炎**。\n\n(A)(C)(D) 流感、副流感、RSV **都只局限在呼吸道上皮**，不進血流。\n\n📍 ortho-paramyxo 章 §10 腮腺炎（Mumps）；呼吸道局限 vs 全身散播。",
+    "topics": [
+      "腮腺炎病毒（mumps）",
+      "病毒血症"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113-opmx-23",
+    "source": "113 考古",
+    "section": "Orthomyxoviridae & Paramyxoviridae",
+    "num": 23,
+    "chapter": "ortho-paramyxo",
+    "type": "mcq",
+    "stem": "在 influenza 中，哪一型會有基因產生 reassortment 的機制而造成病毒的 antigenic shift？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Influenza A virus"
+      },
+      {
+        "k": "B",
+        "t": "Influenza B virus"
+      },
+      {
+        "k": "C",
+        "t": "Influenza C virus"
+      },
+      {
+        "k": "D",
+        "t": "Influenza D virus"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "**只有 influenza A 會 antigenic shift**——因為只有它有廣泛的動物宿主（水禽、豬），不同株可以在同一細胞內交換 RNA 片段（reassortment），一次換掉整段 HA／NA → **pandemic**。\n\nB 型只有人（少數海豹），C 型只有 7 段且症狀輕微，D 型主要在牛。\n\n📍 ortho-paramyxo 章 antigenic shift。",
+    "topics": [
+      "antigenic drift vs shift",
+      "流感 A／B／C 對照"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113-opmx-24",
+    "source": "113 考古",
+    "section": "Orthomyxoviridae & Paramyxoviridae",
+    "num": 24,
+    "chapter": "ortho-paramyxo",
+    "type": "mcq",
+    "stem": "在實驗室診斷 influenza virus 感染與否可用下列哪種方法？",
+    "options": [
+      {
+        "k": "A",
+        "t": "病毒感染 primary monkey kidney cells 並觀察細胞的 CPE 現象"
+      },
+      {
+        "k": "B",
+        "t": "Hemagglutination test"
+      },
+      {
+        "k": "C",
+        "t": "Hemagglutination inhibition"
+      },
+      {
+        "k": "D",
+        "t": "以上皆是"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "三種都是傳統流感診斷法：\n- **細胞培養看 CPE**（primary monkey kidney cell 是流感的標準細胞）\n- **HA test**：病毒的 HA 會凝集紅血球 → 偵測有沒有病毒\n- **HA inhibition（HI）**：病人血清若有中和抗體會**抑制**凝集 → 偵測抗體、也可定 subtype\n\n📍 ortho-paramyxo 章 §5 流感的致病與免疫。",
+    "topics": [
+      "流感實驗診斷",
+      "血球凝集試驗"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113-opmx-25",
+    "source": "113 考古",
+    "section": "Orthomyxoviridae & Paramyxoviridae",
+    "num": 25,
+    "chapter": "ortho-paramyxo",
+    "type": "mcq",
+    "stem": "下列對 paramyxovirus 的敘述哪一項是正確的？",
+    "options": [
+      {
+        "k": "A",
+        "t": "病毒具有八段 RNA segments"
+      },
+      {
+        "k": "B",
+        "t": "血球凝集素（hemagglutinin）具有對被感染細胞進行黏附（attachment）與融合（fusion）的功能"
+      },
+      {
+        "k": "C",
+        "t": "病毒 RNA 在受感染的細胞的細胞質內製造"
+      },
+      {
+        "k": "D",
+        "t": "以上皆是"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "(C) 對：**paramyxovirus 在細胞質複製**（只有 orthomyxovirus 跑進細胞核）。\n\n(A) 錯：**paramyxovirus 不分節**，八段是流感。\n(B) 錯：在 paramyxovirus **黏附靠 HN／H protein、融合靠 F protein**，兩個是不同蛋白；是**流感的 HA 一個蛋白同時負責黏附與融合**。這是最常考錯的分工。\n\n📍 ortho-paramyxo 章 §8 副黏液病毒總論。",
+    "topics": [
+      "F protein／HN protein",
+      "正黏液 vs 副黏液"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113-opmx-26",
+    "source": "113 考古",
+    "section": "Orthomyxoviridae & Paramyxoviridae",
+    "num": 26,
+    "chapter": "ortho-paramyxo",
+    "type": "mcq",
+    "stem": "下列哪一種構造不屬於 orthomyxovirus 所有？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Neuraminidase (NA)"
+      },
+      {
+        "k": "B",
+        "t": "Large protein (L)"
+      },
+      {
+        "k": "C",
+        "t": "Matrix protein (M1)"
+      },
+      {
+        "k": "D",
+        "t": "Membrane protein (M2)"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "**流感沒有 L protein**。L（large）protein 是 **Rhabdoviridae、Paramyxoviridae、Filoviridae 的 RdRp 大次單元**；流感的聚合酶是 **PA／PB1／PB2 三聚體**。\n\n(A) NA 是流感專屬；(C) M1 是 matrix；(D) M2 離子通道只有 influenza A 有（amantadine 的標的）。\n\n📍 ortho-paramyxo 章 §3 流感病毒結構。",
+    "topics": [
+      "流感結構蛋白",
+      "L protein"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "k113-opmx-27",
+    "source": "113 考古",
+    "section": "Orthomyxoviridae & Paramyxoviridae",
+    "num": 27,
+    "chapter": "toga-flavi-hep",
+    "type": "mcq",
+    "stem": "下列何種 RNA 病毒可造成胎兒感染及嚴重的先天性畸形發育？",
+    "options": [
+      {
+        "k": "A",
+        "t": "巨細胞病毒（CMV）"
+      },
+      {
+        "k": "B",
+        "t": "德國麻疹病毒（rubella virus）"
+      },
+      {
+        "k": "C",
+        "t": "人類細小病毒（parvovirus）B19"
+      },
+      {
+        "k": "D",
+        "t": "水痘-帶狀皰疹病毒（VZV）"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "題目限定 **RNA 病毒**，(A) CMV、(C) parvovirus B19、(D) VZV **都是 DNA 病毒**，所以只剩 (B) **rubella**。\n\n先天性德國麻疹症候群（CRS）三大表現：**先天性心臟病、白內障、感覺神經性耳聾**，另有血小板低下與腦室鈣化。\n\n📍 toga-flavi-hep 章 §4 德國麻疹病毒（Rubella virus）。",
+    "topics": [
+      "德國麻疹 rubella",
+      "先天性感染 TORCH"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113-opmx-28",
+    "source": "113 考古",
+    "section": "Orthomyxoviridae & Paramyxoviridae",
+    "num": 28,
+    "chapter": "ortho-paramyxo",
+    "type": "mcq",
+    "stem": "In general, RNA virus replicates viral RNA in the host cell's cytoplasm EXCEPT ＿＿＿.",
+    "options": [
+      {
+        "k": "A",
+        "t": "Poliovirus"
+      },
+      {
+        "k": "B",
+        "t": "Orthomyxovirus"
+      },
+      {
+        "k": "C",
+        "t": "Paramyxovirus"
+      },
+      {
+        "k": "D",
+        "t": "Flavivirus"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "同本單元第 6 題：**orthomyxovirus（流感）是唯一在細胞核複製 RNA 的 RNA 病毒**（cap snatching 需要宿主的核內轉錄）。\n\n📍 ortho-paramyxo 章 §4 流感病毒複製。",
+    "topics": [
+      "流感病毒複製",
+      "細胞核 vs 細胞質"
+    ],
+    "pattern": "EXCEPT／除外題",
+    "note": "與本單元第 6 題相同，只差選項 (A)。"
+  },
+  {
+    "id": "k113-opmx-29",
+    "source": "113 考古",
+    "section": "Orthomyxoviridae & Paramyxoviridae",
+    "num": 29,
+    "chapter": "ortho-paramyxo",
+    "type": "mcq",
+    "stem": "The influenza virus has complicated genetics mainly characterized by which of the following?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Genetic reassortment amongst 8 genes"
+      },
+      {
+        "k": "B",
+        "t": "High levels of recombination"
+      },
+      {
+        "k": "C",
+        "t": "Rapid adsorption and fusion from without via a hydrophobic peptide"
+      },
+      {
+        "k": "D",
+        "t": "High fidelity of RNA replicate enzyme"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "流感基因多樣性的主因是 **8 段 RNA 的重排（reassortment）**。\n\n(B) **reassortment ≠ recombination**：重排是「整段互換」，重組是「段內斷裂接合」，流感走的是前者。\n(D) 剛好相反——RdRp **沒有校正功能、低 fidelity**，所以突變率高（antigenic drift）。\n\n📍 ortho-paramyxo 章 §6 抗原變異與命名。",
+    "topics": [
+      "antigenic drift vs shift",
+      "reassortment"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "108 期末考古第 41 題同題。"
+  },
+  {
+    "id": "k113-opmx-30",
+    "source": "113 考古",
+    "section": "Orthomyxoviridae & Paramyxoviridae",
+    "num": 30,
+    "chapter": "ortho-paramyxo",
+    "type": "mcq",
+    "stem": "The influenza virus is mainly controlled in special “risk” sectors by ＿＿＿.",
+    "options": [
+      {
+        "k": "A",
+        "t": "Hygiene"
+      },
+      {
+        "k": "B",
+        "t": "Vaccination"
+      },
+      {
+        "k": "C",
+        "t": "Antiviral drug"
+      },
+      {
+        "k": "D",
+        "t": "Humanized monoclonal antibody"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "高風險族群（老人、幼兒、慢性病、醫護）的流感防治主力是**每年接種疫苗**。抗病毒藥是**發病後治療／接觸後預防**，不是族群層級的控制手段。\n\n📍 ortho-paramyxo 章 §7 流感治療與疫苗（今年的雞蛋培養 vs 細胞培養株）。",
+    "topics": [
+      "流感疫苗"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "108 期末考古第 42 題同題。"
+  },
+  {
+    "id": "k113-typv-01",
+    "source": "113 考古",
+    "section": "常見典型病毒疾病",
+    "num": 1,
+    "chapter": "herpes-pox",
+    "type": "mcq",
+    "stem": "Chronic latent infection can be caused by following virus, EXCEPT ＿＿＿.",
+    "options": [
+      {
+        "k": "A",
+        "t": "Varicella-zoster virus"
+      },
+      {
+        "k": "B",
+        "t": "Herpes simplex virus"
+      },
+      {
+        "k": "C",
+        "t": "Cytomegalovirus"
+      },
+      {
+        "k": "D",
+        "t": "Measles virus"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "**所有 herpesvirus 都會潛伏（latency）**：VZV 在背根／顱神經節、HSV 在感覺神經節、CMV 在骨髓／單核細胞。\n\n**麻疹是急性感染**，不是潛伏；它的 **SSPE** 是**持續性（persistent）感染**，機制不同（缺陷病毒在腦內長期緩慢複製），不算 latency。\n\n📍 herpes-pox 章 §2 人類疱疹病毒（HHV）總表；ortho-paramyxo 章 §9 麻疹（Measles）的神經併發症。",
+    "topics": [
+      "病毒潛伏",
+      "麻疹"
+    ],
+    "pattern": "EXCEPT／除外題"
+  },
+  {
+    "id": "k113-typv-02",
+    "source": "113 考古",
+    "section": "常見典型病毒疾病",
+    "num": 2,
+    "chapter": "herpes-pox",
+    "type": "mcq",
+    "stem": "Lymphocyte is the major type of infected cells in the patients with infectious diseases of ＿＿＿.",
+    "options": [
+      {
+        "k": "A",
+        "t": "Measles and infectious mononucleosis"
+      },
+      {
+        "k": "B",
+        "t": "Herpes zoster and measles"
+      },
+      {
+        "k": "C",
+        "t": "Chickenpox and genital herpes"
+      },
+      {
+        "k": "D",
+        "t": "Cytomegalovirus and herpes encephalitis"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "會感染**淋巴球**的是：**EBV（傳染性單核球增多症）感染 B 細胞**，以及**麻疹病毒感染呼吸道上皮＋免疫細胞（淋巴球）**。\n\n其他：帶狀疱疹→感覺神經節；水痘→皮膚黏膜；生殖器疱疹→生殖器上皮；CMV→上皮細胞；疱疹腦炎→神經系統。\n\n📍 herpes-pox 章 EBV 段；ortho-paramyxo 章 §9 麻疹（Measles）。",
+    "topics": [
+      "EBV",
+      "麻疹",
+      "病毒標的細胞"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113-typv-03",
+    "source": "113 考古",
+    "section": "常見典型病毒疾病",
+    "num": 3,
+    "chapter": "herpes-pox",
+    "type": "mcq",
+    "stem": "Cowdry type A intranuclear inclusion is found in the squamous epithelial cells in the patients with infection of ＿＿＿.",
+    "options": [
+      {
+        "k": "A",
+        "t": "Cytomegalovirus"
+      },
+      {
+        "k": "B",
+        "t": "Herpes simplex virus"
+      },
+      {
+        "k": "C",
+        "t": "Epstein-Barr virus"
+      },
+      {
+        "k": "D",
+        "t": "SARS coronavirus"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "**Cowdry type A（核內）包涵體 ＋ 多核巨細胞 ＝ HSV／VZV**，用 **Tzanck smear** 看。\n\n包涵體整理（必背）：\n| 病毒 | 包涵體 | 位置 |\n|---|---|---|\n| Poxvirus | **Guarnieri body** | 細胞質 |\n| HSV／VZV | **Cowdry type A** | 細胞核 |\n| CMV | **Owl's eye**（貓頭鷹眼） | 細胞核（＋細胞質） |\n| Measles | **Warthin–Finkeldey** 多核巨細胞 | 核＋細胞質 |\n| Rabies | **Negri body** | 細胞質 |\n\n📍 herpes-pox 章 §4 診斷（Table 53-2）的包涵體整理。",
+    "topics": [
+      "包涵體",
+      "HSV",
+      "Tzanck smear"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113-typv-04",
+    "source": "113 考古",
+    "section": "常見典型病毒疾病",
+    "num": 4,
+    "chapter": "herpes-pox",
+    "type": "mcq",
+    "stem": "Which of the following clinical manifestations are found in the patients with Ramsay Hunt syndrome?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Pyuria"
+      },
+      {
+        "k": "B",
+        "t": "Blindness"
+      },
+      {
+        "k": "C",
+        "t": "productive cough"
+      },
+      {
+        "k": "D",
+        "t": "Facial paralysis"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "**Ramsay Hunt syndrome ＝ VZV 在膝狀神經節（geniculate ganglion）再活化**，造成**顏面神經麻痺 ＋ 外耳道／耳郭水泡 ＋ 耳痛**，可伴聽力障礙與眩暈。\n\n⚠️ 對照：VZV 跑到**三叉神經第一分支**叫 **herpes zoster ophthalmicus**，那個才可能傷到眼睛。\n\n📍 herpes-pox 章 §5 VZV（水痘－帶狀疱疹病毒）。",
+    "topics": [
+      "VZV",
+      "帶狀疱疹併發症"
+    ],
+    "pattern": "臨床情境題"
+  },
+  {
+    "id": "k113-hspx-01",
+    "source": "113 考古",
+    "section": "Herpesvirus & Poxvirus",
+    "num": 1,
+    "chapter": "herpes-pox",
+    "type": "mcq",
+    "stem": "Which of the following statements is false?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Parvovirus B19 is the causative agent of erythema infectiosum known as the “fifth disease”"
+      },
+      {
+        "k": "B",
+        "t": "Large T antigen from SV40 can promote cell growth and transformation"
+      },
+      {
+        "k": "C",
+        "t": "Poxviruses are the smallest DNA viruses that replicate in the nucleus of the host cell"
+      },
+      {
+        "k": "D",
+        "t": "All herpesviruses establish latent infection"
+      },
+      {
+        "k": "E",
+        "t": "Smallpox is transmitted by exposure through inhalation or skin contact"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "(C) **錯兩個地方**：poxvirus 是**最大、最複雜的 DNA 病毒**（不是最小），而且**在細胞質複製**（不是細胞核）。\n- **最小的 DNA 病毒是 parvovirus**。\n- **唯一在細胞質複製的 DNA 病毒就是 poxvirus**（它自備轉錄酶）。\n\n(A) 對：parvovirus B19＝第五病（傳染性紅斑）。兒童五大出疹性疾病：**麻疹、德國麻疹、水痘、玫瑰疹（HHV-6/7）、第五病（B19）**。\n(D) 對：**所有 herpesvirus 都會潛伏**。\n\n📍 herpes-pox 章 §10 痘病毒（Poxviruses）；papova-adeno-parvo 章 §6 Parvovirus B19。",
+    "topics": [
+      "Poxvirus",
+      "最大／最小病毒",
+      "DNA 病毒複製位置"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "k113-hspx-02",
+    "source": "113 考古",
+    "section": "Herpesvirus & Poxvirus",
+    "num": 2,
+    "chapter": "papova-adeno-parvo",
+    "type": "mcq",
+    "stem": "Which of the following viruses is not associated with clinical or experimental oncogenesis?",
+    "options": [
+      {
+        "k": "A",
+        "t": "KSHV"
+      },
+      {
+        "k": "B",
+        "t": "Adenoviruses"
+      },
+      {
+        "k": "C",
+        "t": "HPV-16"
+      },
+      {
+        "k": "D",
+        "t": "CMV"
+      },
+      {
+        "k": "E",
+        "t": "Polyomaviruses"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "**CMV 沒有確立的致癌性**（它造成先天缺陷與伺機性感染，不造成腫瘤）。\n\n其他都有「臨床或實驗上」的致癌關聯：\n- **KSHV（HHV-8）**→ Kaposi's sarcoma（臨床）\n- **HPV-16／18** → 子宮頸癌（臨床）\n- **Adenovirus** → 人類沒有，但**動物實驗會致瘤**（題目寫 clinical **or experimental**）\n- **Polyomavirus（SV40、BK、JC）** → 動物模式致癌\n\n⚠️ Herpesvirus 裡與癌症直接相關的只有 **EBV（鼻咽癌、Burkitt's lymphoma）與 KSHV**。\n\n📍 papova-adeno-parvo 章 §2 為什麼這幾個病毒跟癌症有關。",
+    "topics": [
+      "腫瘤病毒",
+      "KSHV",
+      "HPV"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "k113-hspx-03",
+    "source": "113 考古",
+    "section": "Herpesvirus & Poxvirus",
+    "num": 3,
+    "chapter": "herpes-pox",
+    "type": "mcq",
+    "stem": "Which of the following statements regarding Herpesviruses is false?",
+    "options": [
+      {
+        "k": "A",
+        "t": "The Tzanck smear can show Cowdry Type A inclusion bodies and is used as a diagnostic test for HSV infections"
+      },
+      {
+        "k": "B",
+        "t": "CMV is the most common viral cause of congenital defects"
+      },
+      {
+        "k": "C",
+        "t": "Heterophile antibodies and B cell latency are associated with EBV infection"
+      },
+      {
+        "k": "D",
+        "t": "Population at risk for VZV infection are primarily transplant patients and neonates"
+      },
+      {
+        "k": "E",
+        "t": "HHV-6 and HHV-7 can cause exanthema subitum (sudden rash) in infants (2-12 months)"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "(D) 錯：**VZV 初次感染（水痘）的主要族群是學齡兒童**；新生兒與免疫低下者是**併發重症**的高危族群，不是「主要感染族群」。**移植病人是 CMV 的高危族群**，不是 VZV。\n\n(B) 對：麻疹疫苗普及後，**CMV 取代麻疹成為先天缺陷最常見的病毒原因**。\n(E) 對：HHV-6 多在 2 歲以下、HHV-7 多在 2–5 歲，都造成 **exanthem subitum（玫瑰疹／第六病）**。\n\n📍 herpes-pox 章 §5 VZV、§7 CMV、§8 HHV-6、HHV-7、HHV-8。",
+    "topics": [
+      "VZV",
+      "CMV",
+      "HHV-6／HHV-7"
+    ],
+    "pattern": "選錯誤／否定題",
+    "note": "本單元第 30 題、108 期末考古第 52 題同題。"
+  },
+  {
+    "id": "k113-hspx-04",
+    "source": "113 考古",
+    "section": "Herpesvirus & Poxvirus",
+    "num": 4,
+    "chapter": "herpes-pox",
+    "type": "mcq",
+    "stem": "All of the following statements are true except",
+    "options": [
+      {
+        "k": "A",
+        "t": "CMV causes mononucleosis-like symptoms"
+      },
+      {
+        "k": "B",
+        "t": "HSV-2 infection of the neonate and the fetus by infectious mothers can be potentially fatal"
+      },
+      {
+        "k": "C",
+        "t": "Recurrent VZV infection generally occurs in the form of shingles"
+      },
+      {
+        "k": "D",
+        "t": "Herpesviruses that establish lymphotropic latency include HHV-6 and KSHV"
+      },
+      {
+        "k": "E",
+        "t": "Acyclovir can cure latent HSV (type 1 and type 2) infection"
+      }
+    ],
+    "answer": [
+      "E"
+    ],
+    "explain": "(E) 錯：**acyclovir 只能抑制「正在複製」的病毒，對潛伏的病毒無效**——潛伏期病毒不表現 thymidine kinase、也不複製 DNA，藥物沒有標的。所以 herpesvirus 感染**終身帶原、無法根治**。\n\n(A) 對：CMV 造成 mononucleosis-like syndrome（但 heterophile antibody **陰性**，這是和 EBV 的鑑別點）。\n(C) 對：VZV 再活化＝**shingles（帶狀疱疹）**。\n\n📍 herpes-pox 章 §4 抗疱疹藥、§3 疱疹病毒共同特性。",
+    "topics": [
+      "Acyclovir",
+      "病毒潛伏"
+    ],
+    "pattern": "選錯誤／否定題",
+    "note": "本單元第 31 題、108 期末考古第 53 題同題。"
+  },
+  {
+    "id": "k113-hspx-05",
+    "source": "113 考古",
+    "section": "Herpesvirus & Poxvirus",
+    "num": 5,
+    "chapter": "herpes-pox",
+    "type": "mcq",
+    "stem": "Which of the following statements is false?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Vaccinia is derived from cowpox and is the strain used for smallpox vaccination"
+      },
+      {
+        "k": "B",
+        "t": "Smallpox is transmitted by exposure through inhalation or skin contact"
+      },
+      {
+        "k": "C",
+        "t": "Humans are susceptible to Orf infections"
+      },
+      {
+        "k": "D",
+        "t": "Variola major can be found in monkeys and is also called “Orf”"
+      },
+      {
+        "k": "E",
+        "t": "Molluscum contagiosum infection is transmitted by direct contact and fomites"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "(D) 錯得很徹底：**Orf 是「羊」的 parapoxvirus**（接觸傳染性膿瘡口炎），不是猴子、也不等於 variola major。**Variola major 是天花的重症型，人類是唯一宿主。**\n\n(A) 對：**vaccinia 來自牛痘**，是人類第一個疫苗（Jenner）。\n(C) 對：Orf 是**人畜共通**，接觸病羊會得。\n(E) 對：**molluscum contagiosum（傳染性軟疣）**靠直接接觸與污染物（毛巾、衣物）傳染。\n\n📍 herpes-pox 章 §10 痘病毒（Poxviruses）。",
+    "topics": [
+      "Poxvirus",
+      "Orf",
+      "天花"
+    ],
+    "pattern": "選錯誤／否定題",
+    "note": "本單元第 32 題、108 期末考古第 54 題同題。"
+  },
+  {
+    "id": "k113-hspx-06",
+    "source": "113 考古",
+    "section": "Herpesvirus & Poxvirus",
+    "num": 6,
+    "chapter": "herpes-pox",
+    "type": "mcq",
+    "stem": "Regarding herpesvirus infection, which of the following statements is FALSE?",
+    "options": [
+      {
+        "k": "A",
+        "t": "EBV remains largely latent in memory B cells."
+      },
+      {
+        "k": "B",
+        "t": "Herpesviruses that establish lymphotropic latency include HHV-6 and KSHV."
+      },
+      {
+        "k": "C",
+        "t": "CMV primarily establishes neurotropic latency and causes birth defects."
+      },
+      {
+        "k": "D",
+        "t": "HSV-1 and HSV-2 establish latency in sensory ganglion cells and reactivate to cause skin lesions via nerve paths."
+      },
+      {
+        "k": "E",
+        "t": "Acyclovir is a guanosine analogue that acts as substrate for the viral DNA polymerase."
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "(C) 錯：**CMV 是 lymphotropic（潛伏在單核細胞／骨髓前驅細胞），不是 neurotropic。**\n\n三個亞科的潛伏部位（必背）：\n| 亞科 | 代表 | 潛伏細胞 |\n|---|---|---|\n| **α（neurotropic）** | HSV-1／2、VZV | **感覺神經節** |\n| **β（lymphotropic）** | CMV、HHV-6／7 | 單核細胞／淋巴球 |\n| **γ（lymphoproliferative）** | EBV、KSHV | **B 細胞**（EBV 在 memory B cell） |\n\n📍 herpes-pox 章 §2 人類疱疹病毒（HHV）總表。",
+    "topics": [
+      "Herpesvirus 亞科",
+      "病毒潛伏"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "k113-hspx-07",
+    "source": "113 考古",
+    "section": "Herpesvirus & Poxvirus",
+    "num": 7,
+    "chapter": "herpes-pox",
+    "type": "mcq",
+    "stem": "Which of the following statements is TRUE?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Poxviruses are the smallest DNA viruses that are able to replicate in both the cytoplasm and the nucleus."
+      },
+      {
+        "k": "B",
+        "t": "Orf has its reservoir in humans."
+      },
+      {
+        "k": "C",
+        "t": "Chronic carriers of smallpox include humans and animals."
+      },
+      {
+        "k": "D",
+        "t": "HHV-6 has been associated with certain cancers."
+      },
+      {
+        "k": "E",
+        "t": "Both (B) and (C) are true."
+      }
+    ],
+    "answer": [
+      "B",
+      "D"
+    ],
+    "explain": "⚠️ **這題答案卡給 (B)(D) 兩個**，是原考卷的瑕疵題。\n\n- (D) 對：有研究把 **HHV-6 和部分癌症（如子宮頸癌、淋巴瘤）**連在一起。\n- (B) 「Orf 的 reservoir 在人類」嚴格說**是錯的**（reservoir 是羊、山羊），但百十三共筆的詳解解讀成「Orf 也可以感染人類」而算它對。\n- (A) 錯：poxvirus 是**最大**的 DNA 病毒，而且**只在細胞質**複製。\n- (C) 錯：**天花沒有慢性帶原者，也沒有動物宿主**——這正是它能被疫苗根除的三大理由之一（單一宿主、單一血清型、抗原決定位相同）。\n\n📍 herpes-pox 章 §10 痘病毒（Poxviruses）。",
+    "topics": [
+      "Poxvirus",
+      "Orf",
+      "HHV-6／HHV-7"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "答案卡給 (B)(D) 兩個。(B) 的敘述其實不嚴謹（Orf 的 reservoir 是羊），原詳解把它解讀成「人也會被感染」才算對；此題視為瑕疵題。"
+  },
+  {
+    "id": "k113-hspx-08",
+    "source": "113 考古",
+    "section": "Herpesvirus & Poxvirus",
+    "num": 8,
+    "chapter": "herpes-pox",
+    "type": "mcq",
+    "stem": "Which of the statements is FALSE?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Vaccinia is derived from cowpox and is used for smallpox vaccination."
+      },
+      {
+        "k": "B",
+        "t": "Smallpox has 2 serotypes, Variola major and Variola minor"
+      },
+      {
+        "k": "C",
+        "t": "Humans are susceptible to monkey pox and cowpox infections."
+      },
+      {
+        "k": "D",
+        "t": "Smallpox is transmitted by exposure through inhalation or skin contact."
+      },
+      {
+        "k": "E",
+        "t": "Molluscum contagiosum infection is transmitted by direct contact and fomites."
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "(B) 錯：**天花只有「一種」血清型**；**variola major／minor 是依致病性（死亡率）強弱分型，不是血清型**。\n\n「單一血清型」正是天花能被疫苗根除的關鍵之一——疫苗打一次就涵蓋全部。\n\n(C) 對：猴痘、牛痘都是**人畜共通**。\n\n📍 herpes-pox 章 §10 痘病毒（Poxviruses）。",
+    "topics": [
+      "天花",
+      "Poxvirus"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "k113-hspx-09",
+    "source": "113 考古",
+    "section": "Herpesvirus & Poxvirus",
+    "num": 9,
+    "chapter": "herpes-pox",
+    "type": "mcq",
+    "stem": "A patient's serological test indicates positive anti-EBNA antibody titer. Which of the following statements is TRUE?",
+    "options": [
+      {
+        "k": "A",
+        "t": "It indicates the patient is completely free of the virus, no detectable viral genes in the whole body."
+      },
+      {
+        "k": "B",
+        "t": "It indicates that the patient is undergoing acute infection and should also be positive for heterophile antibodies at the same time."
+      },
+      {
+        "k": "C",
+        "t": "It indicates that the patient has Burkitt's lymphoma."
+      },
+      {
+        "k": "D",
+        "t": "It indicates that the patient may have acquired this viral infection saliva or close oral contact."
+      },
+      {
+        "k": "E",
+        "t": "The patient's infected cells will stain positive for Cowdry Type A inclusion bodies."
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "**anti-EBNA（EBV nuclear antigen 抗體）在感染「痊癒後」才出現，而且終身存在**，代表「過去感染過」。\n\n- (D) 對：EBV 靠**唾液／親密口腔接觸**傳染（kissing disease）。\n- (A) 錯：EBV **終身潛伏在 memory B cell**，不可能「全身都測不到病毒基因」。\n- (B) 錯：**急性期的標記是 anti-VCA IgM ＋ heterophile antibody**；anti-EBNA 是後期。\n- (E) 錯：Cowdry type A 是 **HSV／VZV**，EBV 不是。\n\nEBV 血清學時序：**VCA IgM（急性）→ VCA IgG → EA → EBNA（痊癒後）**。\n\n📍 herpes-pox 章 §6 EBV 血清學（Table 53-4）。",
+    "topics": [
+      "EBV",
+      "EBV 血清學"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113-hspx-10",
+    "source": "113 考古",
+    "section": "Herpesvirus & Poxvirus",
+    "num": 10,
+    "chapter": "herpes-pox",
+    "type": "mcq",
+    "stem": "A 60-year-old man recently underwent organ transplantation and was placed on immunosuppressive therapy following surgery. What virus is a major threat to this patient, and what is the effective antiviral drug that would be used to treat him?",
+    "options": [
+      {
+        "k": "A",
+        "t": "HSV-1 and Acyclovir"
+      },
+      {
+        "k": "B",
+        "t": "VZV and Foscarnet"
+      },
+      {
+        "k": "C",
+        "t": "HIV and Tenofovir"
+      },
+      {
+        "k": "D",
+        "t": "HBV and entecavir"
+      },
+      {
+        "k": "E",
+        "t": "CMV and Ganciclovir"
+      }
+    ],
+    "answer": [
+      "E"
+    ],
+    "explain": "**器官移植 ＋ 免疫抑制劑 → 最怕 CMV**（CMV 肺炎、視網膜炎、腸炎），首選藥是 **ganciclovir**（抗藥時用 foscarnet 或 cidofovir）。\n\n高危族群／藥物對照：\n| 病毒 | 高危族群 | 藥 |\n|---|---|---|\n| HSV-1 | 兒童 | acyclovir |\n| VZV | 學童、老人、免疫低下 | acyclovir、famciclovir、valacyclovir |\n| **CMV** | **新生兒、周產期、AIDS、移植** | **ganciclovir**、cidofovir、foscarnet |\n| HBV | 母嬰垂直 | entecavir、lamivudine、IFN-α |\n\n📍 herpes-pox 章 §7 CMV（巨細胞病毒）、§4 抗疱疹藥。",
+    "topics": [
+      "CMV",
+      "Ganciclovir",
+      "移植後感染"
+    ],
+    "pattern": "臨床情境題"
+  },
+  {
+    "id": "k113-hspx-11",
+    "source": "113 考古",
+    "section": "Herpesvirus & Poxvirus",
+    "num": 11,
+    "chapter": "herpes-pox",
+    "type": "mcq",
+    "stem": "All the following statements are true EXCEPT:",
+    "options": [
+      {
+        "k": "A",
+        "t": "Herpes virus tegument proteins include enzymes that help viral DNA replication and evasion from host immune response."
+      },
+      {
+        "k": "B",
+        "t": "Downey cells are proliferating B cells that have been immortalized by EBV infection."
+      },
+      {
+        "k": "C",
+        "t": "Herpes virus rolling circle replication occurs in the nucleus, which is the same site as viral capsid assembly."
+      },
+      {
+        "k": "D",
+        "t": "Modes of HSV reactivation can include emotional stress such as the one you are having right now while taking this exam."
+      },
+      {
+        "k": "E",
+        "t": "Individuals at risk of CMV infection include neonatal/babies, sexually active people, organ transplant recipients, and immunocompromised patients."
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "(B) 錯：**Downey cell（異型淋巴球）是被活化的「T 細胞」**，它們是為了清除被 EBV 感染的 B 細胞而大量增生的——**不是被 EBV 感染／永生化的 B 細胞**。\n\n這是傳染性單核球增多症最常考的反轉：**病毒感染 B 細胞，血液抹片上看到的異型細胞卻是 T 細胞**。\n\n(C) 對：herpesvirus 用 **rolling circle replication**，DNA 複製與 capsid 組裝**都在細胞核**。\n\n📍 herpes-pox 章 §6 EBV（Epstein-Barr virus）。",
+    "topics": [
+      "EBV",
+      "Downey cell",
+      "傳染性單核球增多症"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "k113-hspx-12",
+    "source": "113 考古",
+    "section": "Herpesvirus & Poxvirus",
+    "num": 12,
+    "chapter": "toga-flavi-hep",
+    "type": "mcq",
+    "stem": "會發生 immune enhancement 的病毒為？（Which of the following has immune enhancement?）",
+    "options": [
+      {
+        "k": "A",
+        "t": "EBV 病毒"
+      },
+      {
+        "k": "B",
+        "t": "日本腦炎病毒（Encephalitis virus）"
+      },
+      {
+        "k": "C",
+        "t": "德國麻疹病毒（Rubella virus）"
+      },
+      {
+        "k": "D",
+        "t": "登革熱病毒（Dengue virus）"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "**ADE（antibody-dependent enhancement）的經典例子就是登革病毒。**\n\n機制：第一次感染某一型登革產生的抗體，遇到**不同血清型**時無法中和，反而用 **Fc 段掛在免疫細胞的 Fc receptor** 上，把病毒「帶」進巨噬細胞 → 病毒量爆增 → **二次感染容易變成登革出血熱（DHF）／登革休克症候群（DSS）**。\n\n📍 toga-flavi-hep 章 §7 登革熱病毒（DENV）、DHF 的致病機轉假說。",
+    "topics": [
+      "登革病毒",
+      "ADE"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "108 期末考古第 61 題同概念。"
+  },
+  {
+    "id": "k113-hspx-13",
+    "source": "113 考古",
+    "section": "Herpesvirus & Poxvirus",
+    "num": 13,
+    "chapter": "herpes-pox",
+    "type": "mcq",
+    "stem": "下列有關 EBV 病毒敘述何者為非？",
+    "options": [
+      {
+        "k": "A",
+        "t": "主要藉唾液傳染"
+      },
+      {
+        "k": "B",
+        "t": "初次感染對象為青少年"
+      },
+      {
+        "k": "C",
+        "t": "與鼻咽癌有密切關係"
+      },
+      {
+        "k": "D",
+        "t": "與肝癌有密切關係"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "(D) 錯：**肝癌是 HBV／HCV**，不是 EBV。\n\nEBV 相關腫瘤：**鼻咽癌（NPC）、Burkitt's lymphoma、Hodgkin's lymphoma、移植後淋巴增生疾病**。\n\n(B) 嚴格說「青少年」只是**典型出現症狀**的年齡（開發中國家大學生親吻傳染），其實中年前 90–95% 的人都感染過，幼兒感染多半無症狀。\n\n📍 herpes-pox 章 §6 EBV（Epstein-Barr virus）。",
+    "topics": [
+      "EBV",
+      "鼻咽癌",
+      "腫瘤病毒"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "k113-hspx-14",
+    "source": "113 考古",
+    "section": "Herpesvirus & Poxvirus",
+    "num": 14,
+    "chapter": "herpes-pox",
+    "type": "mcq",
+    "stem": "已知下列何種病毒會在複製早期產生病毒蛋白來抓住宿主細胞 MHC class I molecule，因而干擾宿主的細胞性免疫反應？",
+    "options": [
+      {
+        "k": "A",
+        "t": "HSV-1"
+      },
+      {
+        "k": "B",
+        "t": "Adenovirus"
+      },
+      {
+        "k": "C",
+        "t": "Vaccinia Virus"
+      },
+      {
+        "k": "D",
+        "t": "Retrovirus"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "**HSV-1 的 ICP47 會阻斷 TAP transporter**，讓病毒胜肽送不進內質網、裝不上 MHC class I → **被感染細胞的 MHC I 表現下降 → 躲過 CTL**。\n\n（adenovirus 的 E3-19K 也會留住 MHC I，但本題答案卡依老師講義選 HSV-1。）\n\n📍 herpes-pox 章 §3 疱疹病毒共同特性；mhc 章 抗原處理與 TAP。",
+    "topics": [
+      "HSV",
+      "免疫逃脫",
+      "MHC class I／TAP"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113-hspx-15",
+    "source": "113 考古",
+    "section": "Herpesvirus & Poxvirus",
+    "num": 15,
+    "chapter": "herpes-pox",
+    "type": "mcq",
+    "stem": "在顯微鏡下觀察可見 Guarnieri inclusion body，可能是以下何種病毒感染？",
+    "options": [
+      {
+        "k": "A",
+        "t": "herpes simplex virus"
+      },
+      {
+        "k": "B",
+        "t": "Poxvirus"
+      },
+      {
+        "k": "C",
+        "t": "Cytomegalovirus"
+      },
+      {
+        "k": "D",
+        "t": "以上皆非"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "**Guarnieri body ＝ poxvirus 在「細胞質」形成的包涵體**（因為 poxvirus 整個複製週期都在細胞質）。\n\n對照：HSV／VZV＝**Cowdry type A（核內）**、CMV＝**owl's eye（核內）**、麻疹＝**Warthin–Finkeldey**、狂犬病＝**Negri body（細胞質）**。\n\n📍 herpes-pox 章 §4 診斷（Table 53-2）的包涵體整理。",
+    "topics": [
+      "包涵體",
+      "Poxvirus"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113-hspx-16",
+    "source": "113 考古",
+    "section": "Herpesvirus & Poxvirus",
+    "num": 16,
+    "chapter": "herpes-pox",
+    "type": "mcq",
+    "stem": "下列何種病毒不能對宿主細胞作長期潛伏性感染？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Herpes simplex virus"
+      },
+      {
+        "k": "B",
+        "t": "EB virus"
+      },
+      {
+        "k": "C",
+        "t": "Rubella virus"
+      },
+      {
+        "k": "D",
+        "t": "Cytomegalovirus"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "(A)(B)(D) 都是 herpesvirus，**全部會潛伏**。**Rubella 是 togavirus，急性感染**（但孕期感染可造成持續性的先天感染，那是另一回事，不算 latency）。\n\n📍 herpes-pox 章 §2 人類疱疹病毒（HHV）總表。",
+    "topics": [
+      "病毒潛伏",
+      "德國麻疹 rubella"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "k113-hspx-17",
+    "source": "113 考古",
+    "section": "Herpesvirus & Poxvirus",
+    "num": 17,
+    "chapter": "herpes-pox",
+    "type": "mcq",
+    "stem": "下列何種疱疹病毒（Herpesvirus）會引起水痘？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Herpes simplex virus"
+      },
+      {
+        "k": "B",
+        "t": "Varicella-zoster virus"
+      },
+      {
+        "k": "C",
+        "t": "Cytomegalovirus"
+      },
+      {
+        "k": "D",
+        "t": "EBV"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "**VZV（HHV-3）**：初次感染＝**水痘（varicella／chickenpox）**，再活化＝**帶狀疱疹（zoster／shingles）**。\n\n八種人類疱疹病毒：HHV-1/2＝HSV-1/2、**HHV-3＝VZV**、HHV-4＝EBV、HHV-5＝CMV、HHV-6/7＝玫瑰疹、HHV-8＝KSHV。\n\n📍 herpes-pox 章 §2 人類疱疹病毒（HHV）總表。",
+    "topics": [
+      "VZV",
+      "HHV 編號"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113-hspx-18",
+    "source": "113 考古",
+    "section": "Herpesvirus & Poxvirus",
+    "num": 18,
+    "chapter": "herpes-pox",
+    "type": "mcq",
+    "stem": "A 25-year-old female was found to have multiple painful vesicles and ulcers on her vulva for several days. No pus discharge or inguinal lymph node enlargement was noticed. The possible clinical diagnosis is",
+    "options": [
+      {
+        "k": "A",
+        "t": "Chancre"
+      },
+      {
+        "k": "B",
+        "t": "Genital Herpes"
+      },
+      {
+        "k": "C",
+        "t": "Gonorrhea"
+      },
+      {
+        "k": "D",
+        "t": "Condyloma lata"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "關鍵是 **painful vesicles（會痛的「水泡」）**：\n- **(B) 生殖器疱疹（HSV-2）→ 多發、會痛的水泡與潰瘍**，✓\n- (A) **chancre（硬性下疳，梅毒第一期）→ 「不痛」的單一潰瘍**，✗\n- (C) 淋病 → 有**膿性分泌物**，題幹說沒有，✗\n- (D) **condyloma lata（梅毒第二期的濕疣）→ 是「疣」不是水泡**，✗\n\n記法：**會痛→疱疹；不痛→梅毒**。\n\n📍 herpes-pox 章 §4 HSV-1／HSV-2（單純疱疹病毒）。",
+    "topics": [
+      "HSV-2",
+      "生殖道潰瘍鑑別"
+    ],
+    "pattern": "臨床情境題"
+  },
+  {
+    "id": "k113-hspx-19",
+    "source": "113 考古",
+    "section": "Herpesvirus & Poxvirus",
+    "num": 19,
+    "chapter": "herpes-pox",
+    "type": "mcq",
+    "stem": "Which of the following statements about cytomegalovirus (CMV) infection is CORRECT?",
+    "options": [
+      {
+        "k": "A",
+        "t": "CMV belongs to paramyxovirus family"
+      },
+      {
+        "k": "B",
+        "t": "In CMV pneumonia, inclusion bodies can present in endothelial cells, alveolar epithelial cells and macrophage"
+      },
+      {
+        "k": "C",
+        "t": "In lung, CMV infection can cause pulmonary lesions such as caseous necrosis"
+      },
+      {
+        "k": "D",
+        "t": "Atypical lymphocytes can appear in the peripheral blood in the patients with CMV infection"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "(B) 對：CMV 肺炎可在**內皮細胞、肺泡上皮、巨噬細胞**看到 **owl's eye 包涵體**（細胞變得巨大，所以叫「巨」細胞病毒）。\n\n- (A) 錯：CMV 是 **β-herpesvirinae**。\n- (C) 錯：**caseous necrosis（乾酪性壞死）是結核**（與部分真菌），不是 CMV。\n- (D) 錯：**異型淋巴球是 EBV 的特徵**；CMV 雖有 mononucleosis-like 症狀，典型血球特徵仍歸 EBV。\n\n📍 herpes-pox 章 §7 CMV（巨細胞病毒）。",
+    "topics": [
+      "CMV",
+      "包涵體"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113-hspx-20",
+    "source": "113 考古",
+    "section": "Herpesvirus & Poxvirus",
+    "num": 20,
+    "chapter": "herpes-pox",
+    "type": "mcq",
+    "stem": "抑制單純疱疹病毒之藥物 acyclovir，其標的為何？（國考）",
+    "options": [
+      {
+        "k": "A",
+        "t": "直接破壞病毒的組成，造成病毒結構解離"
+      },
+      {
+        "k": "B",
+        "t": "阻止病毒從寄主細胞中釋放出來"
+      },
+      {
+        "k": "C",
+        "t": "病毒胸腺激酶（thymidine kinase）"
+      },
+      {
+        "k": "D",
+        "t": "抑制病毒 RNA 合成酶（RNA polymerase）的作用"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "**Acyclovir 的「選擇性」來自病毒自己的 thymidine kinase（TK）。**\n\n機制三步：\n1. acyclovir（guanosine 類似物）進入細胞後，**只有被病毒 TK 磷酸化**成 acyclo-GMP（宿主 TK 效率極低）→ 所以**只有被感染的細胞**會活化藥物；\n2. 宿主 kinase 再接成三磷酸；\n3. acyclo-GTP 被病毒 **DNA polymerase** 當受質插入 → **缺 3'-OH → 鏈終止**。\n\n⚠️ (D) 是 RNA polymerase，疱疹是 DNA 病毒，不對。\n\n📍 herpes-pox 章 §4 抗疱疹藥。",
+    "topics": [
+      "Acyclovir",
+      "抗病毒藥物機制"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113-hspx-21",
+    "source": "113 考古",
+    "section": "Herpesvirus & Poxvirus",
+    "num": 21,
+    "chapter": "papova-adeno-parvo",
+    "type": "mcq",
+    "stem": "下列那一種病毒感染可能引起軍隊中常發生之發燒、咳嗽、喉嚨痛、咽喉炎及頸腺炎（cervical adenitis）等病徵之疾病？（國考）",
+    "options": [
+      {
+        "k": "A",
+        "t": "副流行性感冒病毒（Parainfluenza virus）"
+      },
+      {
+        "k": "B",
+        "t": "人類乳突狀病毒（HPV）"
+      },
+      {
+        "k": "C",
+        "t": "單純疱疹病毒（Herpes simplex virus）"
+      },
+      {
+        "k": "D",
+        "t": "腺病毒（Adenovirus）"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "**軍隊群聚 ＋ 發燒咽喉炎 ＋ 頸部淋巴腺炎 → adenovirus**（**acute respiratory disease, ARD**）。美軍為此有**口服活疫苗（ADV-4、ADV-7）**，是少數只給軍人的疫苗。\n\n(A) 副流感只侷限呼吸道，不造成頸腺炎；(B) HPV 要看到疣；(C) HSV 要看到水泡。\n\n⚠️ 百十三共筆詳解把 adenovirus 寫成「小病毒科的單股 DNA 病毒」是**錯的**——adenovirus 是**無套膜、線狀雙股 DNA、正二十面體、有 fiber**。\n\n📍 papova-adeno-parvo 章 §5 Adenovirus。",
+    "topics": [
+      "Adenovirus",
+      "軍隊群聚感染"
+    ],
+    "pattern": "臨床情境題",
+    "note": "原詳解誤稱 adenovirus 為「小病毒科的單股 DNA 病毒」；正確是無套膜、線狀雙股 DNA（dsDNA）病毒。"
+  },
+  {
+    "id": "k113-hspx-22",
+    "source": "113 考古",
+    "section": "Herpesvirus & Poxvirus",
+    "num": 22,
+    "chapter": "herpes-pox",
+    "type": "mcq",
+    "stem": "下列有關疱疹病毒（Herpesvirus）之敘述，何者錯誤？（國考）",
+    "options": [
+      {
+        "k": "A",
+        "t": "雙股 DNA 病毒"
+      },
+      {
+        "k": "B",
+        "t": "唇部疹（cold sore）主要由第一型單純疱疹病毒（HSV-1）所引起"
+      },
+      {
+        "k": "C",
+        "t": "病毒感染後，病人痊癒，終生免疫，不再犯病"
+      },
+      {
+        "k": "D",
+        "t": "人類疹病毒第八型（HHV-8）感染產生卡波西氏肉瘤（Kaposi's sarcoma）"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "(C) 錯：**疱疹病毒感染後終身潛伏、會再活化**，不是「終生免疫不再犯病」。藥物只能抑制活化。\n\n📍 herpes-pox 章 §3 疱疹病毒共同特性。",
+    "topics": [
+      "Herpesvirus 總論",
+      "病毒潛伏"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "k113-hspx-23",
+    "source": "113 考古",
+    "section": "Herpesvirus & Poxvirus",
+    "num": 23,
+    "chapter": "herpes-pox",
+    "type": "mcq",
+    "stem": "疱疹病毒科（Herpesviridae）成員共通之特性為：（國考）",
+    "options": [
+      {
+        "k": "A",
+        "t": "基因體為雙股環形 DNA"
+      },
+      {
+        "k": "B",
+        "t": "建立潛伏性感染"
+      },
+      {
+        "k": "C",
+        "t": "只在 B 細胞進行複製"
+      },
+      {
+        "k": "D",
+        "t": "病毒顆粒不具套膜（envelope）"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "疱疹病毒科共同特性：**線狀雙股 DNA ＋ 有套膜 ＋ 有 tegument ＋ 正二十面體 capsid ＋ 核內複製與組裝 ＋ 全部會潛伏**。\n\n- (A) 錯：是**線狀**，不是環形（環形雙股 DNA 是 **HPV、polyomavirus**）。\n- (C) 錯：只有 γ 亞科（EBV、KSHV）偏好 B 細胞。\n- (D) 錯：**有套膜**。無套膜的 DNA 病毒是 **adenovirus、papillomavirus、polyomavirus、parvovirus**。\n\n📍 herpes-pox 章 §3 疱疹病毒共同特性。",
+    "topics": [
+      "Herpesvirus 總論",
+      "有無套膜整理"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113-hspx-24",
+    "source": "113 考古",
+    "section": "Herpesvirus & Poxvirus",
+    "num": 24,
+    "chapter": "ortho-paramyxo",
+    "type": "mcq",
+    "stem": "下列何種病毒感染後產生發熱、流鼻涕、咳嗽、流淚、眼結膜充血（conjunctivitis）、頰黏膜上出現小白斑等病徵？（國考）",
+    "options": [
+      {
+        "k": "A",
+        "t": "麻疹病毒（measles virus）"
+      },
+      {
+        "k": "B",
+        "t": "德國麻疹病毒（rubella virus）"
+      },
+      {
+        "k": "C",
+        "t": "單純疱疹病毒 2 型（herpes simplex virus-2）"
+      },
+      {
+        "k": "D",
+        "t": "愛滋病病毒（HIV）"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "**「頰黏膜小白斑」＝Koplik spots ＝ 麻疹**，再加 3C（cough、coryza、conjunctivitis）完全對上。\n\n(B) 德國麻疹的特徵是**耳後淋巴結腫大 ＋ 輕微發燒 ＋ 全身不規則丘疹**，沒有 Koplik spots。\n\n📍 ortho-paramyxo 章 Measles；麻疹 vs 德國麻疹對照。",
+    "topics": [
+      "麻疹",
+      "Koplik spots"
+    ],
+    "pattern": "臨床情境題"
+  },
+  {
+    "id": "k113-hspx-25",
+    "source": "113 考古",
+    "section": "Herpesvirus & Poxvirus",
+    "num": 25,
+    "chapter": "toga-flavi-hep",
+    "type": "mcq",
+    "stem": "某孕婦在懷孕 2 個月時出現發燒、流鼻水、頭疼及全身性丘疹等症狀，於 1 星期後痊癒。8 個月後，順利產下一名男嬰，此男嬰於 20 天後出現血小板低下（thrombocytopenia）、先天性心臟病以及腦室鈣化等病徵，該男嬰經心臟手術後情況不錯。依據以上之敘述，該母親於懷孕 2 個月時可能被何病原所感染？（國考）",
+    "options": [
+      {
+        "k": "A",
+        "t": "巨細胞病毒（cytomegalovirus）"
+      },
+      {
+        "k": "B",
+        "t": "德國麻疹病毒（rubella virus）"
+      },
+      {
+        "k": "C",
+        "t": "流行性感冒病毒 A 型（influenza virus A）"
+      },
+      {
+        "k": "D",
+        "t": "單純疱疹病毒（herpes simplex virus）"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "**懷孕前三個月 ＋ 母親輕微發燒出疹 ＋ 嬰兒「先天性心臟病」→ 先天性德國麻疹症候群（CRS）。**\n\n鑑別關鍵就是**先天性心臟病**：CMV 也會血小板低下與腦室鈣化，但**不造成先天性心臟病**。\n\nCRS 三大典型：**心臟缺陷（PDA）、白內障、感覺神經性耳聾**。\n\n📍 toga-flavi-hep 章 §4 德國麻疹病毒（Rubella virus）。",
+    "topics": [
+      "德國麻疹 rubella",
+      "先天性感染 TORCH"
+    ],
+    "pattern": "臨床情境題"
+  },
+  {
+    "id": "k113-hspx-26",
+    "source": "113 考古",
+    "section": "Herpesvirus & Poxvirus",
+    "num": 26,
+    "chapter": "picorna-cov",
+    "type": "mcq",
+    "stem": "下列何種病毒之基因體為 mRNA？（國考）",
+    "options": [
+      {
+        "k": "A",
+        "t": "流行性感冒病毒（Influenza virus）"
+      },
+      {
+        "k": "B",
+        "t": "冠狀病毒（Coronavirus）"
+      },
+      {
+        "k": "C",
+        "t": "腺病毒（Adenovirus）"
+      },
+      {
+        "k": "D",
+        "t": "疱疹病毒（Herpesvirus）"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "「基因體就是 mRNA」＝**(＋) ssRNA 病毒**，可以直接上核糖體轉譯。選項裡只有 **coronavirus 是 (＋) ssRNA**。\n\n- (A) 流感是 **(−) ssRNA**，要先合成互補股；\n- (C)(D) adenovirus、herpesvirus 都是 **dsDNA**。\n\n📍 picorna-cov 章 Coronaviridae；viruses 章 §3 命名分類、§6 動物病毒的複製。",
+    "topics": [
+      "正股 RNA 病毒",
+      "Coronavirus",
+      "病毒分類"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113-hspx-27",
+    "source": "113 考古",
+    "section": "Herpesvirus & Poxvirus",
+    "num": 27,
+    "chapter": "papova-adeno-parvo",
+    "type": "mcq",
+    "stem": "下列何種 DNA 病毒顆粒具有環狀、雙股 DNA 基因體？（國考）",
+    "options": [
+      {
+        "k": "A",
+        "t": "EB 病毒（Epstein-Barr virus）"
+      },
+      {
+        "k": "B",
+        "t": "人類乳頭狀瘤病毒（Human Papillomavirus）"
+      },
+      {
+        "k": "C",
+        "t": "腺病毒（Adenovirus）"
+      },
+      {
+        "k": "D",
+        "t": "人類細小病毒 B19（Parvovirus B19）"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "**環狀雙股 DNA ＝ HPV 與 polyomavirus（SV40、BK、JC）**。\n\n- (A) EBV：**線狀** dsDNA\n- (C) Adenovirus：**線狀** dsDNA\n- (D) Parvovirus B19：**線狀單股** DNA（最小的 DNA 病毒）\n- （另外 HBV 是**環狀「部分」雙股** DNA）\n\n📍 papova-adeno-parvo 章 §1 分類：四個科一張表。",
+    "topics": [
+      "HPV",
+      "DNA 病毒基因體"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113-hspx-28",
+    "source": "113 考古",
+    "section": "Herpesvirus & Poxvirus",
+    "num": 28,
+    "chapter": "toga-flavi-hep",
+    "type": "mcq",
+    "stem": "某農家飼養了許多家禽（雞、鴨與豬等），隨著夏天的到來經常高溫多雨。家中之老二今年 6 歲，放學回家後開始頭疼、嘔吐，1 天後出現嗜睡，經過 2 至 3 日症狀加劇，嘔吐、意識模糊、抽搐、情緒激動、神智不清以及下肢麻痺等症狀，於 1 星期後退燒，但呈現運動及智能退化的現象。此孩童之病徵是由何病毒感染所引起的？（國考）",
+    "options": [
+      {
+        "k": "A",
+        "t": "疱疹病毒（herpesvirus）"
+      },
+      {
+        "k": "B",
+        "t": "狂犬病病毒（rabies virus）"
+      },
+      {
+        "k": "C",
+        "t": "日本腦炎病毒（Japanese encephalitis virus）"
+      },
+      {
+        "k": "D",
+        "t": "登革病毒（dengue virus）"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "**養豬 ＋ 夏天多雨（蚊子多）＋ 腦炎後留下運動與智能退化 → 日本腦炎。**\n\nJEV 生態鏈：**蚊（三斑家蚊）↔ 豬（擴大宿主）／水鳥（保存宿主）→ 人（終端宿主）**。人不會再傳給蚊子。\n\n- (B) 狂犬病要有**恐水、畏光**與動物咬傷史；\n- (D) 登革靠埃及斑蚊／白線斑蚊，與豬無關，典型是**高燒、肌肉關節痛、出疹**，不是腦炎。\n\n📍 toga-flavi-hep 章 JEV。",
+    "topics": [
+      "日本腦炎 JEV",
+      "蟲媒病毒"
+    ],
+    "pattern": "臨床情境題"
+  },
+  {
+    "id": "k113-hspx-29",
+    "source": "113 考古",
+    "section": "Herpesvirus & Poxvirus",
+    "num": 29,
+    "chapter": "retro-prion",
+    "type": "mcq",
+    "stem": "一位 22 歲的男性最近感到不適，並發覺自己體重驟減 30 磅，最近更發生輕微的發燒等流感症狀，並患有鵝口瘡（thrush），伴隨嚴重而頻繁的腹瀉，此外亦有呼吸困難的現象。經肺部 X 光檢查顯示兩側有浸潤現象，在糞便檢體中測出梨形鞭毛蟲（Giardia）。此患者最可能被何病原感染而造成上述之病徵？（國考）",
+    "options": [
+      {
+        "k": "A",
+        "t": "疱疹病毒（herpesvirus）"
+      },
+      {
+        "k": "B",
+        "t": "細小病毒 B19（parvovirus B19）"
+      },
+      {
+        "k": "C",
+        "t": "人類免疫缺乏病毒（HIV）"
+      },
+      {
+        "k": "D",
+        "t": "流行性感冒病毒（influenza virus）"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "**體重驟減 ＋ 鵝口瘡 ＋ 慢性腹瀉（Giardia）＋ 兩側肺浸潤 → 多重伺機性感染 → AIDS。**\n\nHIV → AIDS 的判定：**CD4⁺ < 200 cells/mm³** 或出現**指標性伺機感染**（鵝口瘡、PCP、結核、帶狀疱疹、CMV 視網膜炎、Kaposi's sarcoma、弓形蟲腦炎）。題幹的兩側肺浸潤最像 **Pneumocystis jirovecii 肺炎（PCP）**。\n\n📍 retro-prion 章 §7 病程分期、§9 伺機性感染。",
+    "topics": [
+      "HIV／AIDS",
+      "伺機性感染"
+    ],
+    "pattern": "臨床情境題"
+  },
+  {
+    "id": "k113-hspx-30",
+    "source": "113 考古",
+    "section": "Herpesvirus & Poxvirus",
+    "num": 30,
+    "chapter": "herpes-pox",
+    "type": "mcq",
+    "stem": "Which of the following statements regarding herpesviruses is FALSE?",
+    "options": [
+      {
+        "k": "A",
+        "t": "The Tzanck smear can show Cowdry Type A inclusion bodies and is used as a diagnostic test for HSV infections"
+      },
+      {
+        "k": "B",
+        "t": "CMV is the most common viral cause of congenital defect."
+      },
+      {
+        "k": "C",
+        "t": "Heterophile antibodies and B cell latency are associated with EBV infection."
+      },
+      {
+        "k": "D",
+        "t": "Populations at risk for VZV infection are primarily transplant patients and neonates."
+      },
+      {
+        "k": "E",
+        "t": "Human herpesvirus 6 (HHV-6) and HHV-7 can cause exanthem subitum in infants (2-12 months)"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "同本單元第 3 題：**VZV 初次感染的主要族群是學齡兒童**；移植病人是 **CMV** 的高危族群。\n\n📍 herpes-pox 章 §5 VZV、§7 CMV。",
+    "topics": [
+      "VZV",
+      "CMV"
+    ],
+    "pattern": "選錯誤／否定題",
+    "note": "與本單元第 3 題相同（重複出現，表示是高頻考點）。"
+  },
+  {
+    "id": "k113-hspx-31",
+    "source": "113 考古",
+    "section": "Herpesvirus & Poxvirus",
+    "num": 31,
+    "chapter": "herpes-pox",
+    "type": "mcq",
+    "stem": "All the following statements are true EXCEPT",
+    "options": [
+      {
+        "k": "A",
+        "t": "CMV causes mononucleosis-like symptoms"
+      },
+      {
+        "k": "B",
+        "t": "HSV-2 infection of the neonate and the fetus by infectious mother can be potentially fatal."
+      },
+      {
+        "k": "C",
+        "t": "Recurrent VZV infection generally occurs in the form of shingle."
+      },
+      {
+        "k": "D",
+        "t": "Herpesviruses that establish lymphotropic latency include HHV-6 and KSHV."
+      },
+      {
+        "k": "E",
+        "t": "Acyclovir can cure latent HSV (type 1 and type 2) infections."
+      }
+    ],
+    "answer": [
+      "E"
+    ],
+    "explain": "同本單元第 4 題：**acyclovir 治不好潛伏感染**——潛伏期的病毒不複製 DNA、也不表現 TK，藥物沒有作用標的。\n\n📍 herpes-pox 章 §4 抗疱疹藥。",
+    "topics": [
+      "Acyclovir",
+      "病毒潛伏"
+    ],
+    "pattern": "選錯誤／否定題",
+    "note": "與本單元第 4 題相同（重複出現，表示是高頻考點）。"
+  },
+  {
+    "id": "k113-hspx-32",
+    "source": "113 考古",
+    "section": "Herpesvirus & Poxvirus",
+    "num": 32,
+    "chapter": "herpes-pox",
+    "type": "mcq",
+    "stem": "Which of the following statements is FALSE?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Vaccinia is derived from cowpox and is the strain used for smallpox vaccination."
+      },
+      {
+        "k": "B",
+        "t": "Smallpox is transmitted by exposure through inhalation or skin contact."
+      },
+      {
+        "k": "C",
+        "t": "Humans are susceptible to Orf infections."
+      },
+      {
+        "k": "D",
+        "t": "Variola major can be found in monkeys and is also called ‘Orf’."
+      },
+      {
+        "k": "E",
+        "t": "Molluscum contagiosum infection is transmitted by direct contact and fomites."
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "同本單元第 5 題：**Orf 是羊（綿羊／山羊）的 parapoxvirus，不是猴子、也不是 variola major。**\n\n📍 herpes-pox 章 §10 痘病毒（Poxviruses）。",
+    "topics": [
+      "Poxvirus",
+      "Orf"
+    ],
+    "pattern": "選錯誤／否定題",
+    "note": "與本單元第 5 題相同（重複出現，表示是高頻考點）。"
+  },
+  {
+    "id": "k113-hspx-33",
+    "source": "113 考古",
+    "section": "Herpesvirus & Poxvirus",
+    "num": 33,
+    "chapter": "picorna-cov",
+    "type": "mcq",
+    "stem": "Which of the following statements about poliovirus is FALSE?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Poliovirus contains a single-stranded, segmented RNA genome."
+      },
+      {
+        "k": "B",
+        "t": "Poliovirus contains RNA that is infectious by itself."
+      },
+      {
+        "k": "C",
+        "t": "Poliovirus is transmitted by the fecal-oral route."
+      },
+      {
+        "k": "D",
+        "t": "Poliovirus can cause a viremia in an infected person."
+      },
+      {
+        "k": "E",
+        "t": "Poliovirus encodes an RNA-dependent RNA polymerase."
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "(A) 錯：**picornavirus 都「不分節」**——單一條 (＋) ssRNA。分節的是流感、bunyavirus、arenavirus、reovirus。\n\n(B) 對：因為是 **(＋) ssRNA，裸露的 RNA 本身就有感染性**（打進細胞就能轉譯出病毒蛋白）。\n(D) 對：小兒麻痺的病程是**腸道淋巴組織複製 → viremia → 少數侵入前角運動神經元造成麻痺**。\n\n📍 picorna-cov 章 Poliovirus。",
+    "topics": [
+      "Poliovirus",
+      "正股 RNA 病毒"
+    ],
+    "pattern": "選錯誤／否定題",
+    "note": "本單元第 37 題、Picornaviruses 單元第 2 題、108 期末考古第 55 題都是同一題。"
+  },
+  {
+    "id": "k113-hspx-34",
+    "source": "113 考古",
+    "section": "Herpesvirus & Poxvirus",
+    "num": 34,
+    "chapter": "picorna-cov",
+    "type": "mcq",
+    "stem": "A five-year-old patient visited the hospital due to the gray vesicles appeared on his palate, tongue, and throat. He also complained about loss of appetite and abdominal pain. Herpangina was suspected according to his symptoms. Which of the following descriptions about the virus is FALSE?",
+    "options": [
+      {
+        "k": "A",
+        "t": "These symptoms can be caused by CVA16 or EV71."
+      },
+      {
+        "k": "B",
+        "t": "This virus can also cause foot-and-mouth disease."
+      },
+      {
+        "k": "C",
+        "t": "Pleurodynia is NOT common in this viral infection."
+      },
+      {
+        "k": "D",
+        "t": "The virus commonly causes the enterovirus outbreaks in Taiwan."
+      },
+      {
+        "k": "E",
+        "t": "Hand sanitizer containing ethanol is NOT effective in destroying the viral structure."
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "(B) 錯：**差一個 H 差很多**——CVA16／EV71 造成的是 **HFMD（hand-foot-and-mouth disease，手足口病）**；**FMD（foot-and-mouth disease，口蹄疫）**的病原是 **Aphthovirus**（同屬 picornaviridae 但不同屬），感染偶蹄類。\n\n(C) 對：**pleurodynia（Bornholm disease）主要是 coxsackie B**，不是 CVA16／EV71。\n(E) 對：**picornavirus 無套膜 → 酒精洗手液沒用**，要用**肥皂勤洗手**或含氯漂白水。\n\n📍 picorna-cov 章 §5 Enterovirus（腸病毒）。",
+    "topics": [
+      "Enterovirus",
+      "EV71",
+      "手足口病"
+    ],
+    "pattern": "臨床情境題",
+    "note": "Picornaviruses 單元第 1 題、108 期末考古第 56 題同題。"
+  },
+  {
+    "id": "k113-hspx-35",
+    "source": "113 考古",
+    "section": "Herpesvirus & Poxvirus",
+    "num": 35,
+    "chapter": "herpes-pox",
+    "type": "mcq",
+    "stem": "Which of the following statements about infectious mononucleosis is CORRECT?",
+    "options": [
+      {
+        "k": "A",
+        "t": "It is a lymphoproliferative disease caused by SARS-associated coronavirus."
+      },
+      {
+        "k": "B",
+        "t": "The causing agent can infect respiratory epithelium in the upper airway."
+      },
+      {
+        "k": "C",
+        "t": "The atypical cells in the peripheral blood are B lymphocytes."
+      },
+      {
+        "k": "D",
+        "t": "Heterophil anti-sheep RBC antibody is produced by infected T lymphocytes."
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "(B) 對：**EBV 先在口咽部上皮細胞複製，再感染 B 細胞**（受體是 **CD21／CR2**）。\n\n- (A) 錯：病原是 **EBV**，不是 SARS-CoV。\n- (C) 錯：**周邊血的異型淋巴球（Downey cell）是 T 細胞**，不是 B 細胞。\n- (D) 錯：**heterophile antibody 是被感染的「B」細胞製造的**（抗羊紅血球抗體，Paul–Bunnell 試驗）。\n\n記法：**病毒住 B 細胞，看到的異型細胞是 T 細胞，抗體還是 B 細胞做的。**\n\n📍 herpes-pox 章 §6 EBV（Epstein-Barr virus）。",
+    "topics": [
+      "EBV",
+      "傳染性單核球增多症"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "108 期末考古第 65 題同題。"
+  },
+  {
+    "id": "k113-hspx-36",
+    "source": "113 考古",
+    "section": "Herpesvirus & Poxvirus",
+    "num": 36,
+    "chapter": "picorna-cov",
+    "type": "mcq",
+    "stem": "Atypical pneumocytes and multinucleated pneumocytes can be observed in the pulmonary infection of patients with",
+    "options": [
+      {
+        "k": "A",
+        "t": "Cytomegalovirus"
+      },
+      {
+        "k": "B",
+        "t": "Severe acute respiratory syndrome (SARS)"
+      },
+      {
+        "k": "C",
+        "t": "Pneumococcus"
+      },
+      {
+        "k": "D",
+        "t": "Pseudomonas"
+      },
+      {
+        "k": "E",
+        "t": "Tuberculosis"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "**SARS 的肺部病理＝瀰漫性肺泡損傷（DAD）＋ 第二型肺細胞增生，變成「非典型、多核」的肺細胞。**\n\n- (A) CMV 肺炎的特徵是**owl's eye 包涵體**；\n- (C)(D) 肺炎鏈球菌、綠膿桿菌造成**化膿性發炎／膿瘍**；\n- (E) 結核是**肉芽腫與乾酪性壞死**。\n\n📍 picorna-cov 章 §8 SARS、MERS、COVID-19 比較。",
+    "topics": [
+      "SARS",
+      "Coronavirus"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "Picornaviruses 單元第 4 題、108 期末考古第 66 題同概念。"
+  },
+  {
+    "id": "k113-hspx-37",
+    "source": "113 考古",
+    "section": "Herpesvirus & Poxvirus",
+    "num": 37,
+    "chapter": "picorna-cov",
+    "type": "mcq",
+    "stem": "Which of the following statements about poliovirus is FALSE?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Poliovirus contains a single-stranded, segmented RNA genome."
+      },
+      {
+        "k": "B",
+        "t": "Poliovirus contains RNA that is infectious by itself."
+      },
+      {
+        "k": "C",
+        "t": "Poliovirus is transmitted by fecal-oral route."
+      },
+      {
+        "k": "D",
+        "t": "Poliovirus may cause viremia in an infected person."
+      },
+      {
+        "k": "E",
+        "t": "Poliovirus encodes an RNA-dependent RNA polymerase."
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "同本單元第 33 題：**poliovirus 的 (＋) ssRNA 不分節。**\n\n📍 picorna-cov 章 Poliovirus。",
+    "topics": [
+      "Poliovirus",
+      "正股 RNA 病毒"
+    ],
+    "pattern": "選錯誤／否定題",
+    "note": "與本單元第 33 題完全相同（同一份考古裡出現兩次，是超高頻考點）。"
+  },
+  {
+    "id": "k113-pico-01",
+    "source": "113 考古",
+    "section": "Picornaviruses and Coronaviruses",
+    "num": 1,
+    "chapter": "picorna-cov",
+    "type": "mcq",
+    "stem": "A five-year-old patient visited the hospital due to gray vesicles appearing on his palate, tongue, and throat. He also complained about loss of appetite and abdominal pain. Herpangina was suspected according to his symptoms. Which of the following descriptions about the virus is false?",
+    "options": [
+      {
+        "k": "A",
+        "t": "These symptoms can be caused by CVA16 or EV71"
+      },
+      {
+        "k": "B",
+        "t": "This virus can also cause foot-and-mouth disease"
+      },
+      {
+        "k": "C",
+        "t": "Pleurodynia is not common in this viral infection"
+      },
+      {
+        "k": "D",
+        "t": "The virus commonly causes enterovirus outbreaks in Taiwan"
+      },
+      {
+        "k": "E",
+        "t": "Hand sanitizer containing ethanol is not effective in destroying the viral structure"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "**看到 herpangina（咽峽炎）就知道在問腸病毒**：會造成咽峽炎的是 **CVA1–10、16、22 與 EV71**。\n\n(B) 錯：**HFMD（手足口病）≠ FMD（口蹄疫）**。口蹄疫是 **Aphthovirus**（同科不同屬），感染偶蹄類。\n(C) 對：**pleurodynia（Bornholm disease，魔鬼的抓握）主要是 coxsackie B**。\n(E) 對：**無套膜 → 酒精無效**，所以腸病毒流行時要「濕搓沖捧擦」肥皂洗手，不是噴酒精。\n\n📍 picorna-cov 章 §5 Enterovirus（腸病毒）。",
+    "topics": [
+      "Enterovirus",
+      "EV71",
+      "手足口病"
+    ],
+    "pattern": "臨床情境題"
+  },
+  {
+    "id": "k113-pico-02",
+    "source": "113 考古",
+    "section": "Picornaviruses and Coronaviruses",
+    "num": 2,
+    "chapter": "picorna-cov",
+    "type": "mcq",
+    "stem": "Which of the following statements about Poliovirus is false?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Poliovirus contains a single-stranded, segmented RNA genome"
+      },
+      {
+        "k": "B",
+        "t": "Poliovirus contains RNA that is infectious by itself"
+      },
+      {
+        "k": "C",
+        "t": "Poliovirus is transmitted by the fecal-oral route"
+      },
+      {
+        "k": "D",
+        "t": "Poliovirus may cause viremia in an infected person"
+      },
+      {
+        "k": "E",
+        "t": "Poliovirus encodes an RNA-dependent RNA polymerase"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "(A) 錯：**poliovirus 的基因體是單一條、不分節的 (＋) ssRNA。**\n\n(B) 對：(＋) ssRNA 先由病毒的 RdRp 複製出 (−) 股做模板，再做出大量 (＋) 股；**裸露的病毒 RNA 自己就有感染性**。\n(E) 對：RNA 病毒要自己編碼 **RdRp**，因為宿主沒有這種酵素。\n\nPicornaviridae 傳染途徑：**Enterovirus／Hepatovirus（HAV）＝糞口；Rhinovirus＝飛沫**。\n\n📍 picorna-cov 章 §4 Poliovirus（小兒麻痺病毒）、§3 Picornaviridae 分類。",
+    "topics": [
+      "Poliovirus",
+      "RdRp"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "k113-pico-03",
+    "source": "113 考古",
+    "section": "Picornaviruses and Coronaviruses",
+    "num": 3,
+    "chapter": "picorna-cov",
+    "type": "mcq",
+    "stem": "Which of the following viruses is transmitted through oral-fecal route and replicates inside the GI tract but often induces neurological complications such as conscious change, persistent fever, neck stiffness and paralysis?",
+    "options": [
+      {
+        "k": "A",
+        "t": "MERS CoV"
+      },
+      {
+        "k": "B",
+        "t": "Enterovirus type 71"
+      },
+      {
+        "k": "C",
+        "t": "JEV (Japanese encephalitis virus)"
+      },
+      {
+        "k": "D",
+        "t": "Zika virus"
+      },
+      {
+        "k": "E",
+        "t": "Hepatitis A virus"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "**糞口傳染 ＋ 在腸道複製 ＋ 常見神經併發症 → EV71。**\n\nEV71 的神經重症：**腦幹腦炎、無菌性腦膜炎、急性肢體麻痺、肺水腫**，是台灣腸病毒重症的主角。\n\n- (A) MERS-CoV 走呼吸道；\n- (C) JEV、(D) Zika 都靠**病媒（蚊子）**；\n- (E) HAV 雖然也是糞口，但**只打肝臟、不影響神經**。\n\n📍 picorna-cov 章 §5 Enterovirus（腸病毒）臨床症候群。",
+    "topics": [
+      "EV71",
+      "腸病毒重症"
+    ],
+    "pattern": "臨床情境題"
+  },
+  {
+    "id": "k113-pico-04",
+    "source": "113 考古",
+    "section": "Picornaviruses and Coronaviruses",
+    "num": 4,
+    "chapter": "picorna-cov",
+    "type": "mcq",
+    "stem": "Presence of atypical pneumocytes is one of microscopic findings in the infectious disease of",
+    "options": [
+      {
+        "k": "A",
+        "t": "Infectious mononucleosis"
+      },
+      {
+        "k": "B",
+        "t": "Chickenpox"
+      },
+      {
+        "k": "C",
+        "t": "SARS"
+      },
+      {
+        "k": "D",
+        "t": "Measles"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "**非典型肺細胞（atypical pneumocytes）＝ SARS**（瀰漫性肺泡損傷 ＋ 第二型肺細胞增生）。\n\n- (A) EBV 打淋巴組織與唾腺；\n- (B) 水痘打皮膚黏膜；\n- (D) 麻疹打呼吸道上皮與免疫細胞（會有 Warthin–Finkeldey 多核巨細胞，但那在淋巴組織）。\n\n📍 picorna-cov 章 §8 SARS、MERS、COVID-19 比較。",
+    "topics": [
+      "SARS",
+      "Coronavirus"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113-pico-05",
+    "source": "113 考古",
+    "section": "Picornaviruses and Coronaviruses",
+    "num": 5,
+    "chapter": "picorna-cov",
+    "type": "mcq",
+    "stem": "SARS virus 的構造特徵為何？",
+    "options": [
+      {
+        "k": "A",
+        "t": "ss. (+) RNA, icosahedron, envelope (+)"
+      },
+      {
+        "k": "B",
+        "t": "ss. (-) RNA, icosahedron, envelope (+)"
+      },
+      {
+        "k": "C",
+        "t": "ss. (+) RNA, helical symmetry, envelope (+)"
+      },
+      {
+        "k": "D",
+        "t": "ss. (-) RNA, helical symmetry, envelope (+)"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "冠狀病毒＝**(＋) ssRNA ＋ helical nucleocapsid ＋ 有套膜**，套膜上有 **spike（S）** 突出，電顯下像皇冠。\n\n另外：coronavirus 的基因體是**所有 RNA 病毒中最大的（約 30 kb）**，而且會用 **discontinuous transcription** 做 subgenomic mRNA。\n\n📍 picorna-cov 章 §7 Coronavirus 基本病毒學。",
+    "topics": [
+      "Coronavirus",
+      "病毒構造"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113-pico-06",
+    "source": "113 考古",
+    "section": "Picornaviruses and Coronaviruses",
+    "num": 6,
+    "chapter": "picorna-cov",
+    "type": "mcq",
+    "stem": "Which of the following viruses is transmitted through oral-fecal route and replicates inside the GI tract but often induces neurologic complications such as conscious change, persistent fever, neck stiffness and paralysis?",
+    "options": [
+      {
+        "k": "A",
+        "t": "MERS-CoV"
+      },
+      {
+        "k": "B",
+        "t": "Enterovirus type 71"
+      },
+      {
+        "k": "C",
+        "t": "JEV"
+      },
+      {
+        "k": "D",
+        "t": "Zika virus"
+      },
+      {
+        "k": "E",
+        "t": "Hepatitis A virus"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "同本單元第 3 題：**糞口 ＋ 腸道複製 ＋ 神經併發症 ＝ EV71。**\n\n📍 picorna-cov 章 §5 Enterovirus（腸病毒）臨床症候群。",
+    "topics": [
+      "EV71",
+      "腸病毒重症"
+    ],
+    "pattern": "臨床情境題",
+    "note": "與本單元第 3 題相同；108 期末考古第 57 題也是同一題。"
+  },
+  {
+    "id": "k113-hepa-01",
+    "source": "113 考古",
+    "section": "Hepatitis virus",
+    "num": 1,
+    "chapter": "toga-flavi-hep",
+    "type": "mcq",
+    "stem": "The structure of Norovirus is much similar to:",
+    "options": [
+      {
+        "k": "A",
+        "t": "Rotavirus"
+      },
+      {
+        "k": "B",
+        "t": "Hepatitis A virus"
+      },
+      {
+        "k": "C",
+        "t": "Hepatitis B virus"
+      },
+      {
+        "k": "D",
+        "t": "Hepatitis D virus"
+      },
+      {
+        "k": "E",
+        "t": "Hepatitis E virus"
+      }
+    ],
+    "answer": [
+      "E"
+    ],
+    "explain": "**Norovirus（Caliciviridae）與 HEV 形態最像**：都是**無套膜、(＋) ssRNA、正二十面體**。HEV 過去被歸在 Caliciviridae，現在獨立成 **Hepeviridae**，但形態還是像。\n\n- (A) Rotavirus（Reoviridae）：無套膜但是 **dsRNA、三層殼**\n- (B) HAV（Picornaviridae）：也是無套膜 (＋) ssRNA，但基因組織差異較大\n- (C) HBV：**有套膜、部分雙股環狀 DNA**\n- (D) HDV：**類病毒，沒有自己的外殼**（借 HBsAg）\n\n📍 toga-flavi-hep 章 §10 五種肝炎病毒總表。",
+    "topics": [
+      "HEV",
+      "Norovirus",
+      "病毒分類"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113-hepa-02",
+    "source": "113 考古",
+    "section": "Hepatitis virus",
+    "num": 2,
+    "chapter": "toga-flavi-hep",
+    "type": "mcq",
+    "stem": "Mrs. Wang complained of being easily fatigued and exhibiting abnormality of the liver functions including high serum AST and ALT levels during a routine health check last month. Which laboratory diagnosis may suggest that the patient has been infected by HCV?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Isolation of HCV viral particles from the patient's serum"
+      },
+      {
+        "k": "B",
+        "t": "The detection of HCV viral Ags in patient's serum by Western blotting"
+      },
+      {
+        "k": "C",
+        "t": "The detection of anti HCV antibodies by enzyme immunoassay"
+      },
+      {
+        "k": "D",
+        "t": "The detection of both anti HCV IgM and HCV viral Ags in patient's serum by enzyme immune assay"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "**HCV 的標準篩檢是 ELISA 測 anti-HCV 抗體**，確認／定量再用 **PCR 測 HCV RNA**。\n\n- (A) HCV **無法常規細胞培養**，不可能分離病毒顆粒；\n- (B)(D) 臨床上**不測 HCV 抗原**（量太低），也沒有常規的 anti-HCV IgM 檢驗。\n\n⚠️ 注意 anti-HCV 陽性**不代表痊癒**（和 HBV 的 anti-HBs 相反）——HCV 的抗體**沒有保護力**，所以 anti-HCV(＋) 要再驗 RNA 才知道是現症還是過去感染。\n\n📍 toga-flavi-hep 章 §16 C 型肝炎病毒（HCV）診斷治療。",
+    "topics": [
+      "HCV",
+      "肝炎血清學"
+    ],
+    "pattern": "臨床情境題"
+  },
+  {
+    "id": "k113-hepa-03",
+    "source": "113 考古",
+    "section": "Hepatitis virus",
+    "num": 3,
+    "chapter": "toga-flavi-hep",
+    "type": "mcq",
+    "stem": "Which of the following is enveloped virus?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Human papillomavirus"
+      },
+      {
+        "k": "B",
+        "t": "Parvovirus"
+      },
+      {
+        "k": "C",
+        "t": "Hepatitis B virus"
+      },
+      {
+        "k": "D",
+        "t": "Reovirus"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "**HBV 有套膜**（套膜上就是 HBsAg）。\n\n無套膜病毒整理（必背）：\n- **DNA**：adenovirus、papillomavirus、polyomavirus、parvovirus\n- **RNA**：picornavirus（HAV、rhinovirus、polio、coxsackie、entero）、calicivirus（noro）、reovirus（rota）、hepevirus（HEV）\n\n⚠️ 別把 **Reovirus（無套膜）與 Retrovirus（有套膜）**搞混。\n\n📍 toga-flavi-hep 章 §10 五種肝炎病毒總表。",
+    "topics": [
+      "有無套膜整理",
+      "HBV"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113-hepa-04",
+    "source": "113 考古",
+    "section": "Hepatitis virus",
+    "num": 4,
+    "chapter": "papova-adeno-parvo",
+    "type": "mcq",
+    "stem": "Which of the following viruses is the smallest DNA virus?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Papillomavirus"
+      },
+      {
+        "k": "B",
+        "t": "Parvovirus"
+      },
+      {
+        "k": "C",
+        "t": "Poxvirus"
+      },
+      {
+        "k": "D",
+        "t": "Hepatitis B virus"
+      },
+      {
+        "k": "E",
+        "t": "Hepatitis D virus"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "**Parvovirus 是最小、最簡單的 DNA 病毒**（parvo＝小），約 18–26 nm，**線狀單股 DNA、無套膜**，而且**需要宿主細胞進入 S phase** 才能複製（所以打紅血球前驅細胞）。\n\n- (C) **Poxvirus 是最大**的 DNA 病毒；\n- (E) HDV 連 DNA 都不是（是類病毒的 (−) 環狀 RNA）。\n\n📍 papova-adeno-parvo 章 §6 Parvovirus B19。",
+    "topics": [
+      "Parvovirus B19",
+      "最大／最小病毒"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113-hepa-05",
+    "source": "113 考古",
+    "section": "Hepatitis virus",
+    "num": 5,
+    "chapter": "filo-reo-bunya-arena",
+    "type": "mcq",
+    "stem": "Which of the following virus is the major cause of adult viral gastroenteritis?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Rotavirus"
+      },
+      {
+        "k": "B",
+        "t": "Enterovirus"
+      },
+      {
+        "k": "C",
+        "t": "Hepatitis E virus"
+      },
+      {
+        "k": "D",
+        "t": "Norovirus"
+      },
+      {
+        "k": "E",
+        "t": "Adenovirus"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "**成人（其實是所有年齡層）病毒性腸胃炎的首位是 norovirus**；**嬰幼兒（2 歲以下）則是 rotavirus**。\n\n記法：**小孩輪狀、大人諾羅。**\n\nrotavirus 有**口服減毒疫苗**，norovirus **沒有疫苗、也沒有抗病毒藥**，兩者都只能支持性療法補水電解質。\n\n📍 filo-reo-bunya-arena 章 §6 輪狀病毒（Rotavirus）、🔥 高頻考點。",
+    "topics": [
+      "Norovirus",
+      "Rotavirus",
+      "病毒性腸胃炎"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "題目出在百十三考古「Hepatitis virus」那一份，但內容屬 W10-2 的腸道病毒單元，所以掛在「絲狀、呼腸孤、本洋與沙狀病毒」章。"
+  },
+  {
+    "id": "k113-hepa-06",
+    "source": "113 考古",
+    "section": "Hepatitis virus",
+    "num": 6,
+    "chapter": "toga-flavi-hep",
+    "type": "mcq",
+    "stem": "Which of the following marker is NOT usually present in a Hepatitis B carrier with chronic active hepatitis?",
+    "options": [
+      {
+        "k": "A",
+        "t": "HBsAg"
+      },
+      {
+        "k": "B",
+        "t": "HBeAg"
+      },
+      {
+        "k": "C",
+        "t": "Anti-HBs Ab"
+      },
+      {
+        "k": "D",
+        "t": "HBV DNA"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "慢性活動性 B 肝帶原者血中有：**HBsAg(＋)、HBeAg(＋)、anti-HBc(＋)、HBV DNA(＋)、Dane particle(＋)**。\n\n**anti-HBs 不會出現**——anti-HBs 代表「痊癒或已接種疫苗」，與帶原狀態互斥（若同時出現可能形成免疫複合體疾病）。\n\n另外 **anti-HBe 出現**代表病毒複製減弱、有機會從慢性恢復（e 抗原轉換）。\n\n📍 toga-flavi-hep 章 §14 B 型肝炎的血清學標記。",
+    "topics": [
+      "HBV 血清學",
+      "慢性 B 肝"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "k113-hepa-07",
+    "source": "113 考古",
+    "section": "Hepatitis virus",
+    "num": 7,
+    "chapter": "toga-flavi-hep",
+    "type": "mcq",
+    "stem": "Which of the following viruses could be transmitted during sexual intercourse EXCEPT ＿＿＿.",
+    "options": [
+      {
+        "k": "A",
+        "t": "Human papillomavirus (HPV)"
+      },
+      {
+        "k": "B",
+        "t": "HIV"
+      },
+      {
+        "k": "C",
+        "t": "Hepatitis B virus"
+      },
+      {
+        "k": "D",
+        "t": "Reovirus"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "**Reovirus（含 rotavirus）走糞口（少數呼吸道），不是性傳染。**\n\nHPV、HIV、HBV 都是典型的性傳染病原；HIV 與 HBV 另有血液／針頭與垂直傳染（現在輸血前會篩 HIV／HBV／HCV）。\n\n📍 toga-flavi-hep 章 §10 五種肝炎病毒總表。",
+    "topics": [
+      "性傳染病原",
+      "Reovirus"
+    ],
+    "pattern": "EXCEPT／除外題"
+  },
+  {
+    "id": "k113-hepa-08",
+    "source": "113 考古",
+    "section": "Hepatitis virus",
+    "num": 8,
+    "chapter": "toga-flavi-hep",
+    "type": "mcq",
+    "stem": "A virus isolated from a patient with liver disease is detergent resistant and its genome is infectious. Which virus do these findings describe?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Human papillomavirus"
+      },
+      {
+        "k": "B",
+        "t": "Herpes simplex virus (HSV)"
+      },
+      {
+        "k": "C",
+        "t": "Hepatitis A virus"
+      },
+      {
+        "k": "D",
+        "t": "Hepatitis C virus"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "兩個線索各破一半：\n- **detergent resistant（耐清潔劑）→ 無套膜**（界面活性劑溶解的是脂質套膜）→ 排除 (B) HSV、(D) HCV\n- **genome is infectious（基因體本身有感染性）→ (＋) ssRNA**\n- **肝臟疾病** → 排除 (A) HPV（感染上皮）\n\n→ **HAV**（picornaviridae、無套膜、(＋) ssRNA、糞口傳染、耐酸耐熱，所以可經生食貝類傳播）。\n\n📍 toga-flavi-hep 章 HAV。",
+    "topics": [
+      "HAV",
+      "有無套膜整理"
+    ],
+    "pattern": "臨床情境題"
+  },
+  {
+    "id": "k113-hepa-09",
+    "source": "113 考古",
+    "section": "Hepatitis virus",
+    "num": 9,
+    "chapter": "toga-flavi-hep",
+    "type": "mcq",
+    "stem": "The structure of Chikungunya virus is similar to ＿＿＿.",
+    "options": [
+      {
+        "k": "A",
+        "t": "Dengue fever virus"
+      },
+      {
+        "k": "B",
+        "t": "Hantavirus"
+      },
+      {
+        "k": "C",
+        "t": "Hepatitis C virus"
+      },
+      {
+        "k": "D",
+        "t": "Rubella virus"
+      },
+      {
+        "k": "E",
+        "t": "Measles virus"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "**Chikungunya（Alphavirus）與 Rubella（Rubivirus）同屬 Togaviridae**，結構最像。\n\n- (A) 登革、(C) HCV＝**Flaviviridae**\n- (B) Hantavirus＝Bunyavirales\n- (E) 麻疹＝Paramyxoviridae\n\n⚠️ 考試常把「同樣靠蚊子傳播」當誘答——**屈公和登革雖然都是蚊媒，但不同科**。\n\n📍 toga-flavi-hep 章 §1 Togaviridae 與 Flaviviridae 的共同特徵。",
+    "topics": [
+      "Togaviridae",
+      "屈公病",
+      "病毒分類"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "與 W10 第 16 題同概念，問法相反。"
+  },
+  {
+    "id": "k113-hepa-10",
+    "source": "113 考古",
+    "section": "Hepatitis virus",
+    "num": 10,
+    "chapter": "picorna-cov",
+    "type": "mcq",
+    "stem": "近年來各地籠罩於腸病毒大流行的陰影下，腸病毒和下列各病毒屬於 Picornaviridae 這個大家族中，唯一例外為：",
+    "options": [
+      {
+        "k": "A",
+        "t": "Coxsackievirus"
+      },
+      {
+        "k": "B",
+        "t": "小兒麻痺病毒（Poliovirus）"
+      },
+      {
+        "k": "C",
+        "t": "豬口蹄疫病毒"
+      },
+      {
+        "k": "D",
+        "t": "E 型肝炎病毒（HEV）"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "**HEV 不屬於 Picornaviridae**，而是 **Hepeviridae**（過去歸 Caliciviridae）。\n\nPicornaviridae 成員：**Enterovirus（polio、coxsackie、echovirus、EV71）、Rhinovirus、Hepatovirus（HAV）、Aphthovirus（口蹄疫）、Parechovirus**。\n\n⚠️ 五種肝炎病毒**分屬五個不同科**：HAV＝Picornaviridae、HBV＝Hepadnaviridae、HCV＝Flaviviridae、HDV＝類病毒、HEV＝Hepeviridae。\n\n📍 picorna-cov 章 §3 Picornaviridae 分類；toga-flavi-hep 章 §10 五種肝炎病毒總表。",
+    "topics": [
+      "Picornaviridae 分類",
+      "HEV"
+    ],
+    "pattern": "EXCEPT／除外題"
+  },
+  {
+    "id": "k113-hepa-11",
+    "source": "113 考古",
+    "section": "Hepatitis virus",
+    "num": 11,
+    "chapter": "toga-flavi-hep",
+    "type": "mcq",
+    "stem": "Which of the following is similar to HCV of the Flavivirus-like genome?",
+    "options": [
+      {
+        "k": "A",
+        "t": "HAV"
+      },
+      {
+        "k": "B",
+        "t": "HBV"
+      },
+      {
+        "k": "C",
+        "t": "HDV"
+      },
+      {
+        "k": "D",
+        "t": "HEV"
+      },
+      {
+        "k": "E",
+        "t": "HGV"
+      }
+    ],
+    "answer": [
+      "E"
+    ],
+    "explain": "**HGV（GB virus C）與 HCV 同屬 Flaviviridae**：有套膜、(＋) ssRNA。\n\n因為五種主要肝炎病毒分屬五個不同科，只要題目問「和 HCV 同科」，答案一定不會是 HAV／HBV／HDV／HEV。\n\n📍 toga-flavi-hep 章 §10 五種肝炎病毒總表。",
+    "topics": [
+      "HCV",
+      "肝炎病毒分科"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113-hepa-12",
+    "source": "113 考古",
+    "section": "Hepatitis virus",
+    "num": 12,
+    "chapter": "toga-flavi-hep",
+    "type": "mcq",
+    "stem": "下列有關肝病毒的敘述何者錯誤？",
+    "options": [
+      {
+        "k": "A",
+        "t": "HAV 與克沙奇病毒的構造與傳播方式均類似"
+      },
+      {
+        "k": "B",
+        "t": "HBV 與 Human T cell leukemia virus 同屬反轉錄病毒"
+      },
+      {
+        "k": "C",
+        "t": "HCV 與 DFV（Dengue fever virus）同屬黃病毒"
+      },
+      {
+        "k": "D",
+        "t": "HDV 近似類病毒（Viroid），為有複製缺陷的 RNA 病毒"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "(B) 錯：**HBV 不是反轉錄病毒。**\n\n反轉錄病毒（Retroviridae）要**同時**有兩個條件：\n1. **reverse transcriptase**（RNA → DNA）\n2. **integrase**（把病毒 DNA 插進宿主基因體）\n\n**HBV 有反轉錄酶，但「沒有 integrase」**，所以不歸在 Retroviridae（它自己是 Hepadnaviridae）。HTLV 兩個都有，是真正的反轉錄病毒。\n\n(A) 對：HAV 與 coxsackie 同屬 picornaviridae、都是糞口、都無套膜。\n\n📍 toga-flavi-hep 章 §12 複製（為什麼 DNA 病毒要用反轉錄）；retro-prion 章 §5 反轉錄病毒的七個獨特性質。",
+    "topics": [
+      "HBV",
+      "反轉錄病毒定義"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "k113-hepa-13",
+    "source": "113 考古",
+    "section": "Hepatitis virus",
+    "num": 13,
+    "chapter": "toga-flavi-hep",
+    "type": "mcq",
+    "stem": "關於 A 型肝炎病毒（HAV）的敘述，何者錯誤？",
+    "options": [
+      {
+        "k": "A",
+        "t": "HAV 也被稱為腸病毒 72 型"
+      },
+      {
+        "k": "B",
+        "t": "HAV 不會造成慢性肝炎"
+      },
+      {
+        "k": "C",
+        "t": "病人血清中有 Anti-HAV IgG 是急性 HAV 感染的最好佐證"
+      },
+      {
+        "k": "D",
+        "t": "HAV 經常藉由文蛤、牡蠣的汙染引起 A 型肝炎的流行"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "(C) 錯：**急性感染要看 anti-HAV IgM**；**IgG 代表過去感染或接種過疫苗、已有免疫力**。\n\n(A) 對：HAV 曾被編為 **enterovirus 72**，後來獨立成 Hepatovirus 屬。\n(B) 對：**HAV 與 HEV 只造成急性肝炎、通常自限，不會慢性化、不會變肝癌**（只有 HBV／HCV 會）。\n(D) 對：1988 年上海因文蛤汙染造成約 30 萬人感染。\n\n📍 toga-flavi-hep 章 HAV。",
+    "topics": [
+      "HAV",
+      "肝炎血清學"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "k113-hepa-14",
+    "source": "113 考古",
+    "section": "Hepatitis virus",
+    "num": 14,
+    "chapter": "toga-flavi-hep",
+    "type": "mcq",
+    "stem": "Which of the following statements is false?",
+    "options": [
+      {
+        "k": "A",
+        "t": "There are more HBV infections worldwide than HCV infections"
+      },
+      {
+        "k": "B",
+        "t": "Chronic carriers of HAV and HEV occur most frequently in countries without antiviral treatment for these viruses"
+      },
+      {
+        "k": "C",
+        "t": "Among the hepatitis viruses, only HBV and HCV can cause liver cancer"
+      },
+      {
+        "k": "D",
+        "t": "HDV infection can be prevented by vaccination against HBV"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "(B) 錯：**HAV 與 HEV「沒有」慢性帶原者**——兩者都是急性、自限性的糞口傳染肝炎，所以談不上「哪個國家慢性帶原者多」。\n\n(A) 對：全球約 20 億人曾感染 HBV、約 1.7–3 億人感染 HCV。\n(C) 對：肝癌只與 **HBV／HCV** 相關（HDV 會加速肝硬化、提高風險，但需靠 HBV）。\n(D) 對：**HDV 需要 HBsAg 當外殼 → 打 HBV 疫苗就同時預防 HDV。**\n\n📍 toga-flavi-hep 章 §10 五種肝炎病毒總表。",
+    "topics": [
+      "肝炎病毒對照",
+      "HDV"
+    ],
+    "pattern": "選錯誤／否定題",
+    "note": "108 期末考古第 49 題同題。"
+  },
+  {
+    "id": "k113-hepa-15",
+    "source": "113 考古",
+    "section": "Hepatitis virus",
+    "num": 15,
+    "chapter": "toga-flavi-hep",
+    "type": "mcq",
+    "stem": "Which is false for the characteristics of HDV?",
+    "options": [
+      {
+        "k": "A",
+        "t": "The nucleocapsid of HDV contains single stranded (-), circular RNA"
+      },
+      {
+        "k": "B",
+        "t": "Transmission of HDV can occur either via coinfection with HBV or superinfection on hepatitis B carrier state"
+      },
+      {
+        "k": "C",
+        "t": "HDV is a defective virus, because it needs a helper virus to supply polymerase for viral genome replication"
+      },
+      {
+        "k": "D",
+        "t": "HDV may have originated from a class of plant pathogens called viroid"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "(C) 錯：**HDV 缺的是「外殼蛋白」（HBsAg），不是聚合酶。**\n\nHDV 複製自己的 RNA 用的是**宿主的 RNA polymerase II**（這很特別——宿主的 RNA pol II 本來是轉錄 DNA 的，HDV 卻拿它來複製 RNA）。\n\n所以 HDV 是「**缺陷**病毒」：必須與 HBV **coinfection（同時感染）**或在 B 肝帶原者身上 **superinfection（重複感染，病情較重）**。\n\n📍 toga-flavi-hep 章 HDV。",
+    "topics": [
+      "HDV",
+      "缺陷病毒"
+    ],
+    "pattern": "選錯誤／否定題",
+    "note": "108 期末考古第 50 題同題。"
+  },
+  {
+    "id": "k113-hepa-16",
+    "source": "113 考古",
+    "section": "Hepatitis virus",
+    "num": 16,
+    "chapter": "toga-flavi-hep",
+    "type": "mcq",
+    "stem": "依下表的 B 型肝炎血清學結果，誰最需要盡快接種 B 肝疫苗？\n\n| Serologic markers | A | B | C | D | E |\n|---|---|---|---|---|---|\n| HBsAg | − | − | − | ＋ | ＋ |\n| HBeAg | − | − | − | ＋ | − |\n| Anti-HBc | − | ＋ | − | ＋ | ＋ |\n| Anti-HBs | − | ＋ | ＋ | − | − |",
+    "options": [
+      {
+        "k": "A",
+        "t": "Only individual A"
+      },
+      {
+        "k": "B",
+        "t": "Only individual B"
+      },
+      {
+        "k": "C",
+        "t": "Only individual C"
+      },
+      {
+        "k": "D",
+        "t": "Individuals A, B, and C"
+      },
+      {
+        "k": "E",
+        "t": "Individuals C, D, and E"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "先判讀五個人：\n- **A：全陰 → 從沒感染、也沒接種 → 需要打疫苗** ✓\n- B：anti-HBc(＋) ＋ anti-HBs(＋) → **自然感染後痊癒**，已有免疫\n- C：只有 anti-HBs(＋) → **接種過疫苗**（疫苗只含 HBsAg，不會產生 anti-HBc）\n- D：HBsAg(＋) HBeAg(＋) anti-HBc(＋) → **急性或慢性感染中**\n- E：HBsAg(＋) HBeAg(−) anti-HBc(＋) → **急性後期**\n\n→ 只有 A 需要打。\n\n💡 判讀口訣：**anti-HBc 是「有沒有被病毒感染過」的分水嶺**——疫苗不會讓它變陽性。\n\n📍 toga-flavi-hep 章 §14 B 型肝炎的血清學標記。",
+    "topics": [
+      "HBV 血清學",
+      "血清學判讀"
+    ],
+    "pattern": "臨床情境題"
+  },
+  {
+    "id": "k113-hepa-17",
+    "source": "113 考古",
+    "section": "Hepatitis virus",
+    "num": 17,
+    "chapter": "toga-flavi-hep",
+    "type": "mcq",
+    "stem": "依上表的血清學結果，誰是因「自然感染」而獲得免疫力？",
+    "options": [
+      {
+        "k": "A",
+        "t": "A"
+      },
+      {
+        "k": "B",
+        "t": "B"
+      },
+      {
+        "k": "C",
+        "t": "C"
+      },
+      {
+        "k": "D",
+        "t": "D"
+      },
+      {
+        "k": "E",
+        "t": "E"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "**自然感染痊癒 = anti-HBs(＋) ＋ anti-HBc(＋)**（常還有 anti-HBe），而 HBsAg／HBeAg 都已轉陰 → **individual B**。\n\n對照 C 只有 anti-HBs，那是疫苗。\n\n📍 toga-flavi-hep 章 §14 B 型肝炎的血清學標記。",
+    "topics": [
+      "HBV 血清學",
+      "血清學判讀"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "108 期末考古第 51 題同題。"
+  },
+  {
+    "id": "k113-hepa-18",
+    "source": "113 考古",
+    "section": "Hepatitis virus",
+    "num": 18,
+    "chapter": "toga-flavi-hep",
+    "type": "mcq",
+    "stem": "依上表的血清學結果，誰是因「接種疫苗」而有免疫力？",
+    "options": [
+      {
+        "k": "A",
+        "t": "A"
+      },
+      {
+        "k": "B",
+        "t": "B"
+      },
+      {
+        "k": "C",
+        "t": "C"
+      },
+      {
+        "k": "D",
+        "t": "D"
+      },
+      {
+        "k": "E",
+        "t": "E"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "**疫苗免疫 = 只有 anti-HBs(＋)，anti-HBc 為陰性** → **individual C**。\n\n因為 B 肝疫苗是**重組 HBsAg**，不含核心抗原，所以不會刺激出 anti-HBc。這是「疫苗 vs 自然感染」最快的判斷點。\n\n📍 toga-flavi-hep 章 §14 B 型肝炎的血清學標記。",
+    "topics": [
+      "HBV 血清學",
+      "HBV 疫苗"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k108f-46",
+    "source": "108 期末考古",
+    "section": "108 期末考古",
+    "num": 46,
+    "chapter": "viruses",
+    "type": "mcq",
+    "stem": "Which one of the following statements about viruses is FALSE?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Viral nucleic acid can be either DNA or RNA."
+      },
+      {
+        "k": "B",
+        "t": "Viruses are obligate intracellular parasites, which means that viral replication totally relies on the materials, energy, and polymerases provided by the host cell."
+      },
+      {
+        "k": "C",
+        "t": "The presence of a viral envelope could be used for classification of viruses."
+      },
+      {
+        "k": "D",
+        "t": "The structure of a viral capsid proteins (helical symmetry or icosahedral symmetry) could be used for classification of viruses."
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "(B) 錯在 **“totally” 與 “polymerases”**：病毒確實是**絕對胞內寄生**、靠宿主的原料與能量，但**聚合酶不一定靠宿主**——\n- **RNA 病毒幾乎都自備 RdRp**（宿主沒有這種酵素），例如 picornavirus、流感；\n- **Poxvirus 連轉錄酶都自備**（所以能在細胞質複製）；\n- 反轉錄病毒自備 **RT ＋ integrase**。\n\n📍 viruses 章 §1 病毒的特性、§3 命名分類。",
+    "topics": [
+      "病毒定義",
+      "病毒分類依據"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "k108f-47",
+    "source": "108 期末考古",
+    "section": "108 期末考古",
+    "num": 47,
+    "chapter": "viruses",
+    "type": "mcq",
+    "stem": "Which of the following statements only defines a positive-strand RNA virus?",
+    "options": [
+      {
+        "k": "A",
+        "t": "The genetic material derived from the virus is only positively charged."
+      },
+      {
+        "k": "B",
+        "t": "The viral genome can be directly replicated after uncoating."
+      },
+      {
+        "k": "C",
+        "t": "The viral genome can be directly transcribed into mRNA after uncoating."
+      },
+      {
+        "k": "D",
+        "t": "The viral genome can be directly translated into protein after uncoating."
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "**(＋) ssRNA 的定義就是「基因體本身可以直接當 mRNA 被轉譯」**。\n\n- (A) 錯：正／負股和電荷無關，是指序列方向（與 mRNA 同義或反義）。\n- (B) 「直接複製」所有 RNA 病毒脫殼後都要先做 RdRp，不是正股的定義。\n- (C) 「轉錄成 mRNA」描述的是 **(−) ssRNA 病毒**（要先轉錄）。\n\n📍 viruses 章 §3 命名分類、§6 動物病毒的複製。",
+    "topics": [
+      "正股 RNA 病毒",
+      "Baltimore 分類"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k108f-48",
+    "source": "108 期末考古",
+    "section": "108 期末考古",
+    "num": 48,
+    "chapter": "viruses",
+    "type": "mcq",
+    "stem": "Which of the following viral components is provided by the host cell?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Viral polymerase"
+      },
+      {
+        "k": "B",
+        "t": "Viral envelope"
+      },
+      {
+        "k": "C",
+        "t": "Matrix protein"
+      },
+      {
+        "k": "D",
+        "t": "Viral capsid"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "**套膜（envelope）的「脂質雙層」來自宿主膜**（細胞膜，或內質網／高基氏體膜），病毒只負責把自己的醣蛋白（spike）插上去。\n\n(A)(C)(D) 聚合酶、matrix、capsid 都是**病毒基因體編碼**的蛋白。\n\n這也解釋了為什麼**有套膜病毒怕酒精、清潔劑與乾燥**，無套膜病毒不怕。\n\n📍 viruses 章 §2 病毒的結構。",
+    "topics": [
+      "病毒構造",
+      "有無套膜整理"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k108f-58",
+    "source": "108 期末考古",
+    "section": "108 期末考古",
+    "num": 58,
+    "chapter": "toga-flavi-hep",
+    "type": "mcq",
+    "stem": "What is the family of Chikungunya virus?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Flaviviridae"
+      },
+      {
+        "k": "B",
+        "t": "Togaviridae"
+      },
+      {
+        "k": "C",
+        "t": "Picornaviridae"
+      },
+      {
+        "k": "D",
+        "t": "All of the above"
+      },
+      {
+        "k": "E",
+        "t": "None of the above"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "**Chikungunya ＝ Togaviridae 的 Alphavirus。**同科的另一個屬是 Rubivirus（德國麻疹）。\n\n⚠️ 和登革（Flaviviridae）分清楚：**症狀像、病媒一樣（埃及斑蚊／白線斑蚊），但不同科**。屈公病的特徵是**嚴重且可持續數月的多關節痛**。\n\n📍 toga-flavi-hep 章 Togaviridae。",
+    "topics": [
+      "Togaviridae",
+      "屈公病"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k108f-59",
+    "source": "108 期末考古",
+    "section": "108 期末考古",
+    "num": 59,
+    "chapter": "toga-flavi-hep",
+    "type": "mcq",
+    "stem": "Chikungunya virus is transmitted by mosquitoes, so called:",
+    "options": [
+      {
+        "k": "A",
+        "t": "arbovirus"
+      },
+      {
+        "k": "B",
+        "t": "robovirus"
+      },
+      {
+        "k": "C",
+        "t": "tibovirus"
+      },
+      {
+        "k": "D",
+        "t": "All of the above"
+      },
+      {
+        "k": "E",
+        "t": "None of the above"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "**arbovirus ＝ arthropod-borne virus（節肢動物媒介病毒）**，包含蚊子、蜱、沙蚅傳播的病毒：登革、JEV、屈公、黃熱病、Zika、西尼羅河。\n\n對照：\n- **robovirus ＝ rodent-borne**（囓齒類傳播）→ **Hantavirus、Lassa**\n- tibovirus ＝ tick-borne（蜱傳播，arbovirus 的子集）\n\n📍 toga-flavi-hep 章 §2 Arbovirus 的傳播生態。",
+    "topics": [
+      "蟲媒病毒",
+      "arbovirus"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k108f-60",
+    "source": "108 期末考古",
+    "section": "108 期末考古",
+    "num": 60,
+    "chapter": "toga-flavi-hep",
+    "type": "mcq",
+    "stem": "What is the family of dengue virus?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Flaviviridae"
+      },
+      {
+        "k": "B",
+        "t": "Togaviridae"
+      },
+      {
+        "k": "C",
+        "t": "Picornaviridae"
+      },
+      {
+        "k": "D",
+        "t": "All of the above"
+      },
+      {
+        "k": "E",
+        "t": "None of the above"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "**登革病毒 ＝ Flaviviridae 的 Flavivirus**，有 **4 個血清型（DENV-1～4）**——這正是 ADE 的前提：第一次感染某型，二次感染「別型」時反而更嚴重。\n\n同科的還有：**JEV、黃熱病、Zika、西尼羅河、HCV**。\n\n📍 toga-flavi-hep 章 Flaviviridae。",
+    "topics": [
+      "Flaviviridae",
+      "登革病毒"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k108f-61",
+    "source": "108 期末考古",
+    "section": "108 期末考古",
+    "num": 61,
+    "chapter": "toga-flavi-hep",
+    "type": "mcq",
+    "stem": "Secondary infection of dengue virus may cause severe dengue diseases regarding the induction of:",
+    "options": [
+      {
+        "k": "A",
+        "t": "Complement-dependent cytotoxicity"
+      },
+      {
+        "k": "B",
+        "t": "Antibody-dependent enhancement"
+      },
+      {
+        "k": "C",
+        "t": "Cytokine-dependent infection"
+      },
+      {
+        "k": "D",
+        "t": "All of the above"
+      },
+      {
+        "k": "E",
+        "t": "None of the above"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "**二次感染 → ADE（antibody-dependent enhancement，抗體依賴性增強）→ DHF／DSS。**\n\n機制：第一次感染產生的抗體對**另一個血清型只能結合、不能中和**，抗體的 **Fc 段掛上免疫細胞的 FcγR**，反而把病毒送進巨噬細胞 → 病毒量暴增 ＋ 細胞激素風暴 → **血漿滲漏、血小板低下、出血**。\n\n這也是登革疫苗難做的原因（Dengvaxia 在未感染過的人身上反而提高重症風險）。\n\n📍 toga-flavi-hep 章 §7 登革熱病毒（DENV）、DHF 的致病機轉假說。",
+    "topics": [
+      "登革病毒",
+      "ADE"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k108f-67",
+    "source": "108 期末考古",
+    "section": "108 期末考古",
+    "num": 67,
+    "chapter": "herpes-pox",
+    "type": "mcq",
+    "stem": "A 20-year-old young girl developed multiple painful vesicles in the lip and perioral skin, followed by skin ulceration and crust on the vesicular lesions. The most possible clinical diagnosis is",
+    "options": [
+      {
+        "k": "A",
+        "t": "Measles"
+      },
+      {
+        "k": "B",
+        "t": "Chicken pox"
+      },
+      {
+        "k": "C",
+        "t": "Genital herpes"
+      },
+      {
+        "k": "D",
+        "t": "Infectious mononucleosis"
+      },
+      {
+        "k": "E",
+        "t": "Measles lymphadenitis"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "⚠️ **答案卡給 (C) genital herpes，但題幹描述的部位是「嘴唇與口周」**——那是 **HSV-1 的 herpes labialis（唇疱疹／cold sore）**。原考卷的選項裡沒有「herpes labialis」，所以答案卡只能選同為 HSV 的 (C)。\n\n考試照答案卡選 (C)；觀念上要記得：\n- **HSV-1 → 上半身**：唇疱疹、牙齦口腔炎、疱疹性咽喉炎、疱疹性腦炎；潛伏在**三叉神經節**\n- **HSV-2 → 下半身**：生殖器疱疹；潛伏在**薦腰神經節**；新生兒感染以 HSV-2 為主\n\n📍 herpes-pox 章 §4 HSV-1／HSV-2（單純疱疹病毒）。",
+    "topics": [
+      "HSV-1",
+      "HSV-1 vs HSV-2"
+    ],
+    "pattern": "臨床情境題",
+    "note": "答案卡給 (C)，但題幹的唇部與口周水泡其實是 HSV-1 的唇疱疹（herpes labialis）；選項中沒有這一項，視為選項不完整的瑕疵題。"
+  },
+  {
+    "id": "k108f-68",
+    "source": "108 期末考古",
+    "section": "108 期末考古",
+    "num": 68,
+    "chapter": "herpes-pox",
+    "type": "mcq",
+    "stem": "Viral inclusion bodies can be found microscopically in the following infectious lesions, EXCEPT",
+    "options": [
+      {
+        "k": "A",
+        "t": "Cytomegalovirus pneumonia"
+      },
+      {
+        "k": "B",
+        "t": "Genital herpes"
+      },
+      {
+        "k": "C",
+        "t": "Infectious mononucleosis"
+      },
+      {
+        "k": "D",
+        "t": "Measles lymphadenitis"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "**EBV 造成的傳染性單核球增多症「看不到包涵體」**——它的病理特徵是**異型淋巴球（Downey cell）**，不是包涵體。\n\n其他三個都有：\n- (A) CMV 肺炎 → **owl's eye**（核內）\n- (B) 生殖器疱疹（HSV-2）→ **Cowdry type A**（核內）\n- (D) 麻疹淋巴腺炎 → **Warthin–Finkeldey 多核巨細胞**\n\n📍 herpes-pox 章 §4 診斷（Table 53-2）的包涵體整理。",
+    "topics": [
+      "包涵體",
+      "EBV"
+    ],
+    "pattern": "EXCEPT／除外題"
+  },
+  {
+    "id": "k108f-75",
+    "source": "108 期末考古",
+    "section": "108 期末考古",
+    "num": 75,
+    "chapter": "retro-prion",
+    "type": "short",
+    "stem": "What does AIDS stand for?",
+    "answerText": "Acquired immune deficiency syndrome（後天免疫缺乏症候群）",
+    "explain": "**AIDS ＝ Acquired Immune Deficiency Syndrome**。\n\n要分清 **HIV（病毒）vs AIDS（疾病的末期階段）**：感染 HIV 不等於 AIDS，進入 AIDS 的判定是 **CD4⁺ < 200 cells/mm³** 或出現指標性伺機感染／腫瘤。\n\n📍 retro-prion 章 §7 病程分期。",
+    "topics": [
+      "HIV／AIDS"
+    ],
+    "pattern": "填充／簡答題"
+  },
+  {
+    "id": "k108f-76",
+    "source": "108 期末考古",
+    "section": "108 期末考古",
+    "num": 76,
+    "chapter": "retro-prion",
+    "type": "short",
+    "stem": "Which part of HIV facilitates attachment of HIV to TH cells?",
+    "answerText": "gp120（套膜醣蛋白，與 CD4 結合）",
+    "explain": "**gp120 結合 CD4**，接著構形改變、再與**共受體（CCR5 或 CXCR4）**結合，然後 **gp41** 把病毒套膜與細胞膜拉在一起完成融合。\n\n記法：**gp120 認人（attachment）、gp41 開門（fusion）**。兩者由 env 基因切出來的 gp160 前驅物產生。\n\n📍 retro-prion 章 §3 病毒結構、醣蛋白。",
+    "topics": [
+      "HIV 結構",
+      "gp120／gp41"
+    ],
+    "pattern": "填充／簡答題"
+  },
+  {
+    "id": "k108f-77",
+    "source": "108 期末考古",
+    "section": "108 期末考古",
+    "num": 77,
+    "chapter": "retro-prion",
+    "type": "short",
+    "stem": "The receptors for HIV infection on myeloid cells are?",
+    "answerText": "CD4 ＋ 趨化因子共受體 CCR5（巨噬細胞／單核細胞為 R5 tropic；CXCR4 多在 T 細胞）",
+    "explain": "HIV 進入細胞需要 **CD4（主要受體）＋ 趨化因子共受體（co-receptor）**：\n- **CCR5** → 巨噬細胞、單核細胞等骨髓系細胞（**M-tropic／R5**），是**感染初期**的主流株\n- **CXCR4** → T 細胞（**T-tropic／X4**），多在**病程後期**出現，與 CD4 快速下降相關\n\n💡 **CCR5-Δ32 同型合子的人天生對 R5 株有抗性**（柏林病人就是靠 CCR5-Δ32 捐贈者的骨髓移植被治癒）。\n\n📍 retro-prion 章 §6 HIV 的複製與受體。",
+    "topics": [
+      "HIV 受體",
+      "CCR5／CXCR4"
+    ],
+    "pattern": "填充／簡答題"
+  },
+  {
+    "id": "k108f-78",
+    "source": "108 期末考古",
+    "section": "108 期末考古",
+    "num": 78,
+    "chapter": "retro-prion",
+    "type": "short",
+    "stem": "The first antiretroviral drug discovered is? The target of this drug is?",
+    "answerText": "Zidovudine（AZT）；標的是反轉錄酶（reverse transcriptase）",
+    "explain": "**第一個抗反轉錄病毒藥是 zidovudine（AZT，1987 核准）**，是 thymidine 類似物的 **NRTI**，被磷酸化後插入正在合成的 DNA 鏈、造成**鏈終止** → 標的是**反轉錄酶**。\n\n⚠️ **百十三共筆的答案卡在這一題寫「acyclovir，標的是 genome replication」，那是錯的**——acyclovir 是抗疱疹病毒藥，不是抗反轉錄病毒藥。\n\nHIV 藥物標的整理：**NRTI／NNRTI（RT）、integrase inhibitor（整合酶）、protease inhibitor（蛋白酶）、entry/fusion inhibitor（gp41、CCR5）**。\n\n📍 retro-prion 章 §10 HIV 的治療與預防。",
+    "topics": [
+      "抗 HIV 藥物",
+      "反轉錄酶"
+    ],
+    "pattern": "填充／簡答題",
+    "note": "百十三共筆答案卡寫「acyclovir」，應為誤植；第一個抗反轉錄病毒藥是 zidovudine（AZT），標的為反轉錄酶。此處已更正。"
+  },
+  {
+    "id": "k108f-79",
+    "source": "108 期末考古",
+    "section": "108 期末考古",
+    "num": 79,
+    "chapter": "retro-prion",
+    "type": "short",
+    "stem": "Who was honoured “The father of tumour virus”?",
+    "answerText": "Peyton Rous",
+    "explain": "**Peyton Rous** 在 1911 年發現雞的 **Rous sarcoma virus（RSV）**，證明病毒可以致癌，1966 年獲諾貝爾生理醫學獎，被稱為腫瘤病毒之父。\n\nRSV 帶的 **v-src** 是第一個被發現的**病毒致癌基因（oncogene）**，對應宿主的原致癌基因 **c-src**。\n\n📍 retro-prion 章 §11 HTLV-1 與致癌反轉錄病毒。",
+    "topics": [
+      "腫瘤病毒",
+      "致癌基因"
+    ],
+    "pattern": "填充／簡答題"
+  },
+  {
+    "id": "k108f-80",
+    "source": "108 期末考古",
+    "section": "108 期末考古",
+    "num": 80,
+    "chapter": "retro-prion",
+    "type": "short",
+    "stem": "Name two diseases (in English) caused by prion.",
+    "answerText": "任兩個即可：Creutzfeldt–Jakob disease（CJD）、variant CJD、Kuru、Gerstmann–Sträussler–Scheinker syndrome（GSS）、fatal familial insomnia（FFI）；動物的有 scrapie（羊）、BSE（牛，狂牛症）",
+    "explain": "普利昂疾病（**transmissible spongiform encephalopathy, TSE**）＝ 正常的 **PrP^C 轉成致病的 PrP^Sc（β-sheet 增加、抗蛋白酶、會聚集）**，造成腦部海綿狀變性。\n\n人類：**CJD（最常見，散發型約 85%）、vCJD（吃到 BSE 牛肉）、Kuru（新幾內亞食人葬儀）、GSS、FFI**\n動物：**scrapie（羊搔癢症）、BSE（狂牛症）、CWD（鹿）**\n\n⚠️ 普利昂**沒有核酸**，所以**一般消毒、高壓滅菌、紫外線、福馬林都殺不死**——要 134 °C 長時間高壓或 1 N NaOH。\n\n📍 retro-prion 章 Prion。",
+    "topics": [
+      "Prion",
+      "普利昂疾病"
+    ],
+    "pattern": "填充／簡答題"
+  }
+]

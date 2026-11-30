@@ -7,7 +7,12 @@
   "description": "醫學系 B 組生物化學實驗：Pipetman 與蛋白質定量、質體 DNA 萃取與洋菜膠電泳、限制酶反應、膠體過濾、SDS-PAGE。實驗期末考 12/17（四）16:10–17:20。整合 2026 上課講義、113／114 共筆與 108–114 實驗考古。",
   "color": "#2f7d6b",
   "icon": "🧬",
-  "questionFiles": ["data/questions-kaogu.json", "data/questions-new.json"],
+  "questionFiles": [
+    "data/questions-kaogu.json",
+    "data/questions-k114a.json",
+    "data/questions-quiz.json",
+    "data/questions-new.json"
+  ],
   "sources": [
     {
       "key": "k114",
@@ -16,10 +21,22 @@
       "pill": "violet"
     },
     {
+      "key": "k114a",
+      "label": "114 藥 A 期中",
+      "kind": "exam",
+      "pill": "violet"
+    },
+    {
       "key": "k109",
       "label": "109 實驗考古",
       "kind": "exam",
       "pill": "line"
+    },
+    {
+      "key": "quiz",
+      "label": "I'm@TMU 練習題",
+      "kind": "class",
+      "pill": "warn"
     },
     {
       "key": "new",
@@ -43,7 +60,7 @@
     },
     {
       "title": "SDS-PAGE（鄭嘉雄）W12–W14",
-      "chapters": ["sds-page"]
+      "chapters": ["sds-page", "purification"]
     }
   ],
   "mock": [
@@ -53,7 +70,7 @@
       "when": "12/17（四）16:10–17:20",
       "until": "2026-12-17T17:20+08:00",
       "minutes": 70,
-      "note": "I'm@TMU 還沒公告配分，先依授課進度表平均分給三位老師（各教兩次實驗）；題數參考 114 實驗考古。正式考試另有手寫題（畫限制酶圖譜、SDS-PAGE 實驗設計），這裡只出選擇題。",
+      "note": "I'm@TMU 還沒公告配分，先依授課進度表平均分給三位老師（各教兩次實驗）；題數參考 114 實驗考古。正式考試另有手寫題（畫限制酶圖譜、SDS-PAGE 實驗設計），這裡只出選擇題。114 A 班期中考古另考了離子交換、His-tag／Ni-NTA 親和層析（講義沒有），已收進「蛋白質純化與層析概論」並併入鄭老師那一節。",
       "sections": [
         {
           "title": "陳顧中：Pipetman、蛋白質定量、膠體過濾",
@@ -71,7 +88,7 @@
           "title": "鄭嘉雄：SDS-PAGE",
           "points": 33,
           "n": 17,
-          "from": ["sds-page"]
+          "from": ["sds-page", "purification"]
         }
       ],
       "newRatio": 0.2
@@ -116,6 +133,14 @@
       "en": "SDS-PAGE",
       "teacher": "鄭嘉雄",
       "week": "W12、W14（11/26、12/10）",
+      "slides": false
+    },
+    {
+      "id": "purification",
+      "title": "蛋白質純化與層析概論",
+      "en": "Protein Purification & Chromatography",
+      "teacher": "（講義未收，考古補充）",
+      "week": "考古補充",
       "slides": false
     }
   ],

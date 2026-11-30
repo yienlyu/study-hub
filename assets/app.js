@@ -1213,7 +1213,21 @@
       .join(",");
   const srcColor = (subj, label) =>
     sourcesOf(subj).find((s) => s.label === label)?.color || "var(--ink-3)";
-  const isExam = (q) => /考古/.test(q.source);
+  // 是不是考古題：先查 subject.json sources 的 kind，查不到才退回看名稱有沒有「考古」
+  const KIND_CACHE = new Map();
+  const kindOf = (label) => {
+    if (!KIND_CACHE.has(label))
+      KIND_CACHE.set(
+        label,
+        Object.values(DB.subjects)
+          .flatMap((x) => sourcesOf(x))
+          .concat(DEFAULT_SOURCES)
+          .find((s) => s.label === label)?.kind || null,
+      );
+    return KIND_CACHE.get(label);
+  };
+  const isExam = (q) =>
+    kindOf(q.source) ? kindOf(q.source) === "exam" : /考古/.test(q.source);
   const pillFor = (src) =>
     Object.values(DB.subjects)
       .flatMap((x) => sourcesOf(x))

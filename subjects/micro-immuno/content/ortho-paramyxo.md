@@ -323,7 +323,8 @@
 
 ## 📚 考古題
 
-- 百十三考古「微免考古W10題／答」（Orthomyxoviridae & Paramyxoviridae）在 `slides/micro-immuno/共筆考古/百十三/微免/考古/期末/`，**題庫尚未收錄**。
+- 百十三考古「微免考古W10題／答」（Orthomyxoviridae & Paramyxoviridae）**30 題已全部收進題庫**（來源「113 考古」），另加 108 期末考古與模擬新題，本章共 33 題。原檔在 `slides/micro-immuno/共筆考古/百十三/微免/考古/期末/`。
+- 兩題要注意：**第 1 題（croup）的答案卡與詳解互相矛盾**（答案卡給 β-hemolytic streptococci，詳解講的卻是副流感病毒，而選項裡沒有副流感）；**第 10 題（amantadine）的詳解把機制誤寫成「阻止病毒釋出」**，正確是**阻斷 M2 → 無法脫殼（uncoating）**。題庫裡都已標註。
 
 ## ⚠️ 易混點
 
