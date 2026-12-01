@@ -1,7 +1,8 @@
 === summary ===
 # SDS-PAGE 鑄膠、電泳與染色 內容整理
 
-> 📌 **期末範圍。**今年尚未上課，先以百十三共筆彙編，上課後再依今年 slides、錄影與共筆更新。
+> 2026/11/26 W12 實驗課（鄭嘉雄）：SDS-PAGE 鑄膠。講義：SDS-PAGE Gel preparation（9 頁，I'm@TMU「SDS-PAGE 蛋白質電泳鑄膠講義」）；今年沒有錄影；共筆：百十三共筆 W7、W8（百十四共筆還沒出）。
+> 📌 W14（12/10）電泳與染色還沒上，第 6–9 節先依百十三共筆與 114 考古整理，上課後再更新。
 
 ## 1. 原理 ⭐⭐⭐
 - **SDS**（sodium dodecyl sulfate，陰離子界面活性劑）讓蛋白質**變性**並包上**均勻的負電** → 電荷／質量比相同，只剩**分子量**決定移動速度。
@@ -47,12 +48,24 @@
   - 3X、總量 150 µL → **SB 50 µL ＋ P 100 µL**。
   - 5X、well 最多 25 µL → 樣品最多 20 µL；要放 40 µg → 樣品濃度至少 **2 µg/µL**。
 
-## 5. 鑄膠流程（W12）
+## 5. 鑄膠流程（W12，11/26）
+今年講義四步：**架設鑄膠器 → 製作下層膠 → 製作上層膠 → 取出膠片**。
+- 器材（BIO-RAD）：casting stand（鑄膠器底板）、casting frame（夾板）、**short plate（短玻璃片）**、**spacer plate（分隔玻璃片）**、comb（齒梳）、sample loading guide（分隔加注器）、buffer tank and lid（電泳槽）、parafilm。
+
+| | **下層膠（running）** | **上層膠（stacking）** |
+|---|---|---|
+| 預混液（每組一管） | **Lower buffer（pH 8.8）**、acrylamide、SDS、ddH₂O | **Upper buffer（pH 6.8）**、acrylamide、SDS、ddH₂O |
+| 加 **10% APS** | **50 µL** | **25 µL** |
+| 加 **TEMED** | **5 µL** | **5 µL** |
+| 混勻後 | 置於**冰上** | 置於**冰上** |
+| 注膠 | 加到**標定線** → **加滿水** | 加到**滿** → **插入齒梳** |
+| 凝固 | 約 **30 分鐘** | 約 **30 分鐘** |
+
 1. 組裝：short plate 朝自己、spacer plate 在後，底部對齊夾進 casting frame，放上 casting stand；先注水測漏。
-2. **下膠**：加 APS（50 µL 10%）與 TEMED（5 µL）→ 輕輕顛倒混勻（不可產生氣泡）→ 注到卡榫上緣。
-3. **上面加水（或異丙醇）壓膠**：讓膠面平整、隔絕空氣、排出氣泡（異丙醇效果更好）。等約 20 分鐘凝固。
-4. 倒掉水 → 上膠加 APS（25 µL）＋ TEMED → 注到 short plate 上緣 → **插齒梳**。
-5. 凝固後取出，用擦手紙包好保存。
+2. **下膠**：預混液加 APS、TEMED → 輕輕顛倒混勻（不可產生氣泡）→ 放冰上（減慢聚合，爭取注膠時間）→ 注到標定線。
+3. **上面加水壓膠**：讓膠面平整、隔絕空氣（氧氣會抑制自由基聚合）、排出氣泡（113 共筆：異丙醇效果更好）。
+4. 倒掉水 → 上膠加 APS、TEMED → 注滿到 short plate 上緣 → **插齒梳**。
+5. 凝固後取出膠片，用擦手紙包好保存。
 - 凝固不均：溫度太低或 APS／TEMED 沒混勻；有氣泡會讓色帶扭曲。
 
 ## 6. 電泳與染色（W14） ⭐⭐
@@ -78,8 +91,27 @@
 - Marker 和樣品都**沒有往下跑**：**電極接反**、**running buffer pH 錯誤**。
 - 染色後呈色很慢或很淡：**樣品量太少**、**SDS 沒洗乾淨**。
 
+## ✍️ 我的上課筆記（W12 SDS-PAGE Gel preparation 講義手寫）
+- **p.4 PAGE types**：Native PAGE 旁註「**no denature**」（不變性 → 保留酵素活性）；Gradient PAGE 旁註「**濃度 gradient**」（膠濃度呈梯度）。
+- **p.6 SDS-PAGE Gel**：Stacking gel 旁註「**4% 固定**」；Resolution gel 旁註「**resolution n% 會調整**」→ 上膠一律 4%、大孔，只負責濃縮；下膠的百分比依要分離的蛋白大小調整（高 % 孔小分小蛋白、低 % 孔大分大蛋白）。
+
 === slides ===
-# 共筆重點（113 生化實驗 W7、W8：SDS-PAGE）
+# 上課重點（W12 SDS-PAGE Gel preparation 講義、113 共筆）
+
+## 📑 slides 重點（鄭嘉雄，9 頁）
+| 頁 | 重點 |
+|---|---|
+| p.2 Purpose | 從樣品分離蛋白質：cell lysates、E. coli expression、其他萃取物 |
+| p.3 Introduction | PAGE 三型（Native、SDS、Gradient）；sample buffer＝**SDS、β-ME、glycerol、bromophenol blue、Tris-HCl**；**boiling water bath**；染色用 **CBB G-250／R-250** |
+| p.4 PAGE types | **Native**：不變性、保留酵素活性，依分子量＋結構、pI 分離；**SDS**：SDS＋加熱變性，只依分子量；**Gradient**：膠濃度漸變，依分子量、提高解析度 |
+| p.5 Polyacrylamide matrix | acrylamide 在水溶液中聚合，**bis（methylenebisacrylamide）交聯**成三維網狀；**APS 產生自由基**；**TEMED 幫忙傳遞電子** |
+| p.6 SDS-PAGE gel | 成分：SDS、acrylamide、APS、TEMED；**stacking gel 4%、大孔、濃縮蛋白**；**resolution gel** 百分比可變，**高 % 小孔、低 % 大孔**，依分子量分離 |
+| p.7 Casting | 架設鑄膠器 → 下層膠 → 上層膠 → 取出膠片；BIO-RAD 器材名稱 |
+| p.8–9 下／上層膠 | 下：lower buffer **pH 8.8**，**10% APS 50 µL ＋ TEMED 5 µL**，冰上，加到標定線、加滿水，約 30 分鐘；上：upper buffer **pH 6.8**，**APS 25 µL ＋ TEMED 5 µL**，冰上，加滿、插齒梳，約 30 分鐘 |
+
+- ⚠️ 今年用的是**預混好的上／下層膠混合液**，只自己加 APS、TEMED；113 共筆列的是完整配方（APS 20／10 µL、TEMED 2 µL），兩者用量不同，考「本學期」時依今年講義。
+
+## 📒 百十三共筆重點（W7、W8：SDS-PAGE）
 
 | 段落 | 重點 |
 |---|---|

@@ -125,7 +125,7 @@
       "en": "Gel Filtration",
       "teacher": "陳顧中",
       "week": "W10（11/12）",
-      "slides": false
+      "slides": true
     },
     {
       "id": "sds-page",
@@ -133,7 +133,7 @@
       "en": "SDS-PAGE",
       "teacher": "鄭嘉雄",
       "week": "W12、W14（11/26、12/10）",
-      "slides": false
+      "slides": true
     },
     {
       "id": "purification",
