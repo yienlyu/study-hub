@@ -1613,6 +1613,15 @@ body.cbt-on .bd-fab, body.cbt-on .bd-pop, body.cbt-on .mx-nudge, body.cbt-on .mx
 .lab-qt-note { margin: 6px 0 0; font-size: .88rem; }
 .lab-size { margin: 4px 0 10px; font-size: .9rem; display: flex; gap: 6px; align-items: baseline; flex-wrap: wrap; }
 .lab-size svg { width: 14px; height: 14px; align-self: center; }
+.lab-size-box { margin: 4px 0 10px; }
+.lab-size-box .lab-size { margin: 0 0 2px; }
+.lab-ruler { display: block; width: 100%; max-width: 640px; height: auto; color: var(--ink-3); }
+.lab-ruler line { stroke: currentColor; stroke-width: 1; }
+.lab-ruler .span { stroke: var(--safranin); stroke-width: 7; stroke-linecap: round; }
+.lab-ruler .drop { stroke: var(--safranin); stroke-dasharray: 2 2; }
+.lab-ruler .ref { fill: var(--ink-3); }
+.lab-ruler text { font-family: var(--f-mono); font-size: 11px; fill: currentColor; }
+.lab-ruler .v { fill: var(--safranin); font-size: 13px; font-weight: 600; }
 .lab-eggs svg { width: 100%; height: auto; display: block; }
 .lab-eggs text { font-size: 11px; fill: var(--muted, #666); }
 .lab-eggs ellipse { fill: none; stroke: currentColor; stroke-width: 1.2; }

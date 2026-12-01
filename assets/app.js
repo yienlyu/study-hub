@@ -1346,8 +1346,10 @@
       q: Object.fromEntries(new URLSearchParams(q || "")),
     };
   }
+  // softNav：同一頁切換篩選（類別、作答方式、題型、圖檔來源…）時不播進場動畫、不捲回頂端
+  let softNav = false;
   function render(html, mount) {
-    $app.innerHTML = `<div class="enter">${html}</div>`;
+    $app.innerHTML = softNav ? `<div>${html}</div>` : `<div class="enter">${html}</div>`;
     enhanceProse($app);
     mount?.();
   }
@@ -1364,7 +1366,9 @@
     closeFigZoom(true);
     const { seg, q } = parseHash();
     const keepScroll = q.keep === "1";
-    if (!keepScroll) scrollTo({ top: 0 });
+    const soft = softNav,
+      y0 = scrollY;
+    if (!keepScroll && !soft) scrollTo({ top: 0 });
     try {
       await loadIndex();
       if (!seg.length) return await pageHome(q);
@@ -1410,9 +1414,28 @@
           `<button class="btn primary" type="button" onclick="location.reload()">重新載入</button> <a class="btn" href="#/">回首頁</a>`,
         ),
       );
+    } finally {
+      if (soft) {
+        softNav = false;
+        scrollTo({ top: y0 });
+      }
     }
   }
   addEventListener("hashchange", route);
+  // 篩選按鈕（.chip、.seg 切換）若只改同一頁的參數：就地重畫，網址用 replaceState 換掉，
+  // 不新增瀏覽紀錄（上一頁會直接回到前一個頁面，不會一個個退回剛才按過的篩選）
+  document.addEventListener("click", (e) => {
+    if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const a = e.target.closest?.("a.chip[href^='#'], .seg a[href^='#']");
+    if (!a) return;
+    const href = a.getAttribute("href");
+    if (href.split("?")[0] !== (location.hash || "#/").split("?")[0]) return;
+    if (/[?&]play=/.test(href)) return;
+    e.preventDefault();
+    history.replaceState(history.state, "", href);
+    softNav = true;
+    route();
+  });
   const emptyState = (title, text, actions = "") =>
     `<div class="wrap"><div class="card empty" style="margin-top:48px"><div class="eyebrow">Study Hub</div><h1 class="display">${title}</h1><p>${text}</p>${actions}</div></div>`;
 
@@ -7189,9 +7212,81 @@
               : "",
           )
           .filter(Boolean);
-    return parts.length
-      ? `<p class="muted lab-size">${ic("search")}<b>實際大小</b> ${parts.join("；")}</p>`
-      : "";
+    if (!parts.length) return "";
+    // 對照尺的範圍：有 eggTxt 的蟲卵直接用數值（取長度），其他從 size 文字解析
+    const marks = it.size
+      ? [{ r: labParseLen(it.size) }]
+      : ts.map((t, i) => {
+          const e = lab.taxa[t]?.egg;
+          return { r: e ? [e[0], e[1]] : null, k: it.labels?.[i] };
+        });
+    return `<div class="lab-size-box"><p class="muted lab-size">${ic("search")}<b>實際大小</b> ${parts.join("；")}</p>${labRuler(marks.filter((m) => m.r))}</div>`;
+  }
+  // 從「雌蟲 20–35 cm、雄蟲 15–30 cm」「175–230 × 5–6 μm」這類文字取出長度範圍（μm）：
+  // 只取 × 前面的長度；括號內的補充、紅血球參考值不算；以「，、；」分段，每段取第一個數值，
+  // 多段（雌雄、兩種幼蟲）取聯集；第一個數值之後的「體節／體部／小鉤」是次要尺寸，不算
+  const LAB_UNIT = { μm: 1, mm: 1e3, cm: 1e4, m: 1e6 };
+  function labParseLen(txt) {
+    const t = String(txt)
+      .replace(/（[^）]*）/g, "")
+      .replace(/紅血球約[^，；]*μm/g, "");
+    const re =
+      /(\d+(?:\.\d+)?)(?:\s*[–-]\s*(\d+(?:\.\d+)?))?(?:\s*×\s*\d+(?:\.\d+)?(?:\s*[–-]\s*\d+(?:\.\d+)?)?)?\s*(μm|mm|cm|m)(?![a-zA-Z])/;
+    let lo = Infinity,
+      hi = 0;
+    for (const seg of t.split(/[，、；]/)) {
+      const m = seg.match(re);
+      if (!m || (hi && /^\s*(體節|體部|小鉤)/.test(seg))) continue;
+      const u = LAB_UNIT[m[3]];
+      lo = Math.min(lo, +m[1] * u);
+      hi = Math.max(hi, +(m[2] || m[1]) * u);
+    }
+    return hi ? [lo, hi] : null;
+  }
+  // 大小對照尺：1 μm → 10 m 的對數刻度，標出這張標本的範圍與日常參照物
+  const LAB_REFS = [
+    [7.5, "紅血球"],
+    [70, "頭髮粗"],
+    [5e3, "米粒"],
+    [2.6e4, "十元硬幣"],
+    [2.3e5, "筷子"],
+  ];
+  // 同單位寫成「15–35 cm」，不同單位寫成「500 μm–1 mm」
+  function labRange(fmt, a, b) {
+    const x = fmt(a),
+      y = fmt(b);
+    if (a === b) return x;
+    const [nx, ux] = x.split(" "),
+      [ny, uy] = y.split(" ");
+    return ux === uy ? `${nx}–${ny} ${uy}` : `${x}–${y}`;
+  }
+  function labRuler(marks) {
+    if (!marks.length) return "";
+    const D = 100, // 每個十倍 100 單位寬
+      L = 20,
+      x = (um) => L + Math.log10(Math.min(Math.max(um, 1), 1e7)) * D,
+      fmt = (um) =>
+        um >= 1e6 ? `${+(um / 1e6).toFixed(2)} m` : um >= 1e4 ? `${+(um / 1e4).toFixed(2)} cm` : um >= 1e3 ? `${+(um / 1e3).toFixed(2)} mm` : `${+um.toFixed(1)} μm`,
+      ticks = ["1 μm", "10 μm", "100 μm", "1 mm", "1 cm", "10 cm", "1 m", "10 m"],
+      W = L * 2 + 7 * D,
+      ay = 18 + marks.length * 16; // 軸線 y
+    const tk = ticks
+      .map((s, i) => `<line x1="${L + i * D}" y1="${ay - 4}" x2="${L + i * D}" y2="${ay + 4}"/><text class="t" x="${L + i * D}" y="${ay + 16}" text-anchor="middle">${s}</text>`)
+      .join("");
+    const ref = LAB_REFS.map(
+      ([um, s]) => `<circle class="ref" cx="${x(um)}" cy="${ay + 28}" r="3"/><text class="t" x="${x(um)}" y="${ay + 41}" text-anchor="middle">${s}</text>`,
+    ).join("");
+    const bars = marks
+      .map(({ r: [a, b], k }, i) => {
+        const x1 = x(a),
+          x2 = Math.max(x(b), x1 + 4),
+          y = 12 + i * 16,
+          lab = `${k ? `${esc(k)}　` : ""}${labRange(fmt, a, b)}`,
+          mid = Math.min(Math.max((x1 + x2) / 2, L + 60), W - L - 60);
+        return `<line class="span" x1="${x1}" y1="${ay}" x2="${x2}" y2="${ay}"/><line class="drop" x1="${(x1 + x2) / 2}" y1="${y + 2}" x2="${(x1 + x2) / 2}" y2="${ay - 4}"/><text class="v" x="${mid}" y="${y}" text-anchor="middle">${lab}</text>`;
+      })
+      .join("");
+    return `<svg class="lab-ruler" viewBox="0 0 ${W} ${ay + 46}" role="img" aria-label="大小對照尺：標本約 ${marks.map((m) => labRange(fmt, ...m.r)).join("、")}"><line x1="${L}" y1="${ay}" x2="${L + 7 * D}" y2="${ay}"/>${tk}${ref}${bars}</svg>`;
   }
   // 混合蟲卵等比例大小圖：每種卵畫成橢圓（長、寬取範圍中間值），由大到小排
   function labEggChart(lab) {

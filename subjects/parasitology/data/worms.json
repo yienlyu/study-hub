@@ -3303,5 +3303,946 @@
    "糞便 **modified acid-fast 染色**找卵囊、抗原",
    "Nitazoxanide；AIDS 病人恢復免疫（ART）"
   ]
+ },
+ {
+  "id": "potamon",
+  "group": "節肢動物",
+  "cat": "甲殼類（中間宿主）",
+  "sci": "Potamon spp.",
+  "zh": "澤蟹",
+  "imgs": [
+   {
+    "kind": "中間宿主（淡水蟹）",
+    "pdf": "ART",
+    "page": 2,
+    "img": 3,
+    "src": "figures/worms/potamon-1.webp",
+    "w": 171,
+    "h": 90,
+    "deck": "節肢動物圖譜（5 節肢動物）"
+   },
+   {
+    "kind": "中間宿主（淡水蟹）",
+    "pdf": "ART",
+    "page": 2,
+    "img": 5,
+    "src": "figures/worms/potamon-2.webp",
+    "w": 146,
+    "h": 90,
+    "deck": "節肢動物圖譜（5 節肢動物）"
+   }
+  ],
+  "feat": [
+   "淡水溪流的**澤蟹**，殼面光滑、無絨毛",
+   "**衛氏肺吸蟲 Paragonimus westermani 的第二中間宿主**：蟹肉、鰓內有**囊蚴（metacercaria）**"
+  ],
+  "cycle": [
+   "**寄生位置**：不是寄生蟲，是肺吸蟲的中間宿主",
+   "第一中間宿主螺（川蜷）放出尾動幼蟲 → 鑽入蟹體形成**囊蚴**",
+   "人**生食或醉蟹**吃入囊蚴 → 小腸脫囊 → 穿腸壁、橫膈 → **肺**成蟲"
+  ],
+  "disease": [
+   "傳播**肺吸蟲症**：咳嗽、**鐵鏽色血痰**、類似肺結核"
+  ],
+  "tx": [
+   "預防：螃蟹煮熟，不吃醉蟹、生醃蟹",
+   "對照：日本絨螯蟹（毛蟹）也是第二中間宿主"
+  ]
+ },
+ {
+  "id": "eriocheir",
+  "group": "節肢動物",
+  "cat": "甲殼類（中間宿主）",
+  "sci": "Eriocheir japonicus",
+  "zh": "日本絨螯蟹",
+  "alias": "毛蟹",
+  "imgs": [
+   {
+    "kind": "中間宿主（淡水蟹）",
+    "pdf": "ART",
+    "page": 3,
+    "img": 1,
+    "src": "figures/worms/eriocheir-1.webp",
+    "w": 155,
+    "h": 112,
+    "deck": "節肢動物圖譜（5 節肢動物）"
+   },
+   {
+    "kind": "中間宿主（蟹殼）",
+    "pdf": "ART",
+    "page": 3,
+    "img": 2,
+    "src": "figures/worms/eriocheir-2.webp",
+    "w": 781,
+    "h": 557,
+    "deck": "節肢動物圖譜（5 節肢動物）"
+   }
+  ],
+  "feat": [
+   "**螯足上有濃密絨毛**，台灣俗稱「**毛蟹**」；生活在半淡海水",
+   "**衛氏肺吸蟲第二中間宿主**，蟹肉內有囊蚴"
+  ],
+  "cycle": [
+   "**寄生位置**：不是寄生蟲，是肺吸蟲的中間宿主",
+   "尾動幼蟲鑽入蟹體 → **囊蚴**；人生食、醉蟹吃入 → 肺"
+  ],
+  "disease": [
+   "傳播**肺吸蟲症**（咳血、鐵鏽色痰）"
+  ],
+  "tx": [
+   "預防：蟹要煮熟",
+   "vs 中華肝吸蟲的第二中間宿主是**淡水魚**；第一中間宿主都是**螺**"
+  ]
+ },
+ {
+  "id": "culex",
+  "group": "節肢動物",
+  "cat": "蚊",
+  "sci": "Culex spp.",
+  "zh": "家蚊（庫蚊）",
+  "imgs": [
+   {
+    "kind": "♂ 成蟲",
+    "pdf": "ART",
+    "page": 4,
+    "img": 1,
+    "src": "figures/worms/culex-1.webp",
+    "w": 841,
+    "h": 883,
+    "deck": "節肢動物圖譜（5 節肢動物）"
+   },
+   {
+    "kind": "♀ 成蟲",
+    "pdf": "ART",
+    "page": 5,
+    "img": 1,
+    "src": "figures/worms/culex-2.webp",
+    "w": 720,
+    "h": 942,
+    "deck": "節肢動物圖譜（5 節肢動物）"
+   },
+   {
+    "kind": "幼蟲（孑孓）",
+    "pdf": "ART",
+    "page": 6,
+    "img": 4,
+    "src": "figures/worms/culex-3.webp",
+    "w": 497,
+    "h": 1030,
+    "deck": "節肢動物圖譜（5 節肢動物）"
+   }
+  ],
+  "feat": [
+   "體長 **4–10 mm**，褐色、無明顯黑白斑",
+   "♂ 觸角**羽毛狀**（毛多）、♀ 觸角毛少；只有**♀ 吸血**",
+   "停棲時身體與停靠面**平行**；**孑孓有長呼吸管**，倒掛、與水面成角度"
+  ],
+  "cycle": [
+   "**寄生位置**：體外，♀ 吸血後離開（病媒，不是寄生蟲）",
+   "完全變態：卵（卵塊浮在水面）→ 孑孓 → 蛹 → 成蟲",
+   "夜間吸血；骯髒積水、水溝孳生"
+  ],
+  "disease": [
+   "**日本腦炎**：台灣主要病媒是**三斑家蚊 Culex tritaeniorhynchus**",
+   "**絲蟲病**（班氏絲蟲，熱帶家蚊）",
+   "West Nile virus、St. Louis encephalitis 等蟲媒病毒；鳥類瘧疾"
+  ],
+  "tx": [
+   "防治：清除積水、防蚊；日本腦炎打疫苗"
+  ]
+ },
+ {
+  "id": "anopheles",
+  "group": "節肢動物",
+  "cat": "蚊",
+  "sci": "Anopheles sinensis",
+  "zh": "中華瘧蚊",
+  "imgs": [
+   {
+    "kind": "幼蟲（孑孓）",
+    "pdf": "ART",
+    "page": 7,
+    "img": 5,
+    "src": "figures/worms/anopheles-1.webp",
+    "w": 520,
+    "h": 1023,
+    "deck": "節肢動物圖譜（5 節肢動物）"
+   }
+  ],
+  "feat": [
+   "**瘧蚊屬**：停棲時身體與停靠面成**斜角**（屁股翹起）",
+   "**孑孓沒有呼吸管**，身體**與水面平行**漂浮",
+   "卵單顆、兩側有浮囊"
+  ],
+  "cycle": [
+   "**寄生位置**：體外，♀ 吸血後離開（病媒）",
+   "瘧原蟲在**瘧蚊體內進行有性生殖**（瘧蚊是瘧原蟲的**終宿主**）→ 唾腺的**孢子體（sporozoite）**叮咬時注入人體"
+  ],
+  "disease": [
+   "**瘧疾（malaria）**的唯一病媒",
+   "也可傳播**淋巴絲蟲病**"
+  ],
+  "tx": [
+   "防治：防蚊、清除孳生源；瘧疾流行區預防性投藥"
+  ]
+ },
+ {
+  "id": "aedes",
+  "group": "節肢動物",
+  "cat": "蚊",
+  "sci": "Aedes spp.",
+  "zh": "斑蚊",
+  "imgs": [
+   {
+    "kind": "♀ 成蟲",
+    "pdf": "ART",
+    "page": 8,
+    "img": 3,
+    "src": "figures/worms/aedes-1.webp",
+    "w": 756,
+    "h": 727,
+    "deck": "節肢動物圖譜（5 節肢動物）"
+   },
+   {
+    "kind": "幼蟲（孑孓）",
+    "pdf": "ART",
+    "page": 9,
+    "img": 1,
+    "src": "figures/worms/aedes-2.webp",
+    "w": 604,
+    "h": 944,
+    "deck": "節肢動物圖譜（5 節肢動物）"
+   }
+  ],
+  "feat": [
+   "身體與腳有明顯**黑白斑紋**",
+   "**白線斑蚊 A. albopictus**：前胸背板**中央一條白色縱線**；**埃及斑蚊 A. aegypti**：胸背有**豎琴狀白紋**",
+   "**白天吸血**；孑孓呼吸管**短而粗**"
+  ],
+  "cycle": [
+   "**寄生位置**：體外，♀ 吸血後離開（病媒）",
+   "孳生在**乾淨的小型積水容器**（花瓶、廢輪胎）"
+  ],
+  "disease": [
+   "**登革熱（dengue）**、**黃熱病**、**茲卡病毒（Zika）**、**屈公熱（chikungunya）**"
+  ],
+  "tx": [
+   "防治：**巡、倒、清、刷**清除積水容器；防蚊"
+  ]
+ },
+ {
+  "id": "musca",
+  "group": "節肢動物",
+  "cat": "蠅",
+  "sci": "Musca domestica",
+  "zh": "家蠅",
+  "imgs": [
+   {
+    "kind": "成蟲",
+    "pdf": "ART",
+    "page": 10,
+    "img": 3,
+    "src": "figures/worms/musca-1.webp",
+    "w": 101,
+    "h": 107,
+    "deck": "節肢動物圖譜（5 節肢動物）"
+   },
+   {
+    "kind": "口器",
+    "pdf": "ART",
+    "page": 10,
+    "img": 5,
+    "src": "figures/worms/musca-2.webp",
+    "w": 930,
+    "h": 520,
+    "deck": "節肢動物圖譜（5 節肢動物）"
+   },
+   {
+    "kind": "成蟲",
+    "pdf": "ART",
+    "page": 10,
+    "img": 6,
+    "src": "figures/worms/musca-3.webp",
+    "w": 457,
+    "h": 340,
+    "deck": "節肢動物圖譜（5 節肢動物）"
+   }
+  ],
+  "feat": [
+   "體長 **8–12 mm**；胸部灰或黑、**背面四條縱向暗線**、**紅色複眼**",
+   "全身覆毛、**只有一對翅膀**（雙翅目）",
+   "**舐吸式口器**（海綿狀唇瓣），不吸血"
+  ],
+  "cycle": [
+   "**寄生位置**：不寄生，是**機械性病媒**（腳、毛、嘔吐、排泄）",
+   "完全變態：卵 → 蛆 → 蛹 → 成蟲；孳生在垃圾、糞便"
+  ],
+  "disease": [
+   "機械性攜帶**超過 100 種病原**：腸道細菌（傷寒、痢疾、霍亂）、原蟲囊體、蠕蟲卵",
+   "蠅蛆症（myiasis）"
+  ],
+  "tx": [
+   "防治：垃圾、糞便處理，紗窗、蓋食物"
+  ]
+ },
+ {
+  "id": "glossina",
+  "group": "節肢動物",
+  "cat": "蠅",
+  "sci": "Glossina spp.",
+  "zh": "采采蠅",
+  "alias": "舌蠅 tsetse fly",
+  "imgs": [
+   {
+    "kind": "成蟲",
+    "pdf": "ART",
+    "page": 11,
+    "img": 7,
+    "src": "figures/worms/glossina-1.webp",
+    "w": 770,
+    "h": 881,
+    "deck": "節肢動物圖譜（5 節肢動物）"
+   }
+  ],
+  "feat": [
+   "體長 **8–17 mm**；口器**向前突出的長刺吸式口器**",
+   "停棲時**翅膀像剪刀交疊在背上**；翅脈有**斧狀（hatchet）中室**",
+   "♂ ♀ **都吸血**；**胎生**（一次產一隻成熟幼蟲）"
+  ],
+  "cycle": [
+   "**寄生位置**：體外，吸血後離開（病媒）",
+   "錐蟲在采采蠅中腸 → 唾腺發育成 **metacyclic trypomastigote** → 叮咬時注入"
+  ],
+  "disease": [
+   "**非洲錐蟲病（African sleeping sickness，昏睡病）**：*Trypanosoma brucei gambiense*／*rhodesiense*"
+  ],
+  "tx": [
+   "分布：**非洲**；防治：誘捕、殺蟲劑、避免叮咬"
+  ]
+ },
+ {
+  "id": "pulex",
+  "group": "節肢動物",
+  "cat": "蚤",
+  "sci": "Pulex irritans",
+  "zh": "人蚤",
+  "imgs": [
+   {
+    "kind": "♀ 成蟲",
+    "pdf": "ART",
+    "page": 12,
+    "img": 3,
+    "src": "figures/worms/pulex-1.webp",
+    "w": 877,
+    "h": 948,
+    "deck": "節肢動物圖譜（5 節肢動物）"
+   },
+   {
+    "kind": "頭部特寫",
+    "pdf": "ART",
+    "page": 12,
+    "img": 4,
+    "src": "figures/worms/pulex-2.webp",
+    "w": 400,
+    "h": 300,
+    "deck": "節肢動物圖譜（5 節肢動物）"
+   }
+  ],
+  "feat": [
+   "體長 **1–4 mm**；身體**左右扁平**、無翅、後腳發達會跳",
+   "頭部**沒有頰櫛（genal comb）也沒有前胸櫛（pronotal comb）**",
+   "♂ ♀ 都吸血"
+  ],
+  "cycle": [
+   "**寄生位置**：體表（吸血後可離開宿主）",
+   "完全變態：卵 → 幼蟲 → 蛹 → 成蟲"
+  ],
+  "disease": [
+   "**不是有效病媒**；叮咬造成唾液蛋白**過敏反應**",
+   "可當**犬複殖器絛蟲 Dipylidium caninum**、**短小包膜絛蟲 Hymenolepis nana** 的中間宿主"
+  ],
+  "tx": [
+   "辨識：**兩種櫛都沒有** → 人蚤；有兩種櫛 → 貓蚤；只有前胸櫛 → 鼠蚤"
+  ]
+ },
+ {
+  "id": "ctenocephalides",
+  "group": "節肢動物",
+  "cat": "蚤",
+  "sci": "Ctenocephalides felis",
+  "zh": "貓蚤",
+  "imgs": [
+   {
+    "kind": "♀ 成蟲",
+    "pdf": "ART",
+    "page": 13,
+    "img": 3,
+    "src": "figures/worms/ctenocephalides-1.webp",
+    "w": 661,
+    "h": 626,
+    "deck": "節肢動物圖譜（5 節肢動物）"
+   }
+  ],
+  "feat": [
+   "體長 **3–4 mm**",
+   "**有頰櫛（genal comb）＋前胸櫛（pronotal comb）**",
+   "主要寄生貓狗，也會叮人"
+  ],
+  "cycle": [
+   "**寄生位置**：貓、狗體表",
+   "**犬複殖器絛蟲的中間宿主**：跳蚤幼蟲吃到絛蟲卵 → 成蚤體內**擬囊尾幼（cysticercoid）** → 貓狗或小孩**吃到跳蚤**而感染"
+  ],
+  "disease": [
+   "傳播 **Bartonella henselae（貓抓病）**、**Rickettsia felis**",
+   "犬複殖器絛蟲（Dipylidium caninum）"
+  ],
+  "tx": [
+   "防治：寵物除蚤"
+  ]
+ },
+ {
+  "id": "xenopsylla",
+  "group": "節肢動物",
+  "cat": "蚤",
+  "sci": "Xenopsylla cheopis",
+  "zh": "印度鼠蚤",
+  "alias": "東方鼠蚤",
+  "imgs": [
+   {
+    "kind": "♀ ♂ 成蟲",
+    "pdf": "ART",
+    "page": 14,
+    "img": 3,
+    "src": "figures/worms/xenopsylla-1.webp",
+    "w": 400,
+    "h": 338,
+    "deck": "節肢動物圖譜（5 節肢動物）"
+   }
+  ],
+  "feat": [
+   "體長 **1.5–4 mm**；**沒有頰櫛、也沒有前胸櫛**（頭胸只有成列剛毛）",
+   "♀ 腹部可見**受精囊（spermatheca）**；腹部 8 節可見",
+   "無翅、會跳；身體分頭、胸、腹"
+  ],
+  "cycle": [
+   "**寄生位置**：鼠類體表，也叮人"
+  ],
+  "disease": [
+   "**鼠疫（plague，黑死病）**的主要病媒：*Yersinia pestis*",
+   "**地方性斑疹傷寒（murine typhus，鼠型斑疹傷寒）**：*Rickettsia typhi*"
+  ],
+  "tx": [
+   "防治：滅鼠前先滅蚤（否則跳蚤轉叮人）"
+  ]
+ },
+ {
+  "id": "cimex",
+  "group": "節肢動物",
+  "cat": "椿象（半翅目）",
+  "sci": "Cimex hemipterus",
+  "zh": "臭蟲",
+  "alias": "bedbug",
+  "imgs": [
+   {
+    "kind": "♀ 成蟲",
+    "pdf": "ART",
+    "page": 15,
+    "img": 3,
+    "src": "figures/worms/cimex-1.webp",
+    "w": 637,
+    "h": 946,
+    "deck": "節肢動物圖譜（5 節肢動物）"
+   },
+   {
+    "kind": "♂ 成蟲",
+    "pdf": "ART",
+    "page": 16,
+    "img": 3,
+    "src": "figures/worms/cimex-2.webp",
+    "w": 549,
+    "h": 929,
+    "deck": "節肢動物圖譜（5 節肢動物）"
+   }
+  ],
+  "feat": [
+   "平均 **5 mm**；**橢圓形、背腹扁平**，紅褐色、無翅",
+   "人類常見兩種：*Cimex lectularius*、*C. hemipterus*",
+   "**不完全變態**：卵 → 若蟲（nymph，5 期）→ 成蟲；**若蟲與成蟲都吸血**"
+  ],
+  "cycle": [
+   "**寄生位置**：體外；白天躲床縫、牆縫，**夜間吸血**後離開"
+  ],
+  "disease": [
+   "**不是有效病媒**",
+   "主要問題是**叮咬處發炎、搔癢**"
+  ],
+  "tx": [
+   "防治：清潔寢具、縫隙殺蟲"
+  ]
+ },
+ {
+  "id": "rhodnius",
+  "group": "節肢動物",
+  "cat": "椿象（半翅目）",
+  "sci": "Rhodnius prolixus",
+  "zh": "錐鼻蟲",
+  "alias": "kissing bug 錐蝽",
+  "imgs": [
+   {
+    "kind": "成蟲",
+    "pdf": "ART",
+    "page": 17,
+    "img": 4,
+    "src": "figures/worms/rhodnius-1.webp",
+    "w": 859,
+    "h": 621,
+    "deck": "節肢動物圖譜（5 節肢動物）"
+   },
+   {
+    "kind": "成蟲",
+    "pdf": "ART",
+    "page": 17,
+    "img": 5,
+    "src": "figures/worms/rhodnius-2.webp",
+    "w": 246,
+    "h": 279,
+    "deck": "節肢動物圖譜（5 節肢動物）"
+   }
+  ],
+  "feat": [
+   "**錐蝽（triatomine）**，頭部細長圓錐狀；喜歡叮臉（kissing bug）",
+   "若蟲與成蟲都吸血"
+  ],
+  "cycle": [
+   "**寄生位置**：體外，夜間吸血",
+   "吸血時**排糞**，糞便中的 *T. cruzi*（metacyclic trypomastigote）在**人抓癢時從傷口或黏膜**進入（不是從唾液注入）",
+   "也可經**輸血**、吃到被蟲糞汙染的食物感染"
+  ],
+  "disease": [
+   "**美洲錐蟲病（Chagas disease）**：*Trypanosoma cruzi*；眼瞼腫（**Romaña's sign**）、慢性**心肌病**、巨食道／巨結腸"
+  ],
+  "tx": [
+   "分布：**中南美洲**",
+   "vs 采采蠅傳非洲錐蟲病（唾液注入）"
+  ]
+ },
+ {
+  "id": "ph-capitis",
+  "group": "節肢動物",
+  "cat": "蝨",
+  "sci": "Pediculus humanus capitis",
+  "zh": "頭蝨",
+  "imgs": [
+   {
+    "kind": "♂ 成蟲",
+    "pdf": "ART",
+    "page": 18,
+    "img": 4,
+    "src": "figures/worms/ph-capitis-1.webp",
+    "w": 659,
+    "h": 926,
+    "deck": "節肢動物圖譜（5 節肢動物）"
+   },
+   {
+    "kind": "成蟲",
+    "pdf": "ART",
+    "page": 18,
+    "img": 5,
+    "src": "figures/worms/ph-capitis-2.webp",
+    "w": 267,
+    "h": 401,
+    "deck": "節肢動物圖譜（5 節肢動物）"
+   },
+   {
+    "kind": "蟲卵（nit）",
+    "pdf": "ART",
+    "page": 19,
+    "img": 1,
+    "src": "figures/worms/ph-capitis-3.webp",
+    "w": 940,
+    "h": 718,
+    "deck": "節肢動物圖譜（5 節肢動物）"
+   }
+  ],
+  "feat": [
+   "平均 **2.1–3.3 mm**；橢圓、**6 隻腳各有爪**，黃白色；無翅",
+   "**只寄生人類**，靠吸血維生",
+   "**蟲卵（nit）用膠狀物牢牢黏在頭髮上**，很難拿掉；♀ 比 ♂ 大，每天最多產 8 顆卵"
+  ],
+  "cycle": [
+   "**寄生位置**：**頭髮**（體外寄生）",
+   "不完全變態：卵 → 若蟲 → 成蟲，一生都在頭上",
+   "直接接觸、共用梳子帽子傳染（學童）"
+  ],
+  "disease": [
+   "多數**無症狀**；對唾液過敏 → 搔癢、頭皮有東西在爬的感覺",
+   "抓破可**繼發細菌感染**"
+  ],
+  "tx": [
+   "Permethrin 等除蝨洗劑；細齒梳去除蟲卵"
+  ]
+ },
+ {
+  "id": "ph-corporis",
+  "group": "節肢動物",
+  "cat": "蝨",
+  "sci": "Pediculus humanus corporis",
+  "zh": "體蝨",
+  "imgs": [
+   {
+    "kind": "成蟲",
+    "pdf": "ART",
+    "page": 20,
+    "img": 5,
+    "src": "figures/worms/ph-corporis-1.webp",
+    "w": 356,
+    "h": 312,
+    "deck": "節肢動物圖譜（5 節肢動物）"
+   },
+   {
+    "kind": "♂ 成蟲",
+    "pdf": "ART",
+    "page": 20,
+    "img": 7,
+    "src": "figures/worms/ph-corporis-2.webp",
+    "w": 619,
+    "h": 851,
+    "deck": "節肢動物圖譜（5 節肢動物）"
+   },
+   {
+    "kind": "成蟲",
+    "pdf": "ART",
+    "page": 20,
+    "img": 8,
+    "src": "figures/worms/ph-corporis-3.webp",
+    "w": 224,
+    "h": 287,
+    "deck": "節肢動物圖譜（5 節肢動物）"
+   }
+  ],
+  "feat": [
+   "平均 **2.3–3.6 mm**，比頭蝨略大；橢圓、6 隻腳",
+   "**住在衣物纖維**，吸血時才爬到身上；卵產在衣縫"
+  ],
+  "cycle": [
+   "**寄生位置**：**衣物**（吸血時到皮膚）",
+   "衛生差、擁擠（戰爭、遊民、難民營）"
+  ],
+  "disease": [
+   "**三種蝨媒疾病的病媒**（頭蝨、陰蝨不傳）：",
+   "**流行性斑疹傷寒（epidemic typhus）**：*Rickettsia prowazekii*",
+   "**戰壕熱（trench fever）**：*Bartonella quintana*",
+   "**蝨媒回歸熱（louse-borne relapsing fever）**：*Borrelia recurrentis*"
+  ],
+  "tx": [
+   "清洗、高溫處理衣物；改善衛生"
+  ]
+ },
+ {
+  "id": "pthirus",
+  "group": "節肢動物",
+  "cat": "蝨",
+  "sci": "Pthirus pubis",
+  "zh": "陰蝨",
+  "alias": "crab louse",
+  "imgs": [
+   {
+    "kind": "成蟲",
+    "pdf": "ART",
+    "page": 21,
+    "img": 1,
+    "src": "figures/worms/pthirus-1.webp",
+    "w": 741,
+    "h": 559,
+    "deck": "節肢動物圖譜（5 節肢動物）"
+   },
+   {
+    "kind": "成蟲",
+    "pdf": "ART",
+    "page": 21,
+    "img": 4,
+    "src": "figures/worms/pthirus-2.webp",
+    "w": 158,
+    "h": 129,
+    "deck": "節肢動物圖譜（5 節肢動物）"
+   },
+   {
+    "kind": "成蟲",
+    "pdf": "ART",
+    "page": 21,
+    "img": 6,
+    "src": "figures/worms/pthirus-3.webp",
+    "w": 169,
+    "h": 129,
+    "deck": "節肢動物圖譜（5 節肢動物）"
+   },
+   {
+    "kind": "成蟲",
+    "pdf": "ART",
+    "page": 21,
+    "img": 7,
+    "src": "figures/worms/pthirus-4.webp",
+    "w": 169,
+    "h": 129,
+    "deck": "節肢動物圖譜（5 節肢動物）"
+   }
+  ],
+  "feat": [
+   "平均 **1.1–1.8 mm**，最小的人蝨；身體**短寬像螃蟹**",
+   "中、後腳有**粗大的爪**抓住粗毛；不會跳",
+   "**人類是唯一宿主**，只吸血（obligate ectoparasite）"
+  ],
+  "cycle": [
+   "**寄生位置**：**陰毛**；也可在其他粗毛處，例如**睫毛**",
+   "主要經**性接觸**傳染"
+  ],
+  "disease": [
+   "陰蝨症（pthiriasis）：搔癢；叮咬處可有**藍灰色斑（maculae caeruleae）**",
+   "不傳播疾病；要一併篩檢其他性病"
+  ],
+  "tx": [
+   "Permethrin；性伴侶一起治療"
+  ]
+ },
+ {
+  "id": "dermatophagoides",
+  "group": "節肢動物",
+  "cat": "蟎",
+  "sci": "Dermatophagoides spp.",
+  "zh": "塵蟎",
+  "imgs": [
+   {
+    "kind": "成蟲",
+    "pdf": "ART",
+    "page": 23,
+    "img": 4,
+    "src": "figures/worms/dermatophagoides-1.webp",
+    "w": 906,
+    "h": 836,
+    "deck": "節肢動物圖譜（5 節肢動物）"
+   }
+  ],
+  "feat": [
+   "約 **420 × 245–320 μm**，**球形**、乳白色、表皮有**條紋**；8 隻腳（蛛形綱）",
+   "喜歡 **22–26 °C、濕度 70–80%**",
+   "**吃人脫落的皮屑**（頭皮屑）"
+  ],
+  "cycle": [
+   "**寄生位置**：不寄生，住在床墊、枕頭、地毯、灰塵"
+  ],
+  "disease": [
+   "**過敏原**：**氣喘**、過敏性鼻炎、皮膚過敏（蟲體與糞便）"
+  ],
+  "tx": [
+   "除濕、高溫清洗寢具、防蟎套"
+  ]
+ },
+ {
+  "id": "demodex",
+  "group": "節肢動物",
+  "cat": "蟎",
+  "sci": "Demodex folliculorum",
+  "zh": "毛囊蟎",
+  "alias": "face mite",
+  "imgs": [
+   {
+    "kind": "成蟲",
+    "pdf": "ART",
+    "page": 24,
+    "img": 5,
+    "src": "figures/worms/demodex-1.webp",
+    "w": 695,
+    "h": 795,
+    "deck": "節肢動物圖譜（5 節肢動物）"
+   }
+  ],
+  "feat": [
+   "長 **0.1–0.4 mm**，**蠕蟲狀、細長**；4 對短腳集中在前段",
+   "住在人類**毛囊**，多在**臉頰、鼻、眉毛、睫毛、額頭**（皮脂腺發達處）"
+  ],
+  "cycle": [
+   "**寄生位置**：**毛囊、皮脂腺**",
+   "多數人都有，直接接觸傳播"
+  ],
+  "disease": [
+   "通常無症狀；大量時與**酒糟（rosacea）**、毛囊炎、**睫毛蟎蟲性眼瞼炎**有關"
+  ],
+  "tx": [
+   "局部 ivermectin、metronidazole；茶樹油清潔眼瞼"
+  ]
+ },
+ {
+  "id": "trombicula",
+  "group": "節肢動物",
+  "cat": "蟎",
+  "sci": "Trombicula akamushi",
+  "zh": "恙蟲",
+  "alias": "恙蟎 chigger",
+  "imgs": [
+   {
+    "kind": "幼蟲",
+    "pdf": "ART",
+    "page": 25,
+    "img": 3,
+    "src": "figures/worms/trombicula-1.webp",
+    "w": 552,
+    "h": 599,
+    "deck": "節肢動物圖譜（5 節肢動物）"
+   },
+   {
+    "kind": "成蟲",
+    "pdf": "ART",
+    "page": 26,
+    "img": 4,
+    "src": "figures/worms/trombicula-2.webp",
+    "w": 910,
+    "h": 1000,
+    "deck": "節肢動物圖譜（5 節肢動物）"
+   }
+  ],
+  "feat": [
+   "**只有幼蟲寄生**：幼蟲 **6 隻腳**、0.2–0.4 mm",
+   "成蟲與若蟲 **8 隻腳**、約 **1 mm**、**鮮紅色**、8 字形、密生細毛；**不寄生**，捕食小節肢動物",
+   "幼蟲不真的「咬」：注入消化酶溶解皮膚，形成 **stylostome（取食管）**吸食組織液"
+  ],
+  "cycle": [
+   "**寄生位置**：**幼蟲**附在動物、人的皮膚（體外）",
+   "自然宿主是**鼠類**；人進入草叢被幼蟲叮咬"
+  ],
+  "disease": [
+   "**恙蟲病（scrub typhus，叢林型斑疹傷寒）**：*Orientia（Rickettsia）tsutsugamushi*；叮咬處**焦痂（eschar）**、發燒、淋巴結腫",
+   "恙蟎皮膚炎：劇癢"
+  ],
+  "tx": [
+   "Doxycycline；野外穿長袖、防蟲液"
+  ]
+ },
+ {
+  "id": "ixodes",
+  "group": "節肢動物",
+  "cat": "蜱",
+  "sci": "Ixodes dammini",
+  "zh": "硬蜱",
+  "alias": "鹿蜱 deer tick",
+  "imgs": [
+   {
+    "kind": "成蟲",
+    "pdf": "ART",
+    "page": 27,
+    "img": 3,
+    "src": "figures/worms/ixodes-1.webp",
+    "w": 997,
+    "h": 734,
+    "deck": "節肢動物圖譜（5 節肢動物）"
+   }
+  ],
+  "feat": [
+   "**硬蜱科**：背面有**硬盾板（scutum）**，口器從背面看得到",
+   "幼蟲 **6 隻腳**，若蟲、成蟲 **8 隻腳**；**三個時期都吸血**",
+   "硬蜱**附著吸血數天**"
+  ],
+  "cycle": [
+   "**寄生位置**：體外，附著在皮膚上吸血數天後脫落",
+   "宿主：鹿、鼠、人等哺乳類"
+  ],
+  "disease": [
+   "**萊姆病（Lyme disease）**：*Borrelia burgdorferi*（遊走性紅斑）",
+   "**巴貝斯蟲病（babesiosis）**：*Babesia*",
+   "立克次體疾病；**蜱癱瘓（tick paralysis）**"
+  ],
+  "tx": [
+   "完整夾出蜱（勿擠壓蟲體）；預防：防蟲、檢查身體"
+  ]
+ },
+ {
+  "id": "dermacentor",
+  "group": "節肢動物",
+  "cat": "蜱",
+  "sci": "Dermacentor variabilis",
+  "zh": "美洲犬蜱",
+  "alias": "狗矩頭壁蝨 wood tick",
+  "imgs": [
+   {
+    "kind": "成蟲",
+    "pdf": "ART",
+    "page": 28,
+    "img": 3,
+    "src": "figures/worms/dermacentor-1.webp",
+    "w": 737,
+    "h": 798,
+    "deck": "節肢動物圖譜（5 節肢動物）"
+   },
+   {
+    "kind": "成蟲",
+    "pdf": "ART",
+    "page": 29,
+    "img": 1,
+    "src": "figures/worms/dermacentor-2.webp",
+    "w": 918,
+    "h": 775,
+    "deck": "節肢動物圖譜（5 節肢動物）"
+   }
+  ],
+  "feat": [
+   "**硬蜱**：有盾板，盾板常有白色花紋",
+   "生活史 卵 → 幼蟲（6 腳）→ 若蟲（8 腳）→ 成蟲（8 腳），三期都吸血"
+  ],
+  "cycle": [
+   "**寄生位置**：體外，附著吸血",
+   "宿主：狗、人與其他哺乳類"
+  ],
+  "disease": [
+   "美國東部：**洛磯山斑疹熱（RMSF）**：*Rickettsia rickettsii*",
+   "**兔熱病（tularemia）**、**蜱癱瘓**",
+   "亞洲、非洲：**立克次體痘（rickettsialpox）**"
+  ],
+  "tx": [
+   "移除蜱；RMSF 用 doxycycline"
+  ]
+ },
+ {
+  "id": "argas",
+  "group": "節肢動物",
+  "cat": "蜱",
+  "sci": "Argas persicus",
+  "zh": "波斯銳緣蜱",
+  "alias": "軟蜱 fowl tick",
+  "imgs": [
+   {
+    "kind": "成蟲",
+    "pdf": "ART",
+    "page": 30,
+    "img": 1,
+    "src": "figures/worms/argas-1.webp",
+    "w": 786,
+    "h": 839,
+    "deck": "節肢動物圖譜（5 節肢動物）"
+   },
+   {
+    "kind": "成蟲",
+    "pdf": "ART",
+    "page": 30,
+    "img": 4,
+    "src": "figures/worms/argas-2.webp",
+    "w": 279,
+    "h": 176,
+    "deck": "節肢動物圖譜（5 節肢動物）"
+   }
+  ],
+  "feat": [
+   "**軟蜱科**：**沒有盾板**、皮革狀，口器在腹面、**從背面看不到**",
+   "約 **8 mm**；暗紅色，**吸飽血變藍色**",
+   "**快速吸血（約 1 小時）後離開**（硬蜱附著數天）"
+  ],
+  "cycle": [
+   "**寄生位置**：體外；主要寄生**雞等家禽**",
+   "夜間吸血，白天躲在雞舍縫隙"
+  ],
+  "disease": [
+   "家禽病媒：*Borrelia anserina*（禽螺旋體病）、*Aegyptianella pullorum*"
+  ],
+  "tx": [
+   "辨識：**有盾板 = 硬蜱**；**沒有盾板、口器在腹面 = 軟蜱**"
+  ]
  }
 ]

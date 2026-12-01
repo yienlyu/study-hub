@@ -2387,6 +2387,16 @@
    "size": "約 2.5–15 mm"
   },
   {
+   "id": "tre-07-3",
+   "t": "metagonimus",
+   "stage": "成蟲",
+   "from": "吸蟲圖檔 p.7",
+   "src": "figures/lab/st-tre-07-3.webp",
+   "w": 640,
+   "h": 461,
+   "size": "約 1–2.5 × 0.4–0.75 mm（人體最小的吸蟲之一）"
+  },
+  {
    "id": "tre-09-1",
    "t": "semisulcospira",
    "stage": "中間宿主",
@@ -2405,6 +2415,36 @@
    "w": 640,
    "h": 426,
    "size": "約 1–1.7 mm"
+  },
+  {
+   "id": "tre-11-3",
+   "t": "eurytrema",
+   "stage": "成蟲",
+   "from": "吸蟲圖檔 p.11",
+   "src": "figures/lab/st-tre-11-3.webp",
+   "w": 380,
+   "h": 640,
+   "size": "約 8–16 × 6 mm（扁平卵圓形）"
+  },
+  {
+   "id": "tre-11-4",
+   "t": "eurytrema",
+   "stage": "成蟲",
+   "from": "吸蟲圖檔 p.11",
+   "src": "figures/lab/st-tre-11-4.webp",
+   "w": 338,
+   "h": 334,
+   "size": "約 8–16 × 6 mm（扁平卵圓形）"
+  },
+  {
+   "id": "tre-12-3",
+   "t": "eurytrema",
+   "stage": "成蟲",
+   "from": "吸蟲圖檔 p.12",
+   "src": "figures/lab/st-tre-12-3.webp",
+   "w": 380,
+   "h": 640,
+   "size": "約 8–16 × 6 mm（扁平卵圓形）"
   },
   {
    "id": "tre-15-3",
@@ -3919,22 +3959,22 @@
   {
    "id": "art-15-3",
    "t": "cimex",
-   "stage": "蟲卵",
+   "stage": "",
    "from": "節肢動物 p.15",
    "src": "figures/lab/st-art-15-3.webp",
    "w": 431,
    "h": 640,
-   "size": "卵約 1 mm"
+   "size": "約 5–7 mm"
   },
   {
    "id": "art-16-3",
    "t": "cimex",
-   "stage": "蟲卵",
+   "stage": "",
    "from": "節肢動物 p.16",
    "src": "figures/lab/st-art-16-3.webp",
    "w": 378,
    "h": 640,
-   "size": "卵約 1 mm"
+   "size": "約 5–7 mm"
   },
   {
    "id": "art-17-4",
@@ -3959,62 +3999,62 @@
   {
    "id": "art-18-4",
    "t": "ph-capitis",
-   "stage": "蟲卵",
+   "stage": "",
    "from": "節肢動物 p.18",
    "src": "figures/lab/st-art-18-4.webp",
    "w": 456,
    "h": 640,
-   "size": "蟲卵（nit）約 0.8 × 0.3 mm，黏在頭髮上"
+   "size": "約 2–3 mm"
   },
   {
    "id": "art-18-5",
    "t": "ph-capitis",
-   "stage": "蟲卵",
+   "stage": "",
    "from": "節肢動物 p.18",
    "src": "figures/lab/st-art-18-5.webp",
    "w": 267,
    "h": 401,
-   "size": "蟲卵（nit）約 0.8 × 0.3 mm，黏在頭髮上"
+   "size": "約 2–3 mm"
   },
   {
    "id": "art-19-1",
    "t": "ph-capitis",
-   "stage": "",
+   "stage": "蟲卵",
    "from": "節肢動物 p.19",
    "src": "figures/lab/st-art-19-1.webp",
    "w": 640,
    "h": 489,
-   "size": "約 2–3 mm"
+   "size": "蟲卵（nit）約 0.8 × 0.3 mm，黏在頭髮上"
   },
   {
    "id": "art-20-5",
    "t": "ph-corporis",
-   "stage": "蟲卵",
+   "stage": "",
    "from": "節肢動物 p.20",
    "src": "figures/lab/st-art-20-5.webp",
    "w": 356,
    "h": 312,
-   "size": "蟲卵（nit）約 0.8 × 0.3 mm，黏在衣物纖維上"
+   "size": "約 2.5–3.5 mm"
   },
   {
    "id": "art-20-7",
    "t": "ph-corporis",
-   "stage": "蟲卵",
+   "stage": "",
    "from": "節肢動物 p.20",
    "src": "figures/lab/st-art-20-7.webp",
    "w": 466,
    "h": 640,
-   "size": "蟲卵（nit）約 0.8 × 0.3 mm，黏在衣物纖維上"
+   "size": "約 2.5–3.5 mm"
   },
   {
    "id": "art-20-8",
    "t": "ph-corporis",
-   "stage": "蟲卵",
+   "stage": "",
    "from": "節肢動物 p.20",
    "src": "figures/lab/st-art-20-8.webp",
    "w": 224,
    "h": 287,
-   "size": "蟲卵（nit）約 0.8 × 0.3 mm，黏在衣物纖維上"
+   "size": "約 2.5–3.5 mm"
   },
   {
    "id": "art-21-1",
@@ -4119,12 +4159,12 @@
   {
    "id": "art-26-4",
    "t": "trombicula",
-   "stage": "蟲卵",
+   "stage": "成蟲",
    "from": "節肢動物 p.26",
    "src": "figures/lab/st-art-26-4.webp",
    "w": 583,
    "h": 640,
-   "size": "卵約 0.15 mm"
+   "size": "成蟲約 1–2 mm"
   },
   {
    "id": "art-27-3",
@@ -7848,16 +7888,6 @@
    "h": 229
   },
   {
-   "id": "dtre-07-3",
-   "t": [
-    "metagonimus"
-   ],
-   "from": "吸蟲圖檔 p.7",
-   "src": "figures/lab/st-tre-07-3.webp",
-   "w": 640,
-   "h": 461
-  },
-  {
    "id": "dtre-08-1",
    "t": [
     "metagonimus"
@@ -7876,36 +7906,6 @@
    "src": "figures/lab/st-tre-08-2.webp",
    "w": 409,
    "h": 503
-  },
-  {
-   "id": "dtre-11-3",
-   "t": [
-    "eurytrema"
-   ],
-   "from": "吸蟲圖檔 p.11",
-   "src": "figures/lab/st-tre-11-3.webp",
-   "w": 380,
-   "h": 640
-  },
-  {
-   "id": "dtre-11-4",
-   "t": [
-    "eurytrema"
-   ],
-   "from": "吸蟲圖檔 p.11",
-   "src": "figures/lab/st-tre-11-4.webp",
-   "w": 338,
-   "h": 334
-  },
-  {
-   "id": "dtre-12-3",
-   "t": [
-    "eurytrema"
-   ],
-   "from": "吸蟲圖檔 p.12",
-   "src": "figures/lab/st-tre-12-3.webp",
-   "w": 380,
-   "h": 640
   },
   {
    "id": "dtre-13-3",
