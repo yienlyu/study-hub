@@ -1,5 +1,995 @@
 [
   {
+    "id": "quiz-myco-02",
+    "source": "I'm@TMU 練習題",
+    "section": "[練習題] 分枝桿菌、革蘭氏陽性厭氧菌",
+    "num": 2,
+    "chapter": "mycobacteria",
+    "stem": "因感染結核分枝桿菌（Mycobacterium tuberculosis）而在肺部形成的肉芽腫（granuloma）中，主要可以觀察到下列\n\n 那一種細胞？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "滋養細胞（trophocyte）"
+      },
+      {
+        "k": "B",
+        "t": "小膠質細胞（microglial cell）"
+      },
+      {
+        "k": "C",
+        "t": "空泡細胞（koilocyte）"
+      },
+      {
+        "k": "D",
+        "t": "蘭氏巨細胞（Langhans giant cell）"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "",
+    "topics": []
+  },
+  {
+    "id": "quiz-myco-03",
+    "source": "I'm@TMU 練習題",
+    "section": "[練習題] 分枝桿菌、革蘭氏陽性厭氧菌",
+    "num": 3,
+    "chapter": "mycobacteria",
+    "stem": "下列何種分枝桿菌(Mycobacteria)屬於慢速生長型(slow-growing)?",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "龜分枝桿菌(Mycobacterium chelonae)"
+      },
+      {
+        "k": "B",
+        "t": "結核分枝桿菌(Mycobacterium tuberculosis)"
+      },
+      {
+        "k": "C",
+        "t": "偶發分枝桿菌(Mycobacterium fortuitum)"
+      },
+      {
+        "k": "D",
+        "t": "膿瘍分枝桿菌(Mycobacterium abscessus)"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "",
+    "topics": []
+  },
+  {
+    "id": "quiz-myco-04",
+    "source": "I'm@TMU 練習題",
+    "section": "[練習題] 分枝桿菌、革蘭氏陽性厭氧菌",
+    "num": 4,
+    "chapter": "mycobacteria",
+    "stem": "對受到禽型分枝桿菌群（Mycobacterium avium Complex， MAC）感染的病患，建議使⽤下列那一種藥物合併\n\n ⼄胺丁醇（ethambutol）及利福布丁（rifabutin）進⾏治療？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "阿奇黴素（azithromycin）"
+      },
+      {
+        "k": "B",
+        "t": "硝基甲嘧唑⼄醇（metronidazole）"
+      },
+      {
+        "k": "C",
+        "t": "克拉維酸（clavulanic acid）"
+      },
+      {
+        "k": "D",
+        "t": "棘⽩菌素（echinocandin）"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "",
+    "topics": []
+  },
+  {
+    "id": "quiz-myco-05",
+    "source": "I'm@TMU 練習題",
+    "section": "[練習題] 分枝桿菌、革蘭氏陽性厭氧菌",
+    "num": 5,
+    "chapter": "mycobacteria",
+    "stem": "針對治療非多重抗藥性結核分枝桿菌（Mycobacterium tuberculosis）所引起的結核病，下列那些藥物是屬於世界\n\n 衛生組織（WHO）建議的第一線藥物？(1) 異菸鹼醯（isoniazid） (2) 硫胂密胺（melarsporol） \n\n (3)兩性黴素B（amphotericin B） (4) 乙胺丁醇（ethambutol）",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "1、3"
+      },
+      {
+        "k": "B",
+        "t": "2、3"
+      },
+      {
+        "k": "C",
+        "t": "1、4"
+      },
+      {
+        "k": "D",
+        "t": "2、4"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "",
+    "topics": []
+  },
+  {
+    "id": "quiz-myco-06",
+    "source": "I'm@TMU 練習題",
+    "section": "[練習題] 分枝桿菌、革蘭氏陽性厭氧菌",
+    "num": 6,
+    "chapter": "mycobacteria",
+    "stem": "有一病人因久咳且痰中帶有血絲而就診，經醫師採集其痰液進行細菌培養檢測後，發現結核分枝桿菌（Mycobacterium tuberculosis）。有關此病菌特性的敘述，下列何者錯誤？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "該菌為抗酸性染色（acid-fast stain）陽性"
+      },
+      {
+        "k": "B",
+        "t": "該菌染色體DNA之G+C含量較大腸桿菌（Escherichia coli）為高"
+      },
+      {
+        "k": "C",
+        "t": "該菌細胞壁富含黴菌酸（mycolic acids）"
+      },
+      {
+        "k": "D",
+        "t": "此菌在人體內主要引起Th-2型免疫反應"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "",
+    "topics": []
+  },
+  {
+    "id": "quiz-myco-07",
+    "source": "I'm@TMU 練習題",
+    "section": "[練習題] 分枝桿菌、革蘭氏陽性厭氧菌",
+    "num": 7,
+    "chapter": "mycobacteria",
+    "stem": "有關類結核型痲瘋病（tuberculoid leprosy）及癩瘤型痲瘋病（lepromatous leprosy）的敘述，下列何者正確？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "類結核型痲瘋病病灶組織中可以觀察到泡沫巨噬細胞（foamy macrophages），是癩瘤型痲瘋病所沒有的特徵"
+      },
+      {
+        "k": "B",
+        "t": "類結核型痲瘋病患的細胞性免疫反應（cellular immune reaction）較癩瘤型痲瘋病患為強"
+      },
+      {
+        "k": "C",
+        "t": "類結核型痲瘋病的傳染力較癩瘤型痲瘋病為高"
+      },
+      {
+        "k": "D",
+        "t": "癩瘤型痲瘋病患之皮膚對麻瘋菌素（lepromin）測試呈陽性反應"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "",
+    "topics": []
+  },
+  {
+    "id": "quiz-myco-08",
+    "source": "I'm@TMU 練習題",
+    "section": "[練習題] 分枝桿菌、革蘭氏陽性厭氧菌",
+    "num": 8,
+    "chapter": "mycobacteria",
+    "stem": "下列對麻瘋分枝桿菌（Mycobacterium leprae）之敘述，何者正確？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "可在麻瘋瘤型麻瘋（lepromatous leprosy）病人的黏膜抹片或皮膚括取物中被發現"
+      },
+      {
+        "k": "B",
+        "t": "已經成功的在培養基中培養出來"
+      },
+      {
+        "k": "C",
+        "t": "生長速度快，因此潛伏期很短"
+      },
+      {
+        "k": "D",
+        "t": "並非典型的耐酸性染色菌"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "",
+    "topics": []
+  },
+  {
+    "id": "quiz-myco-09",
+    "source": "I'm@TMU 練習題",
+    "section": "[練習題] 分枝桿菌、革蘭氏陽性厭氧菌",
+    "num": 9,
+    "chapter": "mycobacteria",
+    "stem": "診斷結核分枝桿菌（Mycobacterium tuberculosis）感染症時，DNA技術（DNA technologies）與傳統培養法比較，其優點\n\n 不包括下列何者？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "增加鑑定菌種之專一性"
+      },
+      {
+        "k": "B",
+        "t": "敏感度較高"
+      },
+      {
+        "k": "C",
+        "t": "可快速診斷"
+      },
+      {
+        "k": "D",
+        "t": "可以精確且完整判讀對抗生素的抗藥性"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "",
+    "topics": []
+  },
+  {
+    "id": "quiz-myco-10",
+    "source": "I'm@TMU 練習題",
+    "section": "[練習題] 分枝桿菌、革蘭氏陽性厭氧菌",
+    "num": 10,
+    "chapter": "mycobacteria",
+    "stem": "關於奴卡氏菌屬(Nocardia species)之敘述，下列何者正確？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "為革蘭氏陰性桿菌"
+      },
+      {
+        "k": "B",
+        "t": "較少引起肺部及皮膚感染"
+      },
+      {
+        "k": "C",
+        "t": "為細胞壁含黴菌酸(mycolic acid)之需氧菌"
+      },
+      {
+        "k": "D",
+        "t": "不會產生索狀因子(cord factor)"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "",
+    "topics": []
+  },
+  {
+    "id": "quiz-myco-11",
+    "source": "I'm@TMU 練習題",
+    "section": "[練習題] 分枝桿菌、革蘭氏陽性厭氧菌",
+    "num": 11,
+    "chapter": "mycobacteria",
+    "stem": "肺結核患者的致病菌，能藉由抑制宿主細胞之早期內體自體抗原 1(earlyendosomal autoantigen 1， EEA1)，以阻止下列\n\n 哪一種現象的發生？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "巨噬細胞(macrophage)分泌介白質 11(interleukin-11)"
+      },
+      {
+        "k": "B",
+        "t": "巨噬細胞(macrophage)內的環單磷酸腺苷(cAMP)濃度上升"
+      },
+      {
+        "k": "C",
+        "t": "溶小體(lysosome)與吞噬體(phagosome)的融合"
+      },
+      {
+        "k": "D",
+        "t": "丙型丁胺酸(gamma-aminobutyric acid， GABA)的釋放"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "",
+    "topics": []
+  },
+  {
+    "id": "quiz-myco-12",
+    "source": "I'm@TMU 練習題",
+    "section": "[練習題] 分枝桿菌、革蘭氏陽性厭氧菌",
+    "num": 12,
+    "chapter": "mycobacteria",
+    "stem": "下列何者細菌屬於生長緩慢、菌落無色素（nonpigmented colonies），顯微鏡下呈聚集現象（aggregation）的抗酸性（acid-fast）桿菌？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "金黃色葡萄球菌（Staphylococcus aureus）"
+      },
+      {
+        "k": "B",
+        "t": "結核分枝桿菌（Mycobacterium tuberculosis）"
+      },
+      {
+        "k": "C",
+        "t": "綠膿桿菌（Pseudomonas aeruginosa）"
+      },
+      {
+        "k": "D",
+        "t": "鬆脆類桿菌（Bacteroides fragilis）"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "",
+    "topics": []
+  },
+  {
+    "id": "quiz-myco-13",
+    "source": "I'm@TMU 練習題",
+    "section": "[練習題] 分枝桿菌、革蘭氏陽性厭氧菌",
+    "num": 13,
+    "chapter": "mycobacteria",
+    "stem": "關於分枝桿菌(Mycobacteria)之敘述，下列何者正確？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "牛型分枝桿菌(Mycobacterium bovis)非人類致病菌"
+      },
+      {
+        "k": "B",
+        "t": "鳥型分枝桿菌(Mycobacterium avium)常見於感染愛滋病病人"
+      },
+      {
+        "k": "C",
+        "t": "堪薩斯分枝桿菌(Mycobacterium kansasii )為非致病之正常菌叢"
+      },
+      {
+        "k": "D",
+        "t": "海洋分枝桿菌(Mycobacterium marinum)不會造成人類感染"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "",
+    "topics": []
+  },
+  {
+    "id": "quiz-myco-14",
+    "source": "I'm@TMU 練習題",
+    "section": "[練習題] 分枝桿菌、革蘭氏陽性厭氧菌",
+    "num": 14,
+    "chapter": "mycobacteria",
+    "stem": "關於類結核型痲瘋病（tuberculoid leprosy）與腫瘤型痲瘋病（lepromatous leprosy）的敘述，下列何者最不適當？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "兩種病人都會對痲瘋菌素（lepromin）有高度的免疫反應"
+      },
+      {
+        "k": "B",
+        "t": "類結核型痲瘋病體內免疫球蛋白量是正常的"
+      },
+      {
+        "k": "C",
+        "t": "腫瘤型痲瘋病會出現結節性紅斑（erythema nodosum）"
+      },
+      {
+        "k": "D",
+        "t": "腫瘤型痲瘋病傳染力比較高"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "",
+    "topics": []
+  },
+  {
+    "id": "quiz-myco-15",
+    "source": "I'm@TMU 練習題",
+    "section": "[練習題] 分枝桿菌、革蘭氏陽性厭氧菌",
+    "num": 15,
+    "chapter": "mycobacteria",
+    "stem": "關於放線菌 (Actinomyces) 的敘述，下列何者錯誤？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "生長快速，且需要有氧的環境"
+      },
+      {
+        "k": "B",
+        "t": "會形成含有硫磺狀顆粒 (sulfur granules) 的肉芽腫病變"
+      },
+      {
+        "k": "C",
+        "t": "多數的感染始於頸顏部 (cervicofacial area)"
+      },
+      {
+        "k": "D",
+        "t": "可造成胸、腹部、骨盆腔、中樞神經系統的放線菌病 (actinomycosis)"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "",
+    "topics": []
+  },
+  {
+    "id": "quiz-myco-16",
+    "source": "I'm@TMU 練習題",
+    "section": "[練習題] 分枝桿菌、革蘭氏陽性厭氧菌",
+    "num": 16,
+    "chapter": "mycobacteria",
+    "stem": "下列何種類型的痲瘋病主要會造成臉部損害變形？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "類結核型痲瘋病（tuberculoid leprosy）"
+      },
+      {
+        "k": "B",
+        "t": "中間型痲瘋病（intermediate leprosy）"
+      },
+      {
+        "k": "C",
+        "t": "腫瘤型痲瘋病（lepromatous leprosy）"
+      },
+      {
+        "k": "D",
+        "t": "丘疹型痲瘋病（papular leprosy）"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "",
+    "topics": []
+  },
+  {
+    "id": "quiz-myco-17",
+    "source": "I'm@TMU 練習題",
+    "section": "[練習題] 分枝桿菌、革蘭氏陽性厭氧菌",
+    "num": 17,
+    "chapter": "mycobacteria",
+    "stem": "下列何者不是分枝桿菌屬（Mycobacterium）細菌的特點？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "細胞壁具有分枝桿菌酸（mycolic acid）"
+      },
+      {
+        "k": "B",
+        "t": "生長速度較大腸桿菌緩慢"
+      },
+      {
+        "k": "C",
+        "t": "可以使用抗酸性染色法（acid fast stain）染色觀察"
+      },
+      {
+        "k": "D",
+        "t": "染色體G+C的比例（GC ratio）較低"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "",
+    "topics": []
+  },
+  {
+    "id": "quiz-hae-02",
+    "source": "I'm@TMU 練習題",
+    "section": "[練習題] 嗜血桿菌、博德氏菌和其他革蘭氏陰性桿菌",
+    "num": 2,
+    "chapter": "haemophilus",
+    "stem": "有關嗜肺退伍軍人桿菌（Legionella pneumophila）的敘述，下列何者錯誤？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "此菌於自然界可生存於阿米巴原蟲（amebae）體內"
+      },
+      {
+        "k": "B",
+        "t": "此菌培養時需添加L-cysteine與iron"
+      },
+      {
+        "k": "C",
+        "t": "宿主對此菌之免疫力主要藉由抗莢膜之抗體"
+      },
+      {
+        "k": "D",
+        "t": "使用抗生素macrolides或fluoroquinolones治療其感染症"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "",
+    "topics": []
+  },
+  {
+    "id": "quiz-hae-03",
+    "source": "I'm@TMU 練習題",
+    "section": "[練習題] 嗜血桿菌、博德氏菌和其他革蘭氏陰性桿菌",
+    "num": 3,
+    "chapter": "haemophilus",
+    "stem": "杜克氏嗜血桿菌（Haemophilus ducreyi）主要感染人體的那個部位？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "生殖器"
+      },
+      {
+        "k": "B",
+        "t": "眼部"
+      },
+      {
+        "k": "C",
+        "t": "鼻咽部"
+      },
+      {
+        "k": "D",
+        "t": "胃腸道"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "",
+    "topics": []
+  },
+  {
+    "id": "quiz-hae-04",
+    "source": "I'm@TMU 練習題",
+    "section": "[練習題] 嗜血桿菌、博德氏菌和其他革蘭氏陰性桿菌",
+    "num": 4,
+    "chapter": "haemophilus",
+    "stem": "關於退伍軍人菌屬（Legionella）的敘述，下列何者最不適當？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "雖為革蘭氏陰性（Gram-negative）桿菌，但不易以常規染劑染色"
+      },
+      {
+        "k": "B",
+        "t": "為兼性細胞內寄生菌，可寄生在宿主巨噬細胞（macrophage）內並繁殖"
+      },
+      {
+        "k": "C",
+        "t": "主要存在水域環境，如天然湖泊及人工的供水系統內"
+      },
+      {
+        "k": "D",
+        "t": "對生長條件不挑剔，可使用血培養基（blood agar）加以培養分離"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "",
+    "topics": []
+  },
+  {
+    "id": "quiz-hae-05",
+    "source": "I'm@TMU 練習題",
+    "section": "[練習題] 嗜血桿菌、博德氏菌和其他革蘭氏陰性桿菌",
+    "num": 5,
+    "chapter": "haemophilus",
+    "stem": "肺炎退伍軍人桿菌(Legionella pneumophila)初次分離培養(primary culture)時，需要添加下列那種成分?",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "橄欖油(olive oil)"
+      },
+      {
+        "k": "B",
+        "t": "L-半胱胺酸(L-cysteine)"
+      },
+      {
+        "k": "C",
+        "t": "菸鹼酸(nicotinic acid)"
+      },
+      {
+        "k": "D",
+        "t": "甘油(glycerol)"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "",
+    "topics": []
+  },
+  {
+    "id": "quiz-hae-06",
+    "source": "I'm@TMU 練習題",
+    "section": "[練習題] 嗜血桿菌、博德氏菌和其他革蘭氏陰性桿菌",
+    "num": 6,
+    "chapter": "haemophilus",
+    "stem": "造成兔熱病（tularemia）的病菌具有下列那種特徵？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "會產生芽孢（spores）"
+      },
+      {
+        "k": "B",
+        "t": "是一種微嗜氧菌（microaerophile）"
+      },
+      {
+        "k": "C",
+        "t": "能在巨噬細胞（macrophages）內存活"
+      },
+      {
+        "k": "D",
+        "t": "常由胃腸道感染人體"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "",
+    "topics": []
+  },
+  {
+    "id": "quiz-hae-07",
+    "source": "I'm@TMU 練習題",
+    "section": "[練習題] 嗜血桿菌、博德氏菌和其他革蘭氏陰性桿菌",
+    "num": 7,
+    "chapter": "haemophilus",
+    "stem": "1976 年夏天，美國退伍軍人在費城召開退伍軍人協會會議期間，在同一住宿的飯店竟然發現有 221人罹患「急性肺炎」，\n\n 並因而導致 34 名感染者死亡，下列何者後來被證實為致病原？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "Streptococcus pneumoniae"
+      },
+      {
+        "k": "B",
+        "t": "Legionella pneumophilia"
+      },
+      {
+        "k": "C",
+        "t": "Chlamydia pneumoniae"
+      },
+      {
+        "k": "D",
+        "t": "Haemophilus influenzae"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "",
+    "topics": []
+  },
+  {
+    "id": "quiz-hae-08",
+    "source": "I'm@TMU 練習題",
+    "section": "[練習題] 嗜血桿菌、博德氏菌和其他革蘭氏陰性桿菌",
+    "num": 8,
+    "chapter": "haemophilus",
+    "stem": "下列有關 Bordetella pertussis 引起之百日咳的敘述，何者錯誤？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "核酸放大偵測法敏感（sensitive）且特異性（specificity）高"
+      },
+      {
+        "k": "B",
+        "t": "卡它期（catarrhal stage）症狀似感冒"
+      },
+      {
+        "k": "C",
+        "t": "陣發期（paroxysmal stage）通常細菌量最多"
+      },
+      {
+        "k": "D",
+        "t": "可用紅黴素（Erythromycin）治療"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "",
+    "topics": []
+  },
+  {
+    "id": "quiz-hae-09",
+    "source": "I'm@TMU 練習題",
+    "section": "[練習題] 嗜血桿菌、博德氏菌和其他革蘭氏陰性桿菌",
+    "num": 9,
+    "chapter": "haemophilus",
+    "stem": "流感嗜血桿菌（Haemophilus influenzae）的生長在血液培養盤上金黃色葡萄球菌（Staphylococcus aureus）菌落的周圍\n\n 有促進的現象，此是因為後者能提供其生長所需的那種成分？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "磷血紅素（hemin）"
+      },
+      {
+        "k": "B",
+        "t": "螯鐵素（siderophores）"
+      },
+      {
+        "k": "C",
+        "t": "半胱氨酸（L-cysteine）"
+      },
+      {
+        "k": "D",
+        "t": "菸醯胺腺嘌呤雙核酸（nicotinamide adenine dinucleotide）"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "本題A或D都是正確答案。",
+    "topics": []
+  },
+  {
+    "id": "quiz-hae-10",
+    "source": "I'm@TMU 練習題",
+    "section": "[練習題] 嗜血桿菌、博德氏菌和其他革蘭氏陰性桿菌",
+    "num": 10,
+    "chapter": "haemophilus",
+    "stem": "有關Brucella屬之敘述，下列何者為誤?",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "不同種之細菌可感染不同的宿主"
+      },
+      {
+        "k": "B",
+        "t": "細菌無法被巴氏德滅菌法殺死"
+      },
+      {
+        "k": "C",
+        "t": "會寄生於吞噬細胞內的細菌"
+      },
+      {
+        "k": "D",
+        "t": "感染常與職業性的工作有關"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "",
+    "topics": []
+  },
+  {
+    "id": "quiz-hae-11",
+    "source": "I'm@TMU 練習題",
+    "section": "[練習題] 嗜血桿菌、博德氏菌和其他革蘭氏陰性桿菌",
+    "num": 11,
+    "chapter": "haemophilus",
+    "stem": "下列有關百日咳毒素（pertussis toxin）的敘述，何者錯誤？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "是一種外毒素（exotoxin）"
+      },
+      {
+        "k": "B",
+        "t": "藉著在細胞膜上打洞而毒殺宿主細胞"
+      },
+      {
+        "k": "C",
+        "t": "會增加呼吸道黏液的分泌"
+      },
+      {
+        "k": "D",
+        "t": "是組成百日咳疫苗的成分之一"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "",
+    "topics": []
+  },
+  {
+    "id": "quiz-hae-12",
+    "source": "I'm@TMU 練習題",
+    "section": "[練習題] 嗜血桿菌、博德氏菌和其他革蘭氏陰性桿菌",
+    "num": 12,
+    "chapter": "haemophilus",
+    "stem": "下列何者不是Pasteurella multocida之特性?",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "與動物之咬傷有關"
+      },
+      {
+        "k": "B",
+        "t": "感染需要壁蝨(tick)作為媒介"
+      },
+      {
+        "k": "C",
+        "t": "可在血液培養基生長"
+      },
+      {
+        "k": "D",
+        "t": "具氧化(oxidase)及催化(catalase)"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "",
+    "topics": []
+  },
+  {
+    "id": "quiz-hae-13",
+    "source": "I'm@TMU 練習題",
+    "section": "[練習題] 嗜血桿菌、博德氏菌和其他革蘭氏陰性桿菌",
+    "num": 13,
+    "chapter": "haemophilus",
+    "stem": "百日咳（whooping cough）致病菌具下列何種特徵？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "生長於無氧環境中"
+      },
+      {
+        "k": "B",
+        "t": "不產生任何外毒素"
+      },
+      {
+        "k": "C",
+        "t": "無法長久生存於環境中"
+      },
+      {
+        "k": "D",
+        "t": "以昆蟲作為傳播媒介"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "",
+    "topics": []
+  },
+  {
+    "id": "quiz-hae-14",
+    "source": "I'm@TMU 練習題",
+    "section": "[練習題] 嗜血桿菌、博德氏菌和其他革蘭氏陰性桿菌",
+    "num": 14,
+    "chapter": "haemophilus",
+    "stem": "下列何者是最適合用於分離退伍軍人菌屬（Legionella）的培養基？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "Buffered charcoal yeast extract agar"
+      },
+      {
+        "k": "B",
+        "t": "Caffeic acid agar"
+      },
+      {
+        "k": "C",
+        "t": "Regan-Lowe agar"
+      },
+      {
+        "k": "D",
+        "t": "Cystine-tellurite agar"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "",
+    "topics": []
+  },
+  {
+    "id": "quiz-hae-15",
+    "source": "I'm@TMU 練習題",
+    "section": "[練習題] 嗜血桿菌、博德氏菌和其他革蘭氏陰性桿菌",
+    "num": 15,
+    "chapter": "haemophilus",
+    "stem": "下列有關流感嗜血桿菌（Haemophilus influenzae）的敘述，何者錯誤？",
+    "type": "mcq",
+    "options": [
+      {
+        "k": "A",
+        "t": "幼兒感染後能引起腦膜炎（meningitis）"
+      },
+      {
+        "k": "B",
+        "t": "其生長需要在培養基中補充加熱過的血液"
+      },
+      {
+        "k": "C",
+        "t": "棲居於正常人體呼吸道的，主要是具莢膜的菌株"
+      },
+      {
+        "k": "D",
+        "t": "市面上已有針對 b 血清型別的疫苗"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "pattern": "選正確／單一概念題",
+    "explain": "",
+    "topics": []
+  },
+  {
     "id": "quiz-cocci-02",
     "source": "I'm@TMU 練習題",
     "section": "球菌練習題",

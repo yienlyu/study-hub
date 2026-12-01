@@ -357,8 +357,16 @@
       (x) => x.chapters.length,
     );
   }
-  async function loadSubject(sid) {
-    if (DB.subjects[sid]) return DB.subjects[sid];
+  // 同一科目同時有好幾個地方在載入（首頁清單＋目前頁面）時共用同一個 promise，
+  // 不然後載完的會蓋掉先載完的物件，先前註冊在 figById 的蟲卡／跑台圖就放大不了
+  const subjLoading = {};
+  function loadSubject(sid) {
+    if (DB.subjects[sid]) return Promise.resolve(DB.subjects[sid]);
+    return (subjLoading[sid] ??= loadSubject0(sid).finally(() => {
+      delete subjLoading[sid];
+    }));
+  }
+  async function loadSubject0(sid) {
     const idx = await loadIndex();
     const ent =
       idx.find((x) => x.id === sid) ||
@@ -1915,12 +1923,29 @@
       body.innerHTML = '<p class="muted">這張圖載入失敗。</p>';
     }
   }
-  document.addEventListener("click", (e) => {
+  document.addEventListener("click", async (e) => {
     const b = e.target.closest("[data-zoom]");
     if (!b) return;
     const sid = b.closest("[data-sid]")?.dataset.sid;
-    const subj = sid && DB.subjects[sid];
-    if (subj) openFigZoom(subj, b.dataset.zoom, b);
+    if (!sid) return;
+    const id = b.dataset.zoom;
+    const subj = await loadSubject(sid).catch(() => null);
+    if (!subj) return;
+    // 蟲卡／跑台／大表的圖是載入資料時才註冊進 figById；科目物件被重新載入過就要補註冊
+    if (!subj.figById[id]) {
+      const kind = id.split(":")[0];
+      if (kind === "w" || kind === "wq") {
+        subj.worms = null;
+        await loadWorms(subj);
+      } else if (kind === "lab") {
+        subj.lab = null;
+        await loadLab(subj);
+      } else if (kind === "bt") {
+        delete subj.bigtable;
+        await loadBigTable(subj);
+      }
+    }
+    openFigZoom(subj, id, b);
   });
 
   // 題目 → 相關觀念圖（題目指定的 q.figs 最優先，其餘依考點比對，同章節優先）

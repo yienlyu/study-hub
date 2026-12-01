@@ -32,6 +32,10 @@
       ]
     },
     {
+      "title": "期末・細菌各論（黃姿雯／鍾筱菁）W12–W13",
+      "chapters": ["haemophilus", "mycobacteria", "clostridium-anaerobes", "spiro-myco", "chlamydia-rickettsia"]
+    },
+    {
       "title": "期末・過敏反應（李岳倫）W14",
       "chapters": ["hypersensitivity"]
     },
@@ -456,6 +460,46 @@
       "teacher": "吳珊瑩",
       "week": "W11-2（11/20）",
       "slides": true
+    },
+    {
+      "id": "haemophilus",
+      "title": "嗜血桿菌、博德氏菌與其他 G(−) 桿菌",
+      "en": "Haemophilus, Bordetella & misc. Gram-negative rods",
+      "teacher": "黃姿雯",
+      "week": "W12（11/25–11/27）",
+      "slides": true
+    },
+    {
+      "id": "mycobacteria",
+      "title": "分枝桿菌、諾卡氏菌與放線菌",
+      "en": "Mycobacterium, Nocardia & Actinomyces",
+      "teacher": "黃姿雯",
+      "week": "W12（11/25–11/27）",
+      "slides": true
+    },
+    {
+      "id": "clostridium-anaerobes",
+      "title": "梭菌與其他厭氧菌",
+      "en": "Clostridium & other anaerobes",
+      "teacher": "鍾筱菁",
+      "week": "W13（12/2–12/4）",
+      "slides": false
+    },
+    {
+      "id": "spiro-myco",
+      "title": "螺旋體與黴漿菌",
+      "en": "Treponema, Borrelia, Leptospira & Mycoplasma",
+      "teacher": "鍾筱菁",
+      "week": "W13（12/2–12/4）",
+      "slides": false
+    },
+    {
+      "id": "chlamydia-rickettsia",
+      "title": "披衣菌與立克次體",
+      "en": "Chlamydiaceae & Rickettsia",
+      "teacher": "鍾筱菁",
+      "week": "W13（12/2–12/4）",
+      "slides": false
     },
     {
       "id": "hypersensitivity",

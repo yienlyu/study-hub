@@ -3445,5 +3445,1505 @@
   ],
   "pattern": "選正確／單一概念題",
   "imageOnly": true
+ },
+ {
+  "id": "k113-arth-01",
+  "source": "113 考古",
+  "num": 1,
+  "chapter": "protozoa-lumen",
+  "type": "mcq",
+  "stem": "In which stage of the protozoa does the organism possess an undulating membrane?",
+  "options": [
+   {
+    "k": "A",
+    "t": "The cyst of Giardia lamblia"
+   },
+   {
+    "k": "B",
+    "t": "The trophozoite of Entamoeba histolytica"
+   },
+   {
+    "k": "C",
+    "t": "The trophozoite of Balantidium coli"
+   },
+   {
+    "k": "D",
+    "t": "The trophozoite of Trichomonas vaginalis"
+   },
+   {
+    "k": "E",
+    "t": "The trophozoite of Giardia lamblia"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "陰道滴蟲的trophozoite 和錐蟲的動質體有波動膜（Undulating membrane）",
+  "topics": [
+   "阿米巴與腸腔道原蟲"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113-arth-02",
+  "source": "113 考古",
+  "num": 2,
+  "chapter": "protozoa-lumen",
+  "type": "mcq",
+  "stem": "Which of the following statements is CORRECT?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Giardia lamblia has no cyst"
+   },
+   {
+    "k": "B",
+    "t": "The matured cyst of Entamoeba coli has 4 nuclei"
+   },
+   {
+    "k": "C",
+    "t": "Trichomonas vaginalis can be treated by Praziquantel"
+   },
+   {
+    "k": "D",
+    "t": "Entamoeba histolytica only cause colitis in the large intestine"
+   },
+   {
+    "k": "E",
+    "t": "The trophozoite of Balantidium coli contains macronucleus and micronucleus"
+   }
+  ],
+  "answer": [
+   "E"
+  ],
+  "explain": "(A)梨形鞭毛蟲有囊體期\n(B) 大腸阿米巴的成熟囊體有8 個核\n(C) 是Metronidazole\n(D) 痢疾阿米巴除了會造成阿米巴結腸炎，還會使肺、肝受損，甚至肝膿瘍",
+  "topics": [
+   "阿米巴與腸腔道原蟲"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113-arth-03",
+  "source": "113 考古",
+  "num": 3,
+  "chapter": "protozoa-lumen",
+  "type": "mcq",
+  "stem": "Which of the following statements about Entamoeba histolytica is FALSE?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Feed on RBC"
+   },
+   {
+    "k": "B",
+    "t": "Adhere mucosal epithelial cells by mannose-binding lectin"
+   },
+   {
+    "k": "C",
+    "t": "Can be treated by Metronidazole"
+   },
+   {
+    "k": "D",
+    "t": "The matured cyst of Entamoeba histolytica has 4 nuclei"
+   },
+   {
+    "k": "E",
+    "t": "Can cause extra-intestinal amebiasis"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "痢疾阿米巴是用半乳糖（Galactose）和GalNAc specific lectin 黏附在黏液上皮細胞",
+  "topics": [
+   "阿米巴與腸腔道原蟲"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113-arth-04",
+  "source": "113 考古",
+  "num": 4,
+  "chapter": "protozoa-blood",
+  "type": "mcq",
+  "stem": "Which of the following statements about Leishmania spp. life cycle is FALSE?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Has amastigote and promastigote forms"
+   },
+   {
+    "k": "B",
+    "t": "Sand fly is the vector"
+   },
+   {
+    "k": "C",
+    "t": "No animal reservoirs"
+   },
+   {
+    "k": "D",
+    "t": "Prefer to infect macrophage"
+   },
+   {
+    "k": "E",
+    "t": "Promastigote can be found in the midgut of vector"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "具有多種哺乳類reservoir。利什曼原蟲的生活史分為在白蛉中的前鞭毛體期（Promastigote）和人體巨噬細胞內的無鞭毛體期（Amastigote）。利什曼原蟲以前鞭毛體的形式進入人體，接著以無鞭毛體的形式住在巨噬細胞內。當白蛉吸血吸到受感染的巨噬細胞，細胞會在白蛉後腸破裂，無鞭毛體於白蛉的中腸轉變成前鞭毛體，最後跑到口器，在白蠅吸血時再次進入人體，完成其生活史。",
+  "topics": [
+   "血液鞭毛蟲"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113-arth-05",
+  "source": "113 考古",
+  "num": 5,
+  "chapter": "protozoa-blood",
+  "type": "mcq",
+  "stem": "Which of the following statements about Trypanosomes is FALSE?",
+  "options": [
+   {
+    "k": "A",
+    "t": "The Romaña’s sign is caused by T. cruzi"
+   },
+   {
+    "k": "B",
+    "t": "T. cruzi is transmitted by Triatomine spp."
+   },
+   {
+    "k": "C",
+    "t": "T. b. gambiense is transmitted by mosquitoes"
+   },
+   {
+    "k": "D",
+    "t": "Chagas disease may cause heart failure"
+   },
+   {
+    "k": "E",
+    "t": "T. b. gambiense can invade central nervous system (CNS)"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "岡比亞錐蟲的傳播媒介是是舌蠅（Tsetse fly）",
+  "topics": [
+   "血液鞭毛蟲"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113-arth-06",
+  "source": "113 考古",
+  "num": 6,
+  "chapter": "protozoa-blood",
+  "type": "mcq",
+  "stem": "Which of the following statements is NOT associated with Kala-azar disease?",
+  "options": [
+   {
+    "k": "A",
+    "t": "L. donovani"
+   },
+   {
+    "k": "B",
+    "t": "Sand Fly"
+   },
+   {
+    "k": "C",
+    "t": "Hepatomegaly and splenomegaly"
+   },
+   {
+    "k": "D",
+    "t": "Double or triple fever peak"
+   },
+   {
+    "k": "E",
+    "t": "The gold standard for diagnosis is blood smear"
+   }
+  ],
+  "answer": [
+   "E"
+  ],
+  "explain": "(C) 正確，會造成肝脾腫大\n(D) 正確，一天內會造成兩三次高燒高峰\n(E) 錯誤，診斷的黃金準則是進行骨髓、肝臟切片或脾臟穿刺，用PCR 偵測鞭毛體；血液培養是非常態性的做法，而且利什曼原蟲是住在巨噬細胞內，在血液中看不到蟲體，所以無法用血液抹片診斷",
+  "topics": [
+   "血液鞭毛蟲"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "k113-arth-07",
+  "source": "113 考古",
+  "num": 7,
+  "chapter": "protozoa-blood",
+  "type": "mcq",
+  "stem": "Mr. Lee has traveled to Africa last month, the Winterbottom’s sign has been diagnosed after he came home. He might be infected by?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Leishmania spp."
+   },
+   {
+    "k": "B",
+    "t": "T. cruzi"
+   },
+   {
+    "k": "C",
+    "t": "P. falciparum"
+   },
+   {
+    "k": "D",
+    "t": "T. b. gambiense"
+   },
+   {
+    "k": "E",
+    "t": "P. vivax"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "(D)Winterbottom’s sign 是非洲錐蟲病第二期的典型症狀",
+  "topics": [
+   "血液鞭毛蟲"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113-arth-08",
+  "source": "113 考古",
+  "num": 8,
+  "chapter": "protozoa-blood",
+  "type": "mcq",
+  "stem": "Which of the following statements about the difference between T. b. gambiense and T. b. rhodesiense is FALSE?",
+  "options": [
+   {
+    "k": "A",
+    "t": "CNS penetration by T. b. rhodesiense only takes few weeks"
+   },
+   {
+    "k": "B",
+    "t": "The infection area of T. b. gambiense is wetland biotope"
+   },
+   {
+    "k": "C",
+    "t": "Both species can be treated by DFMO (eflornithine)"
+   },
+   {
+    "k": "D",
+    "t": "Pentamidine should be used in the early stage of the disease"
+   },
+   {
+    "k": "E",
+    "t": "The transmission cycle of T. b. rhodesiense is usually between wild animals to human"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "DFMO 是治療晚期的藥物，對T. b. rhodesiense 無效。項目 T. brucei gambiense T. brucei rhodesiense Pathogen in blood 感染後2～3 週感染後2～3 週 CNS penetration 較長，感染後4～6 個月或更久較短，只需幾週 Progress of disease 較長，數個月到6 年 較短，約3～7 個月 Range 西非東非 Infection area 濕地（Wetland Biotope）莽原（Savanna Biotope） Transmission cycles 人傳人，畜牧業野生動物間，偶爾傳染到人（打獵） Prevention 給家畜打疫苗野生動物較難防治",
+  "topics": [
+   "血液鞭毛蟲"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113-arth-09",
+  "source": "113 考古",
+  "num": 9,
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "Which of the following statement regarding Plasmodium falciparum is CORRECT?",
+  "options": [
+   {
+    "k": "A",
+    "t": "The only cause of cerebral malaria"
+   },
+   {
+    "k": "B",
+    "t": "Associated with recurrent relapses due to hypnozoites in the liver"
+   },
+   {
+    "k": "C",
+    "t": "The transmission route is oral-fecal"
+   },
+   {
+    "k": "D",
+    "t": "Diarrhea is a major symptom"
+   },
+   {
+    "k": "E",
+    "t": "All of the above"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "(A) True\n(B) 在肝臟有休眠子的是間日瘧和卵圓瘧\n(C) 是由瘧蚊傳播\n(D) 主要症狀是腹瀉的是隱孢子蟲",
+  "topics": [
+   "孢子蟲"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113-arth-10",
+  "source": "113 考古",
+  "num": 10,
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "Which is the WHO recommended treatment for malaria?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Quinine"
+   },
+   {
+    "k": "B",
+    "t": "Artemisinin-based Combination Therapy (ACT)"
+   },
+   {
+    "k": "C",
+    "t": "Halofantrine"
+   },
+   {
+    "k": "D",
+    "t": "Mefloquine"
+   },
+   {
+    "k": "E",
+    "t": "Chloroquine"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "(A) 詳見老師PPT（MED2_Protozoa－p.117）",
+  "topics": [
+   "孢子蟲"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113-arth-11",
+  "source": "113 考古",
+  "num": 11,
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "Which of the following statement regarding Plasmodium spp. is CORRECT?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Transmitted by Anopheles spp."
+   },
+   {
+    "k": "B",
+    "t": "P. vivax can develop hypnozoite which can cause chronic infection"
+   },
+   {
+    "k": "C",
+    "t": "P. malariae can cause kidney syndrome"
+   },
+   {
+    "k": "D",
+    "t": "Sexual stage undergoes in the midgut of vector"
+   },
+   {
+    "k": "E",
+    "t": "All of the above"
+   }
+  ],
+  "answer": [
+   "E"
+  ],
+  "explain": "（考古未附詳解）",
+  "topics": [
+   "孢子蟲"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113-arth-12",
+  "source": "113 考古",
+  "num": 12,
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "Which development stage of Toxoplasma gondii can be found exclusively in cats?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Ookinete"
+   },
+   {
+    "k": "B",
+    "t": "Oocyst"
+   },
+   {
+    "k": "C",
+    "t": "Tachyzoite"
+   },
+   {
+    "k": "D",
+    "t": "Merozoite"
+   },
+   {
+    "k": "E",
+    "t": "Cyst"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "(A) 動合子（Ookinete）：在瘧原蟲生活史中瘧蚊體內的有性階段\n(B) 卵囊體（Oocyst）：弓蟲的合子形式，內含四個孢子體。貓會排出卵囊體使孢子體到土壤中\n(C) 速殖子（Tachyzoite）：弓蟲在第二宿主老鼠體內會從孢子體（Sporozoite）轉為速殖子\n(D) 裂殖體（Merozoite）：頂端複合門的生活史中，裂殖體會轉為配子體，而弓蟲的這個階段位於貓的小腸內\n(E) 囊體（Cyst）：弓蟲感染貓的形式",
+  "topics": [
+   "孢子蟲"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113-arth-13",
+  "source": "113 考古",
+  "num": 13,
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "Which of the following statement regarding Babesia spp. is CORRECT?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Transmitted by mosquito"
+   },
+   {
+    "k": "B",
+    "t": "Human can be infected by blood transfusion"
+   },
+   {
+    "k": "C",
+    "t": "Invade white blood cell"
+   },
+   {
+    "k": "D",
+    "t": "Healthy immunocompetent patient may suffer life-threatening symptoms"
+   },
+   {
+    "k": "E",
+    "t": "None of the above"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "(A) 由蜱（Tick）傳播\n(B) 正確\n(C) 是感染RBC\n(D) 健康的感染者通常無症狀或輕微類流感（詳見老師PPT－MED2_Protozoa－p.131）",
+  "topics": [
+   "孢子蟲"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113-arth-14",
+  "source": "113 考古",
+  "num": 14,
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "Which of the following statement regarding Cryptosporidium parvum is FALSE?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Can cause auto-infection"
+   },
+   {
+    "k": "B",
+    "t": "The oocyst contains 4 sporozoites"
+   },
+   {
+    "k": "C",
+    "t": "Invade red blood cell"
+   },
+   {
+    "k": "D",
+    "t": "The transmission is mainly through drinking water"
+   },
+   {
+    "k": "E",
+    "t": "The infective form is thick-walled oocyst"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "隱孢子蟲是感染腸道上皮細胞，形成納蟲空泡（Parasitophorous vacuole）（詳見老師PPT－MED2_Protozoa－p.81）",
+  "topics": [
+   "孢子蟲"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113-arth-15",
+  "source": "113 考古",
+  "num": 15,
+  "chapter": "protozoa-lumen",
+  "type": "mcq",
+  "stem": "Which of the following statement about free living amoeba is CORRECT?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Naegleria fowleri infection can cause severe keratitis"
+   },
+   {
+    "k": "B",
+    "t": "Acanthamoeba spp. infection do not cause CNS damages"
+   },
+   {
+    "k": "C",
+    "t": "Balamuthia mandrillaris can invade through lung or ulcer of the skin mucosa"
+   },
+   {
+    "k": "D",
+    "t": "It is safe to use neti pot with tap water"
+   },
+   {
+    "k": "E",
+    "t": "The infective form of free living amoeba is oocyst"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "巴氏阿米巴（Balamuthia mandrillaris）是自由生活型的阿米巴，可由呼吸系統或皮膚潰瘍侵入人體，其生活史如下及右下圖所示：\n(A) 會造成角膜炎的是棘阿米巴（Acanthamoeba spp.）\n(B) 棘阿米巴會造成CNS 局部病變，即肉芽腫阿米巴腦膜炎（GAE）\n(C) 錯誤\n(D) 洗鼻壺（Neti pot）是一種拿水沖洗鼻子來緩解鼻塞的神奇工具。正確的使用方式為用冷卻開水沖洗，但在美國卻有人用自來水沖鼻子，導致水中的自由生活型阿米巴透過鼻竇跑進大腦，造成嚴重的腦膜炎。由此可知，用洗鼻壺時使用自來水一點都不安全\n(E) 自由生活型阿米巴的主要感染型是trophozoite",
+  "topics": [
+   "阿米巴與腸腔道原蟲"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113-arth-16",
+  "source": "113 考古",
+  "num": 16,
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "下列有關恙蟲病（scrub typhus）之敘述，何者錯誤？（104 醫師1）",
+  "options": [
+   {
+    "k": "A",
+    "t": "其致病原在自然界中以鼠類為主要儲菌宿主（reservoir host）"
+   },
+   {
+    "k": "B",
+    "t": "臺閩地區之病媒蟎種主要為地里恙蟎（Leptotrombidium deliense）"
+   },
+   {
+    "k": "C",
+    "t": "恙蟲病為一種廣泛世界性分布之人畜共通傳染病"
+   },
+   {
+    "k": "D",
+    "t": "人類感染而未能及時治療之死亡率約1～60%"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "(A) 恙蟲的宿主廣泛，包括囓齒類（主要）、哺乳類、鳥類等\n(B) 臺閩地區以地里恙蟎（Leptotrombidium deliense）為主恙蟎種類流行地區地里恙蟎（L. deliense）中國大陸、台灣、菲律賓、泰國、馬來西亞小盾恙蟎（L. scutellare）日本、中國大陸、泰國、馬來西亞粗毛恙蟎（L. pallidum）日本、韓國\n(C) 恙蟲病流行區域呈現三角區域—日本北部、澳洲北部、巴基斯坦及阿富汗，此區域涵蓋熱帶及溫帶地區，甚至海拔3000 多公尺高度之喜馬拉雅山上都有此病的分布\n(D) 確實，無經適當治療的案例中，死亡率高達60% ＊補充：全球性分布的斑疹傷寒為跳蚤造成的地方性斑疹傷寒（Endemic typhus）項目傳染媒介宿主流行區域症狀叢林型斑疹傷寒 Scrub typhus 恙蟎幼蟲齧齒類印度南部、中亞、東亞、東南亞、澳洲致死率1～60% 發燒、頭痛、盜汗、焦痂、出疹地方性斑疹傷寒 Endemic typhus 鼠蚤、貓蚤老鼠、貓世界性分布台灣南部有病例致死率＜5% 頭痛、發燒、畏寒、出疹，症狀較溫和流行性斑疹傷寒 Epidemic typhus 體蝨成蟲人、飛鼠非洲、亞洲、中南美洲的高山寒冷地區台灣無確診病例致死率10～40% 頭痛、發燒、畏寒、出疹",
+  "topics": [
+   "醫學節肢動物"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "k113-arth-17",
+  "source": "113 考古",
+  "num": 17,
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "下列何者為臨床上常見造成小兒氣喘之致敏原（allergen）？（105 醫師1）",
+  "options": [
+   {
+    "k": "A",
+    "t": "頭蝨（head louse）"
+   },
+   {
+    "k": "B",
+    "t": "跳蚤（flea）"
+   },
+   {
+    "k": "C",
+    "t": "塵蟎（dust mite）"
+   },
+   {
+    "k": "D",
+    "t": "狗蜱（dog tick）"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "(A) 頭蝨會造成頭皮發炎、頸淋巴結腫大和結膜炎。重複感染則會引起過敏反應，如鼻塞、鼻漏和夜間哨聲\n(B) 跳蚤產生的過敏反應為起紅疹（通常會兩三個聚在一起，很癢）\n(C) 塵蟎很小隻，肉眼看不到，喜好溫暖潮濕且富有食物碎屑之處（皮屑、毛髮），是臺灣居家環境常見的寄生蟲，易引起支氣管、鼻腔、皮膚等處的過敏反應，造成兒童氣喘\n(D) 被蜱叮咬部位會癢、發燒，可能會有蜱癱瘓症（tick paralysis）、立克次體疾病（Rickettsia）、萊姆症（Lyme disease）、巴貝斯蟲病（Babesiosis）等",
+  "topics": [
+   "醫學節肢動物"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113-arth-18",
+  "source": "113 考古",
+  "num": 18,
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "下列有關采采蠅（tsetse fly）的敘述，何者正確？（93 醫師1）",
+  "options": [
+   {
+    "k": "A",
+    "t": "只有雌蠅吸血"
+   },
+   {
+    "k": "B",
+    "t": "喜歡夜間吸血"
+   },
+   {
+    "k": "C",
+    "t": "喜歡產卵於潮濕富腐植質的鬆土內"
+   },
+   {
+    "k": "D",
+    "t": "雌蠅直接產下三齡幼蟲"
+   },
+   {
+    "k": "E",
+    "t": "只出現於非洲與美洲地區"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "(A) 雄蠅和雌蠅都會吸血\n(B) 采采蠅吸血時間會因環境（氣溫）、種類而異，有些早上比較活躍但有些是中午，不過在太陽下山之後采采蠅的活動力會降低\n(C) (D)是卵胎生，雌蠅會直接產下幼蟲（不是產卵），雌蠅會將幼蟲排在洞或樹洞中，之後幼蟲才會鑽進土壤中\n(E) 侷限於非洲赤道附近（北緯15 度至南緯18 度：南非北部到阿爾及利亞及埃及南部）",
+  "topics": [
+   "醫學節肢動物"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113-arth-19",
+  "source": "113 考古",
+  "num": 19,
+  "chapter": "protozoa-blood",
+  "type": "mcq",
+  "stem": "下列敘述何者正確：",
+  "options": [
+   {
+    "k": "A",
+    "t": "Leishmania spp.的vector 為louse"
+   },
+   {
+    "k": "B",
+    "t": "Plasmodium spp.的vector 為flea"
+   },
+   {
+    "k": "C",
+    "t": "T. cruzi 的vector 為triatoma（kissing bug）"
+   },
+   {
+    "k": "D",
+    "t": "T. rhodesiense 的vector 為Anopheles"
+   },
+   {
+    "k": "E",
+    "t": "E.dispar 的vector 為ants"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "(A) 利什曼原蟲（Leishmania spp.）的傳播媒介是白蛉（Sand fly）\n(B) 瘧疾（Plasmodium spp.）的傳播媒介是瘧蚊（Anopheles mosquitoes）\n(D) 羅德西亞錐蟲（T. rhodesiense）的傳播媒介是采采蠅（Tsetse fly）\n(E) 類痢疾阿米巴（E. dispar）感染來源為人類誤飲遭受污染的水源。其與致病性痢疾阿米巴（E. histolytica）很像，須透過分子生物學診斷",
+  "topics": [
+   "血液鞭毛蟲"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113-arth-20",
+  "source": "113 考古",
+  "num": 20,
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "在臺灣已被證實可傳播瘧疾的病媒蚊是：",
+  "options": [
+   {
+    "k": "A",
+    "t": "甘比亞瘧蚊（Anopheles gambiae）"
+   },
+   {
+    "k": "B",
+    "t": "史帝芬塞瘧蚊（Anopheles stephensi）"
+   },
+   {
+    "k": "C",
+    "t": "密拉斯瘧蚊（Anopheles melas）"
+   },
+   {
+    "k": "D",
+    "t": "矮小瘧蚊（Anopheles minimus）"
+   },
+   {
+    "k": "E",
+    "t": "以上皆是"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "(A) 甘比亞瘧蚊（Anopheles gambiae）分佈區域為非洲\n(B) 史帝芬塞瘧蚊（Anopheles stephensi）分佈區域為阿拉伯半島、非洲東岸（索馬利亞半島）\n(C) 密拉斯瘧蚊（Anopheles melas）分佈區域為非洲西岸（賴比瑞亞）",
+  "topics": [
+   "醫學節肢動物"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113-arth-21",
+  "source": "113 考古",
+  "num": 21,
+  "chapter": "protozoa-blood",
+  "type": "mcq",
+  "stem": "錐鼻蟲（reduviid bug）可以媒介下列何種寄生蟲病？（101 醫師1）",
+  "options": [
+   {
+    "k": "A",
+    "t": "查加斯氏病（Chagas’ disease）"
+   },
+   {
+    "k": "B",
+    "t": "利什曼症（Leishmaniasis）"
+   },
+   {
+    "k": "C",
+    "t": "睡眠病（Sleeping sickness）"
+   },
+   {
+    "k": "D",
+    "t": "黑熱病（Kala-azar）"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "(B) 利什曼症（Leishmaniasis）的傳播媒介為白蛉（Sand fly）\n(C) 睡眠病（Sleeping sickness）的傳播媒介是采采蠅（Tsetse fly）\n(D) 黑熱病（Kala-azar）又稱為內臟利什曼病，傳播媒介為白蛉（Sand fly）",
+  "topics": [
+   "血液鞭毛蟲"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113-arth-22",
+  "source": "113 考古",
+  "num": 22,
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "下列何者為傳播人畜共通萊姆病（Lyme disease）之病媒？（101 醫師1）",
+  "options": [
+   {
+    "k": "A",
+    "t": "鹿蜱（Ixodes dammini）"
+   },
+   {
+    "k": "B",
+    "t": "鼠蚤（Xenopsylla cheopis）"
+   },
+   {
+    "k": "C",
+    "t": "體蝨（body louse）"
+   },
+   {
+    "k": "D",
+    "t": "臭蟲（bed bug）"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "(B) 鼠蚤（Xenopsylla cheopis）──鼠疫與地方性斑疹傷寒\n(C) 體蝨（body louse）──流行性斑疹傷寒、回歸熱、戰壕熱\n(D) 臭蟲（bed bug）不會傳播疾病，但被臭蟲咬到，皮膚會引起腫脹、發癢，抓破時會導致疼痛與感染會吸血（傷口類似於與錐鼻蟲傳播的Chagas’ disease）",
+  "topics": [
+   "醫學節肢動物"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113-arth-23",
+  "source": "113 考古",
+  "num": 23,
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "下列何種疾病之病原體是經由鼠蚤所傳播？（101 醫師2）",
+  "options": [
+   {
+    "k": "A",
+    "t": "叢林斑疹傷寒（scrub typhus）"
+   },
+   {
+    "k": "B",
+    "t": "落磯山斑疹熱（Rocky mountain spotted fever）"
+   },
+   {
+    "k": "C",
+    "t": "地方性斑疹傷寒（endemic typhus）"
+   },
+   {
+    "k": "D",
+    "t": "流行性斑疹傷寒（epidemic typhus）"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "(A) 叢林斑疹傷寒（scrub typhus）aka 恙蟲病\n(B) 落磯山斑疹熱（Rocky mountain spotted fever）由蜱（Hard tick 中的Dermacentor variabilis 狗矩頭壁蝨，又稱為American dog tick）傳播，只分佈於美洲地區\n(D) 流行性斑疹傷寒（epidemic typhus）由體蝨傳播＊整理病媒疾病恙蟲亞屬蟎（Trombiculid mites）恙蟲病（叢林型斑疹傷寒／Scrub typhus）疥蟎（Sarcoptic mites）疥瘡（Scabies）塵蟎（House dust mites）氣喘、小兒過敏毛囊蟎（Follicle mites）毛囊組織發炎、酒渣鼻蜱（Ticks）蜱癱瘓症（Tick paralysis）、萊姆症（Lyme disease）、立克次體疾病（Rickettsia）、巴貝斯蟲病（Babesiosis）、落磯山斑疹熱（Rocky mountain spotted fever）頭蝨頭皮發炎、頸淋巴結腫大、結膜炎重複感染頭蝨則會引起過敏反應如鼻塞、鼻漏和夜間哨聲體蝨流行性斑疹傷寒（epidemic typhus）、回歸熱（relapsing fever）、戰壕熱（trench fever）蚤（flea） H. diminuta, H. nana, D. caninum 中間宿主鼠疫（黑死病）、地方性斑疹傷寒采采蠅（Tsetse fly）非洲睡眠病白蛉（Sandfly）利什曼症（Leishmaniasis）、黑熱病（Kala-azar）、白蛉熱（Sandfly fever）錐椿（Triatomine spp.）查加斯氏病（Chagas’ disease）黑蠅（Simulium）蟠尾絲蟲（O. volvulus）的病媒虻（Chrysops）羅阿絲蟲（L. loa）的病媒、野兔熱、炭疽病",
+  "topics": [
+   "醫學節肢動物"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113-arth-24",
+  "source": "113 考古",
+  "num": 24,
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "下列何種蚊種之幼蟲，曾經被用做防治登革熱病媒蚊之天敵（predator）？（102 醫師1）",
+  "options": [
+   {
+    "k": "A",
+    "t": "安邦巨蚊（Toxorhynchites amboinensis）"
+   },
+   {
+    "k": "B",
+    "t": "熱帶家蚊（Culex quinquefasciatus）"
+   },
+   {
+    "k": "C",
+    "t": "環紋家蚊（Culex annulus）"
+   },
+   {
+    "k": "D",
+    "t": "矮小瘧蚊（Anopheles minimus）"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "(A) 巨蚊亞目的幼蟲會捕食登革熱病媒蚊的幼蟲，也就是巨蚊（Toxorhynchites）不吸血，幼時以孑孓為食，是蚊子的天敵喔~",
+  "topics": [
+   "醫學節肢動物"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113-arth-25",
+  "source": "113 考古",
+  "num": 25,
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "下列何者不是體蝨（body louse）傳播的疾病？（102 醫師2）",
+  "options": [
+   {
+    "k": "A",
+    "t": "恙蟲病（scrub typhus）"
+   },
+   {
+    "k": "B",
+    "t": "流行性斑疹傷寒（epidemic typhus）"
+   },
+   {
+    "k": "C",
+    "t": "回歸熱（relapsing fever）"
+   },
+   {
+    "k": "D",
+    "t": "戰壕熱（trench fever）"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "(A) 恙蟲病（scrub typhus）為恙蟎傳播",
+  "topics": [
+   "醫學節肢動物"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "k113-arth-26",
+  "source": "113 考古",
+  "num": 26,
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "下列何者為台灣地區傳播日本腦炎（Japanese B encephalomyelitis）的主要病媒蚊種？（103 醫師1）",
+  "options": [
+   {
+    "k": "A",
+    "t": "埃及斑蚊（Aedes aegypti）"
+   },
+   {
+    "k": "B",
+    "t": "白線斑蚊（Aedes albopictus）"
+   },
+   {
+    "k": "C",
+    "t": "熱帶家蚊（Culex fatigans）"
+   },
+   {
+    "k": "D",
+    "t": "三斑家蚊（Culex triraeniorhychus）"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "(A) 埃及斑蚊（Aedes aegypti）傳播登革熱（台灣南部）\n(B) 白線斑蚊（Aedes albopictus）傳播登革熱（台灣北部）\n(C) 熱帶家蚊（Culex fatigans）傳播血絲蟲病\n(D) 在台灣傳播日本腦炎的病媒蚊有三斑家蚊、環紋家蚊、白頭家蚊",
+  "topics": [
+   "醫學節肢動物"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113-arth-27",
+  "source": "113 考古",
+  "num": 27,
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "跳蚤flea 可以傳播下列何種疾病之病原體？（103 醫師1）",
+  "options": [
+   {
+    "k": "A",
+    "t": "地方性斑疹傷寒（endemic typhus）"
+   },
+   {
+    "k": "B",
+    "t": "流行性斑疹傷寒（epidemic typhus）"
+   },
+   {
+    "k": "C",
+    "t": "恙蟲病（scrub typhus）"
+   },
+   {
+    "k": "D",
+    "t": "洛磯山斑疹熱（Rocky Mountain spotted fever）"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "參考第23 題的整理表格",
+  "topics": [
+   "醫學節肢動物"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113-arth-28",
+  "source": "113 考古",
+  "num": 28,
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "下列何者曾是台灣離島金門地區傳播絲蟲病（filariasis）的主要病媒蚊種？（103 醫師2）",
+  "options": [
+   {
+    "k": "A",
+    "t": "環紋家蚊（Culex annulus）"
+   },
+   {
+    "k": "B",
+    "t": "埃及斑蚊（Aedes aegypti）"
+   },
+   {
+    "k": "C",
+    "t": "三斑家蚊（Culex triraeniorhychus）"
+   },
+   {
+    "k": "D",
+    "t": "熱帶家蚊（Culex fatigans）"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "病媒蚊疾病矮小瘧蚊（Anopheles minimus）瘧疾埃及斑蚊（Aedes aegypti）登革熱（台灣南部）白線斑蚊（Aedes albopictus）登革熱（台灣北部）熱帶家蚊（Culex fatigans）血絲蟲病環紋家蚊（Culex annulus）日本腦炎三斑家蚊（Culex triraeniorhychus）白頭家蚊（Culex fuscocephala）",
+  "topics": [
+   "醫學節肢動物"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113-arth-29",
+  "source": "113 考古",
+  "num": 29,
+  "chapter": "protozoa-blood",
+  "type": "mcq",
+  "stem": "白蛉（sandfly）可以媒介下列何種寄生蟲感染症？（104 醫師1）",
+  "options": [
+   {
+    "k": "A",
+    "t": "黑水熱（blackwater fever）"
+   },
+   {
+    "k": "B",
+    "t": "斷骨熱（break bone fever）"
+   },
+   {
+    "k": "C",
+    "t": "黑熱病（kala azar）"
+   },
+   {
+    "k": "D",
+    "t": "黑死病（black death）"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "(A) 黑水熱（blackwater fever）：是瘧疾的併發症。大量血管內溶血，造成血紅素尿，多發生於嚴重惡性瘧疾\n(B) 斷骨熱（break bone fever）：就是登革熱、天狗熱。又因會有關節疼痛的症狀，故另稱斷骨熱\n(C) 黑熱病（Kala-azar）：又稱為內臟利什曼病，傳播媒介為白蛉（Sand fly）\n(D) 黑死病（black death）：鼠疫，由跳蚤傳播",
+  "topics": [
+   "血液鞭毛蟲"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113-arth-30",
+  "source": "113 考古",
+  "num": 30,
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "下列有關蜱媒介人畜共通萊姆病（Lyme disease）之敘述，何者錯誤？（104 醫師2）",
+  "options": [
+   {
+    "k": "A",
+    "t": "高度流行區內常有共同感染（coinfection）巴貝氏原蟲（Babesia spp.）"
+   },
+   {
+    "k": "B",
+    "t": "其致病原為伯氏疏螺旋體（Borrelia burgdorferi）"
+   },
+   {
+    "k": "C",
+    "t": "感染早期以遊走性紅斑（erythema migrans）為主要病癥"
+   },
+   {
+    "k": "D",
+    "t": "人類感染之早期診斷以血液抹片鏡檢為主"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "CDC 建議的萊姆病診斷方式為兩階段的血清學檢驗，非血液抹片（如右下圖）\n(A) 蜱傳播的疾病：蜱癱瘓症（Tick paralysis）、立克次體疾病（Rickettsia）、萊姆症（Lyme disease）、巴貝斯蟲病（Babesiosis）\n(B) 萊姆病致病原為伯氏疏螺旋體（Borrelia burgdorferi），為微嗜氧性之革蘭氏陰性菌，可分為多種基因型別，在美國以B. burgdorferi sensu stricto 為主要的致病原，歐洲及亞洲地區則以B. garinii 與B. afzelii 為主\n(C) 表格病程症狀初期 ➢ 類似感冒（頭痛、發燒、淋巴腺腫大、肌肉疼痛、喉嚨痛） ➢ 遊走性紅斑（erythema migrans）：紅斑性環狀丘疹且中央泛白、局部灼熱，通常無痛感，會逐漸擴散而成牛眼狀，約有70%至80%的病患會出現此種病徵。若未經適當治療，皮疹多在3～4 週後消退中期（數週或數月） ➢ 心臟或神經系統的症狀 ➢ 骨骼方面的症狀（如：關節炎）晚期（數月或數年） ➢ 關節變形、關節痛及關節炎，會復發 ➢ 神經方面：腦膜炎（發燒、頸部僵硬及劇烈頭痛）、顏面神經麻痺（通常單側）、神節根痛 ➢ 心臟方面：傳導缺損及心包膜炎",
+  "topics": [
+   "醫學節肢動物"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "k113-arth-31",
+  "source": "113 考古",
+  "num": 31,
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "病媒蜱（tick）目前仍是許多感染症之病媒，下列何種感染症不是經由病媒蜱所傳播？（105 醫師1）",
+  "options": [
+   {
+    "k": "A",
+    "t": "巴貝氏原蟲症（babesiosis）"
+   },
+   {
+    "k": "B",
+    "t": "艾利克次體症（ehrlichiosis）"
+   },
+   {
+    "k": "C",
+    "t": "萊姆病（Lyme disease）"
+   },
+   {
+    "k": "D",
+    "t": "戰壕熱（trench fever）"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "(D) 戰壕熱（trench fever）由體蝨傳播立克次體所引起（可參考第23 題整理）",
+  "topics": [
+   "醫學節肢動物"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "k113-arth-32",
+  "source": "113 考古",
+  "num": 32,
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "某科技公司主管林先生於二週前赴美國紐澤西地區參訪旅遊，旅遊期間曾遭受不知名具有八隻腳蟲體叮咬，回國一週後出現發燒、寒顫、頭痛及肌痛等症狀，經醫院檢驗結果發現血小板減少、輕度溶血性貧血及紅血球內發現有雙核形（binucleateform）之寄生蟲。依據上述結果，林先生最可能感染何種寄生蟲病？",
+  "options": [
+   {
+    "k": "A",
+    "t": "萊姆病（Lyme disease）"
+   },
+   {
+    "k": "B",
+    "t": "巴貝氏原蟲症（babesiosis）"
+   },
+   {
+    "k": "C",
+    "t": "恙蟲病（scrub typhus）"
+   },
+   {
+    "k": "D",
+    "t": "艾立克次體症（ehrlichiosis）"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "寄生於紅血球中的原蟲：瘧蚊傳播的瘧原蟲、蜱傳播的巴貝氏蟲巴貝氏原蟲症：健康的人通常無症狀或是類似流感的症狀，若嚴重會造成溶血性貧血。可在血液抹片下發現瘧原蟲般的戒指形狀原蟲，其中型態從單核、雙核到多核皆有，通常為Tetrad form。",
+  "topics": [
+   "孢子蟲"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113-arth-33",
+  "source": "113 考古",
+  "num": 33,
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "下列何者為傳播人畜共通萊姆病（Lyme disease）之主要病媒（vector）？（105 醫師2）",
+  "options": [
+   {
+    "k": "A",
+    "t": "硬蜱屬（Ixodes spp.）"
+   },
+   {
+    "k": "B",
+    "t": "牛蜱屬（Boophilus spp.）"
+   },
+   {
+    "k": "C",
+    "t": "革蜱屬（Dermacentor spp.）"
+   },
+   {
+    "k": "D",
+    "t": "軟蜱屬（Ornithodoros spp.）"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "(A) 萊姆病（Lyme disease）由硬蜱傳播Borrelia burgdorferi（伯氏疏螺旋體）所引起，此外還有立克次體疾病、蜱癱瘓症、巴貝斯蟲症\n(B) 牛蜱傳染疾病以牛蜱為媒介，致病的病原體生存在牛蜱內。香港的牛蜱一般帶有Ehrlichia, Anaplasma, Babesia, and Borrelia 等致病原。急性牛蜱熱的反應一般包括：發燒、食慾不振、精神萎靡、淋巴腫脹等。有些動物或會有瘀斑、內出血、神經系統異常，肌肉痛、局部水腫、呼吸困難。在一些較嚴重的情況，可能會出現：體重減輕、乏力、流血、關節炎、因腎功能受損而引致尿頻、經常口渴，因二次感染而導致的骨髓功能抑制等。在急性和慢性階段中，發燒都是常見徵狀。【參考網路資料】\n(C) 落磯山斑疹熱、兔熱病、蜱癱瘓症、立克次體痘疹\n(D) 由於軟蜱吸血，大量寄生時能使病犬消瘦、貧血、衰弱甚至造成死亡。軟蜱還能傳播犬各種疾病，如焦蟲病、布氏桿菌病、鉤端螺旋體病和野兔熱病等。註：蜱在叮咬吸血時多無痛感，叮咬部位可造成局部充血、水腫，還可引起繼發性感染。某些硬蜱和軟蜱在吸血過程中涎液分泌的神經毒素可導致宿主運動性纖維的傳導阻滯，引起上行性肌肉麻痺，可導致呼吸衰竭而死亡，稱蜱癱瘓。【參考網路資料】",
+  "topics": [
+   "醫學節肢動物"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113-arth-34",
+  "source": "113 考古",
+  "num": 34,
+  "chapter": "protozoa-blood",
+  "type": "mcq",
+  "stem": "錐鼻蟲（Triatoma／kissingbug）可以傳播下列何種寄生蟲？（105 醫師2）",
+  "options": [
+   {
+    "k": "A",
+    "t": "杜氏利什曼原蟲（Leishmania donovani）"
+   },
+   {
+    "k": "B",
+    "t": "熱帶利什曼原蟲（Leishmania tropica）"
+   },
+   {
+    "k": "C",
+    "t": "岡比亞錐蟲（Trypanosoma brucei gambiense）"
+   },
+   {
+    "k": "D",
+    "t": "枯西氏錐蟲（Trypanosoma cruzi）"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "枯西氏錐蟲（Trypanosoma cruzi）為美洲錐蟲，由錐鼻蟲／錐椿所傳播\n(A) (B)利什曼原蟲（Leishmania spp.）由白蛉（Sand fly）傳播\n(C) 岡比亞錐蟲（Trypanosoma brucei gambiense）為非洲錐蟲，由采采蠅（Tsetse fly）傳播",
+  "topics": [
+   "血液鞭毛蟲"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113-arth-35",
+  "source": "113 考古",
+  "num": 35,
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "下列何種節肢動物，主要以機械性傳播（mechanical transmission）方式媒介病原體？",
+  "options": [
+   {
+    "k": "A",
+    "t": "蚊（mosquito）"
+   },
+   {
+    "k": "B",
+    "t": "家蠅（housefly）"
+   },
+   {
+    "k": "C",
+    "t": "跳蚤（flea）"
+   },
+   {
+    "k": "D",
+    "t": "體蝨（body louse）"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "機械性傳播主要以非吸血性的蠅類為主，蠅類可以攜帶病原微生物（傷寒、霍亂、痢疾等），也可以作為病原造成蠅蛆病。＊補充 1. 生物性傳播：亦稱為「主動傳播」，為主要的傳播途徑。指當節肢動物叮咬到感染病原體的生物時，病原體可以在病媒節肢動物的體內繁殖、生長，再經由病媒叮咬其他生物傳遞下去。 2. 機械性傳播：指節肢動物對病原體的傳播經由體毛、蠟質或黏液等單純的攜帶、運輸，而不在節肢動物體內進行繁殖。在機械性傳播中的病媒蟲以非吸血節肢動物（如：蠅類）為主。",
+  "topics": [
+   "醫學節肢動物"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113-arth-36",
+  "source": "113 考古",
+  "num": 36,
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "Which following statement about Aedes aegypti is wrong?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Live in tropical and subtropical area"
+   },
+   {
+    "k": "B",
+    "t": "Is a vector for dengue fever in the south of Taiwan"
+   },
+   {
+    "k": "C",
+    "t": "Likes to bite people outdoors"
+   },
+   {
+    "k": "D",
+    "t": "It has a pair of white line in the middle of its mesonotum"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "埃及斑蚊（Aedes aegypti）好於傍晚（5～6 p.m.）室內吸血，此時正好是人類較易受到叮咬的場合，而成為南部登革熱疫情的元凶。",
+  "topics": [
+   "醫學節肢動物"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113-arth-37",
+  "source": "113 考古",
+  "num": 37,
+  "chapter": "enterobius-toxocara",
+  "type": "mcq",
+  "stem": "Avi keeps a dog and often plays with it very intimately. He was accidently found to have a parasite in his brain in an examination. Which of the following is less likely to be the parasite he infected?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Toxocara canis"
+   },
+   {
+    "k": "B",
+    "t": "Echinococcus granulosus"
+   },
+   {
+    "k": "C",
+    "t": "Ancylostoma caninum"
+   },
+   {
+    "k": "D",
+    "t": "Echinococcus multilocularis"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "(A)犬蛔蟲以狗作為最終宿主，人類不慎攝入蟲卵或是被囊幼蟲（被汙染的肉品）後，幼蟲會寄生在人體，並在體內四處移行，例如移行到大腦造成神經性犬蛔蟲症（Neural Larva Migrans）\n(B) 單胞絛蟲以犬科動物作為最終宿主，人若誤食蟲卵，會在體內各臟器發育成胞囊蟲（Hydatid cyst），有機會鑽入腦部\n(C) 犬鉤蟲以貓或狗作為最終宿主，其絲狀幼蟲（Filiform larva）如若鑽入人體，會以幼蟲的形式在皮下亂竄，但不會鑽入腦部\n(D) 多胞絛蟲的中間宿主是鼠類和人，保蟲宿主是狗和狐狸，和單胞絛蟲一樣會造成在體內發育成胞囊蟲，也有機會鑽入腦部",
+  "topics": [
+   "蟯蟲與犬蛔蟲"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113-arth-38",
+  "source": "113 考古",
+  "num": 38,
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "下列有關病媒滋生感染症之臨床病癥敘述，何者正確？（103 醫師2）",
+  "options": [
+   {
+    "k": "A",
+    "t": "巴貝氏原蟲症（babesiosis）感染病患通常呈現高度寄生蟲血症及惡性貧血"
+   },
+   {
+    "k": "B",
+    "t": "萊姆病（Lyme disease）感染早期症狀主要為關節炎及顏面神經麻痺等病症"
+   },
+   {
+    "k": "C",
+    "t": "艾立克次體症（ehrlichiosis）感染病患主要呈現白血球及血小板減少等病症"
+   },
+   {
+    "k": "D",
+    "t": "恙蟲病（scrub typhus）感染主要症狀為皮膚出現特異性的遊走性焦痂"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "(A)通常無症狀，嚴重的話會出現溶血性貧血（hemolytic anemia），造成黃疸和血尿。題目的惡性貧血（pernicious anemia）是B12 不足，跟D. latum 有關。順帶一提，鉤蟲會造成缺鐵性貧血（Iron-deficiency anemia）\n(B) 早期症狀是慢性遊走性紅斑，題目所述是中晚期症狀（可參照15 題(C)的表格）\n(C) 典型症狀包括發燒、頭痛、疲憊與肌肉痠痛，血液檢查發現白血球及血小板減少，但並非每個病人都會出現上述症狀\n(D) 恙蟲病會有焦痂沒錯，但不會遊走( ˘•ω•˘ )，萊姆病的紅斑才會遊走（15 題(C)的表格）",
+  "topics": [
+   "醫學節肢動物"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113-arth-39",
+  "source": "113 考古",
+  "num": 39,
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "下列何者不屬於蜱媒介人畜共通感染症（tick-borne zoonoses）？（107 醫師1）",
+  "options": [
+   {
+    "k": "A",
+    "t": "萊姆病（Lyme disease）"
+   },
+   {
+    "k": "B",
+    "t": "西尼羅病毒症（West Nile）"
+   },
+   {
+    "k": "C",
+    "t": "巴貝氏原蟲症（babesiosis）"
+   },
+   {
+    "k": "D",
+    "t": "落磯山斑疹熱（Rocky Mountain spotted fever）"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "(B)西尼羅病毒症由蚊子傳播\n(A) (C)(D)蜱可做為蜱癱瘓症、萊姆症、巴貝氏原蟲病、立克次體疾病的傳播者",
+  "topics": [
+   "醫學節肢動物"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113-arth-40",
+  "source": "113 考古",
+  "num": 40,
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "下列何種疾病之病原體是經由體蝨（body louse）傳播？（107 醫師1）",
+  "options": [
+   {
+    "k": "A",
+    "t": "流行性斑疹傷寒（epidemic typhus）"
+   },
+   {
+    "k": "B",
+    "t": "地方性斑疹傷寒（endemic typhus）"
+   },
+   {
+    "k": "C",
+    "t": "落磯山斑疹熱（Rocky mountain spotted fever）"
+   },
+   {
+    "k": "D",
+    "t": "恙蟲病（scrub typhus）"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "(B)由跳蚤傳播\n(C) 由蜱傳播\n(D) 由恙蟎傳播",
+  "topics": [
+   "醫學節肢動物"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113-arth-41",
+  "source": "113 考古",
+  "num": 41,
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "人類感染恙蟲病（scrub typhus）主要是經由下列何者之叮咬而感染？（107 醫師2）",
+  "options": [
+   {
+    "k": "A",
+    "t": "感染性成蜱（tick）"
+   },
+   {
+    "k": "B",
+    "t": "感染性幼蜱（tick）"
+   },
+   {
+    "k": "C",
+    "t": "感染性成蟎（mite）"
+   },
+   {
+    "k": "D",
+    "t": "感染性幼蟎（mite）"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "恙蟲的成蟲（non-parasitic）和若蟲都是吃小型節肢動物本人或牠們的卵，但是幼蟲會吃動物皮膚，所以會造成恙蟲病的是幼蟲（Larva）。",
+  "topics": [
+   "醫學節肢動物"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113-arth-42",
+  "source": "113 考古",
+  "num": 42,
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "下列何種病媒滋生感染症較易藉由輸血途徑而造成人傳人感染？（107 醫師2）",
+  "options": [
+   {
+    "k": "A",
+    "t": "巴西利什曼原蟲病（leishmaniasis braziliensis）"
+   },
+   {
+    "k": "B",
+    "t": "萊姆病（Lyme disease）"
+   },
+   {
+    "k": "C",
+    "t": "恙蟲病（scrub typhus）"
+   },
+   {
+    "k": "D",
+    "t": "巴貝氏原蟲症（babesiosis）"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "(A)由白蛉（Sand fly）叮咬傳染\n(B) 由硬蜱（Tick）叮咬傳染\n(C) 由幼蟎叮咬傳染\n(D) 巴貝氏原蟲症主要由硬蜱叮咬傳染，但會寄生在紅血球內，故也可能由輸血傳染。",
+  "topics": [
+   "孢子蟲"
+  ],
+  "pattern": "選正確／單一概念題"
  }
 ]
