@@ -2,7 +2,7 @@
 
 # 反轉錄病毒與普利昂疾病 內容整理（依今年講義與 11/20 錄影整理，吳珊瑩）
 
-> 📑 依 2026 講義「Retroviruses and Prion diseases」（47 頁，參考 Medical Microbiology Ch54、Ch56）與 **11/20 上課錄影逐字稿**整理；百十三、百十四共筆都還沒上傳。老師口頭強調的考點用 🎙️ 標示。
+> 📑 依 2026 講義「Retroviruses and Prion diseases」（47 頁，參考 Medical Microbiology Ch54、Ch56）與 **11/20 上課錄影逐字稿**整理，並**已對照本屆共筆「Chapter 54&56：反轉錄病毒與傳染性蛋白」（115. Nov.20）補齊**（補充處見文末第 13 節）。老師口頭強調的考點用 🎙️ 標示。
 
 ## 1. 反轉錄病毒的發現史 ⭐
 
@@ -265,6 +265,90 @@
 | **免疫反應** | **有** | **無** |
 | **干擾素產生** | **有** | **無** |
 | **發炎反應** | **有** | **無** |
+
+## 13. 本屆共筆（115. Nov.20）補充 ⭐⭐
+
+> 共筆已上傳，內容與本章一致；以下是共筆**多出來、值得補記**的部分。
+
+### 13.1 各亞科的代表病毒（共筆的比較表）⭐⭐
+
+| 亞科／型 | 特徵 | 例子 |
+|---|---|---|
+| **Oncovirinae A 型** | **未成熟、無 nucleocapsid core** | — |
+| **B 型** | **nucleocapsid core 偏離中心** | ***Mouse mammary tumor virus*（小鼠乳腺腫瘤病毒）** |
+| **C 型** | **nucleocapsid core 位於正中央** | **HTLV-1、HTLV-2、HTLV-5；Rous sarcoma virus** |
+| **D 型** | **nucleocapsid core 呈錐狀** | ***Mason-Pfizer monkey virus*** |
+| **Lentivirinae** | 發病緩慢、神經疾病＋免疫抑制；🔥 **核衣殼核心呈 D 型錐狀** | **HIV-1、HIV-2；*Visna virus*（綿羊）、山羊關節炎／腦炎病毒** |
+| **Spumavirinae** | 尚未發現會引起特定臨床疾病，但造成**特徵性的「泡沫狀」空泡化細胞病變** | ***Human foamy virus*** |
+| **HERVs** | **無完整 virions**；序列已整合入宿主基因體、**垂直遺傳**、**可佔人類基因體達 8%**；可能影響基因表現 | ***Human placental virus*（人類胎盤病毒）** |
+
+- 🎙️ 共筆稱 HERVs 為 **「ultimate parasites（終極寄生者）」**。
+
+### 13.2 HIV 感染的三個分期（共筆的 Stage 1–3）⭐⭐⭐
+
+| 期 | 名稱 | 重點 |
+|---|---|---|
+| **Stage 1** | **急性感染（acute infection）** | **前 6 個月病毒量大量上升 → 病毒血症（viremia）**，可偵測到早期抗原；CD4 T 細胞下降但因大量抗原呈現而有**一段回升**（類似單核球增多症的概念）；**6 個月後病毒量急遽下降，進入臨床潛伏期**，出現**慢性淋巴結腫大**。🔥 **抗體最早在感染後 4–8 週、甚至要 6 個月才出現**（空窗期） |
+| **Stage 2** | **亞臨床免疫功能喪失（subclinical immune dysfunction）** | 抗體上升、**病毒量維持低點、幾乎沒有症狀**，但**CD4 持續下降**；🔥 出現**愛滋病相關症候群（ARC, AIDS-related complex）＝ 慢性全身淋巴結腫大 ＋ 發燒 ＋ 體重減輕 ＋ T 細胞異常**；🔥 **病毒由 M-tropic 的 R5 virus（CCR5）轉為 T-tropic 的 X4 virus（CXCR4）** |
+| **Stage 3** | **全身性免疫缺陷（systemic immunodeficiency）** | **CD4 持續下降、抗體量也急遽下降、病毒量上升** → **AIDS 與 AIDS dementia**；**伺機性感染、潛伏病毒活化、病毒相關癌症**。🔥 **臨床檢驗標準：CD4 T 細胞 < 200 cells/μL** |
+
+### 13.3 允許性 vs 非允許性 CD4 T 細胞 ⭐⭐
+
+- 🔥 **Permissive（允許性）CD4 T 細胞**：**反轉錄 DNA 成功嵌入宿主 DNA 的細胞** → **溶解性感染（lytic infection，細胞爆開）**。
+- 🔥 **Nonpermissive（非允許性）CD4 T 細胞** → **類細胞凋亡的死亡（apoptosis-like death）**。
+- **記憶 CD4 T 細胞與骨髓系白血球**則是**持續的低度產毒感染（persistent low-level productive infection）與潛伏感染**。
+- HIV 也會**使細胞大量表現 CD4 抗原 → 細胞間融合 → 形成 syncytia（多核巨細胞）→ 細胞溶解**。
+- 感染的骨髓系細胞包括**單核球、巨噬細胞、肺泡巨噬細胞、樹突細胞，以及腦部的微膠細胞（microglial cell）**。
+
+### 13.4 伺機性感染（共筆依病原分類）⭐⭐⭐
+
+| 來源 | 疾病 |
+|---|---|
+| **原蟲** | **弓形蟲腦症**、**隱孢子蟲與同孢子蟲（Isospora）症腹瀉** |
+| **真菌** | ***Candida albicans* → 鵝口瘡（oral thrush）及氣管、肺部感染**；🔥 **肺囊蟲肺炎（PCP）** |
+| **病毒** | **CMV 感染**；🔥 **EBV 造成毛樣白斑症（hairy leukoplakia）** |
+| **細菌** | 🔥 **瀰漫型鳥型結核分枝桿菌感染（disseminated *Mycobacterium avium-intracellulare* complex, MAC）** |
+| **伺機性腫瘤** | **HHV-8 → 卡波西氏肉瘤（Kaposi sarcoma）** |
+
+- 🔥 ***Pneumocystis jirovecii*（舊名 *P. carinii*）肺炎是 HIV 感染最具指標性的疾病。**
+
+### 13.5 HAART 的代表藥物（共筆列得比講義細）⭐⭐
+
+- 🎙️ **雞尾酒療法由何大一（David Ho）博士提出**，**組合至少三種**抗愛滋藥。
+- **以兩種 NRTI 為骨幹**，再加一種 NNRTI／PI／融合抑制劑／嵌入酶抑制劑／CCR5 拮抗劑。
+
+| 類別 | 機制 | 代表藥物 |
+|---|---|---|
+| **融合抑制劑** | **CCR5 inhibitor 阻止 HIV 結合宿主細胞** | maraviroc；enfuvirtide（T-20，作用在 gp41） |
+| **NRTIs** | **競爭反轉錄酶的結合位** | **AZT（azidothymidine）**、3TC、tenofovir disoproxil fumarate、ABC、FTC |
+| **NNRTIs** | 與 NRTI 機制不同（非競爭性） | nevirapine、delavirdine、efavirenz、etravirine、rilpivirine |
+| **嵌入酶抑制劑** | **阻止 cDNA 嵌入宿主 DNA** | **raltegravir**、dolutegravir |
+| **蛋白酶抑制劑** | **阻止病毒蛋白切割與出芽後的成熟** | tipranavir、darunavir、ritonavir、fosamprenavir、atazanavir、saquinavir |
+
+### 13.6 流行病學數字 ⭐
+
+- **美國統計的前三大感染來源**：🔥 **同性性行為 67%、異性性行為 24%、靜脈注射毒品 6%**。
+- **全球病患分布以撒哈拉以南非洲最多（約 2350 萬人）**；**季節性發生率無明顯差別**。
+
+### 13.7 HTLV 致癌機制的兩種分法（共筆的用語）⭐⭐
+
+- **直接（急性）機制**：**原致癌基因（proto-oncogene）突變成致癌基因並持續大量表現**，發病較快 —— 例：**Rous sarcoma virus 的 *src* oncogene**。
+- **間接（慢性）機制**：靠 **transactivation（轉錄活化）**，發病緩慢 —— **HTLV 的 Tax 蛋白或 LTR 啟動子**刺激細胞生長基因、並**抑制 cell cycle checkpoint 與 DNA 修復**；**HBZ 可抑制 Tax 的活性**。
+- **ATLL 的惡化細胞呈「多葉型核（lobulated nuclei）」**，臨床可見 **Sézary syndrome**。
+
+### 13.8 普利昂的補充 ⭐⭐
+
+- **PrP^C 的生理功能**：🔥 **cell survival（細胞存活）與 cell adhesion（細胞黏附）**。
+- **PrP^Sc 的三種來源**：**由外界獲得（acquired）、自身 PRNP 基因突變、遺傳**。
+- **致病流程**：PrP^C 在細胞膜 → 與膜上的 PrP^Sc 作用 → **被轉換成 PrP^Sc** → 新的 PrP^Sc 再去轉換更多 → **受體媒介胞吞（receptor-mediated endocytosis）** → **堆積在 endosome → 送往 lysosome** → **細胞死亡**。
+- 🔥 **普利昂研究困難的三個原因**：
+  1. **致病型與正常型只差在折疊方式（α-helix vs β-sheet），胺基酸序列完全相同**，難以分辨；
+  2. **不引發免疫反應**，無法用血清學方法偵測；
+  3. **潛伏期長達數十年**，無從追溯何時感染。
+- **遺傳學補充**：🔥 **人類 PrP 由第 20 號染色體上的 *PRNP* 基因編碼**；**GSS、FFI 與部分家族型 CJD 屬於 *PRNP* 突變造成的遺傳型**。
+- 🔥 **vCJD（變異型庫賈氏症）與食用受 BSE 汙染的牛肉有關，屬於後天感染型。**
+- 🔥 **滅菌**：因為對一般滅菌法有抗性，**醫療器械需以 134 °C 高壓蒸氣長時間滅菌，或以 1 N NaOH 處理**。
+- ⚠️ **庫魯症的事實更正（共筆特別註明）**：🎙️ 老師上課說是「**兩位澳洲科學家研究澳洲原住民**」，**實際上**庫魯症發生於**巴布亞紐幾內亞東高地的 Fore 族**（當時由澳洲託管），而 **Gajdusek 與 Blumberg 兩人都是美國科學家**；而且**兩人是同年共同獲獎但主題不同** —— **Gajdusek 是庫魯症與「慢病毒感染」的研究，Blumberg 是 B 型肝炎病毒的發現**。
 
 === slides ===
 

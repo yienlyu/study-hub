@@ -327,6 +327,22 @@
       "teacher": "實驗課",
       "week": "W3（9/21）",
       "slides": true
+    },
+    {
+      "id": "cestode-lab",
+      "title": "絛蟲實驗：蟲體、體節與蟲卵鑑別",
+      "en": "Cestode Lab · Worm, Proglottid & Ova Identification",
+      "teacher": "莊定武",
+      "week": "W11（11/16）",
+      "slides": true
+    },
+    {
+      "id": "mixed-ova",
+      "title": "混合蟲卵辨識（混和蟲卵寶典）",
+      "en": "Mixed Ova Identification",
+      "teacher": "實驗課",
+      "week": "W12（11/20 說明會）",
+      "slides": true
     }
   ],
   "insights": [
