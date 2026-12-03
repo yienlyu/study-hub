@@ -1569,9 +1569,13 @@ body.cbt-on .bd-fab, body.cbt-on .bd-pop, body.cbt-on .mx-nudge, body.cbt-on .mx
 .lab-key-body { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 6px 24px; margin-top: 12px; }
 .lab-key h3 { font-size: .95rem; margin: 8px 0 6px; }
 .lab-key ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
-.lab-key li { display: flex; gap: 8px; align-items: baseline; font-size: .9rem; }
-.lab-key li .zh { flex: 1; min-width: 0; }
-.lab-key li .num { white-space: nowrap; font-size: .78rem; }
+.lab-key ul { gap: 7px; }
+/* 學名一行、中文（＋括號說明另起一行）在下，張數靠右；長的中間宿主說明才不會擠成一條窄欄 */
+.lab-key li { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 10px; align-items: baseline; font-size: .9rem; line-height: 1.4; }
+.lab-key li .sci { grid-column: 1; overflow-wrap: anywhere; }
+.lab-key li .num { grid-column: 2; grid-row: 1; white-space: nowrap; font-size: .78rem; }
+.lab-key li .zh { grid-column: 1 / -1; font-size: .84rem; }
+.lab-key li .zh small { display: block; color: var(--ink-3); font-size: .78rem; }
 .lab-run .lab-stage { margin-top: 18px; padding: clamp(16px, 3vw, 28px); }
 .lab-photo { display: block; width: 100%; padding: 0; border: 1px solid var(--rule); border-radius: 12px; background: #111; overflow: hidden; cursor: zoom-in; }
 .lab-photo img { display: block; width: 100%; height: auto; max-height: 52vh; object-fit: contain; margin: 0 auto; }
@@ -1622,9 +1626,55 @@ body.cbt-on .bd-fab, body.cbt-on .bd-pop, body.cbt-on .mx-nudge, body.cbt-on .mx
 .lab-ruler .ref { fill: var(--ink-3); }
 .lab-ruler text { font-family: var(--f-mono); font-size: 11px; fill: currentColor; }
 .lab-ruler .v { fill: var(--safranin); font-size: 13px; font-weight: 600; }
-.lab-eggs svg { width: 100%; height: auto; display: block; }
-.lab-eggs text { font-size: 11px; fill: var(--muted, #666); }
-.lab-eggs ellipse { fill: none; stroke: currentColor; stroke-width: 1.2; }
+.lab-eggs h3 { font-size: 1rem; margin: 18px 0 4px; }
+.lab-eggs-scroll { overflow-x: auto; margin-top: 8px; }
+.lab-eggs .egg-svg { width: 100%; min-width: 620px; height: auto; display: block; color: var(--ink-2); }
+.lab-eggs .egg-svg text { font-size: 11px; fill: var(--ink-3); font-family: var(--f-mono); }
+.lab-eggs .egg-svg .egg-lbl { font-family: var(--f-sans); font-style: italic; font-size: 12px; fill: var(--ink-2); }
+/* 蟲卵示意圖 */
+.egg-shell { fill: color-mix(in srgb, var(--paper-2) 60%, transparent); stroke: currentColor; stroke-width: 1.2; }
+.egg-shell.egg-t1, .egg-knob.egg-t1, .egg-bump { fill: color-mix(in srgb, #d6a84f 26%, transparent); }
+.egg-shell.egg-t2 { fill: color-mix(in srgb, #9a6430 30%, transparent); }
+.egg-shell.egg-thin { fill: none; stroke-dasharray: 3 2; }
+.egg-bump { stroke: currentColor; stroke-width: .7; }
+.egg-line { fill: none; stroke: currentColor; stroke-width: .9; opacity: .75; }
+.egg-pit { fill: currentColor; opacity: .45; }
+.egg-stri { stroke: currentColor; stroke-width: .7; opacity: .7; }
+.egg-plug { fill: var(--card); stroke: currentColor; stroke-width: 1; }
+.egg-op { fill: none; stroke: currentColor; stroke-width: 1.6; }
+.egg-sh { fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linejoin: round; }
+.egg-knob { fill: currentColor; stroke: currentColor; stroke-width: 1; }
+.egg-thick { fill: none; stroke: currentColor; stroke-width: 3.2; stroke-linecap: round; opacity: .8; }
+.egg-spine { fill: currentColor; }
+.egg-spine-l { fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; }
+.egg-in { fill: color-mix(in srgb, currentColor 10%, transparent); stroke: currentColor; stroke-width: .7; opacity: .85; }
+.egg-in.egg-t1 { fill: color-mix(in srgb, #d6a84f 18%, transparent); }
+.egg-in.egg-t2 { fill: color-mix(in srgb, #9a6430 22%, transparent); }
+.egg-mira { stroke-dasharray: 2 1.5; }
+.egg-dot { fill: currentColor; }
+.egg-hook, .egg-fil { fill: none; stroke: currentColor; stroke-width: .8; stroke-linecap: round; }
+.egg-arrow { fill: none; stroke: var(--safranin); stroke-width: 1.4; stroke-linecap: round; }
+.egg-larva { fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; opacity: .7; }
+.egg-mk circle { fill: var(--violet); stroke: var(--card); stroke-width: 1.5; }
+.egg-mk text { fill: var(--on-accent); font: 700 10px var(--f-sans); }
+.egg-board { margin: 12px 0 4px; max-width: 520px; }
+.egg-board img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--rule); }
+.egg-board figcaption { font-size: .82rem; margin-top: 6px; }
+.egg-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 12px; margin-top: 10px; }
+.egg-card { margin: 0; padding: 12px; border: 1px solid var(--rule); border-radius: 12px; background: var(--card); display: grid; gap: 6px; align-content: start; }
+.egg-card svg { width: 100%; max-width: 300px; height: auto; display: block; margin: 0 auto; color: var(--ink-2); }
+.egg-card figcaption { display: grid; gap: 6px; font-size: .88rem; line-height: 1.55; }
+.egg-card figcaption p { margin: 0; }
+.egg-name { display: flex; flex-wrap: wrap; gap: 2px 8px; align-items: baseline; }
+.egg-name .sci { font-weight: 650; }
+.egg-name .num { font-size: .78rem; font-family: var(--f-mono); }
+.egg-key { font-weight: 600; color: var(--ink); }
+.egg-feats { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 2px 12px; color: var(--ink-2); }
+.egg-feats b { color: var(--violet); margin-right: 3px; font-weight: 700; }
+.egg-qz .pill, .egg-card .pill { margin-right: 6px; }
+/* 混合蟲卵作答後的觀念圖 */
+.lab-verdict .egg-card { margin-top: 10px; background: var(--card); }
+.lab-verdict .egg-card svg { max-width: 280px; margin: 0; }
 .lab-verdict.info { background: var(--paper-2, transparent); }
 .lab-cyc { margin-top: 12px; padding: 12px 14px; border-radius: 12px; border: 1px dashed var(--rule); display: grid; gap: 10px; }
 .lab-cyc.ok { border-style: solid; border-color: color-mix(in srgb, var(--good) 55%, transparent); }

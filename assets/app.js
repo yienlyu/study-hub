@@ -1357,7 +1357,9 @@
   // softNav：同一頁切換篩選（類別、作答方式、題型、圖檔來源…）時不播進場動畫、不捲回頂端
   let softNav = false;
   function render(html, mount) {
-    $app.innerHTML = softNav ? `<div>${html}</div>` : `<div class="enter">${html}</div>`;
+    $app.innerHTML = softNav
+      ? `<div>${html}</div>`
+      : `<div class="enter">${html}</div>`;
     enhanceProse($app);
     mount?.();
   }
@@ -1433,7 +1435,15 @@
   // 篩選按鈕（.chip、.seg 切換）若只改同一頁的參數：就地重畫，網址用 replaceState 換掉，
   // 不新增瀏覽紀錄（上一頁會直接回到前一個頁面，不會一個個退回剛才按過的篩選）
   document.addEventListener("click", (e) => {
-    if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    if (
+      e.defaultPrevented ||
+      e.button ||
+      e.metaKey ||
+      e.ctrlKey ||
+      e.shiftKey ||
+      e.altKey
+    )
+      return;
     const a = e.target.closest?.("a.chip[href^='#'], .seg a[href^='#']");
     if (!a) return;
     const href = a.getAttribute("href");
@@ -2660,7 +2670,7 @@
               ? `<a class="card next-card feature" href="#/s/${sid}/sheet/lab">
             <span class="eyebrow">${ic("target")}跑台圖片練習</span><h3>看標本寫學名</h3><p>蟲卵以外的實體標本：蟲體、幼蟲、體節、原蟲、節肢動物、中間宿主，加上 109 成蟲線上考試的照片。屬名可縮寫、部分寫 spp.。</p><span class="go">開始 ${ic("arrowR")}</span></a>
           <a class="card next-card feature" href="#/s/${sid}/sheet/ova">
-            <span class="eyebrow">${ic("search")}混合蟲卵圖片練習</span><h3>找蟲卵寫學名</h3><p>獨立一場考試，只考蟲卵，學名表 25 種：Mixed ova 圖譜、上課圖檔與考古的蟲卵照。藍 7、綠 4 沒有玻片，不考。</p><span class="go">開始 ${ic("arrowR")}</span></a>`
+            <span class="eyebrow">${ic("search")}混合蟲卵圖片練習</span><h3>找蟲卵寫學名</h3><p>獨立一場考試，只考蟲卵。可手寫或選擇題，答完附判斷方式與觀念圖。</p><span class="go">開始 ${ic("arrowR")}</span></a>`
               : ""
           }
           <a class="card next-card" href="#/s/${sid}/analysis">
@@ -7094,7 +7104,7 @@
       label: "跑台",
       icon: "target",
       h: "跑台：看標本答選擇題",
-      lede: "看顯微鏡下的實體標本答選擇題（蟲卵另外考，在「混合蟲卵」，那場才要手寫學名）。",
+      lede: "看顯微鏡下的實體標本答選擇題。",
       rule: "跑台考的是<b>選擇題</b>：看顯微鏡下的實體標本（蟲體、幼蟲、體節、原蟲、節肢動物、中間宿主；寄生蟲蟲卵歸混合蟲卵）作答。選完學名後會附詳解：怎麼從照片判斷、和相似的蟲怎麼分辨。",
       srcs: [
         ["deck", "上課圖檔"],
@@ -7107,7 +7117,7 @@
       icon: "search",
       h: "混合蟲卵：找蟲卵寫學名",
       lede: "在玻片裡找蟲卵寫學名，和跑台是不同場考試。",
-      rule: "考試時在玻片裡找蟲卵，寫出學名，答案範圍是「寄生蟲學 實驗考試 Mixed ova 學名」的 25 種，寫法照學名表：蛔蟲要標受孕 (f)／未受孕 (uf)，鉤蟲寫 Hook worm，犬蛔蟲寫 <i>Toxocara</i> spp.，肉絛蟲寫 <i>Taenia</i> spp.。圖譜的藍 7（<i>Raillietina</i>）、綠 4（<i>Dicrocoelium</i>）沒有玻片，不會考；綠 2 泰國肝吸蟲也不在學名表。照片來自 Mixed ova 圖譜、上課圖檔的蟲卵，以及百十三考古「混合蟲卵工作坊」「109 混合蟲卵線上考試」的玻片照與「109 成蟲線上考試」的蟲卵題。衛生福利部疾病管制署《人體腸道寄生蟲圖譜》裡學名表上的蟲卵另外列一個來源，在「圖檔來源」勾選「疾管署圖譜」就會加進來（可複選）（出處：疾病管制署 寄生蟲圖譜）。",
+      rule: "作答後會附判斷方式和這種卵的觀念圖。",
       srcs: [
         ["exam", "考古玻片照"],
         ["atlas", "Mixed ova 圖譜"],
@@ -7176,12 +7186,38 @@
     ]);
   }
   const LAB_ABC = "ABCDE";
+  const labAm = (mode, q) =>
+    mode === "station"
+      ? q.am === "write"
+        ? "write"
+        : "mc"
+      : q.am === "mc"
+        ? "mc"
+        : "write";
+  // 混合蟲卵選擇題：學名表 25 種裡取 4 個干擾，優先同類別（線蟲／吸蟲／絛蟲）
+  function labOvaOpts(lab, t) {
+    const ids = lab.ovaList.filter(
+      (y) => y !== t && lab.taxa[y] && lab.taxa[y].sci !== lab.taxa[t].sci,
+    );
+    const g = lab.taxa[t].group;
+    const same = shuffle(ids.filter((y) => lab.taxa[y].group === g));
+    const other = shuffle(ids.filter((y) => lab.taxa[y].group !== g));
+    return shuffle([
+      t,
+      ...[...same.slice(0, 3), ...other, ...same.slice(3)].slice(0, 4),
+    ]);
+  }
   // 跑台作答方式：考試是選擇題（預設），也可以切成手寫學名、生活史自己對答案
   const LAB_AM = { mc: "選擇題", write: "手寫" };
   const LAB_AM_NOTE = {
     mc: "選擇題：學名 5 選 1、生活史 4 選 1，選完自動對答案。",
     write:
       "手寫學名（送出後自動判分，寫法有爭議可以按「我其實答對了」），生活史寫完自己對答案。",
+  };
+  const LAB_AM_NOTE_OVA = {
+    write:
+      "手寫學名，和考試一樣；送出後自動判分，寫法有爭議可以按「我其實答對了」。",
+    mc: "選擇題：從學名表 25 種裡 5 選 1（同類別的卵優先當干擾選項），一張照片有好幾顆標號的卵就每顆各選一次。",
   };
   const labSrcOf = (it) =>
     it.exam
@@ -7190,7 +7226,7 @@
         ? "atlas"
         : it.id.startsWith("cdc-")
           ? "cdc"
-          : "deck";
+          : "deck"; // 同學 Quizlet（qz-）的玻片照併在「上課圖檔」
   async function loadLab(subj) {
     if (subj.lab) return subj.lab;
     const d = await fetchJSON(`${subj.path}/${subj.meta.labId}`);
@@ -7207,6 +7243,9 @@
       };
     return (subj.lab = d);
   }
+  // 中文名「滿洲泥螺（中華肝吸蟲第一中間宿主）」→ 括號說明換行、字小一號
+  const labZh = (zh) =>
+    esc(zh).replace(/^(.+?)（(.+)）$/, (_, a, b) => `${a}<small>${b}</small>`);
   const labTaxa = (lab, it) => (Array.isArray(it.t) ? it.t : [it.t]);
   const labGroupOf = (lab, it) => lab.taxa[labTaxa(lab, it)[0]].group;
   function labGrade(lab, tid, input) {
@@ -7291,15 +7330,34 @@
       L = 20,
       x = (um) => L + Math.log10(Math.min(Math.max(um, 1), 1e7)) * D,
       fmt = (um) =>
-        um >= 1e6 ? `${+(um / 1e6).toFixed(2)} m` : um >= 1e4 ? `${+(um / 1e4).toFixed(2)} cm` : um >= 1e3 ? `${+(um / 1e3).toFixed(2)} mm` : `${+um.toFixed(1)} μm`,
-      ticks = ["1 μm", "10 μm", "100 μm", "1 mm", "1 cm", "10 cm", "1 m", "10 m"],
+        um >= 1e6
+          ? `${+(um / 1e6).toFixed(2)} m`
+          : um >= 1e4
+            ? `${+(um / 1e4).toFixed(2)} cm`
+            : um >= 1e3
+              ? `${+(um / 1e3).toFixed(2)} mm`
+              : `${+um.toFixed(1)} μm`,
+      ticks = [
+        "1 μm",
+        "10 μm",
+        "100 μm",
+        "1 mm",
+        "1 cm",
+        "10 cm",
+        "1 m",
+        "10 m",
+      ],
       W = L * 2 + 7 * D,
       ay = 18 + marks.length * 16; // 軸線 y
     const tk = ticks
-      .map((s, i) => `<line x1="${L + i * D}" y1="${ay - 4}" x2="${L + i * D}" y2="${ay + 4}"/><text class="t" x="${L + i * D}" y="${ay + 16}" text-anchor="middle">${s}</text>`)
+      .map(
+        (s, i) =>
+          `<line x1="${L + i * D}" y1="${ay - 4}" x2="${L + i * D}" y2="${ay + 4}"/><text class="t" x="${L + i * D}" y="${ay + 16}" text-anchor="middle">${s}</text>`,
+      )
       .join("");
     const ref = LAB_REFS.map(
-      ([um, s]) => `<circle class="ref" cx="${x(um)}" cy="${ay + 28}" r="3"/><text class="t" x="${x(um)}" y="${ay + 41}" text-anchor="middle">${s}</text>`,
+      ([um, s]) =>
+        `<circle class="ref" cx="${x(um)}" cy="${ay + 28}" r="3"/><text class="t" x="${x(um)}" y="${ay + 41}" text-anchor="middle">${s}</text>`,
     ).join("");
     const bars = marks
       .map(({ r: [a, b], k }, i) => {
@@ -7313,30 +7371,545 @@
       .join("");
     return `<svg class="lab-ruler" viewBox="0 0 ${W} ${ay + 46}" role="img" aria-label="大小對照尺：標本約 ${marks.map((m) => labRange(fmt, ...m.r)).join("、")}"><line x1="${L}" y1="${ay}" x2="${L + 7 * D}" y2="${ay}"/>${tk}${ref}${bars}</svg>`;
   }
-  // 混合蟲卵等比例大小圖：每種卵畫成橢圓（長、寬取範圍中間值），由大到小排
-  function labEggChart(lab) {
+  // 蟲卵示意圖：依 taxon 畫出分辨重點（卵蓋、肩峰、knob、刺、殼的紋路、內容物）
+  // 以 (0,0) 為中心、長軸水平，L × W 是像素；卵蓋一律畫在右端。mk＝標出特徵編號（觀念圖用）
+  const EGG_SPEC = {
+    "ascaris-f": { body: "ell", shell: "mam", tint: 1, inner: "cell" },
+    "ascaris-uf": { body: "ell", shell: "mamThin", tint: 1, inner: "gran" },
+    toxocara: { body: "ell", shell: "pit", inner: "cell" },
+    enterobius: { body: "D", shell: "thin", inner: "larva" },
+    hookworm: { body: "ell", shell: "thin", inner: "blast" },
+    strongyloides: { body: "ell", shell: "thin", inner: "larva" },
+    // 毛細線蟲三種依助教黑板：肝毛細線蟲卵蓋和殼一體成形、菲律賓毛細線蟲卵蓋邊緣突出、鞭蟲卵蓋尖狀
+    trichuris: {
+      body: "lemon",
+      shell: "thick",
+      tint: 1,
+      plugs: "point",
+      inner: "cell",
+    },
+    "c-hepatica": {
+      body: "barrel",
+      shell: "stri",
+      plugs: "fused",
+      inner: "cell",
+    },
+    "c-philippinensis": {
+      body: "jar",
+      shell: "thick",
+      plugs: "flange",
+      inner: "cell",
+    },
+    clonorchis: {
+      body: "bulb",
+      shell: "thick",
+      tint: 1,
+      op: { sh: 1, knob: 1 },
+      inner: "mira",
+    },
+    metagonimus: {
+      body: "ell",
+      shell: "thick",
+      tint: 1,
+      op: {},
+      inner: "mira",
+    },
+    eurytrema: { body: "asym", shell: "thick", tint: 2, op: {}, inner: "mira" },
+    // 大型卵依助教黑板：薑片蟲左右對稱、肝蛭較不對稱且拉長、棘口吸蟲卵蓋切口大＋內容物龜裂
+    echinostoma: {
+      body: "ell",
+      shell: "thin",
+      tint: 1,
+      op: { big: 1, lbl: "opbig" },
+      inner: "crack",
+    },
+    "f-hepatica": {
+      body: "lop",
+      shell: "thin",
+      tint: 1,
+      op: { small: 1 },
+      inner: "yolk",
+      note: "lop",
+    },
+    "f-buski": {
+      body: "ell",
+      shell: "thin",
+      tint: 1,
+      op: { small: 1 },
+      inner: "yolk",
+      note: "sym",
+    },
+    paragonimus: {
+      body: "asym",
+      shell: "thick",
+      tint: 2,
+      op: { sh: 1, thick: 1, big: 1 },
+      inner: "yolk",
+    },
+    "s-japonicum": { body: "ell", shell: "thin", spine: "tiny", inner: "mira" },
+    "s-mansoni": { body: "ell", shell: "thin", spine: "lat", inner: "mira" },
+    "s-haematobium": {
+      body: "ell",
+      shell: "thin",
+      spine: "term",
+      inner: "mira",
+    },
+    // 裂頭絛蟲依助教黑板：廣節卵蓋端不平、對端較平（燈泡底）＋knob；曼氏卵蓋平整、對端尖
+    "d-latum": {
+      body: "bulb",
+      shell: "thin",
+      tint: 1,
+      op: { knob: 1, jag: 1, lbl: "jag" },
+      inner: "yolk",
+      note: "flatbase",
+    },
+    "d-mansoni": {
+      body: "lemonSoft",
+      shell: "thin",
+      tint: 1,
+      op: { lbl: "opflat" },
+      inner: "yolk",
+      note: "pointed",
+    },
+    "h-diminuta": {
+      body: "ell",
+      shell: "thick",
+      tint: 1,
+      mem: "dim",
+      inner: "onco",
+    },
+    "h-nana": { body: "ell", shell: "thin", mem: "nana", inner: "onco" },
+    taenia: { body: "ell", shell: "radial", tint: 2, inner: "onco" },
+    dipylidium: { body: "packet", shell: "thin", inner: "onco" },
+  };
+  const EGG_FEAT = {
+    mam: "凹凸蛋白膜",
+    mamThin: "薄殼、蛋白膜不規則",
+    pit: "表面細密凹點",
+    thin: "薄殼",
+    stri: "殼上放射狀條紋",
+    radial: "放射狀條紋厚殼",
+    flat: "一側扁平",
+    waist: "腰身",
+    plugsout: "突出的卵蓋",
+    plugsflat: "扁平卵蓋（不突出）",
+    point: "尖狀卵蓋",
+    fused: "卵蓋和殼一體成形",
+    flange: "卵蓋邊緣往外突出",
+    sym: "左右對稱",
+    lop: "左右較不對稱、拉長",
+    opbig: "卵蓋切口大",
+    crack: "內容物龜裂",
+    jag: "卵蓋邊緣不平",
+    flatbase: "對端較平（燈泡底）",
+    opflat: "卵蓋邊緣平整",
+    pointed: "對端尖",
+    op: "卵蓋",
+    sh: "肩峰",
+    knob: "小突起 knob",
+    thick: "對端殼增厚",
+    lat: "大側刺",
+    term: "末端刺",
+    tiny: "很小的側刺",
+    cell: "一顆卵細胞",
+    gran: "折光顆粒",
+    blast: "分裂球＋空隙",
+    larva: "幼蟲",
+    mira: "纖毛幼蟲",
+    yolk: "卵細胞＋卵黃細胞",
+    onco: "六鉤幼",
+    dim: "寬透明空隙、無極絲",
+    nana: "內膜兩極的極絲",
+    packet: "卵囊：一包多顆卵",
+  };
+  function labEggShape(t, L, W, { mk = false, single = false } = {}) {
+    const sp = EGG_SPEC[t];
+    if (!sp) return { svg: "", feats: [] };
+    const n = (v) => +v.toFixed(1);
+    const a = L / 2,
+      b = W / 2;
+    const feats = [];
+    const ft = (k, x, y) => mk && feats.push([n(x), n(y), EGG_FEAT[k]]);
+    let body = sp.body;
+    if (body === "packet" && single) body = "ell";
+    // 外形 path
+    const D = {
+      ell: `M${n(-a)},0 A${n(a)},${n(b)} 0 1,1 ${n(a)},0 A${n(a)},${n(b)} 0 1,1 ${n(-a)},0Z`,
+      // 鞭蟲：兩端截短，留位置給突出的卵蓋
+      lemon: `M${n(-a * 0.84)},${n(-b * 0.2)} C${n(-a * 0.55)},${n(-b * 1.25)} ${n(a * 0.55)},${n(-b * 1.25)} ${n(a * 0.84)},${n(-b * 0.2)} L${n(a * 0.84)},${n(b * 0.2)} C${n(a * 0.55)},${n(b * 1.25)} ${n(-a * 0.55)},${n(b * 1.25)} ${n(-a * 0.84)},${n(b * 0.2)}Z`,
+      lemonSoft: `M${n(-a)},0 C${n(-a * 0.75)},${n(-b * 1.25)} ${n(a * 0.95)},${n(-b * 1.45)} ${n(a)},0 C${n(a * 0.95)},${n(b * 1.45)} ${n(-a * 0.75)},${n(b * 1.25)} ${n(-a)},0Z`,
+      barrel: `M${n(-a)},${n(-b * 0.55)} Q${n(-a)},${n(-b)} ${n(-a * 0.7)},${n(-b)} L${n(a * 0.7)},${n(-b)} Q${n(a)},${n(-b)} ${n(a)},${n(-b * 0.55)} L${n(a)},${n(b * 0.55)} Q${n(a)},${n(b)} ${n(a * 0.7)},${n(b)} L${n(-a * 0.7)},${n(b)} Q${n(-a)},${n(b)} ${n(-a)},${n(b * 0.55)}Z`,
+      peanut: `M${n(-a)},0 C${n(-a)},${n(-b * 1.15)} ${n(-a * 0.15)},${n(-b * 1.15)} 0,${n(-b * 0.8)} C${n(a * 0.15)},${n(-b * 1.15)} ${n(a)},${n(-b * 1.15)} ${n(a)},0 C${n(a)},${n(b * 1.15)} ${n(a * 0.15)},${n(b * 1.15)} 0,${n(b * 0.8)} C${n(-a * 0.15)},${n(b * 1.15)} ${n(-a)},${n(b * 1.15)} ${n(-a)},0Z`,
+      D: `M${n(-a)},${n(b * 0.25)} C${n(-a * 0.7)},${n(-b * 0.75)} ${n(a * 0.7)},${n(-b * 0.75)} ${n(a)},${n(b * 0.25)} C${n(a * 0.75)},${n(b * 1.25)} ${n(-a * 0.75)},${n(b * 1.25)} ${n(-a)},${n(b * 0.25)}Z`,
+      jar: `M${n(-a)},${n(-b * 0.72)} Q${n(-a)},${n(-b)} ${n(-a * 0.8)},${n(-b)} Q0,${n(-b * 0.9)} ${n(a * 0.8)},${n(-b)} Q${n(a)},${n(-b)} ${n(a)},${n(-b * 0.72)} L${n(a)},${n(b * 0.72)} Q${n(a)},${n(b)} ${n(a * 0.8)},${n(b)} Q0,${n(b * 0.9)} ${n(-a * 0.8)},${n(b)} Q${n(-a)},${n(b)} ${n(-a)},${n(b * 0.72)}Z`,
+      // 肝蛭：上緣較平、下緣較鼓，整體拉長
+      lop: `M${n(-a)},${n(b * 0.12)} C${n(-a * 0.92)},${n(-b * 1.02)} ${n(a * 0.9)},${n(-b * 1.02)} ${n(a)},${n(b * 0.12)} C${n(a * 0.88)},${n(b * 1.22)} ${n(-a * 0.88)},${n(b * 1.22)} ${n(-a)},${n(b * 0.12)}Z`,
+      asym: `M${n(-a)},0 C${n(-a * 0.8)},${n(-b * 1.05)} ${n(a * 0.85)},${n(-b * 1.4)} ${n(a)},0 C${n(a * 0.85)},${n(b * 1.4)} ${n(-a * 0.8)},${n(b * 1.05)} ${n(-a)},0Z`,
+      bulb: `M${n(a * 0.72)},${n(-b * 0.55)} C${n(a * 0.3)},${n(-b * 1.15)} ${n(-a)},${n(-b * 1.3)} ${n(-a)},0 C${n(-a)},${n(b * 1.3)} ${n(a * 0.3)},${n(b * 1.15)} ${n(a * 0.72)},${n(b * 0.55)}Z`,
+    };
+    const tint = sp.tint ? ` egg-t${sp.tint}` : "";
+    let g = "";
+    if (body === "packet") {
+      // 卵囊：外膜＋7 顆卵
+      const r = Math.min(a, b) * 0.3;
+      g += `<path class="egg-shell egg-thin" d="${D.ell}"/>`;
+      [
+        [0, 0],
+        [-1, -0.9],
+        [1, -0.9],
+        [-2, 0],
+        [2, 0],
+        [-1, 0.9],
+        [1, 0.9],
+      ].forEach(([i, j]) => {
+        const x = i * r * 1.05,
+          y = j * r * 1.75;
+        g +=
+          `<circle class="egg-in egg-t1" cx="${n(x)}" cy="${n(y)}" r="${n(r * 0.95)}"/>` +
+          labOnco(x, y, r * 0.45, n);
+      });
+      ft("packet", -a * 0.7, -b * 0.75);
+      ft("onco", 0, 0);
+      return { svg: g, feats };
+    }
+    const d = D[body];
+    // 殼
+    const ins = (k) =>
+      `transform="scale(${n((L - 2 * k) / L)},${n((W - 2 * k) / W)})"`;
+    const th = Math.max(1.4, Math.min(W * 0.07, 5));
+    g += `<path class="egg-shell${tint}" d="${d}"/>`;
+    if (sp.shell === "mam") {
+      // 凹凸蛋白膜：外圈一串小圓弧
+      const k = 26;
+      for (let i = 0; i < k; i++) {
+        const th2 = (i / k) * 2 * Math.PI;
+        g += `<circle class="egg-bump" cx="${n(a * Math.cos(th2))}" cy="${n(b * Math.sin(th2))}" r="${n(Math.max(1.2, W * 0.06))}"/>`;
+      }
+      g += `<path class="egg-line" d="${d}" ${ins(th * 1.2)} vector-effect="non-scaling-stroke"/>`;
+      ft("mam", a * 0.72, -b * 0.72);
+    } else if (sp.shell === "mamThin") {
+      const k = 18;
+      for (let i = 0; i < k; i++) {
+        const th2 = (i / k) * 2 * Math.PI + 0.2;
+        g += `<circle class="egg-bump" cx="${n(a * Math.cos(th2))}" cy="${n(b * Math.sin(th2))}" r="${n(Math.max(0.8, W * 0.035) * (1 + (i % 3) * 0.4))}"/>`;
+      }
+      ft("mamThin", a * 0.72, -b * 0.72);
+    } else if (sp.shell === "pit") {
+      g += `<path class="egg-line" d="${d}" ${ins(th)} vector-effect="non-scaling-stroke"/>`;
+      for (let i = 0; i < 30; i++) {
+        const th2 = (i / 30) * 2 * Math.PI;
+        g += `<circle class="egg-pit" cx="${n((a - th / 2) * Math.cos(th2))}" cy="${n((b - th / 2) * Math.sin(th2))}" r="${n(Math.max(0.6, th * 0.22))}"/>`;
+      }
+      ft("pit", a * 0.7, -b * 0.7);
+    } else if (
+      sp.shell === "thick" ||
+      sp.shell === "stri" ||
+      sp.shell === "radial"
+    ) {
+      const k = sp.shell === "radial" ? th * 1.6 : th;
+      g += `<path class="egg-line" d="${d}" ${ins(k)} vector-effect="non-scaling-stroke"/>`;
+      if (sp.shell !== "thick") {
+        const m = sp.shell === "radial" ? 40 : 34;
+        for (let i = 0; i < m; i++) {
+          const th2 = (i / m) * 2 * Math.PI;
+          const c = Math.cos(th2),
+            s2 = Math.sin(th2);
+          if (body === "barrel" && Math.abs(c) > 0.9) continue;
+          g += `<line class="egg-stri" x1="${n(a * c)}" y1="${n(b * s2)}" x2="${n((a - k) * c)}" y2="${n((b - k) * s2)}"/>`;
+        }
+        ft(sp.shell, 0, -b + k / 2);
+      }
+    } else {
+      ft("thin", a * 0.3, b * 0.95);
+    }
+    if (body === "D") ft("flat", -a * 0.3, -b * 0.42);
+    if (sp.note === "sym") {
+      // 對稱軸（長軸）
+      g += `<line class="egg-arrow" x1="${n(-a * 1.08)}" y1="0" x2="${n(a * 1.08)}" y2="0" stroke-dasharray="3 3"/>`;
+      ft("sym", -a * 0.35, -b);
+    } else if (sp.note === "lop") ft("lop", -a * 0.2, b * 1.08);
+    else if (sp.note === "flatbase") ft("flatbase", -a * 0.97, b * 0.55);
+    else if (sp.note === "pointed") ft("pointed", -a, 0);
+    if (body === "peanut") ft("waist", 0, b * 0.8);
+    // 卵蓋（依助教黑板）：point＝鞭蟲尖狀突出；fused＝肝毛細線蟲和殼一體成形（端面一圈，不另外凸出）；
+    // flange＝菲律賓毛細線蟲端面一圈、邊緣往外翻出；flat＝扁平
+    if (sp.plugs) {
+      const P = sp.plugs;
+      [-1, 1].forEach((sx) => {
+        if (P === "point") {
+          const base = a * 0.82,
+            pw = W * 0.36;
+          g += `<path class="egg-plug" d="M${n(sx * base)},${n(-pw / 2)} Q${n(sx * a * 0.97)},${n(-pw * 0.3)} ${n(sx * a * 1.07)},0 Q${n(sx * a * 0.97)},${n(pw * 0.3)} ${n(sx * base)},${n(pw / 2)}Z"/>`;
+        } else if (P === "fused" || P === "flange") {
+          // fused：端面一圈落在殼內；flange：端面那圈比殼還寬，邊緣凸出殼外
+          const hy = P === "flange" ? b * 1.1 : b * 0.62,
+            rx = Math.max(1.2, L * (P === "flange" ? 0.045 : 0.035));
+          g += `<ellipse class="egg-plug" cx="${n(sx * (a - rx * (P === "flange" ? 0.2 : 0.6)))}" cy="0" rx="${n(rx)}" ry="${n(hy)}"/>`;
+        } else {
+          const base = a * 0.98,
+            pw = W * 0.42;
+          g += `<path class="egg-plug" d="M${n(sx * base)},${n(-pw / 2)} Q${n(sx * (a + L * 0.05))},0 ${n(sx * base)},${n(pw / 2)}Z"/>`;
+        }
+      });
+      const key =
+        { point: "point", fused: "fused", flange: "flange" }[P] || "plugsflat";
+      ft(
+        key,
+        P === "flange" ? a : P === "point" ? a * 1.05 : a,
+        P === "flange" ? -b * 1.1 : 0,
+      );
+    }
+    // 卵蓋（右端）、肩峰、knob、對端增厚
+    if (sp.op) {
+      const c =
+        body === "bulb"
+          ? a * 0.72
+          : a * (sp.op.small ? 0.86 : sp.op.big ? 0.72 : 0.8);
+      // 卵蓋邊緣的半高：橢圓直接算；asym 外形在右端比橢圓胖，取近似
+      let y = body === "bulb" ? b * 0.55 : b * Math.sqrt(1 - (c / a) ** 2);
+      const TOP = {
+        asym: [
+          [-a, 0],
+          [-a * 0.8, -b * 1.05],
+          [a * 0.85, -b * 1.4],
+          [a, 0],
+        ],
+        lemonSoft: [
+          [-a, 0],
+          [-a * 0.75, -b * 1.25],
+          [a * 0.95, -b * 1.45],
+          [a, 0],
+        ],
+        lop: [
+          [-a, b * 0.12],
+          [-a * 0.92, -b * 1.02],
+          [a * 0.9, -b * 1.02],
+          [a, b * 0.12],
+        ],
+      };
+      if (TOP[body]) {
+        // 沿上緣的三次貝茲曲線取樣，找 x＝c 處的半高（lop 上下不對稱，用上緣近似）
+        const P = TOP[body];
+        for (let u = 0.5; u <= 1; u += 0.005) {
+          const v = 1 - u,
+            bx =
+              v ** 3 * P[0][0] +
+              3 * v * v * u * P[1][0] +
+              3 * v * u * u * P[2][0] +
+              u ** 3 * P[3][0];
+          if (bx >= c) {
+            y = -(
+              v ** 3 * P[0][1] +
+              3 * v * v * u * P[1][1] +
+              3 * v * u * u * P[2][1] +
+              u ** 3 * P[3][1]
+            );
+            break;
+          }
+        }
+      }
+      if (body === "bulb")
+        g += `<path class="egg-shell${tint}" d="M${n(c)},${n(-y)} Q${n(a * 1.12)},0 ${n(c)},${n(y)}"/>`;
+      if (sp.op.jag) {
+        // 卵蓋邊緣不平：鋸齒線
+        const k = 7;
+        let z = `M${n(c)},${n(-y)}`;
+        for (let i = 1; i <= k; i++)
+          z += ` L${n(c + (i % 2 ? -1 : 1) * Math.max(1, W * 0.05))},${n(-y + (2 * y * i) / k)}`;
+        g += `<path class="egg-op" d="${z}"/>`;
+      } else
+        g += `<path class="egg-op" d="M${n(c)},${n(-y)} Q${n(c - L * 0.025)},0 ${n(c)},${n(y)}"/>`;
+      ft(sp.op.lbl || "op", (c + a) / 2, 0);
+      if (sp.op.sh) {
+        // 肩峰：卵蓋兩側的殼往外翻起的小脊
+        const s3 = Math.max(1.6, W * 0.1);
+        [-1, 1].forEach(
+          (sy) =>
+            (g += `<path class="egg-sh" d="M${n(c - s3 * 1.6)},${n(sy * (y - s3 * 0.15))} Q${n(c - s3 * 0.4)},${n(sy * (y + s3 * 0.2))} ${n(c + s3 * 0.15)},${n(sy * (y + s3))}"/>`),
+        );
+        ft("sh", c, -(y + s3));
+      }
+      if (sp.op.knob) {
+        const r = Math.max(1.3, W * 0.07);
+        g += `<circle class="egg-knob${tint}" cx="${n(-a - r * 0.4)}" cy="0" r="${n(r)}"/>`;
+        ft("knob", -a - r, 0);
+      }
+      if (sp.op.thick) {
+        g += `<path class="egg-thick" d="M${n(-a * 0.82)},${n(-b * 0.5)} Q${n(-a * 1.06)},0 ${n(-a * 0.82)},${n(b * 0.5)}"/>`;
+        ft("thick", -a * 0.9, 0);
+      }
+    }
+    // 血吸蟲的刺
+    if (sp.spine === "lat") {
+      const x = -a * 0.42,
+        y = b * 0.93;
+      g += `<path class="egg-spine" d="M${n(x - L * 0.05)},${n(y - 1)} L${n(x - L * 0.13)},${n(y + W * 0.32)} L${n(x + L * 0.04)},${n(y - 1)}Z"/>`;
+      ft("lat", x - L * 0.12, y + W * 0.3);
+    } else if (sp.spine === "term") {
+      g += `<path class="egg-spine" d="M${n(-a + 1)},${n(-W * 0.07)} L${n(-a - L * 0.12)},0 L${n(-a + 1)},${n(W * 0.07)}Z"/>`;
+      ft("term", -a - L * 0.11, 0);
+    } else if (sp.spine === "tiny") {
+      const x = a * 0.35,
+        y = -b * 0.95;
+      g += `<path class="egg-spine-l" d="M${n(x)},${n(y)} q${n(L * 0.03)},${n(-W * 0.1)} ${n(L * 0.06)},${n(-W * 0.05)}"/>`;
+      ft("tiny", x + L * 0.05, y - W * 0.06);
+    }
+    // 內膜（包膜絛蟲）
+    let ia = a * 0.62,
+      ib = b * 0.62;
+    if (sp.mem === "dim") {
+      ia = a * 0.5;
+      ib = b * 0.5;
+      g += `<ellipse class="egg-line" rx="${n(ia)}" ry="${n(ib)}"/>`;
+      ft("dim", a * 0.62, -b * 0.42);
+    } else if (sp.mem === "nana") {
+      ia = a * 0.5;
+      ib = b * 0.55;
+      g += `<ellipse class="egg-line" rx="${n(ia)}" ry="${n(ib)}"/>`;
+      [-1, 1].forEach((sx) => {
+        g += `<circle class="egg-line" cx="${n(sx * ia)}" cy="0" r="${n(Math.max(0.8, W * 0.035))}"/>`;
+        for (const k of [-1, -0.4, 0.4, 1])
+          g += `<path class="egg-fil" d="M${n(sx * ia)},0 q${n(sx * a * 0.2)},${n(k * b * 0.15)} ${n(sx * a * 0.12)},${n(k * b * 0.4)}"/>`;
+      });
+      ft("nana", ia + a * 0.17, b * 0.3);
+    }
+    // 內容物
+    const inner = sp.inner;
+    if (inner === "cell") {
+      g += `<ellipse class="egg-in egg-t2" rx="${n(a * (t === "toxocara" ? 0.78 : 0.55))}" ry="${n(b * (t === "toxocara" ? 0.78 : 0.62))}"/>`;
+      ft("cell", 0, 0);
+    } else if (inner === "gran") {
+      for (let i = 0; i < 22; i++) {
+        const x = (((i * 37) % 19) / 19 - 0.5) * a * 1.4,
+          y = (((i * 53) % 13) / 13 - 0.5) * b * 1.2;
+        g += `<circle class="egg-in" cx="${n(x)}" cy="${n(y)}" r="${n(W * (0.04 + ((i * 7) % 5) * 0.015))}"/>`;
+      }
+      ft("gran", a * 0.2, b * 0.1);
+    } else if (inner === "blast") {
+      const r = Math.min(a, b) * 0.36;
+      [
+        [-0.5, -0.5],
+        [0.5, -0.5],
+        [-0.5, 0.5],
+        [0.5, 0.5],
+      ].forEach(
+        ([i, j]) =>
+          (g += `<circle class="egg-in egg-t2" cx="${n(i * r * 1.2)}" cy="${n(j * r * 1.2)}" r="${n(r * 0.75)}"/>`),
+      );
+      ft("blast", -a * 0.62, 0);
+    } else if (inner === "larva") {
+      g += `<path class="egg-larva" d="M${n(-a * 0.55)},${n(b * 0.25)} C${n(-a * 0.2)},${n(-b * 0.6)} ${n(a * 0.1)},${n(b * 0.6)} ${n(a * 0.45)},${n(-b * 0.1)} C${n(a * 0.6)},${n(-b * 0.4)} ${n(a * 0.3)},${n(-b * 0.45)} ${n(a * 0.1)},${n(-b * 0.25)}"/>`;
+      ft("larva", 0, b * 0.05);
+    } else if (inner === "mira") {
+      const mx = sp.op ? -a * 0.08 : 0;
+      g += `<ellipse class="egg-in egg-mira" cx="${n(mx)}" rx="${n(a * (sp.op ? 0.62 : 0.66))}" ry="${n(b * 0.6)}"/><circle class="egg-dot" cx="${n(mx + a * 0.3)}" cy="${n(-b * 0.1)}" r="${n(Math.max(0.6, W * 0.04))}"/>`;
+      ft("mira", mx - a * 0.2, b * 0.1);
+    } else if (inner === "yolk") {
+      const c0 = sp.op ? -a * 0.05 : 0;
+      g += `<circle class="egg-in egg-t2" cx="${n(c0 - a * 0.25)}" cy="0" r="${n(Math.min(a, b) * 0.28)}"/>`;
+      for (let i = 0; i < 12; i++) {
+        const th2 = (i / 12) * 2 * Math.PI;
+        g += `<circle class="egg-in" cx="${n(c0 + a * 0.38 * Math.cos(th2) + a * 0.12)}" cy="${n(b * 0.52 * Math.sin(th2))}" r="${n(Math.min(a, b) * 0.13)}"/>`;
+      }
+      ft("yolk", c0 - a * 0.25, 0);
+    } else if (inner === "crack") {
+      // 棘口吸蟲：內容物像龜裂的塊狀
+      g += `<path class="egg-larva" style="stroke-width:1" d="M${n(-a * 0.75)},${n(-b * 0.2)} q${n(a * 0.25)},${n(-b * 0.25)} ${n(a * 0.5)},0 t${n(a * 0.5)},0 t${n(a * 0.45)},0 M${n(-a * 0.7)},${n(b * 0.35)} q${n(a * 0.25)},${n(b * 0.2)} ${n(a * 0.5)},0 t${n(a * 0.5)},0 t${n(a * 0.4)},0"/>`;
+      for (const [x, y] of [
+        [-0.35, 0.05],
+        [-0.05, 0.12],
+        [0.25, 0.05],
+        [-0.2, -0.45],
+        [0.1, -0.4],
+        [0.05, 0.55],
+      ])
+        g += `<circle class="egg-in egg-t2" cx="${n(a * x)}" cy="${n(b * y)}" r="${n(Math.min(a, b) * 0.14)}"/>`;
+      ft("crack", a * 0.25, b * 0.35);
+    } else if (inner === "onco") {
+      const r = Math.min(ia, ib) * (sp.mem ? 0.75 : 0.6);
+      g += `<circle class="egg-in egg-t2" r="${n(r)}"/>` + labOnco(0, 0, r, n);
+      ft("onco", 0, r * 0.4);
+    }
+    if (mk) {
+      // 去掉重複標籤，最多 5 個
+      const seen = new Set();
+      for (let i = feats.length - 1; i >= 0; i--) {
+        if (seen.has(feats[i][2])) feats.splice(i, 1);
+        else seen.add(feats[i][2]);
+      }
+    }
+    return { svg: g, feats: feats.slice(0, 6) };
+  }
+  // 六鉤幼：三對小鉤
+  function labOnco(x, y, r, n) {
+    let g = "";
+    for (const [dx, dy] of [
+      [-0.45, -0.35],
+      [0, -0.45],
+      [0.45, -0.35],
+    ])
+      g += `<path class="egg-hook" d="M${n(x + dx * r)},${n(y + dy * r)} l${n(dx * 0.4 * r)},${n(-0.35 * r)} M${n(x + dx * r)},${n(y - dy * r)} l${n(dx * 0.4 * r)},${n(0.35 * r)}"/>`;
+    return g;
+  }
+  const labEggMid = (lab, t) => {
+    const [a, b, c, d] = lab.taxa[t].egg;
+    return [(a + b) / 2, (c + d) / 2];
+  };
+  // 觀念圖：放大的示意圖＋編號標出分辨重點，下面列出編號說明、特徵、判斷方式
+  function labEggConcept(lab, t, { full = false } = {}) {
+    const x = lab.taxa[t];
+    if (!x || !EGG_SPEC[t]) return "";
+    const [Lm, Wm] = x.egg ? labEggMid(lab, t) : [60, 40];
+    const pk = EGG_SPEC[t].body === "packet";
+    const s = Math.min(150 / (pk ? Lm * 4 : Lm), 92 / (pk ? Wm * 3.2 : Wm));
+    const L = (pk ? Lm * 4 : Lm) * s,
+      W = (pk ? Wm * 3.2 : Wm) * s;
+    const { svg, feats } = labEggShape(t, L, W, { mk: true });
+    const N = "①②③④⑤⑥";
+    const mks = feats
+      .map(
+        ([fx, fy], i) =>
+          `<g class="egg-mk"><circle cx="${fx}" cy="${fy}" r="7.5"/><text x="${fx}" y="${fy + 3.6}" text-anchor="middle">${i + 1}</text></g>`,
+      )
+      .join("");
+    const tip = x.ovaTip;
+    const md = (v) => inlineMd(esc(v));
+    return `<figure class="egg-card">
+      <svg viewBox="-115 -72 230 144" role="img" aria-label="${esc(x.zh)}蟲卵示意圖：${esc(feats.map((f) => f[2]).join("、"))}">${svg}${mks}</svg>
+      <figcaption>
+        <div class="egg-name"><span class="sci">${labSci(x)}</span><span class="zh">${labZh(x.zh)}</span>${x.egg ? `<span class="muted num">${Math.round(Lm)} × ${Math.round(Wm)} μm</span>` : ""}</div>
+        ${tip ? `<p class="egg-key">${md(tip.key)}</p>` : ""}
+        <ol class="egg-feats">${feats.map((f, i) => `<li><b>${N[i]}</b>${esc(f[2])}</li>`).join("")}</ol>
+        ${x.qz ? `<p class="egg-qz"><span class="pill line">特徵</span>${esc(x.qz)}</p>` : ""}
+        ${full && tip ? `<p><span class="pill line">判斷方式</span>${md(tip.how)}</p><p><span class="pill line">分辨重點</span>${md(tip.vs)}</p>` : ""}
+      </figcaption>
+    </figure>`;
+  }
+  // 混合蟲卵等比例大小圖：每種卵依長 × 寬中間值、用同一個比例尺畫出示意形狀，由大到小排；下面每種卵一張觀念圖
+  function labEggChart(lab, path = "") {
     const ids = lab.ovaList.filter((t) => lab.taxa[t]?.egg);
     if (!ids.length) return "";
-    const mid = (t) => {
-      const [a, b, c, d] = lab.taxa[t].egg;
-      return [(a + b) / 2, (c + d) / 2];
-    };
-    ids.sort((x, y) => mid(y)[0] - mid(x)[0]);
-    const k = 0.9,
+    ids.sort((x, y) => labEggMid(lab, y)[0] - labEggMid(lab, x)[0]);
+    const k = 1.2,
       cols = 5,
-      cw = 150,
-      ch = 150;
+      cw = 200,
+      ch = 170;
     const cells = ids
       .map((t, i) => {
-        const [L, W] = mid(t);
+        const [L, W] = labEggMid(lab, t);
         const cx = (i % cols) * cw + cw / 2,
-          cy = Math.floor(i / cols) * ch + 70;
-        return `<g><ellipse cx="${cx}" cy="${cy}" rx="${(L * k) / 2}" ry="${(W * k) / 2}"/><text x="${cx}" y="${cy + 62}" text-anchor="middle">${esc(lab.taxa[t].sci)}</text><text x="${cx}" y="${cy + 76}" text-anchor="middle">${Math.round(L)} × ${Math.round(W)} μm</text></g>`;
+          cy = Math.floor(i / cols) * ch + 72;
+        const { svg } = labEggShape(t, L * k, W * k, { single: true });
+        return `<g transform="translate(${cx},${cy})">${svg}</g><text x="${cx}" y="${cy + 74}" text-anchor="middle" class="egg-lbl">${esc(lab.taxa[t].sci)}</text><text x="${cx}" y="${cy + 88}" text-anchor="middle">${Math.round(L)} × ${Math.round(W)} μm</text>`;
       })
       .join("");
     const rows = Math.ceil(ids.length / cols);
     const bar = `<g><line x1="10" y1="${rows * ch + 14}" x2="${10 + 50 * k}" y2="${rows * ch + 14}" stroke="currentColor" stroke-width="2"/><text x="${16 + 50 * k}" y="${rows * ch + 18}">50 μm</text></g>`;
-    return `<div class="lab-eggs"><h3>蟲卵等比例大小</h3><p class="muted lab-qt-note">每顆卵畫成橢圓（長 × 寬取範圍中間值），彼此大小比例正確，形狀只是示意。${lab.taxa.dipylidium ? "犬複殖絛蟲畫的是單顆卵，照片常見的卵囊可達約 200 μm。" : ""}</p><svg viewBox="0 0 ${cols * cw} ${rows * ch + 26}" role="img" aria-label="混合蟲卵 25 種等比例大小圖">${cells}${bar}</svg></div>`;
+    const order = lab.ovaList.filter((t) => lab.taxa[t]);
+    return `<div class="lab-eggs"><h3>蟲卵等比例大小</h3><p class="muted lab-qt-note">每種卵用同一個比例尺畫（長 × 寬取範圍中間值），彼此大小比例正確；形狀、卵蓋、刺等特徵是示意。${lab.taxa.dipylidium ? "犬複殖器絛蟲畫的是單顆卵，照片常見的卵囊可達約 200 μm。" : ""}</p><div class="lab-eggs-scroll"><svg class="egg-svg" viewBox="0 0 ${cols * cw} ${rows * ch + 26}" role="img" aria-label="混合蟲卵 ${ids.length} 種等比例大小圖">${cells}${bar}</svg></div>
+      <h3 style="margin-top:22px">每種蟲卵的分辨重點</h3><p class="muted lab-qt-note">放大的示意圖（不是等比例），編號標出看玻片時要抓的特徵。毛細線蟲三種、大型有蓋卵三種、兩種裂頭絛蟲的畫法依助教在黑板畫的辨識重點。</p>
+      ${path ? `<figure class="egg-board"><a href="${esc(path)}/figures/ta-board-ova.webp" target="_blank" rel="noopener"><img src="${esc(path)}/figures/ta-board-ova.webp" width="1125" height="1455" alt="助教黑板：易混淆蟲卵的關鍵辨識特徵。①有兩端卵蓋：肝毛細線蟲一體成形、菲律賓毛細線蟲有突出、鞭蟲尖狀。②大型卵：薑片蟲左右對稱、牛羊肝吸蟲左右較不對稱且拉長、棘口吸蟲卵蓋切口大且龜裂。③曼氏裂頭絛蟲卵蓋平整、對端尖；廣節裂頭絛蟲卵蓋不平、對端較平。" loading="lazy" decoding="async"></a><figcaption class="muted">助教黑板：易混淆蟲卵的關鍵辨識特徵（加看時間後畫，同學拍照整理；點圖放大）</figcaption></figure>` : ""}
+      <div class="egg-grid">${order.map((t) => labEggConcept(lab, t)).join("")}</div></div>`;
   }
   async function pageLab(subj, q) {
     const sid = subj.meta.id;
@@ -7362,7 +7935,8 @@
         : xs.join(",");
     const src = srcStr(srcSet);
     const qt = mode === "station" ? (LAB_QT[q.qt] ? q.qt : "mix") : "name";
-    const am = mode === "station" && q.am === "write" ? "write" : "mc";
+    // 作答方式：跑台預設選擇題；混合蟲卵考試是手寫，預設手寫、可切成選擇題
+    const am = labAm(mode, q);
     const pick = (o = {}) => {
       const gg = o.g ?? g,
         ss = srcParse(o.src ?? src);
@@ -7388,7 +7962,7 @@
       all.some((it) => labGroupOf(lab, it) === x),
     );
     const chip = (key, val, label, n) =>
-      `<a class="chip" href="${href({ [key]: val })}"${{ g, src, qt, am: am === "write" ? "write" : "", sz: q.sz === "0" ? "0" : "" }[key] === val ? ' aria-current="true"' : ""}>${esc(label)}${n == null ? "" : `<span class="n">${n}</span>`}</a>`;
+      `<a class="chip" href="${href({ [key]: val })}"${{ g, src, qt, am: mode === "ova" ? (am === "mc" ? "mc" : "") : am === "write" ? "write" : "", sz: q.sz === "0" ? "0" : "" }[key] === val ? ' aria-current="true"' : ""}>${esc(label)}${n == null ? "" : `<span class="n">${n}</span>`}</a>`;
     const pool = pick();
     const missN = all.filter((it) => miss.has(it.id)).length;
     // 答案範圍：混合蟲卵＝學名表 25 種；跑台＝圖檔裡出現的所有學名，依類別
@@ -7406,7 +7980,7 @@
       .map((gr) => {
         const ids = keyIds.filter((t) => lab.taxa[t].group === gr);
         return ids.length
-          ? `<section><h3>${esc(gr)}<span class="muted num"> ${ids.length}</span></h3><ul>${ids.map((t) => `<li><span class="sci">${labSci(lab.taxa[t])}</span><span class="zh">${esc(lab.taxa[t].zh)}</span><span class="muted num">${cnt.get(t) || 0} 張</span></li>`).join("")}</ul></section>`
+          ? `<section><h3>${esc(gr)}<span class="muted num"> ${ids.length}</span></h3><ul>${ids.map((t) => `<li><span class="sci">${labSci(lab.taxa[t])}</span><span class="muted num">${cnt.get(t) || 0} 張</span><span class="zh">${labZh(lab.taxa[t].zh)}</span></li>`).join("")}</ul></section>`
           : "";
       })
       .join("");
@@ -7417,12 +7991,17 @@
         <header class="section-head" style="padding-top:14px;align-items:end">
           <div><div class="eyebrow">Lab practice · ${M.label} · ${all.length} 張</div>
           <h1 class="display h-l" style="margin-top:12px">${M.label}圖片練習</h1>
-          <p class="lede" style="margin-bottom:0">${M.lede}${mode === "station" && am === "mc" ? "選完自動對答案。" : "看照片打出學名，送出後自動對答案；寫法有爭議時可以按「我其實答對了」。"}答錯的照片會記下來，之後可以只練這些。</p></div>
+          <p class="lede" style="margin-bottom:0">${M.lede}${am === "mc" ? "選完自動對答案。" : "看照片打出學名，送出後自動對答案；寫法有爭議時可以按「我其實答對了」。"}答錯的照片會記下來，之後可以只練這些。</p></div>
           <div class="toolbar noprint">${sheetTabs(sid, m, labTab(mode))}</div>
         </header>
         <div class="note" style="margin-top:16px">${ic(M.icon)}<div><b>${esc(M.h)}</b><br>${M.rule}</div></div>
         <div class="card lab-setup">
           <div class="lab-filter"><span class="eyebrow">類別</span><div class="chips">${chip("g", "", "全部", pick({ g: "" }).length)}${groups.map((x) => chip("g", x, x, pick({ g: x }).length)).join("")}${missN ? chip("g", "miss", "答錯過", pick({ g: "miss" }).length) : ""}</div></div>
+          ${
+            mode === "ova"
+              ? `<div class="lab-filter"><span class="eyebrow">作答方式</span><div class="chips">${chip("am", "", "手寫")}${chip("am", "mc", "選擇題")}</div><p class="muted lab-qt-note">${esc(LAB_AM_NOTE_OVA[am])}</p></div>`
+              : ""
+          }
           ${
             mode === "station"
               ? `<div class="lab-filter"><span class="eyebrow">作答方式</span><div class="chips">${Object.entries(
@@ -7472,7 +8051,7 @@
         <details class="card lab-key"${mode === "ova" ? " open" : ""}>
           <summary><b>${mode === "ova" ? "Mixed ova 學名表（答案範圍）" : "跑台會出現的學名"}</b><span class="muted"> · ${keyIds.length} 種</span></summary>
           <div class="lab-key-body">${keyHTML}</div>
-          ${mode === "ova" ? labEggChart(lab) : ""}
+          ${mode === "ova" ? labEggChart(lab, subj.path) : ""}
         </details>
       </div>`,
     );
@@ -7500,9 +8079,17 @@
       pool = pool.filter((_, k) => cycs[k]);
       cycs = cycs.filter(Boolean);
     }
-    const mc = mode === "station" && q.am !== "write";
-    const nameOpts = pool.map((it) => (mc ? labNameOpts(lab, it) : null));
-    const optsHTML = (list, right, picked, txt, attr) =>
+    const mc = labAm(mode, q) === "mc";
+    // 選擇題選項：每個標號一組（跑台一張照片只有一個答案；混合蟲卵工作坊的照片可能有好幾顆標號的卵）
+    const nameOpts = pool.map((it) =>
+      !mc
+        ? null
+        : mode === "ova"
+          ? labTaxa(lab, it).map((t) => labOvaOpts(lab, t))
+          : [labNameOpts(lab, it)],
+    );
+    const part = pool.map(() => []); // 多標號照片：還沒選完的部分作答
+    const optsHTML = (list, right, picked, txt, attr, pre = "") =>
       `<div class="options lab-mc" role="group" aria-label="選項">${list
         .map((v, j) => {
           const cls =
@@ -7513,10 +8100,10 @@
                 : j === picked
                   ? "wrong"
                   : "dim";
-          return `<button type="button" class="option ${cls}" ${attr}="${j}"${picked == null ? "" : " disabled"}><span class="key">${LAB_ABC[j]}</span><span class="txt">${txt(v)}</span>${ic(cls === "wrong" ? "x" : "check", "mark")}</button>`;
+          return `<button type="button" class="option ${cls}" ${attr}="${pre}${j}"${picked == null ? "" : " disabled"}><span class="key">${LAB_ABC[j]}</span><span class="txt">${txt(v)}</span>${ic(cls === "wrong" ? "x" : "check", "mark")}</button>`;
         })
         .join("")}</div>`;
-    const S = { i: 0, res: pool.map(() => null) };
+    const S = { i: 0, res: pool.map(() => null), t0: Date.now() };
     const done = (r, k) => r && (qt === "cyc" ? r.cyc.ok != null : !!r.marks);
     const okOf = (r) =>
       (qt === "cyc" || r.nameOk || r.over) && (!r.cyc || r.cyc.ok !== false);
@@ -7530,9 +8117,25 @@
       s[bad ? "add" : "delete"](it.id);
       store.set(missKey, [...s]);
     };
+    // 學習軌跡：每張照片「整題答完」時記一筆（學名答完、生活史也答完或自評完）；之後改判不再重記
+    const logMode = mode === "ova" ? "ova" : "lab";
     const sync = (it, r) => {
       r.ok = okOf(r);
       setMiss(it, !r.ok);
+      const full = (qt === "cyc" || !!r.marks) && (!r.cyc || r.cyc.ok != null);
+      if (full && !r.logged) {
+        r.logged = 1;
+        const ms = Date.now() - S.t0;
+        logAttempt([
+          uuid(),
+          sid,
+          `${logMode}:${it.id}`,
+          r.ok ? 1 : 0,
+          Date.now(),
+          ms > 0 && ms < 30 * 60e3 ? Math.round(ms) : null,
+          logMode,
+        ]);
+      }
     };
     const cycHTML = (c, r) => {
       if (!c) return "";
@@ -7567,7 +8170,7 @@
           })
           .join("")}</ul>
         <p class="muted lab-from">${it.stage ? `${esc(it.stage)} · ` : ""}出處：${esc(it.from)}</p>
-        ${mode === "station" ? tipHTML(ts[0], r) : ""}
+        ${mode === "station" ? tipHTML(ts[0], r) : ovaTipHTML(ts, r)}
       </div>`;
     };
     // 跑台詳解：判斷方式＋分辨重點（taxa[].tip，來自 tools/lab_tips.py）；選錯時附上所選那隻的特徵，方便對照
@@ -7583,6 +8186,28 @@
         ${wrong ? `<p class="lab-tip-you"><span class="pill bad">你選的 <span class="sci">${labSci(wrong)}</span></span>${md(wrong.tip.how)}</p>` : ""}
       </div>`;
     };
+    // 混合蟲卵詳解：每顆卵的觀念圖（示意圖＋特徵編號）、判斷方式、分辨重點；答錯時附上你寫／選的那種卵的重點
+    const ovaTipHTML = (ts, r) => {
+      const seen = [...new Set(ts)];
+      const wrong = [];
+      ts.forEach((t, k) => {
+        if (r.marks?.[k]?.ok) return;
+        const y =
+          r.tids?.[k] ??
+          lab.ovaList.find((o) =>
+            lab.taxa[o]?.acc.includes(labNorm(r.typed?.[k])),
+          );
+        if (y && y !== t && lab.taxa[y]?.ovaTip && !wrong.includes(y))
+          wrong.push(y);
+      });
+      const md = (v) => inlineMd(esc(v));
+      return `<div class="lab-tip">${seen.map((t) => labEggConcept(lab, t, { full: true })).join("")}${wrong
+        .map(
+          (y) =>
+            `<p class="lab-tip-you"><span class="pill bad">你${mc ? "選" : "寫"}的 <span class="sci">${labSci(lab.taxa[y])}</span></span>${md(lab.taxa[y].ovaTip.key)}。${md(lab.taxa[y].ovaTip.vs)}</p>`,
+        )
+        .join("")}</div>`;
+    };
     const paint = () => {
       const it = pool[S.i];
       const r = S.res[S.i];
@@ -7592,11 +8217,12 @@
       const c = cycs[S.i];
       const nameStep = qt !== "cyc";
       const named = !!r?.marks;
+      const verb = mc ? "選出" : "寫出";
       const stem =
         ts.length > 1
-          ? `圖中標號 ${it.labels.join("、")} 各是什麼蟲卵？寫出學名。`
+          ? `圖中標號 ${it.labels.join("、")} 各是什麼蟲卵？${verb}學名。`
           : mode === "ova"
-            ? "這是什麼蟲卵？寫出學名。"
+            ? `這是什麼蟲卵？${verb}學名。`
             : qt === "cyc"
               ? "看照片，回答下面的問題。"
               : "這是什麼？選出學名。";
@@ -7619,13 +8245,23 @@
           <form class="lab-form" autocomplete="off">
             ${
               mc && nameStep
-                ? optsHTML(
-                    nameOpts[S.i],
-                    ts[0],
-                    named ? r.pick : null,
-                    (v) => `<span class="sci">${labSci(lab.taxa[v])}</span>`,
-                    "data-pick",
-                  ) +
+                ? ts
+                    .map(
+                      (t, k) =>
+                        (it.labels
+                          ? `<p class="lab-mc-label"><span class="tag">${esc(it.labels[k])}</span></p>`
+                          : "") +
+                        optsHTML(
+                          nameOpts[S.i][k],
+                          t,
+                          named ? r.picks[k] : (part[S.i][k] ?? null),
+                          (v) =>
+                            `<span class="sci">${labSci(lab.taxa[v])}</span>`,
+                          "data-pick",
+                          `${k}:`,
+                        ),
+                    )
+                    .join("") +
                   (named
                     ? answerHTML(it, r)
                     : `<div class="toolbar"><button class="btn ghost" type="button" id="giveup">${ic("eye")}不會，看答案</button></div>`)
@@ -7688,15 +8324,30 @@
           behavior: "smooth",
         });
       };
-      const pickName = (j) => {
-        const tid = j < 0 ? null : nameOpts[S.i][j];
-        const ok = tid === ts[0];
+      // k＝第幾個標號，j＝選項；j < 0＝不會，剩下沒選的全部算沒選
+      const pickName = (k, j) => {
+        const P = part[S.i];
+        if (j < 0) ts.forEach((_, x) => (P[x] ??= -1));
+        else P[k] = j;
+        if (ts.some((_, x) => P[x] == null)) {
+          paint();
+          const nx = ts.findIndex((_, x) => P[x] == null);
+          $app
+            .querySelector(`[data-pick="${nx}:0"]`)
+            ?.focus({ preventScroll: true });
+          return;
+        }
+        const tids = ts.map((_, x) =>
+          P[x] < 0 ? null : nameOpts[S.i][x][P[x]],
+        );
+        const marks = tids.map((y, x) => ({ ok: y === ts[x] }));
         S.res[S.i] = {
-          typed: [tid ? lab.taxa[tid].sci : ""],
-          tid,
-          pick: j < 0 ? null : j,
-          marks: [{ ok }],
-          nameOk: ok,
+          typed: tids.map((y) => (y ? lab.taxa[y].sci : "")),
+          tid: tids[0],
+          tids,
+          picks: ts.map((_, x) => (P[x] < 0 ? null : P[x])),
+          marks,
+          nameOk: marks.every((m) => m.ok),
           cyc: c ? { typed: "" } : null,
         };
         sync(it, S.res[S.i]);
@@ -7720,13 +8371,14 @@
       });
       $("#next")?.addEventListener("click", () => go(S.i + 1));
       $("#giveup")?.addEventListener("click", () =>
-        mc ? pickName(-1) : grade(ts.map(() => "")),
+        mc ? pickName(0, -1) : grade(ts.map(() => "")),
       );
-      $app
-        .querySelectorAll("[data-pick]")
-        .forEach((b) =>
-          b.addEventListener("click", () => pickName(+b.dataset.pick)),
-        );
+      $app.querySelectorAll("[data-pick]").forEach((b) =>
+        b.addEventListener("click", () => {
+          const [k, j] = b.dataset.pick.split(":").map(Number);
+          pickName(k, j);
+        }),
+      );
       $app.querySelectorAll("[data-cpick]").forEach((b) =>
         b.addEventListener("click", () => {
           const j = +b.dataset.cpick;
@@ -7776,6 +8428,7 @@
       if (k < 0) return;
       if (k >= pool.length) return finish();
       S.i = k;
+      S.t0 = Date.now();
       paint();
       if (innerWidth < 760) scrollTo({ top: 0 });
     };
@@ -8441,11 +9094,32 @@
       })
       .filter((r) => r.n);
 
-    const recent = log
-      .slice(-12)
-      .reverse()
+    // 跑台／混合蟲卵圖片練習的紀錄：qid＝lab:<照片 id>／ova:<照片 id>
+    const labRe = /^(lab|ova):(.+)$/;
+    const recentLog = log.slice(-12).reverse();
+    const labs = {};
+    for (const e of recentLog)
+      if (labRe.test(e[2]) && byId[e[1]]?.meta.labId && !labs[e[1]])
+        labs[e[1]] = await loadLab(byId[e[1]]).catch(() => null);
+    const recent = recentLog
       .map((e) => {
         const s = byId[e[1]];
+        const lm = e[2].match(labRe);
+        if (lm) {
+          const lab = labs[e[1]];
+          const it = lab?.[lm[1] === "ova" ? "ova" : "station"].find(
+            (x) => x.id === lm[2],
+          );
+          const names = it
+            ? labTaxa(lab, it)
+                .map((t) => lab.taxa[t].sci)
+                .join("、")
+            : lm[2];
+          return `<a class="recent-row" href="#/s/${esc(e[1])}/sheet/${lm[1] === "ova" ? "ova" : "lab"}?${qs({ play: 1, ids: lm[2] })}">
+          <span class="res ${e[3] ? "ok" : "no"}">${ic(e[3] ? "check" : "x")}${e[3] ? "答對" : "答錯"}</span>
+          <span class="stem">${lm[1] === "ova" ? "混合蟲卵" : "跑台"}圖片練習：${esc(names)}</span>
+          <span class="meta">${esc(s?.meta.short || e[1])} · ${fmtWhen(e[4])}</span></a>`;
+        }
         const q = s?.qById[e[2]];
         const stem = q ? q.stem.replace(/\s+/g, " ").slice(0, 160) : e[2];
         return `<a class="recent-row" href="#/s/${esc(e[1])}/q/${esc(e[2])}">
