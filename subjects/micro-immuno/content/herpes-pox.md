@@ -1,8 +1,8 @@
 === summary ===
 
-# 疱疹病毒與痘病毒 內容整理（依百十三共筆整理，林良宗）
+# 疱疹病毒與痘病毒 內容整理（依百十四共筆整理、對照百十三共筆，林良宗）
 
-> 百十四共筆還沒上傳，先依**百十三共筆 W9-1**（同一位老師、同一份講義）和 2026/11/4 slides「Herpesviruses & Poxviruses（Ch.51、52）」整理。百十四共筆出來後再改寫。
+> 依**百十四共筆 W9-1**（Chapter 9-1，組長陳聿維，115. Nov.，Drive `微免w9-1 .pdf`）與 2026/11/4 slides「Herpesviruses & Poxviruses（Ch.51、52）」整理，對照百十三共筆 W9-1。百十四共筆與原本依百十三整理的內容幾乎一致，差異與補充列在文末「百十四共筆補充」；只有百十三有的部分列在「百十三共筆對照」。
 > 老師一開場就說：「**tables are very important on the slides… I'm hinting you, you will see it again**」。下面的表格都是講義原表，先背表。
 > ⭐ = 老師課堂強調或考古反覆出現。
 
@@ -183,6 +183,26 @@
 > - **錄影**：2026/11/4 Herpes & Pox 錄影 [32:10] 之後
 >
 > 考古常考的點：Guarnieri bodies、在細胞質複製、Orf 的宿主、Molluscum contagiosum 的傳播、vaccinia 的來源、天花血清型與能被根除的原因（題目在「考點分析」與練習區）。
+
+## 百十四共筆補充（W9-1）
+
+- **HHV 總表**：百十四共筆註明「老師似乎說總表很重要」。和上表不同的地方：**HHV-6 潛伏處寫「淋巴球」**（上表依百十三寫 T 細胞）；**HHV-5（CMV）傳播多列「性接觸」**；**HHV-8 的臨床重點多列多發性骨髓瘤**。
+- **基因體異構形式數目**：**HSV-1／2 與 CMV 有 4 種、VZV 2 種、EBV／HHV-6／HHV-8 只有 1 種**。
+- **Cell–cell bridges（syncytia）** 的好處：**安全（躲抗體與藥物）、快速、效率高**。Exocytosis 不殺宿主細胞；cell lysis 比較容易引來抗體與免疫細胞。
+- **Herpes labialis**：一般人約 2–3 天痊癒；**HIV 病人會反覆感染**。
+- **新生兒疱疹預防**：**產前檢測**及早發現，**剖腹產**降低感染風險。
+- **ACV 對病毒 DNA polymerase 的親和力是對人類的 10–100 倍**（上文寫約 100 倍）；HIV 病人用藥劑量大，病毒可能突變而對 nucleoside analogue 產生抗藥性，要換不同機轉的 **Foscarnet**。
+- **新生兒 HSV 案例細節**：Ara-A 靜脈治療後出現心跳過慢、嘔吐，**72 小時內開始改善**；治療持續 11 天，**因血小板過低而停藥**；第 45 天出院，1–2 歲發育正常；**出生 6 週後母親外陰出現疱疹病灶**，推測是**胎兒監視器與產道磨損**時感染 HSV-2。
+- **VZV**：**VZIG** 用在免疫低下者、長期暴露 VZV 者、**母親患 VZV 的出生 5 日內新生兒**；**Oka 株減毒活疫苗**用於兒童；**小孩通常不特別治療**，治療對象是初次感染的成人與免疫低下者。
+- **EBV vs CMV 對照表**：EBV 的 **Downey cell 是活化的胞殺型 T 細胞（CTL）**；**EBV＋免疫抑制 → Burkitt's lymphoma**、**EBV＋致癌物＋基因 → 鼻咽癌**；CMV 在健康人多無症狀或**類單核球增多症**，先天感染存活者易有失明、失聰、智能障礙；CMV 藥物（免疫低下者）：**ganciclovir、cidofovir、foscarnet**。
+- **臨床案例**：百十四共筆的案例段「參考百十一共筆」；22 歲醫學生的案例在百十四共筆標成 *Recurrent genital HSV*，但症狀在**唇緣**，應為 **recurrent oral HSV**（上表寫法正確）。32 歲女性滑雪後復發案例，百十四共筆寫以 **Tzanck smear** 檢出多核巨細胞與 Cowdry A。
+- **痘病毒**：百十四共筆 §十二「Poxviruses」、§十二之後的「Smallpox」與「其他 Poxviruses」（含造成天花絕跡的因素、Molluscum contagiosum、Clinical Case 54-1）。本節仍請看原檔：`slides/micro-immuno/共筆考古/共筆/組長上傳區/微免w9-1.pdf` 後段。
+
+## 百十三共筆對照
+
+- 以下內容**只在百十三共筆或講義**，百十四共筆沒有寫：**EBV 血清學表（Table 53-4）**、ZEBRA／LMP／EBNA 等 EBV 蛋白、**CMV 各族群表現表與診斷（Table 53-7）**、**HHV-6 與多種癌症／多發性硬化症的關聯**、**FDA 核准抗疱疹藥清單（Box 53-5）**、Zostavax／Shingrix。這些仍照講義念。
+- **HHV-6 潛伏處**：百十三寫 T 細胞，百十四寫淋巴球。
+- **ACV 親和力**：百十三約 100 倍，百十四寫 10–100 倍。
 
 === slides ===
 

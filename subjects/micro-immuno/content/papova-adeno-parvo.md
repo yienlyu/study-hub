@@ -1,8 +1,8 @@
 === summary ===
 
-# 乳突、多瘤、腺病毒與微小病毒 內容整理（依百十三共筆整理，林良宗）
+# 乳突、多瘤、腺病毒與微小病毒 內容整理（依百十四共筆整理、對照百十三共筆，林良宗）
 
-> 📑 依百十三共筆 W9-1 §八–§十四（同一位老師）整理，並對照 2026 講義「醫-Papil.Polyo.Adeno.Parvo.」（27 頁，Ch.49、50、53）。百十四共筆上傳後再補。
+> 📑 Papillomavirus、Polyomavirus 兩節依**百十四共筆 W9-1 §七–§十一**（Drive `微免w9-1 .pdf`，115. Nov.）並對照 2026 講義「醫-Papil.Polyo.Adeno.Parvo.」（27 頁，Ch.49、50、53）；百十四共筆**沒有寫 Adenovirus 與 Parvovirus**，這兩節仍依百十三共筆 W9-1 與講義。差異見文末「百十四共筆補充」。
 > 老師開場與結尾都提醒：**講義裡的 tables 是複習重點**，最後一頁的 Summary 表要會。
 
 ## 1. 分類：四個科一張表 ⭐⭐⭐
@@ -136,6 +136,20 @@
 | **致癌基因** | **E6、E7** | **Large T antigen** | **E1A、E1B** | **無** |
 | **傳播方式** | **直接接觸** | **Aerosol** | **Aerosol、密切接觸、糞口** | **Aerosol** |
 | **特殊疾病** | 疣／癌症（**HPV-16、18**；koilocytotic cell） | **BK：腎臟疾病**；**JC：PML** | **Pinkeye**、出血性膀胱炎、腸胃炎 | **傳染性紅斑**、急性多關節炎、**aplastic crisis** |
+
+## 百十四共筆補充（W9-1 §七–§十一）
+
+- 第 2–4 節（p53／pRb 調控、HPV、Polyomavirus）與百十四共筆內容一致；百十四共筆的「乳突 vs 多瘤比較表」標註參考百十三共筆。
+- **Large T antigen** 百十四共筆特別標「**老師主要強調**」：結合 p53 與 p105RB → 促增生、減少 apoptosis → immortalization 與 transformation；可讓 **primary cell 永生化，用於細胞培養**；可促進**非人類細胞**轉化與腫瘤形成。
+- **BK virus**：百十四共筆寫成 **BK virus-associated nephropathy**，也可能引起 **hemorrhagic cystitis（出血性膀胱炎）**。
+- **HPV 診斷**：組織學看 **acanthosis（棘細胞增生）與 hyperkeratosis（角化過度）**；Pap smear 看 **koilocyte（挖空細胞）**，細胞核周圍有空暈、核異常。
+- **HPV 預防**：疫苗**最好在開始性行為前施打**；**接種後仍要定期子宮頸癌篩檢**。
+- **Adenovirus、Parvovirus B19**：百十四共筆的單元大綱有提到，但正文沒有寫；考前請對照講義與錄影。
+
+## 百十三共筆對照
+
+- 第 5、6 節（Adenovirus、Parvovirus B19）與第 7 節 Summary 表的整理**只來自百十三共筆與講義**。
+- 喉頭乳突瘤（HPV-6、11）、九價疫苗型別、男女都要打等細節，百十四共筆沒有寫，依百十三與講義。
 
 === slides ===
 
