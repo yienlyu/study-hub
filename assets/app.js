@@ -6674,6 +6674,7 @@
     setChrome(sid, "sheet");
     const m = subj.meta;
     if (tab === "table") return pageBigTable(subj, q);
+    if (tab === "ovabook" && m.labId) return pageOvaBook(subj, q);
     if ((tab === "lab" || tab === "ova") && m.labId)
       return pageLab(subj, {
         ...q,
@@ -7994,6 +7995,7 @@
           <p class="lede" style="margin-bottom:0">${M.lede}${am === "mc" ? "選完自動對答案。" : "看照片打出學名，送出後自動對答案；寫法有爭議時可以按「我其實答對了」。"}答錯的照片會記下來，之後可以只練這些。</p></div>
           <div class="toolbar noprint">${sheetTabs(sid, m, labTab(mode))}</div>
         </header>
+        ${mode === "ova" ? `<div class="ovb-bar noprint">${ovaSubNav(sid, "ova")}</div>` : ""}
         <div class="note" style="margin-top:16px">${ic(M.icon)}<div><b>${esc(M.h)}</b><br>${M.rule}</div></div>
         <div class="card lab-setup">
           <div class="lab-filter"><span class="eyebrow">類別</span><div class="chips">${chip("g", "", "全部", pick({ g: "" }).length)}${groups.map((x) => chip("g", x, x, pick({ g: x }).length)).join("")}${missN ? chip("g", "miss", "答錯過", pick({ g: "miss" }).length) : ""}</div></div>
@@ -8055,6 +8057,420 @@
         </details>
       </div>`,
     );
+  }
+
+  // ------------------------------------------------------------ 混合蟲卵・蟲卵尋寶遊戲！（#/s/<sid>/sheet/ovabook）
+  // 學名表每種蟲卵一個區塊，放同學練習玻片時拍到的照片＋判斷方式。
+  // 資料在 Supabase：表 ova_photos、公開 bucket ova-photos/<user id>/…（supabase/schema.sql 第 8 節）。
+  // 任何人都能看；登入才能上傳；只能改、刪自己的。站長在 Table Editor 可刪任何一筆。
+  // 倍率：100× 或 400×；記不得就選「忘記了」（存成空字串，照片上不標倍率）
+  const OVA_MAGS = ["100×", "400×"];
+  const OVA_MAG_FORGOT = "忘記了";
+  const OVA_BUCKET = "ova-photos";
+  const ovaSubNav = (sid, cur) =>
+    `<nav class="seg ovb-sub" aria-label="混合蟲卵">${[
+      ["ova", "/ova", "search", "圖片練習"],
+      ["ovabook", "/ovabook", "image", "蟲卵尋寶遊戲！"],
+    ]
+      .map(
+        ([k, h, i, l]) =>
+          `<a href="#/s/${sid}/sheet${h}"${cur === k ? ' aria-current="page"' : ""}>${ic(i)}${l}</a>`,
+      )
+      .join("")}</nav>`;
+  // 照片縮到長邊 1600px、轉 JPEG（順便去掉 EXIF 的 GPS 等資訊）
+  async function ovaShrink(file) {
+    if (!/^image\//.test(file.type) && !/\.(heic|heif)$/i.test(file.name))
+      throw new Error("請選擇圖片檔");
+    if (file.size > 30e6) throw new Error("照片太大（上限 30 MB）");
+    let img;
+    try {
+      img = await createImageBitmap(file, { imageOrientation: "from-image" });
+    } catch {
+      throw new Error("讀不了這張照片，請換成 JPG 或 PNG");
+    }
+    const MAX = 1600,
+      k = Math.min(1, MAX / Math.max(img.width, img.height)),
+      w = Math.round(img.width * k),
+      h = Math.round(img.height * k),
+      cv = document.createElement("canvas");
+    cv.width = w;
+    cv.height = h;
+    cv.getContext("2d").drawImage(img, 0, 0, w, h);
+    const blob = await new Promise((r) => cv.toBlob(r, "image/jpeg", 0.86));
+    if (!blob) throw new Error("照片轉檔失敗");
+    return { blob, w, h };
+  }
+  async function pageOvaBook(subj, q) {
+    const sid = subj.meta.id;
+    const m = subj.meta;
+    const lab = await loadLab(subj);
+    const ids = lab.ovaList.filter((t) => lab.taxa[t]);
+    const groups = lab.groups.filter((g) =>
+      ids.some((t) => lab.taxa[t].group === g),
+    );
+    render(
+      `<div class="wrap ovb">
+        <nav class="crumbs" aria-label="路徑"><a href="#/s/${sid}">${esc(m.title)}</a><span class="sep">/</span><a href="#/s/${sid}/sheet/ova">混合蟲卵</a><span class="sep">/</span><span>蟲卵尋寶遊戲！</span></nav>
+        <header class="section-head" style="padding-top:14px;align-items:end">
+          <div><div class="eyebrow">Mixed ova · 同學上傳 · ${ids.length} 種</div>
+          <h1 class="display h-l" style="margin-top:12px">蟲卵尋寶遊戲！</h1>
+          <p class="lede" style="margin-bottom:0">練習玻片時找到蟲卵，就拍下來放進對應的格子，附上你怎麼判斷、用幾倍看的。大家一起把每種卵在真正玻片裡的樣子收齊。</p></div>
+          <div class="toolbar noprint">${sheetTabs(sid, m, "ova")}</div>
+        </header>
+        <div class="ovb-bar noprint">${ovaSubNav(sid, "ovabook")}<span class="spacer"></span><span class="ovb-me small muted"></span><button class="btn accent sm" type="button" data-ovb-up="">${ic("plus")}上傳照片</button></div>
+        <nav class="ovb-toc card noprint" aria-label="跳到">${groups
+          .map(
+            (g) =>
+              `<div><span class="eyebrow">${esc(g)}</span><div class="chips">${ids
+                .filter((t) => lab.taxa[t].group === g)
+                .map(
+                  (t) =>
+                    `<button class="chip" type="button" data-ovb-jump="${t}">${labSci(lab.taxa[t])}<span class="n" data-ovb-n="${t}">0</span></button>`,
+                )
+                .join("")}</div></div>`,
+          )
+          .join("")}</nav>
+        <div class="ovb-status small muted" aria-live="polite">載入中⋯</div>
+        ${groups
+          .map(
+            (g, gi) =>
+              `<section class="ovb-group"><h2 class="ovb-gh">${["一", "二", "三", "四", "五"][gi]}、${esc(g)}蟲卵</h2>${ids
+                .filter((t) => lab.taxa[t].group === g)
+                .map((t) => {
+                  const x = lab.taxa[t];
+                  return `<section class="card ovb-block" id="ovb-${t}" data-t="${t}">
+                    <header class="ovb-head"><h3>${labSci(x)}</h3><span class="ovb-zh">${labZh(x.zh)}</span>${x.eggTxt ? `<span class="ovb-size muted small">${esc(x.eggTxt)}</span>` : ""}<span class="spacer"></span><button class="btn sm noprint" type="button" data-ovb-up="${t}">${ic("plus")}上傳</button></header>
+                    <div class="ovb-grid"></div>
+                  </section>`;
+                })
+                .join("")}</section>`,
+          )
+          .join("")}
+      </div>`,
+    );
+    const root = $(".ovb"),
+      status = $(".ovb-status", root),
+      meBox = $(".ovb-me", root);
+    const rows = new Map();
+    let alive = true;
+    onLeave(() => {
+      alive = false;
+      removeEventListener("sh:cloud", onCloud);
+      closeDlg();
+      closeZoom();
+    });
+    const noTable = (msg) =>
+      /ova_photos|ova-photos/.test(msg) &&
+      /exist|schema cache|not found/i.test(msg);
+    const setupMsg =
+      "還沒建立蟲卵尋寶遊戲的資料表：請在 Supabase SQL Editor 執行 supabase/schema.sql";
+    const url = (p) =>
+      Cloud.sb.storage.from(OVA_BUCKET).getPublicUrl(p).data.publicUrl;
+    const mine = (r) => !!Cloud.user && r.user_id === Cloud.user.id;
+    const bullets = (s) =>
+      s
+        .split(/\n+/)
+        .map((l) => l.replace(/^\s*(?:[-*•➢>]|\d+[.、)])\s*/, "").trim())
+        .filter(Boolean);
+    const day = (s) => {
+      const d = new Date(s);
+      return `${d.getMonth() + 1}/${d.getDate()}`;
+    };
+    const card = (r) => {
+      const bs = bullets(r.body || "");
+      return `<figure class="ovb-item${mine(r) ? " mine" : ""}" data-id="${r.id}">
+        <button type="button" class="ovb-photo" data-ovb-zoom="${r.id}" aria-label="放大照片">
+          <img src="${esc(url(r.path))}" alt="${esc(`${lab.taxa[r.taxon]?.sci || r.taxon} 蟲卵，${r.mag || "倍率不確定"}，${r.name || "同學"} 上傳`)}" loading="lazy" decoding="async"${r.w ? ` width="${r.w}" height="${r.h}"` : ""}>
+          ${r.mag ? `<span class="ovb-mag">${esc(r.mag)}</span>` : ""}
+        </button>
+        <figcaption>
+          ${bs.length ? `<ul class="ovb-how">${bs.map((b) => `<li>${esc(b)}</li>`).join("")}</ul>` : `<p class="muted small">（沒有寫判斷方式）</p>`}
+          <div class="ovb-meta small muted">${ic("user")}<span>${esc(r.name || "同學")}</span><time datetime="${esc(r.created_at)}">${day(r.created_at)}</time>${
+            mine(r)
+              ? `<span class="spacer"></span><button type="button" class="board-act" data-ovb-edit="${r.id}" title="編輯" aria-label="編輯">${ic("pen")}</button><button type="button" class="board-act board-del" data-ovb-del="${r.id}" title="刪除" aria-label="刪除">${ic("trash")}</button>`
+              : ""
+          }</div>
+        </figcaption>
+      </figure>`;
+    };
+    const paint = () => {
+      if (!alive) return;
+      for (const t of ids) {
+        const list = [...rows.values()]
+          .filter((r) => r.taxon === t)
+          .sort((a, b) => a.id - b.id);
+        const g = $(`#ovb-${CSS.escape(t)} .ovb-grid`, root);
+        g.innerHTML = list.length
+          ? list.map(card).join("")
+          : `<p class="ovb-empty muted small">還沒有照片。找到這種卵的話，${Cloud.user ? "按右上「上傳」放進來吧" : '<a href="#/me">登入</a>後就能上傳'}！</p>`;
+        const n = $(`[data-ovb-n="${CSS.escape(t)}"]`, root);
+        n.textContent = list.length;
+        n.closest(".chip").classList.toggle("has", list.length > 0);
+      }
+    };
+    const paintMe = () => {
+      meBox.innerHTML = Cloud.user
+        ? `以 <b>${esc(store.get("sh:ovb:name", "") || userName(Cloud.user) || "同學")}</b> 上傳`
+        : `<a href="#/me">登入</a>後可以上傳`;
+    };
+    function onCloud() {
+      paintMe();
+      paint();
+    }
+    async function load() {
+      await Cloud.ready;
+      if (!alive) return;
+      if (!Cloud.sb) {
+        status.textContent = `載入失敗：${Cloud.error || "無法連線"}`;
+        return;
+      }
+      const { data, error } = await Cloud.sb
+        .from("ova_photos")
+        .select("*")
+        .eq("subject", sid)
+        .order("id")
+        .limit(2000);
+      if (!alive) return;
+      if (error) {
+        status.textContent = noTable(error.message || "")
+          ? setupMsg
+          : `載入失敗：${error.message}`;
+        return;
+      }
+      rows.clear();
+      for (const r of data) rows.set(r.id, r);
+      const nt = new Set(data.map((r) => r.taxon)).size;
+      status.textContent = data.length
+        ? `共 ${data.length} 張照片，${nt} / ${ids.length} 種有人上傳`
+        : "目前還沒有照片";
+      paint();
+    }
+
+    // ---- 上傳／編輯視窗
+    let dlg = null;
+    function closeDlg() {
+      dlg?.remove();
+      dlg = null;
+    }
+    const taxonOpts = (cur) =>
+      groups
+        .map(
+          (g) =>
+            `<optgroup label="${esc(g)}">${ids
+              .filter((t) => lab.taxa[t].group === g)
+              .map(
+                (t) =>
+                  `<option value="${t}"${t === cur ? " selected" : ""}>${esc(lab.taxa[t].sci)}　${esc(lab.taxa[t].zh.replace(/（.*$/, ""))}</option>`,
+              )
+              .join("")}</optgroup>`,
+        )
+        .join("");
+    function openDlg(t, row = null) {
+      if (!Cloud.user) {
+        toast("要先登入才能上傳");
+        location.hash = "#/me";
+        return;
+      }
+      closeDlg();
+      const edit = !!row;
+      const magNow = row ? row.mag : store.get("sh:ovb:mag", "");
+      dlg = document.createElement("div");
+      dlg.className = "ovb-dlg";
+      dlg.innerHTML = `<form class="card ovb-form" role="dialog" aria-modal="true" aria-labelledby="ovbH">
+        <header><h2 id="ovbH">${edit ? "編輯照片說明" : "上傳蟲卵照片"}</h2><span class="spacer"></span><button class="btn sm ghost" type="button" data-x aria-label="關閉">${ic("x")}</button></header>
+        <label class="ovb-f"><span>這是哪一種卵</span><select class="input" name="taxon" required>${t || row ? "" : '<option value="" selected disabled>選擇學名⋯</option>'}${taxonOpts(row?.taxon || t)}</select></label>
+        ${
+          edit
+            ? `<div class="ovb-pv"><img src="${esc(url(row.path))}" alt=""></div>`
+            : `<label class="ovb-f"><span>照片</span><input class="input" type="file" name="file" accept="image/*" required></label><div class="ovb-pv" hidden></div>`
+        }
+        <fieldset class="ovb-f"><legend>放大倍率</legend><div class="chips">${OVA_MAGS.map(
+          (x) =>
+            `<label class="chip"><input type="radio" name="mag" value="${x}"${magNow === x ? " checked" : ""}>${x}</label>`,
+        ).join(
+          "",
+        )}<label class="chip"><input type="radio" name="mag" value="${OVA_MAG_FORGOT}"${edit && !OVA_MAGS.includes(row.mag) ? " checked" : ""}>${OVA_MAG_FORGOT}</label></div></fieldset>
+        <label class="ovb-f"><span>判斷方式 <span class="muted small">（一行一點）</span></span><textarea class="input" name="body" rows="4" maxlength="600" placeholder="例如：&#10;小型、左右對稱&#10;卵蓋接縫處有肩峰突起&#10;背景乾淨時表面看起來髒髒的">${esc(row?.body || "")}</textarea></label>
+        <label class="ovb-f"><span>上傳者</span><input class="input" name="name" maxlength="20" value="${esc(row ? row.name : store.get("sh:ovb:name", ""))}" placeholder="${esc(userName(Cloud.user) || "同學")}"><span class="muted small">留空就用帳號名字；不想具名可以填「匿名」</span></label>
+        <div class="toolbar"><span class="small muted ovb-msg" aria-live="polite"></span><span class="spacer"></span><button class="btn sm" type="button" data-x>取消</button><button class="btn accent sm" type="submit">${edit ? ic("check") + "儲存" : ic("plus") + "上傳"}</button></div>
+      </form>`;
+      document.body.appendChild(dlg);
+      const f = $("form", dlg),
+        msg = $(".ovb-msg", dlg),
+        pv = $(".ovb-pv", dlg);
+      dlg.addEventListener("click", (e) => {
+        if (e.target === dlg || e.target.closest("[data-x]")) closeDlg();
+      });
+      dlg.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") closeDlg();
+      });
+      f.addEventListener("change", (e) => {
+        if (e.target.name === "file") {
+          const file = e.target.files[0];
+          pv.hidden = !file;
+          if (pv._u) URL.revokeObjectURL(pv._u);
+          pv.innerHTML = file
+            ? `<img src="${(pv._u = URL.createObjectURL(file))}" alt="預覽">`
+            : "";
+        }
+      });
+      if (!f.taxon.value) f.taxon.focus();
+      f.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const btn = $("button[type=submit]", f);
+        const magSel = f.querySelector("input[name=mag]:checked")?.value || "";
+        if (!f.taxon.value) return (msg.textContent = "請選擇學名");
+        if (!magSel)
+          return (msg.textContent = "請選擇放大倍率（記不得就選「忘記了」）");
+        const mag = OVA_MAGS.includes(magSel) ? magSel : "";
+        const rec = {
+          taxon: f.taxon.value,
+          mag,
+          body: f.body.value.trim(),
+          name: f.name.value.trim(),
+        };
+        store.set("sh:ovb:name", rec.name);
+        store.set("sh:ovb:mag", mag);
+        btn.disabled = true;
+        try {
+          if (edit) {
+            const { data, error } = await Cloud.sb
+              .from("ova_photos")
+              .update(rec)
+              .eq("id", row.id)
+              .select()
+              .single();
+            if (error) throw error;
+            rows.set(data.id, data);
+          } else {
+            const file = f.file.files[0];
+            if (!file) throw new Error("請選擇照片");
+            msg.textContent = "處理照片⋯";
+            const { blob, w, h } = await ovaShrink(file);
+            msg.textContent = "上傳中⋯";
+            const path = `${Cloud.user.id}/${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}.jpg`;
+            const bucket = Cloud.sb.storage.from(OVA_BUCKET);
+            const up = await bucket.upload(path, blob, {
+              contentType: "image/jpeg",
+              cacheControl: "31536000",
+            });
+            if (up.error)
+              throw /bucket not found/i.test(up.error.message)
+                ? new Error(setupMsg)
+                : up.error;
+            const { data, error } = await Cloud.sb
+              .from("ova_photos")
+              .insert({ ...rec, subject: sid, path, w, h })
+              .select()
+              .single();
+            if (error) {
+              await bucket.remove([path]).catch(() => {});
+              throw error;
+            }
+            rows.set(data.id, data);
+          }
+          closeDlg();
+          paint();
+          paintMe();
+          toast(edit ? "已儲存" : "已上傳，謝謝分享！");
+          if (!edit)
+            $(`#ovb-${CSS.escape(rec.taxon)}`, root)?.scrollIntoView({
+              behavior: "smooth",
+              block: "start",
+            });
+        } catch (err) {
+          const m = err.message || String(err);
+          msg.textContent = noTable(m) ? setupMsg : `失敗：${m}`;
+          btn.disabled = false;
+        }
+      });
+    }
+
+    // ---- 放大看
+    let zoom = null;
+    function closeZoom() {
+      zoom?.remove();
+      zoom = null;
+      document.documentElement.style.overflow = "";
+    }
+    function openZoom(r) {
+      closeZoom();
+      const x = lab.taxa[r.taxon];
+      zoom = document.createElement("div");
+      zoom.className = "figzoom ovb-zoom";
+      zoom.setAttribute("role", "dialog");
+      zoom.setAttribute("aria-modal", "true");
+      zoom.innerHTML = `<div class="figzoom-bar"><b>${x ? labSci(x) : esc(r.taxon)}</b><span class="muted small">${r.mag ? `${esc(r.mag)} · ` : ""}${esc(r.name || "同學")}</span><span class="spacer"></span><a class="btn sm" href="${esc(url(r.path))}" target="_blank" rel="noopener">${ic("expand")}<span class="hide-s">原圖</span></a><button class="btn sm primary" type="button" data-close aria-label="關閉">${ic("x")}<span class="hide-s">關閉</span></button></div>
+        <div class="ovb-zoom-stage"><img src="${esc(url(r.path))}" alt=""></div>
+        <div class="figzoom-cap">${bullets(r.body || "")
+          .map((b) => `➢ ${esc(b)}`)
+          .join("<br>")}</div>`;
+      document.body.appendChild(zoom);
+      document.documentElement.style.overflow = "hidden";
+      zoom.addEventListener("click", (e) => {
+        if (
+          e.target.closest("[data-close]") ||
+          e.target.classList.contains("ovb-zoom-stage")
+        )
+          closeZoom();
+      });
+      $("[data-close]", zoom).focus();
+    }
+    const onKey = (e) => {
+      if (e.key === "Escape" && zoom) closeZoom();
+    };
+    addEventListener("keydown", onKey);
+    onLeave(() => removeEventListener("keydown", onKey));
+
+    root.addEventListener("click", async (e) => {
+      const up = e.target.closest("[data-ovb-up]");
+      if (up) return openDlg(up.dataset.ovbUp);
+      const j = e.target.closest("[data-ovb-jump]");
+      if (j)
+        return $(`#ovb-${CSS.escape(j.dataset.ovbJump)}`, root)?.scrollIntoView(
+          {
+            behavior: "smooth",
+            block: "start",
+          },
+        );
+      const z = e.target.closest("[data-ovb-zoom]");
+      if (z) return openZoom(rows.get(+z.dataset.ovbZoom));
+      const ed = e.target.closest("[data-ovb-edit]");
+      if (ed) return openDlg(null, rows.get(+ed.dataset.ovbEdit));
+      const del = e.target.closest("[data-ovb-del]");
+      if (del) {
+        if (del.dataset.armed !== "1") {
+          del.dataset.armed = "1";
+          del.classList.add("armed");
+          del.title = "再按一次刪除";
+          return toast("再按一次刪除");
+        }
+        const r = rows.get(+del.dataset.ovbDel);
+        const { error } = await Cloud.sb
+          .from("ova_photos")
+          .delete()
+          .eq("id", r.id);
+        if (error) return toast(`刪除失敗：${error.message}`);
+        await Cloud.sb.storage
+          .from(OVA_BUCKET)
+          .remove([r.path])
+          .catch(() => {});
+        rows.delete(r.id);
+        paint();
+        toast("已刪除");
+      }
+    });
+    addEventListener("sh:cloud", onCloud);
+    paintMe();
+    paint();
+    if (!Cloud.on)
+      status.textContent = "這個網站沒有開啟登入功能，無法使用蟲卵尋寶遊戲";
+    else load();
+    if (q.t && lab.taxa[q.t])
+      setTimeout(
+        () => $(`#ovb-${CSS.escape(q.t)}`, root)?.scrollIntoView(),
+        50,
+      );
   }
 
   function runLab(subj, lab, pool, q, missKey) {
