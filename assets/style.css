@@ -8243,3 +8243,10 @@ body.cbt-on .gm-drop {
     font-size: 16px;
   }
 }
+.ovb-key {
+  flex-basis: 100%;
+  margin: 2px 0 0;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: var(--ink-2);
+}

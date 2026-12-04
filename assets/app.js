@@ -8139,7 +8139,7 @@
                 .map((t) => {
                   const x = lab.taxa[t];
                   return `<section class="card ovb-block" id="ovb-${t}" data-t="${t}">
-                    <header class="ovb-head"><h3>${labSci(x)}</h3><span class="ovb-zh">${labZh(x.zh)}</span>${x.eggTxt ? `<span class="ovb-size muted small">${esc(x.eggTxt)}</span>` : ""}<span class="ovb-count muted small"></span><span class="spacer"></span><button class="btn sm noprint" type="button" data-ovb-up="${t}">${ic("plus")}上傳</button></header>
+                    <header class="ovb-head"><h3>${labSci(x)}</h3><span class="ovb-zh">${labZh(x.zh)}</span>${x.eggTxt ? `<span class="ovb-size muted small">${esc(x.eggTxt)}</span>` : ""}<span class="ovb-count muted small"></span><span class="spacer"></span><button class="btn sm noprint" type="button" data-ovb-up="${t}">${ic("plus")}上傳</button>${x.ovaTip?.key ? `<p class="ovb-key">${esc(x.ovaTip.key)}</p>` : ""}</header>
                     <div class="ovb-car"><button type="button" class="ovb-nav prev noprint" data-ovb-scroll="-1" aria-label="上一張" hidden>${ic("chevL")}</button><div class="ovb-track"></div><button type="button" class="ovb-nav next noprint" data-ovb-scroll="1" aria-label="下一張" hidden>${ic("chevR")}</button></div>
                   </section>`;
                 })
