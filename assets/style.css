@@ -7980,21 +7980,126 @@ body.cbt-on .gm-drop {
 .ovb-head .btn {
   align-self: center;
 }
-.ovb-grid {
+.ovb-car {
+  position: relative;
+}
+.ovb-track {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain;
+  scrollbar-width: thin;
+}
+.ovb-track > .ovb-item {
+  flex: 0 0 min(280px, 82%);
+  scroll-snap-align: start;
+}
+.ovb-nav {
+  position: absolute;
+  top: 120px;
+  z-index: 2;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid var(--rule);
+  background: var(--card);
+  box-shadow: var(--shadow-1);
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-  gap: 0;
+  place-items: center;
+  cursor: pointer;
+  color: var(--ink);
+}
+.ovb-nav svg {
+  width: 18px;
+  height: 18px;
+}
+.ovb-nav.prev {
+  left: 6px;
+}
+.ovb-nav.next {
+  right: 6px;
+}
+.ovb-nav:disabled {
+  opacity: 0;
+  pointer-events: none;
+}
+.ovb-nav[hidden] {
+  display: none;
+}
+@media (hover: none) {
+  .ovb-nav {
+    display: none;
+  }
+}
+.ovb-count {
+  align-self: center;
+}
+.ovb-notes {
+  border-top: 1px dashed var(--rule);
+  padding-top: 8px;
+  display: grid;
+  gap: 6px;
+}
+.ovb-notes ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 5px;
+  max-height: 180px;
+  overflow-y: auto;
+}
+.ovb-notes ul:empty {
+  display: none;
+}
+.ovb-notes li {
+  font-size: 0.84rem;
+  line-height: 1.45;
+  display: flex;
+  gap: 6px;
+  align-items: baseline;
+}
+.ovb-notes li b {
+  flex: none;
+  font-weight: 600;
+}
+.ovb-notes li b::after {
+  content: "：";
+  font-weight: 400;
+  color: var(--ink-3);
+}
+.ovb-notes li.mine b {
+  color: var(--violet-ink);
+}
+.ovb-note-body {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.ovb-note-form {
+  display: flex;
+  gap: 6px;
+}
+.ovb-note-form .input {
+  flex: 1;
+  min-width: 0;
+  height: 32px;
+  font-size: 0.84rem;
+  padding: 0 10px;
+}
+.ovb-note-form .btn {
+  flex: none;
+  padding: 0 10px;
+  height: 32px;
 }
 .ovb-empty {
   padding: 14px 16px;
   margin: 0;
-  grid-column: 1 / -1;
 }
 .ovb-item {
   margin: 0;
   padding: 12px;
   border-right: 1px solid var(--rule);
-  border-bottom: 1px solid var(--rule);
   display: flex;
   flex-direction: column;
   gap: 8px;
@@ -8132,4 +8237,9 @@ body.cbt-on .gm-drop {
 }
 .ovb-zoom .figzoom-bar {
   gap: 10px;
+}
+@media (hover: none) {
+  .ovb-note-form .input {
+    font-size: 16px;
+  }
 }
