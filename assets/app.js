@@ -6986,13 +6986,12 @@
       arr.length
         ? `<section class="card wp-sec"><h2>${mode === "ova" ? "混合蟲卵練習照片" : "跑台練習照片"}<span class="muted num"> ${arr.length}</span></h2>
           <div class="wp-photos" data-sid="${esc(sid)}" data-zoom-group>${arr
-            .slice(0, 24)
             .map(
               (it) =>
                 `<button type="button" class="wp-photo" data-zoom="lab:${esc(it.id)}" aria-label="放大照片"><img src="${esc(subj.path)}/${esc(it.src)}" width="${it.w}" height="${it.h}" loading="lazy" decoding="async" alt="">${it.stage ? `<span>${esc(it.stage)}</span>` : ""}</button>`,
             )
             .join("")}</div>
-          <div class="toolbar" style="margin-top:12px"><a class="btn sm accent" href="#/s/${sid}/sheet/${mode === "ova" ? "ova" : "lab"}?${qs({ play: 1, ids: arr.map((it) => it.id).join(",") })}">${ic("target")}只練這隻的 ${arr.length} 張</a>${arr.length > 24 ? `<span class="muted small">只顯示前 24 張</span>` : ""}</div>
+          <div class="toolbar" style="margin-top:12px"><a class="btn sm accent" href="#/s/${sid}/sheet/${mode === "ova" ? "ova" : "lab"}?${qs({ play: 1, ids: arr.map((it) => it.id).join(",") })}">${ic("target")}只練這隻的 ${arr.length} 張</a></div>
         </section>`
         : "";
     const isUnsure = unsure.has(w.id);
