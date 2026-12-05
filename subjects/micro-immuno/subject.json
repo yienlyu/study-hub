@@ -36,8 +36,8 @@
       "chapters": ["haemophilus", "mycobacteria", "clostridium-anaerobes", "spiro-myco", "chlamydia-rickettsia"]
     },
     {
-      "title": "期末・過敏反應（李岳倫）W14",
-      "chapters": ["hypersensitivity"]
+      "title": "期末・自體免疫與過敏反應（李岳倫）W14",
+      "chapters": ["autoimmunity", "hypersensitivity"]
     },
     {
       "title": "期中・細菌學總論（黃姿雯）W1",
@@ -507,6 +507,14 @@
       "en": "Hypersensitivity",
       "teacher": "李岳倫",
       "week": "W14-2（12/11）",
+      "slides": false
+    },
+    {
+      "id": "autoimmunity",
+      "title": "自體免疫",
+      "en": "Autoimmunity",
+      "teacher": "李岳倫",
+      "week": "W14（12/9–12/11）",
       "slides": false
     }
   ],

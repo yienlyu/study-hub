@@ -1,0 +1,126 @@
+=== summary ===
+
+# 自體免疫（Autoimmune disease and autoimmunity）內容整理（依今年講義，李岳倫）
+
+> 📌 **期末範圍。**今年尚未上課，先依今年講義（Ch15，22 頁）彙編，上課後再依今年 slides、錄影與共筆更新。
+
+**學習目標**：①自體免疫疾病的分類（**器官專一性 vs 非器官專一性**）②各疾病的成因與特徵 ③**導致自體免疫的四種途徑**。
+
+## 1. 基本觀念 ⭐
+
+- 身體必須建立 **self-tolerance（自我耐受性）**分辨自己與非自己、避免自體反應；但任何機制都可能失效。
+- 自體免疫疾病：大量產生 **autoantibody** 與 **autoreactive T cell**。
+- 不同自體免疫疾病**可能重疊**；**遺傳因素（如 HLA type）**很重要，每種疾病多半牽涉好幾個因素。
+
+## 2. 分類：器官專一性 vs 非器官專一性 ⭐⭐⭐
+
+| 器官專一性（organ-specific） | 非器官專一性（non-organ-specific，全身性） |
+|---|---|
+| **橋本氏甲狀腺炎**（Hashimoto's thyroiditis） | **全身性紅斑性狼瘡（SLE）** |
+| **Graves' disease**（突眼性甲狀腺腫） | **類風濕性關節炎（RA）** |
+| **重症肌無力**（myasthenia gravis） | |
+| **胰島素依賴型糖尿病**（IDDM、type 1 DM） | |
+| **多發性硬化症**（multiple sclerosis） | |
+
+- 講義例題：「下列何者**並非**針對單一器官？」→ **SLE**（Graves、重症肌無力、多發性硬化症都是器官專一性）。
+
+## 3. 器官專一性疾病 ⭐⭐
+
+### Hashimoto's thyroiditis（甲狀腺）
+
+- **中年女性**最常見；常導致 **甲狀腺機能低下（hypothyroidism）與甲狀腺腫（goiter）**。
+- 腺體有**單核吞噬細胞、T 淋巴球、plasma cell 浸潤**。
+- 血清常有抗 **thyroglobulin** 或 **thyroid peroxidase**（碘攝取）的抗體。
+
+### Graves' disease（甲狀腺）
+
+- **甲狀腺功能亢進**；自體抗體是 **anti-TSH receptor**（刺激型，模仿 TSH）。
+- 對照：Hashimoto 是功能**低下**，Graves 是功能**亢進**。
+
+### IDDM（type 1 DM，胰臟）
+
+- 自體免疫攻擊破壞 **β 細胞**（分泌 insulin）→ insulin 減少、血糖升高。
+- β 細胞破壞被認為由 **type IV 過敏反應**釋放的 cytokine 與活化 macrophage 的溶解酵素造成；**β 細胞自體抗體**也可經補體或 ADCC 參與。
+- 講義例題：10 歲女孩口渴消瘦、診斷 type 1 DM → **自體反應 T 細胞破壞 β 細胞的自體免疫疾病**（不是吃太多糖、不是感染）。
+
+## 4. 非器官專一性疾病 ⭐⭐⭐
+
+### SLE（全身性紅斑性狼瘡）
+
+- 典型是 **20–40 歲女性，女：男 = 10：1**。
+- 症狀：發燒、虛弱、**關節炎、皮疹、肋膜炎、腎功能異常**。
+- **抗體與 DNA 及其他 nucleosome 成分（如 histone）形成會固定補體的複合物**，沉積在**腎、皮膚、關節、脈絡叢（choroid plexus）**→ **type III**。
+- **腎絲球腎炎**，病人可能死於**尿毒症（uremia）**。
+- 實驗室診斷：**抗核抗體（antinuclear antibody，ANA）**。
+
+### Rheumatoid arthritis（類風濕性關節炎）
+
+- 常見於 **40–60 歲女性**；主要症狀是**關節慢性發炎**。
+- 自體抗體是 **IgM＝rheumatoid factor（RF）**，**對抗 IgG 的 Fc 區**。
+- **IgM–IgG 複合物**沉積在關節 → 活化補體 → **type III 過敏反應**。
+- 講義例題：RF 價數高 → RF 是 **自體抗體（autoantibody）**。
+
+## 5. 誘發自體免疫的四種機制 ⭐⭐⭐
+
+| 機制 | 說明 | 例子 |
+|---|---|---|
+| **(1) 隱蔽性抗原釋放（release of sequestered antigens）** | 和循環隔離、發育中的 T 細胞在**胸腺**沒看過的組織抗原 → **沒有建立耐受**；之後成熟 T 細胞接觸到就被活化 | **眼睛受傷後釋放水晶體蛋白**；**心肌梗塞後釋放心肌抗原** |
+| **(2) 分子擬態（molecular mimicry）** | 病毒、細菌的抗原決定位和宿主成分**相同或相似** → 抗體、T 細胞交叉反應 | **狂犬病疫苗後腦炎（post-rabies encephalitis）**：疫苗誘發的抗體與 T 細胞攻擊自己的腦細胞 |
+| **(3) Class II MHC 不當表現** | 原本不表現 class II 的細胞大量表現 → 把 Th 細胞對自身胜肽致敏 → 活化 B、Tc，或致敏 Th1 | **IDDM 病人的胰臟 β 細胞同時高表現 class I 與 class II MHC** |
+| **(4) 多株 B 細胞活化（polyclonal B-cell activation）** | **LPS 或 EBV** 直接刺激 B 細胞，部分 clone 產生自體抗體（沒有 T 細胞幫忙時通常低效價、低親和力）；活化的 B 細胞也可能把自體抗原呈現給 naive 自體反應 T 細胞 | LPS、**Epstein-Barr virus** |
+
+- 講義例題：微生物感染引起自體免疫的機轉 → **分子擬態（molecular mimicry）**（不是 HLA 表現、HEV 活化或 central deletion）。
+
+=== slides ===
+
+# 上課重點（Autoimmune disease and autoimmunity，李岳倫，W14）
+
+> 🕒 今年尚未上課，錄影上架後補 🎙️ 段。以下先整理講義重點。
+
+## 📑 講義重點
+
+| 段落 | 內容 | 重點 |
+|---|---|---|
+| 學習目標 | 三個目標 | 分類（器官專一 vs 非）、成因與特徵、**四種誘發途徑** |
+| Autoimmunity | self-tolerance | 機制失效 → autoantibody、autoreactive T；疾病可重疊；**HLA type** |
+| 分類圖（例題） | 器官專一 vs 非 | 橋本、Graves、重症肌無力、IDDM、MS vs **SLE、RA**；例題答 **SLE** |
+| Hashimoto | 甲狀腺 | 中年女性、**低下＋goiter**；anti-thyroglobulin、anti-TPO |
+| Graves | 甲狀腺 | **亢進；anti-TSH receptor** |
+| IDDM（例題） | 胰臟 β 細胞 | **type IV cytokine＋macrophage 酵素**；自體抗體經補體／ADCC；例題答**自體反應 T 細胞** |
+| SLE | 全身 | **20–40 歲女性 10：1**；DNA／histone 複合物沉積（腎、皮膚、關節、脈絡叢）；腎炎、尿毒症；**ANA** |
+| RA（例題） | 關節 | **40–60 歲女性；IgM RF 對 IgG Fc；type III**；例題答**自體抗體** |
+| 機制 1 | sequestered antigen | 胸腺沒看過；**水晶體蛋白、心肌梗塞** |
+| 機制 2（例題） | molecular mimicry | **狂犬病疫苗後腦炎**；例題答**分子擬態** |
+| 機制 3 | class II MHC 不當表現 | **IDDM β 細胞表現 class I＋II** |
+| 機制 4 | polyclonal B 活化 | **LPS、EBV**；低效價低親和力 |
+| Summary | 四種機制總覽 | Kuby |
+
+=== exam ===
+
+# 考點分析
+
+## 🔥 高頻考點
+
+1. **器官專一 vs 非器官專一**：SLE、RA 是全身性；其餘（橋本、Graves、重症肌無力、IDDM、MS）是器官專一。
+2. **疾病 ↔ 自體抗原／抗體**：Hashimoto（thyroglobulin、TPO，低下）、Graves（**TSH receptor，亢進**）、SLE（**ANA**、DNA／histone）、RA（**RF = IgM 抗 IgG Fc**）、IDDM（β 細胞）。
+3. **疾病 ↔ 過敏反應型別**：SLE、RA → **type III**；IDDM 的 β 細胞破壞 → **type IV**（＋抗體）；Graves → 抗體媒介（type II 的一種，刺激型）。
+4. **四種誘發機制**，尤其 **molecular mimicry**（感染、疫苗後）與 **sequestered antigen**（水晶體、心肌）。
+
+## 📝 出題模式
+
+- 113 考古沒有本章（考古在期中考後才出）；今年講義附了 4 題國考式例題：非器官專一（SLE）、type 1 DM 成因、RF 是什麼、感染誘發自體免疫的機轉（分子擬態）。
+- 期末大概會以「疾病分類」「疾病 ↔ 抗體」「機制 ↔ 例子」三種配對方向出題，也可能和過敏反應章合考（SLE、RA 是 type III）。
+
+## ⚠️ 陷阱整理
+
+| ✗ 錯誤說法 | ✓ 正確 |
+|---|---|
+| Graves' disease 是全身性自體免疫 | Graves 是**器官專一**（甲狀腺）；全身性是 **SLE、RA** |
+| Graves 甲狀腺功能低下 | Graves **亢進**（anti-TSH receptor 刺激）；**Hashimoto 低下** |
+| Rheumatoid factor 是 cytokine 或 IgG | RF 是 **IgM 自體抗體**，對抗 **IgG 的 Fc** |
+| RA、SLE 是 type II 過敏 | 免疫複合物沉積 → **type III** |
+| Type 1 DM 是吃太多糖或感染破壞胰臟 | **自體反應 T 細胞破壞 β 細胞** |
+| SLE 男女比例相近 | **女：男 = 10：1**，20–40 歲 |
+| 感染誘發自體免疫是因為 HLA 表現改變 | **分子擬態（molecular mimicry）** |
+| 多株 B 細胞活化產生高親和力自體抗體 | 沒有 T 細胞幫忙時通常**低效價、低親和力** |
+| β 細胞本來就表現 class II MHC | IDDM 是 β 細胞**不當表現** class II（正常不表現） |

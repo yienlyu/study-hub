@@ -1641,6 +1641,795 @@
     "pattern": "選正確／單一概念題"
   },
   {
+    "id": "k113w13-01",
+    "source": "113 週考古",
+    "num": 1,
+    "chapter": "causation",
+    "type": "mcq",
+    "stem": "In cohort studies of the role of a suspected factor in the etiology of a disease, it is essential that:",
+    "options": [
+      {
+        "k": "A",
+        "t": "There be equal numbers of persons in both study groups"
+      },
+      {
+        "k": "B",
+        "t": "At the beginning of the study, those with the disease and those without the disease have equal risks of having the factor"
+      },
+      {
+        "k": "C",
+        "t": "The study group with the factor and the study group without the factor be representative of the general population"
+      },
+      {
+        "k": "D",
+        "t": "The exposed and non-exposed groups under study be as similar as possible with regard to possible confounding factors"
+      },
+      {
+        "k": "E",
+        "t": "Both b and c"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "要推論因果，暴露組與非暴露組除了暴露以外，其他**可能的干擾因子要盡量相似**，否則觀察到的關聯可能是干擾造成的 → D。\n(A) 人數不必相同；(B) 世代研究是依**暴露**分組，不是依有無疾病；(C) 世代研究的族群不一定要代表全體人口。",
+    "topics": [
+      "干擾因子",
+      "世代研究"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113w13-02",
+    "source": "113 週考古",
+    "num": 2,
+    "chapter": "causation",
+    "type": "mcq",
+    "stem": "What kind of criterion is difficult to satisfy for evaluating causality?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Temporal relationship"
+      },
+      {
+        "k": "B",
+        "t": "Consistency of association"
+      },
+      {
+        "k": "C",
+        "t": "Predictive value"
+      },
+      {
+        "k": "D",
+        "t": "Specificity of the association"
+      },
+      {
+        "k": "E",
+        "t": "Strength of the association"
+      },
+      {
+        "k": "F",
+        "t": "Dose response relationship"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "百十三考古組答案是 **C（predictive value）**，理由是它**根本不是因果準則**（PPV、NPV 是篩檢指標），其餘都是課本的因果準則。\n不過若照題意問「最難滿足的準則」，Hill 準則中最難滿足的是 **specificity**（多因子慢性病；見同章考古第 13 題）。考試時看清楚是問「不是準則」還是「最難滿足」。",
+    "topics": [
+      "Hill 準則"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "原題選項還有 (G) Cessation of exposure、(H) Biologic plausibility，網站只列前六個。"
+  },
+  {
+    "id": "k113w13-03",
+    "source": "113 週考古",
+    "num": 3,
+    "chapter": "causation",
+    "type": "mcq",
+    "stem": "Factor A, B, or C can each individually cause a certain disease without the other two factors, but only when followed by exposure to factor X. Exposure to factor X alone is not followed by the disease, but the disease never occurs in the absence of exposure to factor X. Factor A is:",
+    "options": [
+      {
+        "k": "A",
+        "t": "A necessary and sufficient cause"
+      },
+      {
+        "k": "B",
+        "t": "A necessary but not sufficient cause"
+      },
+      {
+        "k": "C",
+        "t": "A sufficient but not necessary cause"
+      },
+      {
+        "k": "D",
+        "t": "Neither necessary nor sufficient"
+      },
+      {
+        "k": "E",
+        "t": "None of the above"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "**A 不充分**：A 單獨不會致病，一定要接著暴露 X。\n**A 不必要**：B＋X 或 C＋X 不需要 A 也能致病。\n→ **既非必要也非充分**（D）。",
+    "topics": [
+      "必要與充分因子"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113w13-04",
+    "source": "113 週考古",
+    "num": 4,
+    "chapter": "causation",
+    "type": "mcq",
+    "stem": "Factor A, B, or C can each individually cause a certain disease without the other two factors, but only when followed by exposure to factor X. Exposure to factor X alone is not followed by the disease, but the disease never occurs in the absence of exposure to factor X. Factor X is:",
+    "options": [
+      {
+        "k": "A",
+        "t": "A necessary and sufficient cause"
+      },
+      {
+        "k": "B",
+        "t": "A necessary but insufficient cause"
+      },
+      {
+        "k": "C",
+        "t": "A sufficient but not necessary cause"
+      },
+      {
+        "k": "D",
+        "t": "Neither necessary nor sufficient"
+      },
+      {
+        "k": "E",
+        "t": "None of the above"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "「沒有 X 就不會發病」→ **必要**；「只暴露 X 不會發病」，要搭配 A、B 或 C → **不充分**。→ **必要但不充分**（B），和 HIV 之於 AIDS 一樣。",
+    "topics": [
+      "必要與充分因子"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113w13-05",
+    "source": "113 週考古",
+    "num": 5,
+    "chapter": "causation",
+    "type": "mcq",
+    "stem": "Which of the following guideline is not for judging causality?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Temporal relationship"
+      },
+      {
+        "k": "B",
+        "t": "Consistency of association"
+      },
+      {
+        "k": "C",
+        "t": "Predictive value"
+      },
+      {
+        "k": "D",
+        "t": "Specificity of the association"
+      },
+      {
+        "k": "E",
+        "t": "Strength of the association"
+      },
+      {
+        "k": "F",
+        "t": "Dose response relationship"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "**Predictive value（預測值）**是篩檢試驗的指標（PPV、NPV），**不是因果準則** → C。時序、一致性、特異性、強度、劑量反應都是準則。",
+    "topics": [
+      "Hill 準則"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "k113w13-06",
+    "source": "113 週考古",
+    "num": 6,
+    "chapter": "causation",
+    "type": "mcq",
+    "stem": "In 1990, a case-control study was conducted to investigate the positive association between artificial sweetener use and bladder cancer. Controls were selected from a hospital sample of patients diagnosed with obesity-related conditions. Obesity-related conditions have been positively associated with artificial sweetener use. How would the use of these patients as controls affect the estimate of the association between artificial sweetener use and bladder cancer?",
+    "options": [
+      {
+        "k": "A",
+        "t": "The estimate of association would accurately reflect the true association regardless of the association between artificial sweetener use and obesity-related conditions"
+      },
+      {
+        "k": "B",
+        "t": "The estimate of association would tend to underestimate the true association"
+      },
+      {
+        "k": "C",
+        "t": "More information is needed on the strength of association between artificial sweetener use and obesity-related conditions before any judgment can be made"
+      },
+      {
+        "k": "D",
+        "t": "The estimate of association would tend to overestimate the true association"
+      },
+      {
+        "k": "E",
+        "t": "More information is needed on the strength of association between artificial sweetener use and bladder cancer before any judgment can be made"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "對照組是肥胖相關疾病的病人，他們**比一般人更常用代糖** → 對照組的暴露比例被拉高 → 病例與對照的暴露差距變小 → OR **低估**真正的關聯（B）。這是對照組選擇造成的選樣偏差。",
+    "topics": [
+      "選樣偏差",
+      "病例對照研究"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113w13-07",
+    "source": "113 週考古",
+    "num": 7,
+    "chapter": "causation",
+    "type": "mcq",
+    "stem": "Although in the present study, the previous infections were significantly associated with poor outcome only in the univariate analysis, 47% of ischemic stroke patients with this condition had a good outcome versus 62% of the group without infectious events. These findings are similar to a previous Finnish study concerning only young patients (Heikinheimo et al., 2013). Which guideline did the authors use to judge whether an association is causal?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Biologic plausibility"
+      },
+      {
+        "k": "B",
+        "t": "Consistency with other knowledge"
+      },
+      {
+        "k": "C",
+        "t": "Replication of the finding"
+      },
+      {
+        "k": "D",
+        "t": "Specificity of the association"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "結果和**另一個族群（芬蘭年輕病人）的研究相似** → 不同研究、不同人群得到相同結果 = **replication of the finding**（課本用語，對應 Hill 的 **consistency**）→ C。\nConsistency with other knowledge 是和其他種類的知識（實驗、臨床）相符，對應 coherence。",
+    "topics": [
+      "Hill 準則"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113w13-08",
+    "source": "113 週考古",
+    "num": 8,
+    "chapter": "causation",
+    "type": "mcq",
+    "stem": "A study provided strong evidence that men and women with similar patterns of smoking experience similar rates of death due to smoking. (Abstract: a 10-year follow-up of two Australian cohort studies established in 1996, men n=12,154 and women n=11,707, aged about 72; deaths identified from the National Death Index; HRs and RRs from proportional hazards models.) Which one of the following is NOT a possible limitation in this study?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Loss of follow-up"
+      },
+      {
+        "k": "B",
+        "t": "Data from the men were collected by face-to-face questionnaire interview, whereas data from the women were collected only by postal questionnaire which resulted in more missing data. They included the recall bias."
+      },
+      {
+        "k": "C",
+        "t": "For all participants, identification information was probabilistically matched to the Australian National Death Index to identify deaths between study entry and 31 October 2006. The database is hard to obtain for researcher."
+      },
+      {
+        "k": "D",
+        "t": "Kaplan Meier survival curves and log-rank tests were used to compare groups defined by amount smoked or time since quitting."
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "百十三考古組答案 **C**：國家死亡登記檔（National Death Index）是研究常用的國家資料庫，「研究者難以取得」不是這個研究的限制。\n(A) 世代研究有追蹤漏失；(B) 男女收資料方式不同 → 資料缺漏與回憶偏差。\n⚠️ 考古組把 (D) 和 (A) 一起歸為「追蹤漏失」相關的限制；但 (D) 讀起來只是分析方法的描述，本身也不算限制，這題選項有爭議，記住「國家死亡登記檔不難取得」即可。",
+    "topics": [
+      "研究限制",
+      "世代研究"
+    ],
+    "pattern": "判讀題"
+  },
+  {
+    "id": "k113w13-10",
+    "source": "113 週考古",
+    "num": 10,
+    "chapter": "causation",
+    "type": "mcq",
+    "stem": "In a large case-control study of patients with pancreatic cancer, 17% of the patients were found to be diabetic at the time of diagnosis, compared to 4% of a well-matched control group (matched by age, sex, ethnic group, and several other characteristics) that was examined for diabetes at the same time as the cases were diagnosed. It was concluded that the diabetes played a causal role in the pancreatic cancer. This conclusion:",
+    "options": [
+      {
+        "k": "A",
+        "t": "Is correct"
+      },
+      {
+        "k": "B",
+        "t": "May be incorrect because there is no control or comparison group"
+      },
+      {
+        "k": "C",
+        "t": "May be incorrect because of failure to establish the time sequence between onset of the diabetes and diagnosis of pancreatic cancer"
+      },
+      {
+        "k": "D",
+        "t": "May be incorrect because of less complete ascertainment of diabetes in the pancreatic cancer cases"
+      },
+      {
+        "k": "E",
+        "t": "May be incorrect because of more complete ascertainment of pancreatic cancer in non-diabetic persons"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "糖尿病是在**診斷胰臟癌的同時**才檢查的 → 不知道糖尿病是在癌症之前還是之後（胰臟癌本身也可能造成糖尿病）→ **無法建立時序性**（C）。有對照組（B 錯）。",
+    "topics": [
+      "時序性"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113w13-11",
+    "source": "113 週考古",
+    "num": 11,
+    "chapter": "causation",
+    "type": "mcq",
+    "stem": "An investigator examined cases of fetal death in 27,000 pregnancies and classified mothers according to whether they had experienced sexual intercourse within 1 month before delivery. It was found that 11% of the mothers of fetuses that died and 2.5% of the mothers of fetuses that survived had had sexual intercourse during the period. It was concluded that intercourse during the month preceding delivery caused the fetal deaths. This conclusion:",
+    "options": [
+      {
+        "k": "A",
+        "t": "May be incorrect because mothers who had intercourse during the month before childbirth may differ in other important characteristics from those who did not"
+      },
+      {
+        "k": "B",
+        "t": "May be incorrect because there is no comparison group"
+      },
+      {
+        "k": "C",
+        "t": "May be incorrect because prevalence rates are used when incidence rates are needed"
+      },
+      {
+        "k": "D",
+        "t": "May be incorrect because of failure to achieve a high level of statistical significance"
+      },
+      {
+        "k": "E",
+        "t": "Both B and C"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "兩組母親除了有無性行為，**其他重要特徵可能不同**（沒有配對或調整）→ 可能是**干擾**（A）。有比較組（存活胎兒的母親），B 錯。",
+    "topics": [
+      "干擾因子"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113w13-12",
+    "source": "113 週考古",
+    "num": 12,
+    "chapter": "causation",
+    "type": "mcq",
+    "stem": "All of the following are important criteria when making causal inferences except:",
+    "options": [
+      {
+        "k": "A",
+        "t": "Consistency with existing knowledge"
+      },
+      {
+        "k": "B",
+        "t": "Dose-response relationship"
+      },
+      {
+        "k": "C",
+        "t": "Consistency of association in several studies"
+      },
+      {
+        "k": "D",
+        "t": "Strength of association"
+      },
+      {
+        "k": "E",
+        "t": "Predictive value"
+      }
+    ],
+    "answer": [
+      "E"
+    ],
+    "explain": "**Predictive value 不是因果準則**（篩檢指標）→ E。其他都是課本的因果判斷準則。",
+    "topics": [
+      "Hill 準則"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "k113w13-13",
+    "source": "113 週考古",
+    "num": 13,
+    "chapter": "causation",
+    "type": "mcq",
+    "stem": "In a scenario where multiple factors contribute to a chronic disease, which of Hill's criteria is the most difficult to satisfy?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Temporal sequence of events"
+      },
+      {
+        "k": "B",
+        "t": "Biologic gradient (dose-response effect)"
+      },
+      {
+        "k": "C",
+        "t": "Specificity"
+      },
+      {
+        "k": "D",
+        "t": "Consistency upon repetition"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "**Specificity**：一個暴露只對應一個疾病。慢性病多因子、多路徑（同一暴露造成多種疾病、同一疾病由多種暴露造成），所以**最難滿足**，也是**最弱的準則**（C）。",
+    "topics": [
+      "Hill 準則"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113w13-14",
+    "source": "113 週考古",
+    "num": 14,
+    "chapter": "causation",
+    "type": "mcq",
+    "stem": "Factor A, B, or C can each individually cause a certain disease without the other two factors, but only when followed by exposure to factor X. Exposure to factor X alone is not followed by the disease, but the disease never occurs in the absence of exposure to factor X. Factor A is:",
+    "options": [
+      {
+        "k": "A",
+        "t": "A necessary and sufficient cause"
+      },
+      {
+        "k": "B",
+        "t": "A sufficient but not necessary cause"
+      },
+      {
+        "k": "C",
+        "t": "A necessary but not sufficient cause"
+      },
+      {
+        "k": "D",
+        "t": "Neither necessary nor sufficient"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "同第 3 題（選項順序不同）：A 要接著 X 才致病 → 不充分；B 或 C 也能致病 → 不必要 → **兩者皆非**（D）。",
+    "topics": [
+      "必要與充分因子"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113w13-15",
+    "source": "113 週考古",
+    "num": 15,
+    "chapter": "causation",
+    "type": "mcq",
+    "stem": "Factor A, B, or C can each individually cause a certain disease without the other two factors, but only when followed by exposure to factor X. Exposure to factor X alone is not followed by the disease, but the disease never occurs in the absence of exposure to factor X. Factor X is:",
+    "options": [
+      {
+        "k": "A",
+        "t": "A necessary and sufficient cause"
+      },
+      {
+        "k": "B",
+        "t": "A sufficient but not necessary cause"
+      },
+      {
+        "k": "C",
+        "t": "A necessary but not sufficient cause"
+      },
+      {
+        "k": "D",
+        "t": "Neither necessary nor sufficient"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "沒有 X 就不發病 → **必要**；X 單獨不會發病 → **不充分** → C。",
+    "topics": [
+      "必要與充分因子"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113w13-16",
+    "source": "113 週考古",
+    "num": 16,
+    "chapter": "causation",
+    "type": "mcq",
+    "stem": "Factor A, B, or C can each individually cause a certain disease without the other two factors, but only when followed by exposure to factor X. Exposure to factor X alone is not followed by the disease, but the disease never occurs in the absence of exposure to factor X. Which example best describes Factor X and the disease?",
+    "options": [
+      {
+        "k": "A",
+        "t": "HIV infection and AIDS"
+      },
+      {
+        "k": "B",
+        "t": "Smoking and lung cancer"
+      },
+      {
+        "k": "C",
+        "t": "Fatal assault and death"
+      },
+      {
+        "k": "D",
+        "t": "Opioid use and congenital disability"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "X 是**必要但不充分** → **HIV 與 AIDS**（AIDS 一定有 HIV；HIV 感染不一定發展成 AIDS）→ A。\n抽菸與肺癌：兩者皆非；致命攻擊與死亡：充分但不必要；鴉片類藥物與先天缺陷：不必要。",
+    "topics": [
+      "必要與充分因子"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k114f-10",
+    "source": "114 期末考古",
+    "num": 10,
+    "chapter": "causation",
+    "type": "mcq",
+    "stem": "Identify the correct interpretation with respect to the cause and effect of HIV and AIDS.",
+    "options": [
+      {
+        "k": "A",
+        "t": "Sufficient but not necessary cause"
+      },
+      {
+        "k": "B",
+        "t": "Necessary and sufficient cause"
+      },
+      {
+        "k": "C",
+        "t": "Necessary but not sufficient cause"
+      },
+      {
+        "k": "D",
+        "t": "Neither necessary nor sufficient"
+      },
+      {
+        "k": "E",
+        "t": "None of the above"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "**HIV 是 AIDS 的必要但非充分因子**（C）：AIDS 病人一定感染 HIV；但 HIV 感染不一定發展成 AIDS，還要看宿主狀況、治療等。老師說這是「最常見的題目」。",
+    "topics": [
+      "必要與充分因子"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k114f-11",
+    "source": "114 期末考古",
+    "num": 11,
+    "chapter": "causation",
+    "type": "mcq",
+    "stem": "High blood cholesterol has been associated with coronary heart disease in hundreds of epidemiological studies conducted in dozens of countries. Which of Hill's guidelines best applies to this example?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Temporal sequence of events"
+      },
+      {
+        "k": "B",
+        "t": "Dose-response effect"
+      },
+      {
+        "k": "C",
+        "t": "Strength of association"
+      },
+      {
+        "k": "D",
+        "t": "Consistency upon repetition"
+      },
+      {
+        "k": "E",
+        "t": "Biologic plausibility"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "**數百個研究、數十個國家**都觀察到相同關聯 → 不同人群、不同情境重複出現 = **consistency upon repetition**（D）。",
+    "topics": [
+      "Hill 準則"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k114f-15",
+    "source": "114 期末考古",
+    "num": 15,
+    "chapter": "causation",
+    "type": "mcq",
+    "stem": "A study finds an association between an exposure and a disease, which turns out to be due to a selection bias in the study. What is the term for this type of association?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Artifactual (spurious)"
+      },
+      {
+        "k": "B",
+        "t": "Non-causal"
+      },
+      {
+        "k": "C",
+        "t": "Indirect causal"
+      },
+      {
+        "k": "D",
+        "t": "Direct causal"
+      },
+      {
+        "k": "E",
+        "t": "Partial causal"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "由**偏差（選樣偏差）或機率**造成、實際上不存在的關聯 → **artifactual（spurious）**（A）。由干擾因子造成的才是 non-causal。",
+    "topics": [
+      "四種相關性"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k114f-16",
+    "source": "114 期末考古",
+    "num": 16,
+    "chapter": "causation",
+    "type": "mcq",
+    "stem": "A study finds an association between type 2 diabetes and quality of life, and turns out that this association may be partially explained by sleep and quality. What is the role of sleep duration and quality in this causal pathway?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Modifier"
+      },
+      {
+        "k": "B",
+        "t": "Mediator"
+      },
+      {
+        "k": "C",
+        "t": "Confounder"
+      },
+      {
+        "k": "D",
+        "t": "Bias factor"
+      },
+      {
+        "k": "E",
+        "t": "Predictor"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "睡眠**在 T2DM → 生活品質的路徑上**，部分解釋這個關聯 → **mediator（中介因子）**（B）。這就是講義 p.15–16 的例子；老師說去年共筆寫「不會考」但有考、全班錯同一題。種族是 modifier。",
+    "topics": [
+      "中介因子",
+      "四種相關性"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k114f-24",
+    "source": "114 期末考古",
+    "num": 24,
+    "chapter": "causation",
+    "type": "mcq",
+    "stem": "A study reported the protective effect of NSAIDs use on colorectal cancer by different cumulative days of NSAIDs as shown in the Table. Which of Hill's guidelines best applies to this example?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Temporal sequence of events"
+      },
+      {
+        "k": "B",
+        "t": "Dose-response effect"
+      },
+      {
+        "k": "C",
+        "t": "Strength of association"
+      },
+      {
+        "k": "D",
+        "t": "Consistency upon repetition"
+      },
+      {
+        "k": "E",
+        "t": "Coherence"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "依**累積用藥天數**分組，用得越多保護效果越強 → **dose-response（生物梯度）**（B）；保護因子也可以有反向的劑量反應。",
+    "topics": [
+      "Hill 準則"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "原題附表（各累積用藥天數的風險），網站未附。"
+  },
+  {
+    "id": "k114f-35",
+    "source": "114 期末考古",
+    "num": 35,
+    "chapter": "causation",
+    "type": "mcq",
+    "stem": "Suppose a set of causal pies illustrates all possibilities of the development of a specific disease, each pie consisting of several component causes. Which statement is FALSE about the causal pies?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Each pie represents a sufficient cause of disease."
+      },
+      {
+        "k": "B",
+        "t": "Each pie represents a different mechanism leading to the same incidence of disease."
+      },
+      {
+        "k": "C",
+        "t": "No single components can cause disease alone."
+      },
+      {
+        "k": "D",
+        "t": "In each pie, components interact, indicating biological interaction."
+      },
+      {
+        "k": "E",
+        "t": "Once the necessary cause has been removed, we can prevent the disease development."
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "**不同圓派代表不同機轉，各自造成「不同」比例的疾病**（講義 p.17），不是相同發生率 → B 錯。\n每個圓派 = 一個充分致因（A）；每個圓派由多塊組成 → 沒有單一組成因子能單獨致病（C）；組成因子之間有生物交互作用（D）；必要因子出現在每個圓派裡，移除它就能預防所有病例（E）。",
+    "topics": [
+      "因果圓派"
+    ],
+    "pattern": "選錯誤／否定題",
+    "note": "原題附 causal pie 圖（同題組第 34 題問必要因子，需看圖，未收）。"
+  },
+  {
     "id": "new-ma-01",
     "source": "模擬新題",
     "num": 1,

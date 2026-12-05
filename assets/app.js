@@ -1823,6 +1823,13 @@
     if (!silent) back?.focus?.();
   }
   // list：同一個區塊裡可以左右切換的圖（蟲卡、投影片列、大表同一列⋯）；只有一張就不顯示切換
+  // 放大檢視：點到圖以外的空白（背景、外框、標題列與說明列的空處）就關閉；正在選取文字時不關
+  const zoomBlank = (e, root) =>
+    !String(getSelection?.() || "") &&
+    (e.target === root ||
+      e.target.matches(
+        ".figzoom-stage, .fig-body, .ovb-zoom-stage, .figzoom-bar, .figzoom-cap, .spacer",
+      ));
   // swap：左右切換時不關掉重開（會閃）——新的先藏著載圖，載好才換掉舊的，也不播淡入
   let zoomSeq = 0,
     goKey = "";
@@ -1945,7 +1952,7 @@
       if (z) step(+z.dataset.z);
       const g = e.target.closest("[data-go]");
       if (g) go(+g.dataset.go);
-      if (e.target.closest("[data-close]")) closeFigZoom();
+      if (e.target.closest("[data-close]") || zoomBlank(e, el)) closeFigZoom();
     });
     // 手機：圖沒有放大到需要左右捲動時，左右滑動切換上一張／下一張
     if (multi) {
@@ -8746,10 +8753,7 @@
       zoom.addEventListener("click", (e) => {
         const g = e.target.closest("[data-go]");
         if (g) return zoomGo(+g.dataset.go);
-        if (
-          e.target.closest("[data-close]") ||
-          e.target.classList.contains("ovb-zoom-stage")
-        )
+        if (e.target.closest("[data-close]") || zoomBlank(e, zoom))
           closeZoom();
       });
       $("[data-close]", zoom).focus();

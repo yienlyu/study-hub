@@ -1,30 +1,129 @@
 === summary ===
 
-# 過敏反應（Hypersensitivity）
+# 過敏反應（Hypersensitivity）內容整理（依今年講義，李岳倫）
+
+> 📌 **期末範圍。**今年尚未上課，先依今年講義（Ch14，40 頁）彙編，上課後再依今年 slides、錄影與共筆更新。
+
+**學習目標**：①知道造成四種過敏反應的原因 ②分辨哪種過敏疾病屬於哪一型。四大類又可分成 **IgE-mediated（type I）** 與 **non-IgE-mediated（type II、III、IV）**。
 
 | 型      | 名稱                        | 介導                                                       | 機制                                                                                                          | 例子                                                               |
 | ------- | --------------------------- | ---------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------ |
-| **I**   | Immediate                   | **IgE、mast cell、basophil**（TH2：IL-4、**IL-5**、IL-13） | 過敏原交聯 FcεRI 上的 IgE → 去顆粒：histamine、prostaglandin、leukotriene → **支氣管收縮、血管舒張、通透性↑** | 過敏性鼻炎、氣喘、食物過敏（allergy）、anaphylaxis                            |
-| **II**  | Antibody-mediated cytotoxic | **IgG / IgM 結合細胞表面抗原**                             | 補體（complement）、ADCC（antibody-dependent cell-mediated cytotoxicity，抗體依賴性細胞毒殺）、調理 → 細胞破壞                                                                                   | 輸血反應、**新生兒溶血症（HDN（hemolytic disease of the newborn，新生兒溶血症））**、Graves                          |
-| **III** | Immune complex              | **抗原–抗體複合物沉積**                                    | 補體活化 → 發炎（inflammation）                                                                                               | **Arthus reaction**（局部）、serum sickness、PSGN（post-streptococcal glomerulonephritis，鏈球菌感染後腎絲球腎炎）、SLE、持續性感染 |
-| **IV**  | Delayed-type                | **TH1、CD8 T 細胞**、macrophage                            | cytokines、毒殺                                                                                               | TB 皮膚試驗、接觸性皮膚炎、**granuloma**                           |
-
-- **過敏原特性**：**水溶性、小分子蛋白、常具酵素活性、分子穩定**。
-- **Hygiene hypothesis（衛生假說）**：都市過於乾淨 → 微生物刺激少 → TH2 偏向 → 過敏增加。
-- **HDN 預防**：給 **Rh(−) 母親**注射 anti-RhD 抗體（不是給胎兒）。
-- **Granuloma**：無法清除的微生物被 **epithelioid cells（活化的 macrophage）** 與 multinucleated giant cell 包圍。
-- 預防：避免接觸過敏原；診斷：皮膚試驗（受 IgE 影響）。
+| **I**   | Immediate                   | **IgE、mast cell、basophil**（TH2：IL-4、**IL-5**、IL-13） | 過敏原交聯 FcεRI 上的 IgE → 去顆粒：histamine、prostaglandin、leukotriene → **支氣管收縮、血管舒張、通透性↑** | 過敏性鼻炎（hay fever）、氣喘、異位性皮膚炎、蕁麻疹、食物過敏、anaphylaxis |
+| **II**  | Antibody-mediated cytotoxic | **IgG／IgM 結合細胞或組織表面抗原**                       | 補體活化、ADCC（antibody-dependent cell-mediated cytotoxicity）、NK → 只破壞帶抗原的細胞                      | **輸血反應、新生兒溶血症（HDN）、Goodpasture's syndrome**、Graves    |
+| **III** | Immune complex              | **IgG 對可溶性抗原 → 循環中的抗原–抗體複合物沉積**         | 血管通透性↑ → 複合物沉積在血管壁、組織 → 補體活化 → 發炎                                                      | **持續性感染、自體免疫（RA、SLE）、farmer's lung**、Arthus reaction、serum sickness |
+| **IV**  | Delayed-type（DTH）          | **TH1、CD8⁺ T 細胞**、macrophage（不是抗體）               | >12 小時才出現；cytokine、毒殺                                                                               | **接觸性皮膚炎、結核菌素反應、granuloma**                          |
 
 <div data-fig="hypersensitivity-types"></div>
 
+## 1. Type I：立即型過敏 ⭐⭐⭐
+
+- 最常見的過敏，皮膚出現 **wheal and flare（膨疹與紅暈）**；疾病：過敏性氣喘、季節性 hay fever、異位性皮膚炎、蕁麻疹、食物過敏。吸入性過敏原 → allergic asthma。
+- **過敏原特性**（講義例題）：
+  1. 幾乎都是**蛋白質**
+  2. **小分子：10–40 kDa**
+  3. **高度水溶性**，生物功能多樣（常具酵素活性）
+- **機制**：產生針對過敏原的 **IgE** → 結合 **mast cell、basophil 上的高親和力受體（FcεRI）**；**再次接觸同一過敏原 → 交聯 IgE 受體 → 快速釋放 histamine、leukotriene、cytokine** → **血管通透性增加、平滑肌收縮**（支氣管收縮）。
+- **慢性過敏性氣喘**：損傷由 **Th2 細胞**活化造成；T 細胞與 B 細胞都參與 → 病人體內**高比例分泌 IL-5 的 T 細胞＋血清高 IgE**（講義例題）。
+- **過敏性氣喘病人的特徵**：
+  1. **皮膚試驗陽性**（前臂皮內注射過敏原）
+  2. **血清 IgE 高**
+  3. 支氣管壁 **mast cell、Th2、eosinophil 增加**
+  4. 支氣管肺泡灌洗液有 mast cell 產物（histamine、prostaglandin、leukotriene）與 **eosinophil 產物（major basic protein、eosinophil cationic protein）**
+  5. **非特異性支氣管過度反應（BHR）**：用 histamine、methacholine 或冷空氣激發
+  6. 急性發作時周邊血或鼻抹片 **eosinophil 增加**
+- 塵蟎過敏發作（講義例題）→ **活化的 mast cell 釋放發炎介質**（不是 TGF-β、不是 DTH、不是 IgA）。
+- 補充（111 考古）：**衛生假說（hygiene hypothesis）**：環境太乾淨 → 微生物刺激少 → 偏向 TH2 → 都市過敏盛行率上升。
+
+## 2. Type II：抗體媒介細胞毒性 ⭐⭐⭐
+
+- **IgG、IgM 結合特定細胞或組織**，經**補體活化**或協助 **NK** 結合而毒殺；損傷**只限於帶抗原的細胞或組織**。
+- 損傷機制：①效應細胞以 **Fc 受體與補體受體（CR）**結合目標 → **ADCC**（C3a、C5a 參與）；②以 exocytosis 釋放顆粒、溶酶體內容物。
+- **(A) 輸血不合**：受血者有抗捐血者紅血球的抗體（ABO 血型；抗原差在末端醣：galactose、fucose、N-acetylgalactosamine 等）。
+- **(B) 新生兒溶血症（HDN）**：**母親的 IgG** 在子宮內攻擊胎兒紅血球（RhD 最典型；也有 Kidd、Kell、Duffy）→ 貧血、bilirubin 上升。
+  - **RhD⁻ 母親、RhD⁺ 胎兒**：第一胎生產時才致敏，**下一胎再懷 RhD⁺ 胎兒風險增加**（講義例題：AB Rh⁻ 母親、B Rh⁺ 胎兒 → 若之前懷過同血型胎兒，這胎受攻擊機會增加）。
+  - **Rhesus prophylaxis**：生下 RhD⁺ 嬰兒後**立刻給 RhD⁻ 母親注射 anti-RhD 抗體**，在致敏前清除胎兒紅血球（給母親，不是給胎兒）。
+- **(C) Goodpasture's syndrome**：腎炎病人有抗 **type IV collagen**（基底膜主要成分）的抗體，多為 **IgG**，≥50% 會固定補體；肺與腎的基底膜有交叉抗原 → **肺出血＋腎炎**。
+
+## 3. Type III：免疫複合體 ⭐⭐⭐
+
+- 抗體對**血清中的可溶性抗原** → 形成**循環中的抗原–抗體複合物** → 沉積在組織、器官（血管通透性增加讓複合物沉積在血管壁）→ 損傷。
+- 三類疾病：
+  1. **持續性感染**：低度持續感染＋弱抗體反應 → 慢性複合物形成與沉積（**leprosy、malaria、viral hepatitis**）。講義例題答案：type III **常因持續性病原菌感染所引發**。
+  2. **自體免疫疾病**：持續產生自體抗體 → **類風濕性關節炎（關節）、SLE（腎、皮膚）**。
+  3. **吸入抗原（farmer's lung）**：反覆吸入黴菌、植物、動物的抗原 → 肺部表面形成複合物，誘發的抗體是 **IgG**。
+- 易混：type III **不是**結合細胞表面抗原（那是 II）、**不是 IgE**（I）、**不是 Th1／CD8**（IV）。
+
+## 4. Type IV：遲發型 ⭐⭐⭐
+
+- **超過 12 小時**才出現；**細胞媒介**（不是抗體），**Th1 或 CD8⁺ T 細胞**造成的發炎。
+
+| 類型 | 抗原／例子 | 時間 | 特徵 |
+|---|---|---|---|
+| **(A) 接觸性過敏（contact）** | **nickel、chromate、橡膠促進劑** | 致敏期 **10–14 天**；激發期 **2–3 天** | 接觸部位濕疹樣反應；**Langerhans' cell 與 keratinocyte** 是關鍵（keratinocyte 釋放 IL-1、IL-6、GM-CSF）；致敏產生 memory T，激發時招募 CD4⁺ 與 macrophage |
+| **(B) 結核菌素型（tuberculin）** | ***M. tuberculosis*、*M. leprae*、*Leishmania tropica*** 的可溶性抗原 | 約 48–72 小時 | 皮膚試驗檢測先前暴露；**由活化 T 細胞主導**（早期 neutrophil，之後 lymphocyte、monocyte） |
+| **(C) 肉芽腫型（granulomatous）** | 巨噬細胞內**殺不掉**的細胞內微生物或顆粒 | **21–28 天** | **epithelioid cell 與 giant cell** 是特徵；組織學與 tuberculin 型不同，但常由相同微生物抗原致敏 |
+
+- 講義例題：結核菌素反應 → **由活化的 T 淋巴細胞主導**（不是 IgE、不是半小時內、不是 eosinophil）。
+- 講義例題：肉芽腫中心外圍排列整齊的單核細胞 → **類上皮細胞（epithelioid cell）**（活化的 macrophage，不是 epithelial cell）。
+
 === slides ===
 
-# 上課重點
-> 🕒 尚未上課 / 範圍待確認。
+# 上課重點（Hypersensitivity: Type I–IV，李岳倫，W14）
+
+> 🕒 今年 12/11 上課，錄影上架後補 🎙️ 段。以下先整理講義重點。
+
+## 📑 講義重點
+
+| 段落 | 內容 | 重點 |
+|---|---|---|
+| 學習目標 | 四大類過敏疾病 | IgE-mediated（I）vs non-IgE（II、III、IV）；知道原因、分辨疾病屬於哪一型 |
+| Type I | 定義、疾病 | wheal and flare；asthma、hay fever、atopic dermatitis、urticaria |
+| Type I | 過敏原特性（例題） | **蛋白質、10–40 kDa、高度水溶** |
+| Type I | 機制 | **IgE → FcεRI（mast cell、basophil）→ 再次接觸 → histamine、leukotriene**；通透性↑、平滑肌收縮 |
+| Type I | 慢性氣喘（例題） | **Th2；IL-5 T 細胞＋高 IgE** |
+| Type I | 氣喘病人六個特徵 | 皮膚試驗、IgE、mast／Th2／eosinophil、BAL（MBP、ECP）、BHR（methacholine）、eosinophil |
+| Type I | 塵蟎例題 | **活化 mast cell 釋放發炎介質** |
+| Type II | 定義、機制 | **IgG／IgM**、補體、ADCC（Fc、CR）、exocytosis |
+| Type II | 輸血、HDN、Rh 例題 | ABO 醣抗原；**母親 IgG**；Rhesus prophylaxis 給母親；**前一胎同血型 → 風險增加** |
+| Type II | Goodpasture's | **anti-type IV collagen IgG；肺出血＋腎炎** |
+| Type III | 定義、例題 | 可溶性抗原、循環複合物沉積；**持續性感染**（leprosy、malaria、hepatitis）、RA、SLE、**farmer's lung（IgG）** |
+| Type IV | 定義 | **>12 小時、Th1／CD8⁺** |
+| Type IV | Contact | nickel、chromate；**Langerhans' cell、keratinocyte**；致敏 10–14 天、激發 2–3 天 |
+| Type IV | Tuberculin（例題） | **活化 T 細胞主導** |
+| Type IV | Granulomatous（例題） | **epithelioid cell、giant cell**；21–28 天 |
+| Summary | 四型比較圖 | Roitt、Janeway |
 
 === exam ===
 
 # 考點分析
 
-- 111 期中考古出了 **7 題（64–70）**，集中在：第一型機制（氣管「收縮」、血管「舒張」）、氣喘 → **IL-5 + IgE**、衛生假說、過敏原特性、type III 與持續感染 / Arthus、anti-RhD 給母親、granuloma 的 epithelioid cell。
-- 113 考古沒有本章 → 今年是否在期中範圍請確認老師公告。
+## 🔥 高頻考點
+
+1. **四型的介導者**：I = IgE＋mast cell；II = IgG／IgM 對細胞表面抗原；III = 可溶性抗原的免疫複合體；IV = T 細胞（Th1、CD8⁺）。疾病配對是最常見的出法。
+2. **第一型機制**：IgE 交聯 → histamine → **支氣管收縮、血管舒張、通透性增加**。
+3. **氣喘 → Th2、IL-5（eosinophil）＋高 IgE**。
+4. **過敏原特性**：蛋白質、小分子（10–40 kDa）、水溶性。
+5. **HDN**：母親 IgG；anti-RhD 給**母親**；**前一胎** RhD⁺ 才致敏。
+6. **Type III**：持續性感染、RA、SLE、farmer's lung、Arthus。
+7. **Type IV**：結核菌素反應由 **T 細胞**主導；肉芽腫的 **epithelioid cell**；接觸性皮膚炎（nickel）。
+
+## 📝 出題模式
+
+- 111 期中考古出了 **7 題（64–70）**：第一型機制（氣管「收縮」、血管「舒張」）、氣喘 → **IL-5＋IgE**、衛生假說、過敏原特性、type III 與持續感染／Arthus、anti-RhD 給母親、granuloma 的 epithelioid cell。
+- 今年講義附了 7 題國考式例題（過敏原、氣喘 IL-5／IgE、塵蟎、Rh 懷孕、type III、結核菌素、肉芽腫），和 111 考古高度重疊 → 期末很可能照這個方向出。
+- 題型多為「最恰當／最正確」單選與**臨床情境題**（塵蟎、Rh 孕婦）。
+
+## ⚠️ 陷阱整理
+
+| ✗ 錯誤說法 | ✓ 正確 |
+|---|---|
+| 過敏原水溶性差、不穩定 | **高度水溶、小分子蛋白、穩定** |
+| 氣喘病人 IFN-γ T 細胞高、IgA 高 | **IL-5 T 細胞高＋IgE 高** |
+| 塵蟎過敏發作是遲發型反應 | Type I：**活化 mast cell 釋放介質** |
+| 第一胎 Rh 不合風險最高 | **之前懷過 RhD⁺ 胎兒**後，這胎風險才增加 |
+| anti-RhD 抗體打給新生兒 | 打給 **RhD⁻ 母親**（生產後立刻） |
+| Type II 是循環免疫複合物 | Type II 是抗體結合**細胞表面**抗原；循環複合物是 **type III** |
+| Type III 主要抗體是 IgE | Type III 是 **IgG**（IgM）形成的複合物 |
+| 結核菌素反應半小時內出現、IgE 媒介 | **>12 小時（48–72 小時），活化 T 細胞**主導 |
+| 肉芽腫外圍是上皮細胞 | **類上皮細胞（epithelioid cell）＝活化的 macrophage** |
+| Goodpasture 是 type III | **Type II**（anti-type IV collagen） |
