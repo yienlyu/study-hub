@@ -8250,3 +8250,198 @@ body.cbt-on .gm-drop {
   line-height: 1.5;
   color: var(--ink-2);
 }
+/* 放大檢視：同一區塊多張圖左右切換 */
+.figzoom-go {
+  position: absolute;
+  top: 50%;
+  z-index: 2;
+  width: 44px;
+  height: 44px;
+  margin-top: -22px;
+  border-radius: 50%;
+  border: 1px solid var(--rule);
+  background: color-mix(in srgb, var(--card) 88%, transparent);
+  box-shadow: var(--shadow-1);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  color: var(--ink);
+}
+.figzoom-go svg {
+  width: 22px;
+  height: 22px;
+}
+.figzoom-go.prev {
+  left: 12px;
+}
+.figzoom-go.next {
+  right: 12px;
+}
+.figzoom-go:hover {
+  border-color: var(--rule-strong);
+}
+.figzoom-pos {
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+@media (hover: none) {
+  .figzoom-go {
+    width: 38px;
+    height: 38px;
+    margin-top: -19px;
+    opacity: 0.85;
+  }
+}
+/* 蟲卡：每隻蟲的介紹頁 */
+.worm-link {
+  color: inherit;
+  text-decoration: none;
+  display: block;
+}
+.worm-link:hover .wn b,
+.worm-link:hover .wn .sci {
+  color: var(--violet-ink);
+}
+.worm-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 10px;
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+.worm-more svg {
+  width: 15px;
+  height: 15px;
+}
+.wp-head {
+  padding-top: 14px;
+}
+.wp-title {
+  margin: 12px 0 4px;
+}
+.wp-zh {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+  flex-wrap: wrap;
+  font-size: 1.2rem;
+  margin: 0 0 12px;
+}
+.wp-head .toolbar .spacer {
+  flex: 1;
+}
+.wp-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(340px, 100%), 1fr));
+  gap: 14px;
+  margin-top: 18px;
+}
+.wp-gallery figure {
+  margin: 0;
+}
+.wp-img,
+.wp-photo {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--paper-2);
+  cursor: zoom-in;
+}
+.wp-img img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.wp-gallery figcaption {
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+  flex-wrap: wrap;
+  margin-top: 6px;
+  font-size: 0.9rem;
+}
+.wp-sec {
+  margin-top: 16px;
+  padding: 18px 20px;
+}
+.wp-sec h2 {
+  font-size: 1.05rem;
+  margin: 0 0 10px;
+}
+.wp-sec .worm-body {
+  display: grid;
+  gap: 4px;
+}
+.wp-photos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 8px;
+}
+.wp-photo {
+  position: relative;
+  aspect-ratio: 1;
+}
+.wp-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.wp-photo span {
+  position: absolute;
+  left: 4px;
+  bottom: 4px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: rgb(0 0 0 / 0.6);
+  color: #fff;
+  font-size: 0.7rem;
+}
+.wp-links .toolbar {
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+.wp-pn {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 10px;
+  margin: 22px 0 10px;
+}
+.wp-pn a {
+  padding: 12px 16px;
+  display: grid;
+  gap: 2px;
+  color: inherit;
+  text-decoration: none;
+}
+.wp-pn a:last-child {
+  text-align: right;
+}
+.wp-pn a:nth-child(2) {
+  align-content: center;
+  text-align: center;
+}
+.wp-pn .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.wp-pn a:last-child .eyebrow {
+  justify-content: flex-end;
+}
+.wp-pn .eyebrow svg {
+  width: 13px;
+  height: 13px;
+}
+@media (max-width: 560px) {
+  .wp-pn {
+    grid-template-columns: 1fr 1fr;
+  }
+  .wp-pn a:nth-child(2) {
+    display: none;
+  }
+}

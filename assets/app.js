@@ -1394,7 +1394,8 @@
         if (seg.length === 2) return await pageSubject(sid, null, q.part);
         if (seg[2] === "c" && seg[3])
           return await pageChapter(sid, seg[3], seg[4] || "summary", q);
-        if (seg[2] === "sheet") return await pageSheet(sid, seg[3] || "", q);
+        if (seg[2] === "sheet")
+          return await pageSheet(sid, seg[3] || "", seg[4] ? { ...q, item: seg[4] } : q);
         if (seg[2] === "practice") return await pagePractice(sid, q);
         if (seg[2] === "mock") return await pageMock(sid, q);
         if (seg[2] === "cbt") return await pageCBT(sid, q);
@@ -1812,7 +1813,8 @@
   let zoom = null;
   function closeFigZoom(silent) {
     if (!zoom) return;
-    zoom.el.remove();
+    zoomSeq++;
+    document.querySelectorAll(".figzoom[data-fz]").forEach((x) => x.remove());
     removeEventListener("keydown", zoom.onKey);
     document.documentElement.style.overflow = "";
     const back = zoom.back;
@@ -1820,20 +1822,41 @@
     hideTip();
     if (!silent) back?.focus?.();
   }
-  async function openFigZoom(subj, id, back) {
+  // list：同一個區塊裡可以左右切換的圖（蟲卡、投影片列、大表同一列⋯）；只有一張就不顯示切換
+  // swap：左右切換時不關掉重開（會閃）——新的先藏著載圖，載好才換掉舊的，也不播淡入
+  let zoomSeq = 0,
+    goKey = "";
+  async function openFigZoom(subj, id, back, list = [], swap = false) {
     const f = subj.figById?.[id];
     if (!f) return;
-    closeFigZoom(true);
+    const seq = ++zoomSeq;
+    if (swap && zoom) removeEventListener("keydown", zoom.onKey);
+    else closeFigZoom(true);
+    list = list.filter((x) => subj.figById?.[x]);
+    const at = list.indexOf(id),
+      multi = list.length > 1 && at >= 0;
+    const go = (d) => {
+      if (!multi) return;
+      const j = (at + d + list.length) % list.length;
+      goKey = String(d);
+      openFigZoom(subj, list[j], back, list, true);
+    };
     const el = document.createElement("div");
     el.className = "figzoom";
+    el.dataset.fz = "";
     el.setAttribute("role", "dialog");
     el.setAttribute("aria-modal", "true");
     el.setAttribute("aria-label", f.title);
-    el.innerHTML = `<div class="figzoom-bar"><span class="eyebrow hide-s">${figLabel(f)}</span><b>${esc(f.title)}</b><span class="spacer"></span>
+    el.innerHTML = `<div class="figzoom-bar"><span class="eyebrow hide-s">${figLabel(f)}</span><b>${esc(f.title)}</b>${multi ? `<span class="figzoom-pos num muted">${at + 1} / ${list.length}</span>` : ""}<span class="spacer"></span>
       <button class="btn sm" type="button" data-z="-1" aria-label="縮小">${ic("minus")}</button><input class="num" type="text" inputmode="numeric" value="100%" aria-label="縮放比例（%），輸入後按 Enter" title="輸入比例後按 Enter"><button class="btn sm" type="button" data-z="1" aria-label="放大">${ic("plus")}</button>
       <button class="btn sm primary" type="button" data-close aria-label="關閉">${ic("x")}<span class="hide-s">關閉</span></button></div>
       <div class="figzoom-stage"><div class="fig-body" style="padding:0;overflow:visible"></div></div>
+      ${multi ? `<button class="figzoom-go prev" type="button" data-go="-1" aria-label="上一張">${ic("chevL")}</button><button class="figzoom-go next" type="button" data-go="1" aria-label="下一張">${ic("chevR")}</button>` : ""}
       <div class="figzoom-cap">${isSlide(f) ? slideCaption(f) : `${f.caption || ""} ${figHint()}`}</div>`;
+    if (swap) {
+      el.style.animation = "none";
+      el.style.visibility = "hidden";
+    }
     document.body.appendChild(el);
     document.documentElement.style.overflow = "hidden";
     const steps = [0.6, 0.8, 1, 1.25, 1.5, 2, 2.5, 3];
@@ -1900,6 +1923,9 @@
         step(1);
       } else if (!typing && e.key === "-") {
         step(-1);
+      } else if (!typing && multi && (e.key === "ArrowLeft" || e.key === "ArrowRight")) {
+        e.preventDefault();
+        go(e.key === "ArrowLeft" ? -1 : 1);
       } else if (e.key === "Tab") {
         const f = $$("button, input, [tabindex='0']", el);
         const i = f.indexOf(document.activeElement);
@@ -1917,13 +1943,49 @@
     el.addEventListener("click", (e) => {
       const z = e.target.closest("[data-z]");
       if (z) step(+z.dataset.z);
+      const g = e.target.closest("[data-go]");
+      if (g) go(+g.dataset.go);
       if (e.target.closest("[data-close]")) closeFigZoom();
     });
-    $("[data-close]", el).focus();
+    // 手機：圖沒有放大到需要左右捲動時，左右滑動切換上一張／下一張
+    if (multi) {
+      let sx = 0,
+        sy = 0,
+        on = false;
+      stage.addEventListener(
+        "touchstart",
+        (e) => {
+          on = e.touches.length === 1;
+          sx = e.touches[0].clientX;
+          sy = e.touches[0].clientY;
+        },
+        { passive: true },
+      );
+      stage.addEventListener(
+        "touchend",
+        (e) => {
+          if (!on) return;
+          on = false;
+          const t = e.changedTouches[0],
+            dx = t.clientX - sx,
+            dy = t.clientY - sy;
+          if (
+            Math.abs(dx) > 60 &&
+            Math.abs(dy) < 50 &&
+            stage.scrollWidth <= stage.clientWidth + 2
+          )
+            go(dx < 0 ? 1 : -1);
+        },
+        { passive: true },
+      );
+    }
+    if (!swap) $("[data-close]", el).focus();
     try {
       if (isSlide(f)) {
         body.innerHTML = slideImg(subj, f);
-        $("img", body).loading = "eager";
+        const img = $("img", body);
+        img.loading = "eager";
+        if (swap) await img.decode().catch(() => {});
       } else {
         body.innerHTML = await fetchSVG(subj, id);
         prepSVG(body);
@@ -1931,6 +1993,16 @@
       apply();
     } catch {
       body.innerHTML = '<p class="muted">這張圖載入失敗。</p>';
+    }
+    if (swap) {
+      // 連按好幾下時，只留最後一張
+      if (seq !== zoomSeq) return el.remove();
+      document
+        .querySelectorAll(".figzoom[data-fz]")
+        .forEach((x) => x !== el && x.remove());
+      el.style.visibility = "";
+      // 原本按的是哪個切換鈕，新畫面就把焦點放回同一個，連按不用重新瞄準
+      ($(`[data-go="${goKey}"]`, el) || $("[data-close]", el)).focus();
     }
   }
   document.addEventListener("click", async (e) => {
@@ -1955,7 +2027,20 @@
         await loadBigTable(subj);
       }
     }
-    openFigZoom(subj, id, b);
+    // 同一個區塊裡的其他圖（依畫面順序、去重），放大後可以左右切換
+    const grp = b.closest(
+      "[data-zoom-group], .worm-imgs, .strip, tr, .card, article, section",
+    );
+    const list = grp
+      ? [
+          ...new Set(
+            [...grp.querySelectorAll("[data-zoom]")].map(
+              (x) => x.dataset.zoom,
+            ),
+          ),
+        ]
+      : [];
+    openFigZoom(subj, id, b, list);
   });
 
   // 題目 → 相關觀念圖（題目指定的 q.figs 最優先，其餘依考點比對，同章節優先）
@@ -6680,6 +6765,8 @@
         ...q,
         mode: tab === "ova" || q.mode === "ova" ? "ova" : "station",
       });
+    if (tab === "worms" && q.item && m.worms)
+      return pageWorm(subj, q.item, q);
     if (tab === "worms" || (!tab && !m.sheet && m.worms))
       return pageWorms(subj, q);
     const figs = subj.figs || [];
@@ -6848,6 +6935,113 @@
         "",
       )}${subj.chMap[w.ch] ? `<a class="worm-ch noprint" href="#/s/${subj.meta.id}/c/${w.ch}/summary">→ Ch.${pad2(subj.chMap[w.ch].idx)} ${esc(subj.chMap[w.ch].title)}</a>` : ""}${subj.btByWorm?.[w.id] ? `<a class="worm-ch noprint" href="#/s/${subj.meta.id}/sheet/table?${qs(subj.btByWorm[w.id])}">→ 在比較大表看這隻</a>` : ""}</div>`;
 
+  // 蟲卡 id → 跑台／混合蟲卵練習的 taxon（lab-id.json）；同名或「id-」開頭的自動對上，其餘寫在這裡
+  const WORM_LAB_ALIAS = {
+    duodenale: ["a-duodenale", "hookworm"],
+    necator: ["necator", "hookworm"],
+    "c-phil": ["c-philippinensis"],
+    "c-hep": ["c-hepatica"],
+    fbuski: ["f-buski"],
+    fasciola: ["f-hepatica"],
+  };
+  const wormLabTaxa = (lab, wid) =>
+    WORM_LAB_ALIAS[wid] ||
+    Object.keys(lab.taxa).filter((t) => t === wid || t.startsWith(`${wid}-`));
+  // 每隻蟲的介紹頁 #/s/<sid>/sheet/worms/<id>
+  async function pageWorm(subj, wid, q) {
+    const sid = subj.meta.id;
+    const m = subj.meta;
+    const all = await loadWorms(subj);
+    await loadBigTable(subj);
+    const i = all.findIndex((w) => w.id === wid);
+    if (i < 0)
+      return render(
+        emptyState(
+          "找不到這張蟲卡",
+          "可能改過名字了，回蟲卡列表找找看。",
+          `<a class="btn" href="#/s/${sid}/sheet/worms">回蟲卡</a>`,
+        ),
+      );
+    const w = all[i];
+    const lab = m.labId ? await loadLab(subj).catch(() => null) : null;
+    const unsureKey = `sh:${sid}:worms-unsure`;
+    const unsure = new Set(store.get(unsureKey, []));
+    const prev = all[(i - 1 + all.length) % all.length],
+      next = all[(i + 1) % all.length];
+    const back = `#/s/${sid}/sheet/worms${q.g ? `?${qs({ g: q.g })}` : ""}`;
+    // 跑台／混合蟲卵練習照片
+    const tx = lab ? wormLabTaxa(lab, w.id) : [];
+    const hit = (it) => labTaxa(lab, it).some((t) => tx.includes(t));
+    const st = lab ? lab.station.filter(hit) : [],
+      ov = lab ? lab.ova.filter(hit) : [];
+    const ovaT = lab ? tx.filter((t) => lab.ovaList.includes(t)) : [];
+    const photos = (arr, mode) =>
+      arr.length
+        ? `<section class="card wp-sec"><h2>${mode === "ova" ? "混合蟲卵練習照片" : "跑台練習照片"}<span class="muted num"> ${arr.length}</span></h2>
+          <div class="wp-photos" data-sid="${esc(sid)}" data-zoom-group>${arr
+            .slice(0, 24)
+            .map(
+              (it) =>
+                `<button type="button" class="wp-photo" data-zoom="lab:${esc(it.id)}" aria-label="放大照片"><img src="${esc(subj.path)}/${esc(it.src)}" width="${it.w}" height="${it.h}" loading="lazy" decoding="async" alt="">${it.stage ? `<span>${esc(it.stage)}</span>` : ""}</button>`,
+            )
+            .join("")}</div>
+          <div class="toolbar" style="margin-top:12px"><a class="btn sm accent" href="#/s/${sid}/sheet/${mode === "ova" ? "ova" : "lab"}?${qs({ play: 1, ids: arr.map((it) => it.id).join(",") })}">${ic("target")}只練這隻的 ${arr.length} 張</a>${arr.length > 24 ? `<span class="muted small">只顯示前 24 張</span>` : ""}</div>
+        </section>`
+        : "";
+    const isUnsure = unsure.has(w.id);
+    render(
+      `<div class="wrap wp">
+        <nav class="crumbs" aria-label="路徑"><a href="#/s/${sid}">${esc(m.title)}</a><span class="sep">/</span><a href="${back}">蟲卡</a><span class="sep">/</span><span>${esc(w.zh)}</span></nav>
+        <header class="wp-head">
+          <div class="worm-top"><span class="pill line">${esc(w.group)}</span><span class="pill line">${esc(w.cat)}</span></div>
+          <h1 class="display h-l wp-title"><i>${esc(w.sci)}</i></h1>
+          <p class="wp-zh"><b>${esc(w.zh)}</b>${w.alias ? `<span class="muted">${esc(w.alias)}</span>` : ""}</p>
+          <div class="toolbar noprint"><button class="btn sm${isUnsure ? " accent" : ""}" type="button" data-unsure aria-pressed="${isUnsure}">${ic(isUnsure ? "flag" : "star")}<span>${isUnsure ? "已標「還不熟」" : "標成還不熟"}</span></button><span class="spacer"></span><a class="btn sm ghost" href="#/s/${sid}/sheet/worms/${esc(prev.id)}${q.g ? `?${qs({ g: q.g })}` : ""}" aria-label="上一隻：${esc(prev.zh)}">${ic("chevL")}<span class="hide-s">${esc(prev.zh)}</span></a><a class="btn sm ghost" href="#/s/${sid}/sheet/worms/${esc(next.id)}${q.g ? `?${qs({ g: q.g })}` : ""}" aria-label="下一隻：${esc(next.zh)}"><span class="hide-s">${esc(next.zh)}</span>${ic("chevR")}</a></div>
+        </header>
+        <section class="wp-gallery" data-sid="${esc(sid)}" data-zoom-group>${w.imgs
+          .map(
+            (im, k) =>
+              `<figure><button type="button" class="wp-img" data-zoom="w:${esc(w.id)}:${k}" aria-label="放大${esc(w.zh)}${esc(im.kind)}"><img src="${esc(subj.path)}/${esc(im.src)}" width="${im.w}" height="${im.h}" loading="${k < 2 ? "eager" : "lazy"}" decoding="async" alt="${esc(`${w.zh}：${im.kind}`)}"></button><figcaption><b>${esc(im.kind)}</b><span class="muted small">${esc(im.deck || "")}${im.page ? ` p.${im.page}` : ""}</span></figcaption></figure>`,
+          )
+          .join("")}</section>
+        <section class="card wp-sec">${wormBody(subj, w)}</section>
+        ${
+          ovaT.length
+            ? `<section class="card wp-sec wp-links"><h2>同學在玻片找到的${esc(w.zh)}卵</h2><p class="muted small">看看大家在練習玻片拍到的樣子，或上傳你找到的。</p><div class="toolbar">${ovaT.map((t) => `<a class="btn sm" href="#/s/${sid}/sheet/ovabook?${qs({ t })}">${ic("image")}蟲卵尋寶遊戲！：${esc(lab.taxa[t].sci)}</a>`).join("")}</div></section>`
+            : ""
+        }
+        ${photos(st, "station")}
+        ${photos(ov, "ova")}
+        <nav class="wp-pn noprint" aria-label="上一隻、下一隻">
+          <a class="card" href="#/s/${sid}/sheet/worms/${esc(prev.id)}${q.g ? `?${qs({ g: q.g })}` : ""}"><span class="eyebrow">${ic("chevL")}上一隻</span><b>${esc(prev.zh)}</b><i class="muted small">${esc(prev.sci)}</i></a>
+          <a class="card" href="${back}"><span class="eyebrow">${ic("cards")}</span><b>回蟲卡列表</b></a>
+          <a class="card" href="#/s/${sid}/sheet/worms/${esc(next.id)}${q.g ? `?${qs({ g: q.g })}` : ""}"><span class="eyebrow">下一隻${ic("chevR")}</span><b>${esc(next.zh)}</b><i class="muted small">${esc(next.sci)}</i></a>
+        </nav>
+      </div>`,
+      () => {
+        $(".wp [data-unsure]")?.addEventListener("click", (e) => {
+          const s = new Set(store.get(unsureKey, []));
+          const on = !s.has(w.id);
+          on ? s.add(w.id) : s.delete(w.id);
+          store.set(unsureKey, [...s]);
+          const b = e.currentTarget;
+          b.classList.toggle("accent", on);
+          b.setAttribute("aria-pressed", on);
+          b.innerHTML = `${ic(on ? "flag" : "star")}<span>${on ? "已標「還不熟」" : "標成還不熟"}</span>`;
+          Cloud.stateSoon?.();
+        });
+        // ← → 換上一隻／下一隻（放大檢視開著時不搶）
+        const onKey = (e) => {
+          if (document.querySelector(".figzoom") || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return;
+          if (e.key === "ArrowLeft") location.hash = `#/s/${sid}/sheet/worms/${prev.id}${q.g ? `?${qs({ g: q.g })}` : ""}`;
+          if (e.key === "ArrowRight") location.hash = `#/s/${sid}/sheet/worms/${next.id}${q.g ? `?${qs({ g: q.g })}` : ""}`;
+        };
+        addEventListener("keydown", onKey);
+        onLeave(() => removeEventListener("keydown", onKey));
+      },
+    );
+  }
+
   async function pageWorms(subj, q) {
     const sid = subj.meta.id;
     const m = subj.meta;
@@ -6908,9 +7102,10 @@
                     w,
                   ) => `<article class="card worm${mask ? ` mask-${mask}` : ""}" id="worm-${esc(w.id)}">
               <div class="worm-top"><span class="pill line">${esc(w.cat)}</span>${unsure.has(w.id) ? '<span class="pill bad">還不熟</span>' : ""}</div>
-              ${wormName(w)}
+              <a class="worm-link" href="#/s/${sid}/sheet/worms/${esc(w.id)}${g ? `?${qs({ g })}` : ""}">${wormName(w)}</a>
               ${wormImgs(subj, w, mask === "name")}
               ${wormBody(subj, w)}
+              <a class="worm-more noprint" href="#/s/${sid}/sheet/worms/${esc(w.id)}${g ? `?${qs({ g })}` : ""}">看完整介紹${ic("arrowR")}</a>
               ${mask ? `<button class="btn sm ghost worm-reveal noprint" type="button">${ic("eye")}<span>看答案</span></button>` : ""}
             </article>`,
                 )
@@ -8474,24 +8669,83 @@
       zoom = null;
       document.documentElement.style.overflow = "";
     }
-    function openZoom(r) {
-      closeZoom();
+    // 同一種卵的照片（區塊裡的順序）可以左右切換
+    const sameTaxon = (r) =>
+      [...rows.values()]
+        .filter((y) => y.taxon === r.taxon)
+        .sort((a, b) => a.id - b.id);
+    let zoomAt = null,
+      zoomTok = 0;
+    // 左右切換：先在背景載好下一張，再原地換內容（不關掉重開，才不會閃）
+    const zoomGo = async (d) => {
+      if (!zoomAt || !zoom) return;
+      const L = sameTaxon(zoomAt);
+      if (L.length < 2) return;
+      const i = L.findIndex((y) => y.id === zoomAt.id);
+      const r = L[(i + d + L.length) % L.length];
+      zoomAt = r;
+      const tok = ++zoomTok;
+      const im = new Image();
+      im.src = url(r.path);
+      await im.decode().catch(() => {});
+      if (tok !== zoomTok || !zoom) return;
+      fillZoom(r);
+      $(`[data-go="${d}"]`, zoom)?.focus();
+    };
+    const zoomHTML = (r) => {
+      const L = sameTaxon(r),
+        at = L.findIndex((y) => y.id === r.id),
+        multi = L.length > 1;
       const x = lab.taxa[r.taxon];
-      zoom = document.createElement("div");
-      zoom.className = "figzoom ovb-zoom";
-      zoom.setAttribute("role", "dialog");
-      zoom.setAttribute("aria-modal", "true");
-      zoom.innerHTML = `<div class="figzoom-bar"><b>${x ? labSci(x) : esc(r.taxon)}</b><span class="muted small">${r.mag ? `${esc(r.mag)} · ` : ""}${esc(r.name || "同學")}</span><span class="spacer"></span><a class="btn sm" href="${esc(url(r.path))}" target="_blank" rel="noopener">${ic("expand")}<span class="hide-s">原圖</span></a><button class="btn sm primary" type="button" data-close aria-label="關閉">${ic("x")}<span class="hide-s">關閉</span></button></div>
+      return `<div class="figzoom-bar"><b>${x ? labSci(x) : esc(r.taxon)}</b><span class="muted small">${r.mag ? `${esc(r.mag)} · ` : ""}${esc(r.name || "同學")}</span>${multi ? `<span class="figzoom-pos num muted">${at + 1} / ${L.length}</span>` : ""}<span class="spacer"></span><a class="btn sm" href="${esc(url(r.path))}" target="_blank" rel="noopener">${ic("expand")}<span class="hide-s">原圖</span></a><button class="btn sm primary" type="button" data-close aria-label="關閉">${ic("x")}<span class="hide-s">關閉</span></button></div>
         <div class="ovb-zoom-stage"><img src="${esc(url(r.path))}" alt=""></div>
+        ${multi ? `<button class="figzoom-go prev" type="button" data-go="-1" aria-label="上一張">${ic("chevL")}</button><button class="figzoom-go next" type="button" data-go="1" aria-label="下一張">${ic("chevR")}</button>` : ""}
         <div class="figzoom-cap">${[
           ...bullets(r.body || "").map((b) => `➢ ${esc(b)}`),
           ...(notes.get(r.id) || []).map(
             (x) => `💬 <b>${esc(x.name || "同學")}</b>：${esc(x.body)}`,
           ),
         ].join("<br>")}</div>`;
+    };
+    const fillZoom = (r) => {
+      zoom.innerHTML = zoomHTML(r);
+    };
+    function openZoom(r) {
+      closeZoom();
+      zoomAt = r;
+      zoomTok++;
+      zoom = document.createElement("div");
+      zoom.className = "figzoom ovb-zoom";
+      zoom.setAttribute("role", "dialog");
+      zoom.setAttribute("aria-modal", "true");
+      fillZoom(r);
       document.body.appendChild(zoom);
       document.documentElement.style.overflow = "hidden";
+      // 手機左右滑（綁在外框上，換內容後仍有效）
+      let sx = 0,
+        sy = 0;
+      zoom.addEventListener(
+        "touchstart",
+        (e) => {
+          sx = e.touches[0].clientX;
+          sy = e.touches[0].clientY;
+        },
+        { passive: true },
+      );
+      zoom.addEventListener(
+        "touchend",
+        (e) => {
+          if (!e.target.closest(".ovb-zoom-stage")) return;
+          const t = e.changedTouches[0],
+            dx = t.clientX - sx,
+            dy = t.clientY - sy;
+          if (Math.abs(dx) > 60 && Math.abs(dy) < 50) zoomGo(dx < 0 ? 1 : -1);
+        },
+        { passive: true },
+      );
       zoom.addEventListener("click", (e) => {
+        const g = e.target.closest("[data-go]");
+        if (g) return zoomGo(+g.dataset.go);
         if (
           e.target.closest("[data-close]") ||
           e.target.classList.contains("ovb-zoom-stage")
@@ -8501,7 +8755,12 @@
       $("[data-close]", zoom).focus();
     }
     const onKey = (e) => {
-      if (e.key === "Escape" && zoom) closeZoom();
+      if (!zoom) return;
+      if (e.key === "Escape") closeZoom();
+      else if (e.key === "ArrowLeft" || e.key === "ArrowRight") {
+        e.preventDefault();
+        zoomGo(e.key === "ArrowLeft" ? -1 : 1);
+      }
     };
     addEventListener("keydown", onKey);
     onLeave(() => removeEventListener("keydown", onKey));
