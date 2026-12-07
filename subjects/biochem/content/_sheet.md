@@ -36,7 +36,7 @@
 @fig fa-synthesis
 | | β-oxidation | 合成 |
 |---|---|---|
-| 位置 | 粒線體 | **細胞質** |
+| 位置 | 粒線體 | **細胞質**（cytosol） |
 | 載體 | CoA | **ACP** |
 | 電子 | FAD、NAD⁺ | **NADPH** |
 | 中間物 | **L** | **D** |
@@ -82,7 +82,7 @@
 @fig organ-fuel, rbc-glycolysis, cori-cycle, glucose-alanine
 | 器官 | 重點 |
 |---|---|
-| 腦 | 葡萄糖（120 g／天、20% O₂）；飢餓用**酮體**；脂肪酸過不了 BBB |
+| 腦 | 葡萄糖（120 g／天、20% O₂）；飢餓用**酮體**（ketone bodies）；脂肪酸過不了 BBB |
 | 骨骼肌 | 休息用 FA；3/4 肝醣；**無 G6Pase**；phosphocreatine |
 | 心肌 | 脂肪酸、高度有氧 |
 | 肝 | 輸出葡萄糖、酮體、VLDL；glucokinase + GLUT2 |
@@ -98,7 +98,7 @@
 - 分泌：血糖 → GLUT2 → ATP/ADP ↑ → **K-ATP 關（sulfonylurea）** → 去極化 → **Ca²⁺ 流入** → 胞吐；incretin（GLP-1、GIP）。
 - GLUT：1 紅血球／BBB、**2 肝與 β 細胞**、3 神經元、**4 肌肉脂肪（insulin）**、5 果糖。
 - Glucagon／epinephrine → cAMP → PKA：肝醣分解 ↑、糖質新生 ↑、糖解 ↓、脂解 ↑。
-- **磷酸化 → 分解**：glycogen synthase 磷酸化失活；phosphorylase 磷酸化活化。
+- **磷酸化 → 分解**（phosphorylation → catabolism）：glycogen synthase 磷酸化失活；phosphorylase 磷酸化活化。
 - **AMPK**：抑制 ACC、HMG-CoA reductase；**mTORC1**：營養充足才活化（rapamycin 抑制）。
 
 ## Leptin 與飢餓、糖尿病
@@ -139,7 +139,7 @@
 - 前驅物：**α-KG → Glu、Gln、Pro、Arg**；**3-PG → Ser → Gly、Cys**；OAA → Asp、Asn；pyruvate → Ala。
 - Cys：硫來自 **Met**、骨架來自 **Ser**（cystathionine β-synthase，PLP）；**creatine = Gly + Arg + SAM**；**taurine → 膽鹽**。
 - Heme：**Gly + succinyl-CoA**（ALA synthase，**PLP**），**粒線體完成**；分解**先脾後肝**：heme oxygenase（**CO**）→ biliverdin → bilirubin（**albumin**）→ 肝 **UDP-glucuronyltransferase**。
-- B₁₂ 中間是**鈷**、heme 是**鐵**。
+- B₁₂ 中間是**鈷**（cobalt）、heme 是**鐵**。
 
 ## 核苷酸代謝與藥物
 @ch ch22n

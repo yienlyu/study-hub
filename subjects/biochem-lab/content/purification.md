@@ -16,7 +16,7 @@
 | **疏水性（hydrophobicity）** | **疏水交互作用層析（HIC）、逆相層析（C8／C18）** | 考古有提到當誘答 |
 
 - ⚠️ 考過：四大維度**不包含**「放射性衰變速率（radioactivity decay rate）」。
-- 113 共筆另把分離法分成：**溶解度差異**（鹽析、等電點沉澱、有機溶劑、雜蛋白變性）、**吸附分離**（離子交換、親和吸附、HPLC）、**分子量分離**（透析、超濾、分子篩）。
+- 113 共筆另把分離法分成：**溶解度差異**（solubility differences）（鹽析、等電點沉澱、有機溶劑、雜蛋白變性）、**吸附分離**（離子交換、親和吸附、HPLC）、**分子量分離**（透析、超濾、分子篩）。
 
 ## 2. 離子交換層析（ion exchange chromatography）⭐⭐⭐
 
@@ -34,8 +34,8 @@
 
 | 目標蛋白質 | 用的樹脂 | 樹脂帶電 | 常見官能基 |
 |---|---|---|---|
-| **帶正電（pH < pI）** | **陽離子交換（cation exchanger）** | **負電** | CM（carboxymethyl）、SP（sulfopropyl） |
-| **帶負電（pH > pI）** | **陰離子交換（anion exchanger）** | **正電** | DEAE（diethylaminoethyl）、Q（quaternary ammonium） |
+| **帶正電（pH < pI）**（positively charged (pH < pI)） | **陽離子交換（cation exchanger）** | **負電**（negative charge） | CM（carboxymethyl）、SP（sulfopropyl） |
+| **帶負電（pH > pI）**（negatively charged (pH > pI)） | **陰離子交換（anion exchanger）** | **正電** | DEAE（diethylaminoethyl）、Q（quaternary ammonium） |
 
 - ⚠️ 名稱看的是**被抓住（被交換）的離子**，不是樹脂本身：**陽離子交換樹脂抓陽離子，所以樹脂自己帶負電**。這是最常考錯的地方。
 
@@ -78,16 +78,16 @@
 
 - **pH < pI → 帶正電 → 用陽離子交換樹脂（樹脂帶負電）**：連續兩題的題組，先問電荷再問樹脂。
 - **IMAC 三連問**：核心機制（imidazole–Ni²⁺ 配位）、固定的金屬（**Ni²⁺**）、競爭洗脫用的小分子（**imidazole**）。
-- **離子交換用鹽濃度梯度洗脫**。
+- **離子交換用鹽濃度梯度洗脫**（ion exchange: elution with a salt gradient）。
 - **四大分離維度不含放射性衰變**。
 
 ## ⚠️ 陷阱整理
 
 | 容易選錯 | 正確 |
 |---|---|
-| ✗ 陽離子交換樹脂本身帶正電 | ✓ **陽離子交換樹脂帶負電**（抓帶正電的蛋白質）；名稱指的是被交換的離子 |
+| ✗ 陽離子交換樹脂本身帶正電 | ✓ **陽離子交換樹脂帶負電**（cation-exchange resin is negatively charged）（抓帶正電的蛋白質）；名稱指的是被交換的離子 |
 | ✗ pH < pI 時蛋白質帶負電 | ✓ **pH < pI → 帶正電** |
 | ✗ IMAC 用 urea 或 SDS 洗脫 | ✓ 用**高濃度 imidazole** 競爭；urea、SDS 是變性劑 |
 | ✗ IMAC 固定的是 Ca²⁺ 或 Na⁺ | ✓ 是過渡金屬 **Ni²⁺**（或 Co²⁺） |
-| ✗ 離子交換加有機溶劑洗脫 | ✓ **鹽濃度梯度**或改變 pH |
+| ✗ 離子交換加有機溶劑洗脫 | ✓ **鹽濃度梯度**（salt gradient）或改變 pH |
 | ✗ 膠體過濾也會吸附蛋白質 | ✓ 膠體過濾**不吸附**，只靠分子篩；吸附型的是離子交換與親和層析 |

@@ -5,15 +5,15 @@
 > 📌 W14（12/10）電泳與染色還沒上，第 6–9 節先依百十三共筆與 114 考古整理，上課後再更新。
 
 ## 1. 原理 ⭐⭐⭐
-- **SDS**（sodium dodecyl sulfate，陰離子界面活性劑）讓蛋白質**變性**並包上**均勻的負電** → 電荷／質量比相同，只剩**分子量**決定移動速度。
-- 蛋白質往**正極**跑；**分子量大跑得慢、小的跑得遠**。
+- **SDS**（sodium dodecyl sulfate，陰離子界面活性劑）讓蛋白質**變性**（denaturation）並包上**均勻的負電** → 電荷／質量比相同，只剩**分子量**（molecular weight）決定移動速度。
+- 蛋白質往**正極**（anode (+)）跑；**分子量大跑得慢、小的跑得遠**。
 - **膠濃度（T%）越高、孔越小、跑得越慢**，適合分離小蛋白。
 
 ## 2. 膠的成分 ⭐⭐⭐
 | 成分 | 作用 |
 |---|---|
 | **Acrylamide** | 單體，聚合成直鏈的**主要結構**；**有神經毒性** |
-| **Bis-acrylamide**（N,N′-methylene-bisacrylamide） | **交聯劑**，連接直鏈形成網狀孔洞（沒有它膠不會凝） |
+| **Bis-acrylamide**（N,N′-methylene-bisacrylamide） | **交聯劑**（cross-linker），連接直鏈形成網狀孔洞（沒有它膠不會凝） |
 | **APS**（ammonium persulfate） | **提供自由基**，啟動聚合 |
 | **TEMED** | **催化劑**，傳遞電子、穩定自由基 |
 | SDS | 讓蛋白質變性、帶負電 |
@@ -62,15 +62,15 @@
 | 凝固 | 約 **30 分鐘** | 約 **30 分鐘** |
 
 1. 組裝：short plate 朝自己、spacer plate 在後，底部對齊夾進 casting frame，放上 casting stand；先注水測漏。
-2. **下膠**：預混液加 APS、TEMED → 輕輕顛倒混勻（不可產生氣泡）→ 放冰上（減慢聚合，爭取注膠時間）→ 注到標定線。
+2. **下膠**（separating (resolving) gel）：預混液加 APS、TEMED → 輕輕顛倒混勻（不可產生氣泡）→ 放冰上（減慢聚合，爭取注膠時間）→ 注到標定線。
 3. **上面加水壓膠**：讓膠面平整、隔絕空氣（氧氣會抑制自由基聚合）、排出氣泡（113 共筆：異丙醇效果更好）。
-4. 倒掉水 → 上膠加 APS、TEMED → 注滿到 short plate 上緣 → **插齒梳**。
+4. 倒掉水 → 上膠加 APS、TEMED → 注滿到 short plate 上緣 → **插齒梳**（insert the comb）。
 5. 凝固後取出膠片，用擦手紙包好保存。
 - 凝固不均：溫度太低或 APS／TEMED 沒混勻；有氣泡會讓色帶扭曲。
 
 ## 6. 電泳與染色（W14） ⭐⭐
 - 樣品與 **protein marker（分子量標準）**一起上樣，蛋白質往正極跑。
-- 跑完**拆膠時去掉上膠**，只染**下膠（running gel）**。
+- 跑完**拆膠時去掉上膠**（remove the stacking gel），只染**下膠（running gel）**。
 - 染色前要**用水洗膠，洗掉 SDS**：SDS 和 CBB 都帶負電會互斥，SDS 沒洗乾淨就染不上（或呈色變慢）。
 - 染劑 **Coomassie brilliant blue（CBB）**：結合**帶正電的胺基酸（Lys、Arg、His）**與疏水區。
   - **G-250 比 R-250 多兩個甲基**；兩者溶解試劑、可偵測的濃度範圍、脫色液都不同。Bradford 定量用 G-250。
@@ -128,7 +128,7 @@
 
 ## 🔥 高頻考點（114 鄭嘉雄老師部分共 43 題，是生化實驗考古最大宗）
 - **APS 提供自由基、TEMED 傳電子、acrylamide 是主結構、bis 交聯**。
-- **β-ME 打斷雙硫鍵**；**SDS 變性並給負電**；**glycerol 讓樣品下沉**。
+- **β-ME 打斷雙硫鍵**（β-ME breaks disulfide bonds）；**SDS 變性並給負電**；**glycerol 讓樣品下沉**。
 - **上膠 pH 6.8、下膠 pH 8.8、running buffer pH 8.3**；上膠濃縮、下膠分離。
 - Stacking 順序 (−) **Glycine – Protein – Chloride** (+)。
 - 染色前**水洗去 SDS**；只染 **running gel**；CBB 結合 **Lys**。
@@ -146,8 +146,8 @@
 | 容易選錯 | 正確 |
 |---|---|
 | ✗ SDS 是聚合必需的 | ✓ 聚合需要 acrylamide、bis、APS、TEMED；**SDS 不是** |
-| ✗ APS 傳遞電子 | ✓ APS **產生自由基**；TEMED 傳遞電子 |
-| ✗ 大蛋白跑得快 | ✓ **大蛋白跑得慢** |
+| ✗ APS 傳遞電子 | ✓ APS **產生自由基**（generates free radicals）；TEMED 傳遞電子 |
+| ✗ 大蛋白跑得快 | ✓ **大蛋白跑得慢**（larger proteins migrate slower） |
 | ✗ 高濃度膠跑得快 | ✓ 高濃度膠孔小、**跑得慢** |
 | ✗ 上膠 pH 8.8 | ✓ 上膠 **6.8**、下膠 **8.8** |
 | ✗ 染上膠和下膠 | ✓ 拆膠時去掉上膠，**只染下膠** |

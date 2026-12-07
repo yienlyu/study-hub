@@ -75,7 +75,7 @@
 - **Cu²⁺** 是 Biuret／Lowry／BCA 的關鍵離子；**Bradford 與離子無關**。
 - **UV 是唯一 non-destructive**；280 nm；**Thr 不能**用 UV 測（非芳香族）。
 - Bradford：**CBB（Coomassie）**、595 nm、單一步驟（「multiple-steps」是錯的）、偏好鹼性與芳香族胺基酸（**Asp 不行**）。
-- **標準曲線計算**：Y = 0.25X + 0.1、Y = 0.6 → X = 2；最佳 R² 選最接近 1 的。
+- **標準曲線計算**（standard curve calculation）：Y = 0.25X + 0.1、Y = 0.6 → X = 2；最佳 R² 選最接近 1 的。
 - 用 **ELISA reader** 讀 96 孔盤。
 
 ## 📝 出題模式

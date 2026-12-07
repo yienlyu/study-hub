@@ -10,7 +10,7 @@
   - 鹼基接在五碳糖 **C1′**；**C2′ 是 –OH → ribonucleotide（RNA）**，**–H → deoxyribonucleotide（DNA）**。
   - 聚合時新的 **NTP／dNTP 的 5′ 三磷酸**接到鏈末端的 **3′–OH**、脫掉 PPi → 鏈只能 **5′ → 3′** 延長，所以合成原料一定要是**三磷酸**。
   - **Purine（雙環）：A、G**；**pyrimidine（單環）：C、U、T**。一個 purine 配一個 pyrimidine，DNA 雙股寬度一致（A=T 兩個氫鍵、C≡G 三個）。
-- 功能：① **DNA、RNA 的原料** ② **能量載體**（主要 ATP，部分 GTP）③ **輔因子成分**：NAD、FAD、SAM（AdoMet）、**coenzyme A**，以及活化的生合成中間物（**UDP-glucose → 肝醣**、**CDP-diacylglycerol → 磷脂**）④ **第二傳訊者**：cAMP、cGMP。
+- 功能：① **DNA、RNA 的原料** ② **能量載體**（主要 ATP，部分 GTP）③ **輔因子成分**（cofactor components）：NAD、FAD、SAM（AdoMet）、**coenzyme A**，以及活化的生合成中間物（**UDP-glucose → 肝醣**、**CDP-diacylglycerol → 磷脂**）④ **第二傳訊者**（second messenger）：cAMP、cGMP。
 
 ## 2. 兩條合成路徑與 PRPP ⭐⭐
 
@@ -58,7 +58,7 @@
   - 動物做 pyrimidine 用的是**細胞質的 CPS II**（以 glutamine 為氮源）；尿素循環用的是**粒線體的 CPS I**。
   - 細菌只有一個 CPS，同時供應 arginine 與 pyrimidine；三個活性位點沿著約 100 Å 的通道排列（channeling）。
 - 步驟：carbamoyl phosphate + **aspartate** →（**aspartate transcarbamoylase, ATCase**，第一個 committed step）→ N-carbamoylaspartate →（dihydroorotase，脫水閉環）→ dihydroorotate →（dihydroorotate dehydrogenase，NAD⁺）→ **orotate** →（**orotate phosphoribosyltransferase** 接上 **PRPP**）→ **orotidylate（OMP）** →（decarboxylase 脫 CO₂）→ **UMP** →（kinase）→ **UTP** →（**CTP synthetase**，Gln 提供胺基、耗一個 ATP）→ **CTP**。
-- **真核**：前三個酵素（CPS II、ATCase、dihydroorotase）在同一條多功能蛋白 **CAD** 上。
+- **真核**（eukaryotes）：前三個酵素（CPS II、ATCase、dihydroorotase）在同一條多功能蛋白 **CAD** 上。
 - **調控（細菌）**：**ATCase 被終產物 CTP 抑制、ATP 解除抑制**。催化次單元結合受質、調節次單元結合 CTP；CTP 結合 → 構形改變傳到催化次單元 → 失活。
 
 ## 5. NMP → NDP → NTP
@@ -71,7 +71,7 @@
 
 - **Deoxyribonucleotide 由 ribonucleotide 在 C2′ 直接還原而來**；受質是 **NDP（二磷酸）**：**ADP、GDP、CDP、UDP 四種由同一個酵素處理**，**沒有 TDP**。
 - **結構（E. coli 與多數真核）**：**α₂β₂**；α₂ 是催化次單元，提供活性位點的**兩個 –SH**；β₂ 產生自由基，含**穩定的 tyrosyl radical（Tyr122）**與**雙核鐵（Fe³⁺）**輔因子。活性位點在 α、β 交界，兩邊可以同時工作。
-- **電子來源**：NADPH → **thioredoxin reductase → thioredoxin**；或 **glutathione → glutaredoxin**。用來把反應後形成雙硫鍵的兩個 –SH 還原回來。
+- **電子來源**（electron donor）：NADPH → **thioredoxin reductase → thioredoxin**；或 **glutathione → glutaredoxin**。用來把反應後形成雙硫鍵的兩個 –SH 還原回來。
 - 三種 RNR：**Class I（E. coli）需要 O₂** 再生 tyrosyl radical；Class II 用 **5′-deoxyadenosylcobalamin**（不是鐵）；Class III 在厭氧環境。
 - **調控**：每個 α 次單元有兩種調節位點。
   | 位點 | 結合 | 效果 |
@@ -97,7 +97,7 @@
 - **Purine → 尿酸**：
   - **AMP** →（**5′-nucleotidase** 去磷酸）→ adenosine →（**adenosine deaminase, ADA** 去胺）→ **inosine** →（水解）→ **hypoxanthine** + ribose →（**xanthine oxidase**）→ **xanthine** →（xanthine oxidase）→ **uric acid**。
   - **GMP** → guanosine → **guanine** →（**guanine deaminase**）→ **xanthine** → **uric acid**。
-  - **人類終產物是尿酸**；多數哺乳類再由 **urate oxidase** 分解成 **allantoin**，其他生物再往下分解。
+  - **人類終產物是尿酸**（human end product is uric acid）；多數哺乳類再由 **urate oxidase** 分解成 **allantoin**，其他生物再往下分解。
 - **Pyrimidine → 尿素**：產生 **NH₄⁺**（進尿素循環）與 CO₂，水溶性好、不會堆積。百十四共筆：單環容易完全拆解、產物可溶，所以**沒有像痛風那樣的結晶性代謝疾病**。
   - **Cytosine** 去胺 → uracil → **β-alanine** → **acetyl-CoA**。
   - **Thymine** → **β-aminoisobutyrate** → **succinyl-CoA**（進 TCA）；尿中可測到 β-aminoisobutyrate。
@@ -115,7 +115,7 @@
 
 ## 9. 痛風與 allopurinol ⭐⭐⭐
 
-- **痛風（gout）**：血液與組織**尿酸過高** → **尿酸鈉結晶**沉積在關節（發炎、疼痛）與**腎小管**。
+- **痛風（gout）**：血液與組織**尿酸過高** → **尿酸鈉結晶**沉積在關節（發炎、疼痛）與**腎小管**（renal tubule）。
 - 造成尿酸過多的酵素異常（三個常考）：
   | 異常 | 機轉 |
   |---|---|
@@ -130,12 +130,12 @@
 
 ## 10. 抗代謝藥物 ⭐⭐⭐
 
-- 癌細胞需要大量核苷酸，對核苷酸合成抑制劑比正常細胞敏感；所有**快速生長的細胞**（細菌、原生生物）都可以是標的。
+- 癌細胞需要大量核苷酸，對核苷酸合成抑制劑比正常細胞敏感；所有**快速生長的細胞**（rapidly dividing cells）（細菌、原生生物）都可以是標的。
 
 | 藥物                                             | 標的                                   | 重點                                                                                                                                |
 | ------------------------------------------------ | -------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
 | **5-Fluorouracil（5-FU）**、5-fluorodeoxyuridine | **thymidylate synthase**               | 本身不是抑制劑（**prodrug**）：經 salvage 轉成 **FdUMP**（C5 多一個 F）→ 與酵素卡死、**mechanism-based inactivation（自殺性抑制）** |
-| **Methotrexate**                                 | **DHFR**（人）                         | folate 類似物、**競爭性抑制**；親和力約為 DHF 的 **100 倍**                                                                         |
+| **Methotrexate**                                 | **DHFR**（人）                         | folate 類似物、**競爭性抑制**（competitive inhibition）；親和力約為 DHF 的 **100 倍**                                                                         |
 | **Aminopterin**                                  | DHFR                                   | 作用同 methotrexate                                                                                                                 |
 | **Trimethoprim**                                 | **細菌 DHFR**                          | 結合細菌酵素比哺乳類好約 **100,000 倍**；治療泌尿道、中耳炎（Hitchings、Elion 開發）                                                |
 | Pemetrexed（Alimta）、Tomudex、Thymitaq          | thymidylate synthase（葉酸輔酶類似物） | 百十三共筆補充                                                                                                                      |
@@ -147,7 +147,7 @@
 
 ## 百十三共筆對照
 
-- **化療與抗病毒藥分類表**：百十三共筆（參考百十一共筆）列了 AZT 系列（ddC、ddI、3TC、d4T）、抗 HSV（acyclovir、ganciclovir、araA）、araC、葉酸類似物（pemetrexed、Tomudex、Thymitaq）、purine analog（6-MP、6-thioguanine、formycin B），並註明「老師上課未提及」；百十四共筆的藥物段只寫 **5-FU／5-FdUrd** 與 **methotrexate、aminopterin、trimethoprim** 兩類。上表其餘藥物來自 slides p41–45 與百十三共筆。
+- **化療與抗病毒藥分類表**（chemotherapy and antiviral drug classes）：百十三共筆（參考百十一共筆）列了 AZT 系列（ddC、ddI、3TC、d4T）、抗 HSV（acyclovir、ganciclovir、araA）、araC、葉酸類似物（pemetrexed、Tomudex、Thymitaq）、purine analog（6-MP、6-thioguanine、formycin B），並註明「老師上課未提及」；百十四共筆的藥物段只寫 **5-FU／5-FdUrd** 與 **methotrexate、aminopterin、trimethoprim** 兩類。上表其餘藥物來自 slides p41–45 與百十三共筆。
 - **IMP 合成的記憶重點**、**AMP／GMP 圖常考**、**RNR 三種位點**（activity、primary regulation、substrate specificity）：兩屆共筆寫法相同。
 - **PRPP synthetase 的 feedback**：兩屆共筆的調控表都只寫 **ADP**；痛風段落兩屆都寫 ADP、GDP 皆有負回饋。
 
@@ -207,7 +207,7 @@
 
 1. **Ribonucleotide reductase**（約 7 題）：一個酵素還原四種 NDP；**dATP 抑制**；TDP、dADP 不是受質。
 2. **dTMP 合成**（約 6 題）：thymidylate synthase + **5,10-methylene-THF** + DHFR；thymidine kinase 不需要。
-3. **藥物標的**（約 10 題）：5-FU → thymidylate synthase；methotrexate、aminopterin、trimethoprim → DHFR；AZT → 反轉錄酶、prodrug；ganciclovir → HSV thymidine kinase；allopurinol → xanthine oxidase。
+3. **藥物標的**（drug target）（約 10 題）：5-FU → thymidylate synthase；methotrexate、aminopterin、trimethoprim → DHFR；AZT → 反轉錄酶、prodrug；ganciclovir → HSV thymidine kinase；allopurinol → xanthine oxidase。
 4. **痛風、Lesch-Nyhan、SCID**（約 10 題）：哪個酵素缺乏、會不會造成痛風、SCID 是 dATP 抑制 RNR。
 5. **Purine 環的原料**：glycine、glutamine、aspartate；**asparagine 不是**；IMP 是第一個 purine 核苷酸、purinosome。
 6. **ATCase／CTP synthetase** 是 pyrimidine 最受調控的酵素。

@@ -2760,9 +2760,9 @@
           ${
             m.labId && (!P || P.card.lab)
               ? `<a class="card next-card feature" href="#/s/${sid}/sheet/lab">
-            <span class="eyebrow">${ic("target")}跑台圖片練習</span><h3>看標本寫學名</h3><p>蟲卵以外的實體標本：蟲體、幼蟲、體節、原蟲、節肢動物、中間宿主，加上 109 成蟲線上考試的照片。屬名可縮寫、部分寫 spp.。</p><span class="go">開始 ${ic("arrowR")}</span></a>
+            <span class="eyebrow">${ic("target")}跑台圖片練習</span><h3>看標本答選擇題</h3><p>蟲卵以外的實體標本：蟲體、幼蟲、體節、原蟲、節肢動物、中間宿主，加上 109 成蟲線上考試的照片。和考試一樣全部選擇題、一台兩題（學名＋生活史）。</p><span class="go">開始 ${ic("arrowR")}</span></a>
           <a class="card next-card feature" href="#/s/${sid}/sheet/ova">
-            <span class="eyebrow">${ic("search")}混合蟲卵圖片練習</span><h3>找蟲卵寫學名</h3><p>獨立一場考試，只考蟲卵。可手寫或選擇題，答完附判斷方式與觀念圖。</p><span class="go">開始 ${ic("arrowR")}</span></a>`
+            <span class="eyebrow">${ic("search")}混合蟲卵圖片練習</span><h3>找蟲卵寫學名</h3><p>獨立一場考試，只考蟲卵，全部手寫學名。答完附判斷方式與觀念圖。</p><span class="go">開始 ${ic("arrowR")}</span></a>`
               : ""
           }
           <a class="card next-card" href="#/s/${sid}/analysis">
@@ -6982,16 +6982,17 @@
     const st = lab ? lab.station.filter(hit) : [],
       ov = lab ? lab.ova.filter(hit) : [];
     const ovaT = lab ? tx.filter((t) => lab.ovaList.includes(t)) : [];
-    const photos = (arr, mode) =>
+    // 混合蟲卵依學名分開：蛔蟲受孕卵 (f) 和未受孕卵 (uf) 是學名表上兩種不同的卵，各自一區
+    const photos = (arr, mode, t) =>
       arr.length
-        ? `<section class="card wp-sec"><h2>${mode === "ova" ? "混合蟲卵練習照片" : "跑台練習照片"}<span class="muted num"> ${arr.length}</span></h2>
+        ? `<section class="card wp-sec"><h2>${mode === "ova" ? "混合蟲卵練習照片" : "跑台練習照片"}${t ? `：<span class="sci">${labSci(lab.taxa[t])}</span> ${esc(lab.taxa[t].zh)}` : ""}<span class="muted num"> ${arr.length}</span></h2>
           <div class="wp-photos" data-sid="${esc(sid)}" data-zoom-group>${arr
             .map(
               (it) =>
                 `<button type="button" class="wp-photo" data-zoom="lab:${esc(it.id)}" aria-label="放大照片"><img src="${esc(subj.path)}/${esc(it.src)}" width="${it.w}" height="${it.h}" loading="lazy" decoding="async" alt="">${it.stage ? `<span>${esc(it.stage)}</span>` : ""}</button>`,
             )
             .join("")}</div>
-          <div class="toolbar" style="margin-top:12px"><a class="btn sm accent" href="#/s/${sid}/sheet/${mode === "ova" ? "ova" : "lab"}?${qs({ play: 1, ids: arr.map((it) => it.id).join(",") })}">${ic("target")}只練這隻的 ${arr.length} 張</a></div>
+          <div class="toolbar" style="margin-top:12px"><a class="btn sm accent" href="#/s/${sid}/sheet/${mode === "ova" ? "ova" : "lab"}?${qs({ play: 1, ids: arr.map((it) => it.id).join(",") })}">${ic("target")}只練${t ? "這種卵" : "這隻"}的 ${arr.length} 張</a></div>
         </section>`
         : "";
     const isUnsure = unsure.has(w.id);
@@ -7017,7 +7018,11 @@
             : ""
         }
         ${photos(st, "station")}
-        ${photos(ov, "ova")}
+        ${
+          new Set(ov.flatMap((it) => labTaxa(lab, it).filter((t) => tx.includes(t)))).size > 1
+            ? tx.map((t) => photos(ov.filter((it) => labTaxa(lab, it).includes(t)), "ova", t)).join("")
+            : photos(ov, "ova")
+        }
         <nav class="wp-pn noprint" aria-label="上一隻、下一隻">
           <a class="card" href="#/s/${sid}/sheet/worms/${esc(prev.id)}${q.g ? `?${qs({ g: q.g })}` : ""}"><span class="eyebrow">${ic("chevL")}上一隻</span><b>${esc(prev.zh)}</b><i class="muted small">${esc(prev.sci)}</i></a>
           <a class="card" href="${back}"><span class="eyebrow">${ic("cards")}</span><b>回蟲卡列表</b></a>
@@ -7306,8 +7311,8 @@
       label: "跑台",
       icon: "target",
       h: "跑台：看標本答選擇題",
-      lede: "看顯微鏡下的實體標本答選擇題。",
-      rule: "跑台考的是<b>選擇題</b>：看顯微鏡下的實體標本（蟲體、幼蟲、體節、原蟲、節肢動物、中間宿主；寄生蟲蟲卵歸混合蟲卵）作答。選完學名後會附詳解：怎麼從照片判斷、和相似的蟲怎麼分辨。",
+      lede: "看顯微鏡下的實體標本答選擇題，一台兩題。",
+      rule: "跑台全部是<b>選擇題</b>，<b>一台顯微鏡兩題</b>：看顯微鏡下的實體標本（蟲體、幼蟲、體節、原蟲、節肢動物、中間宿主；寄生蟲蟲卵歸混合蟲卵）作答。選完學名後會附詳解：怎麼從照片判斷、和相似的蟲怎麼分辨。",
       srcs: [
         ["deck", "上課圖檔"],
         ["exam", "考古照片"],
@@ -7319,7 +7324,7 @@
       icon: "search",
       h: "混合蟲卵：找蟲卵寫學名",
       lede: "在玻片裡找蟲卵寫學名，和跑台是不同場考試。",
-      rule: "作答後會附判斷方式和這種卵的觀念圖。",
+      rule: "考試全部<b>手寫學名</b>，練習也只用手寫。作答後會附判斷方式和這種卵的觀念圖。",
       srcs: [
         ["exam", "考古玻片照"],
         ["atlas", "Mixed ova 圖譜"],
@@ -7332,7 +7337,7 @@
   // 跑台題型：老師說跑台常不問「這是什麼」，而是問生活史（中間宿主、感染期、診斷期、疾病名稱…）
   const LAB_QT = { mix: "學名＋生活史", name: "只考學名", cyc: "只考生活史" };
   const LAB_QT_NOTE = {
-    mix: "先選學名，再答一題生活史選擇題。",
+    mix: "和考試一樣一台兩題：先選學名，再答一題生活史。",
     name: "只選學名。",
     cyc: "不問學名，直接問生活史：中間宿主、最終宿主、感染期、寄生部位、診斷、疾病名稱，或中間宿主帶什麼蟲、節肢動物傳什麼病，也可能問照片是哪一期。",
   };
@@ -7388,14 +7393,8 @@
     ]);
   }
   const LAB_ABC = "ABCDE";
-  const labAm = (mode, q) =>
-    mode === "station"
-      ? q.am === "write"
-        ? "write"
-        : "mc"
-      : q.am === "mc"
-        ? "mc"
-        : "write";
+  // 作答方式跟考試一樣：跑台全部選擇題、混合蟲卵全部手寫（2026-12-07 使用者確認；舊網址的 am= 一律忽略）
+  const labAm = (mode) => (mode === "station" ? "mc" : "write");
   // 混合蟲卵選擇題：學名表 25 種裡取 4 個干擾，優先同類別（線蟲／吸蟲／絛蟲）
   function labOvaOpts(lab, t) {
     const ids = lab.ovaList.filter(
@@ -7409,18 +7408,6 @@
       ...[...same.slice(0, 3), ...other, ...same.slice(3)].slice(0, 4),
     ]);
   }
-  // 跑台作答方式：考試是選擇題（預設），也可以切成手寫學名、生活史自己對答案
-  const LAB_AM = { mc: "選擇題", write: "手寫" };
-  const LAB_AM_NOTE = {
-    mc: "選擇題：學名 5 選 1、生活史 4 選 1，選完自動對答案。",
-    write:
-      "手寫學名（送出後自動判分，寫法有爭議可以按「我其實答對了」），生活史寫完自己對答案。",
-  };
-  const LAB_AM_NOTE_OVA = {
-    write:
-      "手寫學名，和考試一樣；送出後自動判分，寫法有爭議可以按「我其實答對了」。",
-    mc: "選擇題：從學名表 25 種裡 5 選 1（同類別的卵優先當干擾選項），一張照片有好幾顆標號的卵就每顆各選一次。",
-  };
   const labSrcOf = (it) =>
     it.exam
       ? "exam"
@@ -8137,8 +8124,7 @@
         : xs.join(",");
     const src = srcStr(srcSet);
     const qt = mode === "station" ? (LAB_QT[q.qt] ? q.qt : "mix") : "name";
-    // 作答方式：跑台預設選擇題；混合蟲卵考試是手寫，預設手寫、可切成選擇題
-    const am = labAm(mode, q);
+    const am = labAm(mode);
     const pick = (o = {}) => {
       const gg = o.g ?? g,
         ss = srcParse(o.src ?? src);
@@ -8159,12 +8145,12 @@
       return runLab(subj, lab, pool, q, missKey);
     }
     const href = (o) =>
-      `#/s/${sid}/sheet/${labTab(mode)}?${qs({ g, src, qt: q.qt || "", am: q.am || "", sz: q.sz || "", ...o })}`;
+      `#/s/${sid}/sheet/${labTab(mode)}?${qs({ g, src, qt: q.qt || "", sz: q.sz || "", ...o })}`;
     const groups = lab.groups.filter((x) =>
       all.some((it) => labGroupOf(lab, it) === x),
     );
     const chip = (key, val, label, n) =>
-      `<a class="chip" href="${href({ [key]: val })}"${{ g, src, qt, am: mode === "ova" ? (am === "mc" ? "mc" : "") : am === "write" ? "write" : "", sz: q.sz === "0" ? "0" : "" }[key] === val ? ' aria-current="true"' : ""}>${esc(label)}${n == null ? "" : `<span class="n">${n}</span>`}</a>`;
+      `<a class="chip" href="${href({ [key]: val })}"${{ g, src, qt, sz: q.sz === "0" ? "0" : "" }[key] === val ? ' aria-current="true"' : ""}>${esc(label)}${n == null ? "" : `<span class="n">${n}</span>`}</a>`;
     const pool = pick();
     const missN = all.filter((it) => miss.has(it.id)).length;
     // 答案範圍：混合蟲卵＝學名表 25 種；跑台＝圖檔裡出現的所有學名，依類別
@@ -8202,18 +8188,12 @@
           <div class="lab-filter"><span class="eyebrow">類別</span><div class="chips">${chip("g", "", "全部", pick({ g: "" }).length)}${groups.map((x) => chip("g", x, x, pick({ g: x }).length)).join("")}${missN ? chip("g", "miss", "答錯過", pick({ g: "miss" }).length) : ""}</div></div>
           ${
             mode === "ova"
-              ? `<div class="lab-filter"><span class="eyebrow">作答方式</span><div class="chips">${chip("am", "", "手寫")}${chip("am", "mc", "選擇題")}</div><p class="muted lab-qt-note">${esc(LAB_AM_NOTE_OVA[am])}</p></div>`
+              ? ""
               : ""
           }
           ${
             mode === "station"
-              ? `<div class="lab-filter"><span class="eyebrow">作答方式</span><div class="chips">${Object.entries(
-                  LAB_AM,
-                )
-                  .map(([k, x]) => chip("am", k === "mc" ? "" : k, x))
-                  .join(
-                    "",
-                  )}</div><p class="muted lab-qt-note">${esc(LAB_AM_NOTE[am])}</p></div><div class="lab-filter"><span class="eyebrow">題型</span><div class="chips">${Object.entries(
+              ? `<div class="lab-filter"><span class="eyebrow">題型</span><div class="chips">${Object.entries(
                   LAB_QT,
                 )
                   .map(([k, x]) => chip("qt", k, x))
@@ -8904,7 +8884,7 @@
     const sid = subj.meta.id;
     const mode = LAB_MODE[q.mode] ? q.mode : "station";
     const qt = mode === "station" ? (LAB_QT[q.qt] ? q.qt : "mix") : "name";
-    const back = `#/s/${sid}/sheet/${labTab(mode)}?${qs({ g: q.g || "", src: q.from === "cdc" ? "cdc" : q.src || "", qt: q.qt || "", am: q.am || "", sz: q.sz || "" })}`;
+    const back = `#/s/${sid}/sheet/${labTab(mode)}?${qs({ g: q.g || "", src: q.from === "cdc" ? "cdc" : q.src || "", qt: q.qt || "", sz: q.sz || "" })}`;
     if (!pool.length) {
       render(
         emptyState(
@@ -8922,7 +8902,7 @@
       pool = pool.filter((_, k) => cycs[k]);
       cycs = cycs.filter(Boolean);
     }
-    const mc = labAm(mode, q) === "mc";
+    const mc = labAm(mode) === "mc";
     // 選擇題選項：每個標號一組（跑台一張照片只有一個答案；混合蟲卵工作坊的照片可能有好幾顆標號的卵）
     const nameOpts = pool.map((it) =>
       !mc
@@ -9279,7 +9259,7 @@
       const t = tally();
       const bad = pool.filter((_, k) => done(S.res[k]) && !S.res[k].ok);
       const again = (o) =>
-        `#/s/${sid}/sheet/${labTab(mode)}?${qs({ g: q.g || "", src: q.from === "cdc" ? "cdc" : q.src || "", qt: q.qt || "", am: q.am || "", sz: q.sz || "", n: q.n || "", play: 1, ...o })}`;
+        `#/s/${sid}/sheet/${labTab(mode)}?${qs({ g: q.g || "", src: q.from === "cdc" ? "cdc" : q.src || "", qt: q.qt || "", sz: q.sz || "", n: q.n || "", play: 1, ...o })}`;
       render(`<div class="wrap"><div class="result">
         <div class="card result-hero">
           <div class="score-ring" style="--p:${pct(t.y, t.y + t.n)}"><div><b>${t.y}<small style="font-size:.4em"> / ${t.y + t.n}</small></b><span>答對</span></div></div>
