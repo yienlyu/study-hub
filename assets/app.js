@@ -3786,11 +3786,11 @@
       clearTimeout(gameTimer);
       $("#gmDrop").hidden = true;
     };
-    // 達標後每次檢查 1/50 的機率冒出來（計時每 30 秒一次、答題每題一次）
+    // 達標後每次檢查 1/500 的機率冒出來（計時每 30 秒一次、答題每題一次）
     const gameRoll = () => {
       const g = $("#gmDrop");
       if (!g || !g.hidden || location.hash.startsWith("#/play")) return;
-      if ((used >= GAME_AFTER || done > GAME_Q) && Math.random() < 1 / 50) {
+      if ((used >= GAME_AFTER || done > GAME_Q) && Math.random() < 1 / 500) {
         g.hidden = false;
         // 30 秒沒點就自己收起來（不重新計，之後還可能再冒出來）
         clearTimeout(gameTimer);
