@@ -4,7 +4,7 @@
 
 > 📑 依**百十四共筆 W9-2**、2026 講義「[講義] PicornaV & CoV」與百十三共筆 W9-2 整理。
 >
-> 百十四共筆標注的課堂輕重：**pocket antigen／viral receptor 老師「迅速帶過」**、**抗病毒藥物發展（Pleconaril、Enviroxime、AG-7404）老師直接跳過**；台灣曾用的 COVID 疫苗種類是共筆補充，老師沒講、「應該不會考」。
+> 百十四共筆標注的課堂輕重：**pocket antigen／viral receptor 老師迅速帶過**、**抗病毒藥物發展（Pleconaril、Enviroxime、AG-7404）老師直接跳過**；台灣曾用的 COVID 疫苗種類是共筆補充，老師沒講、應該不會考。
 
 ## 1. RNA 病毒先放對位置
 
