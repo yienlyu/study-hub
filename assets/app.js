@@ -6982,10 +6982,31 @@
     const st = lab ? lab.station.filter(hit) : [],
       ov = lab ? lab.ova.filter(hit) : [];
     const ovaT = lab ? tx.filter((t) => lab.ovaList.includes(t)) : [];
+    // 混合蟲卵練習照片的說明＝和考試詳解同一份蟲卵特徵（示意圖＋判斷方式＋分辨重點）
+    const ovaFeat = (ts) => {
+      const md = (v) => inlineMd(esc(v));
+      const body = ts
+        .map((t) => {
+          const x = lab.taxa[t];
+          if (!x?.ovaTip) return "";
+          return (
+            labEggConcept(lab, t, { full: true }) ||
+            `<div class="egg-card"><figcaption><div class="egg-name"><span class="sci">${labSci(x)}</span><span class="zh">${esc(x.zh)}</span>${x.eggTxt ? `<span class="muted num">${esc(x.eggTxt)}</span>` : ""}</div>
+              <p class="egg-key">${md(x.ovaTip.key)}</p>
+              <p><span class="pill line">判斷方式</span>${md(x.ovaTip.how)}</p>
+              ${x.ovaTip.vs ? `<p><span class="pill line">分辨重點</span>${md(x.ovaTip.vs)}</p>` : ""}</figcaption></div>`
+          );
+        })
+        .join("");
+      return body
+        ? `<p class="muted small">蟲卵特徵（和考試詳解同一份）：對著下面的照片看。</p><div class="egg-grid">${body}</div>`
+        : "";
+    };
     // 混合蟲卵依學名分開：蛔蟲受孕卵 (f) 和未受孕卵 (uf) 是學名表上兩種不同的卵，各自一區
     const photos = (arr, mode, t) =>
       arr.length
         ? `<section class="card wp-sec"><h2>${mode === "ova" ? "混合蟲卵練習照片" : "跑台練習照片"}${t ? `：<span class="sci">${labSci(lab.taxa[t])}</span> ${esc(lab.taxa[t].zh)}` : ""}<span class="muted num"> ${arr.length}</span></h2>
+          ${mode === "ova" ? ovaFeat(t ? [t] : [...new Set(arr.flatMap((it) => labTaxa(lab, it).filter((k) => tx.includes(k) && lab.ovaList.includes(k))))]) : ""}
           <div class="wp-photos" data-sid="${esc(sid)}" data-zoom-group>${arr
             .map(
               (it) =>

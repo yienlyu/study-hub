@@ -7797,6 +7797,10 @@ body.cbt-on .gm-drop {
   gap: 12px;
   margin-top: 10px;
 }
+/* 蟲卡的混合蟲卵說明：只有一兩種卵時讓它撐滿整列，不要留一大塊空白 */
+.wp-sec .egg-grid {
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
 .egg-card {
   margin: 0;
   padding: 12px;
