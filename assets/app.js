@@ -1711,18 +1711,23 @@
   const figHint = () =>
     `<span class="hint"><i></i>虛線底線的名詞可以${IS_TOUCH ? "點一下" : "滑過"}看說明</span>`;
   const isSlide = (f) => f?.type === "slide";
+  // url：不是上課 slides、而是外部來源（例如 YouTube 影片截圖）的圖，說明列附來源連結
   const figLabel = (f) =>
     isSlide(f)
       ? f.nosrc
         ? "Photo"
-        : `Slides · p.${f.page}`
+        : f.url
+          ? esc(f.deck || "Source")
+          : `Slides · p.${f.page}`
       : `Fig. ${pad2(f.n)}`;
   const slideImg = (subj, f, cls = "") =>
-    `<img class="${cls}" src="${esc(subj.path)}/${esc(f.src)}" width="${f.w || 1400}" height="${f.h || 788}" loading="lazy" decoding="async" alt="${esc(`上課投影片：${f.title}（${f.deck} 第 ${f.page} 頁）`)}">`;
+    `<img class="${cls}" src="${esc(subj.path)}/${esc(f.src)}" width="${f.w || 1400}" height="${f.h || 788}" loading="lazy" decoding="async" alt="${esc(f.url ? `${f.title}（圖片來源：${f.deck || f.url}）` : `上課投影片：${f.title}（${f.deck} 第 ${f.page} 頁）`)}">`;
   const slideCaption = (f) =>
     f.nosrc
       ? esc(f.caption || "")
-      : `${f.caption ? `${f.caption} ` : ""}<span class="src">出自上課 slides <span class="mono">${esc(f.deck)}</span> page ${esc(f.page)}</span>`;
+      : f.url
+        ? `${f.caption ? `${f.caption} ` : ""}<span class="src">圖片來源：<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.deck || f.url)}</a></span>`
+        : `${f.caption ? `${f.caption} ` : ""}<span class="src">出自上課 slides <span class="mono">${esc(f.deck)}</span> page ${esc(f.page)}</span>`;
   function figureHTML(subj, id) {
     const f = subj.figById?.[id];
     if (!f) return "";
@@ -2868,7 +2873,9 @@
     else {
       const slides =
         tab === "slides"
-          ? (subj.figs || []).filter((f) => isSlide(f) && f.chapter === cid)
+          ? (subj.figs || []).filter(
+              (f) => isSlide(f) && !f.url && f.chapter === cid,
+            )
           : [];
       const strip = slides.length
         ? `<section class="slide-strip" data-sid="${esc(sid)}" aria-label="本章上課 slides 圖"><div class="section-head" style="margin-bottom:12px"><div><div class="eyebrow">上課 slides 重點圖 · ${slides.length} 張</div></div><a class="small" href="#/s/${sid}/sheet/figs">全部觀念圖 →</a></div>
@@ -6746,7 +6753,7 @@
     const slide = isSlide(F);
     return `<article class="card fig-card${slide ? " is-slide" : ""}" data-sid="${esc(sid)}">
               <button type="button" class="thumb" data-zoom="${esc(f.id)}" aria-label="放大「${esc(f.title)}」" style="pointer-events:auto;border:0;cursor:zoom-in;width:100%">${slide ? slideImg(subj, F) : `<div class="fig-body loading" data-src="${esc(f.id)}" style="padding:0;overflow:hidden;width:100%;height:100%"></div>`}</button>
-              <div class="meta"><span class="eyebrow">${figLabel(F)}${slide ? ` · ${esc(F.deck.split(" ")[0])}` : ""}</span><b>${esc(f.title)}</b></div>
+              <div class="meta"><span class="eyebrow">${figLabel(F)}${slide && !F.url ? ` · ${esc(F.deck.split(" ")[0])}` : ""}</span><b>${esc(f.title)}</b></div>
               <div class="foot">${slide ? `<a href="#/s/${sid}/c/${f.chapter}/slides">本章上課重點</a>` : `<a href="#/s/${sid}/c/${f.chapter}/summary?${qs({ find: f.title })}">在章節裡看</a>`}${(
                 f.topics || []
               )
@@ -10870,7 +10877,17 @@
       });
       for (const f of s.figs || [])
         items.push(
-          isSlide(f)
+          f.url
+            ? {
+                // 外部來源的圖（例如 YouTube 截圖）放在上課重點分頁的內文裡
+                g: "觀念圖",
+                icon: "image",
+                t: `${f.title}（${f.deck || "外部圖解"}）`,
+                s: s.chMap[f.chapter]?.title || "",
+                href: `#/s/${sid}/c/${f.chapter}/slides?${qs({ find: f.title })}`,
+                k: `${f.keywords || ""} ${(f.topics || []).join(" ")}`,
+              }
+            : isSlide(f)
             ? {
                 g: "觀念圖",
                 icon: "slides",

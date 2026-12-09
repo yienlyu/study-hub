@@ -291,6 +291,8 @@
 | RSV | 嬰兒致命呼吸道感染第一名；A 株重症；ribavirin、palivizumab；台灣 RSV 疫苗與單株抗體補助 |
 | hMPV、tripledemic | 兒童普通感冒 15%；免疫負債 |
 
+<div data-fig="influenza-drift-shift"></div>
+
 ## 🎙️ 上課錄影重點
 
 - 兩段錄影（-1 約 47 分、-2 約 47 分）已上架，**還沒有逐字稿**；逐字稿出現後再補老師口頭提點的考點。

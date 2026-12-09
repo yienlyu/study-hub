@@ -1708,5 +1708,22 @@
   ],
   "keywords": "type I hypersensitivity IgE FcεRI mast cell basophil degranulation histamine leukotriene Th2 IL-4 IL-5 eosinophil sensitization",
   "caption": "第一次只是<strong>致敏</strong>（IgE 掛上 mast cell），第二次同一過敏原<strong>交聯 IgE</strong>才去顆粒發作；IL-4 管 IgE、IL-5 管 eosinophil。"
+ },
+ {
+  "id": "influenza-drift-shift",
+  "chapter": "ortho-paramyxo",
+  "title": "流感抗原變異：drift vs shift",
+  "topics": [
+   "antigenic drift vs shift",
+   "流感 A／B／C 對照"
+  ],
+  "keywords": "influenza antigenic drift shift reassortment segmented negative RNA RNA-dependent RNA polymerase H1N1 H3N2 H3N1 swine flu pig mixing vessel pandemic seasonal vaccine",
+  "caption": "左：(−) RNA 靠沒有校對能力的 <strong>RNA-dependent RNA polymerase</strong> 複製 → HA／NA 點突變累積，原本的抗體認不得 → <strong>drift</strong>，造成季節性流行，所以<strong>疫苗每年換</strong>。右：基因體<strong>分段</strong>，兩株同時感染一個細胞時片段互換（<strong>reassortment</strong>，例 H1N1＋H3N2 → H3N1）→ <strong>shift</strong>，可造成大流行；<strong>只有 A 型</strong>（鳥、豬、馬、人都有），常在<strong>豬</strong>體內混合（swine flu）。B 型只有 drift。",
+  "type": "slide",
+  "src": "figures/slides/influenza-drift-shift.webp",
+  "deck": "YouTube",
+  "url": "https://www.youtube.com/watch?v=dUYIUFlsEJ8",
+  "w": 1400,
+  "h": 881
  }
 ]
