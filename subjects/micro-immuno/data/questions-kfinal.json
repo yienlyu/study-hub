@@ -8557,5 +8557,1267 @@
       "108 期末考古"
     ],
     "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k113-w16-01",
+    "source": "113 考古",
+    "section": "耐受性與自體免疫疾病、移植免疫和排斥",
+    "num": 1,
+    "chapter": "transplant",
+    "type": "mcq",
+    "stem": "For blood transfusion，which component(s) will be involved?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Antibody"
+      },
+      {
+        "k": "B",
+        "t": "A/B antigen"
+      },
+      {
+        "k": "C",
+        "t": "Complement"
+      },
+      {
+        "k": "D",
+        "t": "All of the above"
+      },
+      {
+        "k": "E",
+        "t": "None of the above"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "（114 考古組詳解）\n本題以 ABO 不相容的紅血球輸血為前提。受血者原有的抗 A 或抗 B 抗體（多為 IgM）與供血者紅血球上相應的 A 或 B 抗原結合，啟動古典補體路徑，形成膜攻擊複合體（MAC），可造成血管內溶血，因此選 (D)。相容輸血不一定會引發這項反應。",
+    "topics": [
+      "耐受性與自體免疫疾病、移植免疫和排斥"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
+  },
+  {
+    "id": "k113-w16-02",
+    "source": "113 考古",
+    "section": "耐受性與自體免疫疾病、移植免疫和排斥",
+    "num": 2,
+    "chapter": "transplant",
+    "type": "mcq",
+    "stem": "Please identify the drugs specifically designed for targeting calcineurin-NFAT pathway to inhibit T cell activation and proliferation.",
+    "options": [
+      {
+        "k": "A",
+        "t": "Cyclosporin A"
+      },
+      {
+        "k": "B",
+        "t": "Fingolimod"
+      },
+      {
+        "k": "C",
+        "t": "Rapamycin"
+      },
+      {
+        "k": "D",
+        "t": "Corticosteroid"
+      },
+      {
+        "k": "E",
+        "t": "None of the above"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "（114 考古組詳解）\n(A) Cyclosporin A 與 cyclophilin 結合，Tacrolimus 與 FKBP12 結合。兩種藥物形成的複合體都能抑制 calcineurin 的磷酸酶活性，使 NFAT 維持磷酸化，較難進入細胞核啟動 IL-2 轉錄，因而抑制 T 細胞增生。\n＊Immunophilin 為一種 Peptidyl-prolyl isomerases（真核、原核細胞都有），能將含有 Proline 的肽鍵作順反（cis-trans）互相轉換，藉此改變蛋白質的立體結構和功能。Immunophilin 常作為免疫抑制劑的標靶，主要分為 2 個家族：Cyclosporin-binding cyclophilins 和 FK506-binding proteins（FKBPs），前者中的 Cyclophilin A 會和 Cyclosporin A 結合，後者中的 FKBP12 則會和Tacrolimus（FK506）結合，兩種複合體都會再和 Calcineurin 結合，抑制 Calcineurin 的磷酸酶活性\n(B) Fingolimod 的結構與 sphingosine 相似，經磷酸化後形成活性型 fingolimod-P。它與淋巴球上的 S1P₁ 受體結合，使受體內化、細胞對 S1P 濃度梯度的反應降低。部分淋巴球因此滯留在淋巴結，進入血液循環的數量減少。\n\n(C) Rapamycin 與 FKBP12 結合後，主要抑制 mTOR complex 1（mTORC1）的訊號傳遞，使 T細胞對生長訊號的增殖反應下降，並可促進細胞自噬。\n\n(D) 糖皮質類固醇（glucocorticoids）與細胞內的糖皮質類固醇受體結合，調控基因轉錄，可減少多種發炎性細胞激素的表現。這是其廣泛抗發炎及免疫抑制作用的主要機制。",
+    "topics": [
+      "耐受性與自體免疫疾病、移植免疫和排斥"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
+  },
+  {
+    "id": "k113-w16-03",
+    "source": "113 考古",
+    "section": "耐受性與自體免疫疾病、移植免疫和排斥",
+    "num": 3,
+    "chapter": "transplant",
+    "type": "mcq",
+    "stem": "Please answer how to dissect the possibility of graft-vs-host disease by using which method(s).",
+    "options": [
+      {
+        "k": "A",
+        "t": "MLR"
+      },
+      {
+        "k": "B",
+        "t": "NMR"
+      },
+      {
+        "k": "C",
+        "t": "PCR"
+      },
+      {
+        "k": "D",
+        "t": "All of the above"
+      },
+      {
+        "k": "E",
+        "t": "None of the above"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "（114 考古組詳解）\n(A) 移植物抗宿主病（GVHD）發生時，供者的免疫細胞會攻擊受者組織。若要評估這個方向的異體反應，可用單向混合淋巴球反應（Mixed Lymphocyte Reaction，MLR），觀察供者 T 細胞受到受者抗原呈現細胞刺激後的增殖情形。\n＊經典 MLR 以反應細胞增殖為讀出，可用氚標記胸苷（³H-thymidine）的摻入量反映 DNA 合成。以 ⁵¹Cr 釋放量衡量標的細胞裂解，則屬於細胞毒性試驗。\n(B) NMR（Nuclear Magnetic Resonance）主要是用在分析分子結構，而若應用到醫學上的MRI，則可作為一種評估腦部或身體內部的方法（類似 CT）\n(C) PCR 可用於 HLA 基因分型，有助於評估供受者配對及 GVHD 風險。若問題限定為「直接測量供者 T 細胞異體反應的功能試驗」，以 (A) 最合適。實際是否發生 GVHD，不能只憑單一項 MLR 或 HLA 檢驗判斷。",
+    "topics": [
+      "耐受性與自體免疫疾病、移植免疫和排斥"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
+  },
+  {
+    "id": "k113-w16-04",
+    "source": "113 考古",
+    "section": "耐受性與自體免疫疾病、移植免疫和排斥",
+    "num": 4,
+    "chapter": "transplant",
+    "type": "mcq",
+    "stem": "For pregnancy, which component(s) would be involved in immune tolerance：",
+    "options": [
+      {
+        "k": "A",
+        "t": "Neurokinin B"
+      },
+      {
+        "k": "B",
+        "t": "IDO"
+      },
+      {
+        "k": "C",
+        "t": "IL-10"
+      },
+      {
+        "k": "D",
+        "t": "All of the above"
+      },
+      {
+        "k": "E",
+        "t": "None of the above"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "（114 考古組詳解）\n免疫耐受（immune tolerance）是對特定抗原的免疫不反應。在母胎界面，IL-10 能抑制發炎反應，IDO 則催化色胺酸分解，局部代謝變化可限制 T 細胞增殖。研究另在胎盤發現經磷酸膽鹼修飾的 Neurokinin B，並提出其可能參與免疫調節。若題意包括這項候選機制，依原答案選\n(D)；若只採較明確的機制，則為 (B)、(C)，題目未提供此組合。",
+    "topics": [
+      "耐受性與自體免疫疾病、移植免疫和排斥"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
+  },
+  {
+    "id": "k113-w16-05",
+    "source": "113 考古",
+    "section": "耐受性與自體免疫疾病、移植免疫和排斥",
+    "num": 5,
+    "chapter": "transplant",
+    "type": "mcq",
+    "stem": "71 歲張先生腎臟衰竭到了末期，接受透析治療一段時間後，接到醫院的通知，可以準備接受腎臟移植。有一陌生捐贈者車禍致腦死，將捐出器官，其中一枚腎臟配給張先生。張先生與捐贈者的主要組織相容性複合體（Major Histocompatibility Complex）測試定型是完全相同的。那麼張先生腎臟移植之後，其預後情形可能為何？",
+    "options": [
+      {
+        "k": "A",
+        "t": "將不會有排斥反應，因為主要組織相容性複合體經測試定型完全相同"
+      },
+      {
+        "k": "B",
+        "t": "將不會有排斥反應，因為次要組織相容性複合體也是完全相同的"
+      },
+      {
+        "k": "C",
+        "t": "將會有排斥反應，因為即使主要組織相容性複合體相同，其他的組織抗原可能不一樣，也會引起免疫反應"
+      },
+      {
+        "k": "D",
+        "t": "將會有排斥反應，因為張先生腎臟移植之前，按程序預先接受身體放射準備（Total bodyirradiation）"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "（114 考古組詳解）\n主要組織相容性複合體（MHC）配對相同，供受者仍可能在其他基因上有差異。由這些多型性蛋白衍生的胜肽可由相同的 MHC 分子呈現，成為受者 T 細胞辨識的次要組織相容性抗原（minor histocompatibility antigens）。因此 (C) 最合適，意指移植後仍「可能」發生排斥。\n(D) 全身放射線照射（total body irradiation）可用於部分造血幹細胞移植的前處理，並非常規腎臟移植程序。術前是否需要透析須依病況評估。",
+    "topics": [
+      "耐受性與自體免疫疾病、移植免疫和排斥"
+    ],
+    "pattern": "臨床情境題",
+    "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
+  },
+  {
+    "id": "k113-w16-06",
+    "source": "113 考古",
+    "section": "耐受性與自體免疫疾病、移植免疫和排斥",
+    "num": 6,
+    "chapter": "autoimmunity",
+    "type": "mcq",
+    "stem": "某些人類白血球抗原（Human Leukocyte Antigens，HLA）基因在某自體免疫疾病患者中的存在有較為增高現象，是為有較高的「相較性的危險值」（Relative risk）引起自體免疫致病性。有關這些相關性下列那一項敘述正確？",
+    "options": [
+      {
+        "k": "A",
+        "t": "B27 對於第一型糖尿病（Type 1 diabetes mellitus）"
+      },
+      {
+        "k": "B",
+        "t": "B27 對於葛瑞夫氏症（Graves’ disease）"
+      },
+      {
+        "k": "C",
+        "t": "B27 對於尋常天疱瘡（Pemphigus vulgaris）"
+      },
+      {
+        "k": "D",
+        "t": "B27 對於僵直性脊椎炎（Ankylosing spondylitis）"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "（114 考古組詳解）\nHLA-B27 與僵直性脊椎炎（ankylosing spondylitis）高度相關。患者中 HLA-B27 陽性的比例會隨族群而異；反過來，帶有 HLA-B27 也不代表一定會發病。判讀數據時，要區分「患者中帶因的比例」與「帶因者發病的機率」，並注意相對風險（RR）和勝算比（OR）的定義不同。",
+    "topics": [
+      "耐受性與自體免疫疾病、移植免疫和排斥"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
+  },
+  {
+    "id": "k113-w16-07",
+    "source": "113 考古",
+    "section": "耐受性與自體免疫疾病、移植免疫和排斥",
+    "num": 7,
+    "chapter": "autoimmunity",
+    "type": "mcq",
+    "stem": "母親患有自體抗體（Autoantibodies）引起的自體免疫疾病，而初生嬰兒也患有相同疾病的原因為下列何者？",
+    "options": [
+      {
+        "k": "A",
+        "t": "初生嬰兒之 Helper T 細胞被活化過"
+      },
+      {
+        "k": "B",
+        "t": "母親由於懷孕停用藥物，所以初生嬰兒體內藥物濃度不足"
+      },
+      {
+        "k": "C",
+        "t": "由於疾病的顯性體遺傳"
+      },
+      {
+        "k": "D",
+        "t": "由於自體抗體通過胎盤進入胎兒體內"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "（114 考古組詳解）\n母體的 IgG 自體抗體可經胎盤的 FcRn 進入胎兒循環。若抗體在胎兒體內也能結合相應標的，就可能造成新生兒症狀。這是致病抗體的被動轉移，與母子共享多少基因無直接關係。出生後母體抗體逐漸下降，部分症狀會消退，但已形成的組織傷害仍可能持續。",
+    "topics": [
+      "耐受性與自體免疫疾病、移植免疫和排斥"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
+  },
+  {
+    "id": "k113-w16-08",
+    "source": "113 考古",
+    "section": "耐受性與自體免疫疾病、移植免疫和排斥",
+    "num": 8,
+    "chapter": "autoimmunity",
+    "type": "mcq",
+    "stem": "Which of the following mechanisms can achieve immune tolerance?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Privileged site’s active suppression mechanisms"
+      },
+      {
+        "k": "B",
+        "t": "Clonal deletions during development"
+      },
+      {
+        "k": "C",
+        "t": "Tolerance maintained by active immune regulation"
+      },
+      {
+        "k": "D",
+        "t": "All of the above"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "（114 考古組詳解）\n(A) 腦、眼內與睪丸的特定部位具有相對的免疫特權。除了組織屏障限制免疫細胞或抗原的接觸，局部抑制訊號也可主動調節免疫反應。\n(B) 在中樞耐受過程中，對自體抗原反應過強的 T 或 B 細胞可經選擇而被刪除。胸腺中部分CD4 T 細胞可分化成調節型 T 細胞（Treg），未成熟 B 細胞則可透過受體編輯改變抗原特異性。\n(C) 在周邊組織，Treg 可抑制自體反應性淋巴球。T 細胞辨認抗原時若缺乏適當共刺激，也可能進入無反應狀態。以上機制皆有助於維持耐受。",
+    "topics": [
+      "耐受性與自體免疫疾病、移植免疫和排斥"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
+  },
+  {
+    "id": "k113-w16-09",
+    "source": "113 考古",
+    "section": "耐受性與自體免疫疾病、移植免疫和排斥",
+    "num": 9,
+    "chapter": "transplant",
+    "type": "mcq",
+    "stem": "下列那一項敘述是錯誤的？",
+    "options": [
+      {
+        "k": "A",
+        "t": "正常人體內仍會存在有自體免疫反應的 T 細胞與 B 細胞"
+      },
+      {
+        "k": "B",
+        "t": "在子代只會任意表現出來自父母親一方的 MHC haplotypes"
+      },
+      {
+        "k": "C",
+        "t": "在造成 Graft rejection 中，呈現 CD4+的 T 細胞最重要"
+      },
+      {
+        "k": "D",
+        "t": "外來的微生物抗原會引發自體免疫疾病發生的原因是因為 Molecular mimicry 機制造成"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "（114 考古組詳解）\n子代會同時表現來自父母雙方的 HLA 單倍型，稱為共顯性表現（codominant expression），故錯誤選項為 (B)。(C) 的「最重要」要視排斥類型而定；(D) 的分子擬態是感染引發自體免疫的可能機制之一。",
+    "topics": [
+      "耐受性與自體免疫疾病、移植免疫和排斥"
+    ],
+    "pattern": "選錯誤／否定題",
+    "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
+  },
+  {
+    "id": "k113-w16-10",
+    "source": "113 考古",
+    "section": "耐受性與自體免疫疾病、移植免疫和排斥",
+    "num": 10,
+    "chapter": "autoimmunity",
+    "type": "mcq",
+    "stem": "Immunological tolerance is antigen specific",
+    "options": [
+      {
+        "k": "A",
+        "t": "Yes"
+      },
+      {
+        "k": "B",
+        "t": "No"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "（114 考古組詳解）\n見第 4 題：免疫耐受（Immune tolerance）是指免疫系統對特定抗原（Antigen specific）的特異性無應答狀態",
+    "topics": [
+      "耐受性與自體免疫疾病、移植免疫和排斥"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
+  },
+  {
+    "id": "k113-w16-11",
+    "source": "113 考古",
+    "section": "耐受性與自體免疫疾病、移植免疫和排斥",
+    "num": 11,
+    "chapter": "transplant",
+    "type": "mcq",
+    "stem": "Which of the following is correct for Graft-Versus-Host Disease（GVHD）?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Usually after kidney or heart transplantation"
+      },
+      {
+        "k": "B",
+        "t": "Causing severe B-cell activation response"
+      },
+      {
+        "k": "C",
+        "t": "Result in recipient lymphocytes attack the graft"
+      },
+      {
+        "k": "D",
+        "t": "Mature donor T cells recognize the major and/or minor histocompatibility antigen of the recipient as foreign"
+      },
+      {
+        "k": "E",
+        "t": "All of the choices are correct"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "（114 考古組詳解）\n移植物抗宿主病（GVHD）發生時，移植物內具免疫功能的成熟供者 T 細胞，辨認受者的主要或次要組織相容性抗原為外來物，進而攻擊受者組織。受者未能有效清除這些供者細胞，是發病的重要條件。\n(A) 典型情境是異體造血幹細胞或骨髓移植後。移植前可先進行前處理，部分方案包含全身放射線照射；供者 T 細胞對受者的攻擊發生於輸入移植物之後。\n(B) 典型起始機制是供者 T 細胞對受者抗原產生反應，不能以嚴重 B 細胞活化概括。\n(C) 是移植物本身（Graft）的免疫反應反過來對抗接受者組織（Recipient）的疾病",
+    "topics": [
+      "耐受性與自體免疫疾病、移植免疫和排斥"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
+  },
+  {
+    "id": "k113-w16-12",
+    "source": "113 考古",
+    "section": "耐受性與自體免疫疾病、移植免疫和排斥",
+    "num": 12,
+    "chapter": "transplant",
+    "type": "mcq",
+    "stem": "Which of the following is correct about chronic rejection?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Occurs about 2-4 weeks after transplantation"
+      },
+      {
+        "k": "B",
+        "t": "Due to alloreactive T cells"
+      },
+      {
+        "k": "C",
+        "t": "Due to the preformed anti-donor antibody"
+      },
+      {
+        "k": "D",
+        "t": "Due to slow cellular response"
+      },
+      {
+        "k": "E",
+        "t": "All of the choices are correct"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "（114 考古組詳解）\n(B) 異體反應性 T 細胞可參與慢性排斥。受者的抗原呈現細胞（APC）處理供者蛋白質後，以受者自己的 MHC 呈現胜肽，稱為間接異體辨識。T 細胞活化後可透過細胞激素及對 B 細胞的輔助作用，促進血管損傷與纖維化。供者特異性抗體也可參與慢性排斥，因此 (B) 是本題最適合的單選答案。\n(A) 通常需經過數個月或數年才會開始出現排斥，或慢性損害器官\n(C) 若受者在術前已帶有可辨認供者血管內皮的抗體，恢復灌流後可迅速啟動補體與血栓形成。典型超急性排斥在數分鐘至數小時內發生。\n(D) 「緩慢的細胞反應」只描述速度，未指出造成慢性排斥的細胞或抗體機制。",
+    "topics": [
+      "耐受性與自體免疫疾病、移植免疫和排斥"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
+  },
+  {
+    "id": "k113-w16-13",
+    "source": "113 考古",
+    "section": "耐受性與自體免疫疾病、移植免疫和排斥",
+    "num": 13,
+    "chapter": "transplant",
+    "type": "mcq",
+    "stem": "下列何者不是環孢靈（Cyclosporine）的藥效？",
+    "options": [
+      {
+        "k": "A",
+        "t": "抑制介白素-2（Interleukin-2）"
+      },
+      {
+        "k": "B",
+        "t": "抑制間質纖維化（Interstitial fibrosis）"
+      },
+      {
+        "k": "C",
+        "t": "抑制 T cell 增生（Proliferation）"
+      },
+      {
+        "k": "D",
+        "t": "結合免疫細胞內之 Immunophilins"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "（114 考古組詳解）\n環孢靈素（cyclosporine）與 cyclophilin 結合後，會抑制 calcineurin、減少 IL-2 轉錄與 T 細胞增生，故 (A)、(C)、(D) 均與其作用相符。長期使用可伴隨小動脈病變、腎小管萎縮及間質纖維化，因此「抑制間質纖維化」的 (B) 為本題答案。",
+    "topics": [
+      "耐受性與自體免疫疾病、移植免疫和排斥"
+    ],
+    "pattern": "選錯誤／否定題",
+    "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
+  },
+  {
+    "id": "k113-w16-14",
+    "source": "113 考古",
+    "section": "耐受性與自體免疫疾病、移植免疫和排斥",
+    "num": 14,
+    "chapter": "transplant",
+    "type": "mcq",
+    "stem": "下列何種檢驗常用來預測超急性排斥（Hyperacute graft rejection）之發生與否？",
+    "options": [
+      {
+        "k": "A",
+        "t": "混合淋巴球反應（Mixed lymphocyte reaction）"
+      },
+      {
+        "k": "B",
+        "t": "免疫球蛋白（Immunoglobulin）定量分析"
+      },
+      {
+        "k": "C",
+        "t": "淋巴球表面標記（Lymphocyte surface marker）分析"
+      },
+      {
+        "k": "D",
+        "t": "既存抗體（Preexisting antibody）偵測試驗"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "（114 考古組詳解）\n術前可檢測受者是否有供者特異性抗體，並以供受者交叉配對試驗評估風險。若具致病性的既存抗體在移植後結合供者血管內皮，可迅速引發超急性排斥，故選 (D)。",
+    "topics": [
+      "耐受性與自體免疫疾病、移植免疫和排斥"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
+  },
+  {
+    "id": "k113-w16-15",
+    "source": "113 考古",
+    "section": "耐受性與自體免疫疾病、移植免疫和排斥",
+    "num": 15,
+    "chapter": "transplant",
+    "type": "mcq",
+    "stem": "在未致敏（Unsensitized）病患身上，進行器官移植，初期排斥反應與何者有關？",
+    "options": [
+      {
+        "k": "A",
+        "t": "捐贈者的 T cell"
+      },
+      {
+        "k": "B",
+        "t": "捐贈者的自然殺手細胞（Natural killer cell）"
+      },
+      {
+        "k": "C",
+        "t": "捐贈者的樹狀細胞（Dendritic cell）"
+      },
+      {
+        "k": "D",
+        "t": "捐贈者的漿細胞（Plasma cell）"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "（114 考古組詳解）\n移植物內的捐贈者樹突細胞，可將完整的供者胜肽–MHC 複合體呈現給受者的 T 細胞，稱為直接異體辨識（direct allorecognition）。受者的 CD4 或 CD8 T 細胞皆可參與；因此在本題列出的捐贈者細胞中，選 (C)。",
+    "topics": [
+      "耐受性與自體免疫疾病、移植免疫和排斥"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
+  },
+  {
+    "id": "k113-w16-16",
+    "source": "113 考古",
+    "section": "耐受性與自體免疫疾病、移植免疫和排斥",
+    "num": 16,
+    "chapter": "transplant",
+    "type": "mcq",
+    "stem": "目前由於免疫抑制劑的進步，移植的腎臟在接受者體內一年存活率達 90%以上，五年存活率亦達 70%右，但是長期存活率並未有顯著突破。有關移植的腎臟長期的變化，下列哪項敘述錯誤？",
+    "options": [
+      {
+        "k": "A",
+        "t": "移植的腎臟顯示小動脈硬化"
+      },
+      {
+        "k": "B",
+        "t": "巨噬細胞侵入移植腎臟的血管及組織，引起慢性炎症反應"
+      },
+      {
+        "k": "C",
+        "t": "長期使用環孢靈素（Cyclosporine A），導致腎臟組織的環孢靈素毒性變化"
+      },
+      {
+        "k": "D",
+        "t": "由於接受者體內在移植前已經存在的抗體，攻擊移植腎臟的內皮細胞，引起小血管阻塞"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "（114 考古組詳解）\n(D) 所描述的既存抗體結合供者血管內皮並迅速造成小血管阻塞，符合典型超急性排斥。本題問的是移植腎的長期變化，因此選 (D)。\n(A) (C) 移植腎長期可能出現血管病變，也可能有環孢靈素（cyclosporine A）腎毒性。入球小動脈收縮會使腎血流及腎絲球過濾率（GFR）下降；長期暴露可伴隨小動脈玻璃樣變、腎小管萎縮與間質纖維化。\n(B) 可見 12 題有關慢性排斥的說明",
+    "topics": [
+      "耐受性與自體免疫疾病、移植免疫和排斥"
+    ],
+    "pattern": "選錯誤／否定題",
+    "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
+  },
+  {
+    "id": "k113-w16-17",
+    "source": "113 考古",
+    "section": "耐受性與自體免疫疾病、移植免疫和排斥",
+    "num": 17,
+    "chapter": "transplant",
+    "type": "mcq",
+    "stem": "李媽媽腎臟衰竭到了末期，接受透析治療一段時間後，接受了腎臟移植。由一陌生的車禍腦死捐贈者得到一枚腎臟。李媽媽與捐贈者的主要組織抗原（Major Histocompatibility Antigens）測試定型是完全相同的，但李媽媽腎臟移植之後仍出現排斥反應，其原因可能為何？",
+    "options": [
+      {
+        "k": "A",
+        "t": "目前主要組織抗原測試定型的精確度尚有不足，而且次要組織抗原（Minor Histocompatibility Antigens）不同也會引起排斥反應"
+      },
+      {
+        "k": "B",
+        "t": "李媽媽長期透析治療，引起過高的異體免疫反應（Alloreactivity）"
+      },
+      {
+        "k": "C",
+        "t": "腎臟移植手術時，種入之腎臟中帶有捐贈者之免疫細胞而引起之植入物抗宿者（Graft versus host）免疫反應"
+      },
+      {
+        "k": "D",
+        "t": "因捐贈者為 B 肝帶原（HBsAg positive），植入之腎臟中之 HBsAg 引起一連串免疫反應進行導致排斥反應"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "（114 考古組詳解）\n原因同第 5 題。\n(A) 即使 HLA 已精確配對，次要組織相容性抗原仍可能不同，足以引起排斥。\n(B) 僅憑長期接受透析，無法推論患者對這名捐贈者已有過高的異體免疫反應。\n(C) 腎移植後若是受者免疫細胞攻擊捐贈者腎臟，屬移植物排斥；GVHD 的攻擊方向相反（見第 11 題）。(D) 捐贈者 HBsAg 陽性涉及病毒傳播風險，和次要抗原引起的排斥是不同問題。移植當天施打 B 肝疫苗無法保證避免感染，須依捐受者檢驗與免疫狀態評估預防及追蹤方式。",
+    "topics": [
+      "耐受性與自體免疫疾病、移植免疫和排斥"
+    ],
+    "pattern": "臨床情境題",
+    "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
+  },
+  {
+    "id": "k113-w16-18",
+    "source": "113 考古",
+    "section": "耐受性與自體免疫疾病、移植免疫和排斥",
+    "num": 18,
+    "chapter": "transplant",
+    "type": "mcq",
+    "stem": "將豬的心臟代替人類衰竭的心臟移植手術，最大的障礙是：",
+    "options": [
+      {
+        "k": "A",
+        "t": "人類已產生對別種哺乳動物細胞表面 α-Gal 之抗體，因而有超急性排斥（hyperacute rejection）"
+      },
+      {
+        "k": "B",
+        "t": "發炎性血管傷害（inflammatory vascular injury）導致之慢性排斥（chronic rejection）"
+      },
+      {
+        "k": "C",
+        "t": "目前術後之抗排斥藥物使用尚未達成共識"
+      },
+      {
+        "k": "D",
+        "t": "豬的病毒感染問題無法釐清"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "（114 考古組詳解）\n若指仍表現 α-Gal 的野生型豬心，人類體內預存的抗 α-Gal 抗體可結合豬血管內皮上的醣類抗原，活化補體並引發超急性排斥，故選 (A)。若供者為已去除 α-Gal 的基因編輯豬，題目的前提就不同。",
+    "topics": [
+      "耐受性與自體免疫疾病、移植免疫和排斥"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
+  },
+  {
+    "id": "k113-w16-19",
+    "source": "113 考古",
+    "section": "耐受性與自體免疫疾病、移植免疫和排斥",
+    "num": 19,
+    "chapter": "transplant",
+    "type": "mcq",
+    "stem": "如果將兩個不同的 inbred strain 老鼠，A 及 B 品系交配而產生子代 F1，接著再將 F1 老鼠互相交配而得到子代 F2。此時如果將 F1 老鼠的皮膚移植到任一隻 F2 時，F1 老鼠的皮膚被 F2 老鼠接受的比例（%）為何？",
+    "options": [
+      {
+        "k": "A",
+        "t": "100"
+      },
+      {
+        "k": "B",
+        "t": "75"
+      },
+      {
+        "k": "C",
+        "t": "50"
+      },
+      {
+        "k": "D",
+        "t": "25"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "（114 考古組詳解）\n本題假設只考慮一組具決定作用的 MHC 單倍型。兩近交品系交配所得的 F1 為 AB，皮膚同時表現 A、B。F2 的 AA、AB、BB 各占 25%、50%、25%，僅 AB 可同時耐受兩者，故選 (C)。若其他次要抗原亦有差異，實際接受率無法僅據此計算。實驗小鼠的 H-2 位於第 17 號染色體，大鼠的 RT1 則位於第 20 號。",
+    "topics": [
+      "耐受性與自體免疫疾病、移植免疫和排斥"
+    ],
+    "pattern": "臨床情境題",
+    "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。原註：醫三國考練習題。"
+  },
+  {
+    "id": "k113-w16-20",
+    "source": "113 考古",
+    "section": "耐受性與自體免疫疾病、移植免疫和排斥",
+    "num": 20,
+    "chapter": "transplant",
+    "type": "mcq",
+    "stem": "小明由於白血病必須進行骨髓移植，他只有一位親弟弟，他這位弟弟進行 HLA 檢驗，則 HLA 完全與他符合的機會大約為多少%？",
+    "options": [
+      {
+        "k": "A",
+        "t": "100"
+      },
+      {
+        "k": "B",
+        "t": "75"
+      },
+      {
+        "k": "C",
+        "t": "50"
+      },
+      {
+        "k": "D",
+        "t": "25"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "（114 考古組詳解）\nHLA 單倍型從父母各繼承一套。同父同母的弟弟與小明繼承相同父源單倍型的機率為 1/2，繼承相同母源單倍型的機率也為 1/2；兩者相乘為 1/4，即 25%。",
+    "topics": [
+      "耐受性與自體免疫疾病、移植免疫和排斥"
+    ],
+    "pattern": "臨床情境題",
+    "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
+  },
+  {
+    "id": "k113-w16-21",
+    "source": "113 考古",
+    "section": "耐受性與自體免疫疾病、移植免疫和排斥",
+    "num": 21,
+    "chapter": "transplant",
+    "type": "mcq",
+    "stem": "HLA typing 相吻合的陌生人之間的器官移植仍會發生排斥反應，這是因為：",
+    "options": [
+      {
+        "k": "A",
+        "t": "HLA typing 之判讀不良"
+      },
+      {
+        "k": "B",
+        "t": "兩者之 histocompatibility minor antigens 不同"
+      },
+      {
+        "k": "C",
+        "t": "Clq 造成的細胞性免疫力（Clq-mediated tissue damage）"
+      },
+      {
+        "k": "D",
+        "t": "趨化激素引起的組織傷害（chemokine-mediated tissue damage）"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "（114 考古組詳解）\n(B) 即使 HLA 相同，兩人的非 HLA 蛋白仍可能因遺傳差異而有不同的序列或表現。其衍生胜肽可構成次要組織相容性抗原，經相同的 HLA 呈現後引起 T 細胞反應。\n(C) (D) 補體與趨化激素可以參與組織損傷，但無法解釋 HLA 相合時，受者為何仍能辨認供者特有的抗原。",
+    "topics": [
+      "耐受性與自體免疫疾病、移植免疫和排斥"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
+  },
+  {
+    "id": "k113-w16-22",
+    "source": "113 考古",
+    "section": "耐受性與自體免疫疾病、移植免疫和排斥",
+    "num": 22,
+    "chapter": "transplant",
+    "type": "mcq",
+    "stem": "產生 Graft-versus-host disease（GVHD）的原因為何？",
+    "options": [
+      {
+        "k": "A",
+        "t": "移植的 pancreas 釋出消化酵素引起組織損傷"
+      },
+      {
+        "k": "B",
+        "t": "移植的 liver 發生炎性反應引起內皮損傷"
+      },
+      {
+        "k": "C",
+        "t": "移植的 kidney 釋出廢物毒素引起內皮損傷"
+      },
+      {
+        "k": "D",
+        "t": "移植的 bone marrow 中成熟的 T cell 攻擊宿主"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "（114 考古組詳解）\n移植物若帶有成熟且具免疫功能的供者 T 細胞，這些細胞可能把受者組織辨認為外來物。若受者無法有效清除它們，便可能發生 GVHD。因此選 (D)；移植物的體積不是判斷條件。",
+    "topics": [
+      "耐受性與自體免疫疾病、移植免疫和排斥"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
+  },
+  {
+    "id": "k113-w16-23",
+    "source": "113 考古",
+    "section": "耐受性與自體免疫疾病、移植免疫和排斥",
+    "num": 23,
+    "chapter": "transplant",
+    "type": "mcq",
+    "stem": "移植的慢性排斥（chronic rejection）的主要表徵為：",
+    "options": [
+      {
+        "k": "A",
+        "t": "微血管床有血小板凝集的現象"
+      },
+      {
+        "k": "B",
+        "t": "輕微的淋巴球浸潤"
+      },
+      {
+        "k": "C",
+        "t": "血管壁的平滑肌細胞增生以及間質的纖維化"
+      },
+      {
+        "k": "D",
+        "t": "補體（complement）及免疫複合物（immune complex）沉積"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "（114 考古組詳解）\n慢性排斥造成持續的血管內皮與組織傷害，促使血管平滑肌細胞增生、內膜增厚、管腔逐漸狹窄，並可伴隨缺血及間質纖維化。因此 (C) 是典型病理表徵。\n※不同器官的慢性排斥可有不同表現。心臟移植可見移植物血管病變，肺移植則可見閉塞性細支氣管炎（bronchiolitis obliterans）。",
+    "topics": [
+      "耐受性與自體免疫疾病、移植免疫和排斥"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
+  },
+  {
+    "id": "k113-w16-24",
+    "source": "113 考古",
+    "section": "耐受性與自體免疫疾病、移植免疫和排斥",
+    "num": 24,
+    "chapter": "transplant",
+    "type": "mcq",
+    "stem": "下列何者單株抗體較少被用在器官移植後的免疫抑制治療上？",
+    "options": [
+      {
+        "k": "A",
+        "t": "抗 CD3 抗體"
+      },
+      {
+        "k": "B",
+        "t": "抗 CD4 抗體"
+      },
+      {
+        "k": "C",
+        "t": "抗 CD16 抗體"
+      },
+      {
+        "k": "D",
+        "t": "抗 CD25 抗體"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "（114 考古組詳解）\n原答案為 (C)。CD16 是參與 NK 細胞抗體依賴性細胞毒殺作用的 Fc 受體，anti-CD16 並非常規移植免疫抑制藥。Anti-CD25（basiliximab）可用於誘導治療，anti-CD3（muromonab-CD3）曾用於治療排斥。若單按今日臨床的使用頻率作答，anti-CD4 也非常規用藥，故「較少被用」無法嚴格排除 (B)。",
+    "topics": [
+      "耐受性與自體免疫疾病、移植免疫和排斥"
+    ],
+    "pattern": "選錯誤／否定題",
+    "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
+  },
+  {
+    "id": "k113-w16-25",
+    "source": "113 考古",
+    "section": "耐受性與自體免疫疾病、移植免疫和排斥",
+    "num": 25,
+    "chapter": "transplant",
+    "type": "mcq",
+    "stem": "有關器官移植的排斥，下列敘述何者正確？",
+    "options": [
+      {
+        "k": "A",
+        "t": "在細胞性排斥反應中不需要介白質（IL-2）"
+      },
+      {
+        "k": "B",
+        "t": "在接受移植的小鼠給予抗 CD4 抗體不會延長移植器官的存活時間"
+      },
+      {
+        "k": "C",
+        "t": "抗體在器官排斥中並不扮演任何角色"
+      },
+      {
+        "k": "D",
+        "t": "巨噬細胞分泌的腫瘤壞死因子也會導致移植器官的破壞"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "（114 考古組詳解）\n(A) 活化的 T 細胞可分泌 IL-2，並增加 CD25 的表現。CD25 是高親和力 IL-2 受體的 α 鏈，與 β鏈及共同 γ 鏈構成完整受體。下游訊號包括 JAK–STAT5、PI3K–AKT–mTOR 與 RAS–MAPK，可支持 T 細胞增生。\n(B) 抑制 CD4 則可以抑制 Th 與 MHC II 接觸，延緩排斥發生\n(C) 抗體也可造成移植物排斥，超急性排斥即為典型例子。(D) 活化的巨噬細胞可分泌腫瘤壞死因子（TNF），參與發炎並造成移植物組織傷害，因此本題選 (D)。",
+    "topics": [
+      "耐受性與自體免疫疾病、移植免疫和排斥"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
+  },
+  {
+    "id": "k113-w16-26",
+    "source": "113 考古",
+    "section": "耐受性與自體免疫疾病、移植免疫和排斥",
+    "num": 26,
+    "chapter": "transplant",
+    "type": "mcq",
+    "stem": "哪個器官不屬於免疫特權器官（immunologically privileged）的部位？",
+    "options": [
+      {
+        "k": "A",
+        "t": "腦"
+      },
+      {
+        "k": "B",
+        "t": "眼睛"
+      },
+      {
+        "k": "C",
+        "t": "睪丸"
+      },
+      {
+        "k": "D",
+        "t": "心臟"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "（114 考古組詳解）\n腦部某些區域、眼內特定部位及睪丸是經典的免疫特權部位。組織屏障與局部免疫調節共同限制發炎反應；免疫特權是相對的，這些部位仍可發生免疫反應。心臟不屬於這組，故選 (D)。",
+    "topics": [
+      "耐受性與自體免疫疾病、移植免疫和排斥"
+    ],
+    "pattern": "選錯誤／否定題",
+    "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
+  },
+  {
+    "id": "k113-w16-27",
+    "source": "113 考古",
+    "section": "耐受性與自體免疫疾病、移植免疫和排斥",
+    "num": 27,
+    "chapter": "transplant",
+    "type": "mcq",
+    "stem": "有關器官移植排斥的免疫反應，下列敘述何者為非？",
+    "options": [
+      {
+        "k": "A",
+        "t": "只有移植器官的抗原呈現細胞（antigen presenting cells）會刺激 T cell 反應"
+      },
+      {
+        "k": "B",
+        "t": "以第一型 T 輔助細胞的免疫反應為主"
+      },
+      {
+        "k": "C",
+        "t": "CD8 T cell 也會參與其中"
+      },
+      {
+        "k": "D",
+        "t": "抗體反應也參與其中"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "（114 考古組詳解）\nDirect allorecognition 來自移植器官的 APC，Indirect allorecognition 則來自自身 APC 吞噬後呈現。直接辨識：供者 APC 呈現完整的供者胜肽–MHC，可活化 CD4 與 CD8 T 細胞；間接辨識：受者 APC 把處理過的供者胜肽放在自己的 MHC class II 上呈現給 CD4 T 細胞，支持異體抗體產生。兩條路徑都由受者 T 細胞參與，所以「只有移植器官的 APC 會刺激 T cell」是錯的。",
+    "topics": [
+      "耐受性與自體免疫疾病、移植免疫和排斥"
+    ],
+    "pattern": "選錯誤／否定題",
+    "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
+  },
+  {
+    "id": "k113-w16-28",
+    "source": "113 考古",
+    "section": "耐受性與自體免疫疾病、移植免疫和排斥",
+    "num": 28,
+    "chapter": "transplant",
+    "type": "mcq",
+    "stem": "有關器官排斥的免疫反應，下列敘述何者正確？",
+    "options": [
+      {
+        "k": "A",
+        "t": "急性（acute）反應只需數小時是因為已經活化的反應 T cell 再度受到活化"
+      },
+      {
+        "k": "B",
+        "t": "慢性反應是因為巨噬細胞需要較長時間釋放發炎物質"
+      },
+      {
+        "k": "C",
+        "t": "超急性（hyperacute）的排斥反應與抗體有關"
+      },
+      {
+        "k": "D",
+        "t": "急性排斥反應與第二型 T 輔助細胞反應有關"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "（114 考古組詳解）\n(A) 急性排斥常於移植後數日至數週內出現，也可能較晚發生；數分鐘至數小時內發作則較符合超急性排斥。\n(B) 慢性排斥可涉及持續的 T 細胞或抗體介導傷害，引起血管病變與纖維化，並非因為巨噬細胞需要很長時間才能釋放發炎物質。\n(C) 正確。受者預存的抗體可迅速結合移植物血管內皮，引起超急性排斥。\n(D) 急性排斥可由 T 細胞或抗體介導，不能一概歸為第二型 T 輔助細胞反應。",
+    "topics": [
+      "耐受性與自體免疫疾病、移植免疫和排斥"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
+  },
+  {
+    "id": "k113-w16-29",
+    "source": "113 考古",
+    "section": "耐受性與自體免疫疾病、移植免疫和排斥",
+    "num": 29,
+    "chapter": "transplant",
+    "type": "mcq",
+    "stem": "Immune tolerance in pregnancy is important for fetus development. Please answer the possible mechanism for sustaining immune tolerance:",
+    "options": [
+      {
+        "k": "A",
+        "t": "IL-10"
+      },
+      {
+        "k": "B",
+        "t": "Neurokinin"
+      },
+      {
+        "k": "C",
+        "t": "IDO"
+      },
+      {
+        "k": "D",
+        "t": "All of the above"
+      },
+      {
+        "k": "E",
+        "t": "None of the above"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "（114 考古組詳解）\n(A) IL-10 可抑制發炎性細胞激素的產生，參與調節母胎界面的免疫反應。\n(B) 題目中的 Neurokinin 若指經磷酸膽鹼修飾的胎盤 Neurokinin B，其免疫調節角色屬研究提出的機制。若把候選機制也列入，可依原答案選 (D)；只看較明確的機制則為 (A)、(C)，題目未提供此組合。\n(C) IDO（indoleamine 2,3-dioxygenase）催化色胺酸分解，改變局部色胺酸與代謝物的濃度，可限制 T 細胞增殖。",
+    "topics": [
+      "耐受性與自體免疫疾病、移植免疫和排斥"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
+  },
+  {
+    "id": "k113-w16-30",
+    "source": "113 考古",
+    "section": "耐受性與自體免疫疾病、移植免疫和排斥",
+    "num": 30,
+    "chapter": "transplant",
+    "type": "mcq",
+    "stem": "Graft rejection is an immunological response mediated primarily by T cells. Once T cells are activated, please answer which molecule could be released from activated T cells for T cell proliferation:",
+    "options": [
+      {
+        "k": "A",
+        "t": "IL-2"
+      },
+      {
+        "k": "B",
+        "t": "IL-6"
+      },
+      {
+        "k": "C",
+        "t": "IL-10"
+      },
+      {
+        "k": "D",
+        "t": "All of the above"
+      },
+      {
+        "k": "E",
+        "t": "None of the above"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "（114 考古組詳解）\n(A) 活化的 T 細胞可分泌 IL-2，透過自分泌或旁分泌促進 T 細胞的克隆擴增，因此選 (A)。\n(B) IL-6 可由巨噬細胞等多種細胞分泌，參與發炎與免疫調節。\n(C) IL-10 主要具有抗發炎及免疫調節作用。本題所問的典型 T 細胞生長因子為 IL-2。",
+    "topics": [
+      "耐受性與自體免疫疾病、移植免疫和排斥"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
+  },
+  {
+    "id": "k113-w16-31",
+    "source": "113 考古",
+    "section": "耐受性與自體免疫疾病、移植免疫和排斥",
+    "num": 31,
+    "chapter": "transplant",
+    "type": "mcq",
+    "stem": "In MHC-identical grafts, rejection is still caused by peptides from other alloantigen bound to graft MHC molecules. Please answer what is the definition for this alloantigen:",
+    "options": [
+      {
+        "k": "A",
+        "t": "Major H antigen"
+      },
+      {
+        "k": "B",
+        "t": "Intermediate H antigen"
+      },
+      {
+        "k": "C",
+        "t": "Minor H antigen"
+      },
+      {
+        "k": "D",
+        "t": "All of the above"
+      },
+      {
+        "k": "E",
+        "t": "None of the above"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "（114 考古組詳解）\n次要組織相容性抗原（minor histocompatibility antigen）可由供受者間有差異的非 MHC 蛋白衍生。這些胜肽即使由相同的 MHC 分子呈現，仍可能被受者的 T 細胞辨識而引發排斥。",
+    "topics": [
+      "耐受性與自體免疫疾病、移植免疫和排斥"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
+  },
+  {
+    "id": "k113-w16-32",
+    "source": "113 考古",
+    "section": "耐受性與自體免疫疾病、移植免疫和排斥",
+    "num": 32,
+    "chapter": "transplant",
+    "type": "mcq",
+    "stem": "Rapamycin is a powerful immunosuppressive agent that interferes with T-cell signaling. Please answer what is the major target inhibited by this drug:",
+    "options": [
+      {
+        "k": "A",
+        "t": "NFAT"
+      },
+      {
+        "k": "B",
+        "t": "mTOR"
+      },
+      {
+        "k": "C",
+        "t": "STAT1"
+      },
+      {
+        "k": "D",
+        "t": "STAT3"
+      },
+      {
+        "k": "E",
+        "t": "CREB"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "（114 考古組詳解）\nRapamycin（sirolimus）與 FKBP12 形成複合體，主要抑制 mTORC1，減弱 T 細胞對生長訊號的增殖反應，故選 (B)。已組裝的 mTORC2 通常對急性處理不敏感；長期暴露在部分細胞中才可能影響 mTORC2 的組裝。",
+    "topics": [
+      "耐受性與自體免疫疾病、移植免疫和排斥"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
+  },
+  {
+    "id": "k108f-39",
+    "source": "108 期末考古",
+    "section": "108 期末考古",
+    "num": 39,
+    "chapter": "transplant",
+    "type": "mcq",
+    "stem": "Graft rejection is an immunological response mediated by immune rejection. Once immune cells are activated, please answer which molecule could be targeted for the blockade of transplantation rejection:",
+    "options": [
+      {
+        "k": "A",
+        "t": "IL-2"
+      },
+      {
+        "k": "B",
+        "t": "IL-2R"
+      },
+      {
+        "k": "C",
+        "t": "CD-3"
+      },
+      {
+        "k": "D",
+        "t": "All of the above"
+      },
+      {
+        "k": "E",
+        "t": "None of the above"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "（113 考古組詳解，108 期末考古）\n(A) IL-2 可以促進免疫細胞增殖\n(B) IL-2R，即 IL-2 receptor，可以促進免疫細胞增殖（anti-CD25 basiliximab 即阻斷它）\n(C) CD3 協助 TCR 傳遞訊號，以 CD3 為目標可抑制免疫反應（anti-CD3 muromonab-CD3）\n三者都可作為阻斷排斥的標的，故選 (D)。",
+    "topics": [
+      "移植免疫"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k108f-40",
+    "source": "108 期末考古",
+    "section": "108 期末考古",
+    "num": 40,
+    "chapter": "transplant",
+    "type": "mcq",
+    "stem": "FK506 is a powerful immunosuppressive agent that interferes with T-cell signaling. Please answer what is the major target inhibited by this drug:",
+    "options": [
+      {
+        "k": "A",
+        "t": "NFAT"
+      },
+      {
+        "k": "B",
+        "t": "mTOR"
+      },
+      {
+        "k": "C",
+        "t": "STAT1"
+      },
+      {
+        "k": "D",
+        "t": "All of the above"
+      },
+      {
+        "k": "E",
+        "t": "None of the above"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "（113 考古組詳解，108 期末考古）\nCyclosporin A、Tacrolimus（FK506）會和 immunophilin（FK506 是 FKBP12）結合並改變其結構，再和 calcineurin 結合形成複合物，阻止 calcineurin 把 NFAT 去磷酸化，因此 NFAT 進不了細胞核、IL-2 無法產生，使 T 細胞失能，答案選 (A)。\n嚴格說 FK506 直接抑制的是 calcineurin，NFAT 是下游被阻斷的轉錄因子；選項沒有 calcineurin，所以選 NFAT。(B) mTOR 是 rapamycin（sirolimus）的標的，對照本單元 113 考古第 32 題。",
+    "topics": [
+      "移植免疫"
+    ],
+    "pattern": "選正確／單一概念題"
   }
 ]
