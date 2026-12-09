@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 290" role="img" aria-label="離子交換層析：蛋白質在 pH 小於 pI 時帶正電，用陽離子交換樹脂（樹脂本身帶負電，如 CM、SP）；pH 大於 pI 時帶負電，用陰離子交換樹脂（樹脂帶正電，如 DEAE、Q）；以遞增鹽濃度或改變 pH 洗脫，結合越強需要越高鹽。親和層析 IMAC：His-tag 的組胺酸 imidazole 環與 Ni-NTA 上的 Ni²⁺ 配位結合，用高濃度 imidazole 競爭洗脫，不用 urea 或 SDS。">
+<defs><marker id="ionexc-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="ionexc-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="ionexc-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="ionexc-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="ionexc-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">A · 離子交換：先比 pH 和 pI</text>
+<path d="M30 70 L390 70" class="ln" marker-end="url(#ionexc-fk)"/>
+<path d="M210 56 L210 84" class="lr" style="stroke-width:2.4"/>
+<text x="210" y="50" text-anchor="middle" class="tb tr">pI</text>
+<text x="30" y="96" class="ts">酸（pH 小）</text>
+<text x="390" y="96" text-anchor="end" class="ts">鹼（pH 大）</text>
+<rect x="20" y="110" width="180" height="74" rx="10" class="bv"/><text x="110" y="136.55" text-anchor="middle" class="tb" style="font-size:13px">pH &lt; pI → 蛋白質＋</text><text x="110" y="151.55" text-anchor="middle" class="ts" style="font-size:11px">搶到質子、帶正電</text><text x="110" y="166.55" text-anchor="middle" class="ts" style="font-size:11px">用「陽離子交換」</text>
+<rect x="220" y="110" width="180" height="74" rx="10" class="bw"/><text x="310" y="136.55" text-anchor="middle" class="tb" style="font-size:13px">pH > pI → 蛋白質−</text><text x="310" y="151.55" text-anchor="middle" class="ts" style="font-size:11px">失去質子、帶負電</text><text x="310" y="166.55" text-anchor="middle" class="ts" style="font-size:11px">用「陰離子交換」</text>
+<g class="hot" data-tip="名稱看的是&lt;b&gt;被抓的離子&lt;/b&gt;：陽離子交換樹脂抓陽離子，所以&lt;b&gt;樹脂自己帶負電&lt;/b&gt;。最常考的陷阱。" data-label="樹脂帶「負」電"><rect x="20" y="194" width="180" height="56" rx="10" class="bp"/><text x="110" y="218.875" text-anchor="middle" class="tb" style="font-size:12.5px">樹脂帶「負」電</text><text x="110" y="233.875" text-anchor="middle" class="ts" style="font-size:11px">CM、SP</text></g>
+<rect x="220" y="194" width="180" height="56" rx="10" class="bp"/><text x="310" y="218.875" text-anchor="middle" class="tb" style="font-size:12.5px">樹脂帶「正」電</text><text x="310" y="233.875" text-anchor="middle" class="ts" style="font-size:11px">DEAE、Q</text>
+<path d="M110 186 L110 192" class="ln" marker-end="url(#ionexc-fk)"/>
+<path d="M310 186 L310 192" class="ln" marker-end="url(#ionexc-fk)"/>
+<text x="20" y="274" class="ts">洗脫：鹽濃度梯度（結合越強要越高鹽）或改變 pH</text>
+<path d="M410 30 L410 280" class="lt"/>
+<text x="424" y="20" class="th">B · 親和層析 IMAC（His-tag）</text>
+<rect x="424" y="40" width="150" height="50" rx="10" class="bv"/><text x="499" y="61.875" text-anchor="middle" class="tb" style="font-size:12.5px">蛋白質–His₆</text><text x="499" y="76.875" text-anchor="middle" class="ts" style="font-size:11px">imidazole 側鏈</text>
+<rect x="614" y="40" width="150" height="50" rx="10" class="bw"/><text x="689" y="61.875" text-anchor="middle" class="tb" style="font-size:12.5px">Ni-NTA 樹脂</text><text x="689" y="76.875" text-anchor="middle" class="ts" style="font-size:11px">NTA 螯合 Ni²⁺</text>
+<path d="M576 65 L612 65" class="ln" marker-end="url(#ionexc-fk)" marker-start="url(#ionexc-fk)"/>
+<text x="594" y="106" text-anchor="middle" class="ts">配位鍵</text>
+<rect x="424" y="124" width="340" height="56" rx="10" class="bg"/><text x="594" y="148.875" text-anchor="middle" class="tb" style="font-size:12.5px">洗脫：高濃度 imidazole（約 250 mM）</text><text x="594" y="163.875" text-anchor="middle" class="ts" style="font-size:11px">和 His 搶 Ni²⁺；或降 pH 讓 imidazole 質子化</text>
+<rect x="424" y="190" width="340" height="56" rx="10" class="br"/><text x="594" y="214.875" text-anchor="middle" class="tb" style="font-size:12.5px">不是用 urea、SDS 洗脫</text><text x="594" y="229.875" text-anchor="middle" class="ts" style="font-size:11px">那些是變性劑，會把蛋白質弄壞</text>
+<text x="424" y="274" class="ts">四大分離維度：大小、淨電荷、親和力、疏水性</text>
+</svg>

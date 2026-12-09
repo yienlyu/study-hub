@@ -1817,5 +1817,100 @@
   "page": "1",
   "w": 1400,
   "h": 468
+ },
+ {
+  "id": "taenia-cycle",
+  "chapter": "cestodes-cyclo",
+  "title": "帶絛蟲生活史：吃囊尾蚴 vs 吞蟲卵",
+  "topics": [
+   "豬肉絛蟲",
+   "牛肉絛蟲",
+   "囊尾蚴症"
+  ],
+  "keywords": "Taenia solium saginata life cycle cysticercus oncosphere taeniasis cysticercosis neurocysticercosis autoinfection accidental intermediate host",
+  "caption": "吃到肉裡的<strong>囊尾蚴</strong> → 人是最終宿主、腸道成蟲；吞到<strong>豬肉絛蟲卵</strong> → 人是意外中間宿主、組織囊尾蚴（腦 → 癲癇）。牛肉絛蟲沒有下面那條路。"
+ },
+ {
+  "id": "small-cestodes",
+  "chapter": "cestodes-cyclo",
+  "title": "H. nana、H. diminuta、D. caninum 比較",
+  "topics": [
+   "短小包膜絛蟲",
+   "縮小包膜絛蟲",
+   "犬複殖器絛蟲"
+  ],
+  "keywords": "Hymenolepis nana diminuta Dipylidium caninum cysticercoid beetle flea autoinfection intermediate host",
+  "caption": "<em>H. nana</em> 甲蟲<strong>可有可無</strong>、會自體感染；<em>H. diminuta</em> 甲蟲<strong>一定要</strong>；<em>D. caninum</em> 靠<strong>跳蚤幼蟲</strong>吃卵。三種幼蟲都是似囊尾蚴。"
+ },
+ {
+  "id": "echinococcus-cycle",
+  "chapter": "cestodes-cyclo",
+  "title": "包生絛蟲生活史：狗 ↔ 羊，人是意外中間宿主",
+  "topics": [
+   "包生絛蟲"
+  ],
+  "keywords": "Echinococcus granulosus multilocularis hydatid cyst protoscolex dog sheep fox vole alveolar PAIR",
+  "caption": "狗吃羊內臟的<strong>原頭節</strong> → 小腸成蟲；人誤食<strong>蟲卵</strong> → 肝、肺包囊（破裂會過敏性休克）。多胞絛蟲在狐狸與田鼠之間，泡球蚴像肝癌。"
+ },
+ {
+  "id": "entamoeba-cycle",
+  "chapter": "protozoa-lumen",
+  "title": "痢疾阿米巴生活史與侵襲路徑",
+  "topics": [
+   "痢疾阿米巴"
+  ],
+  "keywords": "Entamoeba histolytica life cycle cyst trophozoite excystation flask-shaped ulcer liver abscess amebic dysentery Gal/GalNAc lectin",
+  "caption": "吞入<strong>4 核囊體</strong> → 大腸滋養體 → 成囊排出（帶原者是主要感染源）；侵襲時形成<strong>燒瓶狀潰瘍</strong>，經門靜脈到<strong>肝右葉</strong>膿瘍。"
+ },
+ {
+  "id": "fla-routes",
+  "chapter": "protozoa-lumen",
+  "title": "自由生活型阿米巴的三條路：PAM、GAE、角膜炎",
+  "topics": [
+   "自由生活型阿米巴"
+  ],
+  "keywords": "free-living amoeba Naegleria fowleri PAM cribriform plate Acanthamoeba Balamuthia GAE granulomatous keratitis contact lens",
+  "caption": "<em>N. fowleri</em>：嗆水 → 鼻 → <strong>篩狀板</strong> → 急性 PAM；棘、巴氏阿米巴：傷口／肺 → 血流 → 免疫低下者的慢性 <strong>GAE</strong>；只有棘阿米巴會<strong>角膜炎</strong>。"
+ },
+ {
+  "id": "kinetoplastid-compare",
+  "chapter": "protozoa-blood",
+  "title": "非洲錐蟲、美洲錐蟲、利什曼比較",
+  "topics": [
+   "錐蟲與利什曼比較"
+  ],
+  "keywords": "Trypanosoma brucei cruzi Leishmania tsetse triatomine sand fly trypomastigote amastigote promastigote anterior posterior station",
+  "caption": "病媒：<strong>采采蠅叮咬</strong>／<strong>錐鼻蟲糞便</strong>／<strong>白蛉叮咬</strong>；人體內：非洲錐蟲只有錐鞭毛體、美洲錐蟲在心肌變無鞭毛體、利什曼在<strong>巨噬細胞</strong>內是無鞭毛體。"
+ },
+ {
+  "id": "plasmodium-cycle",
+  "chapter": "protozoa-spor",
+  "title": "瘧原蟲生活史：人是中間宿主、瘧蚊是最終宿主",
+  "topics": [
+   "瘧原蟲",
+   "生活史"
+  ],
+  "keywords": "Plasmodium life cycle sporozoite exoerythrocytic schizogony hypnozoite merozoite ring form gametocyte ookinete oocyst salivary gland",
+  "caption": "人體：肝（休眠子 → 復發）→ 紅血球內反覆裂體生殖（發燒）；部分變<strong>配子體</strong>被蚊吸走，在蚊體內<strong>有性生殖</strong>，孢子體到唾腺。"
+ },
+ {
+  "id": "toxoplasma-cycle",
+  "chapter": "protozoa-spor",
+  "title": "弓蟲生活史：貓是最終宿主",
+  "topics": [
+   "弓蟲"
+  ],
+  "keywords": "Toxoplasma gondii life cycle cat oocyst tachyzoite bradyzoite tissue cyst congenital toxoplasmosis reactivation encephalitis",
+  "caption": "<strong>卵囊只在貓產生</strong>；中間宿主體內速殖子（急性）→ 組織囊體（慢性）。孕婦<strong>首次</strong>感染 → 先天性；免疫低下 → 再活化腦炎。"
+ },
+ {
+  "id": "vector-transmission",
+  "chapter": "arthropods",
+  "title": "節肢動物傳播疾病的方式",
+  "topics": [
+   "傳播疾病的方式"
+  ],
+  "keywords": "mechanical biological transmission propagative cyclo-propagative cyclo-developmental transovarian transstadial dengue malaria filariasis scrub typhus",
+  "caption": "生物式三型：<strong>繁殖型</strong>（登革熱）只增殖、<strong>發育繁殖型</strong>（瘧疾）增殖又發育、<strong>發育型</strong>（絲蟲）只發育不增殖；遺傳式：經卵（恙蟲病）、跨蟲期（洛磯山斑疹熱）。"
  }
 ]

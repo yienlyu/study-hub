@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 270" role="img" aria-label="線狀染色體的末端問題：lagging strand 最末端的 RNA primer 移除後補不回來，每次複製 5&#x27; 端變短。端粒酶帶有自己的 RNA 模板與反轉錄酶 TERT，與 DNA 3&#x27; 端突出配對後，以 RNA 為模板加上重複序列，再轉位重新對齊、重複延長；之後 primase 做 primer、補上互補的 lagging strand。人類重複序列是 TTAGGG。端粒酶活性太高與癌細胞永生有關，不足與老化有關。">
+<defs><marker id="telome-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="telome-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="telome-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="telome-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="telome-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">A · 末端問題：最後一個 PRIMER 拿掉就補不回來</text>
+<path d="M20 60 L360 60" class="ln" style="stroke-width:2.2"/>
+<text x="364" y="64" class="ts">3'</text>
+<path d="M330 76 L60 76" class="lv" marker-end="url(#telome-fv)" style="stroke-width:3"/>
+<path d="M330 76 L350 76" class="lr" style="stroke-width:5"/>
+<text x="340" y="96" text-anchor="middle" class="ts">primer 移除後</text>
+<text x="340" y="110" text-anchor="middle" class="ts">這段沒有 3'-OH 可以接</text>
+<text x="20" y="110" class="tb tr" style="font-size:12px;">→ 每次複製 5' 端變短</text>
+<text x="20" y="128" class="ts">（Hayflick limit：體細胞分裂次數有限）</text>
+<path d="M410 30 L410 255" class="lt"/>
+<text x="424" y="20" class="th">B · 端粒酶把 3&#x27; 端加長</text>
+<path d="M430 70 L690 70" class="ln" style="stroke-width:2.2"/>
+<text x="756" y="74" class="ts">3'</text>
+<text x="560" y="60" text-anchor="middle" class="th">…TTAGGG TTAGGG</text>
+<g class="hot" data-tip="端粒酶＝&lt;b&gt;RNA 模板&lt;/b&gt;＋&lt;b&gt;反轉錄酶 TERT&lt;/b&gt;（RNA 當模板做 DNA）。" data-label="telomerase"><rect x="600" y="84" width="164" height="46" rx="10" class="bw"/><text x="682" y="103.875" text-anchor="middle" class="tb" style="font-size:12.5px">telomerase</text><text x="682" y="118.875" text-anchor="middle" class="ts" style="font-size:11px">RNA 模板＋TERT</text></g>
+<text x="682" y="146" text-anchor="middle" class="th">3'-…AAUCCCAAU-5'</text>
+<path d="M694 70 L750 70" class="lg" marker-end="url(#telome-fg)" style="stroke-width:3"/>
+<text x="722" y="60" text-anchor="middle" class="ts">＋TTAGGG</text>
+<text x="430" y="176" class="ts" style="font-size:11.5px;">① RNA 模板跟 3' 突出配對</text>
+<text x="430" y="195" class="ts" style="font-size:11.5px;">② TERT 反轉錄、加上一組重複</text>
+<text x="430" y="214" class="ts" style="font-size:11.5px;">③ 轉位（translocation）、再加一組</text>
+<text x="430" y="233" class="ts" style="font-size:11.5px;">④ primase＋Pol 補上互補的那一股</text>
+<rect x="20" y="160" width="370" height="90" rx="10" class="bp"/><text x="30" y="187.05" class="tb" style="font-size:13px">臨床意義</text><text x="30" y="202.05" class="ts" style="font-size:11px">人類重複序列 TTAGGG（四膜蟲 TTGGGG）</text><text x="30" y="217.05" class="ts" style="font-size:11px">活性太高 → 癌細胞永生（immortal）</text><text x="30" y="232.05" class="ts" style="font-size:11px">活性不足 → 老化</text>
+</svg>

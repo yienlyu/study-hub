@@ -582,5 +582,65 @@
   ],
   "keywords": "crossover washout carryover factorial design aspirin beta carotene phase 1 2 3 4",
   "caption": "交叉試驗要停藥並注意<strong>殘餘效應</strong>；因子型一次看兩個主效果與<strong>交互作用</strong>；Phase 3 完成可上市，Phase 4 是上市後監測。"
+ },
+ {
+  "id": "ecologic-fallacy",
+  "chapter": "ecologic-cross",
+  "title": "生態謬誤：群體 vs 個人",
+  "topics": [
+   "生態謬誤"
+  ],
+  "keywords": "ecologic fallacy group level individual level correlation aggregate data confounding",
+  "caption": "紅點是各群體的<strong>平均</strong>（正相關），但每團裡面的個人卻是<strong>負相關</strong>：用群體資料推論個人就是<strong>生態謬誤</strong>。"
+ },
+ {
+  "id": "design-timing",
+  "chapter": "cohort-cc",
+  "title": "四種觀察性設計的時間方向",
+  "topics": [
+   "研究設計總覽"
+  ],
+  "keywords": "prospective cohort retrospective historical cohort case-control cross-sectional timing direction exposure outcome snapshot",
+  "caption": "世代研究<strong>從暴露往後追</strong>（前瞻、回溯只差在日曆時間）；病例對照<strong>從疾病往回問</strong>；橫斷研究兩者<strong>同時量</strong>。"
+ },
+ {
+  "id": "nested-vs-casecohort",
+  "chapter": "measure-assoc",
+  "title": "巢式病例對照 vs 病例世代",
+  "topics": [
+   "混合研究設計：在已知世代裡做病例對照"
+  ],
+  "keywords": "nested case-control case-cohort density sampling risk set subcohort hybrid design",
+  "caption": "病例都一樣收；差在<strong>對照怎麼抽</strong>：巢式是每個病例發生時從 <strong>risk set</strong> 抽（同一人可先當對照），病例世代是<strong>基線就隨機抽次世代</strong>。"
+ },
+ {
+  "id": "ar-par",
+  "chapter": "measure-assoc",
+  "title": "AR、AR%、PAR、PAR%",
+  "topics": [
+   "可預防性的估計：AR、AR%、PAR、PAR%"
+  ],
+  "keywords": "attributable risk AR AR% population attributable risk PAR PAR% risk difference background risk smoking lung cancer",
+  "caption": "灰色是<strong>背景風險</strong>（非暴露組）；疊上去的部分才是暴露造成的：吸菸者那段是 <strong>AR</strong>，整個族群那段是 <strong>PAR</strong>。"
+ },
+ {
+  "id": "four-associations",
+  "chapter": "causation",
+  "title": "四種相關性：虛假、非因果、間接、直接",
+  "topics": [
+   "四種相關性"
+  ],
+  "keywords": "spurious artifactual non-causal confounding confounder causal indirect mediator direct association DAG",
+  "caption": "先問<strong>真的有關嗎</strong>（機率、偏差）→ 再問<strong>是不是第三因子</strong>（干擾）→ 是因果的話看有沒有<strong>中介因子</strong>。干擾因子不在路徑上，中介因子在路徑上。"
+ },
+ {
+  "id": "causal-pies",
+  "chapter": "causation",
+  "title": "因果圓派：必要與充分",
+  "topics": [
+   "因果圓派與必要／充分因子"
+  ],
+  "keywords": "causal pie Rothman sufficient cause component cause necessary cause HIV AIDS smoking lung cancer",
+  "caption": "<strong>一個完整圓派＝一個充分致因</strong>；出現在<strong>每一個</strong>圓派的那塊就是<strong>必要因子</strong>。慢性病多半是「都不是」。"
  }
 ]

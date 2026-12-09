@@ -50,6 +50,8 @@
 | T 細胞看到的 | **完整的供者胜肽–MHC** | **處理過的供者胜肽**（含供者 MHC 片段）放在**受者自己的 MHC class II** 上 |
 | 功能 | 可活化異體反應 **CD4 與 CD8** T 細胞 | 提供 **CD4 T 細胞幫助、支持異體抗體**（alloantibody）產生 |
 
+<div data-fig="allorecognition"></div>
+
 - 兩條路徑**可以同時進行**，共同造成排斥。
 - 未致敏病人移植後的**初期排斥**主要來自**捐贈者的樹突細胞**（直接辨識）。
 
@@ -62,6 +64,8 @@
 | **慢性移植物傷害**（chronic graft injury） | **數月–數年** | **免疫＋非免疫**因素 | **動脈內膜增厚、纖維化** |
 
 - 老師強調：**時間只是線索，不決定機制**；要認的是**特徵型態**，不是絕對規則。
+
+<div data-fig="rejection-types"></div>
 
 ### 超急性排斥（hyperacute rejection）
 
@@ -107,6 +111,8 @@
 | | **mTOR** | **sirolimus**（rapamycin） |
 | | **核苷酸合成** | 抗代謝藥（antimetabolites）：**mycophenolate、azathioprine** |
 
+<div data-fig="immunosuppressant-targets"></div>
+
 ## 10. 免疫抑制 vs 移植耐受 ⭐⭐
 
 | 免疫抑制（immunosuppression） | 移植耐受（transplant tolerance） |
@@ -128,6 +134,8 @@
 | 主要後果 | 移植物損傷或衰竭 | 宿主組織發炎 |
 
 - 共同基礎：辨識供受者間 **MHC 和／或 minor H 抗原**的差異。
+
+<div data-fig="hvg-gvh"></div>
 
 ### GVHD 的機制
 

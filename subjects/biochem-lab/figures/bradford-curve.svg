@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 300" role="img" aria-label="Bradford 標準曲線：X 軸是 BSA 量（微克），Y 軸是吸光值，作線性回歸 y = 0.0309x + 0.0028，R 平方越接近 1 越好。待測物 OD 0.14 代回 x =（y − b）/ a = 4.45 微克；因為待測物只取 2 微升，濃度要再除以 2，得 2.225 微克每微升。">
+<defs><marker id="bradfo-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="bradfo-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="bradfo-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="bradfo-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="bradfo-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">BRADFORD 標準曲線怎麼用（講義範例）</text>
+<path d="M70 250 L464 250" class="ln" marker-end="url(#bradfo-fk)"/>
+<path d="M70 250 L70 36" class="ln" marker-end="url(#bradfo-fk)"/>
+<text x="70" y="266" text-anchor="middle" class="ts">0</text>
+<text x="165" y="266" text-anchor="middle" class="ts">5</text>
+<text x="260" y="266" text-anchor="middle" class="ts">10</text>
+<text x="355" y="266" text-anchor="middle" class="ts">15</text>
+<text x="450" y="266" text-anchor="middle" class="ts">20</text>
+<text x="64" y="196.857" text-anchor="end" class="ts">0.2</text>
+<text x="64" y="139.714" text-anchor="end" class="ts">0.4</text>
+<text x="64" y="82.5714" text-anchor="end" class="ts">0.6</text>
+<text x="260" y="284" text-anchor="middle" class="ts">BSA 量（µg）</text>
+<text x="60" y="38" text-anchor="end" class="ts">OD</text>
+<circle cx="70" cy="249.2" r="4.5" class="fv"/>
+<circle cx="108" cy="231.543" r="4.5" class="fv"/>
+<circle cx="146" cy="216.743" r="4.5" class="fv"/>
+<circle cx="184" cy="192.8" r="4.5" class="fv"/>
+<circle cx="222" cy="178.571" r="4.5" class="fv"/>
+<circle cx="260" cy="163.771" r="4.5" class="fv"/>
+<circle cx="355" cy="113.343" r="4.5" class="fv"/>
+<circle cx="450" cy="72.6286" r="4.5" class="fv"/>
+<path d="M70 249.2 L450 72.6286" class="lv"/>
+<text x="203" y="67.1429" class="tb tv" style="font-size:12px;">y = 0.0309x + 0.0028</text>
+<text x="203" y="81.4286" class="ts">R² 越接近 1 越好</text>
+<path d="M70 210 L154.55 210 L154.55 250" class="lr dash"/>
+<circle cx="154.55" cy="210" r="5" class="fr"/>
+<text x="74" y="204" class="ts tr">樣品 OD 0.14</text>
+<text x="160.55" y="242" class="tb tr" style="font-size:11.5px;">4.45 µg</text>
+<rect x="490" y="40" width="274" height="62" rx="10" class="bv"/><text x="627" y="60.55" text-anchor="middle" class="tb" style="font-size:13px">① 量吸光值、作回歸</text><text x="627" y="75.55" text-anchor="middle" class="ts" style="font-size:11px">BSA 0–20 µg ＋ 200 µL 試劑</text><text x="627" y="90.55" text-anchor="middle" class="ts" style="font-size:11px">595 nm（ELISA reader 用 630）</text>
+<rect x="490" y="112" width="274" height="62" rx="10" class="bw"/><text x="627" y="140.05" text-anchor="middle" class="tb" style="font-size:13px">② 代回 x = (y − b) ÷ a</text><text x="627" y="155.05" text-anchor="middle" class="ts" style="font-size:11px">(0.14 − 0.0028) ÷ 0.0309 = 4.45 µg</text>
+<g class="hot" data-tip="X 軸是&lt;b&gt;量（µg）&lt;/b&gt;不是濃度，所以算出來的是那 2 µL 裡有多少 µg，要再 ÷ 2 才是 µg/µL。" data-label="③ 別忘了除以取樣體積"><rect x="490" y="184" width="274" height="62" rx="10" class="br"/><text x="627" y="212.05" text-anchor="middle" class="tb" style="font-size:13px">③ 別忘了除以取樣體積</text><text x="627" y="227.05" text-anchor="middle" class="ts" style="font-size:11px">樣品只取 2 µL → 4.45 ÷ 2 = 2.225 µg/µL</text></g>
+<text x="490" y="272" class="ts">CBB G-250：酸性下茶色 → 結合蛋白質變藍</text>
+</svg>

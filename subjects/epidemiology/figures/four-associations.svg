@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 322" role="img" aria-label="四種相關性的判斷樹：先分虛假（由機率或偏差造成）與真實；真實再分非因果（暴露與疾病都和第三個干擾因子有關，例如喝咖啡與胰臟癌，抽菸是干擾因子）與因果；因果再分間接（經過中介因子，例如飲酒使 HDL 上升而降低心肌梗塞）與直接（例如麻疹病毒造成麻疹）。干擾因子不在暴露到疾病的路徑上，中介因子在路徑上。">
+<defs><marker id="fouras-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="fouras-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="fouras-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="fouras-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="fouras-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">觀察到的相關 → 一層一層拆</text>
+<rect x="290" y="34" width="200" height="40" rx="10" class="bx"/><text x="390" y="58.55" text-anchor="middle" class="tb" style="font-size:13px">觀察到 E 與 D 相關</text>
+<rect x="80" y="104" width="200" height="40" rx="10" class="bp"/><text x="180" y="120.875" text-anchor="middle" class="tb" style="font-size:12.5px">虛假 spurious</text><text x="180" y="135.875" text-anchor="middle" class="ts" style="font-size:11px">機率或偏差造成</text>
+<rect x="500" y="104" width="200" height="40" rx="10" class="bv"/><text x="600" y="128.55" text-anchor="middle" class="tb" style="font-size:13px">真實 real</text>
+<path d="M330 76 L190 102" class="ln" marker-end="url(#fouras-fk)"/>
+<path d="M450 76 L590 102" class="ln" marker-end="url(#fouras-fk)"/>
+<rect x="330" y="172" width="200" height="40" rx="10" class="bw"/><text x="430" y="196.375" text-anchor="middle" class="tb" style="font-size:12.5px">非因果 non-causal</text>
+<rect x="590" y="172" width="176" height="40" rx="10" class="bg"/><text x="678" y="196.375" text-anchor="middle" class="tb" style="font-size:12.5px">因果 causal</text>
+<path d="M560 146 L440 170" class="ln" marker-end="url(#fouras-fk)"/>
+<path d="M620 146 L670 170" class="ln" marker-end="url(#fouras-fk)"/>
+<rect x="332" y="249" width="36" height="26" rx="10" class="bx"/><text x="350" y="266.2" text-anchor="middle" class="tb" style="font-size:12px">E</text>
+<rect x="452" y="249" width="36" height="26" rx="10" class="bx"/><text x="470" y="266.2" text-anchor="middle" class="tb" style="font-size:12px">D</text>
+<rect x="392" y="219" width="36" height="26" rx="10" class="bw"/><text x="410" y="236.2" text-anchor="middle" class="tb" style="font-size:12px">C</text>
+<path d="M398 242 L368 254" class="ln" marker-end="url(#fouras-fk)"/>
+<path d="M422 242 L452 254" class="ln" marker-end="url(#fouras-fk)"/>
+<path d="M368 262 L452 262" class="ln" style="stroke-dasharray:3 3"/>
+<text x="410" y="294" text-anchor="middle" class="ts">咖啡—胰臟癌（抽菸干擾）</text>
+<text x="260" y="228" text-anchor="end" class="tb" style="font-size:11.5px;">干擾因子 C：</text>
+<text x="260" y="244" text-anchor="end" class="ts">和 E 有關、是 D 的危險因子</text>
+<text x="260" y="260" text-anchor="end" class="ts">不在 E→D 路徑上</text>
+<rect x="582" y="219" width="36" height="26" rx="10" class="bx"/><text x="600" y="236.2" text-anchor="middle" class="tb" style="font-size:12px">E</text>
+<rect x="642" y="219" width="36" height="26" rx="10" class="bg"/><text x="660" y="236.2" text-anchor="middle" class="tb" style="font-size:12px">M</text>
+<rect x="702" y="219" width="36" height="26" rx="10" class="bx"/><text x="720" y="236.2" text-anchor="middle" class="tb" style="font-size:12px">D</text>
+<path d="M618 232 L640 232" class="lg" marker-end="url(#fouras-fg)"/>
+<path d="M678 232 L700 232" class="lg" marker-end="url(#fouras-fg)"/>
+<text x="576" y="236" text-anchor="end" class="tb" style="font-size:11.5px;">間接</text>
+<text x="660" y="260" text-anchor="middle" class="ts">飲酒 → HDL↑ → MI↓（M＝中介因子）</text>
+<rect x="582" y="273" width="36" height="26" rx="10" class="bx"/><text x="600" y="290.2" text-anchor="middle" class="tb" style="font-size:12px">E</text>
+<rect x="702" y="273" width="36" height="26" rx="10" class="bx"/><text x="720" y="290.2" text-anchor="middle" class="tb" style="font-size:12px">D</text>
+<path d="M618 286 L700 286" class="lg" marker-end="url(#fouras-fg)"/>
+<text x="576" y="290" text-anchor="end" class="tb" style="font-size:11.5px;">直接</text>
+<text x="660" y="312" text-anchor="middle" class="ts">麻疹病毒 → 麻疹（傳染病常見）</text>
+</svg>

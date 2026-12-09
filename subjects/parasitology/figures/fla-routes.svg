@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 758 356" role="img" aria-label="自由生活型阿米巴的三條路：福氏奈格里阿米巴在溫暖淡水中，游泳嗆水時滋養體進入鼻腔，沿嗅神經穿過篩狀板進入中樞，造成急性原發性阿米巴腦膜腦炎 PAM，健康年輕人也會，致死率超過九成，組織中只看到滋養體。棘阿米巴與巴氏阿米巴經皮膚傷口或嗆水進肺，再經血流到腦，造成慢性肉芽腫性阿米巴腦炎 GAE，好發於免疫低下者，組織中滋養體與囊體都看得到。只有棘阿米巴會造成角膜炎，與隱形眼鏡和汙染的水有關，特徵是劇烈眼痛。">
+<defs><marker id="fla-routes-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="fla-routes-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="fla-routes-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="fla-routes-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker></defs>
+<rect x="6" y="24" width="746" height="74" rx="14" class="fp"/>
+<text x="12" y="18" class="th" style="paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round">Naegleria fowleri（食腦蟲）</text>
+<rect x="6" y="122" width="746" height="74" rx="14" class="fp"/>
+<text x="12" y="116" class="th" style="paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round">Acanthamoeba、Balamuthia</text>
+<rect x="6" y="220" width="746" height="74" rx="14" class="fp"/>
+<text x="12" y="214" class="th" style="paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round">只有 Acanthamoeba</text>
+<path d="M176 61L202 61" class="ln" marker-end="url(#fla-routes-fk)"/>
+<path d="M366 61L392 61" class="ln" marker-end="url(#fla-routes-fk)"/>
+<path d="M556 61L582 61" class="ln" marker-end="url(#fla-routes-fk)"/>
+<path d="M176 159L202 159" class="ln" marker-end="url(#fla-routes-fk)"/>
+<path d="M366 159L392 159" class="ln" marker-end="url(#fla-routes-fk)"/>
+<path d="M556 159L582 159" class="ln" marker-end="url(#fla-routes-fk)"/>
+<path d="M176 257L202 257" class="ln" marker-end="url(#fla-routes-fk)"/>
+<path d="M366 257L582 257" class="ln" marker-end="url(#fla-routes-fk)"/>
+<g class="hot" data-tip="嗜熱 25–42 °C。紐奧良用汙染的自來水灌洗鼻器也感染。台灣 2013、2023 各一例。" data-label="溫水游泳嗆水"><rect x="14" y="34" width="160" height="54" rx="10" class="bw"/><text x="94" y="56" text-anchor="middle" class="tb">溫水游泳嗆水</text></g>
+<text x="94" y="75" text-anchor="middle" class="ts">溫泉、湖；洗鼻器</text>
+<rect x="204" y="34" width="160" height="54" rx="10" class="bx"/><text x="284" y="56" text-anchor="middle" class="tb">滋養體進入鼻腔</text>
+<text x="284" y="75" text-anchor="middle" class="ts">感染期＝滋養體</text>
+<rect x="394" y="34" width="160" height="54" rx="10" class="bv"/><text x="474" y="56" text-anchor="middle" class="tb">嗅神經穿篩狀板</text>
+<text x="474" y="75" text-anchor="middle" class="ts">健康年輕人</text>
+<g class="hot" data-tip="組織中<b>從未看過囊體</b>。治療 amphotericin B＋rifampicin。" data-label="PAM：急性"><rect x="584" y="34" width="160" height="54" rx="10" class="br"/><text x="664" y="56" text-anchor="middle" class="tb">PAM：急性</text></g>
+<text x="664" y="75" text-anchor="middle" class="ts">數天內死亡，&gt; 90%</text>
+<rect x="14" y="132" width="160" height="54" rx="10" class="bw"/><text x="94" y="164" text-anchor="middle" class="tb">皮膚傷口、嗆水進肺</text>
+<rect x="204" y="132" width="160" height="54" rx="10" class="bx"/><text x="284" y="154" text-anchor="middle" class="tb">經血流到腦</text>
+<text x="284" y="173" text-anchor="middle" class="ts">病程較慢</text>
+<rect x="394" y="132" width="160" height="54" rx="10" class="bv"/><text x="474" y="154" text-anchor="middle" class="tb">免疫低下者</text>
+<text x="474" y="173" text-anchor="middle" class="ts">AIDS、移植</text>
+<g class="hot" data-tip="局灶性肉芽腫；頭痛、癲癇。台灣第一例 FLA（2009）是跌進田裡嗆水的棘阿米巴。" data-label="GAE：慢性肉芽腫"><rect x="584" y="132" width="160" height="54" rx="10" class="br"/><text x="664" y="154" text-anchor="middle" class="tb">GAE：慢性肉芽腫</text></g>
+<text x="664" y="173" text-anchor="middle" class="ts">滋養體、囊體都看得到</text>
+<rect x="14" y="230" width="160" height="54" rx="10" class="bw"/><text x="94" y="252" text-anchor="middle" class="tb">隱形眼鏡</text>
+<text x="94" y="271" text-anchor="middle" class="ts">汙染的水清洗</text>
+<rect x="204" y="230" width="160" height="54" rx="10" class="bx"/><text x="284" y="262" text-anchor="middle" class="tb">角膜</text>
+<g class="hot" data-tip="<b>劇痛</b>是和單純疱疹角膜炎的區別。巴氏阿米巴<b>不會</b>造成角膜炎。" data-label="角膜炎 AK"><rect x="584" y="230" width="160" height="54" rx="10" class="br"/><text x="664" y="252" text-anchor="middle" class="tb">角膜炎 AK</text></g>
+<text x="664" y="271" text-anchor="middle" class="ts">劇烈眼痛，可失明</text>
+<text x="14" y="318" class="th">型態</text><text x="78" y="318" class="ts">N. fowleri 有滋養體、囊體、鞭毛型三型；棘阿米巴偽足像刺、囊體雙層壁</text>
+<rect x="414" y="329" width="14" height="10" rx="3" class="bw"/><text x="434" y="338" class="ts">感染途徑</text>
+<rect x="526" y="329" width="14" height="10" rx="3" class="bv"/><text x="546" y="338" class="ts">宿主狀態</text>
+<rect x="638" y="329" width="14" height="10" rx="3" class="br"/><text x="658" y="338" class="ts">疾病</text>
+</svg>

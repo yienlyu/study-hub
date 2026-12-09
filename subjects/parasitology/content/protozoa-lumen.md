@@ -94,6 +94,8 @@
   - 老師：**metronidazole 是腸腔道原蟲的首選藥**，這堂課所有腸腔道原蟲都用它。
 - **預防**（prevention）：煮沸水、安全食物；**碘處理**（6 g 碘晶體溶於 60 mL 不透光瓶，靜置 ≥ 2 小時；每 1 L 水加 12.5 mL，25 °C 靜置 15 分鐘）；**不用糞肥**；**餐飲從業人員**治療後**糞檢陰性持續 1 個月**；口肛性行為也會傳染。
 
+<div data-fig="entamoeba-cycle"></div>
+
 ## 4. 非致病性阿米巴 ⭐
 
 - *E. hartmanni*、***E. coli***、*E. polecki*、***Iodamoeba butschlii***、***Endolimax nana***、*E. gingivalis*（齒齦內阿米巴）。脆弱雙核阿米巴老師說不用理。
@@ -146,6 +148,8 @@
 | 組織中 | **只有滋養體** | 滋養體＋囊體 | 滋養體＋囊體 |
 | 特殊型態 | **鞭毛型**（flagellate form）、嗜熱 | 刺狀偽足、囊壁 2 層 | 樹枝狀、囊壁 3 層 |
 | 治療 | amphotericin B＋rifampicin | — | — |
+
+<div data-fig="fla-routes"></div>
 
 ## 6. 梨形鞭毛蟲 *Giardia lamblia* ⭐⭐⭐
 

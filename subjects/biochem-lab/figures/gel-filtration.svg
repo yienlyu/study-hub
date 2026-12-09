@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 280" role="img" aria-label="膠體過濾：膠珠有孔洞，大分子進不去孔洞、從珠子之間直接流過，先流出；小分子鑽進孔洞、路徑變長，後流出。本實驗用 Sephadex G-50 分離 BSA（約 67 kDa）與 methyl orange（約 500 Da）：BSA 的峰在前（用 Bradford 測），methyl orange 的峰在後（OD 450 nm）。Sepharose 2B、4B、6B 數字越大孔越小，適合越小的分子。">
+<defs><marker id="gelfil-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="gelfil-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="gelfil-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="gelfil-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="gelfil-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">A · 大的先出來</text>
+<rect x="40" y="36" width="150" height="210" rx="8" class="bp"/>
+<circle cx="70" cy="70" r="20" class="fc" style="stroke:var(--ink-3);stroke-width:1.2"/>
+<circle cx="64" cy="66" r="4" class="fp"/>
+<circle cx="76" cy="75" r="4" class="fp"/>
+<circle cx="130" cy="76" r="20" class="fc" style="stroke:var(--ink-3);stroke-width:1.2"/>
+<circle cx="124" cy="72" r="4" class="fp"/>
+<circle cx="136" cy="81" r="4" class="fp"/>
+<circle cx="95" cy="118" r="20" class="fc" style="stroke:var(--ink-3);stroke-width:1.2"/>
+<circle cx="89" cy="114" r="4" class="fp"/>
+<circle cx="101" cy="123" r="4" class="fp"/>
+<circle cx="160" cy="120" r="20" class="fc" style="stroke:var(--ink-3);stroke-width:1.2"/>
+<circle cx="154" cy="116" r="4" class="fp"/>
+<circle cx="166" cy="125" r="4" class="fp"/>
+<circle cx="60" cy="160" r="20" class="fc" style="stroke:var(--ink-3);stroke-width:1.2"/>
+<circle cx="54" cy="156" r="4" class="fp"/>
+<circle cx="66" cy="165" r="4" class="fp"/>
+<circle cx="125" cy="168" r="20" class="fc" style="stroke:var(--ink-3);stroke-width:1.2"/>
+<circle cx="119" cy="164" r="4" class="fp"/>
+<circle cx="131" cy="173" r="4" class="fp"/>
+<circle cx="90" cy="212" r="20" class="fc" style="stroke:var(--ink-3);stroke-width:1.2"/>
+<circle cx="84" cy="208" r="4" class="fp"/>
+<circle cx="96" cy="217" r="4" class="fp"/>
+<circle cx="155" cy="214" r="20" class="fc" style="stroke:var(--ink-3);stroke-width:1.2"/>
+<circle cx="149" cy="210" r="4" class="fp"/>
+<circle cx="161" cy="219" r="4" class="fp"/>
+<circle cx="100" cy="92" r="9" class="fv"/>
+<path d="M100 104 L108 140 L100 186 L108 236" class="lv" marker-end="url(#gelfil-fv)" style="stroke-width:2"/>
+<circle cx="66" cy="150" r="4" class="fw"/>
+<circle cx="130" cy="165" r="4" class="fw"/>
+<circle cx="58" cy="163" r="4" class="fw"/>
+<text x="210" y="70" class="tb tv" style="font-size:12px;">● 大分子（BSA）</text>
+<text x="210" y="88" class="ts">進不去孔洞，從縫隙直接流過</text>
+<text x="210" y="106" class="ts">→ 路徑短、先流出</text>
+<text x="210" y="150" class="tb" style="font-size:12px;fill:var(--warn)">● 小分子（methyl orange）</text>
+<text x="210" y="168" class="ts">鑽進孔洞、繞遠路</text>
+<text x="210" y="186" class="ts">→ 路徑長、後流出</text>
+<path d="M400 30 L400 270" class="lt"/>
+<text x="414" y="20" class="th">B · 收集管的吸光值（預期）</text>
+<path d="M440 210 L764 210" class="ln" marker-end="url(#gelfil-fk)"/>
+<path d="M440 210 L440 44" class="ln" marker-end="url(#gelfil-fk)"/>
+<text x="600" y="228" text-anchor="middle" class="ts">收集管編號（每 10 滴一管）→</text>
+<path d="M440 210 C 480 210, 500 70, 530 70 S 580 210, 610 210" class="lv" style="stroke-width:2.2"/>
+<path d="M560 210 C 610 210, 630 100, 660 100 S 710 210, 750 210" class="none" style="stroke:var(--warn);stroke-width:2.2"/>
+<text x="530" y="62" text-anchor="middle" class="tb tv" style="font-size:11.5px;">BSA（Bradford、630 nm）</text>
+<text x="668" y="92" text-anchor="middle" class="tb" style="font-size:11.5px;fill:var(--warn)">methyl orange（450 nm）</text>
+<rect x="414" y="232" width="350" height="40" rx="10" class="bp"/><text x="589" y="256.025" text-anchor="middle" class="tb" style="font-size:11.5px">Sepharose 2B／4B／6B：數字越大孔越小 → 分越小的分子</text>
+</svg>

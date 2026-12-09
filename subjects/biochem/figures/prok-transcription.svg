@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 310" role="img" aria-label="原核轉錄：啟動子在轉錄起點 +1 上游，−35 區 TTGACA 與 −10 區 TATAAT（TATA box、Pribnow box），中間約 17 個核苷酸，AT-rich 容易打開；σ 因子辨識啟動子，holoenzyme 負責起始，開始延長後 σ 離開、NusA 接上。終止有兩種：ρ 非依賴型是 RNA 形成 GC-rich 的髮夾結構，後面接一串 U，聚合酶脫離；ρ 依賴型是 ρ 蛋白（ATP 依賴的 RNA-DNA helicase）結合 rut 位點，沿 RNA 追上聚合酶把 RNA 拉下來。">
+<defs><marker id="proktr-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="proktr-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="proktr-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="proktr-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="proktr-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">A · 原核啟動子（σ 負責認它）</text>
+<path d="M20 70 L760 70" class="ln" style="stroke-width:2.2"/>
+<rect x="110" y="54" width="120" height="32" rx="10" class="bw"/><text x="170" y="74.375" text-anchor="middle" class="tb" style="font-size:12.5px">−35 TTGACA</text>
+<g class="hot" data-tip="−10 區又叫 &lt;b&gt;TATA box&lt;/b&gt;（Pribnow box）。AT-rich → 容易打開（和 oriC 的 DUE 同一個道理）。" data-label="−10 TATAAT"><rect x="330" y="54" width="120" height="32" rx="10" class="bw"/><text x="390" y="74.375" text-anchor="middle" class="tb" style="font-size:12.5px">−10 TATAAT</text></g>
+<text x="280" y="102" text-anchor="middle" class="ts">↔ 約 17 nt</text>
+<path d="M500 50 L500 90" class="lr" style="stroke-width:2.4"/>
+<text x="500" y="44" text-anchor="middle" class="tb tr">+1</text>
+<path d="M500 50 L560 50" class="lr" marker-end="url(#proktr-fr)"/>
+<text x="40" y="102" class="ts">上游 5'</text>
+<text x="700" y="102" class="ts">下游 3'</text>
+<rect x="110" y="112" width="340" height="34" rx="10" class="bv"/><text x="280" y="133.2" text-anchor="middle" class="tb" style="font-size:12px">σ＋core（α₂ββ'ω）＝ holoenzyme → initiation</text>
+<rect x="520" y="112" width="240" height="34" rx="10" class="bv"/><text x="640" y="133.2" text-anchor="middle" class="tb" style="font-size:12px">σ 離開、NusA 接上 → elongation</text>
+<path d="M452 129 L518 129" class="ln" marker-end="url(#proktr-fk)"/>
+<path d="M410 160 L410 288" class="lt"/>
+<text x="14" y="172" class="th">B · ρ-INDEPENDENT 終止</text>
+<path d="M60 250 L150 250 L150 214 Q150 192 170 192 Q190 192 190 214 L190 250 L330 250" class="lv" style="stroke-width:2.4"/>
+<text x="170" y="188" text-anchor="middle" class="ts">loop</text>
+<text x="120" y="232" text-anchor="end" class="tb tv" style="font-size:11.5px;">GC-rich stem</text>
+<text x="200" y="268" class="th">UUUUUU</text>
+<text x="20" y="288" class="ts">髮夾卡住聚合酶＋U–A 配對最弱 → RNA 脫落</text>
+<text x="424" y="172" class="th">C · ρ-DEPENDENT 終止</text>
+<rect x="640" y="200" width="120" height="34" rx="10" class="bw"/><text x="700" y="221.2" text-anchor="middle" class="tb" style="font-size:12px">RNA pol</text>
+<path d="M430 250 L640 230" class="lv" style="stroke-width:2.4"/>
+<g class="hot" data-tip="&lt;b&gt;ρ protein&lt;/b&gt;：ATP 依賴的 &lt;b&gt;RNA-DNA helicase&lt;/b&gt;，從 &lt;b&gt;rut&lt;/b&gt; site（C-rich）上車，沿 RNA 往 3&#x27; 追上聚合酶，把 RNA–DNA 雜交解開。" data-label="ρ"><rect x="450" y="226" width="74" height="30" rx="10" class="br"/><text x="487" y="245.55" text-anchor="middle" class="tb" style="font-size:13px">ρ</text></g>
+<path d="M526 236 L630 226" class="lr" marker-end="url(#proktr-fr)"/>
+<text x="430" y="284" class="ts">從 rut site 上車，沿 RNA 追上聚合酶（耗 ATP）</text>
+<text x="430" y="302" class="ts">→ 解開 RNA–DNA 雜交，RNA 脫落</text>
+</svg>

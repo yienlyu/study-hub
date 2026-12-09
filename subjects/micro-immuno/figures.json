@@ -1647,5 +1647,66 @@
   ],
   "keywords": "yeast pseudohyphae septate hyphae coenocytic Zygomycota dimorphism 25 37 conidia arthrospore chlamydospore sporangiospore",
   "caption": "酵母（出芽）、假菌絲（Candida）、有隔菌絲（Aspergillus）、無隔菌絲（Mucor）；<strong>雙型性真菌 25°C 黴菌、37°C 酵母</strong>。"
+ },
+ {
+  "id": "allorecognition",
+  "chapter": "transplant",
+  "title": "直接 vs 間接異體辨識",
+  "topics": [
+   "直接與間接異體辨識"
+  ],
+  "keywords": "direct indirect allorecognition passenger leukocyte dendritic cell donor MHC recipient APC alloantibody",
+  "caption": "看 <strong>APC 是誰的</strong>：直接＝<strong>供者 DC</strong> 呈現完整供者 MHC，CD4、CD8 都能活化；間接＝<strong>受者 APC</strong> 把供者胜肽放在自己的 class II 上，主要給 CD4 與抗體反應。"
+ },
+ {
+  "id": "rejection-types",
+  "chapter": "transplant",
+  "title": "超急性、急性、慢性排斥",
+  "topics": [
+   "排斥的型態"
+  ],
+  "keywords": "hyperacute acute chronic rejection preformed antibody ABO HLA crossmatch complement thrombosis intimal thickening fibrosis DSA",
+  "caption": "超急性靠<strong>既存抗體＋補體</strong>（血栓），急性靠 <strong>T 細胞／抗體</strong>（發炎），慢性是<strong>內膜增厚＋纖維化</strong>。考古最愛把時間和機制配錯來出題。"
+ },
+ {
+  "id": "immunosuppressant-targets",
+  "chapter": "transplant",
+  "title": "免疫抑制藥的作用點",
+  "topics": [
+   "免疫抑制藥"
+  ],
+  "keywords": "cyclosporine tacrolimus FK506 calcineurin NFAT IL-2 basiliximab CD25 sirolimus rapamycin mTOR belatacept mycophenolate azathioprine anti-CD3",
+  "caption": "沿著 T 細胞活化路徑排：<strong>calcineurin</strong>（cyclosporine、tacrolimus）→ <strong>IL-2R</strong>（basiliximab）→ <strong>mTOR</strong>（sirolimus）→ <strong>核苷酸</strong>（mycophenolate）。"
+ },
+ {
+  "id": "hvg-gvh",
+  "chapter": "transplant",
+  "title": "HVG、GVHD 與 GVL",
+  "topics": [
+   "GVHD"
+  ],
+  "keywords": "host versus graft graft versus host disease GVHD GVL graft versus leukemia HSCT bone marrow T cell depletion",
+  "caption": "看<strong>攻擊者是誰的細胞</strong>：受者打移植物＝排斥／植入失敗；<strong>供者 T 細胞</strong>打受者＝GVHD（皮膚、腸、肝），打白血病＝GVL。"
+ },
+ {
+  "id": "autoimmune-mechanisms",
+  "chapter": "autoimmunity",
+  "title": "自體免疫的四種誘發途徑與分類",
+  "topics": [
+   "誘發機制",
+   "分類"
+  ],
+  "keywords": "sequestered antigen molecular mimicry class II MHC aberrant expression polyclonal B cell activation LPS EBV organ-specific systemic SLE RA",
+  "caption": "四條路都在打破<strong>自我耐受</strong>：隱蔽抗原（沒建立耐受）、<strong>分子擬態</strong>（感染後最常考）、class II 不當表現、多株 B 活化。下面再分器官專一 vs 全身性。"
+ },
+ {
+  "id": "type1-sensitization",
+  "chapter": "hypersensitivity",
+  "title": "Type I：致敏與再次接觸",
+  "topics": [
+   "Type I"
+  ],
+  "keywords": "type I hypersensitivity IgE FcεRI mast cell basophil degranulation histamine leukotriene Th2 IL-4 IL-5 eosinophil sensitization",
+  "caption": "第一次只是<strong>致敏</strong>（IgE 掛上 mast cell），第二次同一過敏原<strong>交聯 IgE</strong>才去顆粒發作；IL-4 管 IgE、IL-5 管 eosinophil。"
  }
 ]

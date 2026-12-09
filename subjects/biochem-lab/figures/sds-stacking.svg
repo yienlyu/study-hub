@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 300" role="img" aria-label="SDS-PAGE：sample buffer 的 SDS 讓蛋白質變性並帶均勻負電，β-mercaptoethanol 打斷雙硫鍵，glycerol 讓樣品沉入 well，bromophenol blue 追蹤。上膠 stacking gel pH 6.8、濃度低，glycine 在 pH 6.8 幾乎不帶電跑最慢，Cl⁻ 跑最快，蛋白質被夾在中間濃縮成一條線；進入 pH 8.8 的下膠 resolving gel 後 glycine 帶負電超前，蛋白質依分子量分離，小的跑得遠。running buffer pH 8.3。">
+<defs><marker id="sdssta-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="sdssta-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="sdssta-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="sdssta-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="sdssta-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">A · 膠片（往正極跑）</text>
+<rect x="60" y="36" width="220" height="64" rx="4" class="bw"/>
+<rect x="60" y="100" width="220" height="176" rx="4" class="bv"/>
+<rect x="80" y="36" width="40" height="12" rx="2" class="fc"/>
+<rect x="140" y="36" width="40" height="12" rx="2" class="fc"/>
+<rect x="200" y="36" width="40" height="12" rx="2" class="fc"/>
+<text x="290" y="62" class="tb" style="font-size:12px;">上膠 stacking</text>
+<text x="290" y="78" class="ts">pH 6.8、濃度低</text>
+<text x="290" y="94" class="ts">→ 濃縮成一條線</text>
+<text x="290" y="130" class="tb" style="font-size:12px;">下膠 resolving</text>
+<text x="290" y="146" class="ts">pH 8.8、濃度高</text>
+<text x="290" y="162" class="ts">→ 依分子量分離</text>
+<rect x="85" y="128" width="30" height="6" rx="2" class="fk"/>
+<rect x="85" y="170" width="30" height="6" rx="2" class="fk"/>
+<rect x="85" y="214" width="30" height="6" rx="2" class="fk"/>
+<rect x="85" y="250" width="30" height="6" rx="2" class="fk"/>
+<rect x="145" y="140" width="30" height="6" rx="2" class="fk"/>
+<rect x="145" y="232" width="30" height="6" rx="2" class="fk"/>
+<text x="30" y="54" class="tb" style="font-size:18px;">−</text>
+<text x="30" y="272" class="tb" style="font-size:18px;">+</text>
+<path d="M40 70 L40 250" class="ln" marker-end="url(#sdssta-fk)"/>
+<text x="290" y="214" class="ts">大的跑得慢（上）</text>
+<text x="290" y="254" class="ts">小的跑得遠（下）</text>
+<path d="M410 30 L410 290" class="lt"/>
+<text x="424" y="20" class="th">B · 上膠為什麼能「濃縮」</text>
+<rect x="424" y="36" width="340" height="34" rx="10" class="bp"/><text x="594" y="57.375" text-anchor="middle" class="tb" style="font-size:12.5px">Cl⁻：跑最快（leading ion）</text>
+<rect x="424" y="76" width="340" height="34" rx="10" class="br"/><text x="594" y="97.375" text-anchor="middle" class="tb" style="font-size:12.5px">SDS–蛋白質：被夾在中間 → 壓成一條細線</text>
+<rect x="424" y="116" width="340" height="34" rx="10" class="bp"/><text x="594" y="137.375" text-anchor="middle" class="tb" style="font-size:12.5px">glycine：pH 6.8 幾乎不帶電、跑最慢（trailing）</text>
+<text x="424" y="172" class="ts">進到 pH 8.8 下膠：glycine 帶負電超前 → 蛋白質才開始依大小分開</text>
+<rect x="424" y="186" width="340" height="100" rx="10" class="bw"/><text x="434" y="210.375" class="tb" style="font-size:12.5px">Sample buffer（pH 6.8）</text><text x="434" y="225.375" class="ts" style="font-size:11px">SDS：變性＋均勻負電</text><text x="434" y="240.375" class="ts" style="font-size:11px">β-ME／DTT：打斷雙硫鍵（不是膠的成分）</text><text x="434" y="255.375" class="ts" style="font-size:11px">glycerol：增加密度、沉進 well</text><text x="434" y="270.375" class="ts" style="font-size:11px">bromophenol blue：追蹤染料</text>
+</svg>

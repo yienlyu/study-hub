@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 758 376" role="img" aria-label="三種血液鞭毛蟲比較：非洲錐蟲由采采蠅叮咬（前位傳播）注入 metacyclic trypomastigote，在人血液、淋巴、腦脊髓液中都是錐鞭毛體，靠 VSG 抗原變換逃避免疫，造成昏睡病與 Winterbottom 徵象；美洲錐蟲由錐鼻蟲吸血後排糞（後位傳播），錐鞭毛體從傷口或結膜進入，在心肌等組織變成無鞭毛體，造成 Romaña 徵象、心肌病、巨食道巨結腸；利什曼原蟲由白蛉叮咬注入前鞭毛體，在巨噬細胞內變成無鞭毛體，造成皮膚型、黏膜型與內臟型（黑熱病）。">
+<defs><marker id="kinetoplastid-compare-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="kinetoplastid-compare-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="kinetoplastid-compare-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="kinetoplastid-compare-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker></defs>
+<path d="M176 61L202 61" class="lt" marker-end="url(#kinetoplastid-compare-fk)"/>
+<path d="M366 61L392 61" class="lt" marker-end="url(#kinetoplastid-compare-fk)"/>
+<path d="M556 61L582 61" class="lt" marker-end="url(#kinetoplastid-compare-fk)"/>
+<path d="M176 159L202 159" class="lt" marker-end="url(#kinetoplastid-compare-fk)"/>
+<path d="M366 159L392 159" class="lt" marker-end="url(#kinetoplastid-compare-fk)"/>
+<path d="M556 159L582 159" class="lt" marker-end="url(#kinetoplastid-compare-fk)"/>
+<path d="M176 257L202 257" class="lt" marker-end="url(#kinetoplastid-compare-fk)"/>
+<path d="M366 257L392 257" class="lt" marker-end="url(#kinetoplastid-compare-fk)"/>
+<path d="M556 257L582 257" class="lt" marker-end="url(#kinetoplastid-compare-fk)"/>
+<rect x="14" y="34" width="160" height="54" rx="10" class="bp"/><text x="94" y="56" text-anchor="middle" class="tb">非洲錐蟲</text>
+<text x="94" y="75" text-anchor="middle" class="ts">T. brucei</text>
+<g class="hot" data-tip="gambiense 慢性（西非）、rhodesiense 急性（東非）。" data-label="采采蠅叮咬"><rect x="204" y="34" width="160" height="54" rx="10" class="bw"/><text x="284" y="56" text-anchor="middle" class="tb">采采蠅叮咬</text></g>
+<text x="284" y="75" text-anchor="middle" class="ts">前位傳播</text>
+<g class="hot" data-tip="人體內只有 trypomastigote，<b>不進細胞</b>。" data-label="錐鞭毛體"><rect x="394" y="34" width="160" height="54" rx="10" class="bv"/><text x="474" y="56" text-anchor="middle" class="tb">錐鞭毛體</text></g>
+<text x="474" y="75" text-anchor="middle" class="ts">血、淋巴、CSF</text>
+<g class="hot" data-tip="VSG 抗原變換 → 波浪狀寄生蟲血症；診斷 CATT；藥 suramin、pentamidine、melarsoprol。" data-label="昏睡病"><rect x="584" y="34" width="160" height="54" rx="10" class="br"/><text x="664" y="56" text-anchor="middle" class="tb">昏睡病</text></g>
+<text x="664" y="75" text-anchor="middle" class="ts">Winterbottom、VSG</text>
+<rect x="14" y="132" width="160" height="54" rx="10" class="bp"/><text x="94" y="154" text-anchor="middle" class="tb">美洲錐蟲</text>
+<text x="94" y="173" text-anchor="middle" class="ts">T. cruzi</text>
+<g class="hot" data-tip="吸血後排糞，抓癢把糞中錐蟲揉進傷口或結膜。" data-label="錐鼻蟲的糞便"><rect x="204" y="132" width="160" height="54" rx="10" class="bw"/><text x="284" y="154" text-anchor="middle" class="tb">錐鼻蟲的糞便</text></g>
+<text x="284" y="173" text-anchor="middle" class="ts">後位傳播</text>
+<g class="hot" data-tip="血液中 trypomastigote（不分裂），<b>組織內 amastigote</b> 分裂。" data-label="錐鞭毛體＋無鞭毛體"><rect x="394" y="132" width="160" height="54" rx="10" class="bv"/><text x="474" y="154" text-anchor="middle" class="tb">錐鞭毛體＋無鞭毛體</text></g>
+<text x="474" y="173" text-anchor="middle" class="ts">血液＋心肌細胞內</text>
+<g class="hot" data-tip="chagoma、Romaña&#x27;s sign；慢性心肌病、巨食道、巨結腸；nifurtimox、benznidazole。" data-label="Chagas 病"><rect x="584" y="132" width="160" height="54" rx="10" class="br"/><text x="664" y="154" text-anchor="middle" class="tb">Chagas 病</text></g>
+<text x="664" y="173" text-anchor="middle" class="ts">Romaña、心肌病</text>
+<rect x="14" y="230" width="160" height="54" rx="10" class="bp"/><text x="94" y="252" text-anchor="middle" class="tb">利什曼原蟲</text>
+<text x="94" y="271" text-anchor="middle" class="ts">Leishmania</text>
+<g class="hot" data-tip="Phlebotomus（舊大陸）／Lutzomyia（新大陸）。" data-label="白蛉叮咬"><rect x="204" y="230" width="160" height="54" rx="10" class="bw"/><text x="284" y="252" text-anchor="middle" class="tb">白蛉叮咬</text></g>
+<text x="284" y="271" text-anchor="middle" class="ts">sand fly</text>
+<g class="hot" data-tip="Amastigote 在<b>巨噬細胞</b>內；內臟型驗骨髓、脾。" data-label="無鞭毛體"><rect x="394" y="230" width="160" height="54" rx="10" class="bv"/><text x="474" y="252" text-anchor="middle" class="tb">無鞭毛體</text></g>
+<text x="474" y="271" text-anchor="middle" class="ts">巨噬細胞內</text>
+<g class="hot" data-tip="皮膚型東方癤、黏膜型毀容、內臟型黑熱病；rK39；Pentostam、amphotericin B、miltefosine。" data-label="黑熱病等"><rect x="584" y="230" width="160" height="54" rx="10" class="br"/><text x="664" y="252" text-anchor="middle" class="tb">黑熱病等</text></g>
+<text x="664" y="271" text-anchor="middle" class="ts">肝脾腫大、PKDL</text>
+<text x="14" y="318" class="th">感染期</text><text x="78" y="318" class="ts">錐蟲是 metacyclic trypomastigote；利什曼是 metacyclic promastigote</text>
+<text x="14" y="338" class="th">四型</text><text x="78" y="338" class="ts">amastigote 無鞭毛、promastigote 前鞭毛、epimastigote 動基體在核前、trypomastigote 動基體在核後</text>
+<rect x="414" y="349" width="14" height="10" rx="3" class="bw"/><text x="434" y="358" class="ts">病媒</text>
+<rect x="526" y="349" width="14" height="10" rx="3" class="bv"/><text x="546" y="358" class="ts">人體內型態</text>
+<rect x="638" y="349" width="14" height="10" rx="3" class="br"/><text x="658" y="358" class="ts">招牌</text>
+</svg>

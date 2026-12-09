@@ -77,6 +77,8 @@
 - 機制：**腸道逆蠕動**把含蟲卵的腸內容物推回十二指腸上段，孵化後六鉤蚴直接鑽入腸壁。
 - 老師連結：會自體感染的還有**蟯蟲**（Enterobius vermicularis）、**菲律賓毛線蟲**、糞小桿線蟲、*H. nana*。
 
+<div data-fig="taenia-cycle"></div>
+
 ### 診斷、治療
 
 - 腸道成蟲：同牛肉絛蟲（糞便蟲卵、GP）。
@@ -149,6 +151,8 @@
 | GP 子宮 | 兩團 | 麻花狀 |
 | 蟲卵 | 較小、**像檸檬**、卵殼薄、**有極絲** | 較大、**像荷包蛋**、**卵殼放射紋**、**無極絲** |
 
+<div data-fig="small-cestodes"></div>
+
 ## 8. 犬複殖器絛蟲 *Dipylidium caninum* ⭐⭐
 
 - **10–70 cm**；最終宿主：**狗、貓**（人是意外感染，但能在人體長成成蟲）。
@@ -208,6 +212,8 @@
 | 寄生器官 | 主要肝、肺 | 主要肝 |
 | 診斷 | Needle biopsy、Casoni test、Western blot（diffuse band） | 免疫學、PCR、Western blot（sharp band） |
 | 治療 | PZQ、albendazole、手術、**PAIR** | **Albendazole**、手術 |
+
+<div data-fig="echinococcus-cycle"></div>
 
 - 另外兩種：*E. oligarthrus*、*E. vogeli*（中南美洲，新熱帶型胞蟲症）。
 

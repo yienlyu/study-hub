@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" role="img" aria-label="直接異體辨識：移植物裡的供者樹突細胞（過客白血球）把完整的供者胜肽–MHC 直接呈現給受者 CD8 與 CD4 T 細胞，造成早期急性排斥。間接異體辨識：受者 APC 吞入脫落的供者 MHC 蛋白，處理後放在自己的 MHC class II 上呈現給受者 CD4 T 細胞，CD4 再幫助 B 細胞產生異體抗體。兩條路徑可以同時進行。">
+<defs><marker id="allore-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="allore-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="allore-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="allore-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="allore-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">A · 直接辨識 DIRECT（供者 APC）</text>
+<text x="404" y="20" class="th">B · 間接辨識 INDIRECT（受者 APC）</text>
+<path d="M392 30 L392 270" class="lt"/>
+<g class="hot" data-tip="移植物裡帶進來的&lt;b&gt;供者樹突細胞&lt;/b&gt;，會移到受者淋巴結，把&lt;b&gt;完整的供者胜肽–MHC&lt;/b&gt;直接給受者 T 細胞看。未致敏病人&lt;b&gt;初期排斥&lt;/b&gt;主要靠它（考古：答「捐贈者的樹狀細胞」）。" data-label="供者 DC"><rect x="20" y="60" width="150" height="64" rx="10" class="bw"/><text x="95" y="81.375" text-anchor="middle" class="tb" style="font-size:12.5px">供者 DC</text><text x="95" y="96.375" text-anchor="middle" class="ts" style="font-size:11px">過客白血球</text><text x="95" y="111.375" text-anchor="middle" class="ts" style="font-size:11px">passenger leukocyte</text></g>
+<rect x="222" y="40" width="150" height="50" rx="10" class="bv"/><text x="297" y="61.875" text-anchor="middle" class="tb" style="font-size:12.5px">受者 CD8 T</text><text x="297" y="76.875" text-anchor="middle" class="ts" style="font-size:11px">看供者 MHC I</text>
+<rect x="222" y="104" width="150" height="50" rx="10" class="bv"/><text x="297" y="125.875" text-anchor="middle" class="tb" style="font-size:12.5px">受者 CD4 T</text><text x="297" y="140.875" text-anchor="middle" class="ts" style="font-size:11px">看供者 MHC II</text>
+<path d="M170 82 L220 65" class="ln" marker-end="url(#allore-fk)"/>
+<path d="M170 102 L220 129" class="ln" marker-end="url(#allore-fk)"/>
+<text x="95" y="142" text-anchor="middle" class="ts">呈現「完整的」供者 peptide–MHC</text>
+<g class="hot" data-tip="直接辨識可以同時活化&lt;b&gt;CD4 與 CD8&lt;/b&gt;。異體反應 T 細胞前驅頻率約 &lt;b&gt;1–10%&lt;/b&gt;，遠高於一般外來胜肽，所以反應特別猛烈。" data-label="CD8 毒殺移植物細胞＋CD4 活化巨噬細胞"><rect x="20" y="190" width="352" height="64" rx="10" class="br"/><text x="196" y="211.375" text-anchor="middle" class="tb" style="font-size:12.5px">CD8 毒殺移植物細胞＋CD4 活化巨噬細胞</text><text x="196" y="226.375" text-anchor="middle" class="ts" style="font-size:11px">perforin／granzyme；異體 T 細胞頻率高達 1–10%</text><text x="196" y="241.375" text-anchor="middle" class="ts" style="font-size:11px">→ 早期急性排斥的主力</text></g>
+<path d="M297 154 L297 188" class="lr" marker-end="url(#allore-fr)"/>
+<rect x="410" y="60" width="140" height="54" rx="10" class="bw"/><text x="480" y="83.875" text-anchor="middle" class="tb" style="font-size:12.5px">供者 MHC 蛋白</text><text x="480" y="98.875" text-anchor="middle" class="ts" style="font-size:11px">移植物細胞脫落</text>
+<rect x="610" y="60" width="150" height="54" rx="10" class="bv"/><text x="685" y="83.875" text-anchor="middle" class="tb" style="font-size:12.5px">受者 APC</text><text x="685" y="98.875" text-anchor="middle" class="ts" style="font-size:11px">吞噬、處理成胜肽</text>
+<path d="M550 87 L608 87" class="ln" marker-end="url(#allore-fk)"/>
+<text x="579" y="81" text-anchor="middle" class="ts">吞入</text>
+<g class="hot" data-tip="間接辨識：T 細胞看到的是&lt;b&gt;供者胜肽放在受者自己的 MHC class II&lt;/b&gt; 上，跟一般外來抗原的呈現一樣，所以主要活化 &lt;b&gt;CD4&lt;/b&gt;。" data-label="受者 CD4 T"><rect x="610" y="150" width="150" height="54" rx="10" class="bv"/><text x="685" y="173.875" text-anchor="middle" class="tb" style="font-size:12.5px">受者 CD4 T</text><text x="685" y="188.875" text-anchor="middle" class="ts" style="font-size:11px">看「自己的 MHC II」</text></g>
+<path d="M685 114 L685 148" class="ln" marker-end="url(#allore-fk)"/>
+<text x="692" y="135" class="ts">供者胜肽</text>
+<rect x="410" y="150" width="140" height="54" rx="10" class="bv"/><text x="480" y="173.875" text-anchor="middle" class="tb" style="font-size:12.5px">受者 B 細胞</text><text x="480" y="188.875" text-anchor="middle" class="ts" style="font-size:11px">CD4 給幫助</text>
+<path d="M608 177 L552 177" class="ln" marker-end="url(#allore-fk)"/>
+<g class="hot" data-tip="間接路徑提供&lt;b&gt;CD4 幫助與異體抗體&lt;/b&gt;，和慢性排斥（持續的血管傷害）關係較密切。" data-label="異體抗體（alloantibody）→ 抗體媒介排斥、慢性排斥"><rect x="410" y="220" width="350" height="44" rx="10" class="br"/><text x="585" y="246.375" text-anchor="middle" class="tb" style="font-size:12.5px">異體抗體（alloantibody）→ 抗體媒介排斥、慢性排斥</text></g>
+<path d="M480 204 L480 218" class="lr" marker-end="url(#allore-fr)"/>
+<rect x="20" y="290" width="14" height="12" rx="3" class="bw"/>
+<text x="40" y="300" class="ts">供者來源</text>
+<rect x="94" y="290" width="14" height="12" rx="3" class="bv"/>
+<text x="114" y="300" class="ts">受者細胞</text>
+<rect x="168" y="290" width="14" height="12" rx="3" class="br"/>
+<text x="188" y="300" class="ts">造成的傷害</text>
+<text x="770" y="300" text-anchor="end" class="ts">兩條路徑可以同時進行</text>
+</svg>

@@ -15,6 +15,8 @@
 - **橫斷研究**（cross-sectional study）：暴露和疾病**同一時間**收集（上週）。
 - 老師：台灣講「**世代研究**（cohort study）」（中國、AI 講「隊列研究」），**考試只會出現世代研究**；英文**考卷只寫 prospective**，不會一直換用 concurrent、longitudinal 等同義詞。
 
+<div data-fig="design-timing"></div>
+
 ## 2. 世代研究（cohort study）⭐⭐⭐
 
 ### 什麼是 cohort

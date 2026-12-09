@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 270" role="img" aria-label="限制酶切割片段數：線狀 DNA 切一刀得兩段，切 n 刀得 n+1 段；環狀 DNA 切一刀得一段（全長、變成線狀），切 n 刀得 n 段。單切只有一條帶而且等於全長，代表是環狀。BamHI 辨識 GGATCC，切在 G 與 GATCC 之間，產生 5&#x27; 突出的黏端；PvuII 切 CAG↓CTG 得平端。">
+<defs><marker id="cutlin-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="cutlin-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="cutlin-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="cutlin-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="cutlin-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">A · 片段數：線狀 n+1、環狀 n</text>
+<path d="M30 70 L330 70" class="lv" style="stroke-width:3"/>
+<path d="M130 58 L130 82" class="lr" style="stroke-width:2.4"/>
+<path d="M230 58 L230 82" class="lr" style="stroke-width:2.4"/>
+<text x="180" y="104" text-anchor="middle" class="tb" style="font-size:12px;">線狀、切 2 刀 → 3 段</text>
+<circle cx="100" cy="180" r="46" class="none" style="stroke:var(--violet);stroke-width:3"/>
+<path d="M136 180 L156 180" class="lr" style="stroke-width:2.4"/>
+<path d="M72.4224 156.86 L57.1015 144.004" class="lr" style="stroke-width:2.4"/>
+<text x="100" y="246" text-anchor="middle" class="tb" style="font-size:12px;">環狀、切 2 刀 → 2 段</text>
+<rect x="190" y="140" width="190" height="86" rx="10" class="bw"/><text x="285" y="164.875" text-anchor="middle" class="tb" style="font-size:12.5px">判斷技巧</text><text x="285" y="179.875" text-anchor="middle" class="ts" style="font-size:11px">單切只有 1 條帶＝全長 → 環狀</text><text x="285" y="194.875" text-anchor="middle" class="ts" style="font-size:11px">畫圖譜：左上角先寫全長</text><text x="285" y="209.875" text-anchor="middle" class="ts" style="font-size:11px">雙切片段＝單切片段再切一刀</text>
+<path d="M400 30 L400 260" class="lt"/>
+<text x="414" y="20" class="th">B · TYPE II 限制酶在回文序列內切</text>
+<text x="430" y="70" class="th" style="font-size:15px;">5'-G GATCC-3'</text>
+<text x="430" y="94" class="th" style="font-size:15px;">3'-CCTAG G-5'</text>
+<path d="M470 54 L470 78 L506 78 L506 100" class="lr" style="stroke-width:2"/>
+<text x="560" y="74" class="tb" style="font-size:12.5px;">BamHI：G↓GATCC</text>
+<text x="560" y="92" class="ts">→ 5' 突出黏端（sticky end）</text>
+<rect x="414" y="118" width="350" height="54" rx="10" class="bv"/><text x="589" y="141.7" text-anchor="middle" class="tb" style="font-size:12px">本實驗：BamHI、XhoI（C↓TCGAG）、EcoRI（G↓AATTC）</text><text x="589" y="156.7" text-anchor="middle" class="ts" style="font-size:11px">都切出 5' 突出黏端；PvuII（CAG↓CTG）是平端</text>
+<rect x="414" y="182" width="350" height="72" rx="10" class="bp"/><text x="424" y="199.875" class="tb" style="font-size:12.5px">反應條件</text><text x="424" y="214.875" class="ts" style="font-size:11px">需要 Mg²⁺ → 加 EDTA 停止反應；37 °C 45–60 分鐘</text><text x="424" y="229.875" class="ts" style="font-size:11px">1 U：50 µL 中 1 小時切完 1 µg λ DNA</text><text x="424" y="244.875" class="ts" style="font-size:11px">切完末端：5'-磷酸、3'-OH</text>
+</svg>

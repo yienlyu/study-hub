@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 758 376" role="img" aria-label="三種小型圓葉目絛蟲比較：短小包膜絛蟲 H. nana 是人體最小的絛蟲成蟲，中間宿主穀類甲蟲不是必要，可以直接吃卵，會自體感染；縮小包膜絛蟲 H. diminuta 是鼠絛蟲，一定要經過甲蟲等節肢動物，人誤食甲蟲才感染，沒有自體感染；犬複殖器絛蟲 Dipylidium caninum 的中間宿主是跳蚤幼蟲吃下蟲卵，貓狗理毛吃到跳蚤，小孩和寵物太親密會誤食跳蚤。三種的幼蟲都是似囊尾蚴。">
+<defs><marker id="small-cestodes-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="small-cestodes-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="small-cestodes-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="small-cestodes-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker></defs>
+<path d="M176 61L202 61" class="lt" marker-end="url(#small-cestodes-fk)"/>
+<path d="M366 61L392 61" class="lt" marker-end="url(#small-cestodes-fk)"/>
+<path d="M556 61L582 61" class="lt" marker-end="url(#small-cestodes-fk)"/>
+<path d="M176 159L202 159" class="lt" marker-end="url(#small-cestodes-fk)"/>
+<path d="M366 159L392 159" class="lt" marker-end="url(#small-cestodes-fk)"/>
+<path d="M556 159L582 159" class="lt" marker-end="url(#small-cestodes-fk)"/>
+<path d="M176 257L202 257" class="lt" marker-end="url(#small-cestodes-fk)"/>
+<path d="M366 257L392 257" class="lt" marker-end="url(#small-cestodes-fk)"/>
+<path d="M556 257L582 257" class="lt" marker-end="url(#small-cestodes-fk)"/>
+<g class="hot" data-tip="dwarf tapeworm；15–40 mm、約 200 節。" data-label="H. nana"><rect x="14" y="34" width="160" height="54" rx="10" class="bp"/><text x="94" y="56" text-anchor="middle" class="tb">H. nana</text></g>
+<text x="94" y="75" text-anchor="middle" class="ts">短小包膜絛蟲</text>
+<g class="hot" data-tip="沒有甲蟲也行：卵孵出的六鉤蚴鑽進<b>腸絨毛</b>發育成似囊尾蚴，再回腸腔長成成蟲。" data-label="穀類甲蟲"><rect x="204" y="34" width="160" height="54" rx="10" class="bp"/><text x="284" y="56" text-anchor="middle" class="tb">穀類甲蟲</text></g>
+<text x="284" y="75" text-anchor="middle" class="ts">可以不需要</text>
+<rect x="394" y="34" width="160" height="54" rx="10" class="bw"/><text x="474" y="56" text-anchor="middle" class="tb">直接吃卵</text>
+<text x="474" y="75" text-anchor="middle" class="ts">或誤食甲蟲</text>
+<g class="hot" data-tip="GP 在腸內破裂，卵直接再感染 → 蟲數可以很多；症狀輕，可有蕁麻疹。" data-label="會自體感染"><rect x="584" y="34" width="160" height="54" rx="10" class="br"/><text x="664" y="56" text-anchor="middle" class="tb">會自體感染</text></g>
+<text x="664" y="75" text-anchor="middle" class="ts">人體最小的絛蟲成蟲</text>
+<g class="hot" data-tip="rat tapeworm；人是偶然宿主但能長成成蟲。" data-label="H. diminuta"><rect x="14" y="132" width="160" height="54" rx="10" class="bp"/><text x="94" y="154" text-anchor="middle" class="tb">H. diminuta</text></g>
+<text x="94" y="173" text-anchor="middle" class="ts">縮小包膜絛蟲</text>
+<g class="hot" data-tip="節肢動物中間宿主<b>一定需要</b>。" data-label="甲蟲、蟑螂"><rect x="204" y="132" width="160" height="54" rx="10" class="bv"/><text x="284" y="154" text-anchor="middle" class="tb">甲蟲、蟑螂</text></g>
+<text x="284" y="173" text-anchor="middle" class="ts">一定需要</text>
+<rect x="394" y="132" width="160" height="54" rx="10" class="bw"/><text x="474" y="154" text-anchor="middle" class="tb">誤食甲蟲</text>
+<text x="474" y="173" text-anchor="middle" class="ts">多是小孩</text>
+<g class="hot" data-tip="症狀輕；PZQ＋瀉藥；預防：防鼠、別吃甲蟲。" data-label="沒有自體感染"><rect x="584" y="132" width="160" height="54" rx="10" class="br"/><text x="664" y="154" text-anchor="middle" class="tb">沒有自體感染</text></g>
+<text x="664" y="173" text-anchor="middle" class="ts">卵有放射狀紋</text>
+<g class="hot" data-tip="人是意外感染，但能長成成蟲。" data-label="D. caninum"><rect x="14" y="230" width="160" height="54" rx="10" class="bp"/><text x="94" y="252" text-anchor="middle" class="tb">D. caninum</text></g>
+<text x="94" y="271" text-anchor="middle" class="ts">犬複殖器絛蟲</text>
+<g class="hot" data-tip="<b>跳蚤幼蟲</b>吃卵（成蚤只吸血），羽化後體內帶似囊尾蚴；貓狗理毛吃到。" data-label="跳蚤幼蟲吃卵"><rect x="204" y="230" width="160" height="54" rx="10" class="bv"/><text x="284" y="252" text-anchor="middle" class="tb">跳蚤幼蟲吃卵</text></g>
+<text x="284" y="271" text-anchor="middle" class="ts">成蚤帶似囊尾蚴</text>
+<rect x="394" y="230" width="160" height="54" rx="10" class="bw"/><text x="474" y="252" text-anchor="middle" class="tb">誤食跳蚤</text>
+<text x="474" y="271" text-anchor="middle" class="ts">親狗、吸貓的小孩</text>
+<g class="hot" data-tip="定期幫寵物驅蟲、驅跳蚤。" data-label="孕節像黃瓜籽"><rect x="584" y="230" width="160" height="54" rx="10" class="br"/><text x="664" y="252" text-anchor="middle" class="tb">孕節像黃瓜籽</text></g>
+<text x="664" y="271" text-anchor="middle" class="ts">一節有兩套生殖器</text>
+<text x="14" y="318" class="th">幼蟲</text><text x="78" y="318" class="ts">三種都是似囊尾蚴 cysticercoid（Taenia 是囊尾蚴 cysticercus）</text>
+<text x="14" y="338" class="th">自體感染</text><text x="78" y="338" class="ts">會的蠕蟲 5 種：蟯蟲、糞小桿線蟲、菲律賓毛線蟲、豬肉絛蟲、H. nana</text>
+<rect x="414" y="349" width="14" height="10" rx="3" class="bw"/><text x="434" y="358" class="ts">感染方式</text>
+<rect x="526" y="349" width="14" height="10" rx="3" class="bv"/><text x="546" y="358" class="ts">中間宿主</text>
+<rect x="638" y="349" width="14" height="10" rx="3" class="br"/><text x="658" y="358" class="ts">特點</text>
+</svg>

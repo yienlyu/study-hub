@@ -27,6 +27,8 @@
 - Elution buffer 選 **TE buffer pH 8.0**（DNA 在 pH 7.4–8.0 最穩定）；PBS 是細胞與蛋白質實驗用的。
 - 抽好的質體存 **−20 °C**，下週限制酶實驗用。
 
+<div data-fig="alkaline-lysis"></div>
+
 ## 4. Miniprep 流程（本實驗）
 1. 1.5 mL 隔夜菌液離心（助教已處理）。
 2. **200 µL S1** 懸浮 → **200 µL S2** 輕搖至澄清（≤ 2 分鐘）→ **300 µL S3** 輕搖、冰上。

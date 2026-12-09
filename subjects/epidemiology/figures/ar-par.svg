@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 290" role="img" aria-label="可歸因危險性：以吸菸與肺癌為例，非吸菸者風險 0.008 是背景風險；吸菸者風險 0.113，其中 0.105 是可歸因於吸菸的 AR，AR% 為 0.105 除以 0.113 等於 93%；族群吸菸比例 40%，族群風險 0.113×0.4 + 0.008×0.6 = 0.05，PAR 為 0.05 − 0.008 = 0.042，PAR% 為 0.042 除以 0.05 等於 84%。">
+<defs><marker id="arpar-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="arpar-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="arpar-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="arpar-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="arpar-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">AR 看暴露組、PAR 看整個族群（吸菸與肺癌）</text>
+<path d="M110 250 L520 250" class="ln"/>
+<rect x="140" y="236.667" width="80" height="13.3333" rx="0" class="bp"/>
+<text x="180" y="228.667" text-anchor="middle" class="tb" style="font-size:12px;">0.008</text>
+<text x="180" y="268" text-anchor="middle" class="ts">非吸菸者</text>
+<rect x="270" y="236.667" width="80" height="13.3333" rx="0" class="bp"/>
+<rect x="270" y="61.6667" width="80" height="175" rx="0" class="br"/>
+<text x="310" y="53.6667" text-anchor="middle" class="tb" style="font-size:12px;">0.113</text>
+<text x="310" y="154.167" text-anchor="middle" class="tb" style="font-size:12px;">AR 0.105</text>
+<text x="310" y="268" text-anchor="middle" class="ts">吸菸者</text>
+<rect x="400" y="236.667" width="80" height="13.3333" rx="0" class="bp"/>
+<rect x="400" y="166.667" width="80" height="70" rx="0" class="bw"/>
+<text x="440" y="158.667" text-anchor="middle" class="tb" style="font-size:12px;">0.05</text>
+<text x="440" y="206.667" text-anchor="middle" class="tb" style="font-size:12px;">PAR 0.042</text>
+<text x="440" y="268" text-anchor="middle" class="ts">整個族群</text>
+<text x="180" y="238.667" class="ts"></text>
+<text x="106" y="240.667" text-anchor="end" class="ts">背景風險</text>
+<rect x="540" y="40" width="226" height="60" rx="10" class="br"/><text x="653" y="66.875" text-anchor="middle" class="tb" style="font-size:12.5px">AR% = 0.105 ÷ 0.113 = 93%</text><text x="653" y="81.875" text-anchor="middle" class="ts" style="font-size:11px">吸菸者的肺癌有 93% 是吸菸造成</text>
+<rect x="540" y="110" width="226" height="60" rx="10" class="bw"/><text x="653" y="136.7" text-anchor="middle" class="tb" style="font-size:12px">Risk_pop = 0.113×0.4 + 0.008×0.6</text><text x="653" y="151.7" text-anchor="middle" class="ts" style="font-size:11px">= 0.05（族群吸菸比例 40%）</text>
+<rect x="540" y="180" width="226" height="60" rx="10" class="bw"/><text x="653" y="206.875" text-anchor="middle" class="tb" style="font-size:12.5px">PAR% = 0.042 ÷ 0.05 = 84%</text><text x="653" y="221.875" text-anchor="middle" class="ts" style="font-size:11px">去除吸菸，族群可少 84% 肺癌</text>
+<text x="540" y="262" class="ts">RR 看病因強度，AR／PAR 看能預防多少</text>
+</svg>

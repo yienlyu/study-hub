@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" role="img" aria-label="E. coli 複製叉：複製叉往右前進；前方 DNA gyrase 解除超螺旋，DnaB helicase 在叉口解開雙股，SSB 包住單股。上方 leading strand 由 DNA Pol III 朝叉口方向連續合成。下方 lagging strand 由 primase 先做 RNA primer，再由 Pol III 合成一段段 Okazaki fragment（方向背離叉口），DNA Pol I 以 5&#x27;→3&#x27; 外切酶去除 RNA primer 並補上 DNA，最後 DNA ligase 接合 nick。順序：primase → Pol III → Pol I → ligase。">
+<defs><marker id="replic-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="replic-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="replic-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="replic-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="replic-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">E. COLI 複製叉（fork 往右走 →）</text>
+<path d="M520 150 L760 150" class="ln" style="stroke-width:2.2"/>
+<path d="M520 166 L760 166" class="ln" style="stroke-width:2.2"/>
+<text x="764" y="146" class="ts">3'</text>
+<text x="764" y="178" class="ts">5'</text>
+<path d="M520 150 L480 100 L20 100" class="ln" style="stroke-width:2.2"/>
+<path d="M520 166 L480 216 L20 216" class="ln" style="stroke-width:2.2"/>
+<text x="8" y="96" class="ts">5'</text>
+<text x="8" y="228" class="ts">3'</text>
+<path d="M40 114 L420 114" class="lv" marker-end="url(#replic-fv)" style="stroke-width:3"/>
+<text x="40" y="132" class="tb tv" style="font-size:12px;">leading strand：連續合成（朝 fork）</text>
+<rect x="420" y="104" width="62" height="26" rx="10" class="bv"/><text x="451" y="121.025" text-anchor="middle" class="tb" style="font-size:11.5px">Pol III</text>
+<path d="M120 202 L40 202" class="lv" marker-end="url(#replic-fv)" style="stroke-width:3"/>
+<path d="M120 202 L132 202" class="lg" style="stroke-width:5"/>
+<path d="M230 202 L140 202" class="lv" marker-end="url(#replic-fv)" style="stroke-width:3"/>
+<path d="M230 202 L242 202" class="lr" style="stroke-width:5"/>
+<path d="M340 202 L250 202" class="lv" marker-end="url(#replic-fv)" style="stroke-width:3"/>
+<path d="M340 202 L352 202" class="lr" style="stroke-width:5"/>
+<path d="M440 202 L402 202" class="lv" marker-end="url(#replic-fv)" style="stroke-width:3"/>
+<path d="M440 202 L452 202" class="lr" style="stroke-width:5"/>
+<text x="250" y="236" text-anchor="middle" class="tb tv" style="font-size:12px;">lagging strand：Okazaki fragment（背離 fork）</text>
+<g class="hot" data-tip="&lt;b&gt;Pol III&lt;/b&gt; 從 primer 的 3&#x27;-OH 往左延長，做出最新一段 Okazaki fragment；碰到前一段的 primer 就離開。" data-label="Pol III"><rect x="352" y="188" width="58" height="26" rx="10" class="bv"/><text x="381" y="204.675" text-anchor="middle" class="tb" style="font-size:10.5px">Pol III</text></g>
+<g class="hot" data-tip="&lt;b&gt;Pol I&lt;/b&gt; 從右邊那段的 3&#x27;-OH 接手，用 5&#x27;→3&#x27; exonuclease 吃掉左邊那段的 RNA primer，同時補上 DNA（nick translation）。只有 Pol I 有 5&#x27;→3&#x27; exo。" data-label="Pol I"><rect x="196" y="156" width="72" height="26" rx="10" class="bw"/><text x="232" y="173.025" text-anchor="middle" class="tb" style="font-size:11.5px">Pol I</text></g>
+<path d="M232 184 L240 197" class="ln" marker-end="url(#replic-fk)"/>
+<g class="hot" data-tip="Primer 換成 DNA 後只剩一個 nick → DNA ligase 接起（磷酸二酯鍵）；&lt;i&gt;E. coli&lt;/i&gt; 用 &lt;b&gt;NAD⁺&lt;/b&gt;，真核與噬菌體用 &lt;b&gt;ATP&lt;/b&gt;。" data-label="ligase"><rect x="70" y="156" width="80" height="26" rx="10" class="bg"/><text x="110" y="173.025" text-anchor="middle" class="tb" style="font-size:11.5px">ligase</text></g>
+<path d="M118 184 L134 197" class="ln" marker-end="url(#replic-fk)"/>
+<g class="hot" data-tip="&lt;b&gt;Helicase&lt;/b&gt;：在叉口解開雙股螺旋。" data-label="DnaB"><rect x="486" y="46" width="92" height="26" rx="10" class="bw"/><text x="532" y="63.025" text-anchor="middle" class="tb" style="font-size:11.5px">DnaB</text></g>
+<path d="M520 74 L518 146" class="ln" marker-end="url(#replic-fk)"/>
+<g class="hot" data-tip="Fork 前方 DNA 被擠出正超螺旋 → &lt;b&gt;gyrase&lt;/b&gt; 解除（同時切兩股、要 ATP）。" data-label="gyrase（topo II）"><rect x="596" y="100" width="120" height="26" rx="10" class="bp"/><text x="656" y="116.85" text-anchor="middle" class="tb" style="font-size:11px">gyrase（topo II）</text></g>
+<path d="M655 128 L655 146" class="ln" marker-end="url(#replic-fk)"/>
+<circle cx="494" cy="205" r="5" class="fm"/>
+<circle cx="506" cy="205" r="5" class="fm"/>
+<text x="540" y="214" class="ts">SSB 包住單股（真核：RPA）</text>
+<g class="hot" data-tip="&lt;b&gt;Primase（DnaG）&lt;/b&gt;做一小段 &lt;b&gt;RNA primer&lt;/b&gt;，提供 3&#x27;-OH 給 Pol III 接。" data-label="primase"><rect x="560" y="236" width="92" height="26" rx="10" class="br"/><text x="606" y="253.025" text-anchor="middle" class="tb" style="font-size:11.5px">primase</text></g>
+<path d="M558 248 L456 208" class="lr" marker-end="url(#replic-fr)"/>
+<rect x="20" y="290" width="14" height="12" rx="3" class="bv"/>
+<text x="40" y="300" class="ts">新合成 DNA</text>
+<rect x="107.64" y="290" width="14" height="12" rx="3" class="br"/>
+<text x="127.64" y="300" class="ts">RNA primer</text>
+<rect x="199.24" y="290" width="14" height="12" rx="3" class="bg"/>
+<text x="219.24" y="300" class="ts">primer 已換成 DNA</text>
+<text x="20" y="320" class="ts">lagging 上的順序：primase → Pol III → Pol I → ligase（考古 ch25-31）</text>
+</svg>

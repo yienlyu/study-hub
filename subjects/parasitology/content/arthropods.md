@@ -81,6 +81,8 @@
   - **經卵傳播（transovarian）**：**恙蟲病**（scrub typhus）（恙蟎親代經卵傳給子代）。
   - **跨蟲期傳播（transstadial）**：**洛磯山斑疹熱**（Rocky Mountain spotted fever）（蜱的幼蟲 → 若蟲 → 成蟲都帶病原）。
 
+<div data-fig="vector-transmission"></div>
+
 ## 6. 蚊 Mosquitoes ⭐⭐⭐（最重要的醫學節肢動物）
 
 ### 分類

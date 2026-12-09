@@ -31,6 +31,8 @@
 - Running buffer（Tris-glycine）**pH 8.3**；sample buffer pH 6.8。**pH 最低的是上膠（6.8）**。
 - **Stacking 機制**：在 pH 6.8 的上膠中 **glycine 幾乎不帶電、跑最慢**，**Cl⁻ 跑最快**，蛋白質被夾在中間濃縮成一條線 → 順序（負極 → 正極）：**Glycine – Protein – Chloride**。進入 pH 8.8 下膠後 glycine 帶負電加速超過蛋白質，蛋白質開始依分子量分離。
 
+<div data-fig="sds-stacking"></div>
+
 ## 4. Sample buffer ⭐⭐⭐
 | 成分 | 作用 |
 |---|---|

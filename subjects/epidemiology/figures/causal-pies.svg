@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 280" role="img" aria-label="Rothman 因果圓派：每一個完整圓派是一個充分致因，每一塊是組成因子；因子 A 出現在三個圓派裡，所以 A 是必要因子；任何一個圓派都有多塊，所以沒有單一因子是充分因子。HIV 之於 AIDS、結核桿菌之於結核是必要但不充分；抽菸之於肺癌既不必要也不充分；第 21 對染色體三套之於唐氏症是必要且充分。">
+<defs><marker id="causal-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="causal-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="causal-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="causal-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="causal-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">三個充分致因（圓派），A 每個都有 → 必要因子</text>
+<path d="M110 140 L110.0 70.0 A70 70 0 0 1 170.6 175.0 Z" class="br"/>
+<text x="143.342" y="125.75" text-anchor="middle" class="tb" style="font-size:14px;">A</text>
+<path d="M110 140 L170.6 175.0 A70 70 0 0 1 49.4 175.0 Z" class="bv"/>
+<text x="110" y="183.5" text-anchor="middle" class="tb" style="font-size:14px;">B</text>
+<path d="M110 140 L49.4 175.0 A70 70 0 0 1 110.0 70.0 Z" class="bp"/>
+<text x="76.658" y="125.75" text-anchor="middle" class="tb" style="font-size:14px;">C</text>
+<text x="110" y="232" text-anchor="middle" class="ts">充分致因 Ⅰ</text>
+<path d="M290 140 L290.0 70.0 A70 70 0 0 1 360.0 140.0 Z" class="br"/>
+<text x="317.224" y="117.776" text-anchor="middle" class="tb" style="font-size:14px;">A</text>
+<path d="M290 140 L360.0 140.0 A70 70 0 0 1 290.0 210.0 Z" class="bp"/>
+<text x="317.224" y="172.224" text-anchor="middle" class="tb" style="font-size:14px;">D</text>
+<path d="M290 140 L290.0 210.0 A70 70 0 0 1 220.0 140.0 Z" class="bp"/>
+<text x="262.776" y="172.224" text-anchor="middle" class="tb" style="font-size:14px;">E</text>
+<path d="M290 140 L220.0 140.0 A70 70 0 0 1 290.0 70.0 Z" class="bp"/>
+<text x="262.776" y="117.776" text-anchor="middle" class="tb" style="font-size:14px;">F</text>
+<text x="290" y="232" text-anchor="middle" class="ts">充分致因 Ⅱ</text>
+<path d="M470 140 L470.0 70.0 A70 70 0 0 1 530.6 175.0 Z" class="br"/>
+<text x="503.342" y="125.75" text-anchor="middle" class="tb" style="font-size:14px;">A</text>
+<path d="M470 140 L530.6 175.0 A70 70 0 0 1 409.4 175.0 Z" class="bv"/>
+<text x="470" y="183.5" text-anchor="middle" class="tb" style="font-size:14px;">B</text>
+<path d="M470 140 L409.4 175.0 A70 70 0 0 1 470.0 70.0 Z" class="bp"/>
+<text x="436.658" y="125.75" text-anchor="middle" class="tb" style="font-size:14px;">G</text>
+<text x="470" y="232" text-anchor="middle" class="ts">充分致因 Ⅲ</text>
+<rect x="580" y="40" width="186" height="60" rx="10" class="br"/><text x="673" y="67.05" text-anchor="middle" class="tb" style="font-size:13px">A：必要因子</text><text x="673" y="82.05" text-anchor="middle" class="ts" style="font-size:11px">每個圓派都有</text>
+<rect x="580" y="108" width="186" height="60" rx="10" class="bv"/><text x="673" y="135.05" text-anchor="middle" class="tb" style="font-size:13px">B、C…：組成因子</text><text x="673" y="150.05" text-anchor="middle" class="ts" style="font-size:11px">沒有一塊單獨就夠</text>
+<rect x="580" y="176" width="186" height="86" rx="10" class="bw"/><text x="673" y="200.875" text-anchor="middle" class="tb" style="font-size:12.5px">常考例子</text><text x="673" y="215.875" text-anchor="middle" class="ts" style="font-size:11px">HIV→AIDS：必要不充分</text><text x="673" y="230.875" text-anchor="middle" class="ts" style="font-size:11px">抽菸→肺癌：都不是</text><text x="673" y="245.875" text-anchor="middle" class="ts" style="font-size:11px">21 三套→唐氏：必要且充分</text>
+<text x="14" y="262" class="ts">一整個圓派湊齊才會發病；拿掉任何一塊（例如 A），那條路就斷了 → 預防只需打斷一塊</text>
+</svg>

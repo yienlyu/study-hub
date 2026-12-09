@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 320" role="img" aria-label="真核 mRNA 加工都在細胞核內完成：5&#x27; cap 是 7-methylguanosine，以 5&#x27;-5&#x27; 三磷酸連接，保護 mRNA 不被 5&#x27;→3&#x27; 外切酶分解並參與轉譯起始；splicing 切掉 intron，intron 兩端是 5&#x27; GU 與 3&#x27; AG，中間 branch point A 的 2&#x27;-OH 攻擊形成 lariat，由 spliceosome（U1、U2、U4、U5、U6 snRNP）進行；3&#x27; 端的 AAUAAA 訊號下游 11–30 nt 被 endonuclease 切斷，poly(A) polymerase 不需模板加上 80–250 個 A，保護 mRNA 不被 3&#x27;→5&#x27; 外切酶分解。histone mRNA 沒有 cap 也沒有 poly(A)。">
+<defs><marker id="mrnapr-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="mrnapr-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="mrnapr-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="mrnapr-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="mrnapr-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">PRE-mRNA → 成熟 mRNA（都在細胞核內）</text>
+<rect x="60" y="46" width="80" height="28" rx="4" class="bv"/>
+<text x="100" y="65" text-anchor="middle" class="tb" style="font-size:11.5px;">exon 1</text>
+<rect x="140" y="46" width="160" height="28" rx="4" class="bp"/>
+<text x="220" y="65" text-anchor="middle" class="ts" style="font-size:11.5px;">intron</text>
+<rect x="300" y="46" width="120" height="28" rx="4" class="bv"/>
+<text x="360" y="65" text-anchor="middle" class="tb" style="font-size:11.5px;">exon 2</text>
+<rect x="420" y="46" width="120" height="28" rx="4" class="bp"/>
+<text x="480" y="65" text-anchor="middle" class="ts" style="font-size:11.5px;">intron</text>
+<rect x="540" y="46" width="100" height="28" rx="4" class="bv"/>
+<text x="590" y="65" text-anchor="middle" class="tb" style="font-size:11.5px;">exon 3</text>
+<text x="146" y="92" class="th">GU</text>
+<text x="278" y="92" class="th">AG</text>
+<text x="250" y="92" class="tb tr" style="font-size:11px;">A</text>
+<text x="650" y="64" class="th">…AAUAAA</text>
+<path d="M705 60 L735 60" class="lr" marker-end="url(#mrnapr-fr)"/>
+<text x="740" y="64" class="tr">✂</text>
+<text x="706" y="90" text-anchor="middle" class="ts">下游 11–30 nt 切</text>
+<g class="hot" data-tip="Cap 和第一個核苷酸之間是 &lt;b&gt;5&#x27;-5&#x27; 三磷酸&lt;/b&gt;，不是磷酸二酯鍵，所以外切酶吃不掉。加帽酵素：guanylyltransferase。" data-label="① 5&#x27; cap"><rect x="20" y="118" width="236" height="98" rx="10" class="bw"/><text x="138" y="148.875" text-anchor="middle" class="tb" style="font-size:12.5px">① 5' cap</text><text x="138" y="163.875" text-anchor="middle" class="ts" style="font-size:11px">m⁷G，5'-5' 三磷酸相連</text><text x="138" y="178.875" text-anchor="middle" class="ts" style="font-size:11px">擋 5'→3' exonuclease</text><text x="138" y="193.875" text-anchor="middle" class="ts" style="font-size:11px">參與轉譯起始</text></g>
+<g class="hot" data-tip="Intron &lt;b&gt;5&#x27; GU … A … AG 3&#x27;&lt;/b&gt;。Group I／II 是 &lt;b&gt;self-splicing ribozyme&lt;/b&gt;；group II 與 spliceosome 都形成 &lt;b&gt;lariat&lt;/b&gt;。Alternative splicing：calcitonin（甲狀腺）vs CGRP（腦）。" data-label="② splicing（spliceosome）"><rect x="272" y="118" width="236" height="98" rx="10" class="bv"/><text x="390" y="148.875" text-anchor="middle" class="tb" style="font-size:12.5px">② splicing（spliceosome）</text><text x="390" y="163.875" text-anchor="middle" class="ts" style="font-size:11px">U1、U2、U4、U5、U6（沒有 U3）</text><text x="390" y="178.875" text-anchor="middle" class="ts" style="font-size:11px">branch A 的 2'-OH 攻擊 → lariat</text><text x="390" y="193.875" text-anchor="middle" class="ts" style="font-size:11px">group I：外來 G 的 3'-OH、線狀</text></g>
+<g class="hot" data-tip="Poly(A) 只有一個功能：&lt;b&gt;擋 3&#x27;→5&#x27; exonuclease&lt;/b&gt;。不是從模板上的 poly(T) 轉錄來的（國考陷阱）。" data-label="③ 3&#x27; poly(A)"><rect x="524" y="118" width="236" height="98" rx="10" class="bg"/><text x="642" y="148.875" text-anchor="middle" class="tb" style="font-size:12.5px">③ 3' poly(A)</text><text x="642" y="163.875" text-anchor="middle" class="ts" style="font-size:11px">AAUAAA 訊號 → endonuclease 切</text><text x="642" y="178.875" text-anchor="middle" class="ts" style="font-size:11px">poly(A) polymerase 加 80–250 A</text><text x="642" y="193.875" text-anchor="middle" class="ts" style="font-size:11px">不需要模板！</text></g>
+<text x="14" y="244" class="th">成熟 mRNA → 送出細胞核</text>
+<rect x="80" y="256" width="24" height="26" rx="4" class="bw"/>
+<text x="92" y="274" text-anchor="middle" class="ts" style="font-size:9.5px;">m⁷G</text>
+<rect x="104" y="256" width="80" height="26" rx="2" class="bv"/>
+<text x="144" y="274" text-anchor="middle" class="tb" style="font-size:11px;">exon 1</text>
+<rect x="184" y="256" width="120" height="26" rx="2" class="bv"/>
+<text x="244" y="274" text-anchor="middle" class="tb" style="font-size:11px;">exon 2</text>
+<rect x="304" y="256" width="100" height="26" rx="2" class="bv"/>
+<text x="354" y="274" text-anchor="middle" class="tb" style="font-size:11px;">exon 3</text>
+<rect x="404" y="256" width="110" height="26" rx="4" class="bg"/>
+<text x="459" y="274" text-anchor="middle" class="th">AAAA…A</text>
+<text x="530" y="268" class="ts">半衰期：真核約 30 分鐘、原核約 2 分鐘</text>
+<text x="530" y="286" class="ts tr">例外：histone mRNA 沒有 cap、沒有 poly(A)</text>
+</svg>

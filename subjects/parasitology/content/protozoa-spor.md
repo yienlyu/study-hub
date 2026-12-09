@@ -31,6 +31,8 @@
 - **治療**（treatment）：**pyrimethamine＋trisulfapyrimidines**（一個月，抑制 DNA／RNA 合成）＋**folinic acid（亞葉酸）**對抗骨髓抑制；**殺不死組織囊體**；TMP-SMX；**spiramycin**（孕早期預防）。
 - **預防**（prevention）：肉煮到 **66 °C 以上**、洗手、**孕婦避免接觸貓**、貓只餵罐頭或乾飼料、貓砂每天清並用沸水消毒、小孩玩沙後洗手。
 
+<div data-fig="toxoplasma-cycle"></div>
+
 ## 3. 隱孢子蟲 _Cryptosporidium parvum_ ⭐⭐⭐
 
 - **寄生蟲性腹瀉的主要原因**；**自體感染**（autoinfection）；在**納蟲空泡**中發育（細胞內、細胞質外）；**耐氯消毒**（chlorine-resistant）、主要**經水傳播**；動物保蟲宿主很多。
@@ -63,6 +65,8 @@
 - **紅血球內裂體生殖**（erythrocytic schizogony）：merozoite 入侵紅血球 → **環狀體（ring form，周邊血中的 young trophozoite）** → 吃血紅素，heme 聚合成**瘧色素（hemozoin）** → schizont（裂殖體）→ 破裂釋出 merozoite。
 - **配子體形成**（gametocytogenesis）：部分變成 **gametocyte（雄 micro-、雌 macro-）**，**沒有病理意義、是蚊子的感染期**。
 - **蚊子體內**：中腸的配子形成（**exflagellation**，由溫度、pH、**xanthurenic acid** 觸發）→ **zygote → ookinete（動合子）** → 穿過腸上皮成 **oocyst（卵囊）** → 釋出 sporozoite → 移到**唾腺**（salivary gland）（9–21 天）。
+
+<div data-fig="plasmodium-cycle"></div>
 
 ### 血片型態 ⭐⭐⭐
 

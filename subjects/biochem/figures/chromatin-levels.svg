@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 290" role="img" aria-label="染色質由小到大：DNA 雙股螺旋 2 nm，纏在組蛋白上的串珠 11 nm，30 nm 染色質纖維，更高層次的環狀摺疊，最後是中期染色體。核小體核心是組蛋白八聚體（H2A、H2B、H3、H4 各兩個），DNA 繞約兩圈、146 bp；H1 不在八聚體裡，結合在 linker DNA 上；一個核小體連同 linker 約 200 bp，所以 nuclease 切出約 200 bp 倍數的梯狀帶。組蛋白富含 lysine 與 arginine，帶正電，和帶負電的 DNA 磷酸根結合。">
+<defs><marker id="chroma-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="chroma-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="chroma-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="chroma-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="chroma-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">A · 一層一層包裝（人 DNA 拉直 1.8 m）</text>
+<rect x="14" y="34" width="136" height="50" rx="10" class="bp"/><text x="82" y="55.875" text-anchor="middle" class="tb" style="font-size:12.5px">DNA 雙股</text><text x="82" y="70.875" text-anchor="middle" class="ts" style="font-size:11px">2 nm</text>
+<rect x="168" y="34" width="136" height="50" rx="10" class="bv"/><text x="236" y="55.875" text-anchor="middle" class="tb" style="font-size:12.5px">串珠（核小體）</text><text x="236" y="70.875" text-anchor="middle" class="ts" style="font-size:11px">11 nm</text>
+<path d="M150 59 L166 59" class="ln" marker-end="url(#chroma-fk)"/>
+<rect x="322" y="34" width="136" height="50" rx="10" class="bp"/><text x="390" y="55.875" text-anchor="middle" class="tb" style="font-size:12.5px">染色質纖維</text><text x="390" y="70.875" text-anchor="middle" class="ts" style="font-size:11px">30 nm</text>
+<path d="M304 59 L320 59" class="ln" marker-end="url(#chroma-fk)"/>
+<rect x="476" y="34" width="136" height="50" rx="10" class="bp"/><text x="544" y="55.875" text-anchor="middle" class="tb" style="font-size:12.5px">環狀摺疊</text><text x="544" y="70.875" text-anchor="middle" class="ts" style="font-size:11px">loops</text>
+<path d="M458 59 L474 59" class="ln" marker-end="url(#chroma-fk)"/>
+<rect x="630" y="34" width="136" height="50" rx="10" class="bp"/><text x="698" y="55.875" text-anchor="middle" class="tb" style="font-size:12.5px">中期染色體</text><text x="698" y="70.875" text-anchor="middle" class="ts" style="font-size:11px">最緊</text>
+<path d="M612 59 L628 59" class="ln" marker-end="url(#chroma-fk)"/>
+<text x="14" y="110" class="th">B · 核小體（NUCLEOSOME）</text>
+<circle cx="120" cy="190" r="42" class="fp"/>
+<circle cx="120" cy="190" r="42" class="none" style="stroke:var(--violet);stroke-width:1.5"/>
+<ellipse cx="120" cy="190" rx="52" ry="16" class="none" style="stroke:var(--safranin);stroke-width:2.2"/>
+<ellipse cx="120" cy="196" rx="52" ry="16" class="none" style="stroke:var(--safranin);stroke-width:2.2"/>
+<text x="120" y="140" text-anchor="middle" class="ts" style="font-size:10.5px;">(H2A·H2B·H3·H4)×2</text>
+<text x="120" y="168" text-anchor="middle" class="tb" style="font-size:11px;">八聚體</text>
+<circle cx="330" cy="190" r="42" class="fp"/>
+<circle cx="330" cy="190" r="42" class="none" style="stroke:var(--violet);stroke-width:1.5"/>
+<ellipse cx="330" cy="190" rx="52" ry="16" class="none" style="stroke:var(--safranin);stroke-width:2.2"/>
+<ellipse cx="330" cy="196" rx="52" ry="16" class="none" style="stroke:var(--safranin);stroke-width:2.2"/>
+<text x="330" y="140" text-anchor="middle" class="ts" style="font-size:10.5px;">(H2A·H2B·H3·H4)×2</text>
+<text x="330" y="168" text-anchor="middle" class="tb" style="font-size:11px;">八聚體</text>
+<path d="M20 196 L68 196" class="lr" style="stroke-width:2.2"/>
+<path d="M172 196 L278 196" class="lr" style="stroke-width:2.2"/>
+<path d="M382 196 L420 196" class="lr" style="stroke-width:2.2"/>
+<rect x="212" y="178" width="26" height="14" rx="4" class="bw"/>
+<text x="225" y="189" text-anchor="middle" class="tb" style="font-size:11px;">H1</text>
+<text x="225" y="222" text-anchor="middle" class="ts">linker DNA</text>
+<text x="120" y="252" text-anchor="middle" class="ts">核心 DNA 146 bp，繞約兩圈</text>
+<path d="M70 266 L330 266" class="ln" marker-end="url(#chroma-fk)" marker-start="url(#chroma-fk)"/>
+<text x="200" y="282" text-anchor="middle" class="ts">一個重複單位約 200 bp</text>
+<rect x="450" y="126" width="316" height="56" rx="10" class="bw"/><text x="608" y="151.05" text-anchor="middle" class="tb" style="font-size:13px">H1 不在八聚體裡</text><text x="608" y="166.05" text-anchor="middle" class="ts" style="font-size:11px">坐在 linker DNA 上（考古：不屬於 octamer core）</text>
+<rect x="450" y="190" width="316" height="56" rx="10" class="bv"/><text x="608" y="215.05" text-anchor="middle" class="tb" style="font-size:13px">組蛋白：小、鹼性</text><text x="608" y="230.05" text-anchor="middle" class="ts" style="font-size:11px">Lys、Arg 約 20–30% → 正電 ↔ DNA 磷酸負電</text>
+<rect x="450" y="254" width="316" height="30" rx="10" class="bp"/><text x="608" y="273.025" text-anchor="middle" class="ts" style="font-size:11.5px">nuclease 切 → 約 200 bp 倍數的梯狀帶</text>
+</svg>

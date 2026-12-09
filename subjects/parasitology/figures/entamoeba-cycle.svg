@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 718 288" role="img" aria-label="痢疾阿米巴生活史：吞入成熟的四核囊體（汙染的水或食物），囊體抵抗胃酸，在小腸下段脫囊，滋養體到大腸定居繁殖，在腸腔成囊後囊體隨糞便排出；無症狀帶原者排出大量囊體，是主要感染源。約 90% 無症狀；侵襲時靠 Gal/GalNAc lectin 附著、穿孔素與半胱胺酸蛋白酶溶解上皮，形成燒瓶狀潰瘍、痢疾；滋養體經門靜脈到肝右葉形成肝膿瘍，往上穿過橫膈到右下肺。">
+<defs><marker id="entamoeba-cycle-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="entamoeba-cycle-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="entamoeba-cycle-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="entamoeba-cycle-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker></defs>
+<rect x="6" y="54" width="706" height="74" rx="14" class="fp"/>
+<text x="12" y="48" class="th" style="paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round">腸腔</text>
+<path d="M166 91L192 91" class="ln" marker-end="url(#entamoeba-cycle-fk)"/>
+<path d="M346 91L372 91" class="ln" marker-end="url(#entamoeba-cycle-fk)"/>
+<path d="M526 91L552 91" class="ln" marker-end="url(#entamoeba-cycle-fk)"/>
+<path d="M629 62L629 42Q629 32 619 32L99 32Q89 32 89 42L89 62" class="ln" marker-end="url(#entamoeba-cycle-fk)"/>
+<text x="101" y="27" text-anchor="start" class="ts" style="paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round">糞口傳染</text>
+<path d="M449 120L449 160" class="lr" marker-end="url(#entamoeba-cycle-fr)"/>
+<text x="460" y="148" text-anchor="start" class="ts" style="paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round">約 10% 侵襲</text>
+<path d="M372 189L346 189" class="lr" marker-end="url(#entamoeba-cycle-fr)"/>
+<path d="M192 189L166 189" class="lr dash" marker-end="url(#entamoeba-cycle-fr)"/>
+<g class="hot" data-tip="囊體 10–20 µm、成熟 <b>4 核</b>；未成熟囊體有兩端鈍圓的類染色質體。抵抗胃酸。" data-label="吞入 4 核囊體"><rect x="14" y="64" width="150" height="54" rx="10" class="bw"/><text x="89" y="86" text-anchor="middle" class="tb">吞入 4 核囊體</text></g>
+<text x="89" y="105" text-anchor="middle" class="ts">汙染的水、食物</text>
+<rect x="194" y="64" width="150" height="54" rx="10" class="bx"/><text x="269" y="96" text-anchor="middle" class="tb">小腸下段脫囊</text>
+<g class="hot" data-tip="12–60 µm，核仁小而居中；細胞質有<b>紅血球</b>＝鑑別致病性（<i>E. dispar</i> 形態分不出來）。" data-label="大腸滋養體"><rect x="374" y="64" width="150" height="54" rx="10" class="bv"/><text x="449" y="86" text-anchor="middle" class="tb">大腸滋養體</text></g>
+<text x="449" y="105" text-anchor="middle" class="ts">單核、會吞紅血球</text>
+<g class="hot" data-tip="無症狀帶原者糞便成形、滋養體有時間成囊 → 排出大量囊體；急性痢疾排出的多是滋養體（離體很快死）。" data-label="成囊、隨糞便排出"><rect x="554" y="64" width="150" height="54" rx="10" class="bx"/><text x="629" y="86" text-anchor="middle" class="tb">成囊、隨糞便排出</text></g>
+<text x="629" y="105" text-anchor="middle" class="ts">帶原者是主要感染源</text>
+<g class="hot" data-tip="lectin 附著 → amoebapores、cysteine protease 溶解上皮 → 穿過黏膜肌層後往兩側擴散。痢疾＝糞便潛血。慢性：<b>amoeboma</b> 被誤診為大腸癌。" data-label="燒瓶狀潰瘍：痢疾"><rect x="374" y="162" width="150" height="54" rx="10" class="br"/><text x="449" y="184" text-anchor="middle" class="tb">燒瓶狀潰瘍：痢疾</text></g>
+<text x="449" y="203" text-anchor="middle" class="ts">Gal/GalNAc lectin</text>
+<g class="hot" data-tip="最常見腸外併發症；經腸繫膜靜脈 → 門靜脈 → 肝右葉。" data-label="肝右葉膿瘍"><rect x="194" y="162" width="150" height="54" rx="10" class="br"/><text x="269" y="184" text-anchor="middle" class="tb">肝右葉膿瘍</text></g>
+<text x="269" y="203" text-anchor="middle" class="ts">門靜脈；巧克力色膿</text>
+<rect x="14" y="162" width="150" height="54" rx="10" class="br"/><text x="89" y="184" text-anchor="middle" class="tb">右下肺、膿胸</text>
+<text x="89" y="203" text-anchor="middle" class="ts">直接穿過橫膈</text>
+<text x="14" y="250" class="th">診斷</text><text x="78" y="250" class="ts">糞便鏡檢（通常看到 4 核囊體）、糞便 lectin ELISA、血清 IHA／EIA</text>
+<rect x="374" y="261" width="14" height="10" rx="3" class="bw"/><text x="394" y="270" class="ts">感染期</text>
+<rect x="486" y="261" width="14" height="10" rx="3" class="bv"/><text x="506" y="270" class="ts">寄生處</text>
+<rect x="598" y="261" width="14" height="10" rx="3" class="br"/><text x="618" y="270" class="ts">侵襲性疾病</text>
+</svg>

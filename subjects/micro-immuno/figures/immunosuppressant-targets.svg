@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 300" role="img" aria-label="T 細胞活化到增生的路徑與免疫抑制藥的作用點：TCR 辨識胜肽–MHC 是 signal 1，可被 anti-CD3 阻斷；CD28 與 CD80/86 共刺激是 signal 2，被 belatacept 阻斷；訊號經 calcineurin 去磷酸化 NFAT，NFAT 入核啟動 IL-2 轉錄，cyclosporine 與 tacrolimus 經 immunophilin 抑制 calcineurin；IL-2 結合 IL-2 受體（CD25）是 signal 3，被 basiliximab 阻斷；下游 mTOR 被 sirolimus（rapamycin）抑制；最後 DNA 合成需要核苷酸，被 mycophenolate、azathioprine 抑制。">
+<defs><marker id="immuno-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="immuno-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="immuno-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="immuno-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="immuno-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">T 細胞活化 → 增生，以及每一站的免疫抑制藥</text>
+<rect x="10" y="50" width="98" height="60" rx="10" class="bv"/><text x="59" y="76.875" text-anchor="middle" class="tb" style="font-size:12.5px">Signal 1</text><text x="59" y="91.875" text-anchor="middle" class="ts" style="font-size:11px">TCR＋pMHC</text>
+<rect x="120" y="50" width="98" height="60" rx="10" class="bv"/><text x="169" y="76.875" text-anchor="middle" class="tb" style="font-size:12.5px">Signal 2</text><text x="169" y="91.875" text-anchor="middle" class="ts" style="font-size:11px">CD28–CD80/86</text>
+<rect x="230" y="50" width="98" height="60" rx="10" class="bv"/><text x="279" y="76.875" text-anchor="middle" class="tb" style="font-size:12.5px">calcineurin</text><text x="279" y="91.875" text-anchor="middle" class="ts" style="font-size:11px">去磷酸化 NFAT</text>
+<rect x="340" y="50" width="98" height="60" rx="10" class="bv"/><text x="389" y="76.875" text-anchor="middle" class="tb" style="font-size:12.5px">NFAT 入核</text><text x="389" y="91.875" text-anchor="middle" class="ts" style="font-size:11px">IL-2 轉錄</text>
+<rect x="450" y="50" width="98" height="60" rx="10" class="bv"/><text x="499" y="76.875" text-anchor="middle" class="tb" style="font-size:12.5px">IL-2R</text><text x="499" y="91.875" text-anchor="middle" class="ts" style="font-size:11px">CD25・Signal 3</text>
+<rect x="560" y="50" width="98" height="60" rx="10" class="bv"/><text x="609" y="76.875" text-anchor="middle" class="tb" style="font-size:12.5px">mTOR</text><text x="609" y="91.875" text-anchor="middle" class="ts" style="font-size:11px">細胞週期</text>
+<rect x="670" y="50" width="98" height="60" rx="10" class="bv"/><text x="719" y="76.875" text-anchor="middle" class="tb" style="font-size:12.5px">DNA 合成</text><text x="719" y="91.875" text-anchor="middle" class="ts" style="font-size:11px">→ 增生</text>
+<path d="M108 80 L120 80" class="ln" marker-end="url(#immuno-fk)"/>
+<path d="M218 80 L230 80" class="ln" marker-end="url(#immuno-fk)"/>
+<path d="M328 80 L340 80" class="ln" marker-end="url(#immuno-fk)"/>
+<path d="M438 80 L450 80" class="ln" marker-end="url(#immuno-fk)"/>
+<path d="M548 80 L560 80" class="ln" marker-end="url(#immuno-fk)"/>
+<path d="M658 80 L670 80" class="ln" marker-end="url(#immuno-fk)"/>
+<g class="hot" data-tip="以 CD3 為目標抑制 T 細胞（曾用於治療排斥）。108 期末：IL-2、IL-2R、CD3 都可當阻斷標的。" data-label="anti-CD3"><rect x="10" y="170" width="98" height="56" rx="10" class="br"/><text x="59" y="194.7" text-anchor="middle" class="tb" style="font-size:12px">anti-CD3</text><text x="59" y="209.7" text-anchor="middle" class="ts" style="font-size:11px">muromonab</text></g>
+<path d="M59 168 L59 114" class="lr dash"/>
+<path d="M52 114 L66 114" class="lr" style="stroke-width:2.4"/>
+<g class="hot" data-tip="擋住 CD80/86 跟 CD28 結合 → 沒有共刺激（signal 2）。" data-label="belatacept"><rect x="120" y="170" width="98" height="56" rx="10" class="br"/><text x="169" y="194.7" text-anchor="middle" class="tb" style="font-size:12px">belatacept</text><text x="169" y="209.7" text-anchor="middle" class="ts" style="font-size:11px">CTLA-4-Ig</text></g>
+<path d="M169 168 L169 114" class="lr dash"/>
+<path d="M162 114 L176 114" class="lr" style="stroke-width:2.4"/>
+<g class="hot" data-tip="&lt;b&gt;Cyclosporine＋cyclophilin&lt;/b&gt;、&lt;b&gt;tacrolimus（FK506）＋FKBP12&lt;/b&gt;（都是 immunophilin）→ 抑制 calcineurin → NFAT 維持磷酸化、進不了核 → IL-2↓。長期副作用：&lt;b&gt;腎毒性、間質纖維化&lt;/b&gt;。" data-label="cyclosporine"><rect x="230" y="170" width="98" height="56" rx="10" class="br"/><text x="279" y="194.7" text-anchor="middle" class="tb" style="font-size:12px">cyclosporine</text><text x="279" y="209.7" text-anchor="middle" class="ts" style="font-size:11px">tacrolimus</text></g>
+<path d="M279 168 L279 114" class="lr dash"/>
+<path d="M272 114 L286 114" class="lr" style="stroke-width:2.4"/>
+<g class="hot" data-tip="擋 IL-2 受體 α 鏈（CD25），常用於誘導治療。anti-CD16 不是移植用藥（CD16 是 NK 的 Fc 受體）。" data-label="basiliximab"><rect x="450" y="170" width="98" height="56" rx="10" class="br"/><text x="499" y="194.7" text-anchor="middle" class="tb" style="font-size:12px">basiliximab</text><text x="499" y="209.7" text-anchor="middle" class="ts" style="font-size:11px">anti-CD25</text></g>
+<path d="M499 168 L499 114" class="lr dash"/>
+<path d="M492 114 L506 114" class="lr" style="stroke-width:2.4"/>
+<g class="hot" data-tip="&lt;b&gt;Rapamycin＋FKBP12&lt;/b&gt; → 抑制 &lt;b&gt;mTOR&lt;/b&gt;（mTORC1），T 細胞對 IL-2 的增生反應↓。別跟 calcineurin 抑制劑搞混。" data-label="sirolimus"><rect x="560" y="170" width="98" height="56" rx="10" class="br"/><text x="609" y="194.7" text-anchor="middle" class="tb" style="font-size:12px">sirolimus</text><text x="609" y="209.7" text-anchor="middle" class="ts" style="font-size:11px">rapamycin</text></g>
+<path d="M609 168 L609 114" class="lr dash"/>
+<path d="M602 114 L616 114" class="lr" style="stroke-width:2.4"/>
+<g class="hot" data-tip="抗代謝藥：抑制&lt;b&gt;核苷酸合成&lt;/b&gt; → 淋巴球沒辦法複製 DNA。" data-label="mycophenolate"><rect x="670" y="170" width="98" height="56" rx="10" class="br"/><text x="719" y="194.7" text-anchor="middle" class="tb" style="font-size:12px">mycophenolate</text><text x="719" y="209.7" text-anchor="middle" class="ts" style="font-size:11px">azathioprine</text></g>
+<path d="M719 168 L719 114" class="lr dash"/>
+<path d="M712 114 L726 114" class="lr" style="stroke-width:2.4"/>
+<text x="20" y="262" class="ts">記法：calcineurin 抑制劑擋「IL-2 做出來」，sirolimus／basiliximab 擋「IL-2 用起來」。</text>
+<text x="20" y="280" class="ts">Fingolimod（S1P₁）把淋巴球留在淋巴結；類固醇廣泛壓抑細胞激素轉錄。</text>
+</svg>

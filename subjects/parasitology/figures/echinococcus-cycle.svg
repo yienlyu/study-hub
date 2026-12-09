@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 758 258" role="img" aria-label="包生絛蟲生活史：單胞絛蟲成蟲只有 2 到 7 毫米、約 4 節，住在狗的小腸；卵隨狗糞排出，羊牛等偶蹄目吃到卵，六鉤蚴經門脈到肝、肺形成包囊蚴，囊內生發層長出含原頭節的生發囊；狗吃到含包囊的內臟，原頭節在小腸翻出長成成蟲。人誤食蟲卵是意外中間宿主，肝約 70%、肺約 20%，囊破裂會過敏性休克。多胞絛蟲在狐狸與田鼠之間循環，人肝內的泡球蚴像腫瘤會轉移。">
+<defs><marker id="echinococcus-cycle-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="echinococcus-cycle-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="echinococcus-cycle-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="echinococcus-cycle-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker></defs>
+<rect x="6" y="24" width="746" height="74" rx="14" class="fp"/>
+<text x="12" y="18" class="th" style="paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round">單胞絛蟲 E. granulosus：狗 ↔ 羊</text>
+<path d="M176 61L202 61" class="ln" marker-end="url(#echinococcus-cycle-fk)"/>
+<path d="M366 61L392 61" class="ln" marker-end="url(#echinococcus-cycle-fk)"/>
+<path d="M556 61L582 61" class="lr" marker-end="url(#echinococcus-cycle-fr)"/>
+<path d="M284 90L284 130" class="ln" marker-end="url(#echinococcus-cycle-fk)"/>
+<path d="M202 159L176 159" class="ln" marker-end="url(#echinococcus-cycle-fk)"/>
+<path d="M94 130L94 90" class="ln" marker-end="url(#echinococcus-cycle-fk)"/>
+<text x="100" y="116" text-anchor="start" class="ts" style="paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round">狗吃內臟</text>
+<path d="M556 159L582 159" class="lr" marker-end="url(#echinococcus-cycle-fr)"/>
+<g class="hot" data-tip="只有約 4 節（頭節、未熟、成熟、孕節）；頭節 4 吸盤＋額突鉤。" data-label="狗小腸成蟲"><rect x="14" y="34" width="160" height="54" rx="10" class="bv"/><text x="94" y="56" text-anchor="middle" class="tb">狗小腸成蟲</text></g>
+<text x="94" y="75" text-anchor="middle" class="ts">2–7 mm，所有絛蟲最小</text>
+<rect x="204" y="34" width="160" height="54" rx="10" class="bw"/><text x="284" y="56" text-anchor="middle" class="tb">卵隨狗糞排出</text>
+<text x="284" y="75" text-anchor="middle" class="ts">感染期＝蟲卵</text>
+<rect x="394" y="34" width="160" height="54" rx="10" class="bx"/><text x="474" y="56" text-anchor="middle" class="tb">人誤食卵</text>
+<text x="474" y="75" text-anchor="middle" class="ts">親狗；意外中間宿主</text>
+<g class="hot" data-tip="囊破裂 → 發燒、蕁麻疹、<b>過敏性休克</b>、擴散。小囊 albendazole；大囊手術；<b>PAIR</b>（術前術後 albendazole）。" data-label="人：肝 70%、肺 20%"><rect x="584" y="34" width="160" height="54" rx="10" class="br"/><text x="664" y="56" text-anchor="middle" class="tb">人：肝 70%、肺 20%</text></g>
+<text x="664" y="75" text-anchor="middle" class="ts">包囊慢慢長大、壓迫</text>
+<rect x="204" y="132" width="160" height="54" rx="10" class="bx"/><text x="284" y="154" text-anchor="middle" class="tb">羊、牛吃卵</text>
+<text x="284" y="173" text-anchor="middle" class="ts">六鉤蚴經門脈</text>
+<g class="hot" data-tip="由外到內：<b>纖維囊</b>（宿主）→ <b>角質層</b> → <b>生發層</b>（蟲）→ 生發囊內有原頭節；囊內碎屑＝頭砂（hydatid sand）。" data-label="肝、肺包囊蚴"><rect x="14" y="132" width="160" height="54" rx="10" class="bx"/><text x="94" y="154" text-anchor="middle" class="tb">肝、肺包囊蚴</text></g>
+<text x="94" y="173" text-anchor="middle" class="ts">原頭節、頭砂</text>
+<rect x="394" y="132" width="160" height="54" rx="10" class="bp"/><text x="474" y="154" text-anchor="middle" class="tb">多胞：狐狸 ↔ 田鼠</text>
+<text x="474" y="173" text-anchor="middle" class="ts">E. multilocularis</text>
+<g class="hot" data-tip="「蟲癌」；易被誤診為肝癌；Western blot 16–18 kDa sharp band；治療 albendazole、手術困難。" data-label="泡球蚴：像肝癌"><rect x="584" y="132" width="160" height="54" rx="10" class="br"/><text x="664" y="154" text-anchor="middle" class="tb">泡球蚴：像肝癌</text></g>
+<text x="664" y="173" text-anchor="middle" class="ts">浸潤、會轉移</text>
+<text x="14" y="220" class="th">宿主</text><text x="78" y="220" class="ts">最終宿主犬科（多胞以狐狸為主）；中間宿主偶蹄目（多胞是齧齒類），人是意外中間宿主</text>
+<rect x="414" y="231" width="14" height="10" rx="3" class="bw"/><text x="434" y="240" class="ts">感染期</text>
+<rect x="526" y="231" width="14" height="10" rx="3" class="bv"/><text x="546" y="240" class="ts">成蟲寄生處</text>
+<rect x="638" y="231" width="14" height="10" rx="3" class="br"/><text x="658" y="240" class="ts">人的疾病</text>
+</svg>

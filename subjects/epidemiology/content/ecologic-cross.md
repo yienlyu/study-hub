@@ -71,6 +71,8 @@ $$r = \frac{\operatorname{Cov}(X,Y)}{S_X S_Y} = \frac{\sum (x_i-\bar x)(y_i-\bar
 - 例：群體層級看起來結果與暴露**正相關**（positive association），但在每個群體**內部**看，個人層級卻是**負相關**。
 - 講義另舉 Berg et al.（Sci Adv 2020）的例子，以及 $r_s = -0.28$ 的散佈圖練習：先判斷研究設計、能不能說是因果、有什麼限制。
 
+<div data-fig="ecologic-fallacy"></div>
+
 ## 3. 橫斷研究（cross-sectional study） ⭐⭐⭐
 
 ### 「時間」決定設計
@@ -80,6 +82,8 @@ $$r = \frac{\operatorname{Cov}(X,Y)}{S_X S_Y} = \frac{\sum (x_i-\bar x)(y_i-\bar
 | **橫斷研究**（cross-sectional，又稱 **prevalence study**） | **同一時間** | 國民營養健康調查、NHANES |
 | 縱斷研究：前瞻性 | 先確認暴露 → 隨時間觀察發病、比較發生率 | **世代研究**（cohort study）（同期性／非同期性追蹤） |
 | 縱斷研究：回溯性 | 先確認有病／沒病 → 回問過去暴露 | **病例對照研究**（case-control study） |
+
+<div data-fig="design-timing"></div>
 
 ### 特徵與用途
 - 像一張**快照（snapshot）**：在**同一時間點**看個人身上暴露與結果是否**共存**；**在個人層級**測量暴露與疾病（這點和生態研究不同）。

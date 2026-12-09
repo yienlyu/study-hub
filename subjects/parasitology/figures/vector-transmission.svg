@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 688 650" role="img" aria-label="節肢動物傳播疾病的方式：機械式傳播是病媒被動沾帶病原、體內不發育，例如蒼蠅、蟑螂。生物式傳播分三種：繁殖型病原增殖但形態不變，例如斑蚊傳登革熱、黃熱病；發育繁殖型增殖又發育，只有最後一期有感染性，例如瘧疾；發育型只發育不增殖，例如絲蟲病，吸進幾隻微絲蚴就只有幾隻。遺傳式傳播：經卵傳播如恙蟲病，跨蟲期傳播如蜱傳的洛磯山斑疹熱。">
+<defs><marker id="vector-transmission-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="vector-transmission-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="vector-transmission-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="vector-transmission-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker></defs>
+<rect x="6" y="24" width="676" height="74" rx="14" class="fp"/>
+<text x="12" y="18" class="th" style="paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round">機械式 mechanical</text>
+<rect x="6" y="122" width="676" height="270" rx="14" class="fp"/>
+<text x="12" y="116" class="th" style="paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round">生物式 biological</text>
+<rect x="6" y="416" width="676" height="172" rx="14" class="fp"/>
+<text x="12" y="410" class="th" style="paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round">遺傳式（垂直）</text>
+<path d="M216 61L242 61" class="lt" marker-end="url(#vector-transmission-fk)"/>
+<path d="M446 61L472 61" class="lt" marker-end="url(#vector-transmission-fk)"/>
+<path d="M216 159L242 159" class="lt" marker-end="url(#vector-transmission-fk)"/>
+<path d="M446 159L472 159" class="lt" marker-end="url(#vector-transmission-fk)"/>
+<path d="M216 257L242 257" class="lt" marker-end="url(#vector-transmission-fk)"/>
+<path d="M446 257L472 257" class="lt" marker-end="url(#vector-transmission-fk)"/>
+<path d="M216 355L242 355" class="lt" marker-end="url(#vector-transmission-fk)"/>
+<path d="M446 355L472 355" class="lt" marker-end="url(#vector-transmission-fk)"/>
+<path d="M216 453L242 453" class="lt" marker-end="url(#vector-transmission-fk)"/>
+<path d="M446 453L472 453" class="lt" marker-end="url(#vector-transmission-fk)"/>
+<path d="M216 551L242 551" class="lt" marker-end="url(#vector-transmission-fk)"/>
+<path d="M446 551L472 551" class="lt" marker-end="url(#vector-transmission-fk)"/>
+<rect x="14" y="34" width="200" height="54" rx="10" class="bw"/><text x="114" y="56" text-anchor="middle" class="tb">機械式</text>
+<text x="114" y="75" text-anchor="middle" class="ts">mechanical</text>
+<rect x="244" y="34" width="200" height="54" rx="10" class="bp"/><text x="344" y="56" text-anchor="middle" class="tb">被動沾帶</text>
+<text x="344" y="75" text-anchor="middle" class="ts">體內不發育</text>
+<rect x="474" y="34" width="200" height="54" rx="10" class="bv"/><text x="574" y="56" text-anchor="middle" class="tb">蒼蠅、蟑螂</text>
+<text x="574" y="75" text-anchor="middle" class="ts">汙染食物</text>
+<rect x="14" y="132" width="200" height="54" rx="10" class="bw"/><text x="114" y="154" text-anchor="middle" class="tb">繁殖型</text>
+<text x="114" y="173" text-anchor="middle" class="ts">propagative</text>
+<rect x="244" y="132" width="200" height="54" rx="10" class="bp"/><text x="344" y="154" text-anchor="middle" class="tb">增殖</text>
+<text x="344" y="173" text-anchor="middle" class="ts">形態不變</text>
+<rect x="474" y="132" width="200" height="54" rx="10" class="bv"/><text x="574" y="154" text-anchor="middle" class="tb">登革熱、黃熱病</text>
+<text x="574" y="173" text-anchor="middle" class="ts">病毒在斑蚊體內變多</text>
+<rect x="14" y="230" width="200" height="54" rx="10" class="bw"/><text x="114" y="252" text-anchor="middle" class="tb">發育繁殖型</text>
+<text x="114" y="271" text-anchor="middle" class="ts">cyclo-propagative</text>
+<rect x="244" y="230" width="200" height="54" rx="10" class="bp"/><text x="344" y="252" text-anchor="middle" class="tb">增殖＋發育</text>
+<text x="344" y="271" text-anchor="middle" class="ts">只有最後一期有感染性</text>
+<rect x="474" y="230" width="200" height="54" rx="10" class="bv"/><text x="574" y="252" text-anchor="middle" class="tb">瘧疾</text>
+<text x="574" y="271" text-anchor="middle" class="ts">配子體 → … → 唾腺孢子體</text>
+<rect x="14" y="328" width="200" height="54" rx="10" class="bw"/><text x="114" y="350" text-anchor="middle" class="tb">發育型</text>
+<text x="114" y="369" text-anchor="middle" class="ts">cyclo-developmental</text>
+<rect x="244" y="328" width="200" height="54" rx="10" class="bp"/><text x="344" y="350" text-anchor="middle" class="tb">只發育、不增殖</text>
+<text x="344" y="369" text-anchor="middle" class="ts">吸進幾隻就只有幾隻</text>
+<rect x="474" y="328" width="200" height="54" rx="10" class="bv"/><text x="574" y="350" text-anchor="middle" class="tb">絲蟲病</text>
+<text x="574" y="369" text-anchor="middle" class="ts">吸太多微絲蚴蚊子會死</text>
+<rect x="14" y="426" width="200" height="54" rx="10" class="bw"/><text x="114" y="448" text-anchor="middle" class="tb">經卵傳播</text>
+<text x="114" y="467" text-anchor="middle" class="ts">transovarian</text>
+<rect x="244" y="426" width="200" height="54" rx="10" class="bp"/><text x="344" y="458" text-anchor="middle" class="tb">親代經卵傳子代</text>
+<rect x="474" y="426" width="200" height="54" rx="10" class="bv"/><text x="574" y="448" text-anchor="middle" class="tb">恙蟲病</text>
+<text x="574" y="467" text-anchor="middle" class="ts">恙蟎</text>
+<rect x="14" y="524" width="200" height="54" rx="10" class="bw"/><text x="114" y="546" text-anchor="middle" class="tb">跨蟲期傳播</text>
+<text x="114" y="565" text-anchor="middle" class="ts">transstadial</text>
+<rect x="244" y="524" width="200" height="54" rx="10" class="bp"/><text x="344" y="546" text-anchor="middle" class="tb">幼蟲 → 若蟲 → 成蟲</text>
+<text x="344" y="565" text-anchor="middle" class="ts">每一期都帶病原</text>
+<rect x="474" y="524" width="200" height="54" rx="10" class="bv"/><text x="574" y="546" text-anchor="middle" class="tb">洛磯山斑疹熱</text>
+<text x="574" y="565" text-anchor="middle" class="ts">蜱</text>
+<text x="14" y="612" class="th">老師</text><text x="78" y="612" class="ts">「這個考試有可能會出」：繁殖型＝登革、發育繁殖型＝瘧疾、發育型＝絲蟲</text>
+<rect x="344" y="623" width="14" height="10" rx="3" class="bw"/><text x="364" y="632" class="ts">傳播方式</text>
+<rect x="456" y="623" width="14" height="10" rx="3" class="bp"/><text x="476" y="632" class="ts">病原在病媒體內</text>
+<rect x="568" y="623" width="14" height="10" rx="3" class="bv"/><text x="588" y="632" class="ts">例子</text>
+</svg>

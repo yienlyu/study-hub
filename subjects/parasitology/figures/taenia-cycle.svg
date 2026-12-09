@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 848 376" role="img" aria-label="帶絛蟲生活史：人生吃含囊尾蚴的豬肉或牛肉，頭節翻出附著小腸長成成蟲（人是最終宿主，腸道絛蟲症）；孕節與蟲卵隨糞便排出，被豬或牛吃下，六鉤蚴穿腸壁經血流到肌肉形成囊尾蚴。只有豬肉絛蟲有第二條路：人吞到蟲卵（汙染的手、食物或自體感染），六鉤蚴在人體組織形成囊尾蚴，人變成意外中間宿主，造成皮下、眼、腦的囊尾蚴症，腦部最常見症狀是癲癇。">
+<defs><marker id="taenia-cycle-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="taenia-cycle-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="taenia-cycle-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="taenia-cycle-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker></defs>
+<rect x="6" y="24" width="666" height="74" rx="14" class="fp"/>
+<text x="12" y="18" class="th" style="paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round">人＝最終宿主（吃囊尾蚴）</text>
+<rect x="6" y="122" width="666" height="74" rx="14" class="fp"/>
+<text x="12" y="116" class="th" style="paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round">豬（豬肉絛蟲）／牛（牛肉絛蟲）</text>
+<rect x="6" y="220" width="836" height="74" rx="14" class="fp"/>
+<text x="12" y="214" class="th" style="paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round">人＝意外中間宿主（吞卵）：只有豬肉絛蟲</text>
+<path d="M156 61L182 61" class="ln" marker-end="url(#taenia-cycle-fk)"/>
+<path d="M326 61L352 61" class="ln" marker-end="url(#taenia-cycle-fk)"/>
+<path d="M496 61L522 61" class="ln" marker-end="url(#taenia-cycle-fk)"/>
+<path d="M594 90L594 130" class="ln" marker-end="url(#taenia-cycle-fk)"/>
+<path d="M522 159L496 159" class="ln" marker-end="url(#taenia-cycle-fk)"/>
+<path d="M352 159L326 159" class="ln" marker-end="url(#taenia-cycle-fk)"/>
+<path d="M182 159L156 159" class="ln" marker-end="url(#taenia-cycle-fk)"/>
+<path d="M84 130L84 90" class="ln" marker-end="url(#taenia-cycle-fk)"/>
+<path d="M692 257L666 257" class="ln" marker-end="url(#taenia-cycle-fk)"/>
+<path d="M522 257L496 257" class="ln" marker-end="url(#taenia-cycle-fk)"/>
+<path d="M666 61L754 61Q764 61 764 71L764 228" class="lr" marker-end="url(#taenia-cycle-fr)"/>
+<text x="715" y="55" text-anchor="middle" class="ts" style="paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round">只有豬肉絛蟲</text>
+<path d="M352 257L326 257" class="lr dash" marker-end="url(#taenia-cycle-fr)"/>
+<g class="hot" data-tip="豬：<i>Cysticercus cellulosae</i>；牛：<i>Cysticercus bovis</i>。亞洲絛蟲：生食<b>豬肝</b>（野豬）。" data-label="生吃豬肉、牛肉"><rect x="14" y="34" width="140" height="54" rx="10" class="bw"/><text x="84" y="56" text-anchor="middle" class="tb">生吃豬肉、牛肉</text></g>
+<text x="84" y="75" text-anchor="middle" class="ts">肉裡有囊尾蚴</text>
+<rect x="184" y="34" width="140" height="54" rx="10" class="bx"/><text x="254" y="56" text-anchor="middle" class="tb">頭節翻出</text>
+<text x="254" y="75" text-anchor="middle" class="ts">附著小腸</text>
+<g class="hot" data-tip="豬肉絛蟲 2–4 m、頭節有<b>額突＋2 排鉤</b>；牛肉絛蟲 4–12 m、<b>沒有鉤</b>（火柴頭）。" data-label="小腸成蟲"><rect x="354" y="34" width="140" height="54" rx="10" class="bv"/><text x="424" y="56" text-anchor="middle" class="tb">小腸成蟲</text></g>
+<text x="424" y="75" text-anchor="middle" class="ts">taeniasis，多無症狀</text>
+<g class="hot" data-tip="卵 31–43 µm、胎蟲被殼有<b>放射狀紋</b>、內含六鉤蚴。分種看孕節<b>子宮分支</b>：豬 ≤ 15、牛 15–30。" data-label="孕節、蟲卵隨糞便"><rect x="524" y="34" width="140" height="54" rx="10" class="bx"/><text x="594" y="56" text-anchor="middle" class="tb">孕節、蟲卵隨糞便</text></g>
+<text x="594" y="75" text-anchor="middle" class="ts">兩種卵分不出來</text>
+<rect x="524" y="132" width="140" height="54" rx="10" class="bx"/><text x="594" y="154" text-anchor="middle" class="tb">豬、牛吃到卵</text>
+<text x="594" y="173" text-anchor="middle" class="ts">或吃到孕節</text>
+<rect x="354" y="132" width="140" height="54" rx="10" class="bx"/><text x="424" y="154" text-anchor="middle" class="tb">六鉤蚴孵出</text>
+<text x="424" y="173" text-anchor="middle" class="ts">穿過腸壁</text>
+<rect x="184" y="132" width="140" height="54" rx="10" class="bx"/><text x="254" y="154" text-anchor="middle" class="tb">經血流</text>
+<text x="254" y="173" text-anchor="middle" class="ts">到全身肌肉</text>
+<rect x="14" y="132" width="140" height="54" rx="10" class="bx"/><text x="84" y="154" text-anchor="middle" class="tb">肌肉形成囊尾蚴</text>
+<text x="84" y="173" text-anchor="middle" class="ts">像水袋，頭節內翻</text>
+<g class="hot" data-tip="約 <b>50%</b> 病人同時有腸道成蟲與組織囊尾蚴；<b>逆蠕動</b>把卵推回十二指腸 → 自體感染。" data-label="人吞到豬肉絛蟲卵"><rect x="694" y="230" width="140" height="54" rx="10" class="bw"/><text x="764" y="252" text-anchor="middle" class="tb">人吞到豬肉絛蟲卵</text></g>
+<text x="764" y="271" text-anchor="middle" class="ts">手、食物；自體感染</text>
+<rect x="524" y="230" width="140" height="54" rx="10" class="bx"/><text x="594" y="252" text-anchor="middle" class="tb">六鉤蚴穿腸壁</text>
+<text x="594" y="271" text-anchor="middle" class="ts">經血流散布</text>
+<g class="hot" data-tip="皮下結節可推動、不痛，死後<b>鈣化</b>；眼內最常在後段（不可用藥，要手術）。" data-label="組織囊尾蚴"><rect x="354" y="230" width="140" height="54" rx="10" class="br"/><text x="424" y="252" text-anchor="middle" class="tb">組織囊尾蚴</text></g>
+<text x="424" y="271" text-anchor="middle" class="ts">cysticercosis</text>
+<g class="hot" data-tip="腦實質最常見 → <b>癲癇</b>；腦室內阻塞 CSF → 顱壓升高；racemose cyst 沒有頭節。類固醇只用於蜘蛛膜下腔囊腫。" data-label="腦：神經囊尾蚴症"><rect x="14" y="230" width="310" height="54" rx="10" class="br"/><text x="169" y="252" text-anchor="middle" class="tb">腦：神經囊尾蚴症</text></g>
+<text x="169" y="271" text-anchor="middle" class="ts">最常見症狀：癲癇</text>
+<text x="14" y="318" class="th">一句話</text><text x="78" y="318" class="ts">吃囊尾蚴 → 腸道成蟲；吞蟲卵 → 組織幼蟲（所以豬肉絕不能生吃）</text>
+<text x="14" y="338" class="th">治療</text><text x="78" y="338" class="ts">成蟲 PZQ＋瀉藥；NCC：albendazole／PZQ、抗癲癇藥、手術</text>
+<rect x="504" y="349" width="14" height="10" rx="3" class="bw"/><text x="524" y="358" class="ts">感染期</text>
+<rect x="616" y="349" width="14" height="10" rx="3" class="bv"/><text x="636" y="358" class="ts">成蟲寄生處</text>
+<rect x="728" y="349" width="14" height="10" rx="3" class="br"/><text x="748" y="358" class="ts">囊尾蚴症</text>
+</svg>

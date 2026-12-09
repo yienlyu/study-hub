@@ -108,6 +108,8 @@
 | 診斷 | 血、淋巴結、CSF；CATT | 急性血片；慢性血清 IgG；xenodiagnosis | 病灶邊緣、**骨髓／脾**（bone marrow / spleen）；rK39 |
 | 藥 | pentamidine、suramin、melarsoprol、DFMO | **nifurtimox**、benznidazole | **Pentostam**、amphotericin B、miltefosine |
 
+<div data-fig="kinetoplastid-compare"></div>
+
 ## 百十四共筆（week12）補充 ⭐⭐
 
 > 百十四共筆 week12（115. Nov.23）已上傳，內容與本章一致；以下是共筆**多出來、值得補記**的部分。利什曼原蟲不在那份共筆裡。

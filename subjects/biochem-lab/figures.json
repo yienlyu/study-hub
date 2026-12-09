@@ -1,0 +1,67 @@
+[
+ {
+  "id": "bradford-curve",
+  "chapter": "protein-assay",
+  "title": "Bradford 標準曲線與濃度換算",
+  "topics": [
+   "本次實驗：Bradford assay"
+  ],
+  "keywords": "Bradford standard curve BSA linear regression R2 absorbance 595 nm Coomassie G-250 concentration",
+  "caption": "X 軸是 <strong>BSA 的量（µg）</strong>，代回回歸式得到的也是 µg；樣品取 2 µL，所以<strong>還要 ÷ 2</strong> 才是 µg/µL。"
+ },
+ {
+  "id": "alkaline-lysis",
+  "chapter": "plasmid",
+  "title": "鹼萃取法與管柱純化流程",
+  "topics": [
+   "S1／S2／S3 三種溶液",
+   "管柱純化（silica spin column）"
+  ],
+  "keywords": "alkaline lysis miniprep S1 S2 S3 resuspension lysis neutralization NaOH SDS potassium acetate RNase A silica column elution",
+  "caption": "S1 懸浮（RNase A）→ S2 鹼＋SDS 裂解（<strong>輕搖</strong>）→ S3 中和，質體<strong>小又環狀</strong>能復性留在上清；管柱「酸、鹽多」吸附、「鹼、鹽少」沖提。"
+ },
+ {
+  "id": "cut-linear-circular",
+  "chapter": "restriction",
+  "title": "切幾刀得幾段：線狀 vs 環狀",
+  "topics": [
+   "判斷線狀或環狀",
+   "本實驗用的三種限制酶"
+  ],
+  "keywords": "restriction enzyme linear circular fragments n+1 sticky end blunt end BamHI XhoI EcoRI PvuII palindrome map",
+  "caption": "<strong>線狀 n+1、環狀 n</strong>：單切只出現全長一條帶就是環狀。BamHI <strong>G↓GATCC</strong> 切出 5' 黏端。"
+ },
+ {
+  "id": "gel-filtration",
+  "chapter": "gel-filtration",
+  "title": "膠體過濾：大的先出來",
+  "topics": [
+   "原理",
+   "本實驗（W10，11/12）"
+  ],
+  "keywords": "gel filtration size exclusion chromatography Sephadex G-50 pores BSA methyl orange elution order Sepharose",
+  "caption": "大分子<strong>進不去孔洞</strong>、路徑短 → <strong>先流出</strong>；所以 BSA 的峰在前、methyl orange 在後。"
+ },
+ {
+  "id": "sds-stacking",
+  "chapter": "sds-page",
+  "title": "SDS-PAGE 上膠與下膠",
+  "topics": [
+   "上膠與下膠",
+   "Sample buffer"
+  ],
+  "keywords": "SDS-PAGE stacking gel resolving gel pH 6.8 8.8 glycine chloride sample buffer beta-mercaptoethanol glycerol bromophenol blue",
+  "caption": "上膠 <strong>pH 6.8</strong> 讓 glycine 跑最慢、Cl⁻ 最快，把蛋白質<strong>夾成一條線</strong>；下膠 pH 8.8 才依分子量分開，小的跑得遠。"
+ },
+ {
+  "id": "ion-exchange",
+  "chapter": "purification",
+  "title": "離子交換與 IMAC 怎麼選、怎麼洗",
+  "topics": [
+   "離子交換層析（ion exchange chromatography）",
+   "親和層析與 His-tag／IMAC"
+  ],
+  "keywords": "ion exchange pI cation exchanger anion exchanger CM SP DEAE Q salt gradient IMAC His-tag Ni-NTA imidazole elution",
+  "caption": "<strong>pH < pI 帶正電 → 陽離子交換（樹脂帶負電）</strong>，反之用陰離子交換；His-tag 黏 Ni-NTA，用<strong>高濃度 imidazole</strong> 洗下來。"
+ }
+]

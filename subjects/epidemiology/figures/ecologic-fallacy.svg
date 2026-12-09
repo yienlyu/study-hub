@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 290" role="img" aria-label="生態謬誤：三個群體的平均暴露與平均疾病率呈正相關（群體層級），但每個群體內部的個人，暴露越高疾病反而越低（個人層級負相關）；用群體資料推論個人關係，就會得出錯誤結論。生態研究只知道各群體的暴露頻率與疾病頻率（邊際），填不出二乘二表的 a、b、c、d。">
+<defs><marker id="ecolog-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="ecolog-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="ecolog-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="ecolog-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="ecolog-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">群體看是正相關，個人看卻是負相關</text>
+<path d="M60 250 L470 250" class="ln" marker-end="url(#ecolog-fk)"/>
+<path d="M60 250 L60 36" class="ln" marker-end="url(#ecolog-fk)"/>
+<text x="265" y="276" text-anchor="middle" class="ts">暴露程度 →</text>
+<text x="52" y="48" text-anchor="end" class="ts">疾病</text>
+<ellipse cx="140" cy="190" rx="56" ry="32" class="bv" style="opacity:.55"/>
+<circle cx="104" cy="209.8" r="3.5" class="fk"/>
+<circle cx="122" cy="199.9" r="3.5" class="fk"/>
+<circle cx="140" cy="196" r="3.5" class="fk"/>
+<circle cx="158" cy="180.1" r="3.5" class="fk"/>
+<circle cx="176" cy="170.2" r="3.5" class="fk"/>
+<path d="M96 166 L184 214" class="lv"/>
+<ellipse cx="260" cy="140" rx="56" ry="32" class="bw" style="opacity:.55"/>
+<circle cx="224" cy="159.8" r="3.5" class="fk"/>
+<circle cx="242" cy="149.9" r="3.5" class="fk"/>
+<circle cx="260" cy="146" r="3.5" class="fk"/>
+<circle cx="278" cy="130.1" r="3.5" class="fk"/>
+<circle cx="296" cy="120.2" r="3.5" class="fk"/>
+<path d="M216 116 L304 164" class="ln"/>
+<ellipse cx="380" cy="90" rx="56" ry="32" class="bg" style="opacity:.55"/>
+<circle cx="344" cy="109.8" r="3.5" class="fk"/>
+<circle cx="362" cy="99.9" r="3.5" class="fk"/>
+<circle cx="380" cy="96" r="3.5" class="fk"/>
+<circle cx="398" cy="80.1" r="3.5" class="fk"/>
+<circle cx="416" cy="70.2" r="3.5" class="fk"/>
+<path d="M336 66 L424 114" class="lg"/>
+<path d="M110 222 L420 62" class="lr dash" marker-end="url(#ecolog-fr)"/>
+<circle cx="140" cy="190" r="6" class="fr"/>
+<circle cx="260" cy="140" r="6" class="fr"/>
+<circle cx="380" cy="90" r="6" class="fr"/>
+<text x="414" y="50" text-anchor="end" class="tb tr" style="font-size:12px;">群體平均：正相關</text>
+<rect x="500" y="40" width="266" height="66" rx="10" class="br"/><text x="633" y="62.55" text-anchor="middle" class="tb" style="font-size:13px">生態謬誤 ecologic fallacy</text><text x="633" y="77.55" text-anchor="middle" class="ts" style="font-size:11px">用群體層級的關聯</text><text x="633" y="92.55" text-anchor="middle" class="ts" style="font-size:11px">推論個人層級的關係</text>
+<rect x="500" y="116" width="266" height="66" rx="10" class="bp"/><text x="633" y="146.05" text-anchor="middle" class="tb" style="font-size:13px">每一團裡面（個人）</text><text x="633" y="161.05" text-anchor="middle" class="ts" style="font-size:11px">暴露越高、疾病越低：負相關</text>
+<rect x="500" y="192" width="266" height="84" rx="10" class="bw"/><text x="633" y="215.875" text-anchor="middle" class="tb" style="font-size:12.5px">為什麼會這樣？</text><text x="633" y="230.875" text-anchor="middle" class="ts" style="font-size:11px">只有各群體的暴露率與疾病率（邊際）</text><text x="633" y="245.875" text-anchor="middle" class="ts" style="font-size:11px">不知道「誰」暴露又「誰」生病</text><text x="633" y="260.875" text-anchor="middle" class="ts" style="font-size:11px">→ 填不出 a、b、c、d，也無法控制干擾</text>
+</svg>

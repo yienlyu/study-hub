@@ -69,6 +69,8 @@
 | **(3) Class II MHC 不當表現** | 原本不表現 class II 的細胞大量表現 → 把 Th 細胞對自身胜肽致敏 → 活化 B、Tc，或致敏 Th1 | **IDDM 病人的胰臟 β 細胞同時高表現 class I 與 class II MHC** |
 | **(4) 多株 B 細胞活化（polyclonal B-cell activation）** | **LPS 或 EBV** 直接刺激 B 細胞，部分 clone 產生自體抗體（沒有 T 細胞幫忙時通常低效價、低親和力）；活化的 B 細胞也可能把自體抗原呈現給 naive 自體反應 T 細胞 | LPS、**Epstein-Barr virus** |
 
+<div data-fig="autoimmune-mechanisms"></div>
+
 - 講義例題：微生物感染引起自體免疫的機轉 → **分子擬態（molecular mimicry）**（不是 HLA 表現、HEV 活化或 central deletion）。
 
 ## 6. 考古補充：耐受性與 HLA 關聯（講義沒有、考古有考）

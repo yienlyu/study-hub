@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 300" role="img" aria-label="研究設計看暴露與疾病在什麼時間收集：前瞻性世代研究從現在確定暴露、往未來追蹤疾病；回溯性世代研究從過去紀錄確定暴露、疾病從過去追到現在，追蹤期已經發生；病例對照研究從現在的病例與對照出發，回頭問過去暴露；橫斷研究在同一時間點同時測量暴露與疾病，像快照，找到的是盛行病例。">
+<defs><marker id="design-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="design-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="design-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="design-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="design-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">時間軸：從哪裡出發、往哪裡看</text>
+<text x="200" y="46" text-anchor="middle" class="tb" style="font-size:12.5px;">過去</text>
+<path d="M200 54 L200 284" class="lt" style="stroke-dasharray:3 4"/>
+<text x="440" y="46" text-anchor="middle" class="tb" style="font-size:12.5px;">現在</text>
+<path d="M440 54 L440 284" class="lt" style="stroke-dasharray:3 4"/>
+<text x="680" y="46" text-anchor="middle" class="tb" style="font-size:12.5px;">未來</text>
+<path d="M680 54 L680 284" class="lt" style="stroke-dasharray:3 4"/>
+<text x="14" y="88" class="tb" style="font-size:12.5px;">前瞻性世代</text>
+<text x="14" y="104" class="ts" style="font-size:10px;">prospective／concurrent</text>
+<rect x="384" y="76" width="112" height="32" rx="10" class="bv"/><text x="440" y="96.2" text-anchor="middle" class="tb" style="font-size:12px">暴露</text>
+<rect x="624" y="76" width="112" height="32" rx="10" class="br"/><text x="680" y="96.2" text-anchor="middle" class="tb" style="font-size:12px">發病？</text>
+<path d="M498 92 L622 92" class="lv" marker-end="url(#design-fv)"/>
+<text x="560" y="86" text-anchor="middle" class="ts">追蹤</text>
+<text x="14" y="142" class="tb" style="font-size:12.5px;">回溯性世代</text>
+<text x="14" y="158" class="ts" style="font-size:10px;">retrospective／historical</text>
+<rect x="144" y="130" width="112" height="32" rx="10" class="bv"/><text x="200" y="150.2" text-anchor="middle" class="tb" style="font-size:12px">暴露（紀錄）</text>
+<rect x="384" y="130" width="112" height="32" rx="10" class="br"/><text x="440" y="150.2" text-anchor="middle" class="tb" style="font-size:12px">發病？</text>
+<path d="M258 146 L382 146" class="lv" marker-end="url(#design-fv)"/>
+<text x="320" y="140" text-anchor="middle" class="ts">追蹤</text>
+<text x="14" y="196" class="tb" style="font-size:12.5px;">病例對照</text>
+<text x="14" y="212" class="ts" style="font-size:10px;">case-control</text>
+<rect x="144" y="184" width="112" height="32" rx="10" class="bv"/><text x="200" y="204.2" text-anchor="middle" class="tb" style="font-size:12px">暴露？</text>
+<rect x="384" y="184" width="112" height="32" rx="10" class="br"/><text x="440" y="204.2" text-anchor="middle" class="tb" style="font-size:12px">病例／對照</text>
+<path d="M382 200 L258 200" class="lr" marker-end="url(#design-fr)"/>
+<text x="320" y="194" text-anchor="middle" class="ts">回頭問</text>
+<text x="14" y="250" class="tb" style="font-size:12.5px;">橫斷研究</text>
+<text x="14" y="266" class="ts" style="font-size:10px;">cross-sectional</text>
+<rect x="384" y="238" width="112" height="32" rx="10" class="bp"/><text x="440" y="258.2" text-anchor="middle" class="tb" style="font-size:12px">暴露＋疾病</text>
+<text x="520" y="254" class="ts">快照：盛行病例（新＋舊）</text>
+<text x="520" y="272" class="ts">時序不清：分不出先暴露還是先生病</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 758 288" role="img" aria-label="瘧原蟲生活史：人是中間宿主（無性生殖），瘧蚊是最終宿主（有性生殖）。雌瘧蚊叮咬注入孢子體，先在肝細胞做紅血球外裂體生殖，產生上千個裂殖子，間日瘧與卵形瘧會留下休眠子而復發；裂殖子入侵紅血球，經環狀體、滋養體、裂殖體後破裂釋出，週期性發燒，重複紅血球內循環。部分變成雌雄配子體，被瘧蚊吸入後在中腸形成配子、接合子、動合子，穿過腸壁成卵囊，釋出孢子體移到唾腺。">
+<defs><marker id="plasmodium-cycle-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="plasmodium-cycle-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="plasmodium-cycle-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="plasmodium-cycle-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker></defs>
+<rect x="6" y="54" width="746" height="74" rx="14" class="fp"/>
+<text x="12" y="48" class="th" style="paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round">人＝中間宿主（無性生殖）</text>
+<rect x="6" y="152" width="746" height="74" rx="14" class="fp"/>
+<text x="12" y="146" class="th" style="paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round">瘧蚊＝最終宿主（有性生殖）</text>
+<path d="M176 91L202 91" class="ln" marker-end="url(#plasmodium-cycle-fk)"/>
+<path d="M366 91L392 91" class="ln" marker-end="url(#plasmodium-cycle-fk)"/>
+<path d="M556 91L582 91" class="lr" marker-end="url(#plasmodium-cycle-fr)"/>
+<path d="M664 62L664 42Q664 32 654 32L484 32Q474 32 474 42L474 62" class="ln" marker-end="url(#plasmodium-cycle-fk)"/>
+<text x="486" y="27" text-anchor="start" class="ts" style="paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round">merozoite 再入侵</text>
+<path d="M664 120L664 160" class="ln" marker-end="url(#plasmodium-cycle-fk)"/>
+<text x="670" y="148" text-anchor="start" class="ts" style="paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round">蚊吸血吸入</text>
+<path d="M582 189L556 189" class="ln" marker-end="url(#plasmodium-cycle-fk)"/>
+<path d="M392 189L366 189" class="ln" marker-end="url(#plasmodium-cycle-fk)"/>
+<path d="M202 189L176 189" class="ln" marker-end="url(#plasmodium-cycle-fk)"/>
+<path d="M94 160L94 120" class="ln" marker-end="url(#plasmodium-cycle-fk)"/>
+<rect x="14" y="64" width="160" height="54" rx="10" class="bw"/><text x="94" y="86" text-anchor="middle" class="tb">瘧蚊叮咬</text>
+<text x="94" y="105" text-anchor="middle" class="ts">注入 sporozoite</text>
+<g class="hot" data-tip="6–15 天，產生 1,000–10,000 個 merozoite；<b>hypnozoite</b> → 復發，要用 <b>primaquine</b> 根治。" data-label="肝：紅血球外裂體生殖"><rect x="204" y="64" width="160" height="54" rx="10" class="bv"/><text x="284" y="86" text-anchor="middle" class="tb">肝：紅血球外裂體生殖</text></g>
+<text x="284" y="105" text-anchor="middle" class="ts">vivax、ovale 有休眠子</text>
+<g class="hot" data-tip="ring form → trophozoite（吃血紅素，形成瘧色素 hemozoin）→ schizont → 破裂釋出 merozoite 再入侵紅血球。" data-label="紅血球內裂體生殖"><rect x="394" y="64" width="160" height="54" rx="10" class="bv"/><text x="474" y="86" text-anchor="middle" class="tb">紅血球內裂體生殖</text></g>
+<text x="474" y="105" text-anchor="middle" class="ts">環狀體 → 裂殖體</text>
+<g class="hot" data-tip="間日、卵形瘧 48 h；三日瘧 72 h；惡性瘧不規則、會黏附血管內皮（腦性瘧）。" data-label="紅血球破裂：發燒"><rect x="584" y="64" width="160" height="54" rx="10" class="br"/><text x="664" y="86" text-anchor="middle" class="tb">紅血球破裂：發燒</text></g>
+<text x="664" y="105" text-anchor="middle" class="ts">貧血、脾腫大</text>
+<rect x="584" y="162" width="160" height="54" rx="10" class="bx"/><text x="664" y="184" text-anchor="middle" class="tb">部分變成配子體</text>
+<text x="664" y="203" text-anchor="middle" class="ts">無病理意義、蚊的感染期</text>
+<g class="hot" data-tip="溫度下降、pH、<b>xanthurenic acid</b> 觸發雄配子體 exflagellation。" data-label="蚊中腸：配子"><rect x="394" y="162" width="160" height="54" rx="10" class="bx"/><text x="474" y="184" text-anchor="middle" class="tb">蚊中腸：配子</text></g>
+<text x="474" y="203" text-anchor="middle" class="ts">exflagellation</text>
+<rect x="204" y="162" width="160" height="54" rx="10" class="bx"/><text x="284" y="184" text-anchor="middle" class="tb">接合子 → 動合子</text>
+<text x="284" y="203" text-anchor="middle" class="ts">穿過中腸壁 → 卵囊</text>
+<rect x="14" y="162" width="160" height="54" rx="10" class="bx"/><text x="94" y="184" text-anchor="middle" class="tb">孢子體到唾腺</text>
+<text x="94" y="203" text-anchor="middle" class="ts">蚊體內 9–21 天</text>
+<text x="14" y="250" class="th">其他途徑</text><text x="78" y="250" class="ts">輸血、共用針頭、先天（直接進紅血球，不經肝 → 不會復發）</text>
+<rect x="414" y="261" width="14" height="10" rx="3" class="bw"/><text x="434" y="270" class="ts">感染期</text>
+<rect x="526" y="261" width="14" height="10" rx="3" class="bv"/><text x="546" y="270" class="ts">裂體生殖</text>
+<rect x="638" y="261" width="14" height="10" rx="3" class="br"/><text x="658" y="270" class="ts">致病</text>
+</svg>
