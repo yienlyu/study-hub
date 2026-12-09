@@ -1760,8 +1760,20 @@
     const svg = $("svg", root);
     if (!svg) return;
     const hots = $$(".hot", svg);
+    // 虛線底線（SVG 文字不支援 dashed text-decoration，所以自己畫）。
+    // 先把所有文字框一次量完、再一起寫入：getBBox 會強制同步 layout，
+    // 原本「量一個、插一條」交錯進行，N 個 hotspot 就重排 N 次。
+    const boxes = hots.map((g) => {
+      const t = $("text:not(.nou)", g);
+      if (!t || $(".uline", g)) return null;
+      try {
+        return t.getBBox();
+      } catch {
+        return null; /* not rendered yet */
+      }
+    });
     if (hots.length) svg.setAttribute("role", "group");
-    hots.forEach((g) => {
+    hots.forEach((g, i) => {
       const note = g.getAttribute("data-tip") || "";
       const label = (
         g.getAttribute("data-label") ||
@@ -1770,21 +1782,15 @@
       ).trim();
       g.setAttribute("tabindex", "0");
       g.setAttribute("role", "button");
-      // 虛線底線（SVG 文字不支援 dashed text-decoration，所以自己畫）
-      const t = $("text:not(.nou)", g);
-      if (t && !$(".uline", g)) {
-        try {
-          const bb = t.getBBox();
-          const ln = document.createElementNS(
-            "http://www.w3.org/2000/svg",
-            "path",
-          );
-          ln.setAttribute("class", "uline");
-          ln.setAttribute("d", `M${bb.x} ${bb.y + bb.height - 1}h${bb.width}`);
-          g.appendChild(ln);
-        } catch {
-          /* not rendered yet */
-        }
+      const bb = boxes[i];
+      if (bb) {
+        const ln = document.createElementNS(
+          "http://www.w3.org/2000/svg",
+          "path",
+        );
+        ln.setAttribute("class", "uline");
+        ln.setAttribute("d", `M${bb.x} ${bb.y + bb.height - 1}h${bb.width}`);
+        g.appendChild(ln);
       }
       g.setAttribute("aria-label", `${label}：${note.replace(/<[^>]+>/g, "")}`);
       g.setAttribute(
@@ -2158,7 +2164,17 @@
       C = col();
       if (!raf) draw(performance.now());
     };
+    // 菌落長完、游標也靜止後只剩緩慢「呼吸」（±3%、週期約 5 秒），不需要跟著螢幕
+    // 更新率（120Hz 螢幕一秒 120 次）重畫：閒置時降到約 30fps，省 CPU／電量，看起來一樣。
+    // raf 為 0 時是主題切換、縮放的直接呼叫，一律立刻重畫。
+    let idle = false,
+      lastPaint = 0;
     const draw = (now) => {
+      if (raf && idle && now - lastPaint < 32) {
+        raf = requestAnimationFrame(draw);
+        return;
+      }
+      lastPaint = now;
       const t = (now - t0) / 1000;
       pointer.x += (pointer.tx - pointer.x) * 0.06;
       pointer.y += (pointer.ty - pointer.y) * 0.06;
@@ -2270,8 +2286,8 @@
       const moving =
         Math.abs(pointer.tx - pointer.x) + Math.abs(pointer.ty - pointer.y) >
         0.002;
-      raf =
-        !REDUCED && (alive || moving || true) ? requestAnimationFrame(draw) : 0;
+      idle = !alive && !moving;
+      raf = REDUCED ? 0 : requestAnimationFrame(draw);
     };
     const onMove = (e) => {
       const r = canvas.getBoundingClientRect();
@@ -11265,7 +11281,9 @@
       const i = this.items.findIndex((x) => x.id === seen);
       return i < 0 ? this.items.slice(0, 1) : this.items.slice(0, i);
     },
-    busy: () => /\/mock/.test(location.hash), // 模擬考作答中不打擾
+    // 作答中不打擾：模擬考、國考模式（全螢幕 z-index 60，小卡 96 會壓在上面）、
+    // 練習區（設定頁的「開始練習」固定列、作答／翻卡／瀏覽都在 /practice 底下）
+    busy: () => /\/(mock|cbt|practice)(?:[?/]|$)/.test(location.hash),
     every: 5 * 60 * 1000,
     lastCheck: Date.now(),
     async check() {

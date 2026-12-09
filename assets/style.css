@@ -6800,16 +6800,21 @@ body.on-board .bd-fab {
   }
 }
 
-/* 練習設定頁：手機底部固定的「開始練習」列會被右下浮動鈕蓋住 → 有這列時把浮動鈕整組往上移到它上方 */
+/* 練習設定頁：手機底部固定的「開始練習」列會被右下浮動鈕、更新通知小卡蓋住 → 有這列時把它們整組往上移到它上方。
+   這一列從底部 62px 起、高 77–87px（窄螢幕文字換行會變高），頂端最高到 149px；從 160px 起跳留 11px 餘裕。
+   更新小卡 z-index 96 遠高於這一列的 44，沒抬高時會整個蓋住「開始練習」。 */
 @media (max-width: 900px) {
   body:has(.setup-summary) .mx-nudge {
-    bottom: calc(150px + env(safe-area-inset-bottom));
+    bottom: calc(160px + env(safe-area-inset-bottom));
   }
   body:has(.setup-summary) .bd-fab {
-    bottom: calc(206px + env(safe-area-inset-bottom));
+    bottom: calc(216px + env(safe-area-inset-bottom));
   }
   body:has(.setup-summary) .gm-drop {
-    bottom: calc(262px + env(safe-area-inset-bottom));
+    bottom: calc(272px + env(safe-area-inset-bottom));
+  }
+  body:has(.setup-summary) .news-pop {
+    bottom: calc(160px + env(safe-area-inset-bottom));
   }
 }
 
