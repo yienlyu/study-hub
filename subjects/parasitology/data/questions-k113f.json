@@ -1,0 +1,489 @@
+[
+ {
+  "id": "k113f-02",
+  "source": "113 期末考古",
+  "num": 2,
+  "chapter": "cestodes-pseudo",
+  "type": "mcq",
+  "stem": "關於Sparganosis 的敘述何者為真？",
+  "options": [
+   {
+    "k": "A",
+    "t": "主要為Diphyllobothrium latum 所造成之感染"
+   },
+   {
+    "k": "B",
+    "t": "人類為final host"
+   },
+   {
+    "k": "C",
+    "t": "感染期可為procercoid"
+   },
+   {
+    "k": "D",
+    "t": "可自患者糞便檢驗到右圖之蟲卵"
+   },
+   {
+    "k": "E",
+    "t": "寄生於人類小腸之成蟲可長達5 公尺長"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "(C) 正確，喝到含 procercoid 的劍水蚤、或接觸含 plerocercoid 的蛙蛇肉都會感染。\n(A) 主要是曼森裂頭絛蟲（S. mansoni）造成。\n(B) 人是第二中間宿主或保幼宿主；最終宿主是貓、狗等。\n(D)(E) 裂頭蚴症患者體內一般沒有成蟲，糞便驗不到蟲卵，要靠組織切片、手術取蟲或血清學。",
+  "topics": [
+   "假葉目絛蟲"
+  ],
+  "pattern": "選正確／單一概念題",
+  "img": [
+   "figures/questions/k113f-02.webp"
+  ]
+ },
+ {
+  "id": "k113f-03",
+  "source": "113 期末考古",
+  "num": 3,
+  "chapter": "cestodes-pseudo",
+  "type": "mcq",
+  "stem": "有關Diphyllobothrium latum 和Spirometra mansoni 的敘述何者正確？",
+  "options": [
+   {
+    "k": "A",
+    "t": "（圖片）是前者的感染期，（圖片）是後者的感染期。 （圖片佚失）"
+   },
+   {
+    "k": "B",
+    "t": "會造成Sparganosis 的是前者，會造成Pernicious anemia 的是後者。"
+   },
+   {
+    "k": "C",
+    "t": "感染到後者寄生蟲的患者可用糞便進行檢測。"
+   },
+   {
+    "k": "D",
+    "t": "人類喝到含劍水蚤生水會感染到後者寄生蟲。"
+   },
+   {
+    "k": "E",
+    "t": "若用蛙皮貼在傷口抗發炎，其內的plerocercoid 會使人類感染到前者寄生蟲。"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "(D) 正確，劍水蚤是兩者的第一中間宿主；喝到含 procercoid 劍水蚤的生水會感染 S. mansoni，D. latum 則是吃到含 plerocercoid 的淡水魚。\n(B) 兩個寫反了。\n(C) 人體內一般沒有 S. mansoni 成蟲，糞便驗不到蟲卵。\n(E) 蛙皮敷傷口感染的是後者 S. mansoni。\n※ 選項 (A) 的兩張圖佚失，不影響作答。",
+  "topics": [
+   "假葉目絛蟲"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113f-04",
+  "source": "113 期末考古",
+  "num": 4,
+  "chapter": "cestodes-cyclo",
+  "type": "mcq",
+  "stem": "Which of the following statements regarding cysticercosis is NOT correct?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Autoinfection occurs"
+   },
+   {
+    "k": "B",
+    "t": "Ocular cysticercosis occurs"
+   },
+   {
+    "k": "C",
+    "t": "It causes epilepsy similar to neurocysticercosis (NCC)"
+   },
+   {
+    "k": "D",
+    "t": "MRI and CT are useful for diagnosis"
+   },
+   {
+    "k": "E",
+    "t": "It is caused by Taenia saginata"
+   }
+  ],
+  "answer": [
+   "E"
+  ],
+  "explain": "(E) 錯誤，囊蟲症（cysticercosis）是豬肉絛蟲 T. solium 的幼蟲造成，不是牛肉絛蟲 T. saginata。\n(A)–(D) 都正確：可自體感染、可侵犯眼睛、侵犯腦部會癲癇，影像用 CT、MRI。",
+  "topics": [
+   "圓葉目絛蟲"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "k113f-05",
+  "source": "113 期末考古",
+  "num": 5,
+  "chapter": "cestodes-cyclo",
+  "type": "mcq",
+  "stem": "Which of the following statements about D.caninum is correct?",
+  "options": [
+   {
+    "k": "A",
+    "t": "The intermediate host is mosquito."
+   },
+   {
+    "k": "B",
+    "t": "The final host is cow."
+   },
+   {
+    "k": "C",
+    "t": "The larvae stage can produce hydatid cyst."
+   },
+   {
+    "k": "D",
+    "t": "The MP has two reproductive organs."
+   },
+   {
+    "k": "E",
+    "t": "None of the above."
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "(D) 正確，成熟體節（MP）有兩套生殖器官，所以叫「複殖器」絛蟲。\n(A) 中間宿主是跳蚤（蝨子也可以）。\n(B) 最終宿主是狗、貓，人是偶然宿主。\n(C) Hydatid cyst 是 E. granulosus。",
+  "topics": [
+   "圓葉目絛蟲"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113f-06",
+  "source": "113 期末考古",
+  "num": 6,
+  "chapter": "protozoa-blood",
+  "type": "mcq",
+  "stem": "Which of the following statement is false?",
+  "options": [
+   {
+    "k": "A",
+    "t": "CNS penetration caused by T. b. rhodesiense is faster than that caused by T. b. gambiense."
+   },
+   {
+    "k": "B",
+    "t": "Elevated IgM can be observed in the patient infected with T. b. gambiense."
+   },
+   {
+    "k": "C",
+    "t": "Binary fission of the T. b. gambiense and T. b. rhodesiense can be observed in the blood."
+   },
+   {
+    "k": "D",
+    "t": "DFMO is effective against both T. b. gambiense and T. b. rhodesiense."
+   },
+   {
+    "k": "E",
+    "t": "Winterbottom's sign is a common clinical outcome in early stage of infection with T. b. gambiense."
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "(D) 錯誤，DFMO（eflornithine）只對 T. b. gambiense 有效，對 T. b. rhodesiense 效果不佳；東非型第二期傳統上用 melarsoprol。\n(A) 正確，羅德西亞型是急性，侵犯 CNS 較快。\n(B) 正確，VSG 不斷變異，持續刺激抗體，IgM 升高。\n(C) 正確，trypomastigote 在血液中二分裂。\n(E) 正確，後頸淋巴結腫大是甘比亞型早期的典型表現。",
+  "topics": [
+   "血液鞭毛蟲"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "k113f-07",
+  "source": "113 期末考古",
+  "num": 7,
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "Which of the following statement regarding malaria prevention and control is true?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Insecticide-treated nets and indoor residual spray are two important vector control measurements."
+   },
+   {
+    "k": "B",
+    "t": "Mefloquine is the WHO recommended treatment."
+   },
+   {
+    "k": "C",
+    "t": "Mass Drug Administration is not appropriate to control malaria in the low transmission areas."
+   },
+   {
+    "k": "D",
+    "t": "RTS, S malaria vaccine is designed to against gametocyte stage."
+   },
+   {
+    "k": "E",
+    "t": "Rapid diagnostic test is the most sensitive method to detect malaria."
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "(A) 正確，殺蟲劑處理蚊帳（ITN）和室內殘效噴灑（IRS）是兩大病媒防治措施。\n(B) WHO 建議的是青蒿素合併療法（ACT），不是單用 mefloquine。\n(C) 低傳播地區也可以考慮大規模投藥（MDA），不能說不適用。\n(D) RTS,S 疫苗針對 sporozoite 的 CSP，不是 gametocyte。\n(E) 最敏感的是 PCR；快篩（RDT）方便但敏感度較低。",
+  "topics": [
+   "孢子蟲"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113f-08",
+  "source": "113 期末考古",
+  "num": 8,
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "Which of the following diseases' vector are not tick?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Lyme disease"
+   },
+   {
+    "k": "B",
+    "t": "SFTS"
+   },
+   {
+    "k": "C",
+    "t": "Babesia"
+   },
+   {
+    "k": "D",
+    "t": "Chagas disease"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "(D) Chagas disease 由錐鼻蟲（kissing bug）傳播。\n(A) 萊姆病：硬蜱 Ixodes。\n(B) SFTS（發熱伴血小板減少綜合症）：長角血蜱 Haemaphysalis longicornis 等。\n(C) 巴貝氏蟲：硬蜱 Ixodes。",
+  "topics": [
+   "醫學節肢動物"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "k113f-09",
+  "source": "113 期末考古",
+  "num": 9,
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "Which of the following statement about medical arthropods is correct?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Plague is transmitted by flea."
+   },
+   {
+    "k": "B",
+    "t": "Zika virus is transmitted by bedbug."
+   },
+   {
+    "k": "C",
+    "t": "Loa loa is transmitted by black fly."
+   },
+   {
+    "k": "D",
+    "t": "Forcipomyia taiwana carries multiple pathogens."
+   },
+   {
+    "k": "E",
+    "t": "All medical arthropods are insects."
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "(A) 正確，鼠疫由跳蚤（印度鼠蚤）傳播。\n(B) 茲卡病毒由斑蚊傳播；臭蟲不傳播。\n(C) Loa loa 由斑虻（Chrysops）傳播；黑蠅傳播的是 Onchocerca volvulus。\n(D) 台灣鋏蠓（小黑蚊）只造成叮咬搔癢與過敏，目前不知道會傳播人類病原體。\n(E) 蜱、蟎是蛛形綱，不是昆蟲。",
+  "topics": [
+   "醫學節肢動物"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113f-10",
+  "source": "113 期末考古",
+  "num": 10,
+  "chapter": "cestodes-cyclo",
+  "type": "mcq",
+  "stem": "Which tapeworm has a cysticercoid stage?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Taenia solium"
+   },
+   {
+    "k": "B",
+    "t": "Taenia saginata"
+   },
+   {
+    "k": "C",
+    "t": "Diphyllobothrium latum"
+   },
+   {
+    "k": "D",
+    "t": "Hymenolepis nana"
+   },
+   {
+    "k": "E",
+    "t": "Echinococcus granulosus"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "(D) H. nana 的幼蟲是擬囊尾蚴（cysticercoid），可直接在人的小腸絨毛內發育；H. diminuta、Dipylidium caninum 也是 cysticercoid。\n(A)(B) Taenia：囊尾蚴（cysticercus）。\n(C) D. latum：procercoid → plerocercoid。\n(E) E. granulosus：hydatid cyst。",
+  "topics": [
+   "圓葉目絛蟲"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113f-11",
+  "source": "113 期末考古",
+  "num": 11,
+  "chapter": "cestodes-cyclo",
+  "type": "mcq",
+  "stem": "請問下列哪一隻寄生蟲有 hydatid cyst？",
+  "options": [
+   {
+    "k": "A",
+    "t": "Taenia solium"
+   },
+   {
+    "k": "B",
+    "t": "Hymenolepis nana"
+   },
+   {
+    "k": "C",
+    "t": "Echinococcus granulosus"
+   },
+   {
+    "k": "D",
+    "t": "Diphyllobothrium latum"
+   },
+   {
+    "k": "E",
+    "t": "Dipylidium caninum"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "(C) E. granulosus 的幼蟲在肝、肺形成單房性包蟲囊（hydatid cyst），破裂會引起過敏性休克。\n(A) T. solium：cysticercus。\n(B)(E) H. nana、D. caninum：cysticercoid。\n(D) D. latum：plerocercoid。",
+  "topics": [
+   "圓葉目絛蟲"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113f-12",
+  "source": "113 期末考古",
+  "num": 12,
+  "chapter": "protozoa-blood",
+  "type": "mcq",
+  "stem": "Which morphologic type of Kinetoplastidae parasites only can be found in the midgut of vectors?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Amastigote"
+   },
+   {
+    "k": "B",
+    "t": "Promastigote"
+   },
+   {
+    "k": "C",
+    "t": "Epimastigote"
+   },
+   {
+    "k": "D",
+    "t": "Trypomastigote"
+   },
+   {
+    "k": "E",
+    "t": "Trophozoite"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "(C) Epimastigote 只出現在病媒體內，例如 T. cruzi 在錐鼻蟲中腸增殖，本題選它。\n(A) Amastigote 在脊椎動物宿主的細胞內。\n(B) Promastigote 在白蛉中腸發育後會移到口器，再注入人體。\n(D) Trypomastigote 在人的血液中也看得到。\n(E) Trophozoite 不是動質體類的形態。\n※ 非洲錐蟲的 epimastigote 在采采蠅唾腺，不在中腸；題目說的中腸是 T. cruzi 的情形。",
+  "topics": [
+   "血液鞭毛蟲"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113f-13",
+  "source": "113 期末考古",
+  "num": 13,
+  "chapter": "protozoa-lumen",
+  "type": "mcq",
+  "stem": "Which of the following statements regarding free-living amoeba is false?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Live in soil or water bodies"
+   },
+   {
+    "k": "B",
+    "t": "Naegleria fowleri enters through the nasal mucosa and causes primary amoebic meningoencephalitis (PAM)"
+   },
+   {
+    "k": "C",
+    "t": "Acanthamoeba spp. can cause amoebic keratitis in contact lens wearers"
+   },
+   {
+    "k": "D",
+    "t": "They are primarily transmitted through the fecal-oral route by ingesting mature cysts"
+   },
+   {
+    "k": "E",
+    "t": "Acanthamoeba spp. and Balamuthia mandrillaris can cause granulomatous amoebic encephalitis (GAE)"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "(D) 錯誤，糞口途徑吃到成熟囊體是痢疾阿米巴等腸道阿米巴；自由生活阿米巴是經鼻腔、呼吸道、破損皮膚或角膜傷口進入。\n(A) 正確，生活在土壤和水中。\n(B) 正確，Naegleria fowleri 經鼻黏膜沿嗅神經入腦，造成 PAM。\n(C) 正確，戴隱形眼鏡者的角膜炎。\n(E) 正確，Acanthamoeba、Balamuthia 造成 GAE。",
+  "topics": [
+   "阿米巴與腸腔道原蟲"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "k113f-14",
+  "source": "113 期末考古",
+  "num": 14,
+  "chapter": "protozoa-spor",
+  "type": "short",
+  "stem": "（配合題）The autoinfection of C. parvum is initiated by _____.",
+  "options": [],
+  "answer": [],
+  "answerText": "(K) Thin-walled oocyst（薄壁卵囊）",
+  "explain": "薄壁卵囊在原宿主腸道內就脫囊，釋出 sporozoite 再感染腸上皮，造成自體感染；免疫不全者因此持續嚴重水瀉。厚壁卵囊（J）則隨糞便排出，傳給下一個宿主。",
+  "topics": [
+   "孢子蟲"
+  ],
+  "pattern": "簡答題"
+ },
+ {
+  "id": "k113f-15",
+  "source": "113 期末考古",
+  "num": 15,
+  "chapter": "protozoa-blood",
+  "type": "short",
+  "stem": "（配合題）Leishmania likes to infect macrophages. If _____ pathway is activated, _____ will be produced to kill the parasite.",
+  "options": [],
+  "answer": [],
+  "answerText": "依序為 (S) Th-1、(D) NO",
+  "explain": "Th-1 分泌 IFN-γ，刺激巨噬細胞表現 iNOS、產生 NO，殺死細胞內的 amastigote。偏向 Th-2（T）時，巨噬細胞走 arginase 產生 polyamines（L），反而幫助原蟲存活。",
+  "topics": [
+   "血液鞭毛蟲"
+  ],
+  "pattern": "簡答題"
+ }
+]
