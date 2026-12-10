@@ -25,14 +25,9 @@
         "t": "Measles virus"
       }
     ],
-    "answer": [
-      "A"
-    ],
-    "explain": "**答案卡給 (A)**。題幹的重點在 **sudden swelling of epiglottis（急性會厭炎）**——那是**細菌性**的急症，所以在這四個選項裡只有化膿性鏈球菌說得通。\n\n⚠️ 但 croup（哮吼）本身的典型病原是 **parainfluenza virus**（其次 RSV、流感、腺病毒），而這題選項裡根本沒有副流感病毒。百十三共筆的詳解自己也寫「Croup 主要由 Parainfluenza virus 造成」，卻又在 (A) 下面寫「β 溶血性鏈球菌……不會造成 Croup」，**答案卡與詳解互相矛盾**。考試真的遇到就照答案卡選 (A)；但觀念上要記得 croup＝副流感病毒。",
-    "topics": [
-      "哮吼（croup）",
-      "副流感病毒"
-    ],
+    "answer": ["A"],
+    "explain": "**答案卡給 (A)**。題幹的重點在 **sudden swelling of epiglottis（急性會厭炎）**——那是**細菌性**的急症，所以在這四個選項裡只有化膿性鏈球菌說得通。\n\n⚠️ 但 croup（哮吼）本身的典型病原是 **parainfluenza virus**（其次 RSV、流感、腺病毒），而這題選項裡根本沒有副流感病毒。百十三共筆的詳解自己也寫「Croup 主要由 Parainfluenza virus 造成」，卻又在 (A) 下面寫「β 溶血性鏈球菌……不會造成 Croup」，答案卡與詳解互相矛盾。觀念上要記得 croup＝副流感病毒。",
+    "topics": ["哮吼（croup）", "副流感病毒"],
     "pattern": "臨床情境題",
     "note": "百十三共筆答案卡給 (A)，但同一份詳解的敘述支持的是副流感病毒（選項中沒有）。此題答案與詳解在原檔中互相矛盾，請注意。"
   },
@@ -62,13 +57,9 @@
         "t": "Submandiliary gland"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "腮腺炎病毒（mumps virus）主要感染**腮腺（parotid gland）**，造成單側或雙側腮腺腫大。(B) 頷下腺、(C) 舌下腺也是唾腺，但不是 mumps 的主要位置；(D) 這個腺體名稱是拼錯的，不存在。\n\n📍 ortho-paramyxo 章 §10 腮腺炎（Mumps）。",
-    "topics": [
-      "腮腺炎病毒（mumps）"
-    ],
+    "topics": ["腮腺炎病毒（mumps）"],
     "pattern": "選正確／單一概念題",
     "note": "108 期末考古第 43 題同題。"
   },
@@ -94,15 +85,9 @@
         "t": "All of the above"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "麻疹與腮腺炎**都是飛沫／呼吸道傳染**。麻疹傳染力極強（R₀ 12–18），腮腺炎靠飛沫與唾液。\n\n📍 ortho-paramyxo 章 §8 副黏液病毒總論。",
-    "topics": [
-      "麻疹",
-      "腮腺炎病毒（mumps）",
-      "傳染途徑"
-    ],
+    "topics": ["麻疹", "腮腺炎病毒（mumps）", "傳染途徑"],
     "pattern": "選正確／單一概念題",
     "note": "108 期末考古第 44 題同概念（選項多了 influenza，答案 D「以上皆是」）。"
   },
@@ -132,14 +117,9 @@
         "t": "Respiratory syncytial virus（RSV）"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "Croup 最主要是 **parainfluenza virus**；選項裡沒有副流感病毒時，會造成嚴重哮吼的 paramyxovirus 就是 **RSV**（典型造成嬰幼兒細支氣管炎與肺炎，部分個案表現為 croup）。\n\n(A) 麻疹只有少數個案；(B) human metapneumovirus 症狀類似 RSV 但較輕；(C) Hendra 病毒典型是 flu-like、抽搐、昏迷，不是 croup。\n\n📍 ortho-paramyxo 章 §12 呼吸道融合病毒（RSV）、§11 副流感病毒（HPIV）。",
-    "topics": [
-      "RSV",
-      "哮吼（croup）"
-    ],
+    "topics": ["RSV", "哮吼（croup）"],
     "pattern": "選正確／單一概念題",
     "note": "108 期末考古第 45 題同題。"
   },
@@ -173,14 +153,9 @@
         "t": "Gas gangrene"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "**Koplik spots（柯氏斑）**＝頰黏膜上的藍白色小點，是麻疹**出疹前**的特徵，考試最愛考。\n\n(B) Quinsy（扁桃腺周圍膿瘍）是 *S. pyogenes*；(C) 膿瘡是 *S. aureus*；(D) 帶狀疱疹是 VZV；(E) 氣性壞疽是 *C. perfringens*。\n\n📍 ortho-paramyxo 章 §9 麻疹（Measles）。",
-    "topics": [
-      "麻疹",
-      "Koplik spots"
-    ],
+    "topics": ["麻疹", "Koplik spots"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -209,14 +184,9 @@
         "t": "Flavivirus"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "RNA 病毒**唯一在細胞核複製 RNA 的例外是 orthomyxovirus（流感）**——因為它的 mRNA 需要「搶」宿主 mRNA 的 cap（cap snatching），而宿主的轉錄在核內進行。\n\n⚠️ 這題和本單元第 28 題幾乎一樣，只差 (A) 換成 poliovirus。只要看到「RNA 病毒 … cytoplasm EXCEPT」就選流感。\n\n📍 ortho-paramyxo 章 §4 流感病毒複製。",
-    "topics": [
-      "流感病毒複製",
-      "細胞核 vs 細胞質"
-    ],
+    "topics": ["流感病毒複製", "細胞核 vs 細胞質"],
     "pattern": "EXCEPT／除外題"
   },
   {
@@ -249,14 +219,9 @@
         "t": "viral NA (neuraminidase)"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "**Type（A／B／C 型）specific antigen ＝ 內部的 M1（matrix）與 NP（nucleoprotein）**；HA／NA 是用來分 **subtype（H1N1、H3N2…）** 的 **strain/subtype specific antigen**。\n\n(B) 套膜來自宿主細胞膜，不是病毒抗原；(D) HA 很多病毒都有（麻疹的 H protein 也是 hemagglutinin）；(E) NA 只有流感有，但它分的是 subtype。\n\n📍 ortho-paramyxo 章 流感分型（type vs subtype）。",
-    "topics": [
-      "流感分型",
-      "M protein／NP"
-    ],
+    "topics": ["流感分型", "M protein／NP"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -289,14 +254,9 @@
         "t": "Nipah virus"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "**German measles＝rubella（德國麻疹）屬 Togaviridae 的 Rubivirus，不是 paramyxovirus。**這是本單元最高頻的陷阱：麻疹（measles／rubeola）是 paramyxovirus，德國麻疹（rubella）是 togavirus。\n\n(E) Nipah 與 Hendra 同屬 *Henipavirus*，是 paramyxovirus。\n\n📍 ortho-paramyxo 章 §8 副黏液病毒總論；麻疹 vs 德國麻疹對照。",
-    "topics": [
-      "Paramyxoviridae 分類",
-      "德國麻疹 rubella"
-    ],
+    "topics": ["Paramyxoviridae 分類", "德國麻疹 rubella"],
     "pattern": "EXCEPT／除外題"
   },
   {
@@ -329,14 +289,9 @@
         "t": "rubella virus"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "**Rhinovirus 沒有疫苗**：血清型超過 100 種，而且是自限性的小感冒，做疫苗不划算。\n\n其他都有：JEV 疫苗、流感疫苗（每年）、MMR（麻疹／腮腺炎／德國麻疹）。\n\n📍 picorna-cov 章 Rhinovirus；ortho-paramyxo 章 §7 流感治療與疫苗。",
-    "topics": [
-      "疫苗整理",
-      "Rhinovirus"
-    ],
+    "topics": ["疫苗整理", "Rhinovirus"],
     "pattern": "EXCEPT／除外題"
   },
   {
@@ -369,14 +324,9 @@
         "t": "block viral release and spreading"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "**Amantadine／rimantadine 阻斷 M2 離子通道 → 內體無法酸化 → 病毒無法脫殼（uncoating）**，只對 **influenza A** 有效（B 型沒有 M2）。\n\n⚠️ 別和 (E) 搞混：**阻斷釋出**的是 **neuraminidase inhibitor（oseltamivir／zanamivir／peramivir）**。\n\n⚠️ 百十三共筆的詳解把 (B) 寫成「阻止病毒釋出宿主細胞」，那是筆誤——答案卡選 (B) uncoating 才對。\n\n📍 ortho-paramyxo 章 §7 流感治療與疫苗。",
-    "topics": [
-      "抗流感藥物",
-      "M2 離子通道"
-    ],
+    "topics": ["抗流感藥物", "M2 離子通道"],
     "pattern": "選正確／單一概念題",
     "note": "原詳解把 amantadine 的機制誤寫成「阻止病毒釋出」；答案 (B) 指的是 uncoating（脫殼），這才是正確機制。"
   },
@@ -406,14 +356,9 @@
         "t": "Chikungunya virus"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "麻疹 = **3C ＋ 1P ＋ Koplik spots**：cough、coryza、conjunctivitis ＋ photophobia，再加頰黏膜的柯氏斑。\n\n📍 ortho-paramyxo 章 §9 麻疹（Measles）。",
-    "topics": [
-      "麻疹",
-      "Koplik spots"
-    ],
+    "topics": ["麻疹", "Koplik spots"],
     "pattern": "選正確／單一概念題",
     "note": "與本單元第 5 題同一觀念，反向問法。"
   },
@@ -443,14 +388,9 @@
         "t": "Rabies virus"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "**influenza B 以人為唯一宿主**，所以沒有動物庫、也**不會 antigenic shift**（沒有別的宿主可以重組）。\n\n(A) JEV 的 reservoir 是豬與水鳥；(B) influenza A 感染水禽、家禽、豬、馬、人；(D) 狂犬病是所有哺乳類。\n\n📍 ortho-paramyxo 章 §2 流感病毒簡介與分類。",
-    "topics": [
-      "流感 A／B／C 對照",
-      "人畜共通"
-    ],
+    "topics": ["流感 A／B／C 對照", "人畜共通"],
     "pattern": "EXCEPT／除外題"
   },
   {
@@ -479,14 +419,9 @@
         "t": "Pig"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "2013 年中國的 **H7N9 是禽（雞）傳人**，主要暴露史是活禽市場。\n\n順便記流感命名規則：**型別／分離地／流水號／年份（HxNx）**，所以 A/Anhui/1/2013 是 2013 年在安徽分離的第 1 株。\n\n📍 ortho-paramyxo 章 §6 抗原變異與命名。",
-    "topics": [
-      "禽流感",
-      "流感命名"
-    ],
+    "topics": ["禽流感", "流感命名"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -515,14 +450,9 @@
         "t": "Ebola virus"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "**分節的負股 RNA 病毒**：influenza A（8 段）、Hantavirus／Bunyavirales（**L、M、S 三段**）、Lassa／Arenavirus（**L、S 兩段**）。**Filovirus（Ebola、Marburg）不分節**。\n\n記法：**絲狀病毒長長一條、不分節**。\n\n📍 ortho-paramyxo 章 §3 流感病毒結構。",
-    "topics": [
-      "分節 RNA 病毒",
-      "Ebola"
-    ],
+    "topics": ["分節 RNA 病毒", "Ebola"],
     "pattern": "EXCEPT／除外題"
   },
   {
@@ -555,14 +485,9 @@
         "t": "Respiratory syncytial virus"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "同第 8 題：**Rubella（德國麻疹）＝Togaviridae**，其餘四個都是 paramyxovirus。\n\n⚠️ 注意題目特別把麻疹寫成 **Measles (Rubeola)**，就是要你分清 **rubeola（麻疹）vs rubella（德國麻疹）**。\n\n📍 ortho-paramyxo 章 §8 副黏液病毒總論。",
-    "topics": [
-      "Paramyxoviridae 分類",
-      "rubeola vs rubella"
-    ],
+    "topics": ["Paramyxoviridae 分類", "rubeola vs rubella"],
     "pattern": "EXCEPT／除外題",
     "note": "與本單元第 8 題幾乎相同，只差選項順序。"
   },
@@ -596,15 +521,9 @@
         "t": "HCV"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "**Chikungunya（屈公病）與 Rubella 同屬 Togaviridae**：前者是 *Alphavirus*，後者是 *Rubivirus*。\n\n(B) 登革與 (E) HCV 都是 **Flaviviridae**；(D) Lassa 是 Arenaviridae；(A) 麻疹是 Paramyxoviridae。\n\n📍 toga-flavi-hep 章 §1 Togaviridae 與 Flaviviridae 的共同特徵。",
-    "topics": [
-      "Togaviridae",
-      "屈公病",
-      "病毒分類"
-    ],
+    "topics": ["Togaviridae", "屈公病", "病毒分類"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -637,14 +556,9 @@
         "t": "Mosquito bite"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "**德國麻疹走呼吸道飛沫**，和麻疹一樣——這是 Togaviridae 裡的大例外：**同科的 alphavirus（屈公、EEE…）靠蚊子，只有 rubella 靠飛沫**。\n\n另外 rubella 可**垂直傳染**造成先天性德國麻疹症候群（CRS）。\n\n📍 toga-flavi-hep 章 §4 德國麻疹病毒（Rubella virus）。",
-    "topics": [
-      "德國麻疹 rubella",
-      "傳染途徑"
-    ],
+    "topics": ["德國麻疹 rubella", "傳染途徑"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -673,14 +587,9 @@
         "t": "以上皆非"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "兩者的共同點是 **(−) ssRNA ＋ 有套膜 ＋ helical nucleocapsid**。\n\n(A) 錯：**只有 orthomyxovirus 在細胞核**複製，paramyxovirus 在細胞質；(B) 錯：**兩者都有套膜**。\n\n差異點（必背）：orthomyxo **分節（7–8 段）**、有 **NA**、會 antigenic shift；paramyxo **不分節**、有 **F protein 造成 syncytia**、沒有 shift。\n\n📍 ortho-paramyxo 章 §1 兩科先分清楚。",
-    "topics": [
-      "正黏液 vs 副黏液",
-      "負股 RNA 病毒"
-    ],
+    "topics": ["正黏液 vs 副黏液", "負股 RNA 病毒"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -709,14 +618,9 @@
         "t": "以上皆非"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "答案是 **(D) 以上皆非**——意思是 **(A)(B)(C) 三個敘述全都錯**：\n\n- (A) 錯兩個地方：**79 是西元 1979 年**（不是民國），而且流水號 1 不代表「1 月」。\n- (B) 錯：**pandemic（大流行）是 antigenic shift（整段 RNA 重組）**；antigenic drift（點突變）造成的是**每年的季節性流行（epidemic）**。\n- (C) 錯：中和抗體認的是**表面的結構蛋白 HA（與 NA）**，不是非結構蛋白。\n\n📍 ortho-paramyxo 章 §6 抗原變異與命名。",
-    "topics": [
-      "antigenic drift vs shift",
-      "流感命名"
-    ],
+    "topics": ["antigenic drift vs shift", "流感命名"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -745,14 +649,9 @@
         "t": "Bronchitis 支氣管炎"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "麻疹的典型表現是 **3C＋1P → Koplik spots → 全身紅疹**，並經淋巴／血流造成 **viremia**；併發症是**肺炎、中耳炎、腦炎（ADEM／MIBE／SSPE）**。\n\n**「支氣管炎」不是麻疹的典型病症**（那比較像 RSV、副流感）。\n\n📍 ortho-paramyxo 章 §9 麻疹（Measles）。",
-    "topics": [
-      "麻疹",
-      "麻疹併發症"
-    ],
+    "topics": ["麻疹", "麻疹併發症"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -781,14 +680,9 @@
         "t": "rubella virus"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "(B)(C)(D) 就是 **MMR 三合一疫苗**。**RSV 在教科書上仍列為「無疫苗」**。\n\n⚠️ 但今年要補充：**已有孕婦用 RSV 疫苗（Abrysvo，建議 28–36 週接種）與長效單株抗體 nirsevimab（艾沛兒）**，31 週以下早產兒有健保給付、部分縣市另有補助。考古答案仍選 (A)，但老師上課有提到新進展。\n\n📍 ortho-paramyxo 章 §12 呼吸道融合病毒（RSV）。",
-    "topics": [
-      "RSV",
-      "疫苗整理"
-    ],
+    "topics": ["RSV", "疫苗整理"],
     "pattern": "選正確／單一概念題",
     "note": "考古答案 (A) 依教科書「RSV 無疫苗」；實務上 2023 年起已有孕婦疫苗與單株抗體 nirsevimab，本章有補充。"
   },
@@ -818,14 +712,9 @@
         "t": "Respiratory syncytial virus"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "**腮腺炎病毒會造成 viremia**，所以病毒能散播到其他腺體與器官，造成**睪丸炎（orchitis）、卵巢炎、胰臟炎、腦膜炎**。\n\n(A)(C)(D) 流感、副流感、RSV **都只局限在呼吸道上皮**，不進血流。\n\n📍 ortho-paramyxo 章 §10 腮腺炎（Mumps）；呼吸道局限 vs 全身散播。",
-    "topics": [
-      "腮腺炎病毒（mumps）",
-      "病毒血症"
-    ],
+    "topics": ["腮腺炎病毒（mumps）", "病毒血症"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -854,14 +743,9 @@
         "t": "Influenza D virus"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "**只有 influenza A 會 antigenic shift**——因為只有它有廣泛的動物宿主（水禽、豬），不同株可以在同一細胞內交換 RNA 片段（reassortment），一次換掉整段 HA／NA → **pandemic**。\n\nB 型只有人（少數海豹），C 型只有 7 段且症狀輕微，D 型主要在牛。\n\n📍 ortho-paramyxo 章 antigenic shift。",
-    "topics": [
-      "antigenic drift vs shift",
-      "流感 A／B／C 對照"
-    ],
+    "topics": ["antigenic drift vs shift", "流感 A／B／C 對照"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -890,14 +774,9 @@
         "t": "以上皆是"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "三種都是傳統流感診斷法：\n- **細胞培養看 CPE**（primary monkey kidney cell 是流感的標準細胞）\n- **HA test**：病毒的 HA 會凝集紅血球 → 偵測有沒有病毒\n- **HA inhibition（HI）**：病人血清若有中和抗體會**抑制**凝集 → 偵測抗體、也可定 subtype\n\n📍 ortho-paramyxo 章 §5 流感的致病與免疫。",
-    "topics": [
-      "流感實驗診斷",
-      "血球凝集試驗"
-    ],
+    "topics": ["流感實驗診斷", "血球凝集試驗"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -926,14 +805,9 @@
         "t": "以上皆是"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "(C) 對：**paramyxovirus 在細胞質複製**（只有 orthomyxovirus 跑進細胞核）。\n\n(A) 錯：**paramyxovirus 不分節**，八段是流感。\n(B) 錯：在 paramyxovirus **黏附靠 HN／H protein、融合靠 F protein**，兩個是不同蛋白；是**流感的 HA 一個蛋白同時負責黏附與融合**。這是最常考錯的分工。\n\n📍 ortho-paramyxo 章 §8 副黏液病毒總論。",
-    "topics": [
-      "F protein／HN protein",
-      "正黏液 vs 副黏液"
-    ],
+    "topics": ["F protein／HN protein", "正黏液 vs 副黏液"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -962,14 +836,9 @@
         "t": "Membrane protein (M2)"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "**流感沒有 L protein**。L（large）protein 是 **Rhabdoviridae、Paramyxoviridae、Filoviridae 的 RdRp 大次單元**；流感的聚合酶是 **PA／PB1／PB2 三聚體**。\n\n(A) NA 是流感專屬；(C) M1 是 matrix；(D) M2 離子通道只有 influenza A 有（amantadine 的標的）。\n\n📍 ortho-paramyxo 章 §3 流感病毒結構。",
-    "topics": [
-      "流感結構蛋白",
-      "L protein"
-    ],
+    "topics": ["流感結構蛋白", "L protein"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -998,14 +867,9 @@
         "t": "水痘-帶狀皰疹病毒（VZV）"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "題目限定 **RNA 病毒**，(A) CMV、(C) parvovirus B19、(D) VZV **都是 DNA 病毒**，所以只剩 (B) **rubella**。\n\n先天性德國麻疹症候群（CRS）三大表現：**先天性心臟病、白內障、感覺神經性耳聾**，另有血小板低下與腦室鈣化。\n\n📍 toga-flavi-hep 章 §4 德國麻疹病毒（Rubella virus）。",
-    "topics": [
-      "德國麻疹 rubella",
-      "先天性感染 TORCH"
-    ],
+    "topics": ["德國麻疹 rubella", "先天性感染 TORCH"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -1034,14 +898,9 @@
         "t": "Flavivirus"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "同本單元第 6 題：**orthomyxovirus（流感）是唯一在細胞核複製 RNA 的 RNA 病毒**（cap snatching 需要宿主的核內轉錄）。\n\n📍 ortho-paramyxo 章 §4 流感病毒複製。",
-    "topics": [
-      "流感病毒複製",
-      "細胞核 vs 細胞質"
-    ],
+    "topics": ["流感病毒複製", "細胞核 vs 細胞質"],
     "pattern": "EXCEPT／除外題",
     "note": "與本單元第 6 題相同，只差選項 (A)。"
   },
@@ -1071,14 +930,9 @@
         "t": "High fidelity of RNA replicate enzyme"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "流感基因多樣性的主因是 **8 段 RNA 的重排（reassortment）**。\n\n(B) **reassortment ≠ recombination**：重排是「整段互換」，重組是「段內斷裂接合」，流感走的是前者。\n(D) 剛好相反——RdRp **沒有校正功能、低 fidelity**，所以突變率高（antigenic drift）。\n\n📍 ortho-paramyxo 章 §6 抗原變異與命名。",
-    "topics": [
-      "antigenic drift vs shift",
-      "reassortment"
-    ],
+    "topics": ["antigenic drift vs shift", "reassortment"],
     "pattern": "選正確／單一概念題",
     "note": "108 期末考古第 41 題同題。"
   },
@@ -1108,13 +962,9 @@
         "t": "Humanized monoclonal antibody"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "高風險族群（老人、幼兒、慢性病、醫護）的流感防治主力是**每年接種疫苗**。抗病毒藥是**發病後治療／接觸後預防**，不是族群層級的控制手段。\n\n📍 ortho-paramyxo 章 §7 流感治療與疫苗（今年的雞蛋培養 vs 細胞培養株）。",
-    "topics": [
-      "流感疫苗"
-    ],
+    "topics": ["流感疫苗"],
     "pattern": "選正確／單一概念題",
     "note": "108 期末考古第 42 題同題。"
   },
@@ -1144,14 +994,9 @@
         "t": "Measles virus"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "**所有 herpesvirus 都會潛伏（latency）**：VZV 在背根／顱神經節、HSV 在感覺神經節、CMV 在骨髓／單核細胞。\n\n**麻疹是急性感染**，不是潛伏；它的 **SSPE** 是**持續性（persistent）感染**，機制不同（缺陷病毒在腦內長期緩慢複製），不算 latency。\n\n📍 herpes-pox 章 §2 人類疱疹病毒（HHV）總表；ortho-paramyxo 章 §9 麻疹（Measles）的神經併發症。",
-    "topics": [
-      "病毒潛伏",
-      "麻疹"
-    ],
+    "topics": ["病毒潛伏", "麻疹"],
     "pattern": "EXCEPT／除外題"
   },
   {
@@ -1180,15 +1025,9 @@
         "t": "Cytomegalovirus and herpes encephalitis"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "會感染**淋巴球**的是：**EBV（傳染性單核球增多症）感染 B 細胞**，以及**麻疹病毒感染呼吸道上皮＋免疫細胞（淋巴球）**。\n\n其他：帶狀疱疹→感覺神經節；水痘→皮膚黏膜；生殖器疱疹→生殖器上皮；CMV→上皮細胞；疱疹腦炎→神經系統。\n\n📍 herpes-pox 章 EBV 段；ortho-paramyxo 章 §9 麻疹（Measles）。",
-    "topics": [
-      "EBV",
-      "麻疹",
-      "病毒標的細胞"
-    ],
+    "topics": ["EBV", "麻疹", "病毒標的細胞"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -1217,15 +1056,9 @@
         "t": "SARS coronavirus"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "**Cowdry type A（核內）包涵體 ＋ 多核巨細胞 ＝ HSV／VZV**，用 **Tzanck smear** 看。\n\n包涵體整理（必背）：\n| 病毒 | 包涵體 | 位置 |\n|---|---|---|\n| Poxvirus | **Guarnieri body** | 細胞質 |\n| HSV／VZV | **Cowdry type A** | 細胞核 |\n| CMV | **Owl's eye**（貓頭鷹眼） | 細胞核（＋細胞質） |\n| Measles | **Warthin–Finkeldey** 多核巨細胞 | 核＋細胞質 |\n| Rabies | **Negri body** | 細胞質 |\n\n📍 herpes-pox 章 §4 診斷（Table 53-2）的包涵體整理。",
-    "topics": [
-      "包涵體",
-      "HSV",
-      "Tzanck smear"
-    ],
+    "topics": ["包涵體", "HSV", "Tzanck smear"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -1254,14 +1087,9 @@
         "t": "Facial paralysis"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "**Ramsay Hunt syndrome ＝ VZV 在膝狀神經節（geniculate ganglion）再活化**，造成**顏面神經麻痺 ＋ 外耳道／耳郭水泡 ＋ 耳痛**，可伴聽力障礙與眩暈。\n\n⚠️ 對照：VZV 跑到**三叉神經第一分支**叫 **herpes zoster ophthalmicus**，那個才可能傷到眼睛。\n\n📍 herpes-pox 章 §5 VZV（水痘－帶狀疱疹病毒）。",
-    "topics": [
-      "VZV",
-      "帶狀疱疹併發症"
-    ],
+    "topics": ["VZV", "帶狀疱疹併發症"],
     "pattern": "臨床情境題"
   },
   {
@@ -1294,15 +1122,9 @@
         "t": "Smallpox is transmitted by exposure through inhalation or skin contact"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "(C) **錯兩個地方**：poxvirus 是**最大、最複雜的 DNA 病毒**（不是最小），而且**在細胞質複製**（不是細胞核）。\n- **最小的 DNA 病毒是 parvovirus**。\n- **唯一在細胞質複製的 DNA 病毒就是 poxvirus**（它自備轉錄酶）。\n\n(A) 對：parvovirus B19＝第五病（傳染性紅斑）。兒童五大出疹性疾病：**麻疹、德國麻疹、水痘、玫瑰疹（HHV-6/7）、第五病（B19）**。\n(D) 對：**所有 herpesvirus 都會潛伏**。\n\n📍 herpes-pox 章 §10 痘病毒（Poxviruses）；papova-adeno-parvo 章 §6 Parvovirus B19。",
-    "topics": [
-      "Poxvirus",
-      "最大／最小病毒",
-      "DNA 病毒複製位置"
-    ],
+    "topics": ["Poxvirus", "最大／最小病毒", "DNA 病毒複製位置"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -1335,15 +1157,9 @@
         "t": "Polyomaviruses"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "**CMV 沒有確立的致癌性**（它造成先天缺陷與伺機性感染，不造成腫瘤）。\n\n其他都有「臨床或實驗上」的致癌關聯：\n- **KSHV（HHV-8）**→ Kaposi's sarcoma（臨床）\n- **HPV-16／18** → 子宮頸癌（臨床）\n- **Adenovirus** → 人類沒有，但**動物實驗會致瘤**（題目寫 clinical **or experimental**）\n- **Polyomavirus（SV40、BK、JC）** → 動物模式致癌\n\n⚠️ Herpesvirus 裡與癌症直接相關的只有 **EBV（鼻咽癌、Burkitt's lymphoma）與 KSHV**。\n\n📍 papova-adeno-parvo 章 §2 為什麼這幾個病毒跟癌症有關。",
-    "topics": [
-      "腫瘤病毒",
-      "KSHV",
-      "HPV"
-    ],
+    "topics": ["腫瘤病毒", "KSHV", "HPV"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -1376,15 +1192,9 @@
         "t": "HHV-6 and HHV-7 can cause exanthema subitum (sudden rash) in infants (2-12 months)"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "(D) 錯：**VZV 初次感染（水痘）的主要族群是學齡兒童**；新生兒與免疫低下者是**併發重症**的高危族群，不是「主要感染族群」。**移植病人是 CMV 的高危族群**，不是 VZV。\n\n(B) 對：麻疹疫苗普及後，**CMV 取代麻疹成為先天缺陷最常見的病毒原因**。\n(E) 對：HHV-6 多在 2 歲以下、HHV-7 多在 2–5 歲，都造成 **exanthem subitum（玫瑰疹／第六病）**。\n\n📍 herpes-pox 章 §5 VZV、§7 CMV、§8 HHV-6、HHV-7、HHV-8。",
-    "topics": [
-      "VZV",
-      "CMV",
-      "HHV-6／HHV-7"
-    ],
+    "topics": ["VZV", "CMV", "HHV-6／HHV-7"],
     "pattern": "選錯誤／否定題",
     "note": "本單元第 30 題、108 期末考古第 52 題同題。"
   },
@@ -1418,14 +1228,9 @@
         "t": "Acyclovir can cure latent HSV (type 1 and type 2) infection"
       }
     ],
-    "answer": [
-      "E"
-    ],
+    "answer": ["E"],
     "explain": "(E) 錯：**acyclovir 只能抑制「正在複製」的病毒，對潛伏的病毒無效**——潛伏期病毒不表現 thymidine kinase、也不複製 DNA，藥物沒有標的。所以 herpesvirus 感染**終身帶原、無法根治**。\n\n(A) 對：CMV 造成 mononucleosis-like syndrome（但 heterophile antibody **陰性**，這是和 EBV 的鑑別點）。\n(C) 對：VZV 再活化＝**shingles（帶狀疱疹）**。\n\n📍 herpes-pox 章 §4 抗疱疹藥、§3 疱疹病毒共同特性。",
-    "topics": [
-      "Acyclovir",
-      "病毒潛伏"
-    ],
+    "topics": ["Acyclovir", "病毒潛伏"],
     "pattern": "選錯誤／否定題",
     "note": "本單元第 31 題、108 期末考古第 53 題同題。"
   },
@@ -1459,15 +1264,9 @@
         "t": "Molluscum contagiosum infection is transmitted by direct contact and fomites"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "(D) 錯得很徹底：**Orf 是「羊」的 parapoxvirus**（接觸傳染性膿瘡口炎），不是猴子、也不等於 variola major。**Variola major 是天花的重症型，人類是唯一宿主。**\n\n(A) 對：**vaccinia 來自牛痘**，是人類第一個疫苗（Jenner）。\n(C) 對：Orf 是**人畜共通**，接觸病羊會得。\n(E) 對：**molluscum contagiosum（傳染性軟疣）**靠直接接觸與污染物（毛巾、衣物）傳染。\n\n📍 herpes-pox 章 §10 痘病毒（Poxviruses）。",
-    "topics": [
-      "Poxvirus",
-      "Orf",
-      "天花"
-    ],
+    "topics": ["Poxvirus", "Orf", "天花"],
     "pattern": "選錯誤／否定題",
     "note": "本單元第 32 題、108 期末考古第 54 題同題。"
   },
@@ -1501,14 +1300,9 @@
         "t": "Acyclovir is a guanosine analogue that acts as substrate for the viral DNA polymerase."
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "(C) 錯：**CMV 是 lymphotropic（潛伏在單核細胞／骨髓前驅細胞），不是 neurotropic。**\n\n三個亞科的潛伏部位（必背）：\n| 亞科 | 代表 | 潛伏細胞 |\n|---|---|---|\n| **α（neurotropic）** | HSV-1／2、VZV | **感覺神經節** |\n| **β（lymphotropic）** | CMV、HHV-6／7 | 單核細胞／淋巴球 |\n| **γ（lymphoproliferative）** | EBV、KSHV | **B 細胞**（EBV 在 memory B cell） |\n\n📍 herpes-pox 章 §2 人類疱疹病毒（HHV）總表。",
-    "topics": [
-      "Herpesvirus 亞科",
-      "病毒潛伏"
-    ],
+    "topics": ["Herpesvirus 亞科", "病毒潛伏"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -1541,16 +1335,9 @@
         "t": "Both (B) and (C) are true."
       }
     ],
-    "answer": [
-      "B",
-      "D"
-    ],
+    "answer": ["B", "D"],
     "explain": "⚠️ **這題答案卡給 (B)(D) 兩個**，是原考卷的瑕疵題。\n\n- (D) 對：有研究把 **HHV-6 和部分癌症（如子宮頸癌、淋巴瘤）**連在一起。\n- (B) 「Orf 的 reservoir 在人類」嚴格說**是錯的**（reservoir 是羊、山羊），但百十三共筆的詳解解讀成「Orf 也可以感染人類」而算它對。\n- (A) 錯：poxvirus 是**最大**的 DNA 病毒，而且**只在細胞質**複製。\n- (C) 錯：**天花沒有慢性帶原者，也沒有動物宿主**——這正是它能被疫苗根除的三大理由之一（單一宿主、單一血清型、抗原決定位相同）。\n\n📍 herpes-pox 章 §10 痘病毒（Poxviruses）。",
-    "topics": [
-      "Poxvirus",
-      "Orf",
-      "HHV-6／HHV-7"
-    ],
+    "topics": ["Poxvirus", "Orf", "HHV-6／HHV-7"],
     "pattern": "選正確／單一概念題",
     "note": "答案卡給 (B)(D) 兩個。(B) 的敘述其實不嚴謹（Orf 的 reservoir 是羊），原詳解把它解讀成「人也會被感染」才算對；此題視為瑕疵題。"
   },
@@ -1584,14 +1371,9 @@
         "t": "Molluscum contagiosum infection is transmitted by direct contact and fomites."
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "(B) 錯：**天花只有「一種」血清型**；**variola major／minor 是依致病性（死亡率）強弱分型，不是血清型**。\n\n「單一血清型」正是天花能被疫苗根除的關鍵之一——疫苗打一次就涵蓋全部。\n\n(C) 對：猴痘、牛痘都是**人畜共通**。\n\n📍 herpes-pox 章 §10 痘病毒（Poxviruses）。",
-    "topics": [
-      "天花",
-      "Poxvirus"
-    ],
+    "topics": ["天花", "Poxvirus"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -1624,14 +1406,9 @@
         "t": "The patient's infected cells will stain positive for Cowdry Type A inclusion bodies."
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "**anti-EBNA（EBV nuclear antigen 抗體）在感染「痊癒後」才出現，而且終身存在**，代表「過去感染過」。\n\n- (D) 對：EBV 靠**唾液／親密口腔接觸**傳染（kissing disease）。\n- (A) 錯：EBV **終身潛伏在 memory B cell**，不可能「全身都測不到病毒基因」。\n- (B) 錯：**急性期的標記是 anti-VCA IgM ＋ heterophile antibody**；anti-EBNA 是後期。\n- (E) 錯：Cowdry type A 是 **HSV／VZV**，EBV 不是。\n\nEBV 血清學時序：**VCA IgM（急性）→ VCA IgG → EA → EBNA（痊癒後）**。\n\n📍 herpes-pox 章 §6 EBV 血清學（Table 53-4）。",
-    "topics": [
-      "EBV",
-      "EBV 血清學"
-    ],
+    "topics": ["EBV", "EBV 血清學"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -1664,15 +1441,9 @@
         "t": "CMV and Ganciclovir"
       }
     ],
-    "answer": [
-      "E"
-    ],
+    "answer": ["E"],
     "explain": "**器官移植 ＋ 免疫抑制劑 → 最怕 CMV**（CMV 肺炎、視網膜炎、腸炎），首選藥是 **ganciclovir**（抗藥時用 foscarnet 或 cidofovir）。\n\n高危族群／藥物對照：\n| 病毒 | 高危族群 | 藥 |\n|---|---|---|\n| HSV-1 | 兒童 | acyclovir |\n| VZV | 學童、老人、免疫低下 | acyclovir、famciclovir、valacyclovir |\n| **CMV** | **新生兒、周產期、AIDS、移植** | **ganciclovir**、cidofovir、foscarnet |\n| HBV | 母嬰垂直 | entecavir、lamivudine、IFN-α |\n\n📍 herpes-pox 章 §7 CMV（巨細胞病毒）、§4 抗疱疹藥。",
-    "topics": [
-      "CMV",
-      "Ganciclovir",
-      "移植後感染"
-    ],
+    "topics": ["CMV", "Ganciclovir", "移植後感染"],
     "pattern": "臨床情境題"
   },
   {
@@ -1705,15 +1476,9 @@
         "t": "Individuals at risk of CMV infection include neonatal/babies, sexually active people, organ transplant recipients, and immunocompromised patients."
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "(B) 錯：**Downey cell（異型淋巴球）是被活化的「T 細胞」**，它們是為了清除被 EBV 感染的 B 細胞而大量增生的——**不是被 EBV 感染／永生化的 B 細胞**。\n\n這是傳染性單核球增多症最常考的反轉：**病毒感染 B 細胞，血液抹片上看到的異型細胞卻是 T 細胞**。\n\n(C) 對：herpesvirus 用 **rolling circle replication**，DNA 複製與 capsid 組裝**都在細胞核**。\n\n📍 herpes-pox 章 §6 EBV（Epstein-Barr virus）。",
-    "topics": [
-      "EBV",
-      "Downey cell",
-      "傳染性單核球增多症"
-    ],
+    "topics": ["EBV", "Downey cell", "傳染性單核球增多症"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -1742,14 +1507,9 @@
         "t": "登革熱病毒（Dengue virus）"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "**ADE（antibody-dependent enhancement）的經典例子就是登革病毒。**\n\n機制：第一次感染某一型登革產生的抗體，遇到**不同血清型**時無法中和，反而用 **Fc 段掛在免疫細胞的 Fc receptor** 上，把病毒「帶」進巨噬細胞 → 病毒量爆增 → **二次感染容易變成登革出血熱（DHF）／登革休克症候群（DSS）**。\n\n📍 toga-flavi-hep 章 §7 登革熱病毒（DENV）、DHF 的致病機轉假說。",
-    "topics": [
-      "登革病毒",
-      "ADE"
-    ],
+    "topics": ["登革病毒", "ADE"],
     "pattern": "選正確／單一概念題",
     "note": "108 期末考古第 61 題同概念。"
   },
@@ -1779,15 +1539,9 @@
         "t": "與肝癌有密切關係"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "(D) 錯：**肝癌是 HBV／HCV**，不是 EBV。\n\nEBV 相關腫瘤：**鼻咽癌（NPC）、Burkitt's lymphoma、Hodgkin's lymphoma、移植後淋巴增生疾病**。\n\n(B) 嚴格說「青少年」只是**典型出現症狀**的年齡（開發中國家大學生親吻傳染），其實中年前 90–95% 的人都感染過，幼兒感染多半無症狀。\n\n📍 herpes-pox 章 §6 EBV（Epstein-Barr virus）。",
-    "topics": [
-      "EBV",
-      "鼻咽癌",
-      "腫瘤病毒"
-    ],
+    "topics": ["EBV", "鼻咽癌", "腫瘤病毒"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -1816,15 +1570,9 @@
         "t": "Retrovirus"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "**HSV-1 的 ICP47 會阻斷 TAP transporter**，讓病毒胜肽送不進內質網、裝不上 MHC class I → **被感染細胞的 MHC I 表現下降 → 躲過 CTL**。\n\n（adenovirus 的 E3-19K 也會留住 MHC I，但本題答案卡依老師講義選 HSV-1。）\n\n📍 herpes-pox 章 §3 疱疹病毒共同特性；mhc 章 抗原處理與 TAP。",
-    "topics": [
-      "HSV",
-      "免疫逃脫",
-      "MHC class I／TAP"
-    ],
+    "topics": ["HSV", "免疫逃脫", "MHC class I／TAP"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -1853,14 +1601,9 @@
         "t": "以上皆非"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "**Guarnieri body ＝ poxvirus 在「細胞質」形成的包涵體**（因為 poxvirus 整個複製週期都在細胞質）。\n\n對照：HSV／VZV＝**Cowdry type A（核內）**、CMV＝**owl's eye（核內）**、麻疹＝**Warthin–Finkeldey**、狂犬病＝**Negri body（細胞質）**。\n\n📍 herpes-pox 章 §4 診斷（Table 53-2）的包涵體整理。",
-    "topics": [
-      "包涵體",
-      "Poxvirus"
-    ],
+    "topics": ["包涵體", "Poxvirus"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -1889,14 +1632,9 @@
         "t": "Cytomegalovirus"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "(A)(B)(D) 都是 herpesvirus，**全部會潛伏**。**Rubella 是 togavirus，急性感染**（但孕期感染可造成持續性的先天感染，那是另一回事，不算 latency）。\n\n📍 herpes-pox 章 §2 人類疱疹病毒（HHV）總表。",
-    "topics": [
-      "病毒潛伏",
-      "德國麻疹 rubella"
-    ],
+    "topics": ["病毒潛伏", "德國麻疹 rubella"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -1925,14 +1663,9 @@
         "t": "EBV"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "**VZV（HHV-3）**：初次感染＝**水痘（varicella／chickenpox）**，再活化＝**帶狀疱疹（zoster／shingles）**。\n\n八種人類疱疹病毒：HHV-1/2＝HSV-1/2、**HHV-3＝VZV**、HHV-4＝EBV、HHV-5＝CMV、HHV-6/7＝玫瑰疹、HHV-8＝KSHV。\n\n📍 herpes-pox 章 §2 人類疱疹病毒（HHV）總表。",
-    "topics": [
-      "VZV",
-      "HHV 編號"
-    ],
+    "topics": ["VZV", "HHV 編號"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -1961,14 +1694,9 @@
         "t": "Condyloma lata"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "關鍵是 **painful vesicles（會痛的「水泡」）**：\n- **(B) 生殖器疱疹（HSV-2）→ 多發、會痛的水泡與潰瘍**，✓\n- (A) **chancre（硬性下疳，梅毒第一期）→ 「不痛」的單一潰瘍**，✗\n- (C) 淋病 → 有**膿性分泌物**，題幹說沒有，✗\n- (D) **condyloma lata（梅毒第二期的濕疣）→ 是「疣」不是水泡**，✗\n\n記法：**會痛→疱疹；不痛→梅毒**。\n\n📍 herpes-pox 章 §4 HSV-1／HSV-2（單純疱疹病毒）。",
-    "topics": [
-      "HSV-2",
-      "生殖道潰瘍鑑別"
-    ],
+    "topics": ["HSV-2", "生殖道潰瘍鑑別"],
     "pattern": "臨床情境題"
   },
   {
@@ -1997,14 +1725,9 @@
         "t": "Atypical lymphocytes can appear in the peripheral blood in the patients with CMV infection"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "(B) 對：CMV 肺炎可在**內皮細胞、肺泡上皮、巨噬細胞**看到 **owl's eye 包涵體**（細胞變得巨大，所以叫「巨」細胞病毒）。\n\n- (A) 錯：CMV 是 **β-herpesvirinae**。\n- (C) 錯：**caseous necrosis（乾酪性壞死）是結核**（與部分真菌），不是 CMV。\n- (D) 錯：**異型淋巴球是 EBV 的特徵**；CMV 雖有 mononucleosis-like 症狀，典型血球特徵仍歸 EBV。\n\n📍 herpes-pox 章 §7 CMV（巨細胞病毒）。",
-    "topics": [
-      "CMV",
-      "包涵體"
-    ],
+    "topics": ["CMV", "包涵體"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -2033,14 +1756,9 @@
         "t": "抑制病毒 RNA 合成酶（RNA polymerase）的作用"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "**Acyclovir 的「選擇性」來自病毒自己的 thymidine kinase（TK）。**\n\n機制三步：\n1. acyclovir（guanosine 類似物）進入細胞後，**只有被病毒 TK 磷酸化**成 acyclo-GMP（宿主 TK 效率極低）→ 所以**只有被感染的細胞**會活化藥物；\n2. 宿主 kinase 再接成三磷酸；\n3. acyclo-GTP 被病毒 **DNA polymerase** 當受質插入 → **缺 3'-OH → 鏈終止**。\n\n⚠️ (D) 是 RNA polymerase，疱疹是 DNA 病毒，不對。\n\n📍 herpes-pox 章 §4 抗疱疹藥。",
-    "topics": [
-      "Acyclovir",
-      "抗病毒藥物機制"
-    ],
+    "topics": ["Acyclovir", "抗病毒藥物機制"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -2069,14 +1787,9 @@
         "t": "腺病毒（Adenovirus）"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "**軍隊群聚 ＋ 發燒咽喉炎 ＋ 頸部淋巴腺炎 → adenovirus**（**acute respiratory disease, ARD**）。美軍為此有**口服活疫苗（ADV-4、ADV-7）**，是少數只給軍人的疫苗。\n\n(A) 副流感只侷限呼吸道，不造成頸腺炎；(B) HPV 要看到疣；(C) HSV 要看到水泡。\n\n⚠️ 百十三共筆詳解把 adenovirus 寫成「小病毒科的單股 DNA 病毒」是**錯的**——adenovirus 是**無套膜、線狀雙股 DNA、正二十面體、有 fiber**。\n\n📍 papova-adeno-parvo 章 §5 Adenovirus。",
-    "topics": [
-      "Adenovirus",
-      "軍隊群聚感染"
-    ],
+    "topics": ["Adenovirus", "軍隊群聚感染"],
     "pattern": "臨床情境題",
     "note": "原詳解誤稱 adenovirus 為「小病毒科的單股 DNA 病毒」；正確是無套膜、線狀雙股 DNA（dsDNA）病毒。"
   },
@@ -2106,14 +1819,9 @@
         "t": "人類疹病毒第八型（HHV-8）感染產生卡波西氏肉瘤（Kaposi's sarcoma）"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "(C) 錯：**疱疹病毒感染後終身潛伏、會再活化**，不是「終生免疫不再犯病」。藥物只能抑制活化。\n\n📍 herpes-pox 章 §3 疱疹病毒共同特性。",
-    "topics": [
-      "Herpesvirus 總論",
-      "病毒潛伏"
-    ],
+    "topics": ["Herpesvirus 總論", "病毒潛伏"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -2142,14 +1850,9 @@
         "t": "病毒顆粒不具套膜（envelope）"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "疱疹病毒科共同特性：**線狀雙股 DNA ＋ 有套膜 ＋ 有 tegument ＋ 正二十面體 capsid ＋ 核內複製與組裝 ＋ 全部會潛伏**。\n\n- (A) 錯：是**線狀**，不是環形（環形雙股 DNA 是 **HPV、polyomavirus**）。\n- (C) 錯：只有 γ 亞科（EBV、KSHV）偏好 B 細胞。\n- (D) 錯：**有套膜**。無套膜的 DNA 病毒是 **adenovirus、papillomavirus、polyomavirus、parvovirus**。\n\n📍 herpes-pox 章 §3 疱疹病毒共同特性。",
-    "topics": [
-      "Herpesvirus 總論",
-      "有無套膜整理"
-    ],
+    "topics": ["Herpesvirus 總論", "有無套膜整理"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -2178,14 +1881,9 @@
         "t": "愛滋病病毒（HIV）"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "**「頰黏膜小白斑」＝Koplik spots ＝ 麻疹**，再加 3C（cough、coryza、conjunctivitis）完全對上。\n\n(B) 德國麻疹的特徵是**耳後淋巴結腫大 ＋ 輕微發燒 ＋ 全身不規則丘疹**，沒有 Koplik spots。\n\n📍 ortho-paramyxo 章 Measles；麻疹 vs 德國麻疹對照。",
-    "topics": [
-      "麻疹",
-      "Koplik spots"
-    ],
+    "topics": ["麻疹", "Koplik spots"],
     "pattern": "臨床情境題"
   },
   {
@@ -2214,14 +1912,9 @@
         "t": "單純疱疹病毒（herpes simplex virus）"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "**懷孕前三個月 ＋ 母親輕微發燒出疹 ＋ 嬰兒「先天性心臟病」→ 先天性德國麻疹症候群（CRS）。**\n\n鑑別關鍵就是**先天性心臟病**：CMV 也會血小板低下與腦室鈣化，但**不造成先天性心臟病**。\n\nCRS 三大典型：**心臟缺陷（PDA）、白內障、感覺神經性耳聾**。\n\n📍 toga-flavi-hep 章 §4 德國麻疹病毒（Rubella virus）。",
-    "topics": [
-      "德國麻疹 rubella",
-      "先天性感染 TORCH"
-    ],
+    "topics": ["德國麻疹 rubella", "先天性感染 TORCH"],
     "pattern": "臨床情境題"
   },
   {
@@ -2250,15 +1943,9 @@
         "t": "疱疹病毒（Herpesvirus）"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "「基因體就是 mRNA」＝**(＋) ssRNA 病毒**，可以直接上核糖體轉譯。選項裡只有 **coronavirus 是 (＋) ssRNA**。\n\n- (A) 流感是 **(−) ssRNA**，要先合成互補股；\n- (C)(D) adenovirus、herpesvirus 都是 **dsDNA**。\n\n📍 picorna-cov 章 Coronaviridae；viruses 章 §3 命名分類、§6 動物病毒的複製。",
-    "topics": [
-      "正股 RNA 病毒",
-      "Coronavirus",
-      "病毒分類"
-    ],
+    "topics": ["正股 RNA 病毒", "Coronavirus", "病毒分類"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -2287,14 +1974,9 @@
         "t": "人類細小病毒 B19（Parvovirus B19）"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "**環狀雙股 DNA ＝ HPV 與 polyomavirus（SV40、BK、JC）**。\n\n- (A) EBV：**線狀** dsDNA\n- (C) Adenovirus：**線狀** dsDNA\n- (D) Parvovirus B19：**線狀單股** DNA（最小的 DNA 病毒）\n- （另外 HBV 是**環狀「部分」雙股** DNA）\n\n📍 papova-adeno-parvo 章 §1 分類：四個科一張表。",
-    "topics": [
-      "HPV",
-      "DNA 病毒基因體"
-    ],
+    "topics": ["HPV", "DNA 病毒基因體"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -2323,14 +2005,9 @@
         "t": "登革病毒（dengue virus）"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "**養豬 ＋ 夏天多雨（蚊子多）＋ 腦炎後留下運動與智能退化 → 日本腦炎。**\n\nJEV 生態鏈：**蚊（三斑家蚊）↔ 豬（擴大宿主）／水鳥（保存宿主）→ 人（終端宿主）**。人不會再傳給蚊子。\n\n- (B) 狂犬病要有**恐水、畏光**與動物咬傷史；\n- (D) 登革靠埃及斑蚊／白線斑蚊，與豬無關，典型是**高燒、肌肉關節痛、出疹**，不是腦炎。\n\n📍 toga-flavi-hep 章 JEV。",
-    "topics": [
-      "日本腦炎 JEV",
-      "蟲媒病毒"
-    ],
+    "topics": ["日本腦炎 JEV", "蟲媒病毒"],
     "pattern": "臨床情境題"
   },
   {
@@ -2359,14 +2036,9 @@
         "t": "流行性感冒病毒（influenza virus）"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "**體重驟減 ＋ 鵝口瘡 ＋ 慢性腹瀉（Giardia）＋ 兩側肺浸潤 → 多重伺機性感染 → AIDS。**\n\nHIV → AIDS 的判定：**CD4⁺ < 200 cells/mm³** 或出現**指標性伺機感染**（鵝口瘡、PCP、結核、帶狀疱疹、CMV 視網膜炎、Kaposi's sarcoma、弓形蟲腦炎）。題幹的兩側肺浸潤最像 **Pneumocystis jirovecii 肺炎（PCP）**。\n\n📍 retro-prion 章 §7 病程分期、§9 伺機性感染。",
-    "topics": [
-      "HIV／AIDS",
-      "伺機性感染"
-    ],
+    "topics": ["HIV／AIDS", "伺機性感染"],
     "pattern": "臨床情境題"
   },
   {
@@ -2399,14 +2071,9 @@
         "t": "Human herpesvirus 6 (HHV-6) and HHV-7 can cause exanthem subitum in infants (2-12 months)"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "同本單元第 3 題：**VZV 初次感染的主要族群是學齡兒童**；移植病人是 **CMV** 的高危族群。\n\n📍 herpes-pox 章 §5 VZV、§7 CMV。",
-    "topics": [
-      "VZV",
-      "CMV"
-    ],
+    "topics": ["VZV", "CMV"],
     "pattern": "選錯誤／否定題",
     "note": "與本單元第 3 題相同（重複出現，表示是高頻考點）。"
   },
@@ -2440,14 +2107,9 @@
         "t": "Acyclovir can cure latent HSV (type 1 and type 2) infections."
       }
     ],
-    "answer": [
-      "E"
-    ],
+    "answer": ["E"],
     "explain": "同本單元第 4 題：**acyclovir 治不好潛伏感染**——潛伏期的病毒不複製 DNA、也不表現 TK，藥物沒有作用標的。\n\n📍 herpes-pox 章 §4 抗疱疹藥。",
-    "topics": [
-      "Acyclovir",
-      "病毒潛伏"
-    ],
+    "topics": ["Acyclovir", "病毒潛伏"],
     "pattern": "選錯誤／否定題",
     "note": "與本單元第 4 題相同（重複出現，表示是高頻考點）。"
   },
@@ -2481,14 +2143,9 @@
         "t": "Molluscum contagiosum infection is transmitted by direct contact and fomites."
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "同本單元第 5 題：**Orf 是羊（綿羊／山羊）的 parapoxvirus，不是猴子、也不是 variola major。**\n\n📍 herpes-pox 章 §10 痘病毒（Poxviruses）。",
-    "topics": [
-      "Poxvirus",
-      "Orf"
-    ],
+    "topics": ["Poxvirus", "Orf"],
     "pattern": "選錯誤／否定題",
     "note": "與本單元第 5 題相同（重複出現，表示是高頻考點）。"
   },
@@ -2522,14 +2179,9 @@
         "t": "Poliovirus encodes an RNA-dependent RNA polymerase."
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "(A) 錯：**picornavirus 都「不分節」**——單一條 (＋) ssRNA。分節的是流感、bunyavirus、arenavirus、reovirus。\n\n(B) 對：因為是 **(＋) ssRNA，裸露的 RNA 本身就有感染性**（打進細胞就能轉譯出病毒蛋白）。\n(D) 對：小兒麻痺的病程是**腸道淋巴組織複製 → viremia → 少數侵入前角運動神經元造成麻痺**。\n\n📍 picorna-cov 章 Poliovirus。",
-    "topics": [
-      "Poliovirus",
-      "正股 RNA 病毒"
-    ],
+    "topics": ["Poliovirus", "正股 RNA 病毒"],
     "pattern": "選錯誤／否定題",
     "note": "本單元第 37 題、Picornaviruses 單元第 2 題、108 期末考古第 55 題都是同一題。"
   },
@@ -2563,15 +2215,9 @@
         "t": "Hand sanitizer containing ethanol is NOT effective in destroying the viral structure."
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "(B) 錯：**差一個 H 差很多**——CVA16／EV71 造成的是 **HFMD（hand-foot-and-mouth disease，手足口病）**；**FMD（foot-and-mouth disease，口蹄疫）**的病原是 **Aphthovirus**（同屬 picornaviridae 但不同屬），感染偶蹄類。\n\n(C) 對：**pleurodynia（Bornholm disease）主要是 coxsackie B**，不是 CVA16／EV71。\n(E) 對：**picornavirus 無套膜 → 酒精洗手液沒用**，要用**肥皂勤洗手**或含氯漂白水。\n\n📍 picorna-cov 章 §5 Enterovirus（腸病毒）。",
-    "topics": [
-      "Enterovirus",
-      "EV71",
-      "手足口病"
-    ],
+    "topics": ["Enterovirus", "EV71", "手足口病"],
     "pattern": "臨床情境題",
     "note": "Picornaviruses 單元第 1 題、108 期末考古第 56 題同題。"
   },
@@ -2601,14 +2247,9 @@
         "t": "Heterophil anti-sheep RBC antibody is produced by infected T lymphocytes."
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "(B) 對：**EBV 先在口咽部上皮細胞複製，再感染 B 細胞**（受體是 **CD21／CR2**）。\n\n- (A) 錯：病原是 **EBV**，不是 SARS-CoV。\n- (C) 錯：**周邊血的異型淋巴球（Downey cell）是 T 細胞**，不是 B 細胞。\n- (D) 錯：**heterophile antibody 是被感染的「B」細胞製造的**（抗羊紅血球抗體，Paul–Bunnell 試驗）。\n\n記法：**病毒住 B 細胞，看到的異型細胞是 T 細胞，抗體還是 B 細胞做的。**\n\n📍 herpes-pox 章 §6 EBV（Epstein-Barr virus）。",
-    "topics": [
-      "EBV",
-      "傳染性單核球增多症"
-    ],
+    "topics": ["EBV", "傳染性單核球增多症"],
     "pattern": "選正確／單一概念題",
     "note": "108 期末考古第 65 題同題。"
   },
@@ -2642,14 +2283,9 @@
         "t": "Tuberculosis"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "**SARS 的肺部病理＝瀰漫性肺泡損傷（DAD）＋ 第二型肺細胞增生，變成「非典型、多核」的肺細胞。**\n\n- (A) CMV 肺炎的特徵是**owl's eye 包涵體**；\n- (C)(D) 肺炎鏈球菌、綠膿桿菌造成**化膿性發炎／膿瘍**；\n- (E) 結核是**肉芽腫與乾酪性壞死**。\n\n📍 picorna-cov 章 §8 SARS、MERS、COVID-19 比較。",
-    "topics": [
-      "SARS",
-      "Coronavirus"
-    ],
+    "topics": ["SARS", "Coronavirus"],
     "pattern": "選正確／單一概念題",
     "note": "Picornaviruses 單元第 4 題、108 期末考古第 66 題同概念。"
   },
@@ -2683,14 +2319,9 @@
         "t": "Poliovirus encodes an RNA-dependent RNA polymerase."
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "同本單元第 33 題：**poliovirus 的 (＋) ssRNA 不分節。**\n\n📍 picorna-cov 章 Poliovirus。",
-    "topics": [
-      "Poliovirus",
-      "正股 RNA 病毒"
-    ],
+    "topics": ["Poliovirus", "正股 RNA 病毒"],
     "pattern": "選錯誤／否定題",
     "note": "與本單元第 33 題完全相同（同一份考古裡出現兩次，是超高頻考點）。"
   },
@@ -2724,15 +2355,9 @@
         "t": "Hand sanitizer containing ethanol is not effective in destroying the viral structure"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "**看到 herpangina（咽峽炎）就知道在問腸病毒**：會造成咽峽炎的是 **CVA1–10、16、22 與 EV71**。\n\n(B) 錯：**HFMD（手足口病）≠ FMD（口蹄疫）**。口蹄疫是 **Aphthovirus**（同科不同屬），感染偶蹄類。\n(C) 對：**pleurodynia（Bornholm disease，魔鬼的抓握）主要是 coxsackie B**。\n(E) 對：**無套膜 → 酒精無效**，所以腸病毒流行時要「濕搓沖捧擦」肥皂洗手，不是噴酒精。\n\n📍 picorna-cov 章 §5 Enterovirus（腸病毒）。",
-    "topics": [
-      "Enterovirus",
-      "EV71",
-      "手足口病"
-    ],
+    "topics": ["Enterovirus", "EV71", "手足口病"],
     "pattern": "臨床情境題"
   },
   {
@@ -2765,14 +2390,9 @@
         "t": "Poliovirus encodes an RNA-dependent RNA polymerase"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "(A) 錯：**poliovirus 的基因體是單一條、不分節的 (＋) ssRNA。**\n\n(B) 對：(＋) ssRNA 先由病毒的 RdRp 複製出 (−) 股做模板，再做出大量 (＋) 股；**裸露的病毒 RNA 自己就有感染性**。\n(E) 對：RNA 病毒要自己編碼 **RdRp**，因為宿主沒有這種酵素。\n\nPicornaviridae 傳染途徑：**Enterovirus／Hepatovirus（HAV）＝糞口；Rhinovirus＝飛沫**。\n\n📍 picorna-cov 章 §4 Poliovirus（小兒麻痺病毒）、§3 Picornaviridae 分類。",
-    "topics": [
-      "Poliovirus",
-      "RdRp"
-    ],
+    "topics": ["Poliovirus", "RdRp"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -2805,14 +2425,9 @@
         "t": "Hepatitis A virus"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "**糞口傳染 ＋ 在腸道複製 ＋ 常見神經併發症 → EV71。**\n\nEV71 的神經重症：**腦幹腦炎、無菌性腦膜炎、急性肢體麻痺、肺水腫**，是台灣腸病毒重症的主角。\n\n- (A) MERS-CoV 走呼吸道；\n- (C) JEV、(D) Zika 都靠**病媒（蚊子）**；\n- (E) HAV 雖然也是糞口，但**只打肝臟、不影響神經**。\n\n📍 picorna-cov 章 §5 Enterovirus（腸病毒）臨床症候群。",
-    "topics": [
-      "EV71",
-      "腸病毒重症"
-    ],
+    "topics": ["EV71", "腸病毒重症"],
     "pattern": "臨床情境題"
   },
   {
@@ -2841,14 +2456,9 @@
         "t": "Measles"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "**非典型肺細胞（atypical pneumocytes）＝ SARS**（瀰漫性肺泡損傷 ＋ 第二型肺細胞增生）。\n\n- (A) EBV 打淋巴組織與唾腺；\n- (B) 水痘打皮膚黏膜；\n- (D) 麻疹打呼吸道上皮與免疫細胞（會有 Warthin–Finkeldey 多核巨細胞，但那在淋巴組織）。\n\n📍 picorna-cov 章 §8 SARS、MERS、COVID-19 比較。",
-    "topics": [
-      "SARS",
-      "Coronavirus"
-    ],
+    "topics": ["SARS", "Coronavirus"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -2877,14 +2487,9 @@
         "t": "ss. (-) RNA, helical symmetry, envelope (+)"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "冠狀病毒＝**(＋) ssRNA ＋ helical nucleocapsid ＋ 有套膜**，套膜上有 **spike（S）** 突出，電顯下像皇冠。\n\n另外：coronavirus 的基因體是**所有 RNA 病毒中最大的（約 30 kb）**，而且會用 **discontinuous transcription** 做 subgenomic mRNA。\n\n📍 picorna-cov 章 §7 Coronavirus 基本病毒學。",
-    "topics": [
-      "Coronavirus",
-      "病毒構造"
-    ],
+    "topics": ["Coronavirus", "病毒構造"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -2917,14 +2522,9 @@
         "t": "Hepatitis A virus"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "同本單元第 3 題：**糞口 ＋ 腸道複製 ＋ 神經併發症 ＝ EV71。**\n\n📍 picorna-cov 章 §5 Enterovirus（腸病毒）臨床症候群。",
-    "topics": [
-      "EV71",
-      "腸病毒重症"
-    ],
+    "topics": ["EV71", "腸病毒重症"],
     "pattern": "臨床情境題",
     "note": "與本單元第 3 題相同；108 期末考古第 57 題也是同一題。"
   },
@@ -2958,15 +2558,9 @@
         "t": "Hepatitis E virus"
       }
     ],
-    "answer": [
-      "E"
-    ],
+    "answer": ["E"],
     "explain": "**Norovirus（Caliciviridae）與 HEV 形態最像**：都是**無套膜、(＋) ssRNA、正二十面體**。HEV 過去被歸在 Caliciviridae，現在獨立成 **Hepeviridae**，但形態還是像。\n\n- (A) Rotavirus（Reoviridae）：無套膜但是 **dsRNA、三層殼**\n- (B) HAV（Picornaviridae）：也是無套膜 (＋) ssRNA，但基因組織差異較大\n- (C) HBV：**有套膜、部分雙股環狀 DNA**\n- (D) HDV：**類病毒，沒有自己的外殼**（借 HBsAg）\n\n📍 toga-flavi-hep 章 §10 五種肝炎病毒總表。",
-    "topics": [
-      "HEV",
-      "Norovirus",
-      "病毒分類"
-    ],
+    "topics": ["HEV", "Norovirus", "病毒分類"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -2995,14 +2589,9 @@
         "t": "The detection of both anti HCV IgM and HCV viral Ags in patient's serum by enzyme immune assay"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "**HCV 的標準篩檢是 ELISA 測 anti-HCV 抗體**，確認／定量再用 **PCR 測 HCV RNA**。\n\n- (A) HCV **無法常規細胞培養**，不可能分離病毒顆粒；\n- (B)(D) 臨床上**不測 HCV 抗原**（量太低），也沒有常規的 anti-HCV IgM 檢驗。\n\n⚠️ 注意 anti-HCV 陽性**不代表痊癒**（和 HBV 的 anti-HBs 相反）——HCV 的抗體**沒有保護力**，所以 anti-HCV(＋) 要再驗 RNA 才知道是現症還是過去感染。\n\n📍 toga-flavi-hep 章 §16 C 型肝炎病毒（HCV）診斷治療。",
-    "topics": [
-      "HCV",
-      "肝炎血清學"
-    ],
+    "topics": ["HCV", "肝炎血清學"],
     "pattern": "臨床情境題"
   },
   {
@@ -3031,14 +2620,9 @@
         "t": "Reovirus"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "**HBV 有套膜**（套膜上就是 HBsAg）。\n\n無套膜病毒整理（必背）：\n- **DNA**：adenovirus、papillomavirus、polyomavirus、parvovirus\n- **RNA**：picornavirus（HAV、rhinovirus、polio、coxsackie、entero）、calicivirus（noro）、reovirus（rota）、hepevirus（HEV）\n\n⚠️ 別把 **Reovirus（無套膜）與 Retrovirus（有套膜）**搞混。\n\n📍 toga-flavi-hep 章 §10 五種肝炎病毒總表。",
-    "topics": [
-      "有無套膜整理",
-      "HBV"
-    ],
+    "topics": ["有無套膜整理", "HBV"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -3071,14 +2655,9 @@
         "t": "Hepatitis D virus"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "**Parvovirus 是最小、最簡單的 DNA 病毒**（parvo＝小），約 18–26 nm，**線狀單股 DNA、無套膜**，而且**需要宿主細胞進入 S phase** 才能複製（所以打紅血球前驅細胞）。\n\n- (C) **Poxvirus 是最大**的 DNA 病毒；\n- (E) HDV 連 DNA 都不是（是類病毒的 (−) 環狀 RNA）。\n\n📍 papova-adeno-parvo 章 §6 Parvovirus B19。",
-    "topics": [
-      "Parvovirus B19",
-      "最大／最小病毒"
-    ],
+    "topics": ["Parvovirus B19", "最大／最小病毒"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -3111,15 +2690,9 @@
         "t": "Adenovirus"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "**成人（其實是所有年齡層）病毒性腸胃炎的首位是 norovirus**；**嬰幼兒（2 歲以下）則是 rotavirus**。\n\n記法：**小孩輪狀、大人諾羅。**\n\nrotavirus 有**口服減毒疫苗**，norovirus **沒有疫苗、也沒有抗病毒藥**，兩者都只能支持性療法補水電解質。\n\n📍 filo-reo-bunya-arena 章 §6 輪狀病毒（Rotavirus）、🔥 高頻考點。",
-    "topics": [
-      "Norovirus",
-      "Rotavirus",
-      "病毒性腸胃炎"
-    ],
+    "topics": ["Norovirus", "Rotavirus", "病毒性腸胃炎"],
     "pattern": "選正確／單一概念題",
     "note": "題目出在百十三考古「Hepatitis virus」那一份，但內容屬 W10-2 的腸道病毒單元，所以掛在「絲狀、呼腸孤、本洋與沙狀病毒」章。"
   },
@@ -3149,14 +2722,9 @@
         "t": "HBV DNA"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "慢性活動性 B 肝帶原者血中有：**HBsAg(＋)、HBeAg(＋)、anti-HBc(＋)、HBV DNA(＋)、Dane particle(＋)**。\n\n**anti-HBs 不會出現**——anti-HBs 代表「痊癒或已接種疫苗」，與帶原狀態互斥（若同時出現可能形成免疫複合體疾病）。\n\n另外 **anti-HBe 出現**代表病毒複製減弱、有機會從慢性恢復（e 抗原轉換）。\n\n📍 toga-flavi-hep 章 §14 B 型肝炎的血清學標記。",
-    "topics": [
-      "HBV 血清學",
-      "慢性 B 肝"
-    ],
+    "topics": ["HBV 血清學", "慢性 B 肝"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -3185,14 +2753,9 @@
         "t": "Reovirus"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "**Reovirus（含 rotavirus）走糞口（少數呼吸道），不是性傳染。**\n\nHPV、HIV、HBV 都是典型的性傳染病原；HIV 與 HBV 另有血液／針頭與垂直傳染（現在輸血前會篩 HIV／HBV／HCV）。\n\n📍 toga-flavi-hep 章 §10 五種肝炎病毒總表。",
-    "topics": [
-      "性傳染病原",
-      "Reovirus"
-    ],
+    "topics": ["性傳染病原", "Reovirus"],
     "pattern": "EXCEPT／除外題"
   },
   {
@@ -3221,14 +2784,9 @@
         "t": "Hepatitis C virus"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "兩個線索各破一半：\n- **detergent resistant（耐清潔劑）→ 無套膜**（界面活性劑溶解的是脂質套膜）→ 排除 (B) HSV、(D) HCV\n- **genome is infectious（基因體本身有感染性）→ (＋) ssRNA**\n- **肝臟疾病** → 排除 (A) HPV（感染上皮）\n\n→ **HAV**（picornaviridae、無套膜、(＋) ssRNA、糞口傳染、耐酸耐熱，所以可經生食貝類傳播）。\n\n📍 toga-flavi-hep 章 HAV。",
-    "topics": [
-      "HAV",
-      "有無套膜整理"
-    ],
+    "topics": ["HAV", "有無套膜整理"],
     "pattern": "臨床情境題"
   },
   {
@@ -3261,15 +2819,9 @@
         "t": "Measles virus"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "**Chikungunya（Alphavirus）與 Rubella（Rubivirus）同屬 Togaviridae**，結構最像。\n\n- (A) 登革、(C) HCV＝**Flaviviridae**\n- (B) Hantavirus＝Bunyavirales\n- (E) 麻疹＝Paramyxoviridae\n\n⚠️ 考試常把「同樣靠蚊子傳播」當誘答——**屈公和登革雖然都是蚊媒，但不同科**。\n\n📍 toga-flavi-hep 章 §1 Togaviridae 與 Flaviviridae 的共同特徵。",
-    "topics": [
-      "Togaviridae",
-      "屈公病",
-      "病毒分類"
-    ],
+    "topics": ["Togaviridae", "屈公病", "病毒分類"],
     "pattern": "選正確／單一概念題",
     "note": "與 W10 第 16 題同概念，問法相反。"
   },
@@ -3299,14 +2851,9 @@
         "t": "E 型肝炎病毒（HEV）"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "**HEV 不屬於 Picornaviridae**，而是 **Hepeviridae**（過去歸 Caliciviridae）。\n\nPicornaviridae 成員：**Enterovirus（polio、coxsackie、echovirus、EV71）、Rhinovirus、Hepatovirus（HAV）、Aphthovirus（口蹄疫）、Parechovirus**。\n\n⚠️ 五種肝炎病毒**分屬五個不同科**：HAV＝Picornaviridae、HBV＝Hepadnaviridae、HCV＝Flaviviridae、HDV＝類病毒、HEV＝Hepeviridae。\n\n📍 picorna-cov 章 §3 Picornaviridae 分類；toga-flavi-hep 章 §10 五種肝炎病毒總表。",
-    "topics": [
-      "Picornaviridae 分類",
-      "HEV"
-    ],
+    "topics": ["Picornaviridae 分類", "HEV"],
     "pattern": "EXCEPT／除外題"
   },
   {
@@ -3339,14 +2886,9 @@
         "t": "HGV"
       }
     ],
-    "answer": [
-      "E"
-    ],
+    "answer": ["E"],
     "explain": "**HGV（GB virus C）與 HCV 同屬 Flaviviridae**：有套膜、(＋) ssRNA。\n\n因為五種主要肝炎病毒分屬五個不同科，只要題目問「和 HCV 同科」，答案一定不會是 HAV／HBV／HDV／HEV。\n\n📍 toga-flavi-hep 章 §10 五種肝炎病毒總表。",
-    "topics": [
-      "HCV",
-      "肝炎病毒分科"
-    ],
+    "topics": ["HCV", "肝炎病毒分科"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -3375,14 +2917,9 @@
         "t": "HDV 近似類病毒（Viroid），為有複製缺陷的 RNA 病毒"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "(B) 錯：**HBV 不是反轉錄病毒。**\n\n反轉錄病毒（Retroviridae）要**同時**有兩個條件：\n1. **reverse transcriptase**（RNA → DNA）\n2. **integrase**（把病毒 DNA 插進宿主基因體）\n\n**HBV 有反轉錄酶，但「沒有 integrase」**，所以不歸在 Retroviridae（它自己是 Hepadnaviridae）。HTLV 兩個都有，是真正的反轉錄病毒。\n\n(A) 對：HAV 與 coxsackie 同屬 picornaviridae、都是糞口、都無套膜。\n\n📍 toga-flavi-hep 章 §12 複製（為什麼 DNA 病毒要用反轉錄）；retro-prion 章 §5 反轉錄病毒的七個獨特性質。",
-    "topics": [
-      "HBV",
-      "反轉錄病毒定義"
-    ],
+    "topics": ["HBV", "反轉錄病毒定義"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -3411,14 +2948,9 @@
         "t": "HAV 經常藉由文蛤、牡蠣的汙染引起 A 型肝炎的流行"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "(C) 錯：**急性感染要看 anti-HAV IgM**；**IgG 代表過去感染或接種過疫苗、已有免疫力**。\n\n(A) 對：HAV 曾被編為 **enterovirus 72**，後來獨立成 Hepatovirus 屬。\n(B) 對：**HAV 與 HEV 只造成急性肝炎、通常自限，不會慢性化、不會變肝癌**（只有 HBV／HCV 會）。\n(D) 對：1988 年上海因文蛤汙染造成約 30 萬人感染。\n\n📍 toga-flavi-hep 章 HAV。",
-    "topics": [
-      "HAV",
-      "肝炎血清學"
-    ],
+    "topics": ["HAV", "肝炎血清學"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -3447,14 +2979,9 @@
         "t": "HDV infection can be prevented by vaccination against HBV"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "(B) 錯：**HAV 與 HEV「沒有」慢性帶原者**——兩者都是急性、自限性的糞口傳染肝炎，所以談不上「哪個國家慢性帶原者多」。\n\n(A) 對：全球約 20 億人曾感染 HBV、約 1.7–3 億人感染 HCV。\n(C) 對：肝癌只與 **HBV／HCV** 相關（HDV 會加速肝硬化、提高風險，但需靠 HBV）。\n(D) 對：**HDV 需要 HBsAg 當外殼 → 打 HBV 疫苗就同時預防 HDV。**\n\n📍 toga-flavi-hep 章 §10 五種肝炎病毒總表。",
-    "topics": [
-      "肝炎病毒對照",
-      "HDV"
-    ],
+    "topics": ["肝炎病毒對照", "HDV"],
     "pattern": "選錯誤／否定題",
     "note": "108 期末考古第 49 題同題。"
   },
@@ -3484,14 +3011,9 @@
         "t": "HDV may have originated from a class of plant pathogens called viroid"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "(C) 錯：**HDV 缺的是「外殼蛋白」（HBsAg），不是聚合酶。**\n\nHDV 複製自己的 RNA 用的是**宿主的 RNA polymerase II**（這很特別——宿主的 RNA pol II 本來是轉錄 DNA 的，HDV 卻拿它來複製 RNA）。\n\n所以 HDV 是「**缺陷**病毒」：必須與 HBV **coinfection（同時感染）**或在 B 肝帶原者身上 **superinfection（重複感染，病情較重）**。\n\n📍 toga-flavi-hep 章 HDV。",
-    "topics": [
-      "HDV",
-      "缺陷病毒"
-    ],
+    "topics": ["HDV", "缺陷病毒"],
     "pattern": "選錯誤／否定題",
     "note": "108 期末考古第 50 題同題。"
   },
@@ -3525,14 +3047,9 @@
         "t": "Individuals C, D, and E"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "先判讀五個人：\n- **A：全陰 → 從沒感染、也沒接種 → 需要打疫苗** ✓\n- B：anti-HBc(＋) ＋ anti-HBs(＋) → **自然感染後痊癒**，已有免疫\n- C：只有 anti-HBs(＋) → **接種過疫苗**（疫苗只含 HBsAg，不會產生 anti-HBc）\n- D：HBsAg(＋) HBeAg(＋) anti-HBc(＋) → **急性或慢性感染中**\n- E：HBsAg(＋) HBeAg(−) anti-HBc(＋) → **急性後期**\n\n→ 只有 A 需要打。\n\n💡 判讀口訣：**anti-HBc 是「有沒有被病毒感染過」的分水嶺**——疫苗不會讓它變陽性。\n\n📍 toga-flavi-hep 章 §14 B 型肝炎的血清學標記。",
-    "topics": [
-      "HBV 血清學",
-      "血清學判讀"
-    ],
+    "topics": ["HBV 血清學", "血清學判讀"],
     "pattern": "臨床情境題"
   },
   {
@@ -3565,14 +3082,9 @@
         "t": "E"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "**自然感染痊癒 = anti-HBs(＋) ＋ anti-HBc(＋)**（常還有 anti-HBe），而 HBsAg／HBeAg 都已轉陰 → **individual B**。\n\n對照 C 只有 anti-HBs，那是疫苗。\n\n📍 toga-flavi-hep 章 §14 B 型肝炎的血清學標記。",
-    "topics": [
-      "HBV 血清學",
-      "血清學判讀"
-    ],
+    "topics": ["HBV 血清學", "血清學判讀"],
     "pattern": "選正確／單一概念題",
     "note": "108 期末考古第 51 題同題。"
   },
@@ -3606,14 +3118,9 @@
         "t": "E"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "**疫苗免疫 = 只有 anti-HBs(＋)，anti-HBc 為陰性** → **individual C**。\n\n因為 B 肝疫苗是**重組 HBsAg**，不含核心抗原，所以不會刺激出 anti-HBc。這是「疫苗 vs 自然感染」最快的判斷點。\n\n📍 toga-flavi-hep 章 §14 B 型肝炎的血清學標記。",
-    "topics": [
-      "HBV 血清學",
-      "HBV 疫苗"
-    ],
+    "topics": ["HBV 血清學", "HBV 疫苗"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -3642,14 +3149,9 @@
         "t": "The structure of a viral capsid proteins (helical symmetry or icosahedral symmetry) could be used for classification of viruses."
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "(B) 錯在 **“totally” 與 “polymerases”**：病毒確實是**絕對胞內寄生**、靠宿主的原料與能量，但**聚合酶不一定靠宿主**——\n- **RNA 病毒幾乎都自備 RdRp**（宿主沒有這種酵素），例如 picornavirus、流感；\n- **Poxvirus 連轉錄酶都自備**（所以能在細胞質複製）；\n- 反轉錄病毒自備 **RT ＋ integrase**。\n\n📍 viruses 章 §1 病毒的特性、§3 命名分類。",
-    "topics": [
-      "病毒定義",
-      "病毒分類依據"
-    ],
+    "topics": ["病毒定義", "病毒分類依據"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -3678,14 +3180,9 @@
         "t": "The viral genome can be directly translated into protein after uncoating."
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "**(＋) ssRNA 的定義就是「基因體本身可以直接當 mRNA 被轉譯」**。\n\n- (A) 錯：正／負股和電荷無關，是指序列方向（與 mRNA 同義或反義）。\n- (B) 「直接複製」所有 RNA 病毒脫殼後都要先做 RdRp，不是正股的定義。\n- (C) 「轉錄成 mRNA」描述的是 **(−) ssRNA 病毒**（要先轉錄）。\n\n📍 viruses 章 §3 命名分類、§6 動物病毒的複製。",
-    "topics": [
-      "正股 RNA 病毒",
-      "Baltimore 分類"
-    ],
+    "topics": ["正股 RNA 病毒", "Baltimore 分類"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -3714,14 +3211,9 @@
         "t": "Viral capsid"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "**套膜（envelope）的「脂質雙層」來自宿主膜**（細胞膜，或內質網／高基氏體膜），病毒只負責把自己的醣蛋白（spike）插上去。\n\n(A)(C)(D) 聚合酶、matrix、capsid 都是**病毒基因體編碼**的蛋白。\n\n這也解釋了為什麼**有套膜病毒怕酒精、清潔劑與乾燥**，無套膜病毒不怕。\n\n📍 viruses 章 §2 病毒的結構。",
-    "topics": [
-      "病毒構造",
-      "有無套膜整理"
-    ],
+    "topics": ["病毒構造", "有無套膜整理"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -3754,14 +3246,9 @@
         "t": "None of the above"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "**Chikungunya ＝ Togaviridae 的 Alphavirus。**同科的另一個屬是 Rubivirus（德國麻疹）。\n\n⚠️ 和登革（Flaviviridae）分清楚：**症狀像、病媒一樣（埃及斑蚊／白線斑蚊），但不同科**。屈公病的特徵是**嚴重且可持續數月的多關節痛**。\n\n📍 toga-flavi-hep 章 Togaviridae。",
-    "topics": [
-      "Togaviridae",
-      "屈公病"
-    ],
+    "topics": ["Togaviridae", "屈公病"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -3794,14 +3281,9 @@
         "t": "None of the above"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "**arbovirus ＝ arthropod-borne virus（節肢動物媒介病毒）**，包含蚊子、蜱、沙蚅傳播的病毒：登革、JEV、屈公、黃熱病、Zika、西尼羅河。\n\n對照：\n- **robovirus ＝ rodent-borne**（囓齒類傳播）→ **Hantavirus、Lassa**\n- tibovirus ＝ tick-borne（蜱傳播，arbovirus 的子集）\n\n📍 toga-flavi-hep 章 §2 Arbovirus 的傳播生態。",
-    "topics": [
-      "蟲媒病毒",
-      "arbovirus"
-    ],
+    "topics": ["蟲媒病毒", "arbovirus"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -3834,14 +3316,9 @@
         "t": "None of the above"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "**登革病毒 ＝ Flaviviridae 的 Flavivirus**，有 **4 個血清型（DENV-1～4）**——這正是 ADE 的前提：第一次感染某型，二次感染「別型」時反而更嚴重。\n\n同科的還有：**JEV、黃熱病、Zika、西尼羅河、HCV**。\n\n📍 toga-flavi-hep 章 Flaviviridae。",
-    "topics": [
-      "Flaviviridae",
-      "登革病毒"
-    ],
+    "topics": ["Flaviviridae", "登革病毒"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -3874,14 +3351,9 @@
         "t": "None of the above"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "**二次感染 → ADE（antibody-dependent enhancement，抗體依賴性增強）→ DHF／DSS。**\n\n機制：第一次感染產生的抗體對**另一個血清型只能結合、不能中和**，抗體的 **Fc 段掛上免疫細胞的 FcγR**，反而把病毒送進巨噬細胞 → 病毒量暴增 ＋ 細胞激素風暴 → **血漿滲漏、血小板低下、出血**。\n\n這也是登革疫苗難做的原因（Dengvaxia 在未感染過的人身上反而提高重症風險）。\n\n📍 toga-flavi-hep 章 §7 登革熱病毒（DENV）、DHF 的致病機轉假說。",
-    "topics": [
-      "登革病毒",
-      "ADE"
-    ],
+    "topics": ["登革病毒", "ADE"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -3914,14 +3386,9 @@
         "t": "Measles lymphadenitis"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "⚠️ **答案卡給 (C) genital herpes，但題幹描述的部位是「嘴唇與口周」**——那是 **HSV-1 的 herpes labialis（唇疱疹／cold sore）**。原考卷的選項裡沒有「herpes labialis」，所以答案卡只能選同為 HSV 的 (C)。\n\n考試照答案卡選 (C)；觀念上要記得：\n- **HSV-1 → 上半身**：唇疱疹、牙齦口腔炎、疱疹性咽喉炎、疱疹性腦炎；潛伏在**三叉神經節**\n- **HSV-2 → 下半身**：生殖器疱疹；潛伏在**薦腰神經節**；新生兒感染以 HSV-2 為主\n\n📍 herpes-pox 章 §4 HSV-1／HSV-2（單純疱疹病毒）。",
-    "topics": [
-      "HSV-1",
-      "HSV-1 vs HSV-2"
-    ],
+    "topics": ["HSV-1", "HSV-1 vs HSV-2"],
     "pattern": "臨床情境題",
     "note": "答案卡給 (C)，但題幹的唇部與口周水泡其實是 HSV-1 的唇疱疹（herpes labialis）；選項中沒有這一項，視為選項不完整的瑕疵題。"
   },
@@ -3951,14 +3418,9 @@
         "t": "Measles lymphadenitis"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "**EBV 造成的傳染性單核球增多症「看不到包涵體」**——它的病理特徵是**異型淋巴球（Downey cell）**，不是包涵體。\n\n其他三個都有：\n- (A) CMV 肺炎 → **owl's eye**（核內）\n- (B) 生殖器疱疹（HSV-2）→ **Cowdry type A**（核內）\n- (D) 麻疹淋巴腺炎 → **Warthin–Finkeldey 多核巨細胞**\n\n📍 herpes-pox 章 §4 診斷（Table 53-2）的包涵體整理。",
-    "topics": [
-      "包涵體",
-      "EBV"
-    ],
+    "topics": ["包涵體", "EBV"],
     "pattern": "EXCEPT／除外題"
   },
   {
@@ -3971,9 +3433,7 @@
     "stem": "What does AIDS stand for?",
     "answerText": "Acquired immune deficiency syndrome（後天免疫缺乏症候群）",
     "explain": "**AIDS ＝ Acquired Immune Deficiency Syndrome**。\n\n要分清 **HIV（病毒）vs AIDS（疾病的末期階段）**：感染 HIV 不等於 AIDS，進入 AIDS 的判定是 **CD4⁺ < 200 cells/mm³** 或出現指標性伺機感染／腫瘤。\n\n📍 retro-prion 章 §7 病程分期。",
-    "topics": [
-      "HIV／AIDS"
-    ],
+    "topics": ["HIV／AIDS"],
     "pattern": "填充／簡答題"
   },
   {
@@ -3986,10 +3446,7 @@
     "stem": "Which part of HIV facilitates attachment of HIV to TH cells?",
     "answerText": "gp120（套膜醣蛋白，與 CD4 結合）",
     "explain": "**gp120 結合 CD4**，接著構形改變、再與**共受體（CCR5 或 CXCR4）**結合，然後 **gp41** 把病毒套膜與細胞膜拉在一起完成融合。\n\n記法：**gp120 認人（attachment）、gp41 開門（fusion）**。兩者由 env 基因切出來的 gp160 前驅物產生。\n\n📍 retro-prion 章 §3 病毒結構、醣蛋白。",
-    "topics": [
-      "HIV 結構",
-      "gp120／gp41"
-    ],
+    "topics": ["HIV 結構", "gp120／gp41"],
     "pattern": "填充／簡答題"
   },
   {
@@ -4002,10 +3459,7 @@
     "stem": "The receptors for HIV infection on myeloid cells are?",
     "answerText": "CD4 ＋ 趨化因子共受體 CCR5（巨噬細胞／單核細胞為 R5 tropic；CXCR4 多在 T 細胞）",
     "explain": "HIV 進入細胞需要 **CD4（主要受體）＋ 趨化因子共受體（co-receptor）**：\n- **CCR5** → 巨噬細胞、單核細胞等骨髓系細胞（**M-tropic／R5**），是**感染初期**的主流株\n- **CXCR4** → T 細胞（**T-tropic／X4**），多在**病程後期**出現，與 CD4 快速下降相關\n\n💡 **CCR5-Δ32 同型合子的人天生對 R5 株有抗性**（柏林病人就是靠 CCR5-Δ32 捐贈者的骨髓移植被治癒）。\n\n📍 retro-prion 章 §6 HIV 的複製與受體。",
-    "topics": [
-      "HIV 受體",
-      "CCR5／CXCR4"
-    ],
+    "topics": ["HIV 受體", "CCR5／CXCR4"],
     "pattern": "填充／簡答題"
   },
   {
@@ -4018,10 +3472,7 @@
     "stem": "The first antiretroviral drug discovered is? The target of this drug is?",
     "answerText": "Zidovudine（AZT）；標的是反轉錄酶（reverse transcriptase）",
     "explain": "**第一個抗反轉錄病毒藥是 zidovudine（AZT，1987 核准）**，是 thymidine 類似物的 **NRTI**，被磷酸化後插入正在合成的 DNA 鏈、造成**鏈終止** → 標的是**反轉錄酶**。\n\n⚠️ **百十三共筆的答案卡在這一題寫「acyclovir，標的是 genome replication」，那是錯的**——acyclovir 是抗疱疹病毒藥，不是抗反轉錄病毒藥。\n\nHIV 藥物標的整理：**NRTI／NNRTI（RT）、integrase inhibitor（整合酶）、protease inhibitor（蛋白酶）、entry/fusion inhibitor（gp41、CCR5）**。\n\n📍 retro-prion 章 §10 HIV 的治療與預防。",
-    "topics": [
-      "抗 HIV 藥物",
-      "反轉錄酶"
-    ],
+    "topics": ["抗 HIV 藥物", "反轉錄酶"],
     "pattern": "填充／簡答題",
     "note": "百十三共筆答案卡寫「acyclovir」，應為誤植；第一個抗反轉錄病毒藥是 zidovudine（AZT），標的為反轉錄酶。此處已更正。"
   },
@@ -4035,10 +3486,7 @@
     "stem": "Who was honoured “The father of tumour virus”?",
     "answerText": "Peyton Rous",
     "explain": "**Peyton Rous** 在 1911 年發現雞的 **Rous sarcoma virus（RSV）**，證明病毒可以致癌，1966 年獲諾貝爾生理醫學獎，被稱為腫瘤病毒之父。\n\nRSV 帶的 **v-src** 是第一個被發現的**病毒致癌基因（oncogene）**，對應宿主的原致癌基因 **c-src**。\n\n📍 retro-prion 章 §11 HTLV-1 與致癌反轉錄病毒。",
-    "topics": [
-      "腫瘤病毒",
-      "致癌基因"
-    ],
+    "topics": ["腫瘤病毒", "致癌基因"],
     "pattern": "填充／簡答題"
   },
   {
@@ -4051,10 +3499,7 @@
     "stem": "Name two diseases (in English) caused by prion.",
     "answerText": "任兩個即可：Creutzfeldt–Jakob disease（CJD）、variant CJD、Kuru、Gerstmann–Sträussler–Scheinker syndrome（GSS）、fatal familial insomnia（FFI）；動物的有 scrapie（羊）、BSE（牛，狂牛症）",
     "explain": "普利昂疾病（**transmissible spongiform encephalopathy, TSE**）＝ 正常的 **PrP^C 轉成致病的 PrP^Sc（β-sheet 增加、抗蛋白酶、會聚集）**，造成腦部海綿狀變性。\n\n人類：**CJD（最常見，散發型約 85%）、vCJD（吃到 BSE 牛肉）、Kuru（新幾內亞食人葬儀）、GSS、FFI**\n動物：**scrapie（羊搔癢症）、BSE（狂牛症）、CWD（鹿）**\n\n⚠️ 普利昂**沒有核酸**，所以**一般消毒、高壓滅菌、紫外線、福馬林都殺不死**——要 134 °C 長時間高壓或 1 N NaOH。\n\n📍 retro-prion 章 Prion。",
-    "topics": [
-      "Prion",
-      "普利昂疾病"
-    ],
+    "topics": ["Prion", "普利昂疾病"],
     "pattern": "填充／簡答題"
   },
   {
@@ -4083,13 +3528,9 @@
         "t": "Mycoplasma pneumonia"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（113 考古組詳解）\n(D) M. pneumoniae 是絕對需氧菌（strict aerobe）\n註 1：microaerophilic：Campylobacter、Helicobacter、Treponema、Borrelia\n註2：普遍來說，造成肺炎的細菌比較喜歡氧氣，造成腸道感染的細菌比較厭氧。",
-    "topics": [
-      "Treponema & Mycoplasma & Rickettsia & Chlamydia"
-    ],
+    "topics": ["Treponema & Mycoplasma & Rickettsia & Chlamydia"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -4114,13 +3555,9 @@
         "t": "Fluorescent treponema antibody absorption"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "（113 考古組詳解）\n關鍵字：非特異性抗體、cardiolipin（牛心脂）。那就是特異性低、屬於初篩的 nontreponemal test。\n它有兩種：Venereal disease research laboratory test（VDRL te s t）、Rapid plasma regain test（RPR test ）。\nnontreponemal test treponemal test功能 初篩（screening） 確診（confirmation）抗原 牛心脂（cardiolipin） T. pallidum藉由抗原抗體凝集測試，偵測病人血清中藉由抗原抗體凝集測試，偵測病人血清中方法 為了抵抗早期受損細胞釋放的脂質而產生的 specific anti- T. pallidum Ab的非特異性抗體種類 VDRL test、RPR test FTA-Abs、TPHA test",
-    "topics": [
-      "Treponema & Mycoplasma & Rickettsia & Chlamydia"
-    ],
+    "topics": ["Treponema & Mycoplasma & Rickettsia & Chlamydia"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -4149,13 +3586,9 @@
         "t": "Chlamydia trachomatis"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "（113 考古組詳解）\n遊走性紅斑（Erythema chronicum migrans）為萊姆病（Lyme disease）第一期標準病徵，呈紅色圈狀",
-    "topics": [
-      "Treponema & Mycoplasma & Rickettsia & Chlamydia"
-    ],
+    "topics": ["Treponema & Mycoplasma & Rickettsia & Chlamydia"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -4184,13 +3617,9 @@
         "t": "Ureaplasma urealyticum"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "（113 考古組詳解）\n關鍵字：美國、最常見性傳播、細菌，那就是 Chlamydia trachomatis性傳染病（sexually transmitted disease，STD）是透過性行為傳播的疾病。症狀大體分為陰莖、陰道分泌物、性器官以及周邊潰瘍、骨盆疼痛等。共有超過 30 種的細菌、病毒、寄生蟲造成的性傳染病：\n(1) 細菌性：披衣菌感染、淋病、梅毒\n(2) 病毒性：性器官皰疹、AIDs、尖銳濕疣\n(3) 寄生蟲性：陰道滴蟲炎",
-    "topics": [
-      "Treponema & Mycoplasma & Rickettsia & Chlamydia"
-    ],
+    "topics": ["Treponema & Mycoplasma & Rickettsia & Chlamydia"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -4219,13 +3648,9 @@
         "t": "The reticulate bodies (RBs)"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "（113 考古組詳解）\n一開始 spore-like elementary bodies（EBs）（負責感染的型態）黏附到宿主細胞的特定受器上。宿主細胞以胞吞作用將 EBs 攝入細胞內，而 EBs 會以泡狀物的型態在細胞內停留避免被lysosome 分解。附上生長週期（右圖）",
-    "topics": [
-      "Treponema & Mycoplasma & Rickettsia & Chlamydia"
-    ],
+    "topics": ["Treponema & Mycoplasma & Rickettsia & Chlamydia"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -4254,13 +3679,9 @@
         "t": "Virus"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "（113 考古組詳解）\nMycoplasma 為最小可在胞外生存的微生物，其他都需要寄生在別的細胞才能繁殖。要注意即使如此披衣菌算細菌唷！因為\n(1) 同時有 DNA 和RNA（病毒只會有其中一個）\n(2)有內外膜（格蘭氏陰性菌特性）\n(3)對抗生素敏感（所以不是病毒）\n(4)有原核的核糖體\n(5)可自行合成細菌的脂質、蛋白質、核酸。瞭解一下。立克次體也是細菌。第十題也是類似的題目。Borrelia burgdorferi 也可胞內寄生。",
-    "topics": [
-      "Treponema & Mycoplasma & Rickettsia & Chlamydia"
-    ],
+    "topics": ["Treponema & Mycoplasma & Rickettsia & Chlamydia"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -4289,13 +3710,9 @@
         "t": "Louse"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "（113 考古組詳解）\nOrientia tsutsugamushi（恙蟲東方體）：在台灣也有出現。傳染媒介有 Red mites（紅蟎）和chigger （恙蟲）。Red mites 蘭嶼有歐，他是八足生物，是蜘蛛的近親。叮咬處會有皮膚潰爛型焦痂（eschar）， 為立克次體相關疾病。造成 Scrub typhus（叢林型斑疹傷寒）。",
-    "topics": [
-      "Treponema & Mycoplasma & Rickettsia & Chlamydia"
-    ],
+    "topics": ["Treponema & Mycoplasma & Rickettsia & Chlamydia"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -4324,13 +3741,9 @@
         "t": "Rickettsia typhi"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "（113 考古組詳解）\n見上課講義，造成 Rocky Mountain spotted fever 的是Rickettsia rickettsii。傳染媒介為蜱蟲，宿主可以是老鼠。是美國最常見的立克次體病原菌。",
-    "topics": [
-      "Treponema & Mycoplasma & Rickettsia & Chlamydia"
-    ],
+    "topics": ["Treponema & Mycoplasma & Rickettsia & Chlamydia"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -4359,13 +3772,9 @@
         "t": "Weil-Felix test"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（113 考古組詳解）\n見第二題詳解。VDRL 是nontreponemal test，FTA-Abs 和TPHA 是treponemal test。\n(D) Weil-Felix test 是檢查是否感染立克次體的。因為立克次體具有和某些 Proteus 菌體中的 OX2、OX19、OXK 有相似抗原，故能使用立克次體患者的血清去和某些 Proteus 菌進行凝集反應。",
-    "topics": [
-      "Treponema & Mycoplasma & Rickettsia & Chlamydia"
-    ],
+    "topics": ["Treponema & Mycoplasma & Rickettsia & Chlamydia"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -4394,13 +3803,9 @@
         "t": "Borrelia burgdorferi"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（113 考古組詳解）\n見第六題詳解。Borrelia burgdorferi 和Mycoplasma 都可在胞外存活。\n(C) Coxiella burnetii 有兩種形式：small cell variant (SCV) & large cell variant (LCV)，其中 SCV 對環境壓力存在相當強的抵抗力，可以再胞外存活一年，但嚴格來說，仍然只能行胞內寄生。",
-    "topics": [
-      "Treponema & Mycoplasma & Rickettsia & Chlamydia"
-    ],
+    "topics": ["Treponema & Mycoplasma & Rickettsia & Chlamydia"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -4429,13 +3834,9 @@
         "t": "When Chlamydia replicates inside the host cell, the phagosome with infection body can readily be detected."
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "（113 考古組詳解）\n(A) 應該是問 trachoma 才對：砂眼。應該是 Chlamydia trachomatis 造成的。\n複習一下血清型：\nSerovas Ab, B, Ba, C：造成砂眼。\nSerovas D-K：造成尿道炎（性病）。\nSerovas L1, L2, L3：造成性病性淋巴肉芽腫（lymphogranuloma venereum，LGV）\n(B)(C)(D)都對！",
-    "topics": [
-      "Treponema & Mycoplasma & Rickettsia & Chlamydia"
-    ],
+    "topics": ["Treponema & Mycoplasma & Rickettsia & Chlamydia"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -4464,13 +3865,9 @@
         "t": "None of phase I and phase II antibodies"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "（113 考古組詳解）\nQ fever：Coxiella burnetii 造成的疾病。出現像是流感的症狀，如突發性發熱、大量出汗、上呼吸道症狀、嘔吐等。演變到慢性 Q fever 後會出現非典型肺炎（atypical pneumonia）、肝炎（hepatitis）、心內膜炎（endocarditis）等嚴重症狀。\n急性 Q fever：phage II antibody慢性Q fever：phage I 和phage II antibody 都會出現",
-    "topics": [
-      "Treponema & Mycoplasma & Rickettsia & Chlamydia"
-    ],
+    "topics": ["Treponema & Mycoplasma & Rickettsia & Chlamydia"],
     "pattern": "臨床情境題"
   },
   {
@@ -4499,13 +3896,9 @@
         "t": "Leptospirosis"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（113 考古組詳解）\n(D) Leptospirosis：傳播方式為動物排泄物-污染水源-傷口接觸，可能發展為 Weil disease（黃疸、腎衰竭、出血）\n(A) Lyme disease vector：hard tick\n(B) Epidemic typhus vector：human louse 註：endemic typhus 的傳染媒介是跳蚤\n(C) Relapsing fever vector：soft tick",
-    "topics": [
-      "Treponema & Mycoplasma & Rickettsia & Chlamydia"
-    ],
+    "topics": ["Treponema & Mycoplasma & Rickettsia & Chlamydia"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -4534,13 +3927,9 @@
         "t": "Rickettsia prowazekii’s vector is the louse."
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "（113 考古組詳解）\n(B) 見第八題和第十三題詳解，typhi 傳染媒介是跳蚤。\n(A) 落磯山斑疹熱是立氏立克次體沒錯\n(C)叢林性斑疹傷寒就是可惡的恙蟲\n(D)普氏立克次體引起流行性斑疹傷寒（自己檢查有沒有乖乖洗澡）",
-    "topics": [
-      "Treponema & Mycoplasma & Rickettsia & Chlamydia"
-    ],
+    "topics": ["Treponema & Mycoplasma & Rickettsia & Chlamydia"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -4569,13 +3958,9 @@
         "t": "梅毒螺旋體（Treponema pallidum）"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "（113 考古組詳解）\n先天性德國麻疹症候群主要的缺陷包含先天性心臟病、腦部病變、耳聾跟白內障等，而白內障（cataract）、心臟缺陷及耳聾為 Rubella virus 的典型三大症狀（classic triad）。",
-    "topics": [
-      "Treponema & Mycoplasma & Rickettsia & Chlamydia"
-    ],
+    "topics": ["Treponema & Mycoplasma & Rickettsia & Chlamydia"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -4604,13 +3989,9 @@
         "t": "磺胺劑（sulfonamide）"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "（113 考古組詳解）\nPenicillin 是藉由抑制細菌細胞壁的合成，以達到殺死細菌的目標。但是 Mycoplasma pneumonia沒有細胞壁，所以 Penicillin 對它無效",
-    "topics": [
-      "Treponema & Mycoplasma & Rickettsia & Chlamydia"
-    ],
+    "topics": ["Treponema & Mycoplasma & Rickettsia & Chlamydia"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -4639,13 +4020,9 @@
         "t": "肺炎黴漿菌（Mycoplasma pneumonia）"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "（113 考古組詳解）\n見第七題詳解。\nOrientia tsutsugamushi 的症狀有：發燒、頭痛、肌肉痠痛、咳嗽、胃腸道症狀（gastrointestinal symptoms）和Eschar（皮膚潰瘍型焦痂）等。",
-    "topics": [
-      "Treponema & Mycoplasma & Rickettsia & Chlamydia"
-    ],
+    "topics": ["Treponema & Mycoplasma & Rickettsia & Chlamydia"],
     "pattern": "臨床情境題"
   },
   {
@@ -4674,13 +4051,9 @@
         "t": "由於黴漿菌抗原與紅血球抗原分子類似性（molecular mimicry），而導致之自體免疫疾病"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（113 考古組詳解）\n(A)high endothelial venule 是淋巴結的構造，淋巴球要從週邊血進入淋巴結是經由此道路。這些內皮細胞表面有些特別\n(B)腺會進行負向選擇，把對自己抗原會反應的 T 細胞消滅掉，避免產生自體免疫反應。發生在胸腺的腫瘤臨床表現，有純紅血球發育不全，惡性貧血等。\n(C)每個人表現的 HLA 常常不盡相同，造成的免疫反應常發生在器官移植。\n(D)IgM 在黴漿菌感染復原期大量生成，於黴漿菌抗原與紅血球抗原相似，低溫下與紅血球抗原結合造成凝集及溶血的受器來協助此一任務。若是 HEV 增生可能是體內對惡性腫瘤的反應。",
-    "topics": [
-      "Treponema & Mycoplasma & Rickettsia & Chlamydia"
-    ],
+    "topics": ["Treponema & Mycoplasma & Rickettsia & Chlamydia"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -4709,13 +4082,9 @@
         "t": "Chlamydia trachomatis"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "（113 考古組詳解）\nMycobacterium 用 Gram stain 染色不清楚，要用 Acid-fast Stain",
-    "topics": [
-      "Treponema & Mycoplasma & Rickettsia & Chlamydia"
-    ],
+    "topics": ["Treponema & Mycoplasma & Rickettsia & Chlamydia"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -4744,13 +4113,9 @@
         "t": "黴漿菌對-lactam 類藥物敏感，而 L form 細菌則有抗性"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "（113 考古組詳解）\nMycoplasma：雖缺少細胞壁，但是與一般細菌不同，它的細胞膜含有膽固醇，比較可以穩定結構L-form 細菌：一種在突變後缺乏細胞壁的細菌，且無 sterols。",
-    "topics": [
-      "Treponema & Mycoplasma & Rickettsia & Chlamydia"
-    ],
+    "topics": ["Treponema & Mycoplasma & Rickettsia & Chlamydia"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -4779,13 +4144,9 @@
         "t": "包含體（inclusion body）"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "（113 考古組詳解）\nEBs 是負責感染的型態。",
-    "topics": [
-      "Treponema & Mycoplasma & Rickettsia & Chlamydia"
-    ],
+    "topics": ["Treponema & Mycoplasma & Rickettsia & Chlamydia"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -4810,13 +4171,9 @@
         "t": "黏附蛋白質 P1 是重要致病因子，可使 Mycoplasma pneumonia 黏附在具有纖毛的呼吸上皮細胞"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "（113 考古組詳解）\n(A)Mycoplasma 沒有細胞壁，而 Vancomycin 的作用原理是抑制細胞壁合成，無法使用。也對beta lactam 類的抗生素有抗性。\n(B)M. pneumonia 造成的非典型肺炎在胸部 X 光的檢查結果通常比理學檢查結果嚴重 (C)正確",
-    "topics": [
-      "Treponema & Mycoplasma & Rickettsia & Chlamydia"
-    ],
+    "topics": ["Treponema & Mycoplasma & Rickettsia & Chlamydia"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -4845,13 +4202,9 @@
         "t": "Generalized lymphadenopathy"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "（113 考古組詳解）\n(A)(C)(D) 第二期梅毒（Secondary Syphilis）常見症狀：扁平濕疣（Condylomata lat a）、淋巴腫大（Lymphadenopathy）、rash、發燒、喉嚨痛、體重減輕、肝臟發炎、骨膜炎…等\n(B)Hutchinson’s triad：是先天性梅毒（Congenital Syphilis）的症狀，包含角膜炎、神經性失聰與牙齒骨骼畸形",
-    "topics": [
-      "Treponema & Mycoplasma & Rickettsia & Chlamydia"
-    ],
+    "topics": ["Treponema & Mycoplasma & Rickettsia & Chlamydia"],
     "pattern": "臨床情境題"
   },
   {
@@ -4884,13 +4237,9 @@
         "t": "Syphilis is a slow and progressive disease"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "（113 考古組詳解）\nYaws：熱帶肉芽腫，由 Treponema pertenue（Treponema pallidum 的亞種）所導致，但是是透過直接皮膚接觸傳染，為非性行為傳染（non-venereal infection）",
-    "topics": [
-      "Treponema & Mycoplasma & Rickettsia & Chlamydia"
-    ],
+    "topics": ["Treponema & Mycoplasma & Rickettsia & Chlamydia"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -4923,13 +4272,9 @@
         "t": "Q fever"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "（113 考古組詳解）\n見第二題詳解，都是檢測梅毒。VDLR 跟RPR 用來screening；TPHA 跟FTA-Abs 用來confirming",
-    "topics": [
-      "Treponema & Mycoplasma & Rickettsia & Chlamydia"
-    ],
+    "topics": ["Treponema & Mycoplasma & Rickettsia & Chlamydia"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -4962,13 +4307,9 @@
         "t": "Is a bacterial cell without a cell wall"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "（113 考古組詳解）\n(A)只傳人類",
-    "topics": [
-      "Treponema & Mycoplasma & Rickettsia & Chlamydia"
-    ],
+    "topics": ["Treponema & Mycoplasma & Rickettsia & Chlamydia"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -5001,13 +4342,9 @@
         "t": "All of the above choices are correct"
       }
     ],
-    "answer": [
-      "E"
-    ],
+    "answer": ["E"],
     "explain": "（113 考古組詳解）\nChlamydia trachomatis（砂眼披衣菌）所造成的疾病有 Trachoma（砂眼）、Urogenital infection（泌尿生殖系統感染）、Lymphogranuloma venereum/LGV（性病性淋巴肉芽腫）",
-    "topics": [
-      "Treponema & Mycoplasma & Rickettsia & Chlamydia"
-    ],
+    "topics": ["Treponema & Mycoplasma & Rickettsia & Chlamydia"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -5040,13 +4377,9 @@
         "t": "Rickettsia prowazekii"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "（113 考古組詳解）\n關鍵字：Flu-like disease、large circular rash、tick bite，想到 Borrelia burgdorferi。在Borrelia burgdorferi 引起的 Lyme disease 中，rash 是在 tick bite 處形成遊走性紅斑。\n註：Rickettsia rickettsia 引起的 rash 主要分布在手腕、前臂、腳踝和腳掌。",
-    "topics": [
-      "Treponema & Mycoplasma & Rickettsia & Chlamydia"
-    ],
+    "topics": ["Treponema & Mycoplasma & Rickettsia & Chlamydia"],
     "pattern": "臨床情境題"
   },
   {
@@ -5079,13 +4412,9 @@
         "t": "Schick test"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（113 考古組詳解）\n(D)病人推測應為 Syphilis（梅毒），關鍵字：無痛潰瘍 ulcer，六個月才形成 rash。 Syphilis 的nontreponemal test 為 VDRL 和 RPR，treponemal test 為 TPHA 和 FTA-Abs。\n(A)Dick test：診斷是否對 scarlet fever（猩紅熱）有 susceptibility\n(B)Lung radiograph：用 X-ray 觀察肺部有無異常\n(C)PPD test：Purified Protein Derivative 是用來診斷一個人有無肺結核的 skin test\n(E)Schick test：診斷一個人是否對 diphtheria toxin（白喉）有 susceptibility 的測試。",
-    "topics": [
-      "Treponema & Mycoplasma & Rickettsia & Chlamydia"
-    ],
+    "topics": ["Treponema & Mycoplasma & Rickettsia & Chlamydia"],
     "pattern": "臨床情境題"
   },
   {
@@ -5114,13 +4443,9 @@
         "t": "Initial body Treponema & Mycoplasma & Rickettsia & Chlamydia"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "（113 考古組詳解）\n(A)Reticulate body（RBs）：負責複製的型態\n(B)Elementary body（EBs）：負責感染的型態\n(C)Replicate body\n(D)Initial body Clostridium-other-anaerobes微免考古小隊:蔡昌恩、劉宜瑄、鄭向晴、楊凱淇、吳昕妤 學藝：陳冠宇 授課老師：鍾筱菁\n1. Five days ago a 65-year-old woman with lower urinary tract infection began taking ampicillin. She now has a fever and severe diarrhea. Of the organisms listed, which one is MOST likely to be the cause of the diarrhea?\n(A) Clostridium difficile (B) Bacteroides fragilis\n(C) Proteus mirabilis (D) Bordetella pertussis\n2. Each of the following statements concerning clostridia is correct EXCEPT:\n(A) Pathogenic clostridia are found both in the soil and in the normal flora of the colon.\n(B) Antibiotic-associated (pseudomembrane) colitis is due to a toxin produced by Clostridium difficile.\n(C) Anaerobic conditions at the wound site are not required to cause tetanus, because spores will form in the presence of oxygen.\n(D) Botulism, which is caused by ingesting preformed toxin, can be prevented by boiling food prior to eating.\n3. The MOST important protective function of the antibody stimulated by tetanus immunization is:\n(A) To opsonize the pathogen (Clostridium tetani)\n(B) To prevent growth of the pathogen\n(C) To prevent adherence of the pathogen\n(D) To neutralize the toxin of the pathogen\n4. A 70-year-old man who underwent bowel surgery for colon cancer 3 days ago. He now has a fever and abdominal pain. You are concerned that he may have peritonitis. Which one of the following pairs of organisms is MOST likely to be cause?\n(A) Bacterioses fragilis and Klebsiella pneumoniae\n(B) Bordetella pertussis and Salmonella enteritidis\n(C) Actinomyces israelli and Yersinia enterocolitica\n(D) Clostridium botulinum and Shigella dysenteriae\n5. A young man suffers major soft tissue injury and open fractures of his right leg after a motorcycle accident. One day later, he has a temperature of 38°C, increased heart rate, sweating, and restlessness. On examination the leg is swollen and tense, with thin, dark serous fluid draining from white, and shining. Crepitus can be felt in the leg. His hematocrit is 20% (approximately 50% of normal) while his circulating hemoglobin is normal. His serum shows free hemoglobin. Which of the following microorganisms is the MOST likely cause of this infection?\n(A) Clostridium tetani\n(B) Staphylococcus aureus\n(C) Bacillus anthracis\n(D) Streptococcus pyogene\n(E) Clostridium perfringens\n6. What is the pathogenesis of subunit A of diphtheria toxin that kills cells?\n(A) Inactivating EF-2 and therefore inhibits protein synthesis\n(B) Inhibiting GTPase\n(C) Inhibiting RNA polymerase\n(D) Activating adenylyl cyclase (AC)\n7. Which of the following statements about Clostridium tetani causing neonatal tetanus is correct?\n(A) Infection through mother’s placenta at the time of birth\n(B) Infection through the mother’s birth canal at the time of birth\n(C) Infection through the mother’s stool at the time of birth\n(D) Infection through the mother’s urine at the time of birth\n(E) Infection through the umbilical cord at the time of birth\n8. Five hours after eating fried rice at a restaurant, a 24-year-old woman and her husband both developed nausea, vomiting, and diarrhea. Which one of the following organism is the MOST likely to be involved?\n(A) Clostridium perfringens (B) Enterotoxigenic Escherichia coli\n(C) Bacillus cereus (D) Salmonella typhi\n9. 造成pseudomembranous enterocolitis 之主要病原菌為：\n(A) Clostridium perfringens (B) Clostridium botulinum\n(C) Clostridium tetani (D) Clostridium difficile\n10. 下列有關 Botulinum neurotoxin 之敘述何者不正確?\n(A) Neurotoxin (B) Acid stable\n(C) Protease resistant (D) 100°C stable\n11. Infant botulism 是由於 infection by Clostridium botulinum，則細菌產生的毒素在何處最多?\n(A) 血清 (B) 唾液\n(C) 腸道 (D) 呼吸道\n12. Clostridium difficile 引起之 pseudomembranous enterocolitis 用何種藥物治療最佳?\n(A) Vancomycin (B) Penicillin\n(C) Kanamycin (D) Streptomycin\n13. Infection caused by anaerobes are:\n(A) Usually confined to abdomen\n(B) Never seen in lungs because of its excellent blood supply\n(C) Mixed\n(D) Rapidly progressive\n14. Specific organisms that are considered strict anaerobes include:\n(A) E.coli and Streptococcus pneumonia\n(B) Bacteroides and Klebsiella\n(C) Fusobacterium and Clostridium\n(D) Pepto streptoccoccus and Nocardia\n15. Which of the following about Clostridium botulinum is not correct?\n(A) Botulism toxin is the most poisonous substance known\n(B) Botulism toxin is heat resistant\n(C) Infant botulism may cause infant death\n(D) Adult food-born botulism need long term care for recovery\n16. Which of the following about Clostridium tetani is not correct?\n(A) Terminal spore and drumstick appearance\n(B) Opisthotonos is a characteristic in tetanus patients\n(C) Clinical tetanus does not induce immunity\n(D) No vaccine available for preventing tetanus\n17. Which of the following about Clostridium perfringens is not correct?\n(A) Spores are almost never seen\n(B) Produce gas in tissue\n(C) Grow well in simple nutrient media\n(D) Few granulocytes in wound\n18. Which of the following about pseudomembranous enterocolitis is not correct?\n(A) Also known as antibiotic-associated diarrhea\n(B) 95% caused by C.difficile\n(C) Diagnosis by endoscope\n(D) Enterotoxin A is more toxic than cytotoxin (toxin B) Clostridium-other-anaerobes微免考古小隊:蔡昌恩、劉宜瑄、鄭向晴、楊凱淇、吳昕妤 學藝：陳冠宇 授課老師：鍾筱菁\n簡答1 2 3 4 5 6 7 8 9 10 A C D A E A E C D D 11 12 13 14 15 16 17 18 C A C C B D C D",
-    "topics": [
-      "Treponema & Mycoplasma & Rickettsia & Chlamydia"
-    ],
+    "topics": ["Treponema & Mycoplasma & Rickettsia & Chlamydia"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -5153,13 +4478,9 @@
         "t": "Haemphilus influenzae Type b"
       }
     ],
-    "answer": [
-      "E"
-    ],
+    "answer": ["E"],
     "explain": "（113 考古組詳解）\nKey words：題目問有莢膜且會造成幼兒腦膜炎的陰性桿菌\n(A) Brucella abortus 主要是造成流產\n(B) 會造成兔熱病\n(C) 這是與動物接觸後會受感染的菌，會造成局部的蜂窩性組織炎以及淋巴組織腫大。若被感染者心肺功能不全，會加重其慢性呼吸道疾病；若免疫不全，可能會有全身感染\n(D) 會引發腦膜炎，但沒有強調幼兒，且他是球菌，不合題意\n(E) Meningitis（腦膜炎）、Epiglottitis（會厭炎）、Cellulitis（蜂窩性組織炎）、Arthritis（關節炎）、Lower respiratory tract disease 等等",
-    "topics": [
-      "Haemophilus & other small GNBs"
-    ],
+    "topics": ["Haemophilus & other small GNBs"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -5190,9 +4511,7 @@
     ],
     "answer": [],
     "explain": "（113 考古組標示本題無正解）\nHib 疫苗用的是**莢膜多醣 PRP（polyribitol phosphate）**，通常接上蛋白質做成 conjugate vaccine；PRP 不在選項裡，所以四個都不對：\n(A) Pili：幫助附著黏膜，不是疫苗抗原。\n(B) Flagella：H. influenzae 沒有鞭毛（不會運動）。\n(C) Lipopolysaccharides：G(−) 菌都有的內毒素成分（H. influenzae 是 LOS），會引起發炎，但不是疫苗抗原。\n(D) Peptidoglycan：細胞壁成分，不是疫苗抗原。\n補充（考古組）：抗吞噬的多醣體莢膜是 Hib 主要的致病因子，成分 PRP = ribose + ribitol + phosphate，具抗原性，可誘發抗體，所以用來做疫苗。",
-    "topics": [
-      "Haemophilus & other small GNBs"
-    ],
+    "topics": ["Haemophilus & other small GNBs"],
     "pattern": "選正確／單一概念題",
     "noAnswer": true
   },
@@ -5222,13 +4541,9 @@
         "t": "病原為 Treponema pallidum subspecies pallidum"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "（113 考古組詳解）\n會造成軟性下疳的病原為 Haemophilus ducreyi\n(A) 會造成淋病\n(B) 是梅毒的檢測方式Haemophilius sp.小整理\nH. influenzae Type b：小孩腦膜炎／Nonencapsulate：新生兒呼吸道\nH. parainfluenzae 口腔正常菌叢\nH. aegyptius 急性結膜炎\nH. ducreyi 軟性下疳",
-    "topics": [
-      "Haemophilus & other small GNBs"
-    ],
+    "topics": ["Haemophilus & other small GNBs"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -5257,13 +4572,9 @@
         "t": "All of above"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "（113 考古組詳解）\n(A) Francisella tularensis：兔熱病\n(B) Neisseria gonorrhoeae：淋病\n(C) Haemophilus ducreyi：軟性下疳",
-    "topics": [
-      "Haemophilus & other small GNBs"
-    ],
+    "topics": ["Haemophilus & other small GNBs"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -5292,13 +4603,9 @@
         "t": "Legionella"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "（113 考古組詳解）\nX、V 因子為 Haemophilus 之生長因子\n＊X 因子為血晶質（hermin）； V 因子為維他命 B3 的衍生物\n(C) 會氧化胺基酸，無法發酵乳醣\n(D) 代謝胺基酸來獲能",
-    "topics": [
-      "Haemophilus & other small GNBs"
-    ],
+    "topics": ["Haemophilus & other small GNBs"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -5327,13 +4634,9 @@
         "t": "Brucella"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "（113 考古組詳解）\n同第 3 題，軟性下疳病原即 Haemophilus ducreyi",
-    "topics": [
-      "Haemophilus & other small GNBs"
-    ],
+    "topics": ["Haemophilus & other small GNBs"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -5362,13 +4665,9 @@
         "t": "Streptococcus pyogenes"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "（113 考古組詳解）\n在 blood agar 中，因為葡萄球菌為 beta-hemolytic，將血球溶解後，會釋放 X、Y factor，就會使旁邊原本不會在 blood agar 中生長的 H. influenza 生長，此為衛星現象（Satellite phenomenon）",
-    "topics": [
-      "Haemophilus & other small GNBs"
-    ],
+    "topics": ["Haemophilus & other small GNBs"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -5397,13 +4696,9 @@
         "t": "十歲以上"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "（113 考古組詳解）\n現在針對 Hib 的疫苗為 Hib conjugate vaccine，在嬰兒出生後兩個月有效\n＊現行臺灣疫苗接種，五合一疫苗包含 Hib，其接種時程為 2 個月、4 個月、6 個月、18 個月",
-    "topics": [
-      "Haemophilus & other small GNBs"
-    ],
+    "topics": ["Haemophilus & other small GNBs"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -5432,13 +4727,9 @@
         "t": "Ribitol"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "（113 考古組詳解）\n參考第 2 題詳解PRP (polyribitol phosphate) = ribose + ribitol + phosphate",
-    "topics": [
-      "Haemophilus & other small GNBs"
-    ],
+    "topics": ["Haemophilus & other small GNBs"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -5467,13 +4758,9 @@
         "t": "Brucella canis"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "（113 考古組詳解）\nBrucella 跟 Francisella 為人畜共通，其中有四種跟人類有關\n(A) 會感染牛隻\n(B) 主要是感染豬，也會感染馴鹿\n(C) 講義未提，資料說是會跟 B. Melitensis 一起導致羊布魯氏病\n(D) 主要是感染狗，還有狐狸、土狼\n＊詳見老師 PPT P.48",
-    "topics": [
-      "Haemophilus & other small GNBs"
-    ],
+    "topics": ["Haemophilus & other small GNBs"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -5502,13 +4789,9 @@
         "t": "Serotype d"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "（113 考古組詳解）\nH. influenzae 可以根據多糖莢膜抗原區分成 a 到 f。在疫苗引進前，超過 95%的侵入性Haemophilus 感染都是 type b，而主要的致病因子是多醣莢膜，LPS 的 lipid A 也會。現在比較常造成侵入性感染多為 nonencapsulated，但症狀較輕。",
-    "topics": [
-      "Haemophilus & other small GNBs"
-    ],
+    "topics": ["Haemophilus & other small GNBs"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -5537,13 +4820,9 @@
         "t": "此菌之毒力來自外毒素"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "（113 考古組詳解）\n(B) 雖然 Hib 確實不是呼吸道常見細菌，但 Nonencapsulated 的 Hib 是新生兒上呼吸道常見菌落\n(C) Hib 會造成幼兒腦膜炎\n(D) 以 Hib 來說，致病因子為莢膜及 LPS 的 Lipid A，沒有外毒素",
-    "topics": [
-      "Haemophilus & other small GNBs"
-    ],
+    "topics": ["Haemophilus & other small GNBs"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -5572,13 +4851,9 @@
         "t": "非典型肺炎"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "（113 考古組詳解）\n同第 12 題，Haemophilus influenzae 可造成小兒上呼吸道感染及腦膜炎",
-    "topics": [
-      "Haemophilus & other small GNBs"
-    ],
+    "topics": ["Haemophilus & other small GNBs"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -5607,13 +4882,9 @@
         "t": "法蘭西氏桿菌"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "（113 考古組詳解）\n同第 3 題，軟性下疳病原即 Haemophilus ducreyi",
-    "topics": [
-      "Haemophilus & other small GNBs"
-    ],
+    "topics": ["Haemophilus & other small GNBs"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -5642,13 +4913,9 @@
         "t": "目前已有利用菌體製作而成的死疫苗"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "（113 考古組詳解）\n應為 b 型",
-    "topics": [
-      "Haemophilus & other small GNBs"
-    ],
+    "topics": ["Haemophilus & other small GNBs"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -5677,13 +4944,9 @@
         "t": "Conjugation phenomenon"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "（113 考古組詳解）\n組織培養：可見衛星現象（Satellite Phenomenon），在未加熱的 blood agar 上可以觀察到 H. influenzae 長在 S. aureus 周圍，因為 S. aureus 會溶血，所以即使不是用營養豐富的血液培養基，仍舊可以讓嗜血桿菌在旁邊細小地環繞著生長。",
-    "topics": [
-      "Haemophilus & other small GNBs"
-    ],
+    "topics": ["Haemophilus & other small GNBs"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -5716,13 +4979,9 @@
         "t": "Neisseria meningitides"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "（113 考古組詳解）\n題目提到的那些症狀像是發燒、意識改變、頸部僵硬等都是腦膜炎的症狀，然後又是兩歲小孩，看來很有可能是 H. influenzae，但還無法確定，不過至少可以先把(B)、(C)、(D)刪掉。\n然後看到後面：Gram-stain evaluation of the fluid reveals small pleomorphic gram-negative rods that grow on chocolate agar. 他是桿狀，(E)是雙球狀，錯誤。\n然後可以生活在 chocolate agar（含 X、Y Factor）上面，更可以確定是(A)",
-    "topics": [
-      "Haemophilus & other small GNBs"
-    ],
+    "topics": ["Haemophilus & other small GNBs"],
     "pattern": "臨床情境題"
   },
   {
@@ -5755,13 +5014,9 @@
         "t": "Pasteurella multocida infects human by bites from cats and dog."
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "（113 考古組詳解）\nPasteurellaceae Family 簡單整理：微小、兼性厭氧的桿菌或球桿菌，Fastidious growth—要有充足養分並獨立培養，不產生孢子，下面有四個屬：嗜血桿菌、放線桿菌、凝聚桿菌、巴斯德菌\n(C) H. ducreyi 會造成軟性下疳，H. aegyptius 會造成急性結膜炎，都會造成人類疾病\n(D) 正確，他們是造成青少年牙周炎最常見的致病菌，而牙齒疾病很多都和感染心內膜疾病有關，少數會有 endocarditis 的症狀\n(E) 人類感染這個往往來自於和動物的接觸，詳細症狀可以參考 1. (C)",
-    "topics": [
-      "Haemophilus & other small GNBs"
-    ],
+    "topics": ["Haemophilus & other small GNBs"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -5794,13 +5049,9 @@
         "t": "Prophylaxis for family members of a symptomatic patient is necessary because the illness is usually unrecognized during contagious period."
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "（113 考古組詳解）\nWhooping cough，典型百日咳症狀，會有連續咳嗽現象並且有到抽氣的聲音，想到 Bordetella\n(A) 正確\n(B) 大部分感染青少年或成人，正確\n(C) 傳染力最高的時候是在 Catarrhal phase 時期，此時症狀類似一般感冒\n(D) 百日咳最主要毒素--百日咳毒素會透過 GPCR 活化 ATP cyclase，使 cAMP 濃度上升，使氣管分泌物增加造成陣發性咳嗽，正確\n(E) 正確，患者家屬可以透過 Prophylaxis 預防感染",
-    "topics": [
-      "Haemophilus & other small GNBs"
-    ],
+    "topics": ["Haemophilus & other small GNBs"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -5833,13 +5084,9 @@
         "t": "Dermonecrotic toxin stimulates cytokine release."
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（113 考古組詳解）\n(A) 百日咳黏附因子有以下幾種：Pertactin 和 filamentous hemagglutinin：黏附在上皮纖毛的表面醣蛋白 Pertussis toxin：S2--纖毛呼吸細胞的 lactosylceramide；S3--phagocytic cell Fimbria\n(B) 還有 Lipid X，錯\n(C) 錯誤，不是 down-regulate，是活化 cAMP\n(D) 正確\n(E) 低劑量 Dermonecrotic 使周圍血管收縮；高劑量使局部組織壞死，與 cytokine release 無關",
-    "topics": [
-      "Haemophilus & other small GNBs"
-    ],
+    "topics": ["Haemophilus & other small GNBs"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -5872,13 +5119,9 @@
         "t": "These two diseases are common in Taiwan."
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（113 考古組詳解）\n(A) 僅 Brucella 主要由與貓狗互動感染，Francisella 病媒很多包括哺乳類、鳥類、吸血性節肢動物\n(B) 兩者不同綱，無 genetic closely related\n(C) Brucella 是可以培養在 blood agar 沒錯，但要數周；Francisella 要使用 chocolate agar 或是BCYE，而且要加 Cysteine\n(D) Brucella 好發於畜牧業發達的國家；Francisella 好發於溫帶",
-    "topics": [
-      "Haemophilus & other small GNBs"
-    ],
+    "topics": ["Haemophilus & other small GNBs"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -5911,13 +5154,9 @@
         "t": "Sporadic and epidemic legionellosis has worldwide distribution. Haemophilus & other small GNBs"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "（113 考古組詳解）\n(A) 正確，Legionella 為 intracellular pathogen，可以感染 macrophage 並在其體內複製\n(B) Pontiac fever 症狀就如同一般感冒，不用打抗生素也可以恢復；題幹應該是敘述Legionnaire’s disease，肺部會出現多頁合併與微膿腫的現象，對於年長者或免疫缺陷病患死亡率高，選(B)\n(C) 正確，這種菌的生長需要 L-cysteine 跟 iron\n(D) 正確，他是水生，常與阿米巴原蟲共生\n(E) 正確，這是一個分布相當廣的菌，大部分都有感染過，但都是無症狀感染，從中獲得免疫力",
-    "topics": [
-      "Haemophilus & other small GNBs"
-    ],
+    "topics": ["Haemophilus & other small GNBs"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -5950,13 +5189,9 @@
         "t": "The infectious agent can be removed after proper treatment of specific antibiotics."
       }
     ],
-    "answer": [
-      "E"
-    ],
+    "answer": ["E"],
     "explain": "（113 考古組詳解）\n(A) 結核病（Tuberculosis）這東西很久之前就有了，最早在埃及木乃伊身上就有發現\n(B) 錯誤，結核病盛行率還是很高。根據 WHO 的資料，2022 年全世界超過 1000 萬人感染結核病，約有四分之一的人口得過結核病。參考資料：https://www.who.int/news-room/fact- sheets/detail/tuberculosis\n(C) 卡介苗（BCG vaccine）被用來預防結核病，對嬰幼兒的預防效果較佳。有一點值得注意，卡介苗是用牛結核桿菌（M. bovis）做成的活性減毒疫苗，不能對免疫不全的患者施打\n(D) 錯誤，M. tuberculosis 會在 macrophage 內生長，因此不管是先天免疫還是體液免疫都奈何不了他，故抗體對其無效，必須仰賴細胞免疫（cell-mediated immunity）清除病原體\n(E) M. tuberculosis 的細胞壁有特殊的分枝桿菌酸（mycolic acid，MA），和一般細菌不一樣，所以一般抗生素是殺不死它的，用特定的抗生素才能治療",
-    "topics": [
-      "Mycobacterium & (Nocardia) & Actinomycetes"
-    ],
+    "topics": ["Mycobacterium & (Nocardia) & Actinomycetes"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -5989,13 +5224,9 @@
         "t": "M. tuberculosis can survive inside macrophages."
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "（113 考古組詳解）\n(A) 正確，抗酸性細菌染色：\nStep1：以石碳酸複紅 carbolfuchsin 初染Step2：用酸性酒精洗（如果是抗酸性就不會退色）Step3：亞甲基藍複染 methyl blue\n(B) (D) 正確",
-    "topics": [
-      "Mycobacterium & (Nocardia) & Actinomycetes"
-    ],
+    "topics": ["Mycobacterium & (Nocardia) & Actinomycetes"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -6028,13 +5259,9 @@
         "t": "Nocardiosis is commonly transmitted through the respiratory route."
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "（113 考古組詳解）\nActinomyces 跟 Nocardia 的診斷以採檢培養後鏡檢為主，Actinomyces 看有無臼齒狀菌落，Nocardia 看有無氣生菌絲\n(A) 正確，Actinomyces 是厭氧陽性桿菌，是口腔、上呼吸道、消化道、女性生殖道的正常菌相\n(C) 正確，Nocardia 是 beaded filamentous，染色後會看到線性串珠狀；Actinomyces 是filamentous forms 或 hyphae\n＊百九補充：講義說 Actinomycetes 都是 filamentous bacilli，但 Rhodococcus 不會有filament。Actinomycetes 跟 Actinomyces 要分清楚！一個是門，一個是屬\n(D) 正確，Nocardia 是伺機型致病菌，但不是原本就躲在身體的正常菌叢，他會 hide on soil，然後再趁你免疫力低下時給你華麗的一擊\n(E) 正確，Nocardia 主要從呼吸道感染",
-    "topics": [
-      "Mycobacterium & (Nocardia) & Actinomycetes"
-    ],
+    "topics": ["Mycobacterium & (Nocardia) & Actinomycetes"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -6067,13 +5294,9 @@
         "t": "Incidence of rapidly growing mycobacteria is increased in the recent years."
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（113 考古組詳解）\nNTM 跟 MTBC 的治療方式當然不一樣，況且 NTM 的各個 group 都不一樣了。\n(A) 正確\n(B) 講義有寫，要背起來\n(C) M. kansasii 是第 I 型的 NTM，用藥同 TB，只是少了 PZA；另外，如果把這選項改成 M. avium complex 也正確\n(D) 生長快速的 NTM 有五種抗生素，分別是：clarithromycin、imipenem、amikacin、cefoxitin、sulfonamides，其他看狀況。而 TB 的話就是四種（R、I、P、E）\n(E) 是的，在臺灣正是如此，真可怕",
-    "topics": [
-      "Mycobacterium & (Nocardia) & Actinomycetes"
-    ],
+    "topics": ["Mycobacterium & (Nocardia) & Actinomycetes"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -6106,13 +5329,9 @@
         "t": "Clinical manifestations depend on the patient’s immune reaction to the bacteria."
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "（113 考古組詳解）\n(A) 正確，他比 TB 更難養，完全無法在實驗室培養\n(B) 是因為有經過妥善的的治療才有漸漸消失，不是因為疫苗，選(B)\n(C) 正確，他主要是攻擊皮膚的巨噬細胞和周邊組織的許旺細胞\n(D) 這是輕微的 Tuberculoid leprosy 用藥敘述，比較嚴重的 Lepromatous leprosy 就要再加一個Clofazimine，然後要持續 12 個月\n(E) 正確",
-    "topics": [
-      "Mycobacterium & (Nocardia) & Actinomycetes"
-    ],
+    "topics": ["Mycobacterium & (Nocardia) & Actinomycetes"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -6145,13 +5364,9 @@
         "t": "Isoniazid, Rifampin, Ethambutol and Erythromycin"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "（113 考古組詳解）\n題幹在描述一個很可憐的人得到了 TB，看題幹症狀得知四種藥的字母簡寫是 RIPE，(B)(D)(E)刪掉，而 I 所代表的是 Isoniazid，選(C)",
-    "topics": [
-      "Mycobacterium & (Nocardia) & Actinomycetes"
-    ],
+    "topics": ["Mycobacterium & (Nocardia) & Actinomycetes"],
     "pattern": "臨床情境題"
   },
   {
@@ -6184,13 +5399,9 @@
         "t": "Invasion ability to deeper tissues in the human body"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（113 考古組詳解）\n(A) 本身不產毒\n(B) 它生長緩慢\n(C) 好氧並不代表什麼\n(D) Mycobacteria 的毒力因子主要來自於細胞壁結構，eg. Mycolic acid，mycosides，選(D)\n(E) 他是躲在巨噬細胞裡面，不是 deep tissue",
-    "topics": [
-      "Mycobacterium & (Nocardia) & Actinomycetes"
-    ],
+    "topics": ["Mycobacterium & (Nocardia) & Actinomycetes"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -6223,13 +5434,9 @@
         "t": "Mycobacterium abscessus"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "（113 考古組詳解）\n關於是否喜歡氧氣：\n✓ Mycobacterium、Rhodococcus：好氧\n✓ Nocardia：絕對需氧\n✓ Actinomyces、Propionibacterium：厭氧\n題目問厭氧，選(C)",
-    "topics": [
-      "Mycobacterium & (Nocardia) & Actinomycetes"
-    ],
+    "topics": ["Mycobacterium & (Nocardia) & Actinomycetes"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -6258,13 +5465,9 @@
         "t": "Tap water"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "（113 考古組詳解）\n關於 Actinomycetes：\n✓ 格蘭氏陽性桿菌\n✓ 不規則線型絲狀 filamentous bacilli\n✓ 長在泥土的腐生細菌\n✓ 可生產醫療上大部分天然抗生素\n✓ 大部分不致病（Nocardia、Rhodococcus、Actinomyces 為比較常見致病菌）",
-    "topics": [
-      "Mycobacterium & (Nocardia) & Actinomycetes"
-    ],
+    "topics": ["Mycobacterium & (Nocardia) & Actinomycetes"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -6293,13 +5496,9 @@
         "t": "The infectious agent for tuberculosis is killed by innate immunity"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "（113 考古組詳解）\n這題是考 TB 的症狀，可以參考第六題的題幹，選(B)\n(A) (D) (E) 講義沒寫，應該不會產生這些症狀\n(C) 應該不會有噁心，然後應該也不至於會燒到那麼高\n(E) 雖然說 TB 是可被治癒的，但現存的雙重（MDR）與多重抗藥性（XDR）TB 已經是Potentially untreatable（尤其是 XDR），因此(B)應該是比較好的答案",
-    "topics": [
-      "Mycobacterium & (Nocardia) & Actinomycetes"
-    ],
+    "topics": ["Mycobacterium & (Nocardia) & Actinomycetes"],
     "pattern": "臨床情境題"
   },
   {
@@ -6332,13 +5531,9 @@
         "t": "Neither is sensitive to antibacterial drugs"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "（113 考古組詳解）\n(A) 是的，前面詳解有提過\n(B) 長得慢不代表他不會生長，這兩種細菌都可以培養，錯誤\n(C) 不對，這是 Actinomyces 的敘述\n(D) Actinomyces 不會伺機感染，他是人體正常菌落，因為創傷之類的原因跑到他不該出現的地方（ex.皮膚、淋巴）才會致病；這題改成 Nocardia 就對\n(E) 他們的治療方式都是外科手術加上抗生素，值得注意的是，Nocardia 有與生俱來的抗藥性基因，在使用抗生素之前要先做敏感性測試",
-    "topics": [
-      "Mycobacterium & (Nocardia) & Actinomycetes"
-    ],
+    "topics": ["Mycobacterium & (Nocardia) & Actinomycetes"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -6371,13 +5566,9 @@
         "t": "Shall directly apply treatment whenever possible"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "（113 考古組詳解）\n在知道細菌的抗藥性之後就可以開始進行多管齊下的治療了，選(E)\n(A) (B) 初始治療時期就是 first-line drug 四管齊下，持續治療兩個月\n(C) 這些藥是 for active TB 的，對 chronic 跟 arrested 的 TB 應該沒有用\n(D) 沒那麼短，Initiation 是 R、I、P、E 持續兩個月；Continuation 是 R、I、E 再四個月\n(E) 盡早治療的條件是知道這隻 TB 有沒有一些亂七八糟的抗藥性，不然吃了藥也是白吃",
-    "topics": [
-      "Mycobacterium & (Nocardia) & Actinomycetes"
-    ],
+    "topics": ["Mycobacterium & (Nocardia) & Actinomycetes"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -6406,13 +5597,9 @@
         "t": "Mycolic acid, cord factor, arabinogalactan, peptidoglycan"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "（113 考古組詳解）\n請看下圖。另外，Cord factor 是一種在細胞壁最外層的醣脂質，選(C)",
-    "topics": [
-      "Mycobacterium & (Nocardia) & Actinomycetes"
-    ],
+    "topics": ["Mycobacterium & (Nocardia) & Actinomycetes"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -6441,13 +5628,9 @@
         "t": "菌體成分"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（113 考古組詳解）\n毒力因子來自其特殊細胞壁結構，如 mycolic acids、mycosides、TDM",
-    "topics": [
-      "Mycobacterium & (Nocardia) & Actinomycetes"
-    ],
+    "topics": ["Mycobacterium & (Nocardia) & Actinomycetes"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -6476,13 +5659,9 @@
         "t": "Amikacin"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（113 考古組詳解）\n(A) (B) 可以刪掉，依據 R、I、P、E 的口訣\n(C) 經過查詢，該選項的確是 TB 的第一線藥物\n(D) 答案選此選項，他是第二線",
-    "topics": [
-      "Mycobacterium & (Nocardia) & Actinomycetes"
-    ],
+    "topics": ["Mycobacterium & (Nocardia) & Actinomycetes"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -6511,13 +5690,9 @@
         "t": "以上皆屬抗酸性細菌"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "（113 考古組詳解）\n炭疽桿菌（B. Anthrax）不是非抗酸性細菌，選(B)",
-    "topics": [
-      "Mycobacterium & (Nocardia) & Actinomycetes"
-    ],
+    "topics": ["Mycobacterium & (Nocardia) & Actinomycetes"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -6546,13 +5721,9 @@
         "t": "白色念珠菌 (Candida)"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "（113 考古組詳解）\n選(A)，Sulfur granules 是 actinomyces 全部卡在一起，在抹片觀察下形成的結塊Actinomyces 的診斷方式就是在發膿的地方採檢，看有沒有黃色或橘色的 sulfur granules",
-    "topics": [
-      "Mycobacterium & (Nocardia) & Actinomycetes"
-    ],
+    "topics": ["Mycobacterium & (Nocardia) & Actinomycetes"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -6581,13 +5752,9 @@
         "t": "Mycobacterium tuberculosis"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "（113 考古組詳解）\nMycobacterium leprae（痲瘋分枝桿菌）只能用活體培養，無法使用人工培養基培養，因此無法培養菌落來當作診斷依據",
-    "topics": [
-      "Mycobacterium & (Nocardia) & Actinomycetes"
-    ],
+    "topics": ["Mycobacterium & (Nocardia) & Actinomycetes"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -6616,13 +5783,9 @@
         "t": "結核菌素試驗的原理是遲發性過敏反應"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "（113 考古組詳解）\n(A) 老師的表達意義不明，結核菌的皮膚測試的確是注射純化的結核菌蛋白，應該正確\n(B) 正確\n(C) 錯誤，BCG 卡介疫苗是使用牛結核桿菌 M. bovis 製作，不是鳥\n(D) 正確，他是屬於第四型過敏反應，也可稱為延遲型",
-    "topics": [
-      "Mycobacterium & (Nocardia) & Actinomycetes"
-    ],
+    "topics": ["Mycobacterium & (Nocardia) & Actinomycetes"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -6651,13 +5814,9 @@
         "t": "靜脈注射"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "（113 考古組詳解）\n國考答案給(B)",
-    "topics": [
-      "Mycobacterium & (Nocardia) & Actinomycetes"
-    ],
+    "topics": ["Mycobacterium & (Nocardia) & Actinomycetes"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -6686,13 +5845,9 @@
         "t": "臘質"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "（113 考古組詳解）\n結核桿菌的細胞壁含有脂質、蛋白質、多醣，其中脂質包括：磷脂、脂肪酸、蠟質，並沒有固醇，選(C)附帶一提，(B)翻譯成英文就是 Cord factor",
-    "topics": [
-      "Mycobacterium & (Nocardia) & Actinomycetes"
-    ],
+    "topics": ["Mycobacterium & (Nocardia) & Actinomycetes"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -6721,13 +5876,9 @@
         "t": "Mycobacterium tuberculosis"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "（113 考古組詳解）\n痲瘋病又名漢生病，是一種慢性病，會在皮膚或周邊神經出現肉芽腫的症狀既然名為漢生病，病菌也能叫做漢生桿菌，也就是 Mycobacterium leprae",
-    "topics": [
-      "Mycobacterium & (Nocardia) & Actinomycetes"
-    ],
+    "topics": ["Mycobacterium & (Nocardia) & Actinomycetes"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -6756,13 +5907,9 @@
         "t": "1944 年 Erythromycin 的問世，開啟了治療肺結核病的新里程碑"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（113 考古組詳解）\nErythromycin 是用來治療呼吸道、皮膚感染、衣原體菌感染以及梅毒，不是 TB，選(D)",
-    "topics": [
-      "Mycobacterium & (Nocardia) & Actinomycetes"
-    ],
+    "topics": ["Mycobacterium & (Nocardia) & Actinomycetes"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -6791,13 +5938,9 @@
         "t": "孔雀綠（malachite green）可用來抑制一般細菌，但不會抑制分枝桿菌之生長"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "（113 考古組詳解）\n(A) 正確\n(B) 正確，順便來聊聊抗酸性染色：\n石碳酸複紅染色：傳統染色方法，是抗酸性的話，會呈紅色金安-若丹明染色：是螢光染色的方法，敏感度較高\n(C) 錯誤，不會長那麼快，複製一次大約 20 小時\n(D) 正確，在痰液細菌培養中，有一種以蛋為基本的培養基叫 Lowenstein-Jensen slopes，裡面就會加入孔雀綠，所以呈草綠色，目的是抑制其他細菌的生長，要花費 4～6 周",
-    "topics": [
-      "Mycobacterium & (Nocardia) & Actinomycetes"
-    ],
+    "topics": ["Mycobacterium & (Nocardia) & Actinomycetes"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -6826,13 +5969,9 @@
         "t": "Rifampin"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（113 考古組詳解）\n(A) Isoniazid 是通過抑制生長繁殖期的分枝菌酸（mycolic acid）的合成，而使細菌細胞壁破裂\n(B) Ethionamide 可干擾細菌 RNA 的合成\n(C) Cycloserine 抑制 D-alanine racemase 與 D-alanine ligase，以阻斷細胞壁合成\n(D) Rifampin 抑制 RNA polymerase",
-    "topics": [
-      "Mycobacterium & (Nocardia) & Actinomycetes"
-    ],
+    "topics": ["Mycobacterium & (Nocardia) & Actinomycetes"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -6861,13 +6000,9 @@
         "t": "其細胞壁含有大量的脂質"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "（113 考古組詳解）\n(C) 就是因為抗酸性細菌不會被酒精洗掉，才會呈紅色，參考第 2 題的詳解\n(D) 參考第 21 題詳解",
-    "topics": [
-      "Mycobacterium & (Nocardia) & Actinomycetes"
-    ],
+    "topics": ["Mycobacterium & (Nocardia) & Actinomycetes"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -6896,13 +6031,9 @@
         "t": "Chlamydia trachomatis"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "（113 考古組詳解）\n裡面只有 Mycobacterium tuberculosis 是抗酸性細菌，答案選(C)",
-    "topics": [
-      "Mycobacterium & (Nocardia) & Actinomycetes"
-    ],
+    "topics": ["Mycobacterium & (Nocardia) & Actinomycetes"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -6931,13 +6062,9 @@
         "t": "They stain Gram negative when stained with Gram stain."
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（113 考古組詳解）\n(A)正確，Mycobacterium 是 Actinomycetes 下面的一個屬\n(B)正確，其實還有 Rhodococcus\n(C)正確\n(D)錯誤，Actinomycetes 是格蘭氏陽性菌",
-    "topics": [
-      "Mycobacterium & (Nocardia) & Actinomycetes"
-    ],
+    "topics": ["Mycobacterium & (Nocardia) & Actinomycetes"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -6966,13 +6093,9 @@
         "t": "1944 年 Erythromycin 的問世，開啟了治療肺結核病的新里程碑"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（113 考古組詳解）\n參考第 23 題的詳解，答案選(D)",
-    "topics": [
-      "Mycobacterium & (Nocardia) & Actinomycetes"
-    ],
+    "topics": ["Mycobacterium & (Nocardia) & Actinomycetes"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -7001,13 +6124,9 @@
         "t": "Mycobacterium leprae Mycobacterium & (Nocardia) & Actinomycetes"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "（113 考古組詳解）\nMycetoma 叫做足菌腫，是 Nocardia 的皮膚型感染，選(C)\n＊Nocardia 的皮膚感染包括足菌腫、Lymphocutaneous disease、蜂窩性組織炎",
-    "topics": [
-      "Mycobacterium & (Nocardia) & Actinomycetes"
-    ],
+    "topics": ["Mycobacterium & (Nocardia) & Actinomycetes"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -7036,9 +6155,7 @@
         "t": "Ebola virus"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（113 考古組詳解）\n(A) 輪狀病毒(Rotavirus)的 RNA 分為 11 段\n(B) 漢他病毒(Hantavirus)之 RNA 分為 S、M、L 三段\n(C) 拉薩熱病毒(Lassa fever virus)分為 S、L 兩段\n(D) 伊波拉病毒(Ebola virus) RNA 為 non-segmented",
     "topics": [
       "Bunyaviridae, Arenaviridae, Filoviridae, and GI Tract Viral Infection"
@@ -7075,9 +6192,7 @@
         "t": "Hepatits E virus"
       }
     ],
-    "answer": [
-      "E"
-    ],
+    "answer": ["E"],
     "explain": "（113 考古組詳解）\nNorovirus 屬 Calicviridae，和 HEV 同為無套膜，(＋) ssRNA 病毒，icosahedra caspid，兩者形態上相似(參考老師 PPT 第 71 頁)，因此答案選(E)\n＊比較表格＊科 套膜 核酸諾羅病毒 Calicviridae － (＋) RNA輪狀病毒 Reoviridae － (＋/－) dsRNA HAV Picornaviridae － (－) ssRNA HBV Hepadnaviridae ＋ Partial double strand DNA HDV 擬病毒(Viroid-like) － (－) ssRNA HEV Calicvirus-like － (＋) RNA (過去曾屬於 Calicviridae)",
     "topics": [
       "Bunyaviridae, Arenaviridae, Filoviridae, and GI Tract Viral Infection"
@@ -7110,9 +6225,7 @@
         "t": "Reovirus"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（113 考古組詳解）\n呼腸病毒為糞口傳染(Orthoreovirus、Rotavirus)或節肢動物攜帶(Obivirus、coltivirus)，非性傳染疾病，其他三者皆可透過性行為傳染。",
     "topics": [
       "Bunyaviridae, Arenaviridae, Filoviridae, and GI Tract Viral Infection"
@@ -7145,9 +6258,7 @@
         "t": "MERS CoV (Middle East respiratory syndrome coronavirus)"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "（113 考古組詳解）\n漢他病毒由齧齒類傳染，會由母鼠傳給小鼠。(蝙蝠不是齧齒類)",
     "topics": [
       "Bunyaviridae, Arenaviridae, Filoviridae, and GI Tract Viral Infection"
@@ -7184,9 +6295,7 @@
         "t": "West Nile encephalitis virus"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "（113 考古組詳解）\n(A) 沙狀病毒（Arenaviridae）可以感染巨噬細胞（Macrophage），誘發其釋放如細胞激素等調控因子（mediators）造成血管損傷（vascular damage）\n(B) 狂犬病會導致急性病毒性腦脊髓炎\n(C) BDV 透過 CNS 傳遞，會造成精神疾病，正確\n(D) 麻疹病毒是兒童常見的急性傳染病，以皮丘疹、發熱及呼吸道症狀為特徵\n(E) 西尼羅河病毒主要傳染鳥，但也能傳染人和其他家禽，嚴重可能導致腦炎（encephalitis）",
     "topics": [
       "Bunyaviridae, Arenaviridae, Filoviridae, and GI Tract Viral Infection"
@@ -7223,9 +6332,7 @@
         "t": "None of the above"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "（113 考古組詳解）\n見下圖，Arenavirdae、Bunyavirdae、Filoviridae 皆屬(－) ssRNA，需先透過複製作用才能轉譯 ＊\n註：部分 RNA segment 為 ambisense，但是其中＋region 並非直接轉譯，而是先複製出反義股，再產生 mRNA",
     "topics": [
       "Bunyaviridae, Arenaviridae, Filoviridae, and GI Tract Viral Infection"
@@ -7262,9 +6369,7 @@
         "t": "None of the above"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（113 考古組詳解）\n(A) 淋巴球性脈絡叢腦膜炎病毒（lymphocytic choriomeningitis virus，LCMV）之宿主為遍佈全球的 家蹊鼠（Mus musculus），因此本病呈全球性分布，包含新、舊大陸\n(B) 拉薩熱主要出現在非洲，為舊大陸型\n(C) 該病毒出現在尚比亞與南非，為舊大陸型",
     "topics": [
       "Bunyaviridae, Arenaviridae, Filoviridae, and GI Tract Viral Infection"
@@ -7301,9 +6406,7 @@
         "t": "laboratory-acquire"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（113 考古組詳解）\n大部分 Bunyaviridae 的病毒由節肢動物傳播，例外是 Hantavirus，由囓齒類動物（Rodent）傳播。",
     "topics": [
       "Bunyaviridae, Arenaviridae, Filoviridae, and GI Tract Viral Infection"
@@ -7340,9 +6443,7 @@
         "t": "None of the above"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（113 考古組詳解）\n這三種病毒都可以造成 hemorrhagic fever。\n會造成 viral hemorrhagic fever (VHF) 的病毒：Arenaviruses、Bunyavirales order、Filoviruses、Flaviviruses、Paramyxoviruses。(更多資訊可參考老師 PPT 第四頁)",
     "topics": [
       "Bunyaviridae, Arenaviridae, Filoviridae, and GI Tract Viral Infection"
@@ -7379,9 +6480,7 @@
         "t": "non-fatal"
       }
     ],
-    "answer": [
-      "E"
-    ],
+    "answer": ["E"],
     "explain": "（113 考古組詳解）\n(A)(C) Rotavirus 屬於 non-enveloped、dsRNA 的呼腸病毒（Reovirus）\n(B) Rotavirus 有 3 層殼，他的外殼是可以一層一層被脫掉，三層分別是 core、inner capsid、outer capsid，所以 capsid 應該只有兩層。(如下圖)\n(D) 有減毒疫苗\n(E) 造成的腹瀉跟嘔吐如果沒有妥善照顧的話，可能會導致營養不良與脫水最後致死，雖然老師說很多人小時候都感染過，拉幾次肚子就會自己好，但在 2016 年的時候他還是宰了快 13 萬人",
     "topics": [
       "Bunyaviridae, Arenaviridae, Filoviridae, and GI Tract Viral Infection"
@@ -7418,9 +6517,7 @@
         "t": "Niemann-Pick C1 (NPC1) cholesterol transporter protein-mediated infection"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "（113 考古組詳解）\nA potential vaccine is being developed, but not yet available.",
     "topics": [
       "Bunyaviridae, Arenaviridae, Filoviridae, and GI Tract Viral Infection"
@@ -7453,9 +6550,7 @@
         "t": "Yellow fever virus"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "（113 考古組詳解）\nHantavirus 會引發 hemorrhagic fever，合併腎症候群（renal syndrome，HFRS）",
     "topics": [
       "Bunyaviridae, Arenaviridae, Filoviridae, and GI Tract Viral Infection"
@@ -7488,9 +6583,7 @@
         "t": "Rotavirus"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "（113 考古組詳解）\n(A) 伊波拉由果蝠帶原\n(B) 諾羅病毒為糞口傳染\n(D) 輪狀病毒為糞口、呼吸道傳染",
     "topics": [
       "Bunyaviridae, Arenaviridae, Filoviridae, and GI Tract Viral Infection"
@@ -7523,9 +6616,7 @@
         "t": "Rotavirus"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（113 考古組詳解）\n(A)腺病毒可以引發呼吸道或是腸胃道疾病，發生在兒童、長者或是免疫力低下者 (B) 腸病毒發生在 5 歲以下幼童\n(B) Enterovirus 很少造成腸道疾病 (雖然他叫腸道病毒)\n(C) 諾羅病毒可感染所有年齡層\n(D) 主要感染孩童，成人也有感染的可能，只是症狀較輕。造成嬰兒與幼兒總計超過 50%以上，因 為嚴重腹瀉而住院治療的案例",
     "topics": [
       "Bunyaviridae, Arenaviridae, Filoviridae, and GI Tract Viral Infection"
@@ -7558,9 +6649,7 @@
         "t": "Rotavirus"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "（113 考古組詳解）\n關鍵字是分兩段且 ambisense，這是 Arenavirus，題目之中只有 lassa fever virus 是 Arenavirus (機制如下圖所示)",
     "topics": [
       "Bunyaviridae, Arenaviridae, Filoviridae, and GI Tract Viral Infection"
@@ -7593,9 +6682,7 @@
         "t": "Retrovirus"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "（113 考古組詳解）\n雙極性（Ambisense）RNA 指得是不管(＋) strand 或(－) strand RNA 都可以轉譯出蛋白質，所有具 有雙極性核酸的病毒都屬於 Segmented、(－) stranded RNA 病毒（至於為何會分類在(－) stranded 病毒，是因為它的特性比較接近(－) stranded，會以另一股 RNA 為模板複製出所需的mRNA，包含沙狀病毒（Arenavirus）、Phlebovirus、Tospovirus 和 Tenuivirus，它們在轉錄結束後，都會出現Hairpin 的結構，藉此調控合成，其中只有前兩者會感染人類，後兩者感染植物。",
     "topics": [
       "Bunyaviridae, Arenaviridae, Filoviridae, and GI Tract Viral Infection"
@@ -7632,13 +6719,9 @@
         "t": "Haemophilus species including H. ducreyi and H. aegyptius are mouth flora and cause human diseases in occasion"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "（113 考古組詳解，108 期末考古）\n巴斯德桿菌（Pasteurella multocida）的感染原因通常是與貓、狗接觸（它抓傷或咬傷你，或是與它共食），而不是因為被貓或狗的跳蚤咬到而感染\n(C) 確實是如此，見老師 PPT（small GNB－p.20）（參考百九）\n(D) 巴斯德科的細菌培養條件較為嚴苛（Fastidious bacteria），而需要用到 Complex media（可以想成是 Enriched media）來進行分離；而 Simple media 只包含一些細菌生長最基本所需的物質，通常只有一些較不要求生長環境的細菌（Non-fastidious bacteria）才能在裏頭生長。本題應是誤植了 simple complex media，應作 complex media。\n(E) 嗜血桿菌屬（Haemophilus spp.）除了 Encapsulated H. influenzae（一般指的就是 H. influenzae type b）外，其餘都是屬於正常人體口腔、呼吸道內的正常菌叢，它們會在偶然的情況跑到血液或其他身體部位，如果患者免疫力剛好又沒那麼好，就有可能造成伺機性感染。",
-    "topics": [
-      "108 期末考古"
-    ],
+    "topics": ["108 期末考古"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -7671,14 +6754,9 @@
         "t": "Prophylaxis for family members of a symptomatic patient is necessary because the illness is usually unrecognized during contagious period"
       }
     ],
-    "answer": [
-      "D",
-      "E"
-    ],
+    "answer": ["D", "E"],
     "explain": "（113 考古組詳解，108 期末考古）\nBordetella pertussis 為革蘭氏陰性桿菌，因此會含有內毒素（即 LPS），而當細菌死亡，內毒素就會釋出，並刺激免疫細胞分泌細胞激素。\n(A) 百日咳（Whooping cough）是由 Bordetella pertussis 所引起的才對\n(B) 通常黏膜期（Catarrhal phase）才會具有高度傳染性，此時病人的症狀通常類似於一般感冒；而之後，到了發作期（Paroxysmal phase）雖然會出現典型的百日咳症狀，但此時期的病毒量已下降，所以傳染力也沒那麼強。\n(C) 目前在台灣，所有的小孩都會接種百日咳疫苗，可見百日咳已有防治的方法。Bordetella pertussis 以人類為唯一宿主，且主要侵犯的對象是孩童，儘管有疫苗，但畢竟打了疫苗非完全免疫，所以仍是小兒科中常見的疾病。（尤其嬰兒要在出生後 2 個月才會施打第一劑百日咳疫苗，在這之前若大人帶有 Bordetella pertussis，則有可能透過飛沫傳染給嬰兒，引發嚴重的後果，因此一般會建議嬰兒出生後，大人也要補打疫苗）\n(D) 正確，B.pertussis 屬於葛蘭式陰性菌。\n(E) 基本上如果病人已經出現症狀，那病人的家人早來不及預防了，因為百日咳最具傳染性的時期是在出現典型百日咳症狀前，症狀類似感冒（也有可能無症狀）的黏膜期（Catarrhal phase）。\n要預防百日咳平時就要乖乖地打疫苗才行~",
-    "topics": [
-      "108 期末考古"
-    ],
+    "topics": ["108 期末考古"],
     "pattern": "選正確／單一概念題",
     "multi": true
   },
@@ -7712,13 +6790,9 @@
         "t": "H. influenzae type b is rarely isolated in healthy children"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "（113 考古組詳解，108 期末考古）\n(A) H. ducreyi 主要是透過性行為傳播，並且會對男性造成軟性下疳（Chancroid）─生殖器官潰瘍\n(B) 正確，H.aegyptius 會造成急性化膿性結膜炎(Acute Purulent Conjunctivitis)＊記法：埃及圖騰眼睛都很大\n(C) 正確，H.influenzae type b 常見於未接種疫苗的小孩，會造成腦膜炎(Meningitis)、會厭炎(Epiglottits)、蜂窩性組織炎(Cellulitis)\n(D) 正確，H.parainfluenzae 屬於口腔與上呼吸道之正常菌叢，會造成伺機性感染。\n(E) 正確，H.influenzae type b 少見於健康兒童，因此若從上呼吸道檢測到該菌具有臨床意義。",
-    "topics": [
-      "108 期末考古"
-    ],
+    "topics": ["108 期末考古"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -7751,13 +6825,9 @@
         "t": "These two diseases are rare in Taiwan"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（113 考古組詳解，108 期末考古）\n這兩種細菌（Francisella tularensis、Brucella spp.）確實可以培養在 Blood agar 中，但因為這兩種菌培養條件嚴苛，且在培養基生長緩慢，所以一般都要至少培養 1 週以上，並非像題目所述的隔夜就會有結果。\n其他選項都對，可以見老師 PPT（small GNBs－p.39,44~46、p.50,53,54）（參考百九）\n(A) 兩者都是人畜共通傳染疾病(Zoonotic)，F.tularensis 主要宿主為哺乳類與吸血性節肢動物(eg:\ntick)，獵人、研究室人員、接觸節肢動物者為高風險感染族群。Brucella 宿主有 10 種動物(老師的口訣：布魯斯家有大農場)，畜牧業人員為高風險感染族群。\n(B) 皆可作為生物恐怖武器，為第三級管制微生物。\n＊目前這兩隻菌是以抗生素治療為主，而目前 Francisella tularensis 造成之兔熱病（Tularemia）已經有疫苗，但是 Brucella spp.造成的 Brucellosis 目前則無疫苗，難以預防；加上這兩隻菌都能躲在免疫細胞中，並經由血液循環到全身，這會對患者造成嚴重的症狀；最後，因為這兩隻菌都是人畜共通的致病原，因此在自然界有許多傳染窩（Reservoir），不容易根絕，且容易感染人類。\n＊能當恐怖攻擊生化武器的菌種特徵：容易感染、致死率高（嚴重症狀）、很難預防。\n(E) 兩者在台灣都很罕見，F.tularensis 好發於北半球溫帶地區 (北美)，Brucella 在畜牧大國較嚴重(地中海、中南美洲)。",
-    "topics": [
-      "108 期末考古"
-    ],
+    "topics": ["108 期末考古"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -7790,13 +6860,9 @@
         "t": "Natural habitats are in the respiratory tract of human"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "（113 考古組詳解，108 期末考古）\n(A) 退伍軍人桿菌（Legionella pneumophilia）能存活於吞噬細胞內，並隨著吞噬細胞遊歷全身。\n(B) 龐提亞克熱（Pontiac fever）是一種較輕微的症狀（類似於小感冒），一般過了數天病人（老人也一樣）就會自己好，不太會造成死亡。\n＊退伍軍人桿菌大部分的感染者都無症狀，而有症狀感染又可分為兩種：龐提亞克熱（Pontiac fever）、退伍軍人病（Legionnaires disease）。前者會造成一些輕微的症狀，不會造成肺炎，幾乎不引起死亡；後者會引起嚴重的肺炎，最後甚至可能造成呼吸衰竭而死亡，在正常人有 15%的致死率，而在免疫力低下的人（如題目提到的老人、服用類固醇藥物的人、AIDS 患者）則有更高的致死率。\n(C) 正確\n(D) 雖然本種菌生長條件亦嚴苛（Fastidious bacteria），但它所需要的營養物質為 L-cysteine（鐵可以加速生長），選項提到的 Hemin 和 NAD 是用來培養嗜血桿菌（Haemophilus spp.）的\n(E) 它是一種致病菌，不太可能在正常人的呼吸道中發現。\n＊主要生活在水中，與阿米巴原蟲共生，人常接觸到汙染水源而感染。",
-    "topics": [
-      "108 期末考古"
-    ],
+    "topics": ["108 期末考古"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -7825,13 +6891,9 @@
         "t": "Glycolipids"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "（113 考古組詳解，108 期末考古）\n幼兒的細菌性腦炎可能由這 3 種細菌所造成：Streptococcus pneumoniae（G+，球菌）、Neisseria meningitidis（G-，球菌）、Haemophilus influenzae type b（G-，桿菌）。而由題目敘述，腦脊髓液經革蘭氏染色後可發現革蘭氏陰性桿菌，所以可以判斷此細菌為 Haemophilus influenzae type b（另外也可由 Chocolate agar 進一步確認）。而 Haemophilus influenzae type b 的莢膜成分為 Polyribitol phosphate（PRP），是主要的毒力因子。\n＊關鍵字：Pleomorphic、G-、chocolate agar、capsule\n見老師 PPT（small GNBs－p.10）（參考百九）",
-    "topics": [
-      "108 期末考古"
-    ],
+    "topics": ["108 期末考古"],
     "pattern": "臨床情境題"
   },
   {
@@ -7864,13 +6926,9 @@
         "t": "Mycobacterium abscessus"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "（113 考古組詳解，108 期末考古）\nMycobacterium spp.、Rhodococcus spp.、Norcadia spp.都是屬於好氧菌（Aerobic），而題目中只有Propionibacterium acnes 為厭氧菌（Anaerobic）\n＊參考記法：Mycobacterium spp.、Rhodococcus spp.、Norcadia spp.都可感染肺，Propionibacterium acnes 感染毛囊\n見老師 PPT（Acitinobacteria_遠距－p.66）（參考百九）",
-    "topics": [
-      "108 期末考古"
-    ],
+    "topics": ["108 期末考古"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -7903,13 +6961,9 @@
         "t": "N. asteroids causes infections primarily in immunocomprised patients"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "（113 考古組詳解，108 期末考古）\nNorcadia spp.幾本上只對免疫功能缺失的人造成伺機性感染，因此感染後病人的抗體效價應該不太會提高（免疫力差）。\n＊檢查方法：採檢痰液、感染組織檢體、以 BYCE 培養、Acid-fast stain\n見老師 PPT（Acitinobacteria 遠距－p.50,52）（參考百九）",
-    "topics": [
-      "108 期末考古"
-    ],
+    "topics": ["108 期末考古"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -7942,13 +6996,9 @@
         "t": "The infectious agent can be removed after proper treatment of specific antibiotics"
       }
     ],
-    "answer": [
-      "E"
-    ],
+    "answer": ["E"],
     "explain": "（113 考古組詳解，108 期末考古）\n結核病確實能透過抗生素來治好，只是因為結核病生長緩慢且容易潛伏在吞噬細胞內，所以治療的療程通常要持續 6 個月，而病人是否能乖乖持續地吃藥，便是結核病能否治好的關鍵了。\n(A) 在 17~19 世紀的歐洲就已經發生過大流行，因為患者的臉色蒼白並伴隨咳嗽不止，而在當時被稱為白色瘟疫。(記法：結核病是很古老的疾病，木乃伊時期就有，不可能 20 世紀才發現。)\n(B) 讓結核病人數減少的主要原因不是發明了新的抗生素（抗生素是在治有結核病的人），而是因為疫苗的出現(卡介苗)，使得大部分的人就算感染了 Mycobacterium tuberculosis，也不太出現症狀。\n(C) 早有疫苗，即所謂的卡介苗（BCG 疫苗），成分為減毒但仍有活性的 Mycobacterium bovis。\n(D) 因為 Mycobacterium tuberculosis 能躲在吞噬細胞內，所以主要靠的是後天細胞型免疫（T cell）才能將它給清除。",
-    "topics": [
-      "108 期末考古"
-    ],
+    "topics": ["108 期末考古"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -7981,13 +7031,9 @@
         "t": "Mycobacterium leprae"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "（113 考古組詳解，108 期末考古）\nBranched yellow sulfur granules 為 Actinomyces spp.在受感染組織下特有的特徵。另外，Actinomyces spp.為絲狀的革蘭氏陽性桿菌，且為口腔內正常菌叢，確實有可能因口腔內有傷口而造成化膿，符合題目所述。",
-    "topics": [
-      "108 期末考古"
-    ],
+    "topics": ["108 期末考古"],
     "pattern": "臨床情境題"
   },
   {
@@ -8020,13 +7066,9 @@
         "t": "Isoniazid, Pyrazinamide, Ethambutol and Ciprofloxacin"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（113 考古組詳解，108 期末考古）\n由 Interferon-gamma release assay 呈現陽性，可以判斷此人曾經或是目前正在感染 Mycobacterium tuberculosis，而 Coughing up blood、Acid-fast bacilli in sputum、肺部 X 光呈 Ghon’s complex，這些敘述則可讓我們知道此人目前正在感染結核病。在治療上，第一線抗生素為 RIPE：\nRifampin(RMP)、Isoniazid(INH)、Pyrazinamide(PZA)、Ethambutol(EMB)，共 4 種。\n＊四個一線藥物縮寫參考口訣：RoMe People, IN Hospital, PiZza Awful, Every Man Battle (但是要注意 INH 縮寫展開後的 Isoniazid 沒有含 h)",
-    "topics": [
-      "108 期末考古"
-    ],
+    "topics": ["108 期末考古"],
     "pattern": "臨床情境題"
   },
   {
@@ -8059,13 +7101,9 @@
         "t": "None of above"
       }
     ],
-    "answer": [
-      "E"
-    ],
+    "answer": ["E"],
     "explain": "（113 考古組詳解，108 期末考古）\nM. avium complex、M. kansaii、M. marinum、M. fortuitum 皆屬於 Nontuberculous Mycobacteria （NTM），前三種屬於慢速生長型，M. fortuitum 則為快速生長型。",
-    "topics": [
-      "108 期末考古"
-    ],
+    "topics": ["108 期末考古"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -8094,13 +7132,9 @@
         "t": "Fluorescent treponemal antibody absorption test（FTA-Abs）"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "（113 考古組詳解，108 期末考古）\n(A) 用於檢測立克次體。\n(B) (D)為藉由抗原抗體凝集測試，偵測病人血清中的 specific anti T. pallidum Ab，用於確診\n(C) 利用梅毒抗體可偵測牛心脂的特性，偵測人體內的梅毒抗體，用於初篩。\n＊梅毒檢測可參考下圖(百十二共筆)",
-    "topics": [
-      "108 期末考古"
-    ],
+    "topics": ["108 期末考古"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -8129,13 +7163,9 @@
         "t": "Rickettsia prowazekii"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "（113 考古組詳解，108 期末考古）\n伯氏疏螺旋體造成之萊姆病，其第一期病癥會出現遊走性紅斑。",
-    "topics": [
-      "108 期末考古"
-    ],
+    "topics": ["108 期末考古"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -8164,13 +7194,9 @@
         "t": "Rocky Mountain spotted fever"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "（113 考古組詳解，108 期末考古）\n(A) 萊姆病為由硬蜱傳播的伯式疏螺旋體疾病。\n(B) 鼠疫由跳蚤傳播。\n(C) 回歸熱為由軟蜱、體蝨傳播的疏螺旋體疾病。\n(D) 洛磯山斑點熱為由硬蜱傳播的立克次體疾病。",
-    "topics": [
-      "108 期末考古"
-    ],
+    "topics": ["108 期末考古"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -8199,13 +7225,9 @@
         "t": "When Chlamydia replicate inside the host cell, the phagosome with inclusion body can readily be detected."
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "（113 考古組詳解，108 期末考古）\n(A) EB（spore like elementary bodies）才是披衣菌感染的型態，Replicative reticulate body 負責複製。",
-    "topics": [
-      "108 期末考古"
-    ],
+    "topics": ["108 期末考古"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -8234,13 +7256,9 @@
         "t": "None of Phase I and Phase II antibodies"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "（113 考古組詳解，108 期末考古）\n急性 Q fever（acute）：出現對抗 Phase II Ag 的抗體。\n慢性 Q fever（chronic）：出現對抗 Phase I Ag 和 Phase II Ag 的抗體。\n＊如下圖紅線黃線",
-    "topics": [
-      "108 期末考古"
-    ],
+    "topics": ["108 期末考古"],
     "pattern": "臨床情境題"
   },
   {
@@ -8269,13 +7287,9 @@
         "t": "Orientia tsutsugamushi"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（113 考古組詳解，108 期末考古）\n(A) 普氏立克次體（Rickettsia prowazekii）造成流行性斑疹傷寒（epidemic typhus）。\n(B) 斑疹傷寒立克次體（Rickettsia typhi）造成地方性斑疹傷寒（Endemic typhus），又稱鼠型斑疹傷寒（Murine typhus）。\n(C) 伯納特氏柯克斯氏體（Coxiella burnetti）造成 Q fever。\n(D) 恙蟲東方體（Orientia tsutsugamushi）造成叢林型斑疹傷寒，即恙蟲病（Scrub typhus）。\n流行性斑疹傷寒 體蝨(Louse)傳播 Rickettsia prowazekii (Epidemic Typhus)叢林性斑疹傷寒 蟎(Mite)、恙(Chigger)傳播 Orientia tsutsugamushi (Scrub Typhus)地方性斑疹傷寒 鼠蚤傳播 Rickettsia typhi (Endemic Typhus/Murine Typhus)",
-    "topics": [
-      "108 期末考古"
-    ],
+    "topics": ["108 期末考古"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -8304,13 +7318,9 @@
         "t": "Most of infections are related to the water activities"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "（113 考古組詳解，108 期末考古）\n(A) 由問號鉤端螺旋菌（Leptospira interrogans）造成，為一種螺旋體。\n(B)應是由被動物排泄污染的水源感染傷口造成。",
-    "topics": [
-      "108 期末考古"
-    ],
+    "topics": ["108 期末考古"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -8339,13 +7349,9 @@
         "t": "L form bacteria cannot replicate"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（113 考古組詳解，108 期末考古）\nL form 細菌複製方法如右圖。",
-    "topics": [
-      "108 期末考古"
-    ],
+    "topics": ["108 期末考古"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -8374,13 +7380,9 @@
         "t": "Leptospira interrogans"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（113 考古組詳解，108 期末考古）\nLeptospira interrogans 為絕對需氧",
-    "topics": [
-      "108 期末考古"
-    ],
+    "topics": ["108 期末考古"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -8409,13 +7411,9 @@
         "t": "Clostridium botulinum"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "（113 考古組詳解，108 期末考古）\n(A) 主要造成偽膜性結腸炎並導致 antibiotic-associated diarrhea\n(B) 主要造成蜂窩性組織炎、化膿性肌炎、Gas gangrene 等\n(C) 主要造成破傷風\n(D) 主要造成肉毒桿菌中毒",
-    "topics": [
-      "108 期末考古"
-    ],
+    "topics": ["108 期末考古"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -8444,13 +7442,9 @@
         "t": "Clinical presentation"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（113 考古組詳解，108 期末考古）\n破傷風梭菌主要仰賴臨床症狀來進行診斷，細菌本身和毒素難以被分離，所以不會這麼做。",
-    "topics": [
-      "108 期末考古"
-    ],
+    "topics": ["108 期末考古"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -8479,13 +7473,9 @@
         "t": "Activation of the neurotransmitter, Acetylcholine"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "（113 考古組詳解，108 期末考古）\n肉毒桿菌毒素會活化可抑制釋放乙烯膽鹼的蛋白質，造成癱瘓\nTetanospasmin(破傷風痙攣毒素) 造成 Acetylcholine 持續釋放，導致痙攣Botulinum toxin(肉毒桿菌毒素) 造成 Acetylcholine 無法釋放，導致麻痺",
-    "topics": [
-      "108 期末考古"
-    ],
+    "topics": ["108 期末考古"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -8514,13 +7504,9 @@
         "t": "Have many lethal toxins for damaging tissue"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "（113 考古組詳解，108 期末考古）\n產氣莢膜桿菌無鞭毛，不具運動能力。",
-    "topics": [
-      "108 期末考古"
-    ],
+    "topics": ["108 期末考古"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -8549,13 +7535,9 @@
         "t": "Can cause pleuropulmonary, intraabdominal, genital, and skin and soft-tissue infections characterized. by abscess formation"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "（113 考古組詳解，108 期末考古）\nBacteroides fragilis 為格蘭氏陰性菌，絕對厭氧。",
-    "topics": [
-      "108 期末考古"
-    ],
+    "topics": ["108 期末考古"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -8588,13 +7570,9 @@
         "t": "None of the above"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（114 考古組詳解）\n本題以 ABO 不相容的紅血球輸血為前提。受血者原有的抗 A 或抗 B 抗體（多為 IgM）與供血者紅血球上相應的 A 或 B 抗原結合，啟動古典補體路徑，形成膜攻擊複合體（MAC），可造成血管內溶血，因此選 (D)。相容輸血不一定會引發這項反應。",
-    "topics": [
-      "耐受性與自體免疫疾病、移植免疫和排斥"
-    ],
+    "topics": ["耐受性與自體免疫疾病、移植免疫和排斥"],
     "pattern": "選正確／單一概念題",
     "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
   },
@@ -8628,13 +7606,9 @@
         "t": "None of the above"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "（114 考古組詳解）\n(A) Cyclosporin A 與 cyclophilin 結合，Tacrolimus 與 FKBP12 結合。兩種藥物形成的複合體都能抑制 calcineurin 的磷酸酶活性，使 NFAT 維持磷酸化，較難進入細胞核啟動 IL-2 轉錄，因而抑制 T 細胞增生。\n＊Immunophilin 為一種 Peptidyl-prolyl isomerases（真核、原核細胞都有），能將含有 Proline 的肽鍵作順反（cis-trans）互相轉換，藉此改變蛋白質的立體結構和功能。Immunophilin 常作為免疫抑制劑的標靶，主要分為 2 個家族：Cyclosporin-binding cyclophilins 和 FK506-binding proteins（FKBPs），前者中的 Cyclophilin A 會和 Cyclosporin A 結合，後者中的 FKBP12 則會和Tacrolimus（FK506）結合，兩種複合體都會再和 Calcineurin 結合，抑制 Calcineurin 的磷酸酶活性\n(B) Fingolimod 的結構與 sphingosine 相似，經磷酸化後形成活性型 fingolimod-P。它與淋巴球上的 S1P₁ 受體結合，使受體內化、細胞對 S1P 濃度梯度的反應降低。部分淋巴球因此滯留在淋巴結，進入血液循環的數量減少。\n\n(C) Rapamycin 與 FKBP12 結合後，主要抑制 mTOR complex 1（mTORC1）的訊號傳遞，使 T細胞對生長訊號的增殖反應下降，並可促進細胞自噬。\n\n(D) 糖皮質類固醇（glucocorticoids）與細胞內的糖皮質類固醇受體結合，調控基因轉錄，可減少多種發炎性細胞激素的表現。這是其廣泛抗發炎及免疫抑制作用的主要機制。",
-    "topics": [
-      "耐受性與自體免疫疾病、移植免疫和排斥"
-    ],
+    "topics": ["耐受性與自體免疫疾病、移植免疫和排斥"],
     "pattern": "選正確／單一概念題",
     "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
   },
@@ -8668,13 +7642,9 @@
         "t": "None of the above"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "（114 考古組詳解）\n(A) 移植物抗宿主病（GVHD）發生時，供者的免疫細胞會攻擊受者組織。若要評估這個方向的異體反應，可用單向混合淋巴球反應（Mixed Lymphocyte Reaction，MLR），觀察供者 T 細胞受到受者抗原呈現細胞刺激後的增殖情形。\n＊經典 MLR 以反應細胞增殖為讀出，可用氚標記胸苷（³H-thymidine）的摻入量反映 DNA 合成。以 ⁵¹Cr 釋放量衡量標的細胞裂解，則屬於細胞毒性試驗。\n(B) NMR（Nuclear Magnetic Resonance）主要是用在分析分子結構，而若應用到醫學上的MRI，則可作為一種評估腦部或身體內部的方法（類似 CT）\n(C) PCR 可用於 HLA 基因分型，有助於評估供受者配對及 GVHD 風險。若問題限定為「直接測量供者 T 細胞異體反應的功能試驗」，以 (A) 最合適。實際是否發生 GVHD，不能只憑單一項 MLR 或 HLA 檢驗判斷。",
-    "topics": [
-      "耐受性與自體免疫疾病、移植免疫和排斥"
-    ],
+    "topics": ["耐受性與自體免疫疾病、移植免疫和排斥"],
     "pattern": "選正確／單一概念題",
     "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
   },
@@ -8708,13 +7678,9 @@
         "t": "None of the above"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（114 考古組詳解）\n免疫耐受（immune tolerance）是對特定抗原的免疫不反應。在母胎界面，IL-10 能抑制發炎反應，IDO 則催化色胺酸分解，局部代謝變化可限制 T 細胞增殖。研究另在胎盤發現經磷酸膽鹼修飾的 Neurokinin B，並提出其可能參與免疫調節。若題意包括這項候選機制，依原答案選\n(D)；若只採較明確的機制，則為 (B)、(C)，題目未提供此組合。",
-    "topics": [
-      "耐受性與自體免疫疾病、移植免疫和排斥"
-    ],
+    "topics": ["耐受性與自體免疫疾病、移植免疫和排斥"],
     "pattern": "選正確／單一概念題",
     "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
   },
@@ -8744,13 +7710,9 @@
         "t": "將會有排斥反應，因為張先生腎臟移植之前，按程序預先接受身體放射準備（Total bodyirradiation）"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "（114 考古組詳解）\n主要組織相容性複合體（MHC）配對相同，供受者仍可能在其他基因上有差異。由這些多型性蛋白衍生的胜肽可由相同的 MHC 分子呈現，成為受者 T 細胞辨識的次要組織相容性抗原（minor histocompatibility antigens）。因此 (C) 最合適，意指移植後仍「可能」發生排斥。\n(D) 全身放射線照射（total body irradiation）可用於部分造血幹細胞移植的前處理，並非常規腎臟移植程序。術前是否需要透析須依病況評估。",
-    "topics": [
-      "耐受性與自體免疫疾病、移植免疫和排斥"
-    ],
+    "topics": ["耐受性與自體免疫疾病、移植免疫和排斥"],
     "pattern": "臨床情境題",
     "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
   },
@@ -8780,13 +7742,9 @@
         "t": "B27 對於僵直性脊椎炎（Ankylosing spondylitis）"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（114 考古組詳解）\nHLA-B27 與僵直性脊椎炎（ankylosing spondylitis）高度相關。患者中 HLA-B27 陽性的比例會隨族群而異；反過來，帶有 HLA-B27 也不代表一定會發病。判讀數據時，要區分「患者中帶因的比例」與「帶因者發病的機率」，並注意相對風險（RR）和勝算比（OR）的定義不同。",
-    "topics": [
-      "耐受性與自體免疫疾病、移植免疫和排斥"
-    ],
+    "topics": ["耐受性與自體免疫疾病、移植免疫和排斥"],
     "pattern": "選正確／單一概念題",
     "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
   },
@@ -8816,13 +7774,9 @@
         "t": "由於自體抗體通過胎盤進入胎兒體內"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（114 考古組詳解）\n母體的 IgG 自體抗體可經胎盤的 FcRn 進入胎兒循環。若抗體在胎兒體內也能結合相應標的，就可能造成新生兒症狀。這是致病抗體的被動轉移，與母子共享多少基因無直接關係。出生後母體抗體逐漸下降，部分症狀會消退，但已形成的組織傷害仍可能持續。",
-    "topics": [
-      "耐受性與自體免疫疾病、移植免疫和排斥"
-    ],
+    "topics": ["耐受性與自體免疫疾病、移植免疫和排斥"],
     "pattern": "選正確／單一概念題",
     "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
   },
@@ -8852,13 +7806,9 @@
         "t": "All of the above"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（114 考古組詳解）\n(A) 腦、眼內與睪丸的特定部位具有相對的免疫特權。除了組織屏障限制免疫細胞或抗原的接觸，局部抑制訊號也可主動調節免疫反應。\n(B) 在中樞耐受過程中，對自體抗原反應過強的 T 或 B 細胞可經選擇而被刪除。胸腺中部分CD4 T 細胞可分化成調節型 T 細胞（Treg），未成熟 B 細胞則可透過受體編輯改變抗原特異性。\n(C) 在周邊組織，Treg 可抑制自體反應性淋巴球。T 細胞辨認抗原時若缺乏適當共刺激，也可能進入無反應狀態。以上機制皆有助於維持耐受。",
-    "topics": [
-      "耐受性與自體免疫疾病、移植免疫和排斥"
-    ],
+    "topics": ["耐受性與自體免疫疾病、移植免疫和排斥"],
     "pattern": "選正確／單一概念題",
     "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
   },
@@ -8888,13 +7838,9 @@
         "t": "外來的微生物抗原會引發自體免疫疾病發生的原因是因為 Molecular mimicry 機制造成"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "（114 考古組詳解）\n子代會同時表現來自父母雙方的 HLA 單倍型，稱為共顯性表現（codominant expression），故錯誤選項為 (B)。(C) 的「最重要」要視排斥類型而定；(D) 的分子擬態是感染引發自體免疫的可能機制之一。",
-    "topics": [
-      "耐受性與自體免疫疾病、移植免疫和排斥"
-    ],
+    "topics": ["耐受性與自體免疫疾病、移植免疫和排斥"],
     "pattern": "選錯誤／否定題",
     "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
   },
@@ -8916,13 +7862,9 @@
         "t": "No"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "（114 考古組詳解）\n見第 4 題：免疫耐受（Immune tolerance）是指免疫系統對特定抗原（Antigen specific）的特異性無應答狀態",
-    "topics": [
-      "耐受性與自體免疫疾病、移植免疫和排斥"
-    ],
+    "topics": ["耐受性與自體免疫疾病、移植免疫和排斥"],
     "pattern": "選正確／單一概念題",
     "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
   },
@@ -8956,13 +7898,9 @@
         "t": "All of the choices are correct"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（114 考古組詳解）\n移植物抗宿主病（GVHD）發生時，移植物內具免疫功能的成熟供者 T 細胞，辨認受者的主要或次要組織相容性抗原為外來物，進而攻擊受者組織。受者未能有效清除這些供者細胞，是發病的重要條件。\n(A) 典型情境是異體造血幹細胞或骨髓移植後。移植前可先進行前處理，部分方案包含全身放射線照射；供者 T 細胞對受者的攻擊發生於輸入移植物之後。\n(B) 典型起始機制是供者 T 細胞對受者抗原產生反應，不能以嚴重 B 細胞活化概括。\n(C) 是移植物本身（Graft）的免疫反應反過來對抗接受者組織（Recipient）的疾病",
-    "topics": [
-      "耐受性與自體免疫疾病、移植免疫和排斥"
-    ],
+    "topics": ["耐受性與自體免疫疾病、移植免疫和排斥"],
     "pattern": "選正確／單一概念題",
     "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
   },
@@ -8996,13 +7934,9 @@
         "t": "All of the choices are correct"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "（114 考古組詳解）\n(B) 異體反應性 T 細胞可參與慢性排斥。受者的抗原呈現細胞（APC）處理供者蛋白質後，以受者自己的 MHC 呈現胜肽，稱為間接異體辨識。T 細胞活化後可透過細胞激素及對 B 細胞的輔助作用，促進血管損傷與纖維化。供者特異性抗體也可參與慢性排斥，因此 (B) 是本題最適合的單選答案。\n(A) 通常需經過數個月或數年才會開始出現排斥，或慢性損害器官\n(C) 若受者在術前已帶有可辨認供者血管內皮的抗體，恢復灌流後可迅速啟動補體與血栓形成。典型超急性排斥在數分鐘至數小時內發生。\n(D) 「緩慢的細胞反應」只描述速度，未指出造成慢性排斥的細胞或抗體機制。",
-    "topics": [
-      "耐受性與自體免疫疾病、移植免疫和排斥"
-    ],
+    "topics": ["耐受性與自體免疫疾病、移植免疫和排斥"],
     "pattern": "選正確／單一概念題",
     "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
   },
@@ -9032,13 +7966,9 @@
         "t": "結合免疫細胞內之 Immunophilins"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "（114 考古組詳解）\n環孢靈素（cyclosporine）與 cyclophilin 結合後，會抑制 calcineurin、減少 IL-2 轉錄與 T 細胞增生，故 (A)、(C)、(D) 均與其作用相符。長期使用可伴隨小動脈病變、腎小管萎縮及間質纖維化，因此「抑制間質纖維化」的 (B) 為本題答案。",
-    "topics": [
-      "耐受性與自體免疫疾病、移植免疫和排斥"
-    ],
+    "topics": ["耐受性與自體免疫疾病、移植免疫和排斥"],
     "pattern": "選錯誤／否定題",
     "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
   },
@@ -9068,13 +7998,9 @@
         "t": "既存抗體（Preexisting antibody）偵測試驗"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（114 考古組詳解）\n術前可檢測受者是否有供者特異性抗體，並以供受者交叉配對試驗評估風險。若具致病性的既存抗體在移植後結合供者血管內皮，可迅速引發超急性排斥，故選 (D)。",
-    "topics": [
-      "耐受性與自體免疫疾病、移植免疫和排斥"
-    ],
+    "topics": ["耐受性與自體免疫疾病、移植免疫和排斥"],
     "pattern": "選正確／單一概念題",
     "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
   },
@@ -9104,13 +8030,9 @@
         "t": "捐贈者的漿細胞（Plasma cell）"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "（114 考古組詳解）\n移植物內的捐贈者樹突細胞，可將完整的供者胜肽–MHC 複合體呈現給受者的 T 細胞，稱為直接異體辨識（direct allorecognition）。受者的 CD4 或 CD8 T 細胞皆可參與；因此在本題列出的捐贈者細胞中，選 (C)。",
-    "topics": [
-      "耐受性與自體免疫疾病、移植免疫和排斥"
-    ],
+    "topics": ["耐受性與自體免疫疾病、移植免疫和排斥"],
     "pattern": "選正確／單一概念題",
     "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
   },
@@ -9140,13 +8062,9 @@
         "t": "由於接受者體內在移植前已經存在的抗體，攻擊移植腎臟的內皮細胞，引起小血管阻塞"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（114 考古組詳解）\n(D) 所描述的既存抗體結合供者血管內皮並迅速造成小血管阻塞，符合典型超急性排斥。本題問的是移植腎的長期變化，因此選 (D)。\n(A) (C) 移植腎長期可能出現血管病變，也可能有環孢靈素（cyclosporine A）腎毒性。入球小動脈收縮會使腎血流及腎絲球過濾率（GFR）下降；長期暴露可伴隨小動脈玻璃樣變、腎小管萎縮與間質纖維化。\n(B) 可見 12 題有關慢性排斥的說明",
-    "topics": [
-      "耐受性與自體免疫疾病、移植免疫和排斥"
-    ],
+    "topics": ["耐受性與自體免疫疾病、移植免疫和排斥"],
     "pattern": "選錯誤／否定題",
     "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
   },
@@ -9176,13 +8094,9 @@
         "t": "因捐贈者為 B 肝帶原（HBsAg positive），植入之腎臟中之 HBsAg 引起一連串免疫反應進行導致排斥反應"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "（114 考古組詳解）\n原因同第 5 題。\n(A) 即使 HLA 已精確配對，次要組織相容性抗原仍可能不同，足以引起排斥。\n(B) 僅憑長期接受透析，無法推論患者對這名捐贈者已有過高的異體免疫反應。\n(C) 腎移植後若是受者免疫細胞攻擊捐贈者腎臟，屬移植物排斥；GVHD 的攻擊方向相反（見第 11 題）。(D) 捐贈者 HBsAg 陽性涉及病毒傳播風險，和次要抗原引起的排斥是不同問題。移植當天施打 B 肝疫苗無法保證避免感染，須依捐受者檢驗與免疫狀態評估預防及追蹤方式。",
-    "topics": [
-      "耐受性與自體免疫疾病、移植免疫和排斥"
-    ],
+    "topics": ["耐受性與自體免疫疾病、移植免疫和排斥"],
     "pattern": "臨床情境題",
     "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
   },
@@ -9212,13 +8126,9 @@
         "t": "豬的病毒感染問題無法釐清"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "（114 考古組詳解）\n若指仍表現 α-Gal 的野生型豬心，人類體內預存的抗 α-Gal 抗體可結合豬血管內皮上的醣類抗原，活化補體並引發超急性排斥，故選 (A)。若供者為已去除 α-Gal 的基因編輯豬，題目的前提就不同。",
-    "topics": [
-      "耐受性與自體免疫疾病、移植免疫和排斥"
-    ],
+    "topics": ["耐受性與自體免疫疾病、移植免疫和排斥"],
     "pattern": "選正確／單一概念題",
     "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
   },
@@ -9248,13 +8158,9 @@
         "t": "25"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "（114 考古組詳解）\n本題假設只考慮一組具決定作用的 MHC 單倍型。兩近交品系交配所得的 F1 為 AB，皮膚同時表現 A、B。F2 的 AA、AB、BB 各占 25%、50%、25%，僅 AB 可同時耐受兩者，故選 (C)。若其他次要抗原亦有差異，實際接受率無法僅據此計算。實驗小鼠的 H-2 位於第 17 號染色體，大鼠的 RT1 則位於第 20 號。",
-    "topics": [
-      "耐受性與自體免疫疾病、移植免疫和排斥"
-    ],
+    "topics": ["耐受性與自體免疫疾病、移植免疫和排斥"],
     "pattern": "臨床情境題",
     "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。原註：醫三國考練習題。"
   },
@@ -9284,13 +8190,9 @@
         "t": "25"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（114 考古組詳解）\nHLA 單倍型從父母各繼承一套。同父同母的弟弟與小明繼承相同父源單倍型的機率為 1/2，繼承相同母源單倍型的機率也為 1/2；兩者相乘為 1/4，即 25%。",
-    "topics": [
-      "耐受性與自體免疫疾病、移植免疫和排斥"
-    ],
+    "topics": ["耐受性與自體免疫疾病、移植免疫和排斥"],
     "pattern": "臨床情境題",
     "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
   },
@@ -9320,13 +8222,9 @@
         "t": "趨化激素引起的組織傷害（chemokine-mediated tissue damage）"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "（114 考古組詳解）\n(B) 即使 HLA 相同，兩人的非 HLA 蛋白仍可能因遺傳差異而有不同的序列或表現。其衍生胜肽可構成次要組織相容性抗原，經相同的 HLA 呈現後引起 T 細胞反應。\n(C) (D) 補體與趨化激素可以參與組織損傷，但無法解釋 HLA 相合時，受者為何仍能辨認供者特有的抗原。",
-    "topics": [
-      "耐受性與自體免疫疾病、移植免疫和排斥"
-    ],
+    "topics": ["耐受性與自體免疫疾病、移植免疫和排斥"],
     "pattern": "選正確／單一概念題",
     "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
   },
@@ -9356,13 +8254,9 @@
         "t": "移植的 bone marrow 中成熟的 T cell 攻擊宿主"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（114 考古組詳解）\n移植物若帶有成熟且具免疫功能的供者 T 細胞，這些細胞可能把受者組織辨認為外來物。若受者無法有效清除它們，便可能發生 GVHD。因此選 (D)；移植物的體積不是判斷條件。",
-    "topics": [
-      "耐受性與自體免疫疾病、移植免疫和排斥"
-    ],
+    "topics": ["耐受性與自體免疫疾病、移植免疫和排斥"],
     "pattern": "選正確／單一概念題",
     "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
   },
@@ -9392,13 +8286,9 @@
         "t": "補體（complement）及免疫複合物（immune complex）沉積"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "（114 考古組詳解）\n慢性排斥造成持續的血管內皮與組織傷害，促使血管平滑肌細胞增生、內膜增厚、管腔逐漸狹窄，並可伴隨缺血及間質纖維化。因此 (C) 是典型病理表徵。\n※不同器官的慢性排斥可有不同表現。心臟移植可見移植物血管病變，肺移植則可見閉塞性細支氣管炎（bronchiolitis obliterans）。",
-    "topics": [
-      "耐受性與自體免疫疾病、移植免疫和排斥"
-    ],
+    "topics": ["耐受性與自體免疫疾病、移植免疫和排斥"],
     "pattern": "選正確／單一概念題",
     "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
   },
@@ -9428,13 +8318,9 @@
         "t": "抗 CD25 抗體"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "（114 考古組詳解）\n原答案為 (C)。CD16 是參與 NK 細胞抗體依賴性細胞毒殺作用的 Fc 受體，anti-CD16 並非常規移植免疫抑制藥。Anti-CD25（basiliximab）可用於誘導治療，anti-CD3（muromonab-CD3）曾用於治療排斥。若單按今日臨床的使用頻率作答，anti-CD4 也非常規用藥，故「較少被用」無法嚴格排除 (B)。",
-    "topics": [
-      "耐受性與自體免疫疾病、移植免疫和排斥"
-    ],
+    "topics": ["耐受性與自體免疫疾病、移植免疫和排斥"],
     "pattern": "選錯誤／否定題",
     "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
   },
@@ -9464,13 +8350,9 @@
         "t": "巨噬細胞分泌的腫瘤壞死因子也會導致移植器官的破壞"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（114 考古組詳解）\n(A) 活化的 T 細胞可分泌 IL-2，並增加 CD25 的表現。CD25 是高親和力 IL-2 受體的 α 鏈，與 β鏈及共同 γ 鏈構成完整受體。下游訊號包括 JAK–STAT5、PI3K–AKT–mTOR 與 RAS–MAPK，可支持 T 細胞增生。\n(B) 抑制 CD4 則可以抑制 Th 與 MHC II 接觸，延緩排斥發生\n(C) 抗體也可造成移植物排斥，超急性排斥即為典型例子。(D) 活化的巨噬細胞可分泌腫瘤壞死因子（TNF），參與發炎並造成移植物組織傷害，因此本題選 (D)。",
-    "topics": [
-      "耐受性與自體免疫疾病、移植免疫和排斥"
-    ],
+    "topics": ["耐受性與自體免疫疾病、移植免疫和排斥"],
     "pattern": "選正確／單一概念題",
     "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
   },
@@ -9500,13 +8382,9 @@
         "t": "心臟"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（114 考古組詳解）\n腦部某些區域、眼內特定部位及睪丸是經典的免疫特權部位。組織屏障與局部免疫調節共同限制發炎反應；免疫特權是相對的，這些部位仍可發生免疫反應。心臟不屬於這組，故選 (D)。",
-    "topics": [
-      "耐受性與自體免疫疾病、移植免疫和排斥"
-    ],
+    "topics": ["耐受性與自體免疫疾病、移植免疫和排斥"],
     "pattern": "選錯誤／否定題",
     "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
   },
@@ -9536,13 +8414,9 @@
         "t": "抗體反應也參與其中"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "（114 考古組詳解）\nDirect allorecognition 來自移植器官的 APC，Indirect allorecognition 則來自自身 APC 吞噬後呈現。直接辨識：供者 APC 呈現完整的供者胜肽–MHC，可活化 CD4 與 CD8 T 細胞；間接辨識：受者 APC 把處理過的供者胜肽放在自己的 MHC class II 上呈現給 CD4 T 細胞，支持異體抗體產生。兩條路徑都由受者 T 細胞參與，所以「只有移植器官的 APC 會刺激 T cell」是錯的。",
-    "topics": [
-      "耐受性與自體免疫疾病、移植免疫和排斥"
-    ],
+    "topics": ["耐受性與自體免疫疾病、移植免疫和排斥"],
     "pattern": "選錯誤／否定題",
     "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
   },
@@ -9572,13 +8446,9 @@
         "t": "急性排斥反應與第二型 T 輔助細胞反應有關"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "（114 考古組詳解）\n(A) 急性排斥常於移植後數日至數週內出現，也可能較晚發生；數分鐘至數小時內發作則較符合超急性排斥。\n(B) 慢性排斥可涉及持續的 T 細胞或抗體介導傷害，引起血管病變與纖維化，並非因為巨噬細胞需要很長時間才能釋放發炎物質。\n(C) 正確。受者預存的抗體可迅速結合移植物血管內皮，引起超急性排斥。\n(D) 急性排斥可由 T 細胞或抗體介導，不能一概歸為第二型 T 輔助細胞反應。",
-    "topics": [
-      "耐受性與自體免疫疾病、移植免疫和排斥"
-    ],
+    "topics": ["耐受性與自體免疫疾病、移植免疫和排斥"],
     "pattern": "選正確／單一概念題",
     "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
   },
@@ -9612,13 +8482,9 @@
         "t": "None of the above"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（114 考古組詳解）\n(A) IL-10 可抑制發炎性細胞激素的產生，參與調節母胎界面的免疫反應。\n(B) 題目中的 Neurokinin 若指經磷酸膽鹼修飾的胎盤 Neurokinin B，其免疫調節角色屬研究提出的機制。若把候選機制也列入，可依原答案選 (D)；只看較明確的機制則為 (A)、(C)，題目未提供此組合。\n(C) IDO（indoleamine 2,3-dioxygenase）催化色胺酸分解，改變局部色胺酸與代謝物的濃度，可限制 T 細胞增殖。",
-    "topics": [
-      "耐受性與自體免疫疾病、移植免疫和排斥"
-    ],
+    "topics": ["耐受性與自體免疫疾病、移植免疫和排斥"],
     "pattern": "選正確／單一概念題",
     "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
   },
@@ -9652,13 +8518,9 @@
         "t": "None of the above"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "（114 考古組詳解）\n(A) 活化的 T 細胞可分泌 IL-2，透過自分泌或旁分泌促進 T 細胞的克隆擴增，因此選 (A)。\n(B) IL-6 可由巨噬細胞等多種細胞分泌，參與發炎與免疫調節。\n(C) IL-10 主要具有抗發炎及免疫調節作用。本題所問的典型 T 細胞生長因子為 IL-2。",
-    "topics": [
-      "耐受性與自體免疫疾病、移植免疫和排斥"
-    ],
+    "topics": ["耐受性與自體免疫疾病、移植免疫和排斥"],
     "pattern": "選正確／單一概念題",
     "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
   },
@@ -9692,13 +8554,9 @@
         "t": "None of the above"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "（114 考古組詳解）\n次要組織相容性抗原（minor histocompatibility antigen）可由供受者間有差異的非 MHC 蛋白衍生。這些胜肽即使由相同的 MHC 分子呈現，仍可能被受者的 T 細胞辨識而引發排斥。",
-    "topics": [
-      "耐受性與自體免疫疾病、移植免疫和排斥"
-    ],
+    "topics": ["耐受性與自體免疫疾病、移植免疫和排斥"],
     "pattern": "選正確／單一概念題",
     "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
   },
@@ -9732,13 +8590,9 @@
         "t": "CREB"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "（114 考古組詳解）\nRapamycin（sirolimus）與 FKBP12 形成複合體，主要抑制 mTORC1，減弱 T 細胞對生長訊號的增殖反應，故選 (B)。已組裝的 mTORC2 通常對急性處理不敏感；長期暴露在部分細胞中才可能影響 mTORC2 的組裝。",
-    "topics": [
-      "耐受性與自體免疫疾病、移植免疫和排斥"
-    ],
+    "topics": ["耐受性與自體免疫疾病、移植免疫和排斥"],
     "pattern": "選正確／單一概念題",
     "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
   },
@@ -9772,13 +8626,9 @@
         "t": "None of the above"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（113 考古組詳解，108 期末考古）\n(A) IL-2 可以促進免疫細胞增殖\n(B) IL-2R，即 IL-2 receptor，可以促進免疫細胞增殖（anti-CD25 basiliximab 即阻斷它）\n(C) CD3 協助 TCR 傳遞訊號，以 CD3 為目標可抑制免疫反應（anti-CD3 muromonab-CD3）\n三者都可作為阻斷排斥的標的，故選 (D)。",
-    "topics": [
-      "移植免疫"
-    ],
+    "topics": ["移植免疫"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -9811,13 +8661,9 @@
         "t": "None of the above"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "（113 考古組詳解，108 期末考古）\nCyclosporin A、Tacrolimus（FK506）會和 immunophilin（FK506 是 FKBP12）結合並改變其結構，再和 calcineurin 結合形成複合物，阻止 calcineurin 把 NFAT 去磷酸化，因此 NFAT 進不了細胞核、IL-2 無法產生，使 T 細胞失能，答案選 (A)。\n嚴格說 FK506 直接抑制的是 calcineurin，NFAT 是下游被阻斷的轉錄因子；選項沒有 calcineurin，所以選 NFAT。(B) mTOR 是 rapamycin（sirolimus）的標的，對照本單元 113 考古第 32 題。",
-    "topics": [
-      "移植免疫"
-    ],
+    "topics": ["移植免疫"],
     "pattern": "選正確／單一概念題"
   }
 ]
