@@ -1,0 +1,824 @@
+[
+ {
+  "id": "k109f-01",
+  "source": "109 期末考古",
+  "num": 1,
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "人類會感染恙蟲病，下列何者是主要的傳播者？",
+  "options": [
+   {
+    "k": "A",
+    "t": "感染性成蜱（Tick）"
+   },
+   {
+    "k": "B",
+    "t": "感染性幼蜱（Tick）"
+   },
+   {
+    "k": "C",
+    "t": "感染性成蟎（Mite）"
+   },
+   {
+    "k": "D",
+    "t": "感染性幼蟎（Mite）"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "恙蟎幼蟲叮咬宿主，藉唾液傳染立克次體，非直接人傳人。(有恙=有病，有病孩童立刻吐口水) 詳見疾管署恙蟲（https://www.cdc.gov.tw/Category/Page/uoJu4kugqQMThmC8cnCWFA）",
+  "topics": [
+   "醫學節肢動物"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k109f-02",
+  "source": "109 期末考古",
+  "num": 2,
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "蜱是許多傳染病的傳播媒介，下列何者不是？",
+  "options": [
+   {
+    "k": "A",
+    "t": "巴貝氏蟲症（Babesiosis）"
+   },
+   {
+    "k": "B",
+    "t": "立克次體（Rickettsia）"
+   },
+   {
+    "k": "C",
+    "t": "萊姆病（Lyme Disease）"
+   },
+   {
+    "k": "D",
+    "t": "戰壕熱（Trench Fever）"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "蜱會傳播巴貝氏蟲症（Babesiosis）、立克次體疾病（Rickettsia）、萊姆病（Lyme disease）、蜱癱瘓症（Tick paralysis）等，戰壕熱則由體蝨（Lice）傳播",
+  "topics": [
+   "醫學節肢動物"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "k109f-03",
+  "source": "109 期末考古",
+  "num": 3,
+  "chapter": "cestodes-cyclo",
+  "type": "mcq",
+  "stem": "下列有關單胞絛蟲（Echinococcus granulosus）感染人體的敘述，共有幾項敘述錯誤？ (1)人為終宿主（Final Host） (2)最容易在肌肉形成包生囊（Hydatid Cyst） (3)因誤食含未熟帶蟲之牛肉而感染 (4)感染後數週即迅速發病",
+  "options": [
+   {
+    "k": "A",
+    "t": "1 項"
+   },
+   {
+    "k": "B",
+    "t": "2 項"
+   },
+   {
+    "k": "C",
+    "t": "3 項"
+   },
+   {
+    "k": "D",
+    "t": "4 項"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "錯光光 (1)終宿主為犬科動物。人類為其意外寄生的中間宿主（aberrant intermediate hosts） (2)最容易感染的器官為肝臟、肺臟。當protoscolices 從cysts 中出來，才較可能擴散感染心、脾、腎、骨骼肌肉等其他器官。詳見CDC（https://www.cdc.gov/dpdx/echinococcosis/index.html） (3)誤食蟲卵而感染。Oncosphere 隨後鑽出小腸，透過循環系統到體內結囊 (4)潛伏期可能長達數年。Hydatid Cyst 夠大才可能出現症狀詳見WHO（https://www.who.int/news-room/fact-sheets/detail/echinococcosis）",
+  "topics": [
+   "圓葉目絛蟲"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "k109f-04",
+  "source": "109 期末考古",
+  "num": 4,
+  "chapter": "protozoa-lumen",
+  "type": "mcq",
+  "stem": "Which of the following protozoa parasites possess both flagella and undulating membrane？",
+  "options": [
+   {
+    "k": "A",
+    "t": "Giardia lamblia／Plasmodium falciparum"
+   },
+   {
+    "k": "B",
+    "t": "Entamoeba histolytica／Amastigote"
+   },
+   {
+    "k": "C",
+    "t": "Trichomonas vaginalis／Epimastigote"
+   },
+   {
+    "k": "D",
+    "t": "Balantidium coli／Toxoplasma gondii"
+   },
+   {
+    "k": "E",
+    "t": "Giardia lamblia／Promastigote"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "兩項都有的僅Trichomonas vaginalis、Epimastigote（鞭毛蟲）有flagella：Giardia lamblia、Trichomonas vaginalis、promastigote、Epimastigote 有undulating membrane：Trichomonas vaginalis、Epimastigote",
+  "topics": [
+   "阿米巴與腸腔道原蟲"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k109f-05",
+  "source": "109 期末考古",
+  "num": 5,
+  "chapter": "protozoa-blood",
+  "type": "mcq",
+  "stem": "Which of the following statement regarding T. gambiense and T. rhodesiense is CORRECT？",
+  "options": [
+   {
+    "k": "A",
+    "t": "Both can be treated with DFMO"
+   },
+   {
+    "k": "B",
+    "t": "CNS penetration required for T. rhodesiense takes longer"
+   },
+   {
+    "k": "C",
+    "t": "We can see the binary fission of both in blood"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "兩者的Trypomastigotes 在許多體液中都可能進行binary fission，如血液、腦脊液\n(A) DFMO（eflornithine）能阻斷ornithine decarboxylase，只對T. gambiense 有效\n(B) 入侵中樞神經所需的時間：T. rhodesiense（較快）＜T. gambiense（較慢）（共筆註：這題其餘選項佚失）",
+  "topics": [
+   "血液鞭毛蟲"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k109f-06",
+  "source": "109 期末考古",
+  "num": 6,
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "Which of the following statement regarding Plasmodium falciparum is CORRECT？",
+  "options": [
+   {
+    "k": "A",
+    "t": "Gametocytes can induce severe clinical symptoms"
+   },
+   {
+    "k": "B",
+    "t": "Older trophozoites form a band－form in the cytoplasm of the host cell"
+   },
+   {
+    "k": "C",
+    "t": "Exflagellation is common in the human host"
+   },
+   {
+    "k": "D",
+    "t": "Schizonts are rarely seen in peripheral blood"
+   },
+   {
+    "k": "E",
+    "t": "Chloroquine is very effective against P. falciparum infection"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "惡性瘧的schizonts 在周邊血液中難以觀察到\n(A) 惡性瘧的Gametocyte 無致病力\n(B) 三日瘧（P. malariae）的Older trophozoite 會在RBC 形成band－form\n(C) 出絲現象（exflagellation）只發生於瘧蚊體內，不會出現於人體\n(E) Chloroquine 對於惡性瘧沒有療效（具抗性）",
+  "topics": [
+   "孢子蟲"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k109t-08",
+  "source": "109 醫技期末考古",
+  "num": 8,
+  "chapter": "protozoa-blood",
+  "type": "mcq",
+  "stem": "Which of the following statements about the difference between T. b. gambiense and T. b. rhodesiense is FALSE?",
+  "options": [
+   {
+    "k": "A",
+    "t": "CNS penetration by T. b. rhodesiense only takes few weeks"
+   },
+   {
+    "k": "B",
+    "t": "The infection area of T. b. gambiense is wetland biotope"
+   },
+   {
+    "k": "C",
+    "t": "Both subspecies can be treated by DFMO (eflornithine)"
+   },
+   {
+    "k": "D",
+    "t": "Pentamidine should be used in the early stage of the disease"
+   },
+   {
+    "k": "E",
+    "t": "The transmission cycle of T. b. rhodesiense is usually between wild animals to human"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "DFMO 是治療晚期的藥物，對T. b. rhodesiense 無效",
+  "topics": [
+   "血液鞭毛蟲"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "k109t-11",
+  "source": "109 醫技期末考古",
+  "num": 11,
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "Which of the following statements regarding Plasmodium spp. is CORRECT?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Transmitted by Anopheles spp."
+   },
+   {
+    "k": "B",
+    "t": "P. vivax can develop hypnozoite which can cause chronic infection"
+   },
+   {
+    "k": "C",
+    "t": "P. malariae can cause kidney syndrome"
+   },
+   {
+    "k": "D",
+    "t": "Sexual stage undergoes in the midgut of vector"
+   },
+   {
+    "k": "E",
+    "t": "All of the above"
+   }
+  ],
+  "answer": [
+   "E"
+  ],
+  "explain": "就….都對，把它記熟吧！",
+  "topics": [
+   "孢子蟲"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k109t-13",
+  "source": "109 醫技期末考古",
+  "num": 13,
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "Which of the following statements regarding Babesia spp. is CORRECT?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Transmitted by mosquito"
+   },
+   {
+    "k": "B",
+    "t": "Human can be infected by blood transfusion"
+   },
+   {
+    "k": "C",
+    "t": "Invade white blood cell"
+   },
+   {
+    "k": "D",
+    "t": "Healthy immunocompetent patient may suffer life-threatening symptoms"
+   },
+   {
+    "k": "E",
+    "t": "None of the above"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "(A) 由蜱（Tick）傳播\n(C) 感染RBC\n(D) 健康的感染者通常無症狀或輕微類流感",
+  "topics": [
+   "孢子蟲"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k109t-14",
+  "source": "109 醫技期末考古",
+  "num": 14,
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "Which of the following statements regarding Cryptosporidium parvum is FALSE?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Can cause auto-infection"
+   },
+   {
+    "k": "B",
+    "t": "The oocyst contains 4 sporozoites"
+   },
+   {
+    "k": "C",
+    "t": "Invade red blood cell"
+   },
+   {
+    "k": "D",
+    "t": "The transmission is mainly through drinking water"
+   },
+   {
+    "k": "E",
+    "t": "The infective form is thick-walled oocyst"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "隱孢子蟲會感染腸道上皮細胞，形成納蟲空泡（Parasitophorous vacuole）。",
+  "topics": [
+   "孢子蟲"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "k109t-15",
+  "source": "109 醫技期末考古",
+  "num": 15,
+  "chapter": "protozoa-lumen",
+  "type": "mcq",
+  "stem": "Which of the following statements about free living amoeba is CORRECT?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Naegleria fowleri infection can cause severe keratitis"
+   },
+   {
+    "k": "B",
+    "t": "Acanthamoeba spp. infection does not cause CNS damages"
+   },
+   {
+    "k": "C",
+    "t": "Balamuthia mandrillaris can invade through lung or ulcer of the skin mucosa"
+   },
+   {
+    "k": "D",
+    "t": "It is safe to use neti pot with tap water"
+   },
+   {
+    "k": "E",
+    "t": "The infective form of free living amoeba is oocyst"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "(A) 造成角膜炎的是棘阿米巴（Acanthamoeba spp.）\n(D) 棘阿米巴會造成CNS 局部病變，即肉芽腫阿米巴腦膜炎（Granulomatous Amebic Encephalitis, GAE）洗鼻壺（Neti pot）是一種拿水沖洗鼻子來緩解鼻塞的神奇工具。正確的使用方式為用冷卻開水沖洗，但在美國卻有人用自來水沖鼻子，導致水中的自由生活型阿米巴透過鼻黏膜→ 篩狀板→蛛網膜下腔→中樞神經系統，造成嚴重的腦膜炎（自來水樂園，自由享受腦膜炎）\n(E) 自由生活型阿米巴的主要感染型是trophozoite 巴氏阿米巴（Balamuthia mandrillaris）是自由生活型的阿米巴，可由呼吸系統或皮膚潰瘍侵入人體，其生活史如下所示：",
+  "topics": [
+   "阿米巴與腸腔道原蟲"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k109t-16",
+  "source": "109 醫技期末考古",
+  "num": 16,
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "跳蚤（flea）可以傳播下列何種疾病之病原體？",
+  "options": [
+   {
+    "k": "A",
+    "t": "地方性斑疹傷寒（endemic typhus）"
+   },
+   {
+    "k": "B",
+    "t": "流行性斑疹傷寒（epidemic typhus）"
+   },
+   {
+    "k": "C",
+    "t": "恙蟲病（scrub typhus）"
+   },
+   {
+    "k": "D",
+    "t": "洛磯山斑疹熱（Rocky Mountain spotted fever）"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "跳蚤會傳播鼠疫、地方性斑疹傷寒、寄生蟲（犬複殖器絛蟲）",
+  "topics": [
+   "醫學節肢動物"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k109t-17",
+  "source": "109 醫技期末考古",
+  "num": 17,
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "下列有關恙蟲病（scrub typhus）之敘述，何者錯誤？",
+  "options": [
+   {
+    "k": "A",
+    "t": "其致病原在自然界中以鼠類為主要儲菌宿主（reservoir host）"
+   },
+   {
+    "k": "B",
+    "t": "臺閩地區之病媒蟎種主要為地里恙蟎（Leptotrombidium deliense）"
+   },
+   {
+    "k": "C",
+    "t": "恙蟲病為一種廣泛世界性分布之人畜共通傳染病"
+   },
+   {
+    "k": "D",
+    "t": "人類感染而未能及時治療之死亡率約1～60％"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "全球性分布的是跳蚤造成的地方性斑疹傷寒（Endemic typhus）\n(A) 恙蟎的動物宿主有齧齒類（主要）、哺乳類（羊、豬、狗、貓）、鳥類等，並可長期保菌和傳播恙蟲病立克次體（Orientia tsutsugamushi）\n(B) 台灣地區以地里恙蟎（Leptotrombidium deliense）為主恙蟎種類流行地區地里恙蟎（L. deliense）中國大陸、台灣、菲律賓、泰國、馬來西亞小盾恙蟎（L. scutellare）日本、中國大陸、泰國、馬來西亞粗毛恙蟎（L. pallidum）日本、韓國資料來源：疾管署＊斑疹傷寒比較表項目傳染媒介宿主流行區域症狀叢林型斑疹傷寒 Scrub typhus 恙蟎幼蟲齧齒類印度南部、中亞、東亞、東南亞、澳洲致死率3-60％發燒、頭痛、盜汗、焦痂、出疹地方性斑疹傷寒 Endemic typhus 鼠蚤、貓蚤老鼠、貓世界性分布台灣南部有病例致死率＜5％頭痛、發燒、畏寒、出疹，症狀較溫和流行性斑疹傷寒 Epidemic typhus 體蝨成蟲人、飛鼠非洲、亞洲、中南美洲的高山寒冷地區台灣無確診病例致死率10-40％頭痛、發燒、畏寒、出疹",
+  "topics": [
+   "醫學節肢動物"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "k109t-18",
+  "source": "109 醫技期末考古",
+  "num": 18,
+  "chapter": "cestodes-pseudo",
+  "type": "mcq",
+  "stem": "下列有關廣節裂頭絛蟲（Diphyllobothrium latum）的敘述，何者錯誤？",
+  "options": [
+   {
+    "k": "A",
+    "t": "蟲卵具有卵蓋（operculum）"
+   },
+   {
+    "k": "B",
+    "t": "長尾幼蟲（plerocercoid）具感染人體之能力"
+   },
+   {
+    "k": "C",
+    "t": "感染人體會引起缺鐵性貧血"
+   },
+   {
+    "k": "D",
+    "t": "生活史須經過兩個中間宿主的發育過程"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "感染鉤蟲造成缺鐵性貧血；感染廣節裂頭絛蟲導致惡性貧血（維生素B12 吸收不良）",
+  "topics": [
+   "假葉目絛蟲"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "k109t-19",
+  "source": "109 醫技期末考古",
+  "num": 19,
+  "chapter": "cestodes-cyclo",
+  "type": "mcq",
+  "stem": "下列有關絛蟲的幼蟲敘述何者為非？",
+  "options": [
+   {
+    "k": "A",
+    "t": "假葉目的L1 幼蟲均為Procercoid"
+   },
+   {
+    "k": "B",
+    "t": "H. diminuta 幼蟲型態為高腳杯狀"
+   },
+   {
+    "k": "C",
+    "t": "T. solium 與T. saginata 幼蟲型態極為相似但仍可區別"
+   },
+   {
+    "k": "D",
+    "t": "D. caninum 幼蟲型態為心型"
+   },
+   {
+    "k": "E",
+    "t": "Hydatid cyst 中的固有層、肌肉層、生發層均為蟲體的組織"
+   }
+  ],
+  "answer": [
+   "E"
+  ],
+  "explain": "固有層：宿主細胞構成的纖維狀被膜角質層 ⁄ 肌肉層：寄生蟲細胞構成的纖維狀被膜生發層：可向內生成Daughter Cyst 和Hydatid Sand",
+  "topics": [
+   "圓葉目絛蟲"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "k109t-20",
+  "source": "109 醫技期末考古",
+  "num": 20,
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "某科技公司主管林先生於兩週前赴美國紐澤西地區參訪旅遊，旅遊期間曾遭受不知名具有八隻腳蟲體叮咬，回國一週後出現發燒、寒顫、頭痛及肌痛等症狀，經醫院檢驗結果發現血小板減少、輕度溶血性貧血及紅血球內發現有雙核形（binucleate form）之寄生蟲。依據上述結果，林先生最可能感染何種寄生蟲病？",
+  "options": [
+   {
+    "k": "A",
+    "t": "萊姆病（Lyme disease）"
+   },
+   {
+    "k": "B",
+    "t": "巴貝氏原蟲症（babesiosis）"
+   },
+   {
+    "k": "C",
+    "t": "恙蟲病（scrub typhus）"
+   },
+   {
+    "k": "D",
+    "t": "艾立克次體症（ehrlichiosis）"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "「具有八隻腳的蟲體」叮咬的記錄，暗示可能接觸蜱 (Tick) 巴貝氏原蟲感染常導致溶血性貧血(對應題幹輕度溶血性貧血、血小板低下) 題幹的雙核形（binucleate form）為巴貝氏原蟲在紅血球內的常見型態，其最典型的診斷特徵則為四分體（tetrad form）",
+  "topics": [
+   "孢子蟲"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k110f-01",
+  "source": "110 期末考古",
+  "num": 1,
+  "chapter": "cestodes-cyclo",
+  "type": "mcq",
+  "stem": "人感染豬肉絛蟲所引起的囊蟲症，何者錯誤？",
+  "options": [
+   {
+    "k": "A",
+    "t": "吃含幼蟲的生豬肉，囊蟲亂跑"
+   },
+   {
+    "k": "B",
+    "t": "也有可能出現在肌肉"
+   },
+   {
+    "k": "C",
+    "t": "可能會引發癲癇"
+   },
+   {
+    "k": "D",
+    "t": "可以用血清看抗原"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "來複習豬絛囉! T. solium 名稱 Taenia solium、豬肉絛蟲、有鉤絛蟲生活史正常蟲卵→中間宿主：豬食入，在肌肉生成囊尾幼蟲(Cysticercus)＊感染型→ 最終宿主：人，食入未煮熟的豬肉，在腸道經二至三個月後發育為成蟲＊引發Taeniasis，對人體危害較小異常蟲卵＊感染型→中間宿主：人食入，發育成囊尾幼蟲藉由血液跑到肌肉、腦＊引發Cysticercosis，對人體危害較大症狀 Taeniasis 通常無症狀 Cysticercosis 侵入皮下組織、肌肉、心臟、肝、肺、腹腔侵入眼：Subconjunctival swelling、視力損壞等 Neurocysticercosis (NCC) 感染腦部：Vesicular→Colloidal→Granular-nodular→Calcified 囊蟲在腦部造成腦水腫、發炎、癲癇鈣化蟲體已死，僅能做支持性療法診斷人為最終宿主：檢查糞便中是否有蟲卵、受孕體節人為中間宿主：Western Blot 測血清抗體、抽取CSF 做PCR、切片",
+  "topics": [
+   "圓葉目絛蟲"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "k110f-02",
+  "source": "110 期末考古",
+  "num": 2,
+  "chapter": "cestodes-cyclo",
+  "type": "mcq",
+  "stem": "有關絛蟲「成蟲」之敘述，何者正確？",
+  "options": [
+   {
+    "k": "A",
+    "t": "體型相當大，容易對宿主腸道造成刺激及全身症狀"
+   },
+   {
+    "k": "B",
+    "t": "經由皮層（tegument）自中間宿主腸道攝取營養"
+   },
+   {
+    "k": "C",
+    "t": "雌雄同體，行無性生殖"
+   },
+   {
+    "k": "D",
+    "t": "頭節上具有用來定位及附著的器官"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "(A)即便H. nana、H. diminuta 感染數目多，症狀也不一定嚴重；D. caninum 少量感染無症狀\n(B) 體表佈滿微毛（microthrix）用於吸收養分\n(C) 雌雄同體（hermaphroditic），可自體捲曲受精或異體受精",
+  "topics": [
+   "圓葉目絛蟲"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k110f-03",
+  "source": "110 期末考古",
+  "num": 3,
+  "chapter": "cestodes-cyclo",
+  "type": "mcq",
+  "stem": "人類是下列何種寄生蟲的終宿主也是中間宿主？",
+  "options": [
+   {
+    "k": "A",
+    "t": "短小包膜絛蟲（Hymenolepis nana）"
+   },
+   {
+    "k": "B",
+    "t": "豬肉絛蟲（Taenia solium）"
+   },
+   {
+    "k": "C",
+    "t": "曼森裂頭絛蟲（Spirometra mansonoides）"
+   },
+   {
+    "k": "D",
+    "t": "牛肉絛蟲（Taenia saginata）"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "豬肉絛蟲生活史可參照1.的詳解\n(A) 短小包膜絛蟲（Hymenolepis nana）的IH/FH：甲蟲／人類\n(C) 曼森裂頭絛蟲（Spirometra mansonoides）的1st IH/2nd IH：甲殼類／蛙、蛇、人\n(D) 牛肉絛蟲（Taenia saginata）的IH/FH：牛／人類",
+  "topics": [
+   "圓葉目絛蟲"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k110f-04",
+  "source": "110 期末考古",
+  "num": 4,
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "下列關於瘧原蟲的敘述何者正確？",
+  "options": [
+   {
+    "k": "A",
+    "t": "食用血基質作為胺基酸來源"
+   },
+   {
+    "k": "B",
+    "t": "Duffy 陰性對惡性瘧免疫"
+   },
+   {
+    "k": "C",
+    "t": "Chloroquine 可以殺死休眠子"
+   },
+   {
+    "k": "D",
+    "t": "以上皆非"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "(A)血基質（Heme）對蟲體具有毒性，會被聚合在一起形成瘧原蟲色素\n(B) Duffy antigen 為RBC 表面抗原，為「間日瘧」進入RBC 的重要receptor，因此duffy 陰性對間日瘧有抗性\n(C) Primaquine 才能消除間日瘧和卵原瘧的休眠子（hypnozoite） Ø 對瘧疾感染的抗性鐮刀型貧血（Sickle Cell Anemia）瘧原蟲無法進入變異的鐮刀型紅血球，無法完成生活史非洲國家因瘧疾天擇效果使鐮刀型貧血的盛行率較高蠶豆症（G6PD Deficiency）帶有Mahidol variant 的紅血球（不正常）導致在惡性瘧和間日瘧的抗性較為顯著地中海型貧血（Thalassemia）血球缺損導致的抗性 Duffy antigen 紅血球上正常的一種抗原，是間日瘧進入紅血球的受體天生不帶Duffy antigen：不感染間日瘧，但卵原瘧嚴重西非盛行東南亞卵圓形紅血球症（Southeast Asian Ovalocytosis） Band 3 Protein（惡性瘧進入紅血球的受體）有變異馬來西亞、印尼和巴布亞幾內亞感染免疫（Premunition）在個體不斷被感染的情況下產生，雖然無法消滅病源，但可以讓症狀減輕。如果中斷病原體的暴露，感染免疫就會消失",
+  "topics": [
+   "孢子蟲"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k110f-05",
+  "source": "110 期末考古",
+  "num": 5,
+  "chapter": "protozoa-lumen",
+  "type": "mcq",
+  "stem": "Which of the following statement concerning Trichomonas vaginalis is true?",
+  "options": [
+   {
+    "k": "A",
+    "t": "cyst contains 4 nuclei"
+   },
+   {
+    "k": "B",
+    "t": "trophozoite contains 2 flagella"
+   },
+   {
+    "k": "C",
+    "t": "Metronidazole can used to treat"
+   },
+   {
+    "k": "D",
+    "t": "higher risk of TB infection"
+   },
+   {
+    "k": "E",
+    "t": "contains cilia"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "是陰道滴蟲窩 T. vaginalis 名稱 Trichomonas vaginalis陰道滴蟲外型 Trophozoite：7〜30μm、單核、5 根鞭毛（1 尾）、有波動膜（長度只有身體的一半）運動方式：激烈、無方向性生活史在生殖道靠二分裂法複製繁殖＊不需要在人體外生存，所以沒有cyst 症狀協同陰道滴蟲病毒Trichomonas Vaginalis Virus（TVV）造成更嚴重的子宮頸發炎女性：生殖道病變、草莓狀發炎；頻尿與排尿疼痛；早產、新生兒體重過低男性：75% 無症狀，罕見情況下會感染前列腺、精囊、泌尿生殖道診斷 Wet-mount Slide（生殖道的分泌液有無蟲體的存在）；子宮頸抹片；血清學檢查；PCR 治療 Metronidazole：需與性伴侶一同服用；4 周以下嬰兒建議使用低劑量預防正確使用保險套較高濃度Estrogen 具有保護效果，停經婦女有時會建議服用Estrogen 降低感染風險重點性行為傳染（STD）：沒有Cyst 階段，只有Trophozoite 感染陰道滴蟲病患感染HIV 風險高：降解SLPI （對抗HIV 感染的蛋白酶抑制劑）",
+  "topics": [
+   "阿米巴與腸腔道原蟲"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k110f-06",
+  "source": "110 期末考古",
+  "num": 6,
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "Which of the following statement concerning Plasmodium vivax is true?",
+  "options": [
+   {
+    "k": "A",
+    "t": "live in soil and water and consumed yeast and bacteria"
+   },
+   {
+    "k": "B",
+    "t": "can cause cerebral malaria"
+   },
+   {
+    "k": "C",
+    "t": "matured trophozoite have amoeboid appearance"
+   },
+   {
+    "k": "D",
+    "t": "chloroquine can be used to kill hypnozoite"
+   },
+   {
+    "k": "E",
+    "t": "Plasmodium vivax is the dominant Plasmodium spp. in Africa"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "P. vivax 名稱 Plasmodium vivax 間日瘧分布盛行於東南亞及拉美外型滋養體(Trophozoite)：感染時 RBC 會變大，存在Ring form Matured Trophozoite：阿米巴狀(Amoeboid)、結晶稱為薛氏小點(Schüffner's dots)裂殖體(Schizont)：占據RBC 所有位置並膨脹，含有12~24 個 Merozoites 配子體(Gametocyte)：圓形；雌配子的核會靠細胞邊緣，雄配子的核大概維持在中間治療這裡針對如何殺死hypnozoite Anti-relapse Treatment：消除休眠子 Primaquine：消除Hypnozoite 和Gametocyte（疾病傳播控制），蠶豆症不適合（溶血） Chloroquine：治療惡性瘧以外的其他幾種瘧疾（但無法消除休眠子嗚嗚重點在肝臟有休眠子(Hypnozoite)潛伏感染，可能造成復發盛行率僅次惡性瘧\n(A) 謬論（學長姐留下的，超級好笑，這個應該是指阿米巴）\n(B) (E) 都是指惡性瘧",
+  "topics": [
+   "孢子蟲"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k110f-08",
+  "source": "110 期末考古",
+  "num": 8,
+  "chapter": "protozoa-blood",
+  "type": "mcq",
+  "stem": "Which of the following statements comparing T. b. gambiense to T. b. rhodesiense is FALSE?",
+  "options": [
+   {
+    "k": "A",
+    "t": "CNS penetration by T. b. rhodesiense only takes few weeks"
+   },
+   {
+    "k": "B",
+    "t": "The infection area of T. b. gambiense is wetland biotope"
+   },
+   {
+    "k": "C",
+    "t": "Both species can be treated by DFMO (Eflornithine)"
+   },
+   {
+    "k": "D",
+    "t": "Pentamidine should be used in the early stage of the disease"
+   },
+   {
+    "k": "E",
+    "t": "The transmission cycle of T. b. rhodesiense is usually between wild animals to human"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "耶！又是考古 Ø 非洲錐蟲比較比較 T. gambiense T. rhodesiense Pathogen in blood 感染後2–3 週感染後 2–3 週 CNS penetration 較長，感染後4–6 個月或更久較短，只需數週 Progress of disease 較長，數個月至 6 年較短，約 3–7 個月 Range 西非東非 Infection area 溼地（Wetland Biotope）莽原（Savanna Biotope） Transmission cycles 人傳人、畜牧業野生動物間，偶爾傳人（打獵） Treatment DFMO Suramin Prevention 給家畜打預防性藥物野生動物難防治 Ø 錐蟲治療藥物治療 Pentamidine：早期，尚未侵犯CNS適用，進入血液循環殺蟲 Suramin：對付 T. brucei rhodesiense，為酵素抑制劑 Melarsoprol（Arsobal）：抑制蟲體酵素合成（任何時期皆可用）藥效強會引起過敏反應DFMO（Eflornithine）：晚期對付T. b. gambiense，抑制Ornithine Decarboxylase 活性用藥後持續追蹤兩年確認 CSF 沒有蟲體較為保險",
+  "topics": [
+   "血液鞭毛蟲"
+  ],
+  "pattern": "選錯誤／否定題"
+ }
+]
