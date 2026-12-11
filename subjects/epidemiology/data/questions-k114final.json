@@ -43,7 +43,7 @@
   "num": 28,
   "chapter": "ecologic-cross",
   "type": "mcq",
-  "stem": "Dr. Chen and his team conducted a study to investigate the association between urban greenspace distribution and mortality risk in Taipei City. They collected the information on greenspaces, all-cause mortality, and socioeconomic characteristics in year 2020 for 456 villages（原文 villagers）. The figure shows the association between greenspace metrics component and mortality stratified by age.\n（圖：x 軸綠地指標、y 軸 log 面積加權死亡率；依各里 65 歲以上人口比例分三層——0 to <10%、10 to <15%、≥15%——三條迴歸線都向右下，但斜率不同，≥15% 那層最陡。）\nGiven the information above, what type of study design is this?",
+  "stem": "Dr. Chen and his team conducted a study to investigate the association between urban greenspace distribution and mortality risk in Taipei City. They collected the information on greenspaces, all-cause mortality, and socioeconomic characteristics in year 2020 for 456 villages（原文 villagers）. The figure shows the association between greenspace metrics component and mortality stratified by age.（圖：依各里 65 歲以上人口比例分三層）\nGiven the information above, what type of study design is this?",
   "options": [
    {
     "k": "A",
@@ -74,7 +74,10 @@
    "研究設計判斷",
    "生態研究"
   ],
-  "pattern": "選正確／單一概念題"
+  "pattern": "選正確／單一概念題",
+  "img": [
+   "figures/questions/k114f-28.webp"
+  ]
  },
  {
   "id": "k114f-29",
@@ -82,7 +85,7 @@
   "num": 29,
   "chapter": "ecologic-cross",
   "type": "mcq",
-  "stem": "Dr. Chen and his team conducted a study to investigate the association between urban greenspace distribution and mortality risk in Taipei City. They collected the information on greenspaces, all-cause mortality, and socioeconomic characteristics in year 2020 for 456 villages（原文 villagers）. The figure shows the association between greenspace metrics component and mortality stratified by age.\n（圖：x 軸綠地指標、y 軸 log 面積加權死亡率；依各里 65 歲以上人口比例分三層——0 to <10%、10 to <15%、≥15%——三條迴歸線都向右下，但斜率不同，≥15% 那層最陡。）\nWhich of the following statements best describes the figure above?",
+  "stem": "Dr. Chen and his team conducted a study to investigate the association between urban greenspace distribution and mortality risk in Taipei City. They collected the information on greenspaces, all-cause mortality, and socioeconomic characteristics in year 2020 for 456 villages（原文 villagers）. The figure shows the association between greenspace metrics component and mortality stratified by age.（圖：依各里 65 歲以上人口比例分三層）\nWhich of the following statements best describes the figure above?",
   "options": [
    {
     "k": "A",
@@ -114,7 +117,10 @@
    "效應修飾",
    "生態謬誤"
   ],
-  "pattern": "圖表判讀"
+  "pattern": "圖表判讀",
+  "img": [
+   "figures/questions/k114f-28.webp"
+  ]
  },
  {
   "id": "k114f-30",
@@ -122,7 +128,7 @@
   "num": 30,
   "chapter": "ecologic-cross",
   "type": "mcq",
-  "stem": "Dr. Chen and his team conducted a study to investigate the association between urban greenspace distribution and mortality risk in Taipei City. They collected the information on greenspaces, all-cause mortality, and socioeconomic characteristics in year 2020 for 456 villages（原文 villagers）. The figure shows the association between greenspace metrics component and mortality stratified by age.\n（圖：x 軸綠地指標、y 軸 log 面積加權死亡率；依各里 65 歲以上人口比例分三層——0 to <10%、10 to <15%、≥15%——三條迴歸線都向右下，但斜率不同，≥15% 那層最陡。）\nWhich of the following is the best reason for conducting this type of study design?",
+  "stem": "Dr. Chen and his team conducted a study to investigate the association between urban greenspace distribution and mortality risk in Taipei City. They collected the information on greenspaces, all-cause mortality, and socioeconomic characteristics in year 2020 for 456 villages（原文 villagers）. The figure shows the association between greenspace metrics component and mortality stratified by age.（圖：依各里 65 歲以上人口比例分三層）\nWhich of the following is the best reason for conducting this type of study design?",
   "options": [
    {
     "k": "A",
@@ -152,7 +158,10 @@
   "topics": [
    "生態研究使用時機"
   ],
-  "pattern": "選正確／單一概念題"
+  "pattern": "選正確／單一概念題",
+  "img": [
+   "figures/questions/k114f-28.webp"
+  ]
  },
  {
   "id": "new-ec-01",
