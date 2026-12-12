@@ -756,5 +756,16 @@
   ],
   "keywords": "pyrimidine de novo CPS II carbamoyl phosphate aspartate transcarbamoylase ATCase committed step dihydroorotase dihydroorotate dehydrogenase orotate OPRT PRPP OMP decarboxylase UMP UTP CTP synthetase CAD UMP synthase",
   "caption": "<strong>CPS II</strong>（細胞質）→ <strong>ATCase</strong>（committed step，<strong>CTP</strong> 抑制）→ 閉環 → orotate，<strong>最後才接 PRPP</strong> → OMP → UMP → UTP → CTP。"
+ },
+ {
+  "id": "purine-denovo",
+  "chapter": "ch22n",
+  "title": "嘌呤 de novo 合成與 IMP → AMP／GMP",
+  "topics": [
+   "Purine de novo 合成",
+   "Purine 合成的 feedback 調控"
+  ],
+  "keywords": "purine de novo PRPP synthetase glutamine PRPP amidotransferase phosphoribosylamine committed step IMP inosinate adenylosuccinate synthetase lyase fumarate AMP IMP dehydrogenase XMP xanthylate GMP synthetase GTP ATP feedback purinosome",
+  "caption": "PRPP → <strong>Gln-PRPP amidotransferase</strong>（committed，IMP／AMP／GMP 抑制）→ 九步蓋環 → <strong>IMP</strong>；IMP → AMP 用 <strong>Asp ＋ GTP</strong>（AMP 抑制），IMP → XMP → GMP 用 <strong>Gln ＋ ATP</strong>（GMP 抑制）。"
  }
 ]

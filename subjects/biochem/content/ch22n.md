@@ -52,6 +52,8 @@
 | ③   | IMP → AMP 需要 **GTP**；IMP → GMP 需要 **ATP** | 交叉供能          | 同上                                |
 | ④   | Ribose-5-P → PRPP                              | **ADP**（及 GDP） | **PRPP synthetase**                 |
 
+<div data-fig="purine-denovo"></div>
+
 ## 4. Pyrimidine de novo 合成 ⭐⭐
 
 - **Carbamoyl phosphate**：

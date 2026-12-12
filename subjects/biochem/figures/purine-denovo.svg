@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 610" role="img" aria-label="嘌呤 de novo 合成與 IMP 分岔：ribose-5-phosphate 經 PRPP synthetase 接上 ATP 的焦磷酸成 PRPP，受 ADP、GDP 抑制；glutamine-PRPP amidotransferase 把 glutamine 的胺基接到 PRPP 的 C1 成 5-phosphoribosylamine，是 committed step，受 IMP、AMP、GMP 回饋抑制；再經九步依序加入 glycine、N10-formyl-THF、glutamine、CO2、aspartate、N10-formyl-THF 蓋好雙環成 IMP。IMP 往左：adenylosuccinate synthetase 加 aspartate、消耗 GTP 成 adenylosuccinate，adenylosuccinate lyase 放出 fumarate 成 AMP，AMP 回饋抑制 adenylosuccinate synthetase。IMP 往右：IMP dehydrogenase 以 NAD+ 氧化成 XMP，GMP synthetase 接上 glutamine 的胺基、消耗 ATP 成 GMP，GMP 回饋抑制 IMP dehydrogenase。AMP 那條要 GTP、GMP 那條要 ATP，交叉供能讓兩者平衡。">
+<defs><marker id="purine-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="purine-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="purine-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="purine-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="purine-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="22" class="th">PURINE DE NOVO：在 PRPP 上蓋環 → IMP → AMP／GMP</text>
+<g class="hot" data-tip="來自&lt;b&gt;五碳醣磷酸路徑（PPP）&lt;/b&gt;。" data-label="Ribose-5-P"><rect x="20" y="58" width="118" height="36" rx="10" class="bx"/><text x="79" y="80.375" text-anchor="middle" class="tb" style="font-size:12.5px">Ribose-5-P</text></g>
+<g class="hot" data-tip="&lt;b&gt;De novo 與 salvage 都要用 PRPP&lt;/b&gt;；ribose 會保留在最後的核苷酸裡。" data-label="PRPP"><rect x="196" y="58" width="100" height="36" rx="10" class="bw"/><text x="246" y="80.375" text-anchor="middle" class="tb" style="font-size:12.5px">PRPP</text></g>
+<g class="hot" data-tip="不穩定，在 &lt;b&gt;purinosome&lt;/b&gt; 裡直接傳給下一個酵素。" data-label="5-Phosphoribosylamine"><rect x="356" y="58" width="178" height="36" rx="10" class="bw"/><text x="445" y="80.375" text-anchor="middle" class="tb" style="font-size:12.5px">5-Phosphoribosylamine</text></g>
+<g class="hot" data-tip="老師：這段&lt;b&gt;只記有哪些分子參與，酵素不用記&lt;/b&gt;。胺基酸是 &lt;b&gt;Gly、Gln、Asp&lt;/b&gt;（沒有 Asn、Ser）。" data-label="再九步，在 PRPP 上蓋雙環"><rect x="592" y="44" width="208" height="84" rx="10" class="bp"/><text x="696" y="61.2" text-anchor="middle" class="tb" style="font-size:12px">再九步，在 PRPP 上蓋雙環</text><text x="696" y="75.7" text-anchor="middle" class="ts" style="font-size:10.5px">＋Gly（耗 ATP）、N¹⁰-formyl-THF、Gln</text><text x="696" y="90.2" text-anchor="middle" class="ts" style="font-size:10.5px">→ 五元環 AIR ＋ CO₂（不需 biotin）</text><text x="696" y="104.7" text-anchor="middle" class="ts" style="font-size:10.5px">＋Asp（放出 fumarate）、N¹⁰-formyl-THF</text><text x="696" y="119.2" text-anchor="middle" class="ts" style="font-size:10.5px">→ 第二次閉環</text></g>
+<path d="M138 76 L196 76" class="ln" marker-end="url(#purine-fk)"/>
+<text x="167" y="40" text-anchor="middle" class="tb tv" style="font-size:10.5px;">PRPP synthetase</text>
+<text x="167" y="52" text-anchor="middle" class="ts" style="font-size:10px;">＋ATP（給焦磷酸）</text>
+<text x="167" y="112" text-anchor="middle" class="ts tr" style="font-size:10.5px;">ADP、GDP ⊣</text>
+<path d="M296 76 L356 76" class="ln" marker-end="url(#purine-fk)"/>
+<text x="326" y="40" text-anchor="middle" class="tb tv" style="font-size:10.5px;">Gln-PRPP amidotransferase</text>
+<text x="326" y="52" text-anchor="middle" class="ts" style="font-size:10px;">＋Gln ★ committed step</text>
+<path d="M534 76 L592 76" class="ln" marker-end="url(#purine-fk)"/>
+<g class="hot" data-tip="第一個 purine 核苷酸是 &lt;b&gt;IMP&lt;/b&gt;，不是 AMP；接著分岔成 AMP 與 GMP。" data-label="IMP（inosinate）"><rect x="335" y="196" width="150" height="42" rx="10" class="bv"/><text x="410" y="214.475" text-anchor="middle" class="tb" style="font-size:13.5px">IMP（inosinate）</text><text x="410" y="228.975" text-anchor="middle" class="ts" style="font-size:10.5px">第一個完整 purine 環</text></g>
+<path d="M696 128 L696 217 L485 217" class="ln" marker-end="url(#purine-fk)"/>
+<path d="M380 196 L380 150 L326 150 L326 88" class="lr dash"/>
+<path d="M318 88 L334 88" class="lr" style="stroke-width:2.4"/>
+<text x="388" y="146" class="ts tr" style="font-size:10.5px;">IMP、AMP、GMP 回饋抑制（AMP＋GMP 一起更強）</text>
+<path d="M410 238 L410 262" class="ln"/>
+<path d="M160 262 L660 262" class="ln"/>
+<path d="M160 262 L160 330" class="ln" marker-end="url(#purine-fk)"/>
+<path d="M660 262 L660 330" class="ln" marker-end="url(#purine-fk)"/>
+<text x="14" y="286" class="tb" style="font-size:12px;">AMP 這條</text>
+<text x="806" y="286" text-anchor="end" class="tb" style="font-size:12px;">GMP 這條</text>
+<text x="172" y="286" class="tb tv" style="font-size:11px;">Adenylosuccinate synthetase</text>
+<text x="172" y="300" class="ts" style="font-size:10.5px;">＋ Aspartate</text>
+<text x="172" y="314" class="tb" style="font-size:11px;fill:var(--good,#2e7d4f)">GTP → GDP ＋ Pi</text>
+<text x="648" y="286" text-anchor="end" class="tb tv" style="font-size:11px;">IMP dehydrogenase</text>
+<text x="648" y="300" text-anchor="end" class="ts" style="font-size:10.5px;">NAD⁺ ＋ H₂O → NADH（氧化）</text>
+<g class="hot" data-tip="IMP 的 C6 接上 aspartate；能量來自 &lt;b&gt;GTP&lt;/b&gt;。" data-label="Adenylosuccinate"><rect x="60" y="330" width="200" height="36" rx="10" class="bx"/><text x="160" y="352.55" text-anchor="middle" class="tb" style="font-size:13px">Adenylosuccinate</text></g>
+<g class="hot" data-tip="IMP 在 C2 被氧化成 XMP。" data-label="XMP（xanthylate）"><rect x="560" y="330" width="200" height="36" rx="10" class="bx"/><text x="660" y="352.55" text-anchor="middle" class="tb" style="font-size:13px">XMP（xanthylate）</text></g>
+<path d="M160 366 L160 470" class="ln" marker-end="url(#purine-fk)"/>
+<path d="M660 366 L660 470" class="ln" marker-end="url(#purine-fk)"/>
+<text x="172" y="410" class="tb tv" style="font-size:11px;">Adenylosuccinate lyase</text>
+<text x="172" y="424" class="ts" style="font-size:10.5px;">放出 fumarate</text>
+<text x="648" y="400" text-anchor="end" class="tb tv" style="font-size:11px;">GMP synthetase</text>
+<text x="648" y="413" text-anchor="end" class="ts" style="font-size:10px;">（XMP-Gln amidotransferase）</text>
+<text x="648" y="427" text-anchor="end" class="ts" style="font-size:10.5px;">＋ Gln 的胺基（→ Glu）</text>
+<text x="648" y="441" text-anchor="end" class="tb" style="font-size:11px;fill:var(--good,#2e7d4f)">ATP → AMP ＋ PPi</text>
+<g class="hot" data-tip="IMP → AMP：&lt;b&gt;Asp ＋ GTP&lt;/b&gt;，放出 fumarate。" data-label="AMP"><rect x="60" y="470" width="200" height="40" rx="10" class="bg"/><text x="160" y="495.25" text-anchor="middle" class="tb" style="font-size:15px">AMP</text></g>
+<g class="hot" data-tip="IMP → GMP：經 XMP，&lt;b&gt;Gln ＋ ATP&lt;/b&gt;。" data-label="GMP"><rect x="560" y="470" width="200" height="40" rx="10" class="bg"/><text x="660" y="495.25" text-anchor="middle" class="tb" style="font-size:15px">GMP</text></g>
+<path d="M60 490 L36 490 L36 300 L152 300" class="lr dash"/>
+<path d="M152 293 L152 307" class="lr" style="stroke-width:2.4"/>
+<path d="M760 490 L790 490 L790 316 L668 316" class="lr dash"/>
+<path d="M668 309 L668 323" class="lr" style="stroke-width:2.4"/>
+<text x="44" y="460" class="ts tr" style="font-size:10.5px;">AMP ⊣</text>
+<text x="782" y="460" text-anchor="end" class="ts tr" style="font-size:10.5px;">⊣ GMP</text>
+<path d="M560 484 L300 318" class="lg dash" marker-end="url(#purine-fg)"/>
+<path d="M260 484 L520 318" class="lg dash" marker-end="url(#purine-fg)"/>
+<text x="410" y="352" text-anchor="middle" class="tb" style="font-size:12px;fill:var(--good,#2e7d4f)">交叉供能</text>
+<text x="500" y="462" text-anchor="middle" class="tb" style="font-size:11px;fill:var(--good,#2e7d4f)">GTP</text>
+<text x="320" y="462" text-anchor="middle" class="tb" style="font-size:11px;fill:var(--good,#2e7d4f)">ATP</text>
+<rect x="210" y="530" width="400" height="62" rx="10" class="bg"/><text x="410" y="550.875" text-anchor="middle" class="tb" style="font-size:12.5px">為什麼交叉：讓 AMP、GMP 量平衡</text><text x="410" y="565.375" text-anchor="middle" class="ts" style="font-size:10.5px">G 多 → GTP 多 → 推動 IMP → AMP；A 多 → ATP 多 → 推動 IMP → GMP</text><text x="410" y="579.875" text-anchor="middle" class="ts" style="font-size:10.5px">產物各自回饋抑制自己那一條的第一步</text>
+</svg>
