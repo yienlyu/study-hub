@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 566" role="img" aria-label="嘧啶 de novo 合成步驟：細胞質的 CPS II 以 glutamine、HCO3- 與 2 ATP 做出 carbamoyl phosphate；ATCase 接上 aspartate 成 N-carbamoylaspartate，是第一個 committed step，受 CTP 回饋抑制；dihydroorotase 脫水閉環成 dihydroorotate；真核前三個酵素在同一條多功能蛋白 CAD 上。粒線體內膜的 dihydroorotate dehydrogenase 氧化成 orotate；orotate phosphoribosyltransferase 把 orotate 接到 PRPP 上成 OMP，放出 PPi；OMP decarboxylase 脫 CO2 成 UMP；UMP 經 kinase 成 UDP、UTP；CTP synthetase 用 glutamine 的胺基與 ATP 把 UTP 變成 CTP。嘧啶是先做好環再接到 ribose phosphate 上，嘌呤則是在 PRPP 上一步步蓋環。">
+<defs><marker id="pyrimi-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="pyrimi-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="pyrimi-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="pyrimi-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="pyrimi-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="22" class="th">PYRIMIDINE DE NOVO：先做好環，再接到 PRPP 上</text>
+<g class="hot" data-tip="胺基酸只用到 &lt;b&gt;Gln&lt;/b&gt;（N3）和 &lt;b&gt;Asp&lt;/b&gt;；比 purine 少一個 Gly。" data-label="Gln ＋ HCO₃⁻ ＋ 2 ATP"><rect x="20" y="44" width="210" height="30" rx="10" class="bx"/><text x="125" y="63.375" text-anchor="middle" class="tb" style="font-size:12.5px">Gln ＋ HCO₃⁻ ＋ 2 ATP</text></g>
+<g class="hot" data-tip="&lt;b&gt;CPS II&lt;/b&gt; 在細胞質，做 pyrimidine 用；尿素循環的是粒線體 &lt;b&gt;CPS I&lt;/b&gt;（NH₄⁺）。" data-label="Carbamoyl phosphate"><rect x="20" y="102" width="210" height="30" rx="10" class="bw"/><text x="125" y="121.375" text-anchor="middle" class="tb" style="font-size:12.5px">Carbamoyl phosphate</text></g>
+<g class="hot" data-tip="&lt;b&gt;ATCase&lt;/b&gt; 接上 Asp：第一個 &lt;b&gt;committed step&lt;/b&gt;，&lt;b&gt;CTP&lt;/b&gt; 回饋抑制。" data-label="N-carbamoylaspartate"><rect x="20" y="160" width="210" height="30" rx="10" class="bw"/><text x="125" y="179.375" text-anchor="middle" class="tb" style="font-size:12.5px">N-carbamoylaspartate</text></g>
+<g class="hot" data-tip="Dihydroorotase 脫水閉環：環在這一步就形成了，還沒有 ribose。" data-label="Dihydroorotate（第一個環）"><rect x="20" y="218" width="210" height="30" rx="10" class="bv"/><text x="125" y="237.375" text-anchor="middle" class="tb" style="font-size:12.5px">Dihydroorotate（第一個環）</text></g>
+<g class="hot" data-tip="Dihydroorotate dehydrogenase 在&lt;b&gt;粒線體內膜&lt;/b&gt;，把環氧化成 orotate。" data-label="Orotate"><rect x="20" y="276" width="210" height="30" rx="10" class="bv"/><text x="125" y="295.375" text-anchor="middle" class="tb" style="font-size:12.5px">Orotate</text></g>
+<g class="hot" data-tip="&lt;b&gt;Orotate ＋ PRPP&lt;/b&gt; → OMP（OPRT），這時候才接上 ribose-5-P。" data-label="OMP（orotidylate）"><rect x="20" y="334" width="210" height="30" rx="10" class="bp"/><text x="125" y="353.375" text-anchor="middle" class="tb" style="font-size:12.5px">OMP（orotidylate）</text></g>
+<g class="hot" data-tip="OMP 脫羧 → &lt;b&gt;UMP&lt;/b&gt;：其他嘧啶核苷酸的共同前驅物。" data-label="UMP"><rect x="20" y="392" width="210" height="30" rx="10" class="bp"/><text x="125" y="411.375" text-anchor="middle" class="tb" style="font-size:12.5px">UMP</text></g>
+<g class="hot" data-tip="UMP → UDP → UTP：kinase 依序加磷酸（耗 ATP）。" data-label="UTP"><rect x="20" y="450" width="210" height="30" rx="10" class="bx"/><text x="125" y="469.375" text-anchor="middle" class="tb" style="font-size:12.5px">UTP</text></g>
+<g class="hot" data-tip="&lt;b&gt;CTP synthetase&lt;/b&gt;：Gln 提供胺基、耗 ATP，在三磷酸層級把 U 變成 C。" data-label="CTP"><rect x="20" y="508" width="210" height="30" rx="10" class="bx"/><text x="125" y="527.375" text-anchor="middle" class="tb" style="font-size:12.5px">CTP</text></g>
+<path d="M125 74 L125 102" class="ln" marker-end="url(#pyrimi-fk)"/>
+<text x="138" y="86" class="tb tv" style="font-size:11.5px;">CPS II（細胞質）</text>
+<text x="138" y="99" class="ts" style="font-size:10.5px;">Gln 提供 N、耗 2 ATP</text>
+<path d="M125 132 L125 160" class="ln" marker-end="url(#pyrimi-fk)"/>
+<text x="138" y="144" class="tb tv" style="font-size:11.5px;">ATCase ★ committed step</text>
+<text x="138" y="157" class="ts" style="font-size:10.5px;">＋ Aspartate</text>
+<path d="M125 190 L125 218" class="ln" marker-end="url(#pyrimi-fk)"/>
+<text x="138" y="202" class="tb tv" style="font-size:11.5px;">Dihydroorotase</text>
+<text x="138" y="215" class="ts" style="font-size:10.5px;">脫水閉環</text>
+<path d="M125 248 L125 276" class="ln" marker-end="url(#pyrimi-fk)"/>
+<text x="138" y="260" class="tb tv" style="font-size:11.5px;">Dihydroorotate dehydrogenase</text>
+<text x="138" y="273" class="ts" style="font-size:10.5px;">粒線體內膜；氧化（NAD⁺）</text>
+<path d="M125 306 L125 334" class="ln" marker-end="url(#pyrimi-fk)"/>
+<text x="138" y="318" class="tb tv" style="font-size:11.5px;">Orotate phosphoribosyltransferase</text>
+<text x="138" y="331" class="ts" style="font-size:10.5px;">＋ PRPP → 放出 PPi</text>
+<path d="M125 364 L125 392" class="ln" marker-end="url(#pyrimi-fk)"/>
+<text x="138" y="376" class="tb tv" style="font-size:11.5px;">OMP decarboxylase</text>
+<text x="138" y="389" class="ts" style="font-size:10.5px;">脫 CO₂</text>
+<path d="M125 422 L125 450" class="ln" marker-end="url(#pyrimi-fk)"/>
+<text x="138" y="434" class="tb tv" style="font-size:11.5px;">UMP kinase → NDP kinase</text>
+<text x="138" y="447" class="ts" style="font-size:10.5px;">UMP → UDP → UTP，耗 ATP</text>
+<path d="M125 480 L125 508" class="ln" marker-end="url(#pyrimi-fk)"/>
+<text x="138" y="492" class="tb tv" style="font-size:11.5px;">CTP synthetase</text>
+<text x="138" y="505" class="ts" style="font-size:10.5px;">Gln 提供胺基、耗 ATP</text>
+<path d="M342 44 L350 44 L350 248 L342 248" class="lt"/>
+<text x="356" y="58" class="tb" style="font-size:11.5px;">CAD</text>
+<text x="356" y="72" class="ts" style="font-size:10px;">真核：前三步</text>
+<path d="M342 276 L350 276 L350 422 L342 422" class="lt"/>
+<text x="356" y="290" class="tb" style="font-size:11.5px;">UMP synthase</text>
+<text x="356" y="304" class="ts" style="font-size:10px;">哺乳類：雙功能</text>
+<path d="M230 523 L452 523 L452 140 L300 140" class="lr dash"/>
+<path d="M300 133 L300 147" class="lr" style="stroke-width:2.4"/>
+<text x="240" y="517" class="ts tr" style="font-size:11px;">CTP 回饋抑制 ATCase</text>
+<rect x="470" y="44" width="290" height="70" rx="10" class="bp"/><text x="480" y="68.55" class="tb" style="font-size:13px">CPS II ≠ CPS I</text><text x="480" y="83.55" class="ts" style="font-size:11px">CPS II：細胞質、Gln 當 N 源 → 嘧啶</text><text x="480" y="98.55" class="ts" style="font-size:11px">CPS I：粒線體、NH₄⁺ → 尿素循環</text>
+<rect x="470" y="128" width="290" height="70" rx="10" class="bv"/><text x="480" y="152.55" class="tb" style="font-size:13px">先成環、再接 PRPP</text><text x="480" y="167.55" class="ts" style="font-size:11px">嘌呤：在 PRPP 上一步步蓋環</text><text x="480" y="182.55" class="ts" style="font-size:11px">嘧啶：先做 orotate 環，再接 PRPP</text>
+<rect x="470" y="212" width="290" height="70" rx="10" class="bw"/><text x="480" y="236.55" class="tb" style="font-size:13px">環原子從哪來</text><text x="480" y="251.55" class="ts" style="font-size:11px">Aspartate：N1、C4、C5、C6</text><text x="480" y="266.55" class="ts" style="font-size:11px">Carbamoyl phosphate：C2（HCO₃⁻）、N3（Gln）</text>
+<rect x="470" y="296" width="290" height="70" rx="10" class="br"/><text x="480" y="320.55" class="tb" style="font-size:13px">主要調控點</text><text x="480" y="335.55" class="ts" style="font-size:11px">ATCase：CTP 回饋抑制，ATP 解除抑制（細菌）</text><text x="480" y="350.55" class="ts" style="font-size:11px">CTP synthetase</text>
+<rect x="470" y="380" width="290" height="70" rx="10" class="bx"/><text x="480" y="404.55" class="tb" style="font-size:13px">UMP 是分岔點</text><text x="480" y="419.55" class="ts" style="font-size:11px">UTP → CTP（RNA）</text><text x="480" y="434.55" class="ts" style="font-size:11px">dUMP → dTMP（DNA，見 dTMP 循環圖）</text>
+</svg>

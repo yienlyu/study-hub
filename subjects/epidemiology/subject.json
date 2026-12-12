@@ -17,7 +17,8 @@
     "data/questions-new.json",
     "data/questions-style.json",
     "data/questions-k114final.json",
-    "data/questions-kfinal.json"
+    "data/questions-kfinal.json",
+    "data/questions-confounding.json"
   ],
   "sources": [
     {
@@ -90,7 +91,7 @@
   "groups": [
     {
       "title": "期末・分析性流行病學（陳偉仁）W10–",
-      "chapters": ["ecologic-cross", "cohort-cc", "measure-assoc", "causation"]
+      "chapters": ["ecologic-cross", "cohort-cc", "measure-assoc", "causation", "confounding"]
     },
     {
       "title": "期中・概論與傳染病流病 W1–W2",
@@ -161,11 +162,11 @@
       "when": "期末考 12/21（一）9:00–10:20，考場 2201、2305",
       "until": "2026-12-21T10:20+08:00",
       "minutes": 80,
-      "note": "陳偉仁老師 11/20 上課宣布期末考 12/21（一）早上 9:00–10:20（I'm@TMU 還沒公告範圍與配分）。W10–W15 都是分析性流行病學，期末考一定有計算題。目前出已上課的 W10 生態研究與橫斷研究、W11 世代研究與病例對照研究、W12 混合研究設計與關聯性測量、W13 因果推論（百十三 114／108 期末考古、百十三週考古＋模擬新題），四章暫時平均配分；之後各章上課後再加入，配分屆時重估。",
+      "note": "陳偉仁老師 11/20 上課宣布期末考 12/21（一）早上 9:00–10:20（I'm@TMU 還沒公告範圍與配分）。W10–W15 都是分析性流行病學，期末考一定有計算題。目前出已上課的 W10 生態研究與橫斷研究、W11 世代研究與病例對照研究、W12 混合研究設計與關聯性測量、W13 因果推論、W14 干擾與交互作用（百十三 114／108 期末考古、百十三與 1151 週考古＋模擬新題），五章暫時平均配分；之後各章上課後再加入，配分屆時重估。",
       "sections": [
         {
           "title": "陳偉仁：生態研究與橫斷研究",
-          "points": 25,
+          "points": 20,
           "n": 8,
           "from": [
             "ecologic-cross"
@@ -173,7 +174,7 @@
         },
         {
           "title": "陳偉仁：世代研究與病例對照研究",
-          "points": 25,
+          "points": 20,
           "n": 8,
           "from": [
             "cohort-cc"
@@ -181,7 +182,7 @@
         },
         {
           "title": "陳偉仁：混合研究設計、RR／OR、AR／PAR",
-          "points": 25,
+          "points": 20,
           "n": 8,
           "from": [
             "measure-assoc"
@@ -189,9 +190,15 @@
         },
         {
           "title": "陳偉仁：相關性到因果推論",
-          "points": 25,
+          "points": 20,
           "n": 8,
           "from": ["causation"]
+        },
+        {
+          "title": "陳偉仁：干擾與交互作用",
+          "points": 20,
+          "n": 8,
+          "from": ["confounding"]
         }
       ],
       "newRatio": 0.6
@@ -284,6 +291,14 @@
       "en": "Association and Causation",
       "teacher": "陳偉仁",
       "week": "W13（12/4）",
+      "slides": true
+    },
+    {
+      "id": "confounding",
+      "title": "干擾與交互作用",
+      "en": "Confounding and Interaction",
+      "teacher": "陳偉仁",
+      "week": "W14（12/11）",
       "slides": true
     }
   ],

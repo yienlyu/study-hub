@@ -61,6 +61,8 @@
 - **真核**（eukaryotes）：前三個酵素（CPS II、ATCase、dihydroorotase）在同一條多功能蛋白 **CAD** 上。
 - **調控（細菌）**：**ATCase 被終產物 CTP 抑制、ATP 解除抑制**。催化次單元結合受質、調節次單元結合 CTP；CTP 結合 → 構形改變傳到催化次單元 → 失活。
 
+<div data-fig="pyrimidine-denovo"></div>
+
 ## 5. NMP → NDP → NTP
 
 - **Adenylate kinase**：AMP + ATP → 2 ADP；ADP 再由糖解或氧化磷酸化變回 ATP。

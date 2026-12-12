@@ -118,8 +118,14 @@
       "chapters": ["arthropods"]
     },
     {
-      "title": "期末・跑台、混合蟲卵｜線蟲實驗 W3",
-      "chapters": ["nematode-lab"]
+      "title": "期末・跑台、混合蟲卵｜實驗課 W3・W11・W14",
+      "chapters": [
+        "nematode-lab",
+        "cestode-lab",
+        "protozoa-lab",
+        "arthropod-lab",
+        "mixed-ova"
+      ]
     },
     {
       "title": "期中・總論與腸道線蟲（范家堃）W1–W2",
@@ -336,11 +342,36 @@
       "slides": true
     },
     {
+      "id": "protozoa-lab",
+      "title": "原蟲實驗：活動體、囊體與血液抹片鑑別",
+      "en": "Protozoa Lab · Trophozoite, Cyst & Blood Smear Identification",
+      "teacher": "莊定武",
+      "week": "W14（12/7）",
+      "slides": true
+    },
+    {
+      "id": "arthropod-lab",
+      "title": "節肢動物實驗：病媒與中間宿主鑑別",
+      "en": "Arthropod Lab · Vectors & Intermediate Hosts",
+      "teacher": "莊定武",
+      "week": "W14（12/7）",
+      "slides": true
+    },
+    {
       "id": "mixed-ova",
       "title": "混合蟲卵辨識",
       "en": "Mixed Ova Identification",
       "teacher": "實驗課",
-      "week": "W12（11/20 說明會）",
+      "week": "W12",
+      "slides": true
+    },
+    {
+      "id": "confusables",
+      "title": "易混淆蟲與蟲卵",
+      "en": "Lab Confusables · Look-alike Specimens & Ova",
+      "teacher": "實驗課",
+      "week": "W3–W14 實驗課",
+      "pill": "跑台＋混合蟲卵",
       "slides": true
     }
   ],

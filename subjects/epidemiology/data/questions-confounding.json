@@ -1,0 +1,939 @@
+[
+ {
+  "id": "k114f-12",
+  "source": "114 期末考古",
+  "num": 12,
+  "chapter": "confounding",
+  "type": "mcq",
+  "stem": "Dr. Chen conducted a study to enroll subjects who are 39 and 41 years old, as age might be a confounder when he examines the association between certain exposure and disease. Which is the method that he used to address confounding?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Stratification"
+   },
+   {
+    "k": "B",
+    "t": "Multivariable regression modeling"
+   },
+   {
+    "k": "C",
+    "t": "Randomization"
+   },
+   {
+    "k": "D",
+    "t": "Matching"
+   },
+   {
+    "k": "E",
+    "t": "Restriction"
+   }
+  ],
+  "answer": [
+   "E"
+  ],
+  "explain": "只收 39、41 歲的人＝在**設計階段**直接限定研究族群，是**限制法（restriction）**。關鍵在「誰可以進研究」。\n- 分層、多變項迴歸是**分析階段**的方法。\n- 配對是依病例的特徵挑對照，不是只收某個年齡。\n- 老師提醒限制法的缺點：樣本數變少、年齡範圍太寬會有**殘留干擾**、無法再分析被限制的因子、**外推性受限**。",
+  "topics": [
+   "控制干擾：設計階段"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k114f-13",
+  "source": "114 期末考古",
+  "num": 13,
+  "chapter": "confounding",
+  "type": "mcq",
+  "stem": "Which of the following is a TRUE conclusion concerning matching?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Once we have matched controls to cases according to a given characteristic, we can still assess the characteristic that is being matched."
+   },
+   {
+    "k": "B",
+    "t": "If an attempt is made to match on too many characteristics, it may prove difficult or impossible to adjust for all of the characteristics during data analysis."
+   },
+   {
+    "k": "C",
+    "t": "Matching on many variables may make it difficult to find an appropriate control."
+   },
+   {
+    "k": "D",
+    "t": "Individual matching differs from frequency matching because controls are selected from hospitals instead of from the general population."
+   },
+   {
+    "k": "E",
+    "t": "None of the above"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "(C) 對。配對條件越多，能同時符合的對照越少（老師的例子：病例是 90 歲女性，很難找到健康的 90 歲女性當對照）。\n(A) 錯。被配對的變項在病例、對照間已經被拉成一樣，**不能再評估它**（也不能拿它做交互作用分析）。\n(B) 錯。配對變項在分析時用條件式邏輯斯迴歸一起處理，問題不在「無法調整」，而是找不到對照。\n(D) 錯。個別配對 vs 頻率配對的差別是「一對一挑」還是「讓整組分布相同」，跟對照從醫院或社區來無關。",
+  "topics": [
+   "配對"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k114f-14",
+  "source": "114 期末考古",
+  "num": 14,
+  "chapter": "confounding",
+  "type": "mcq",
+  "stem": "Which of the following represents the proper way to handle interaction in a study:",
+  "options": [
+   {
+    "k": "A",
+    "t": "Matching"
+   },
+   {
+    "k": "B",
+    "t": "Restriction"
+   },
+   {
+    "k": "C",
+    "t": "Adjust it in the model"
+   },
+   {
+    "k": "D",
+    "t": "Report it"
+   },
+   {
+    "k": "E",
+    "t": "Ignore it"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "老師的總結：**干擾 → control it；交互作用 → report it**。\n交互作用代表暴露與疾病的關聯在第三因子不同層之間真的不一樣（異質性），這是要呈現給讀者的發現，要分層報告各層的估計值；如果把它放進模型「調整掉」，反而把差異蓋掉。配對、限制、調整都是處理干擾的方法。",
+  "topics": [
+   "干擾 vs 交互作用"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k114f-25",
+  "source": "114 期末考古",
+  "num": 25,
+  "chapter": "confounding",
+  "type": "mcq",
+  "stem": "Clemens and Dibben assessed the association between maternal living in stressful neighborhoods during pregnancy and birth outcomes. They observed that after adjusting for a set of covariates, the effect of the crime rate on birthweight decreased substantially (see the table below). Given the change of effects on birthweight between unadjusted and adjusted for a set of covariates, the results suggest evidence of:",
+  "options": [
+   {
+    "k": "A",
+    "t": "Positive interaction"
+   },
+   {
+    "k": "B",
+    "t": "Negative interaction"
+   },
+   {
+    "k": "C",
+    "t": "Positive confounding"
+   },
+   {
+    "k": "D",
+    "t": "Negative confounding"
+   },
+   {
+    "k": "E",
+    "t": "Neither confounding nor interaction"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "看出生體重那一列：犯罪率（log）每增加 1 單位，未校正時出生體重下降 **58.07 g**，校正污染、社經地位、胎次、抽菸、母親年齡等之後只下降 **16.00 g**。\n校正後效應往虛無值（連續變項的虛無值是 **0**）靠近 → 未校正時**高估**了關聯 → **正向干擾**。\n這是比較 unadjusted vs adjusted（干擾的判斷），不是比較不同層（交互作用），所以不是 A／B。同一張表的 LBW（OR 1.46 → 1.15）、SGA（1.32 → 1.09）也都是正向干擾。老師 12/11 上課特別講這張表「這邊會出題目」。",
+  "topics": [
+   "干擾的方向",
+   "多變項迴歸"
+  ],
+  "pattern": "判讀題",
+  "img": [
+   "figures/questions/k114f-25.webp"
+  ]
+ },
+ {
+  "id": "k114f-27",
+  "source": "114 期末考古",
+  "num": 27,
+  "chapter": "confounding",
+  "type": "mcq",
+  "stem": "Dr. Chen studied a highly prevalent disease. The table below shows the sex-stratified association between exposure and disease in a cohort study. What is the role of sex on the association?\n\n| Females | Disease | Non-disease |\n|---|---|---|\n| Exposure | 240 | 560 |\n| Non-Exposure | 45 | 175 |\n\n| Males | Disease | Non-disease |\n|---|---|---|\n| Exposure | 150 | 50 |\n| Non-Exposure | 50 | 48 |",
+  "options": [
+   {
+    "k": "A",
+    "t": "Neither confounding nor interaction"
+   },
+   {
+    "k": "B",
+    "t": "Not confounding but interaction"
+   },
+   {
+    "k": "C",
+    "t": "Not interaction but confounding"
+   },
+   {
+    "k": "D",
+    "t": "Either confounding or interaction"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "**世代研究＋疾病很常見 → 要算 RR，不是 OR**（老師：盛行率高時 OR 會高估 RR，第一步先看清楚研究設計）。\n- 女性 RR＝(240/800) ÷ (45/220)＝0.300 ÷ 0.205＝**1.47**\n- 男性 RR＝(150/200) ÷ (50/98)＝0.750 ÷ 0.510＝**1.47**\n- Crude RR＝(390/1000) ÷ (95/318)＝0.390 ÷ 0.299＝**1.31**\n\n兩層 RR 幾乎一樣（同質）→ 沒有交互作用；分層 RR 和 crude 不同 → 有干擾。若誤算 OR：女 1.67、男 2.88，看起來異質，就會誤選 B。",
+  "topics": [
+   "分層分析判讀"
+  ],
+  "pattern": "計算題"
+ },
+ {
+  "id": "k114f-33",
+  "source": "114 期末考古",
+  "num": 33,
+  "chapter": "confounding",
+  "type": "mcq",
+  "stem": "Dr. Chen reported that a 10-μg/m3 increase was associated with a 1.10 (1.07, 1.12) times increase in risk of mortality in the covariate-adjusted model. The figure shows a stratified analysis of the associations by age, sex, diabetes, and monthly salary. Which characteristics seem to modify the associations between PM2.5 and mortality among ESRD patients?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Age and Sex"
+   },
+   {
+    "k": "B",
+    "t": "Age and Diabetes"
+   },
+   {
+    "k": "C",
+    "t": "Age and Monthly salary"
+   },
+   {
+    "k": "D",
+    "t": "Sex and Diabetes"
+   },
+   {
+    "k": "E",
+    "t": "Sex and Monthly salary"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "看同一個特徵內兩層的 IRR 有沒有差很多（異質性 → 修飾作用）：\n- 年齡：1.112 vs 1.101 → 差不多\n- 性別：男 1.144 (1.107–1.183) vs 女 1.062 (1.026–1.099) → **信賴區間幾乎不重疊**\n- 糖尿病：有 1.078 (1.047–1.109) vs 無 1.160 (1.111–1.212) → **不重疊**\n- 月薪：1.093 vs 1.112 → 差不多\n\n所以性別與糖尿病看起來是修飾因子。這就是老師講的 eyeball test：先比點估計值，再看信賴區間是否重疊。",
+  "topics": [
+   "交互作用判讀"
+  ],
+  "pattern": "判讀題",
+  "img": [
+   "figures/questions/k114f-33.webp"
+  ]
+ },
+ {
+  "id": "k114f-37",
+  "source": "114 期末考古",
+  "num": 37,
+  "chapter": "confounding",
+  "type": "short",
+  "stem": "A cohort study examined the association between maternal smoking during early pregnancy and gestational diabetes, considering the effect modification by alcohol drinking. The associations between smoking and gestational diabetes were heterogeneous after stratified by alcohol drinking. Please assess the interaction and INTERPRET your results. Incidence of gestational diabetes by smoking and alcohol drinking:\n\n| Smoking ＼ Alcohol drinking | No | Yes |\n|---|---|---|\n| No | 0.120 | 0.126 |\n| Yes | 0.195 | 0.306 |\n\nAdditive model:",
+  "options": [],
+  "answer": [],
+  "answerText": "Observed 0.186 > Expected 0.081 → 相加模式下抽菸與喝酒有正向（協同）交互作用",
+  "explain": "背景值 I00＝0.120。\n- 抽菸單獨效應＝I10 − I00＝0.195 − 0.120＝0.075\n- 喝酒單獨效應＝I01 − I00＝0.126 − 0.120＝0.006\n- **Expected joint effect**＝0.075 + 0.006＝**0.081**\n- **Observed joint effect**＝I11 − I00＝0.306 − 0.120＝**0.186**\n\nObserved > Expected → **相加模式下，抽菸與喝酒對妊娠糖尿病有正向（協同）交互作用**。\n用 RR 算也一樣：(2.55 − 1) ＝ 1.55 > (1.625 − 1) + (1.05 − 1) ＝ 0.675。\n老師：答案要寫完整——用什麼模式、正向或負向（協同或拮抗）、哪兩個因子、對什麼疾病；只寫「有交互作用」不給分。",
+  "topics": [
+   "相加模式"
+  ],
+  "pattern": "計算題"
+ },
+ {
+  "id": "k114f-38",
+  "source": "114 期末考古",
+  "num": 38,
+  "chapter": "confounding",
+  "type": "short",
+  "stem": "A cohort study examined the association between maternal smoking during early pregnancy and gestational diabetes, considering the effect modification by alcohol drinking. The associations between smoking and gestational diabetes were heterogeneous after stratified by alcohol drinking. Please assess the interaction and INTERPRET your results. Incidence of gestational diabetes by smoking and alcohol drinking:\n\n| Smoking ＼ Alcohol drinking | No | Yes |\n|---|---|---|\n| No | 0.120 | 0.126 |\n| Yes | 0.195 | 0.306 |\n\nMultiplicative model:",
+  "options": [],
+  "answer": [],
+  "answerText": "Observed RR 2.55 > Expected RR 1.706 → 相乘模式下也是正向（協同）交互作用",
+  "explain": "先全部除以 I00＝0.120 換成 RR：RR10＝0.195/0.120＝1.625；RR01＝0.126/0.120＝1.05；RR11＝0.306/0.120＝**2.55**。\n- **Expected**＝RR10 × RR01＝1.625 × 1.05＝**1.706**\n- **Observed**＝RR11＝**2.55**\n\nObserved > Expected → **相乘模式下，抽菸與喝酒對妊娠糖尿病也有正向（協同）交互作用**。\n相乘模式不用扣 1；老師建議先把四格都除以 I00 再算，比較不會亂。",
+  "topics": [
+   "相乘模式"
+  ],
+  "pattern": "計算題"
+ },
+ {
+  "id": "k1151-14-01",
+  "source": "1151 週考古",
+  "num": 1,
+  "chapter": "confounding",
+  "type": "mcq",
+  "stem": "Which of the following is an approach to handling confounding?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Individual matching"
+   },
+   {
+    "k": "B",
+    "t": "Stratification"
+   },
+   {
+    "k": "C",
+    "t": "Group matching"
+   },
+   {
+    "k": "D",
+    "t": "Adjustment"
+   },
+   {
+    "k": "E",
+    "t": "All of the above"
+   }
+  ],
+  "answer": [
+   "E"
+  ],
+  "explain": "設計階段：隨機分派、限制、配對（個別配對 individual matching、頻率／組別配對 group matching）；分析階段：分層分析（stratification）、多變項迴歸調整（adjustment）。四個都是。\n（原考古詳解把 stratification 寫成「分層抽樣」，百十四已校正為**分層分析**。）",
+  "topics": [
+   "控制干擾：設計階段",
+   "控制干擾：分析階段"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k1151-14-05",
+  "source": "1151 週考古",
+  "num": 5,
+  "chapter": "confounding",
+  "type": "mcq",
+  "stem": "流行病學研究中，常配對年齡、性別的原因是",
+  "options": [
+   {
+    "k": "A",
+    "t": "二者均可能為干擾因子及修飾因子"
+   },
+   {
+    "k": "B",
+    "t": "二者可能為干擾因子，但非修飾因子"
+   },
+   {
+    "k": "C",
+    "t": "二者可能為修飾因子，但非干擾因子"
+   },
+   {
+    "k": "D",
+    "t": "前者為干擾因子，後者為修飾因子"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "年齡、性別幾乎和所有疾病、很多暴露都有關，最常扮演干擾因子；同時暴露的效果也常因年齡、性別而不同，所以也可能是修飾因子。這正是 case-control 最常配對年齡、性別的原因。\n（原考古詳解寫「修飾因子是掩飾危險」不正確：修飾因子是讓關聯在不同層大小不同，要分層報告。）\n注意：一旦配對了，該變項就不能再拿來評估修飾作用。",
+  "topics": [
+   "配對",
+   "干擾 vs 交互作用"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k1151-14-08",
+  "source": "1151 週考古",
+  "num": 8,
+  "chapter": "confounding",
+  "type": "mcq",
+  "stem": "以下對干擾因素之敘述何者錯誤？",
+  "options": [
+   {
+    "k": "A",
+    "t": "它會歪曲暴露和發病之關係"
+   },
+   {
+    "k": "B",
+    "t": "它也是一個危險因子"
+   },
+   {
+    "k": "C",
+    "t": "它不須同時和暴露與發病都有關"
+   },
+   {
+    "k": "D",
+    "t": "匹配是排除它的一個方法"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "干擾因子的三個條件：① 是疾病的危險因子（獨立於暴露之外）② 與暴露有關（方向不拘）③ **不在**暴露→疾病的因果路徑上（否則是中介因子）。\n所以它**必須同時**和暴露、疾病都有關，(C) 錯。",
+  "topics": [
+   "干擾因子的條件"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "k1151-14-09",
+  "source": "1151 週考古",
+  "num": 9,
+  "chapter": "confounding",
+  "type": "mcq",
+  "stem": "兩危險因子共同存在時的相對危險性大於兩危險因子單獨存在時的相對危險性的和，這種情形稱為？",
+  "options": [
+   {
+    "k": "A",
+    "t": "協同作用"
+   },
+   {
+    "k": "B",
+    "t": "加成作用"
+   },
+   {
+    "k": "C",
+    "t": "拮抗作用"
+   },
+   {
+    "k": "D",
+    "t": "相斥作用"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "觀察到的複合效應 > 預期的複合效應（1 + 1 > 2）＝**協同（synergistic）**＝正向交互作用；小於則為**拮抗（antagonistic）**＝負向交互作用。\n嚴格說相加模式要比 (RR11 − 1) 和 (RR10 − 1) + (RR01 − 1)，題目是簡化說法。",
+  "topics": [
+   "複合效應"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k1151-14-11",
+  "source": "1151 週考古",
+  "num": 11,
+  "chapter": "confounding",
+  "type": "mcq",
+  "stem": "在流行病學研究中，若有干擾因子及修飾因子時，均應如何設法加以處理？",
+  "options": [
+   {
+    "k": "A",
+    "t": "均加以控制，並求出其總和的標準化疾病率"
+   },
+   {
+    "k": "B",
+    "t": "干擾因子加以控制，修飾因子則描述其作用"
+   },
+   {
+    "k": "C",
+    "t": "干擾因子描述其作用"
+   },
+   {
+    "k": "D",
+    "t": "均描述其作用即可"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "干擾 → **control it**（設計或分析時排除）；修飾／交互作用 → **report it**（分層呈現各層的關聯）。",
+  "topics": [
+   "干擾 vs 交互作用"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k1151-14-12",
+  "source": "1151 週考古",
+  "num": 12,
+  "chapter": "confounding",
+  "type": "mcq",
+  "stem": "下列有關干擾因子之陳述，何者為誤？",
+  "options": [
+   {
+    "k": "A",
+    "t": "不可為因與果的中間因子"
+   },
+   {
+    "k": "B",
+    "t": "必為果之預期因子之一，但不必同時與因有關連"
+   },
+   {
+    "k": "C",
+    "t": "若在暴露組與非暴露組中分布相同時，就不會影響疾病與暴露因子間原有之關係"
+   },
+   {
+    "k": "D",
+    "t": "在世代研究法中採配對選樣就可以避免干擾因子的影響，而不需對配對因子做調整"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "(B) 錯：干擾因子一定要同時和「因」（暴露）與「果」（疾病）有關。\n(A) 對：在因果路徑上的是中介因子，不是干擾因子。\n(C) 對：干擾因子在兩組分布一樣，就和暴露無關，不構成干擾。\n(D) 對：世代研究依暴露配對，配對因子在暴露組與非暴露組分布相同，就不再和暴露有關，因此不構成干擾（case-control 的配對則不同，分析時仍須用配對分析）。",
+  "topics": [
+   "干擾因子的條件"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "k1151-14-13",
+  "source": "1151 週考古",
+  "num": 13,
+  "chapter": "confounding",
+  "type": "mcq",
+  "stem": "一般所謂「協同指數」是在何種模式下所算出的？",
+  "options": [
+   {
+    "k": "A",
+    "t": "相加模式"
+   },
+   {
+    "k": "B",
+    "t": "相乘模式"
+   },
+   {
+    "k": "C",
+    "t": "視採用的指標是 RR 或 AR 而定"
+   },
+   {
+    "k": "D",
+    "t": "不需要模式"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "協同指數 S＝(RR11 − 1) ÷ [(RR10 − 1) + (RR01 − 1)]，就是相加模式的「觀察 ÷ 預期」：S > 1 協同、S = 1 獨立、S < 1 拮抗。\n相加模式的另外兩個指標：RERI＝RR11 − RR10 − RR01 + 1（無交互作用時 0）、AP（無交互作用時 0）。講義的 RERI 例（Kang & Cho 2020）：4.08 − 3.67 = 0.41。",
+  "topics": [
+   "相加模式"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k1151-14-14",
+  "source": "1151 週考古",
+  "num": 14,
+  "chapter": "confounding",
+  "type": "mcq",
+  "stem": "某研究者經過 10 年的追蹤，發現抽菸又酗酒者的疾病發生率 6%，不抽菸又不酗酒者 1%，有抽菸而不酗酒者 4%，有酗酒但不抽菸者 2%。抽菸與酗酒對該疾病的作用為何？",
+  "options": [
+   {
+    "k": "A",
+    "t": "互為相乘性拮抗"
+   },
+   {
+    "k": "B",
+    "t": "互為相乘性獨立"
+   },
+   {
+    "k": "C",
+    "t": "互為相乘性協同"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "換成 RR（除以背景 1%）：RR10＝4、RR01＝2、RR11＝6。\n相乘模式：Expected＝4 × 2＝**8**，Observed＝**6** → 6 < 8 → **相乘性拮抗**。",
+  "topics": [
+   "相乘模式"
+  ],
+  "pattern": "計算題"
+ },
+ {
+  "id": "k1151-14-15",
+  "source": "1151 週考古",
+  "num": 15,
+  "chapter": "confounding",
+  "type": "mcq",
+  "stem": "某研究者經過 10 年的追蹤，發現抽菸又酗酒者的疾病發生率 6%，不抽菸又不酗酒者 1%，有抽菸而不酗酒者 4%，有酗酒但不抽菸者 2%。抽菸與酗酒對該疾病的作用應互為相加性",
+  "options": [
+   {
+    "k": "A",
+    "t": "拮抗"
+   },
+   {
+    "k": "B",
+    "t": "獨立"
+   },
+   {
+    "k": "C",
+    "t": "協同"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "相加模式（用發生率）：Observed＝6% − 1%＝**5%**；Expected＝(4% − 1%) + (2% − 1%)＝**4%** → 5 > 4 → **相加性協同**。\n和上一題一起看：**同一份資料，相加協同、相乘拮抗**，兩種模式結論可以不同（講義石綿例也是這樣）。",
+  "topics": [
+   "相加模式"
+  ],
+  "pattern": "計算題"
+ },
+ {
+  "id": "k1151-14-18",
+  "source": "1151 週考古",
+  "num": 18,
+  "chapter": "confounding",
+  "type": "mcq",
+  "stem": "About matching, which of the following is wrong?",
+  "options": [
+   {
+    "k": "A",
+    "t": "It is a method for control confounders"
+   },
+   {
+    "k": "B",
+    "t": "It can improve study efficiency"
+   },
+   {
+    "k": "C",
+    "t": "It can increase the precision of estimate for association"
+   },
+   {
+    "k": "D",
+    "t": "It is always done via statistical analysis"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "配對是**設計階段**的方法（挑對照時就做），不是統計分析。\n(B)(C) 對：老師講 1 對多配對，配合條件式邏輯斯迴歸分析，統計檢定力提高、信賴區間變窄。",
+  "topics": [
+   "配對"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "k1151-14-22",
+  "source": "1151 週考古",
+  "num": 22,
+  "chapter": "confounding",
+  "type": "mcq",
+  "stem": "Which of the following approaches can handle confounding at the stage of statistical analysis of the study?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Randomization"
+   },
+   {
+    "k": "B",
+    "t": "Model adjustment"
+   },
+   {
+    "k": "C",
+    "t": "Restriction"
+   },
+   {
+    "k": "D",
+    "t": "Matching"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "分析階段：分層分析、多變項迴歸（model adjustment）。隨機分派、限制、配對都在**設計階段**。",
+  "topics": [
+   "控制干擾：分析階段"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k1151-14-23",
+  "source": "1151 週考古",
+  "num": 23,
+  "chapter": "confounding",
+  "type": "mcq",
+  "stem": "Results from a study report the crude RR was 3.2, the stratified RRs were 3.1 and 3.0. Given this information, the results suggest evidence of:",
+  "options": [
+   {
+    "k": "A",
+    "t": "Confounding but no interaction"
+   },
+   {
+    "k": "B",
+    "t": "Confounding and interaction"
+   },
+   {
+    "k": "C",
+    "t": "Interaction but no confounding"
+   },
+   {
+    "k": "D",
+    "t": "Neither confounding nor interaction"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "先看分層之間：3.1 vs 3.0 → 同質，沒有交互作用。再比 crude 與分層：3.2 vs 3.0–3.1 → 差異很小，沒有干擾。對應講義「No confounding and no interaction」那一格。",
+  "topics": [
+   "分層分析判讀"
+  ],
+  "pattern": "判讀題"
+ },
+ {
+  "id": "k1151-14-24",
+  "source": "1151 週考古",
+  "num": 24,
+  "chapter": "confounding",
+  "type": "mcq",
+  "stem": "A case-control study conducted a sex stratified analysis of the association between exposure and outcome (see the table). Given this information, the results suggest sex is a:",
+  "options": [
+   {
+    "k": "A",
+    "t": "Confounder but not modifier"
+   },
+   {
+    "k": "B",
+    "t": "Confounder and modifier"
+   },
+   {
+    "k": "C",
+    "t": "Modifier but not Confounder"
+   },
+   {
+    "k": "D",
+    "t": "Neither confounder nor modifier"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "病例對照研究 → 算 OR。\n- 男 OR＝(240 × 175) ÷ (560 × 25)＝**3.0**\n- 女 OR＝(150 × 400) ÷ (50 × 400)＝**3.0**\n- Crude OR：合併後 E：D 390、D̄ 610；Ē：D 425、D̄ 575 → (390 × 575) ÷ (610 × 425)＝**0.87**\n\n兩層相同 → 不是修飾因子；crude 0.87 和分層 3.0 差很多（甚至方向相反）→ 是干擾因子，而且是**質性干擾（qualitative confounding）**。",
+  "topics": [
+   "分層分析判讀"
+  ],
+  "pattern": "計算題",
+  "img": [
+   "figures/questions/k1151-14-24.webp"
+  ]
+ },
+ {
+  "id": "k1151-14-25",
+  "source": "1151 週考古",
+  "num": 25,
+  "chapter": "confounding",
+  "type": "mcq",
+  "stem": "About confounders and modifiers, which statement is correct?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Confounders can lie on the causal pathway between exposure and outcomes."
+   },
+   {
+    "k": "B",
+    "t": "When identifying a potential modifier, one should adjust for it in the models."
+   },
+   {
+    "k": "C",
+    "t": "Determining confounders is critical, as we want to target high-risk populations and conduct public health interventions."
+   },
+   {
+    "k": "D",
+    "t": "Both confounders and modifiers may be data-driven."
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "(A) 錯：在因果路徑上的是中介因子。\n(B) 錯：修飾因子要分層報告，不是調整掉。\n(C) 錯：找高危險族群、做公衛介入是**交互作用（相加模式）**的意義，不是干擾。\n(D) 對：講義「選干擾因子」三種方式：先驗知識（文獻）、**data-driven**（變項篩選、估計值改變多少）、DAG；修飾因子也可以由資料探索。",
+  "topics": [
+   "干擾 vs 交互作用"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "new-cf-01",
+  "source": "模擬新題",
+  "num": 1,
+  "chapter": "confounding",
+  "type": "mcq",
+  "stem": "某病例對照研究探討暴露 E 與疾病 D，crude OR＝1.95。依年齡（<40、≥40）分層後，兩層的 OR 都是 1.0。下列解讀何者正確？",
+  "options": [
+   {
+    "k": "A",
+    "t": "年齡是修飾因子，應分層報告"
+   },
+   {
+    "k": "B",
+    "t": "年齡造成正向干擾，E 與 D 實際上沒有關聯"
+   },
+   {
+    "k": "C",
+    "t": "年齡造成負向干擾，低估了 E 與 D 的關聯"
+   },
+   {
+    "k": "D",
+    "t": "年齡造成質性干擾，關聯方向相反"
+   },
+   {
+    "k": "E",
+    "t": "年齡是中介因子，不應調整"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "兩層都是 1.0 → 同質、沒有交互作用；crude 1.95 遠離虛無值、校正後回到 1.0 → crude **高估** → **正向干擾**。講義例 1：對照組 80% 小於 40 歲，而年長者暴露比例較高（50% vs 10%），年齡同時和暴露、疾病有關。年齡不可能是中介因子（暴露不會改變年齡），老師特別舉這個例子說明第 3 個條件要靠生物學判斷。",
+  "topics": [
+   "干擾的方向"
+  ],
+  "pattern": "判讀題"
+ },
+ {
+  "id": "new-cf-02",
+  "source": "模擬新題",
+  "num": 2,
+  "chapter": "confounding",
+  "type": "mcq",
+  "stem": "某研究 crude RR＝0.5，依某第三因子分層後兩層的 RR 都是 0.35。關於這個第三因子，下列何者正確？",
+  "options": [
+   {
+    "k": "A",
+    "t": "正向干擾，crude 高估了保護作用"
+   },
+   {
+    "k": "B",
+    "t": "負向干擾，crude 低估了保護作用"
+   },
+   {
+    "k": "C",
+    "t": "沒有干擾，因為兩者都小於 1"
+   },
+   {
+    "k": "D",
+    "t": "交互作用，應分層報告"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "保護作用要用**降低的百分比**想（老師的建議）：crude 0.5 ＝ 降低 50%；校正後 0.35 ＝ 降低 65%。校正後效果更強 → crude 把效果往虛無值拉 → **負向干擾（underestimate）**。\n講義表：0.5 → 0.85 是正向干擾（crude 高估保護）；0.5 → 0.35 是負向干擾。",
+  "topics": [
+   "干擾的方向"
+  ],
+  "pattern": "判讀題"
+ },
+ {
+  "id": "new-cf-03",
+  "source": "模擬新題",
+  "num": 3,
+  "chapter": "confounding",
+  "type": "mcq",
+  "stem": "某研究 crude OR＝4.8，依第三因子分層後兩層 OR 分別為 11.9 與 1.1。下列何者最適當？",
+  "options": [
+   {
+    "k": "A",
+    "t": "正向干擾，應報告校正後 OR"
+   },
+   {
+    "k": "B",
+    "t": "負向干擾，應報告校正後 OR"
+   },
+   {
+    "k": "C",
+    "t": "交互作用明顯，應分層報告，此時干擾與否不重要"
+   },
+   {
+    "k": "D",
+    "t": "沒有干擾也沒有交互作用"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "兩層差很多（11.9 vs 1.1）→ 異質 → **優先考慮交互作用**，分層報告各層的 OR。crude 4.8 落在兩層之間，這時再談干擾沒有意義（講義：strong interaction, confounding irrelevant）。若 crude 不在兩層之間（如兩層 1.0、1.9，crude 4.0），才是干擾與交互作用可能同時存在。",
+  "topics": [
+   "分層分析判讀"
+  ],
+  "pattern": "判讀題"
+ },
+ {
+  "id": "new-cf-04",
+  "source": "模擬新題",
+  "num": 4,
+  "chapter": "confounding",
+  "type": "short",
+  "stem": "講義例題：抽菸與石綿暴露對肺癌的風險（incidence）：\n\n| 抽菸 ＼ 石綿 | 無 | 有 |\n|---|---|---|\n| 無 | 0.0011 | 0.0067 |\n| 有 | 0.0095 | 0.0450 |\n\n分別以相加模式與相乘模式評估抽菸與石綿暴露的交互作用。",
+  "options": [],
+  "answer": [],
+  "answerText": "相加：Observed 0.0439 > Expected 0.0140 → 正向（協同）；相乘：Observed RR 40.9 < Expected 52.62 → 負向（拮抗）",
+  "explain": "**相加模式**（cohort 才能用 incidence）：\n- 抽菸單獨＝0.0095 − 0.0011＝0.0084；石綿單獨＝0.0067 − 0.0011＝0.0056\n- Expected＝0.0084 + 0.0056＝**0.0140**；Observed＝0.0450 − 0.0011＝**0.0439** → 相加模式下**正向（協同）交互作用**。\n（RR 版：39.9 > 7.64 + 5.09 ＝ 12.73，結論相同。）\n\n**相乘模式**：RR10＝8.64、RR01＝6.09、RR11＝40.9。Expected＝8.64 × 6.09＝**52.62** > Observed **40.9** → 相乘模式下**負向（拮抗）交互作用**。\n\n兩種模式結論不同是可能的。相加模式較接近生物交互作用與公衛意義（可找出高危險族群），相乘模式在迴歸裡放乘積項就能檢定，較常見；老師自己兩種都報告。",
+  "topics": [
+   "相加模式",
+   "相乘模式"
+  ],
+  "pattern": "計算題"
+ },
+ {
+  "id": "new-cf-05",
+  "source": "模擬新題",
+  "num": 5,
+  "chapter": "confounding",
+  "type": "mcq",
+  "stem": "病例對照研究：只抽菸 OR＝1.79、只喝酒 OR＝1.29、抽菸又喝酒 OR＝5.52（皆以兩者皆無為參考）。下列何者正確？",
+  "options": [
+   {
+    "k": "A",
+    "t": "相加模式協同、相乘模式拮抗"
+   },
+   {
+    "k": "B",
+    "t": "相加模式拮抗、相乘模式協同"
+   },
+   {
+    "k": "C",
+    "t": "相加與相乘模式皆為協同"
+   },
+   {
+    "k": "D",
+    "t": "病例對照研究無法評估相加模式"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "相加（用 OR 代替 RR）：Observed 5.52 − 1＝**4.52**；Expected (1.79 − 1) + (1.29 − 1)＝**1.08** → 協同。\n相乘：Observed **5.52**；Expected 1.79 × 1.29＝**2.31** → 協同。\n(D) 錯：沒有 incidence 不能用發生率差算，但有 OR 就可以用 (OR − 1) 的方式評估相加模式。",
+  "topics": [
+   "相加模式",
+   "相乘模式"
+  ],
+  "pattern": "計算題"
+ },
+ {
+  "id": "new-cf-06",
+  "source": "模擬新題",
+  "num": 6,
+  "chapter": "confounding",
+  "type": "mcq",
+  "stem": "關於干擾的控制方法，下列配對何者錯誤？",
+  "options": [
+   {
+    "k": "A",
+    "t": "隨機分派：只能用在介入性研究，且需要夠大的樣本數"
+   },
+   {
+    "k": "B",
+    "t": "限制：簡單，但可能有殘留干擾且限制外推性"
+   },
+   {
+    "k": "C",
+    "t": "配對：被配對的變項仍可做後續的交互作用分析"
+   },
+   {
+    "k": "D",
+    "t": "分層分析：不需要模型假設，但分太多層時細格可能為 0"
+   },
+   {
+    "k": "E",
+    "t": "多變項迴歸：可同時控制很多變項，但需符合模型假設"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "配對變項在病例與對照間被拉成一樣，**不能再評估它的效應，也不能拿它做分層或交互作用分析**；分析時要一路用條件式邏輯斯迴歸把配對包在一起。\n其他都是講義與老師列的優缺點：隨機分派可同時平衡已知與未知干擾，但只限介入性研究、樣本要大；分層分析遇到連續變項必須切點，範圍太寬仍有殘留干擾。",
+  "topics": [
+   "控制干擾：設計階段",
+   "控制干擾：分析階段"
+  ],
+  "pattern": "選錯誤／否定題"
+ }
+]
