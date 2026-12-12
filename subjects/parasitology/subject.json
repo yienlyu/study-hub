@@ -125,7 +125,8 @@
         "protozoa-lab",
         "arthropod-lab",
         "mixed-ova",
-        "confusables"
+        "confusables",
+        "confusables-ova"
       ]
     },
     {
@@ -368,11 +369,20 @@
     },
     {
       "id": "confusables",
-      "title": "易混淆蟲與蟲卵",
-      "en": "Lab Confusables · Look-alike Specimens & Ova",
+      "title": "易混淆蟲體（跑台）",
+      "en": "Lab Confusables · Look-alike Specimens",
       "teacher": "實驗課",
       "week": "W3–W14 實驗課",
-      "pill": "跑台＋混合蟲卵",
+      "pill": "跑台 12/14",
+      "slides": true
+    },
+    {
+      "id": "confusables-ova",
+      "title": "易混淆蟲卵（混合蟲卵）",
+      "en": "Lab Confusables · Look-alike Ova",
+      "teacher": "實驗課",
+      "week": "W3–W14 實驗課",
+      "pill": "混合蟲卵 12/16–17",
       "slides": true
     }
   ],
