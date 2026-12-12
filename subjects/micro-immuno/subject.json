@@ -16,7 +16,8 @@
     "data/questions-newfinal.json",
     "data/questions-quiz.json",
     "data/questions-class.json",
-    "data/questions-style.json"
+    "data/questions-style.json",
+    "data/questions-k112.json"
   ],
   "groups": [
     {
@@ -640,6 +641,12 @@
     {
       "key": "k106",
       "label": "106 期中考古",
+      "kind": "exam",
+      "pill": "line"
+    },
+    {
+      "key": "k112",
+      "label": "112 週考古",
       "kind": "exam",
       "pill": "line"
     },

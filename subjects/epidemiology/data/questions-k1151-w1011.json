@@ -1,0 +1,1277 @@
+[
+ {
+  "id": "k1151-10-01",
+  "source": "1151 週考古",
+  "num": 1,
+  "chapter": "ecologic-cross",
+  "type": "mcq",
+  "stem": "橫斷面研究（cross-sectional study）較適合研究下列哪一種危險因子與疾病的關係？",
+  "options": [
+   {
+    "k": "A",
+    "t": "B 型肝炎表面抗原帶原與肝癌"
+   },
+   {
+    "k": "B",
+    "t": "嚼食檳榔與口腔癌"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "橫斷面研究在同一時間點同時量暴露與疾病，沒有時間縱深，無法確認誰先誰後。\n\n- (A) HBsAg 帶原到肝癌要經過數十年潛伏，必須追蹤時序，適合世代研究。\n- (B) 嚼檳榔是長期、持續的習慣，調查當下的暴露狀態大致能代表過去，較適合用橫斷面研究看關聯。",
+  "topics": [
+   "橫斷面研究的適用情境"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k1151-10-02",
+  "source": "1151 週考古",
+  "num": 2,
+  "chapter": "ecologic-cross",
+  "type": "short",
+  "stem": "選取病例組（cases）的兩個主要來源中：(1) 成本低、代表性低的來源是？(2) 成本高、代表性高的來源是？",
+  "options": [],
+  "answer": [],
+  "answerText": "(1) 醫院 (2) 社區",
+  "explain": "醫院病人好收案、便宜又快，但會上醫院的人和一般族群不同（較嚴重、較有醫療資源），容易有選擇偏差；社區抽樣需要大量人力與時間，成本高，但較能代表整個族群。",
+  "topics": [
+   "病例來源"
+  ],
+  "pattern": "填充題"
+ },
+ {
+  "id": "k1151-10-03",
+  "source": "1151 週考古",
+  "num": 3,
+  "chapter": "ecologic-cross",
+  "type": "short",
+  "stem": "代謝症候群（metabolic syndrome）的核心病因是？",
+  "options": [],
+  "answer": [],
+  "answerText": "胰島素阻抗（insulin resistance）",
+  "explain": "代謝症候群的核心是胰島素阻抗，常合併腹部肥胖、血糖上升、高血壓、三酸甘油酯上升、HDL 下降。內臟脂肪增加會加重胰島素阻抗，兩者互相惡化。",
+  "topics": [
+   "代謝症候群"
+  ],
+  "pattern": "填充題"
+ },
+ {
+  "id": "k1151-10-04",
+  "source": "1151 週考古",
+  "num": 4,
+  "chapter": "ecologic-cross",
+  "type": "mcq",
+  "stem": "The figure below shows the correlation between dietary fat intake and breast cancer by country. Which of the following statements best describes this figure?",
+  "options": [
+   {
+    "k": "A",
+    "t": "The straight line indicates there is no correlation between dietary fat intake and breast cancer"
+   },
+   {
+    "k": "B",
+    "t": "Individual women who have diets high in fat are at an increased risk for breast cancer"
+   },
+   {
+    "k": "C",
+    "t": "There is very little variation in the incidence rate of breast cancer when examined by country"
+   },
+   {
+    "k": "D",
+    "t": "There is a strong positive correlation between dietary fat intake and breast cancer incidence"
+   },
+   {
+    "k": "E",
+    "t": "There is a causal relationship between dietary fat intake and breast cancer"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "各國的點從左下往右上分布、迴歸線斜率為正 → 國家層級的強正相關。\n\n- (A) 斜率明顯不為零，不是「沒有相關」。\n- (B) 把國家層級的關聯套到個別女性身上，就是生態謬誤（ecological fallacy）。\n- (C) 各國發生率從約 50 到 240／10 萬，差異很大。\n- (E) 生態相關不能證明因果，可能還有其他干擾因子。",
+  "topics": [
+   "生態研究判讀",
+   "生態謬誤"
+  ],
+  "pattern": "判讀題",
+  "img": [
+   "figures/questions/k1151-10-04.webp"
+  ]
+ },
+ {
+  "id": "k1151-10-06",
+  "source": "1151 週考古",
+  "num": 6,
+  "chapter": "ecologic-cross",
+  "type": "mcq",
+  "stem": "You are planning to carry out a cross-sectional study. Which of the following situations is best suited for this type of study design?",
+  "options": [
+   {
+    "k": "A",
+    "t": "rare exposure, common disease"
+   },
+   {
+    "k": "B",
+    "t": "rare exposure, rare disease"
+   },
+   {
+    "k": "C",
+    "t": "common exposure, common disease"
+   },
+   {
+    "k": "D",
+    "t": "common exposure, rare disease"
+   },
+   {
+    "k": "E",
+    "t": "None of the above"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "橫斷面研究是一次性的「快照」，只能抓到調查當下的人；暴露或疾病只要有一邊罕見，樣本裡就湊不到足夠的人數分析。所以最適合常見暴露 × 常見疾病。\n\n對照記：罕見疾病 → 病例對照；罕見暴露 → 世代研究。",
+  "topics": [
+   "各研究設計的適用情境"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k1151-10-07",
+  "source": "1151 週考古",
+  "num": 7,
+  "chapter": "ecologic-cross",
+  "type": "mcq",
+  "stem": "Ecologic fallacy refers to:",
+  "options": [
+   {
+    "k": "A",
+    "t": "Examining correlations of exposure and outcomes rather than time trends"
+   },
+   {
+    "k": "B",
+    "t": "Ascribing the characteristics of a group to every individual in that group"
+   },
+   {
+    "k": "C",
+    "t": "Assessing outcome in large groups rather than in many small groups"
+   },
+   {
+    "k": "D",
+    "t": "Assessing exposure in large groups rather than in many small groups"
+   },
+   {
+    "k": "E",
+    "t": "Failure to examine temporal relationships between exposures and outcomes"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "生態謬誤：把群體層級觀察到的關聯，直接套用到群體中的每一個人。例如「高脂飲食國家乳癌率高」不代表該國每個吃高脂的女性風險都高。其他選項都不是生態謬誤的定義。",
+  "topics": [
+   "生態謬誤"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k1151-11-f1",
+  "source": "1151 週考古",
+  "num": 1,
+  "chapter": "cohort-cc",
+  "type": "short",
+  "stem": "不論個人配對（individual matching）或頻率配對（frequency matching），病例對照研究採用配對最主要的理由是？",
+  "options": [],
+  "answer": [],
+  "answerText": "讓干擾因子在病例組與對照組的作用一致（控制干擾）",
+  "explain": "配對讓兩組在年齡、性別等可能的干擾因子上分布相同，比較出的差異才能歸因於要研究的暴露。注意：不能拿要研究的暴露本身去配對，否則兩組暴露會被拉成一樣。",
+  "topics": [
+   "配對"
+  ],
+  "pattern": "填充題"
+ },
+ {
+  "id": "k1151-11-f2",
+  "source": "1151 週考古",
+  "num": 2,
+  "chapter": "cohort-cc",
+  "type": "short",
+  "stem": "觀察型流行病學三種主要研究設計，各舉一個最主要的缺點：(1) 世代研究 (2) 病例對照研究 (3) 生態研究",
+  "options": [],
+  "answer": [],
+  "answerText": "(1) 追蹤漏失（loss to follow-up） (2) 回憶偏差（recall bias） (3) 生態謬誤（ecological fallacy）",
+  "explain": "(1) 世代研究要長期追蹤，失聯或退出若與疾病有關就會造成偏差。\n(2) 病例對照研究要受試者回憶過去暴露，病人往往回想得比對照更仔細。\n(3) 生態研究以族群為單位，不知道個人的暴露與疾病是否落在同一人身上。",
+  "topics": [
+   "研究設計的缺點"
+  ],
+  "pattern": "填充題"
+ },
+ {
+  "id": "k1151-11-f3",
+  "source": "1151 週考古",
+  "num": 3,
+  "chapter": "cohort-cc",
+  "type": "short",
+  "stem": "Framingham Study 主要研究何種疾病？",
+  "options": [],
+  "answer": [],
+  "answerText": "心血管疾病（cardiovascular disease）",
+  "explain": "Framingham Heart Study 1948 年起追蹤麻州 Framingham 鎮 5,209 位居民，是第一個大型心血管疾病世代研究，高血壓、膽固醇、抽菸等「危險因子」的概念就是從這裡來的。它選的是一個界定明確的族群，而不是先依暴露分組。",
+  "topics": [
+   "Framingham Study"
+  ],
+  "pattern": "填充題"
+ },
+ {
+  "id": "k1151-11-m1",
+  "source": "1151 週考古",
+  "num": 1,
+  "chapter": "cohort-cc",
+  "type": "mcq",
+  "stem": "配合題：請選出下列描述對應的研究設計。\n\nIn this study, the investigator selects a group of exposed individuals and a group of non-exposed individuals and follows up both groups to compare the incidence of disease in the two groups.",
+  "options": [
+   {
+    "k": "A",
+    "t": "Cohort study"
+   },
+   {
+    "k": "B",
+    "t": "Case-control study"
+   },
+   {
+    "k": "C",
+    "t": "Cross sectional study"
+   },
+   {
+    "k": "D",
+    "t": "Ecological study"
+   },
+   {
+    "k": "E",
+    "t": "Randomized trials"
+   },
+   {
+    "k": "F",
+    "t": "Nested case-control study"
+   },
+   {
+    "k": "G",
+    "t": "Case cohort study"
+   },
+   {
+    "k": "H",
+    "t": "Case cross over study"
+   },
+   {
+    "k": "I",
+    "t": "Case only study"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "依暴露與否分組、往後追蹤、比較發生率 → 世代研究（有因找果）。",
+  "topics": [
+   "研究設計辨識"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "k1151-11-m2",
+  "source": "1151 週考古",
+  "num": 2,
+  "chapter": "cohort-cc",
+  "type": "mcq",
+  "stem": "配合題：請選出下列描述對應的研究設計。\n\nThis study design is useful when the risk factor/exposure is transient. For example, cell phone use or sleep disturbances are transitory occurrences.",
+  "options": [
+   {
+    "k": "A",
+    "t": "Cohort study"
+   },
+   {
+    "k": "B",
+    "t": "Case-control study"
+   },
+   {
+    "k": "C",
+    "t": "Cross sectional study"
+   },
+   {
+    "k": "D",
+    "t": "Ecological study"
+   },
+   {
+    "k": "E",
+    "t": "Randomized trials"
+   },
+   {
+    "k": "F",
+    "t": "Nested case-control study"
+   },
+   {
+    "k": "G",
+    "t": "Case cohort study"
+   },
+   {
+    "k": "H",
+    "t": "Case cross over study"
+   },
+   {
+    "k": "I",
+    "t": "Case only study"
+   }
+  ],
+  "answer": [
+   "H"
+  ],
+  "explain": "暴露短暫、結果急性發作 → case-crossover：只收病例，用同一人事件前的「危險期」與較早的「對照期」比較，自己當自己的對照。",
+  "topics": [
+   "研究設計辨識",
+   "Case-crossover"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "k1151-11-m3",
+  "source": "1151 週考古",
+  "num": 3,
+  "chapter": "cohort-cc",
+  "type": "mcq",
+  "stem": "配合題：請選出下列描述對應的研究設計。\n\nThis study design is often used when the exposure of interest is difficult or expensive to obtain and when the outcome is rare. Using previously collected data and obtaining additional measurements of exposures from available bio-specimens, the investigator compares the exposure frequencies in cases and controls.",
+  "options": [
+   {
+    "k": "A",
+    "t": "Cohort study"
+   },
+   {
+    "k": "B",
+    "t": "Case-control study"
+   },
+   {
+    "k": "C",
+    "t": "Cross sectional study"
+   },
+   {
+    "k": "D",
+    "t": "Ecological study"
+   },
+   {
+    "k": "E",
+    "t": "Randomized trials"
+   },
+   {
+    "k": "F",
+    "t": "Nested case-control study"
+   },
+   {
+    "k": "G",
+    "t": "Case cohort study"
+   },
+   {
+    "k": "H",
+    "t": "Case cross over study"
+   },
+   {
+    "k": "I",
+    "t": "Case only study"
+   }
+  ],
+  "answer": [
+   "F"
+  ],
+  "explain": "在既有世代裡，等病例發生時，從當時仍在風險中的人抽對照，再拿保存的檢體量暴露 → 巢式病例對照（nested case-control）。省下替整個世代測暴露的花費，又保有前瞻收集資料、時序清楚的優點。",
+  "topics": [
+   "研究設計辨識",
+   "Nested case-control"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "k1151-11-m4",
+  "source": "1151 週考古",
+  "num": 4,
+  "chapter": "cohort-cc",
+  "type": "mcq",
+  "stem": "配合題：請選出下列描述對應的研究設計。\n\nThis study design is used to identify interactions between the effects of genetic and environmental factors on a disease. This design estimates statistical interactions on the multiplicative scale under the assumption genetic and environmental factors are independent within the population.",
+  "options": [
+   {
+    "k": "A",
+    "t": "Cohort study"
+   },
+   {
+    "k": "B",
+    "t": "Case-control study"
+   },
+   {
+    "k": "C",
+    "t": "Cross sectional study"
+   },
+   {
+    "k": "D",
+    "t": "Ecological study"
+   },
+   {
+    "k": "E",
+    "t": "Randomized trials"
+   },
+   {
+    "k": "F",
+    "t": "Nested case-control study"
+   },
+   {
+    "k": "G",
+    "t": "Case cohort study"
+   },
+   {
+    "k": "H",
+    "t": "Case cross over study"
+   },
+   {
+    "k": "I",
+    "t": "Case only study"
+   }
+  ],
+  "answer": [
+   "I"
+  ],
+  "explain": "只收病例、不收對照，在「基因與環境在族群中彼此獨立」的假設下估計兩者的相乘交互作用 → case-only study。",
+  "topics": [
+   "研究設計辨識"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "k1151-11-m5",
+  "source": "1151 週考古",
+  "num": 5,
+  "chapter": "cohort-cc",
+  "type": "mcq",
+  "stem": "配合題：請選出下列描述對應的研究設計。\n\nA scientist investigated the relationship between metabolic syndrome (MetS) and C-reactive protein (CRP). He recruited all volunteer adult participants who underwent a comprehensive health checkup at a Medical University Hospital in 2010. Cases of MetS were defined according to the NCEP ATP III criteria. Finally, he recruited 300 MetS cases and 700 non-MetS controls in the study. The CRP level was determined in the blood collected at the recruitment. What is the study design used by the scientist?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Cohort study"
+   },
+   {
+    "k": "B",
+    "t": "Case-control study"
+   },
+   {
+    "k": "C",
+    "t": "Cross sectional study"
+   },
+   {
+    "k": "D",
+    "t": "Ecological study"
+   },
+   {
+    "k": "E",
+    "t": "Randomized trials"
+   },
+   {
+    "k": "F",
+    "t": "Nested case-control study"
+   },
+   {
+    "k": "G",
+    "t": "Case cohort study"
+   },
+   {
+    "k": "H",
+    "t": "Case cross over study"
+   },
+   {
+    "k": "I",
+    "t": "Case only study"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "雖然題目用了 cases／controls 的字眼，但研究者是收一次健檢的所有人，同一時間點判定 MetS 並抽血量 CRP，沒有先依疾病選人再回溯暴露，也沒有追蹤 → 橫斷面研究。陷阱就在用字。",
+  "topics": [
+   "研究設計辨識"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "k1151-11-01",
+  "source": "1151 週考古",
+  "num": 1,
+  "chapter": "cohort-cc",
+  "type": "mcq",
+  "stem": "A major problem resulting from the lack of randomization in a cohort study is:",
+  "options": [
+   {
+    "k": "A",
+    "t": "The possibility that a factor that led to the exposure, rather than the exposure itself, might have caused the disease"
+   },
+   {
+    "k": "B",
+    "t": "The possibility that a greater proportion of people in the study may have been exposed"
+   },
+   {
+    "k": "C",
+    "t": "The possibility that a smaller proportion of people in the study may have been exposed"
+   },
+   {
+    "k": "D",
+    "t": "That, without randomization, the study may take longer to carry out"
+   },
+   {
+    "k": "E",
+    "t": "Planned crossover is more likely"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "世代研究的暴露是受試者「自己選的」，沒有隨機分派，暴露組和非暴露組可能在其他因素上就不同；真正造成疾病的可能是「導致他去暴露的那個因素」，也就是干擾。",
+  "topics": [
+   "世代研究 vs 隨機試驗",
+   "干擾"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k1151-11-03",
+  "source": "1151 週考古",
+  "num": 3,
+  "chapter": "cohort-cc",
+  "type": "mcq",
+  "stem": "Which one is a wrong description about cohort study?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Incidence can be estimated"
+   },
+   {
+    "k": "B",
+    "t": "Large samples should be needed"
+   },
+   {
+    "k": "C",
+    "t": "Rare disease can be explored"
+   },
+   {
+    "k": "D",
+    "t": "Study subjects are exposed and non-exposed people"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "罕見疾病在世代裡可能根本等不到幾個病例，要用病例對照研究。\n\n- (A) 追蹤一群沒病的人，可以直接算發生率。\n- (B) 要等到夠多人發病，樣本通常很大。\n- (D) 依暴露與否分組。",
+  "topics": [
+   "世代研究的特徵"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "k1151-11-04",
+  "source": "1151 週考古",
+  "num": 4,
+  "chapter": "cohort-cc",
+  "type": "mcq",
+  "stem": "Which one is an important selection bias about cohort study?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Recall bias"
+   },
+   {
+    "k": "B",
+    "t": "Losses to follow up"
+   },
+   {
+    "k": "C",
+    "t": "Quality of diagnosis"
+   },
+   {
+    "k": "D",
+    "t": "Masking of exposure status of study subjects during disease diagnosis"
+   },
+   {
+    "k": "E",
+    "t": "All of the above"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "追蹤漏失是世代研究最主要的偏差來源；失聯者若與暴露、疾病都有關，留下來的人就不再能代表原本的世代。\n\n- (A) 回憶偏差主要在病例對照研究，屬資訊偏差。\n- (C)(D) 診斷品質、診斷時是否知道暴露狀態，都是資訊偏差的問題，不是選擇偏差。",
+  "topics": [
+   "世代研究的偏差"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k1151-11-05",
+  "source": "1151 週考古",
+  "num": 5,
+  "chapter": "cohort-cc",
+  "type": "mcq",
+  "stem": "Cohort study is suitable for which of the following conditions?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Common exposure and common disease"
+   },
+   {
+    "k": "B",
+    "t": "Common exposure and rare disease"
+   },
+   {
+    "k": "C",
+    "t": "Rare exposure and common disease"
+   },
+   {
+    "k": "D",
+    "t": "Rare exposure and rare disease"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "世代研究從暴露出發，可以刻意去找罕見暴露的人（例如特定職業）來追蹤；但結果必須常見，才等得到足夠病例。病例對照研究則相反：適合罕見疾病。",
+  "topics": [
+   "各研究設計的適用情境"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k1151-11-06",
+  "source": "1151 週考古",
+  "num": 6,
+  "chapter": "cohort-cc",
+  "type": "mcq",
+  "stem": "Retrospective cohort studies are characterized by all of the following except:",
+  "options": [
+   {
+    "k": "A",
+    "t": "The study groups are exposed and non-exposed"
+   },
+   {
+    "k": "B",
+    "t": "Incidence rates may be computed"
+   },
+   {
+    "k": "C",
+    "t": "The required sample size is smaller than that needed for a prospective cohort study"
+   },
+   {
+    "k": "D",
+    "t": "The required sample size is similar to that needed for a prospective cohort study"
+   },
+   {
+    "k": "E",
+    "t": "They are useful for rare exposures"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "回溯性（非同時性）世代研究只是用既有紀錄把起點拉回過去，設計邏輯和前瞻性世代研究相同，需要的樣本數也相近；它省的是時間和錢，不是樣本數。所以 (C) 錯、(D) 對。",
+  "topics": [
+   "回溯性世代研究"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "k1151-11-07",
+  "source": "1151 週考古",
+  "num": 7,
+  "chapter": "cohort-cc",
+  "type": "mcq",
+  "stem": "Which is the most potentially biased in the cohort study?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Diagnosis criteria is changing according to time"
+   },
+   {
+    "k": "B",
+    "t": "Recall bias for past exposures"
+   },
+   {
+    "k": "C",
+    "t": "Temporality is difficult to judge"
+   },
+   {
+    "k": "D",
+    "t": "Belong to observational study, not an experimental design"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "世代研究追蹤時間長，期間若診斷標準改變（例如高血壓、糖尿病的切點），前後判定的病例就不可比。\n\n- (B) 回憶偏差是病例對照研究的問題。\n- (C) 世代研究先有暴露再看疾病，時序反而最清楚。\n- (D) 是研究性質，不是偏差。",
+  "topics": [
+   "世代研究的偏差"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k1151-11-09",
+  "source": "1151 週考古",
+  "num": 9,
+  "chapter": "cohort-cc",
+  "type": "mcq",
+  "stem": "In a cohort study, the advantage of starting by selecting a defined population for study before any of its members become exposed, rather than starting by selecting exposed and unexposed individuals, is that:",
+  "options": [
+   {
+    "k": "A",
+    "t": "The study can be completed more rapidly"
+   },
+   {
+    "k": "B",
+    "t": "A number of outcomes can be studied simultaneously"
+   },
+   {
+    "k": "C",
+    "t": "A number of exposures can be studied simultaneously"
+   },
+   {
+    "k": "D",
+    "t": "The study will cost less to carry out"
+   },
+   {
+    "k": "E",
+    "t": "A and D"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "先選定一個界定明確的族群（如 Framingham）再看每個人有哪些暴露，就能同時研究很多種暴露（血壓、膽固醇、抽菸……）。如果一開始就依某個暴露挑人，研究就綁定在那一個暴露上。\n\n(B) 多種結果在兩種起點都能同時研究，不是這個設計特有的優點；(A)(D) 也沒有因此變快或變便宜。",
+  "topics": [
+   "世代研究的起點",
+   "Framingham Study"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k1151-11-11",
+  "source": "1151 週考古",
+  "num": 11,
+  "chapter": "cohort-cc",
+  "type": "mcq",
+  "stem": "Residents of three villages with three different types of water supply were asked to participate in a survey to identify cholera carriers. Because several cholera deaths had occurred recently, virtually everyone present at the time underwent examination. The proportion of residents in each village who were carriers was computed and compared. What is the proper classification for this study?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Cross-sectional study"
+   },
+   {
+    "k": "B",
+    "t": "Case-control study"
+   },
+   {
+    "k": "C",
+    "t": "Concurrent cohort study"
+   },
+   {
+    "k": "D",
+    "t": "Nonconcurrent cohort study"
+   },
+   {
+    "k": "E",
+    "t": "Experimental study"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "一次檢查當時在場的所有人，比較各村的帶原比例（盛行率），沒有追蹤、也沒有依疾病選人 → 橫斷面研究。",
+  "topics": [
+   "研究設計辨識"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k1151-11-12",
+  "source": "1151 週考古",
+  "num": 12,
+  "chapter": "cohort-cc",
+  "type": "mcq",
+  "stem": "Which of the following is a case-control study?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Study of past mortality or morbidity trends to permit estimates of the occurrence of disease in the future"
+   },
+   {
+    "k": "B",
+    "t": "Analysis of previous research in different places and under different circumstances to permit the establishment of hypotheses based on cumulative knowledge of all known factors"
+   },
+   {
+    "k": "C",
+    "t": "Obtaining histories and other information from a group of known cases and from a comparison group to determine the relative frequency of a characteristic or exposure under study"
+   },
+   {
+    "k": "D",
+    "t": "Study of the incidence of cancer in men who have quit smoking"
+   },
+   {
+    "k": "E",
+    "t": "Both A and C"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "從已知病例與對照組蒐集過去病史，比較兩組暴露的相對頻率 → 病例對照研究的定義。\n\n- (A) 用過去趨勢預測未來，是描述性研究。\n- (B) 整合過去研究，是統合分析。\n- (D) 追蹤戒菸者的癌症發生率，是世代研究。",
+  "topics": [
+   "研究設計辨識"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k1151-11-13",
+  "source": "1151 週考古",
+  "num": 13,
+  "chapter": "cohort-cc",
+  "type": "mcq",
+  "stem": "In a study begun in 1965, a group of 3,000 adults in Baltimore were asked about alcohol consumption. The occurrence of cases of cancer between 1981 and 1995 was studied in this group. This is an example of:",
+  "options": [
+   {
+    "k": "A",
+    "t": "A cross-sectional study"
+   },
+   {
+    "k": "B",
+    "t": "A concurrent cohort study"
+   },
+   {
+    "k": "C",
+    "t": "A retrospective cohort study"
+   },
+   {
+    "k": "D",
+    "t": "A clinical trial"
+   },
+   {
+    "k": "E",
+    "t": "A case-control study"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "1965 年研究開始時就問暴露，之後再看 1981–1995 年的癌症發生 → 暴露在先、往後追蹤結果，而且起點就是研究開始的時間，是同時性（前瞻性）世代研究。",
+  "topics": [
+   "研究設計辨識"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k1151-11-15",
+  "source": "1151 週考古",
+  "num": 15,
+  "chapter": "cohort-cc",
+  "type": "mcq",
+  "stem": "The physical examination records of the entire incoming freshman class of 1935 at the University of Minnesota were examined in 1977 to see if their recorded height and weight at the time of admission to the university was related to the development of coronary heart disease by 1986. This is an example of:",
+  "options": [
+   {
+    "k": "A",
+    "t": "A cross-sectional study"
+   },
+   {
+    "k": "B",
+    "t": "A case-control study"
+   },
+   {
+    "k": "C",
+    "t": "A concurrent cohort study"
+   },
+   {
+    "k": "D",
+    "t": "A retrospective cohort study"
+   },
+   {
+    "k": "E",
+    "t": "An experimental study"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "研究在 1977 年才開始，回頭用 1935 年的入學體檢紀錄當暴露，再看到 1986 年的冠心病 → 用過去紀錄定義世代，是回溯性（非同時性）世代研究。仍然是依暴露分組、比較發生率，不是病例對照。",
+  "topics": [
+   "研究設計辨識",
+   "回溯性世代研究"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k1151-11-16",
+  "source": "1151 週考古",
+  "num": 16,
+  "chapter": "cohort-cc",
+  "type": "mcq",
+  "stem": "In a case-control study, which of the following is wrong?",
+  "options": [
+   {
+    "k": "A",
+    "t": "The proportion of cases with the exposure is compared with the proportion of controls with the exposure"
+   },
+   {
+    "k": "B",
+    "t": "Disease rates are compared for people with the factor of interest and for people without the factor of interest"
+   },
+   {
+    "k": "C",
+    "t": "The investigator may choose to have multiple comparison groups"
+   },
+   {
+    "k": "D",
+    "t": "Recall bias is a potential problem"
+   },
+   {
+    "k": "E",
+    "t": "Controls were matched for age and gender to cases generally"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "比較「有暴露者與無暴露者的疾病率」是世代研究；病例對照研究比的是病例組與對照組「有暴露的比例」（即 (A)）。\n\n(E) 對照常依年齡、性別與病例配對，是正確描述。原共筆提到舊考古答案給 (E)，但依題意應選 (B)。",
+  "topics": [
+   "病例對照研究的特徵"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "k1151-11-17",
+  "source": "1151 週考古",
+  "num": 17,
+  "chapter": "cohort-cc",
+  "type": "mcq",
+  "stem": "In which one of the following types of study designs does a subject serve as his own control?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Prospective cohort study"
+   },
+   {
+    "k": "B",
+    "t": "Retrospective cohort study"
+   },
+   {
+    "k": "C",
+    "t": "Case-cohort study"
+   },
+   {
+    "k": "D",
+    "t": "Case-crossover study"
+   },
+   {
+    "k": "E",
+    "t": "Case-control study"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "Case-crossover 只收病例，比較同一人在事件前「危險期」與較早「對照期」的暴露，個人自己當自己的對照，年齡、基因等固定特質自動配對。",
+  "topics": [
+   "Case-crossover"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k1151-11-18",
+  "source": "1151 週考古",
+  "num": 18,
+  "chapter": "cohort-cc",
+  "type": "mcq",
+  "stem": "Ecologic fallacy（生態謬誤）refers to:",
+  "options": [
+   {
+    "k": "A",
+    "t": "Assessing exposure in large groups rather than in many small groups"
+   },
+   {
+    "k": "B",
+    "t": "Assessing outcome in large groups rather than in many small groups"
+   },
+   {
+    "k": "C",
+    "t": "Ascribing the characteristics of a group to every individual in that group"
+   },
+   {
+    "k": "D",
+    "t": "Examining correlations of exposure and outcomes rather than time trends"
+   },
+   {
+    "k": "E",
+    "t": "Failure to examine temporal relationships between exposures and outcomes"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "生態謬誤＝把群體的特徵套到群體裡每個人身上（以偏概全）。和 W10 第 7 題同概念、選項順序不同。",
+  "topics": [
+   "生態謬誤"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k1151-11-19",
+  "source": "1151 週考古",
+  "num": 19,
+  "chapter": "cohort-cc",
+  "type": "mcq",
+  "stem": "Which study is the most unlikely to prove the causality?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Community trial"
+   },
+   {
+    "k": "B",
+    "t": "Cohort study"
+   },
+   {
+    "k": "C",
+    "t": "Case-control study"
+   },
+   {
+    "k": "D",
+    "t": "Case-crossover study"
+   },
+   {
+    "k": "E",
+    "t": "Ecological study"
+   },
+   {
+    "k": "F",
+    "t": "Cross sectional study"
+   }
+  ],
+  "answer": [
+   "E"
+  ],
+  "explain": "生態研究只有群體層級的暴露與疾病資料，不知道暴露的人是不是就是發病的人，還有生態謬誤，在這些設計中最難推論因果。證據力大致是：試驗 > 世代 > 病例對照 > 橫斷面 > 生態研究。",
+  "topics": [
+   "研究設計與因果推論"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k1151-11-20",
+  "source": "1151 週考古",
+  "num": 20,
+  "chapter": "cohort-cc",
+  "type": "mcq",
+  "stem": "In epidemiology study, the laboratory investigator who performed the assays usually is blinded to the hypothesis of the study. What is the bias that the investigator wants to eliminate?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Selection bias"
+   },
+   {
+    "k": "B",
+    "t": "Interviewer bias"
+   },
+   {
+    "k": "C",
+    "t": "Surveillance bias"
+   },
+   {
+    "k": "D",
+    "t": "Observer bias"
+   },
+   {
+    "k": "E",
+    "t": "Recall bias"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "做檢驗、判讀結果的人如果知道研究假說或受試者分組，可能不自覺地往預期方向判讀 → 觀察者偏差（observer bias）。讓他不知道假說（盲化）就是為了消除它。\n\n- (B) 訪談者偏差是問問題的人造成的。\n- (C) 監視偏差是某組被檢查得比較仔細。\n- (E) 回憶偏差來自受試者。",
+  "topics": [
+   "資訊偏差",
+   "盲化"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k1151-11-21",
+  "source": "1151 週考古",
+  "num": 21,
+  "chapter": "cohort-cc",
+  "type": "mcq",
+  "stem": "A research group reported that for a given age-group, incidence rates were consistently higher for all outcomes (non-fatal complications as well as mortality) in subjects with longer compared to those with shorter duration of diabetes. This pattern was most evident in the 60-69-year-old. Incidence of microvascular outcomes was much greater among those with longer duration of diabetes compared to those with shorter duration. Which study design did they use?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Case-control study"
+   },
+   {
+    "k": "B",
+    "t": "Cohort study"
+   },
+   {
+    "k": "C",
+    "t": "Cross sectional study"
+   },
+   {
+    "k": "D",
+    "t": "Case cross over study"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "依暴露（糖尿病病程長短）分組，比較之後各種結果（併發症、死亡）的發生率（incidence），而且同時看多種結果 → 世代研究。病例對照和橫斷面都算不出發生率。",
+  "topics": [
+   "研究設計辨識"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k1151-11-22",
+  "source": "1151 週考古",
+  "num": 22,
+  "chapter": "cohort-cc",
+  "type": "mcq",
+  "stem": "A researcher wants to investigate if tea consumption (assessed by a biomarker for tea metabolism) increases the risk of CHD. He uses a case-control study to answer this question. CHD is rare in younger people. Which two groups are best to enroll and compare for this purpose?",
+  "options": [
+   {
+    "k": "A",
+    "t": "The group of CHD cases and a group of those who do not have CHD individually matched to the cases for tea metabolism biomarker"
+   },
+   {
+    "k": "B",
+    "t": "The group of CHD cases and a group of those who do not develop CHD, matched for age"
+   },
+   {
+    "k": "C",
+    "t": "The group of CHD cases and a group of those who do not have CHD frequency matched to the cases for tea metabolism biomarker"
+   },
+   {
+    "k": "D",
+    "t": "A random sample of those who drink tea and a random sample of those who do not drink tea, matched for age"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "病例對照研究要比 CHD 病例與非 CHD 對照，並依年齡配對（年齡是 CHD 的強干擾因子，題目也提示年輕人少有 CHD），再比較兩組的茶代謝標記。\n\n- (A)(C) 拿要研究的暴露本身去配對，兩組暴露被拉成一樣，就什麼都看不到了。\n- (D) 依喝不喝茶選人，是世代研究的做法。",
+  "topics": [
+   "配對",
+   "病例對照研究的設計"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k1151-11-23",
+  "source": "1151 週考古",
+  "num": 23,
+  "chapter": "cohort-cc",
+  "type": "mcq",
+  "stem": "一項研究持續觀察 1,400 名無肺癌者 5 年，其中 700 名抽菸者有 70 位罹患肺癌，另 700 名不抽菸者中有 26 位罹患肺癌。這屬於下列哪一種研究法？",
+  "options": [
+   {
+    "k": "A",
+    "t": "世代研究"
+   },
+   {
+    "k": "B",
+    "t": "病例對照研究"
+   },
+   {
+    "k": "C",
+    "t": "生態研究"
+   },
+   {
+    "k": "D",
+    "t": "橫斷式研究"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "從沒有病的人出發、依暴露（抽菸）分組、往後追蹤 5 年看誰發病 → 前瞻性世代研究。",
+  "topics": [
+   "研究設計辨識"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k1151-11-24",
+  "source": "1151 週考古",
+  "num": 24,
+  "chapter": "cohort-cc",
+  "type": "mcq",
+  "stem": "承上題，根據資訊以及研究設計，何者為估計抽菸與肺癌最適合的關聯性指標？",
+  "options": [
+   {
+    "k": "A",
+    "t": "危險對比值（Odds Ratio, OR）"
+   },
+   {
+    "k": "B",
+    "t": "危險比（Risk Ratio, RR）"
+   },
+   {
+    "k": "C",
+    "t": "盛行率比（Prevalence Ratio, PR）"
+   },
+   {
+    "k": "D",
+    "t": "相關係數（Correlation Coefficient）"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "世代研究可以直接算兩組的發生率，所以用 RR：(70/700) ÷ (26/700) = 10% ÷ 3.7% ≈ 2.7。病例對照用 OR、橫斷面用 PR、生態研究用相關係數。",
+  "topics": [
+   "關聯性指標的選擇"
+  ],
+  "pattern": "計算題"
+ },
+ {
+  "id": "k1151-11-25",
+  "source": "1151 週考古",
+  "num": 25,
+  "chapter": "cohort-cc",
+  "type": "mcq",
+  "stem": "A case-control study is characterized by:",
+  "options": [
+   {
+    "k": "A",
+    "t": "It is most expensive compared with most other epidemiologic study designs"
+   },
+   {
+    "k": "B",
+    "t": "Persons with the exposure are compared with persons without the exposure"
+   },
+   {
+    "k": "C",
+    "t": "Incidence rates may be computed directly"
+   },
+   {
+    "k": "D",
+    "t": "Multiple effects of a single exposure can be assessed"
+   },
+   {
+    "k": "E",
+    "t": "Assessment of past exposure may be biased"
+   }
+  ],
+  "answer": [
+   "E"
+  ],
+  "explain": "病例對照要回溯過去暴露，有回憶偏差等資訊偏差。\n\n- (A) 它相對便宜。\n- (B) 比的是病例與對照，不是有無暴露者。\n- (C) 無法直接算發生率，只能算 OR。\n- (D) 一個暴露的多種結果是世代研究的優點；病例對照則能看一種疾病的多種病因。",
+  "topics": [
+   "病例對照研究的特徵"
+  ],
+  "pattern": "選正確／單一概念題"
+ }
+]

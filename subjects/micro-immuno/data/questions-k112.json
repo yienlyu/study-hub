@@ -1,0 +1,746 @@
+[
+ {
+  "id": "k112-w9-01",
+  "source": "112 週考古",
+  "section": "病毒的結構、複製與分類",
+  "num": 1,
+  "chapter": "viruses",
+  "type": "mcq",
+  "stem": "Most virus range in size from_____ to______.",
+  "options": [
+   {
+    "k": "A",
+    "t": "20 to 300 cm"
+   },
+   {
+    "k": "B",
+    "t": "20 to 300 mm"
+   },
+   {
+    "k": "C",
+    "t": "20 to 300 nm"
+   },
+   {
+    "k": "D",
+    "t": "20 to 300 μm"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "病毒是奈米等級（約 20–300 nm），大多 < 200 nm，要用電子顯微鏡才看得到；細菌則是 μm 等級。",
+  "topics": [
+   "病毒大小"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k112-w9-02",
+  "source": "112 週考古",
+  "section": "病毒的結構、複製與分類",
+  "num": 2,
+  "chapter": "viruses",
+  "type": "mcq",
+  "stem": "All of the following pertain to（關於）viral envelopes, EXCEPT______.",
+  "options": [
+   {
+    "k": "A",
+    "t": "They are gained as a virus leaves the host cell membrane"
+   },
+   {
+    "k": "B",
+    "t": "They contain special viral protein"
+   },
+   {
+    "k": "C",
+    "t": "They help the virus particle attach to the host"
+   },
+   {
+    "k": "D",
+    "t": "They are located between the viral capsid and nucleic acid"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "有套膜病毒由內而外：核酸 → 蛋白質外殼（capsid）→ 套膜。套膜在最外層，不會夾在 capsid 和核酸之間。\n\n(A) 出芽時帶走宿主膜；(B) 膜上嵌有病毒醣蛋白；(C) 醣蛋白負責吸附宿主受體。",
+  "topics": [
+   "病毒套膜"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "k112-w9-03",
+  "source": "112 週考古",
+  "section": "病毒的結構、複製與分類",
+  "num": 3,
+  "chapter": "viruses",
+  "type": "mcq",
+  "stem": "All of the following are the characteristic of virus EXCEPT______.",
+  "options": [
+   {
+    "k": "A",
+    "t": "Viruses lack an ATP generating mechanism"
+   },
+   {
+    "k": "B",
+    "t": "Viruses lack transcriptional machinery (Ribosome, tRNA…)"
+   },
+   {
+    "k": "C",
+    "t": "Human pathogenic viruses have their own DNA or RNA as their nucleic acid, but not both"
+   },
+   {
+    "k": "D",
+    "t": "Poliovirus may incorporate some RNA polymerases within the viral particle, so that they can replicate their viral components without uncoating"
+   },
+   {
+    "k": "E",
+    "t": "Virus capsids made from subunits called capsomeres"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "(D) 兩處錯：poliovirus 是 (＋)RNA 病毒，基因體本身就能當 mRNA，顆粒裡不帶聚合酶；而且任何病毒都要先脫殼（uncoating），核酸露出來才能開始合成病毒成分。\n\n其餘都是病毒的基本特徵：沒有產生 ATP 的系統、沒有核糖體、只有 DNA 或 RNA 其中一種、capsid 由 capsomere 組成。",
+  "topics": [
+   "病毒的基本特徵"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "k112-w9-04",
+  "source": "112 週考古",
+  "section": "病毒的結構、複製與分類",
+  "num": 4,
+  "chapter": "viruses",
+  "type": "mcq",
+  "stem": "Which of the following would be the first step in biosynthesis of a virus with a (－) strand of RNA after uncoating？",
+  "options": [
+   {
+    "k": "A",
+    "t": "Translate viral protein from the viral (－) strand of RNA"
+   },
+   {
+    "k": "B",
+    "t": "Synthesis of the (＋) strand RNA from viral genomic (－) RNA directly"
+   },
+   {
+    "k": "C",
+    "t": "Synthesis of (－) strand RNA from the viral genomic RNA directly"
+   },
+   {
+    "k": "D",
+    "t": "Transcription of viral mRNA from the (－) strand of RNA"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "(－)RNA 不能直接當 mRNA，脫殼後第一步是用病毒自帶的 RdRp，以 (－) 基因體為模板做出 (＋) 股 RNA（也就是 mRNA），之後才能轉譯。\n\n- (A) (－) 股不能直接轉譯。\n- (C) 從 (－) 直接做 (－) 不可能，模板只能產生互補股。\n\n⚠️ (D)「從 (－) 股轉錄 mRNA」其實和 (B) 是同一件事（mRNA 就是 (＋) 股），病毒學上也稱為 transcription。答案卡給 (B)；原共筆說「轉錄只限 DNA → mRNA」所以 (D) 錯，這個理由不正確。考試若兩個都出現，依答案卡選 (B)。",
+  "topics": [
+   "(－)RNA 病毒的複製"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k112-w9-05",
+  "source": "112 週考古",
+  "section": "病毒的結構、複製與分類",
+  "num": 5,
+  "chapter": "viruses",
+  "type": "mcq",
+  "stem": "All of the following are characteristics of virus except：",
+  "options": [
+   {
+    "k": "A",
+    "t": "Viruses lacked of ATP generating mechanism"
+   },
+   {
+    "k": "B",
+    "t": "Viruses lack transcriptional machinery (Ribosome, tRNA…)"
+   },
+   {
+    "k": "C",
+    "t": "Human pathogenic viruses have their own DNA or RNA as their nucleic acid, but not both"
+   },
+   {
+    "k": "D",
+    "t": "RNA viruses need host cell to supply RNA polymerase, energy, and nucleoside for viral genomic RNA replication"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "宿主細胞沒有「以 RNA 為模板複製 RNA」的酵素，所以 RNA 病毒一定自己編碼 RNA-dependent RNA polymerase（RdRp）。能量和核苷酸原料才是宿主提供的。",
+  "topics": [
+   "病毒的基本特徵",
+   "RdRp"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "k112-w9-06",
+  "source": "112 週考古",
+  "section": "病毒的結構、複製與分類",
+  "num": 6,
+  "chapter": "viruses",
+  "type": "mcq",
+  "stem": "The event that occurs in bacteriophage multiplication but does not occur in animal virus replication：",
+  "options": [
+   {
+    "k": "A",
+    "t": "Adsorption to the host cell"
+   },
+   {
+    "k": "B",
+    "t": "Injection of viral nucleic acid into the host cell"
+   },
+   {
+    "k": "C",
+    "t": "Replication of viral nucleic acid"
+   },
+   {
+    "k": "D",
+    "t": "Host cell translational of virus enzymes and capsid proteins"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "噬菌體吸附後把核酸「注射」進細菌，蛋白質外殼留在外面；動物病毒是整顆進入細胞（胞吞或膜融合），進去後才脫殼。吸附、核酸複製、用宿主核糖體轉譯則兩者都有。",
+  "topics": [
+   "噬菌體 vs 動物病毒"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k112-w9-07",
+  "source": "112 週考古",
+  "section": "病毒的結構、複製與分類",
+  "num": 7,
+  "chapter": "viruses",
+  "type": "mcq",
+  "stem": "下列何者為判定立克次體（Rickettsia）是細菌並非病毒的原因？",
+  "options": [
+   {
+    "k": "A",
+    "t": "很小，可以通過過濾膜（Millipore membrane）"
+   },
+   {
+    "k": "B",
+    "t": "只能在活細胞內繁殖"
+   },
+   {
+    "k": "C",
+    "t": "具有核醣體"
+   },
+   {
+    "k": "D",
+    "t": "繁殖過程中，會先解體，進入隱蝕期（Eclipse period）"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "病毒沒有核糖體，細菌有；立克次體有核糖體，所以是細菌。\n\n- (A)(B) 立克次體和病毒都很小、都是絕對細胞內寄生，無法區分。\n- (D) 隱蝕期是病毒特有；立克次體以二分裂法繁殖。",
+  "topics": [
+   "病毒 vs 細菌"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k112-w9-08",
+  "source": "112 週考古",
+  "section": "病毒的結構、複製與分類",
+  "num": 8,
+  "chapter": "viruses",
+  "type": "mcq",
+  "stem": "下列何者為單股、正極（＋）RNA 病毒的特徵？",
+  "options": [
+   {
+    "k": "A",
+    "t": "病毒核酸帶正電（Positive charge）"
+   },
+   {
+    "k": "B",
+    "t": "脫殼後，病毒核酸可直接複製（Replicate）病毒的基因體"
+   },
+   {
+    "k": "C",
+    "t": "脫殼後，病毒核酸可直接轉錄（Transcribe）病毒的mRNAs"
+   },
+   {
+    "k": "D",
+    "t": "脫殼後，病毒核酸可直接轉譯（Translate）病毒蛋白"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "「正極」指的是極性和 mRNA 相同，不是帶正電。(＋)RNA 基因體脫殼後就能直接被宿主核糖體轉譯，先做出 RdRp 等蛋白；複製基因體要先有 RdRp 和 (－) 股中間體，所以不是第一步。",
+  "topics": [
+   "(＋)RNA 病毒"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k112-w9-09",
+  "source": "112 週考古",
+  "section": "病毒的結構、複製與分類",
+  "num": 9,
+  "chapter": "viruses",
+  "type": "mcq",
+  "stem": "病毒於寄主細胞內繁殖中，在寄主細胞內找不到具感染性病毒微粒的是哪一個時期？",
+  "options": [
+   {
+    "k": "A",
+    "t": "吸附與傳入期（Penetration）"
+   },
+   {
+    "k": "B",
+    "t": "病毒核苷酸複製期（Viral genome replication）"
+   },
+   {
+    "k": "C",
+    "t": "裝配期（Assemble）"
+   },
+   {
+    "k": "D",
+    "t": "釋出期（Release）"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "脫殼後到新病毒組裝完成前，細胞裡只有核酸和零散的病毒蛋白，沒有完整、具感染性的顆粒，這段稱為隱蝕期（eclipse period），核酸複製就落在這段。剛進入時那顆病毒尚未脫殼，裝配後與釋出時則已有新顆粒。",
+  "topics": [
+   "病毒複製週期",
+   "隱蝕期"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k112-w9-10",
+  "source": "112 週考古",
+  "section": "病毒的結構、複製與分類",
+  "num": 10,
+  "chapter": "viruses",
+  "type": "mcq",
+  "stem": "依序排列病毒的繁殖步驟：(1)病毒核酸複製 (2)病毒構造蛋白的合成 (3)病毒核酸複製酵素的合成 (4)病毒的脫殼",
+  "options": [
+   {
+    "k": "A",
+    "t": "(1) (2) (3) (4)"
+   },
+   {
+    "k": "B",
+    "t": "(4) (1) (2) (3)"
+   },
+   {
+    "k": "C",
+    "t": "(4) (3) (2) (1)"
+   },
+   {
+    "k": "D",
+    "t": "(4) (3) (1) (2)"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "脫殼 → 早期蛋白（複製用酵素、調控宿主的蛋白）→ 核酸複製 → 晚期蛋白（capsid 等結構蛋白）→ 組裝。結構蛋白要等核酸大量複製後才大量製造，剛好拿來包新的基因體。",
+  "topics": [
+   "病毒複製週期",
+   "早期與晚期蛋白"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k112-w9-11",
+  "source": "112 週考古",
+  "section": "病毒的結構、複製與分類",
+  "num": 11,
+  "chapter": "viruses",
+  "type": "mcq",
+  "stem": "WHO 在 1967 年宣布計劃消滅 smallpox，結果不到 10 年完全不再有自然感染 Smallpox 的病例，下列關於 Smallpox 可以被完全消滅的原因，何者不正確？",
+  "options": [
+   {
+    "k": "A",
+    "t": "此病毒的主要宿主只有人類"
+   },
+   {
+    "k": "B",
+    "t": "此病毒具有 Envelope，故不穩定，只能用近距離飛沫傳染"
+   },
+   {
+    "k": "C",
+    "t": "1798 年 Jenner 已發現牛痘疫苗可刺激人類產生足夠免疫反應對抗天花病毒"
+   },
+   {
+    "k": "D",
+    "t": "天花病毒毒性較強，感染天花病毒後，幾乎都會出現典型天花症狀，無帶菌者"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "天花能根除靠的是：只有人類宿主（沒有動物窩藏）、疫苗有效且交叉保護、感染幾乎都有明顯症狀（沒有無症狀帶原者，容易圍堵）。有套膜不是理由，流感、冠狀病毒也有套膜卻無法根除；而且天花除了飛沫，也能經接觸、污染物傳播（痘病毒對乾燥相對耐受）。",
+  "topics": [
+   "天花根除"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "k112-w9-12",
+  "source": "112 週考古",
+  "section": "病毒的結構、複製與分類",
+  "num": 12,
+  "chapter": "viruses",
+  "type": "mcq",
+  "stem": "下列有關病毒的描述何者錯誤？",
+  "options": [
+   {
+    "k": "A",
+    "t": "病毒有多種外觀形狀，有的呈卵圓形，有的呈多角形，有的呈桿狀"
+   },
+   {
+    "k": "B",
+    "t": "病毒的中心（Core）含 DNA or RNA，只會有一種核酸型式"
+   },
+   {
+    "k": "C",
+    "t": "病毒繁殖時，病毒核酸複製都在宿主細胞的細胞核（Nucleus）中進行"
+   },
+   {
+    "k": "D",
+    "t": "病毒繁殖時，病毒蛋白都在宿主細胞的細胞質（Cytoplasm）中製造"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "大致規則：DNA 病毒在細胞核複製（例外：痘病毒在細胞質）；RNA 病毒在細胞質複製（例外：流感等 orthomyxovirus、反轉錄病毒會進細胞核）。所以「都在細胞核」錯。蛋白質則一律由細胞質的核糖體製造。",
+  "topics": [
+   "病毒複製的位置"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "k112-w9-13",
+  "source": "112 週考古",
+  "section": "病毒的結構、複製與分類",
+  "num": 13,
+  "chapter": "viruses",
+  "type": "mcq",
+  "stem": "為探討 SARS 病毒來自何方，病毒學家曾分析 SARS 變異性較小的基因，並與其他冠狀病毒比較，結果發現 SARS 病毒確實為一新的冠狀病毒，請問被分析的基因片段最可能為 SARS 病毒的何種基因？",
+  "options": [
+   {
+    "k": "A",
+    "t": "核蛋白"
+   },
+   {
+    "k": "B",
+    "t": "RNA polymerase"
+   },
+   {
+    "k": "C",
+    "t": "膜醣蛋白"
+   },
+   {
+    "k": "D",
+    "t": "Matrix protein"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "RNA polymerase（RdRp）是病毒複製不可缺的酵素，功能受限、序列高度保留，最適合拿來比較親緣關係。表面醣蛋白（如 spike）要躲抗體，變異最大，不適合做親緣分析。",
+  "topics": [
+   "病毒分類",
+   "保留基因"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k112-w9-14",
+  "source": "112 週考古",
+  "section": "病毒的結構、複製與分類",
+  "num": 14,
+  "chapter": "viruses",
+  "type": "mcq",
+  "stem": "（＋）RNA virus 的核酸複製模板（Template）為何？",
+  "options": [
+   {
+    "k": "A",
+    "t": "Viral（＋）RNA"
+   },
+   {
+    "k": "B",
+    "t": "Viral RNA"
+   },
+   {
+    "k": "C",
+    "t": "Viral（－）RNA"
+   },
+   {
+    "k": "D",
+    "t": "Host RNA"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "(＋)RNA 病毒複製基因體時，先以入侵的 (＋) 基因體為模板做出 (－) 股中間體，再用 (－) 股大量複製新的 (＋) 基因體。答案卡取「最初的模板」＝病毒的 (＋)RNA。宿主 RNA 不會被當成模板。",
+  "topics": [
+   "(＋)RNA 病毒的複製"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k112-w9-15",
+  "source": "112 週考古",
+  "section": "病毒的結構、複製與分類",
+  "num": 15,
+  "chapter": "viruses",
+  "type": "mcq",
+  "stem": "下列何者為大多數 DNA virus 蛋白質合成的場所？",
+  "options": [
+   {
+    "k": "A",
+    "t": "細胞核"
+   },
+   {
+    "k": "B",
+    "t": "細胞質"
+   },
+   {
+    "k": "C",
+    "t": "細胞膜"
+   },
+   {
+    "k": "D",
+    "t": "粒線體"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "不論 DNA 或 RNA 病毒，蛋白質都由細胞質的核糖體轉譯。DNA 病毒在細胞核複製與轉錄，mRNA 出核後在細胞質轉譯。",
+  "topics": [
+   "病毒複製的位置"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k112-w9-16",
+  "source": "112 週考古",
+  "section": "病毒的結構、複製與分類",
+  "num": 16,
+  "chapter": "viruses",
+  "type": "mcq",
+  "stem": "下列何種病毒構造非由病毒基因所決定？",
+  "options": [
+   {
+    "k": "A",
+    "t": "Viral capsid"
+   },
+   {
+    "k": "B",
+    "t": "Glycoprotein spike of viral envelope"
+   },
+   {
+    "k": "C",
+    "t": "Phospholipid bilayer of viral envelope"
+   },
+   {
+    "k": "D",
+    "t": "M protein under viral envelope"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "套膜的磷脂雙層是出芽時從宿主細胞膜（或核膜、內質網膜）帶走的，不是病毒基因編碼的；capsid、套膜上的醣蛋白、套膜下的 M 蛋白都是病毒蛋白。",
+  "topics": [
+   "病毒套膜"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k112-w9-17",
+  "source": "112 週考古",
+  "section": "病毒的結構、複製與分類",
+  "num": 17,
+  "chapter": "viruses",
+  "type": "mcq",
+  "stem": "病毒的遺傳訊息（Genetic messages）位於？",
+  "options": [
+   {
+    "k": "A",
+    "t": "DNA only"
+   },
+   {
+    "k": "B",
+    "t": "DNA and RNA"
+   },
+   {
+    "k": "C",
+    "t": "RNA only"
+   },
+   {
+    "k": "D",
+    "t": "DNA or RNA"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "一種病毒只含 DNA 或 RNA 其中一種核酸，這也是和細菌（兩者都有）的區別之一。",
+  "topics": [
+   "病毒的基本特徵"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k112-w9-18",
+  "source": "112 週考古",
+  "section": "病毒的結構、複製與分類",
+  "num": 18,
+  "chapter": "viruses",
+  "type": "mcq",
+  "stem": "立克次體（Rickettsia）何種特性讓我們確認它是細菌而非病毒？",
+  "options": [
+   {
+    "k": "A",
+    "t": "絕對活細胞內寄生"
+   },
+   {
+    "k": "B",
+    "t": "立克次體的大小"
+   },
+   {
+    "k": "C",
+    "t": "複製方式"
+   },
+   {
+    "k": "D",
+    "t": "傳播方式"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "區分病毒與細菌的三大標準：繁殖方式（細菌二分裂；病毒經脫殼、隱蝕期、組裝的 one-step multiplication）、有無核糖體、是否同時含 DNA 與 RNA。立克次體以二分裂法繁殖 → 細菌。絕對細胞內寄生、大小、傳播方式都無法區分。",
+  "topics": [
+   "病毒 vs 細菌"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k112-w9-19",
+  "source": "112 週考古",
+  "section": "病毒的結構、複製與分類",
+  "num": 19,
+  "chapter": "viruses",
+  "type": "mcq",
+  "stem": "下列何者不是大部分 DNA 病毒的特性？",
+  "options": [
+   {
+    "k": "A",
+    "t": "DNA 病毒脫殼後須先製造 DNA 病毒的核酸複製酵素（DNA polymerase），才開始複製病毒 DNA"
+   },
+   {
+    "k": "B",
+    "t": "DNA 病毒須先製造病毒的轉錄酵素（Viral RNA Polymerase）才開始轉錄（Transcribe）病毒 mRNA"
+   },
+   {
+    "k": "C",
+    "t": "DNA 病毒利用宿主細胞核醣體、tRNA、胺基酸在宿主細胞質轉譯（Translate）病毒的蛋白質"
+   },
+   {
+    "k": "D",
+    "t": "DNA 病毒在宿主細胞進行完整病毒顆粒的裝配"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "大多數 DNA 病毒在細胞核裡直接用宿主的 RNA polymerase II 轉錄 mRNA，不需要自己的轉錄酵素。例外是在細胞質複製的痘病毒，必須自帶轉錄酵素。",
+  "topics": [
+   "DNA 病毒的複製"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "k112-w9-20",
+  "source": "112 週考古",
+  "section": "病毒的結構、複製與分類",
+  "num": 20,
+  "chapter": "viruses",
+  "type": "mcq",
+  "stem": "（＋）RNA virus uncoating 後，最先進行的合成反應為何？",
+  "options": [
+   {
+    "k": "A",
+    "t": "複製 viral（＋）RNA"
+   },
+   {
+    "k": "B",
+    "t": "複製 viral（—）RNA"
+   },
+   {
+    "k": "C",
+    "t": "轉錄（Transcribe）viral mRNA"
+   },
+   {
+    "k": "D",
+    "t": "轉譯（Translate）viral protein"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "(＋)RNA 基因體本身就是 mRNA，脫殼後先直接轉譯出蛋白（含 RdRp），有了 RdRp 才能做 (－) 股、再複製 (＋) 股。",
+  "topics": [
+   "(＋)RNA 病毒"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k112-w9-21",
+  "source": "112 週考古",
+  "section": "病毒的結構、複製與分類",
+  "num": 21,
+  "chapter": "viruses",
+  "type": "mcq",
+  "stem": "下列何種構造與病毒之穩定性（Stability）、是否可經糞口傳播（Oral-fecal infection）有密切關係？",
+  "options": [
+   {
+    "k": "A",
+    "t": "病毒的蛋白外衣"
+   },
+   {
+    "k": "B",
+    "t": "病毒的脂質外膜"
+   },
+   {
+    "k": "C",
+    "t": "病毒脂質外膜上的醣蛋白"
+   },
+   {
+    "k": "D",
+    "t": "病毒脂質外膜內的 M 蛋白"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "脂質套膜怕胃酸、膽汁、清潔劑與乾燥；有套膜的病毒較不穩定，多經呼吸道、血液、性接觸傳播，洗手就能破壞。能經糞口傳播的大多是無套膜病毒（picorna、calici、reo、adeno、hepatitis A／E）。",
+  "topics": [
+   "病毒套膜",
+   "糞口傳播"
+  ],
+  "pattern": "選正確／單一概念題"
+ }
+]
