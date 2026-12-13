@@ -2179,7 +2179,7 @@
    },
    {
     "k": "C",
-    "t": "如在患者組織切片中同時發現滋養體（trophozoites）及囊體（cysts），患者最可能是感染了棘阿米巴（Acanthamoeba spp.）"
+    "t": "如在患者組織切片中同時發現活動體（trophozoites）及囊體（cysts），患者最可能是感染了棘阿米巴（Acanthamoeba spp.）"
    },
    {
     "k": "D",
@@ -2239,7 +2239,7 @@
   "options": [
    {
     "k": "A",
-    "t": "大腸纖毛蟲（Balantidium coli）及梨形鞭毛蟲（Giardia lamblia）之滋養體（trophozoites）都具有兩個細胞核"
+    "t": "大腸纖毛蟲（Balantidium coli）及梨形鞭毛蟲（Giardia lamblia）之活動體（trophozoites）都具有兩個細胞核"
    },
    {
     "k": "B",
@@ -2281,7 +2281,7 @@
    },
    {
     "k": "C",
-    "t": "痢疾阿米巴（Entamoeba histolytica）的滋養體（trophozoites）會吞噬紅血球"
+    "t": "痢疾阿米巴（Entamoeba histolytica）的活動體（trophozoites）會吞噬紅血球"
    },
    {
     "k": "D",
@@ -2325,7 +2325,7 @@
   "answer": [
    "B"
   ],
-  "explain": "感染型（infective form）通常是囊體；看各原蟲囊體的核數：\n\n| 屬 | 種 | 感染型 | 核數 |\n|---|---|---|---|\n| *Entamoeba* | *histolytica* | 囊體 | **4** |\n| *Entamoeba* | *hartmanni* | 囊體 | **4** |\n| *Entamoeba* | *coli* | 囊體 | 8 |\n| *Iodamoeba* | *bütschlii* | 囊體 | 1 |\n| *Endolimax* | *nana* | 囊體 | **4** |\n| *Dientamoeba* | *fragilis* | 滋養體 | 2 |\n| *Giardia* | *lamblia* | 囊體 | **4** |\n\n【補充】雙核阿米巴（*Dientamoeba fragilis*）沒有鞭毛，但有 flagellate affinities，近年被歸為鞭毛蟲。沒有囊體期，住在大腸黏液腺，很少攝食紅血球，也沒在組織出現過；感染方式未明，推測可能跟著蟯蟲卵進入人體。",
+  "explain": "感染型（infective form）通常是囊體；看各原蟲囊體的核數：\n\n| 屬 | 種 | 感染型 | 核數 |\n|---|---|---|---|\n| *Entamoeba* | *histolytica* | 囊體 | **4** |\n| *Entamoeba* | *hartmanni* | 囊體 | **4** |\n| *Entamoeba* | *coli* | 囊體 | 8 |\n| *Iodamoeba* | *bütschlii* | 囊體 | 1 |\n| *Endolimax* | *nana* | 囊體 | **4** |\n| *Dientamoeba* | *fragilis* | 活動體（trophozoite） | 2 |\n| *Giardia* | *lamblia* | 囊體 | **4** |\n\n【補充】雙核阿米巴（*Dientamoeba fragilis*）沒有鞭毛，但有 flagellate affinities，近年被歸為鞭毛蟲。沒有囊體期，住在大腸黏液腺，很少攝食紅血球，也沒在組織出現過；感染方式未明，推測可能跟著蟯蟲卵進入人體。",
   "topics": [
    "阿米巴與腸腔道原蟲"
   ],
@@ -2413,7 +2413,7 @@
    },
    {
     "k": "B",
-    "t": "在膿瘍的中央採檢體，檢出其滋養體（trophozoites）的機會比較大"
+    "t": "在膿瘍的中央採檢體，檢出其活動體（trophozoites）的機會比較大"
    },
    {
     "k": "C",
@@ -2427,7 +2427,7 @@
   "answer": [
    "D"
   ],
-  "explain": "(A) 常發生在右葉\n(B) 通常會檢出囊體（Cyst），滋養體則很少見\n(C) Metronidazole",
+  "explain": "(A) 常發生在右葉\n(B) 通常會檢出囊體（Cyst），活動體（trophozoite）則很少見\n(C) Metronidazole",
   "topics": [
    "阿米巴與腸腔道原蟲"
   ],
@@ -2443,11 +2443,11 @@
   "options": [
    {
     "k": "A",
-    "t": "齒齦阿米巴（Entamoeba gingivalis）的滋養體（trophozoites）會吞噬紅血球"
+    "t": "齒齦阿米巴（Entamoeba gingivalis）的活動體（trophozoites）會吞噬紅血球"
    },
    {
     "k": "B",
-    "t": "嗜碘阿米巴（Iodamoeba butschlii）的滋養體具有一個很大的肝醣泡（glycogen vacuole）"
+    "t": "嗜碘阿米巴（Iodamoeba butschlii）的活動體（trophozoite）具有一個很大的肝醣泡（glycogen vacuole）"
    },
    {
     "k": "C",
@@ -3167,7 +3167,7 @@
   "answer": [
    "C"
   ],
-  "explain": "(C) 陰道滴蟲症是性傳染病，人傳人，生活史不經過貓科動物。\n(A) 正確，典型白帶呈黃綠色、泡沫狀；白色乳酪狀是白色念珠菌感染。\n(B) 正確，伴侶要同時治療。\n(D) 正確，陰道滴蟲沒有囊體期，感染型是滋養體（trophozoite）。\n※ 百十三版的 (A) 寫「白色乳酪狀」，會變成 (A)、(C) 都不正確；依百十四考古版改正選項。",
+  "explain": "(C) 陰道滴蟲症是性傳染病，人傳人，生活史不經過貓科動物。\n(A) 正確，典型白帶呈黃綠色、泡沫狀；白色乳酪狀是白色念珠菌感染。\n(B) 正確，伴侶要同時治療。\n(D) 正確，陰道滴蟲沒有囊體期，感染型是活動體（trophozoite）。\n※ 百十三版的 (A) 寫「白色乳酪狀」，會變成 (A)、(C) 都不正確；依百十四考古版改正選項。",
   "topics": [
    "阿米巴與腸腔道原蟲"
   ],
