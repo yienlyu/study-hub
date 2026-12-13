@@ -683,12 +683,15 @@
   // 誰能看由 public.private_access（user_id, subject, title）決定；RLS 只讓使用者讀到自己的列與被授權的檔案。
   // 沒登入或沒權限時 entries() 是空的，這些科目在網站上完全不存在。
   const PRIV_BUCKET = "private-subjects";
+  // 私人科目（台大碩班、丙組、USMLE）開關：false 時網站完全不載入；Supabase 檔案與權限不受影響
+  const PRIVATE_ENABLED = true;
   const Private = {
     list: null, // 已載入的 [{ id, private, title }]
     _p: null,
     entries() {
       if (this._p) return this._p;
       return (this._p = (async () => {
+        if (!PRIVATE_ENABLED) return (this.list = []);
         await Cloud.ready;
         if (!Cloud.sb || !Cloud.user) return (this.list = []);
         const { data, error } = await Cloud.sb
