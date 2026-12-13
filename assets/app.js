@@ -7412,11 +7412,16 @@
         : shuffle(
             Object.values(lab.taxa).filter((y) => y !== x && y.cyc?.[k]),
           ).map((y) => y.cyc[k]);
+    // 跟正解「也說得通」的時期不能當干擾（被囊幼蟲本身就是幼蟲、也在囊裡）
+    const CLASH = { 被囊幼蟲: ["囊體", "幼蟲"] };
+    const clash = Object.entries(CLASH)
+      .filter(([key]) => base(a).startsWith(key))
+      .flatMap(([, vs]) => vs);
     const seen = new Set([base(a)]);
     const wrong = [];
     for (const v of cand) {
       if (wrong.length >= 3) break;
-      if (seen.has(base(v))) continue;
+      if (seen.has(base(v)) || clash.some((c) => base(v).startsWith(c))) continue;
       seen.add(base(v));
       wrong.push(v);
     }
