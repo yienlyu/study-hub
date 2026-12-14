@@ -11,7 +11,8 @@
     "data/questions-kaogu.json",
     "data/questions-k114a.json",
     "data/questions-quiz.json",
-    "data/questions-new.json"
+    "data/questions-new.json",
+    "data/questions-tiku.json"
   ],
   "sources": [
     {
@@ -29,6 +30,12 @@
     {
       "key": "k109",
       "label": "109 實驗考古",
+      "kind": "exam",
+      "pill": "line"
+    },
+    {
+      "key": "tiku",
+      "label": "期末生化實題庫",
       "kind": "exam",
       "pill": "line"
     },
