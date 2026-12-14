@@ -84,7 +84,7 @@
   | **Substrate specificity site** | ATP 或 dATP | 促進 **UDP、CDP** 還原 |
   | | **dTTP** | 促進 **GDP** 還原 |
   | | **dGTP** | 促進 **ADP** 還原 |
-  - 百十四共筆另寫出抑制的一面：**dGTP** 促進 ADP、**抑制 CDP、UDP、GDP**；**dTTP** 促進 GDP、**抑制 CDP、UDP**；primary site 結合 **ATP 時 α、β 合併（開）**，結合 **dATP 時 α、β 分開或形成八聚體（關）**。反應機制（–SH 接電子形成 S–S，再由 glutaredoxin／thioredoxin 還原）老師說**看過即可、不太會考**。
+  - 百十四共筆另寫出抑制的一面：**dGTP** 促進 ADP、**抑制 CDP、UDP、GDP**；**dTTP** 促進 GDP、**抑制 CDP、UDP**；primary site 結合 **ATP 時 α、β 合併（開）**，結合 **dATP 時 α、β 分開或形成八聚體（關）**。反應機制（–SH 接電子形成 S–S，再由 glutaredoxin／thioredoxin 還原）老師說看過即可、不太會。
   - 設計目的是讓四種 dNTP 平衡：pyrimidine dNTP 太多 → dTTP 高 → 轉向還原 GDP → dGTP 高 → 轉向 ADP → **dATP 高就把整個酵素關掉**。
 - **dTMP（thymidylate）合成**：DNA 用 T 不用 U，T 的 de novo 路徑只走 deoxyribonucleotide。
   1. dCTP 去胺（deaminase）或 dUDP 磷酸化 → **dUTP** →（**dUTPase**）→ **dUMP**。
@@ -139,7 +139,7 @@
 | 藥物                                             | 標的                                   | 重點                                                                                                                                |
 | ------------------------------------------------ | -------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
 | **5-Fluorouracil（5-FU）**、5-fluorodeoxyuridine | **thymidylate synthase**               | 本身不是抑制劑（**prodrug**）：經 salvage 轉成 **FdUMP**（C5 多一個 F）→ 與酵素卡死、**mechanism-based inactivation（自殺性抑制）** |
-| **Methotrexate**                                 | **DHFR**（人）                         | folate 類似物、**競爭性抑制**（competitive inhibition）；親和力約為 DHF 的 **100 倍**                                                                         |
+| **Methotrexate**                                 | **DHFR**（人）                         | folate 類似物、**競爭性抑制**（competitive inhibition）；親和力約為 DHF 的 **100 倍**                                               |
 | **Aminopterin**                                  | DHFR                                   | 作用同 methotrexate                                                                                                                 |
 | **Trimethoprim**                                 | **細菌 DHFR**                          | 結合細菌酵素比哺乳類好約 **100,000 倍**；治療泌尿道、中耳炎（Hitchings、Elion 開發）                                                |
 | Pemetrexed（Alimta）、Tomudex、Thymitaq          | thymidylate synthase（葉酸輔酶類似物） | 百十三共筆補充                                                                                                                      |
