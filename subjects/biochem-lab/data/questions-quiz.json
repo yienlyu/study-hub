@@ -1020,31 +1020,31 @@
     "section": "protein quantification principle",
     "num": 6,
     "chapter": "protein-assay",
-    "stem": "根據講義中的 Bradford Assay 實驗範例，若加入 2 ul 的待測樣品進行反應後，透過標準曲線求得的濃度為 4.45 mg/ul，則原始單位濃度是多少？",
+    "stem": "講義的 Bradford assay 實驗範例：以 BSA 標準品作標準曲線（X 軸＝BSA 量 µg、Y 軸＝吸光值），得回歸式 y = 0.0309x + 0.0028。取 2 µL 待測樣品（＋48 µL 水＋200 µL Bradford reagent）反應後測得 OD = 0.14，代回回歸式得 x ≈ 4.45 µg。則待測樣品的原始濃度是多少？",
     "type": "mcq",
     "options": [
       {
         "k": "A",
-        "t": "2.225 mg/ul"
+        "t": "2.225 µg/µL"
       },
       {
         "k": "B",
-        "t": "1.1125 mg/ul"
+        "t": "1.1125 µg/µL"
       },
       {
         "k": "C",
-        "t": "8.90 mg/ul"
+        "t": "8.90 µg/µL"
       },
       {
         "k": "D",
-        "t": "4.45 mg/ul"
+        "t": "4.45 µg/µL"
       }
     ],
     "answer": [
       "A"
     ],
     "pattern": "計算題",
-    "explain": "根據實驗數據處理說明，計算出的數值需除以樣品加入量（2 \\mul）才是原始單位的真實濃度。\n\n📍 protein-assay 章 Bradford assay 與標準曲線。",
+    "explain": "x = (0.14 − 0.0028) / 0.0309 ≈ 4.45，單位是 **µg**（X 軸是 BSA 的量，不是濃度）。這 4.45 µg 來自 2 µL 樣品，所以濃度 ＝ 4.45 µg ÷ 2 µL ＝ **2.225 µg/µL**。B 是多除一次 2，C 是誤乘 2，D 是忘了除以樣品體積。\n\n📍 protein-assay 章「4. 本次實驗：Bradford assay」講義範例。",
     "topics": [
       "蛋白質定量"
     ]
