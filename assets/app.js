@@ -393,7 +393,7 @@
       (meta.questionFiles || []).map((f) => get(f).catch(() => [])),
     );
     const questions = lists.flat();
-    // 題組：「承上題…」接在同檔前一題後面；「（題組 a–b）」開頭相同的連續題目同一組。
+    // 題組：「承上題…」「Continued.」「[Group X, continued]」接在同檔前一題後面；「（題組 a–b）」開頭相同的連續題目同一組。
     // q.grp = 組頭 id，groups[組頭] = 依原順序的整組題目。隨機出題時整組一起出、順序不變。
     const groups = {};
     for (const list of lists) {
@@ -407,6 +407,9 @@
         const join =
           prev &&
           (/^承上題/.test(body) ||
+            // 英文題組：「Continued.」開頭，或「[Group A, continued]」（前面可有配分）
+            /^continued\b/i.test(body) ||
+            /^(\([^)]*\)\s*)?\[[^\]]*,\s*continued\]/i.test(body) ||
             (tag && tag === prev._tag) ||
             (cur && pre && cur[2] === pre[2] && +cur[1] === +pre[1] + 1));
         if (join) {
