@@ -84,7 +84,7 @@
   | **Substrate specificity site** | ATP 或 dATP | 促進 **UDP、CDP** 還原 |
   | | **dTTP** | 促進 **GDP** 還原 |
   | | **dGTP** | 促進 **ADP** 還原 |
-  - 百十四共筆另寫出抑制的一面：**dGTP** 促進 ADP、**抑制 CDP、UDP、GDP**；**dTTP** 促進 GDP、**抑制 CDP、UDP**；primary site 結合 **ATP 時 α、β 合併（開）**，結合 **dATP 時 α、β 分開或形成八聚體（關）**。反應機制（–SH 接電子形成 S–S，再由 glutaredoxin／thioredoxin 還原）老師說看過即可、不太會。
+  - 百十四共筆另寫出抑制的一面：**dGTP** 促進 ADP、**抑制 CDP、UDP、GDP**；**dTTP** 促進 GDP、**抑制 CDP、UDP**；primary site 結合 **ATP 時 α、β 合併（開）**，結合 **dATP 時 α、β 分開或形成八聚體（關）**。反應機制（–SH 接電子形成 S–S，再由 glutaredoxin／thioredoxin 還原）老師說看過即可、不太會考。
   - 設計目的是讓四種 dNTP 平衡：pyrimidine dNTP 太多 → dTTP 高 → 轉向還原 GDP → dGTP 高 → 轉向 ADP → **dATP 高就把整個酵素關掉**。
 - **dTMP（thymidylate）合成**：DNA 用 T 不用 U，T 的 de novo 路徑只走 deoxyribonucleotide。
   1. dCTP 去胺（deaminase）或 dUDP 磷酸化 → **dUTP** →（**dUTPase**）→ **dUMP**。
