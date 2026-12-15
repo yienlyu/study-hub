@@ -10585,7 +10585,32 @@
       alive = false;
       clearInterval(tick);
       removeEventListener("sh:cloud", onCloud);
-      if (ch) Cloud.sb?.removeChannel(ch);
+      document.removeEventListener("visibilitychange", onVis);
+      disconnect();
+    };
+    // 分頁藏到背景超過 30 秒就斷開即時連線（沒人看時不讓資料庫一直輪詢）；切回來重新連線並補上漏掉的留言
+    const HIDE_MS = 30e3;
+    let hideT = 0,
+      hiddenAt = 0;
+    const disconnect = () => {
+      clearTimeout(hideT);
+      const c = ch;
+      ch = null;
+      if (c) Cloud.sb?.removeChannel(c);
+    };
+    const onVis = () => {
+      clearTimeout(hideT);
+      if (document.hidden) {
+        hiddenAt = Date.now();
+        hideT = setTimeout(disconnect, HIDE_MS);
+        return;
+      }
+      // 手機背景分頁的計時器可能沒跑，所以也看實際藏了多久
+      const away = hiddenAt && Date.now() - hiddenAt > HIDE_MS;
+      hiddenAt = 0;
+      if (ch && !away && !failed) return;
+      disconnect();
+      connect();
     };
     const noTable = (m) =>
       /board_messages/.test(m) || /exist|schema cache/.test(m);
@@ -10771,8 +10796,19 @@
       }
       paintCompose();
       addEventListener("sh:cloud", onCloud);
-      ch = sb
-        .channel(`board-${++boardSeq}`)
+      document.addEventListener("visibilitychange", onVis);
+      // 「幾分鐘前」每分鐘更新
+      tick = setInterval(paint, 60e3);
+      connect();
+      if (document.hidden) onVis();
+    })();
+    async function connect() {
+      const sb = Cloud.sb;
+      failed = false;
+      const c = (ch = sb.channel(`board-${++boardSeq}`));
+      // 重新連線前就有的留言：這次沒載到的代表已被刪除（或超出載入範圍）
+      const old = [...msgs.keys()];
+      c
         .on(
           "postgres_changes",
           { event: "INSERT", schema: "public", table: "board_messages" },
@@ -10799,7 +10835,7 @@
           },
         )
         .subscribe((st) => {
-          if (failed) return;
+          if (failed || c !== ch) return;
           status.textContent =
             st === "SUBSCRIBED"
               ? "即時連線中"
@@ -10808,14 +10844,12 @@
                 : "連線中⋯";
           status.classList.toggle("live", st === "SUBSCRIBED");
         });
-      // 「幾分鐘前」每分鐘更新
-      tick = setInterval(paint, 60e3);
       const { data, error } = await sb
         .from("board_messages")
         .select("*")
         .order("id", { ascending: false })
         .limit(limit);
-      if (!alive) return;
+      if (!alive || c !== ch) return;
       if (error) {
         failed = true;
         status.classList.remove("live");
@@ -10824,6 +10858,7 @@
           : `載入失敗：${error.message}`;
         return;
       }
+      for (const id of old) msgs.delete(id);
       for (const m of data) msgs.set(m.id, m);
       paint();
       if (data.length) {
@@ -10834,11 +10869,12 @@
             "message_id",
             data.map((m) => m.id),
           );
-        if (!alive) return;
-        for (const r of rs || []) addReact(r, true);
-        if (rs?.length) paint();
+        if (!alive || c !== ch || !rs) return;
+        reacts.clear();
+        for (const r of rs) addReact(r, true);
+        paint();
       }
-    })();
+    }
     return cleanup;
   }
   async function pageBoard() {
