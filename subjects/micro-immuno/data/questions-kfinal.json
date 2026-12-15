@@ -6309,7 +6309,7 @@
     "num": 6,
     "chapter": "filo-reo-bunya-arena",
     "type": "mcq",
-    "stem": "Arenavirdae, Bunyavirdae, and Filoviridae are virus with .",
+    "stem": "Arenavirdiae, Bunyaviridae, and Filoviridae are virus with .",
     "options": [
       {
         "k": "A",
@@ -8696,13 +8696,9 @@
         "t": "For discovery of dendritic cells"
       }
     ],
-    "answer": [
-      "E"
-    ],
+    "answer": ["E"],
     "explain": "（113 考古組詳解）\nProfessor Ralph M. Steinman 獲得 2011 年諾貝爾生理醫學獎的一半獎項，以表揚他在「發現樹突細胞和其在後天免疫中的作用」所作的貢獻",
-    "topics": [
-      "免疫療法"
-    ],
+    "topics": ["免疫療法"],
     "pattern": "選正確／單一概念題",
     "note": "原檔「免疫療法」第 4 題（出題老師林秋烽）。"
   },
@@ -8736,13 +8732,9 @@
         "t": "None of the above"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（113 考古組詳解）\n活化的 T 細胞（Effector T cell）表面會出現 PD-1 分子，而癌細胞表面會表達 PD-L1，當 PD-L1與 PD-1 結合時，會對活化的 T 細胞產生負向抑制的訊息，讓 T 細胞無法殺死癌細胞。因此，利用抗體遮蔽掉 PD-L1 或 PD-1，阻止兩者結合，能作為抵抗癌症的一種方法。活化的 T 細胞會開始轉錄、轉譯出 CTLA-4，而當 CTLA-4 與抗原呈現細胞上的 B7（CD80+CD86）作用時，產生負向抑制的訊息，使活化的 T 細胞漸漸失能、凋亡，屬於免疫系統的正常調控。而當利用抗體遮蔽掉 CTLA-4 時，能延長活化的 T 細胞存活時間，提升免疫力，對抗癌細胞",
-    "topics": [
-      "免疫療法"
-    ],
+    "topics": ["免疫療法"],
     "pattern": "選正確／單一概念題",
     "note": "原檔「免疫療法」第 6 題（出題老師林秋烽）。"
   },
@@ -8772,13 +8764,9 @@
         "t": "2，3"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "（113 考古組詳解）\nB7 可以和 Naïve T 細胞的 CD28 結合，藉此活化 Naïve T 細胞成為 Effector T 細胞。B7 會出現在被感染（或異常）的細胞身上，以誘發免疫反應，而腫瘤細胞常常減少身上 B7 的基因表達（裝成正常細胞），以逃避免疫系統，重新將 B7 基因植入腫瘤細胞，便可以啟動 T 細胞免疫反應。GM-CSF（Granulocyte-macrophage colony-stimulating factor）是一種生長因子，能促進顆粒球（嗜中、嗜鹼、嗜酸）和單核球的增生和分化。GM-CSF 主要是由免疫細胞、內皮細胞和纖維母細胞（Fibroblast）所分泌，可視為一種細胞激素，而在腫瘤細胞中植入 GM-CSF 基因，使它可以分泌GM-CSF，可以提升顆粒球、單核球的免疫反應(此題也可以用刪去法！)選項免疫球蛋白、T 細胞受體（TCR）分別是 B 細胞和 T 細胞的武器，給敵人（癌細胞）武器似乎不是一件明智的行為(題目清楚表達是要把基因送入「癌細胞」中)。另外，就算給癌細胞這 2 個基因，它們還需經過一連串的剪輯才能表現出有功能的抗體，這漫長分化的流程在非 B 細胞、T 細胞中幾乎不會發生",
-    "topics": [
-      "免疫療法"
-    ],
+    "topics": ["免疫療法"],
     "pattern": "選正確／單一概念題",
     "note": "原檔「免疫療法」第 10 題（出題老師林秋烽）。"
   },
@@ -8812,13 +8800,9 @@
         "t": "All of the above"
       }
     ],
-    "answer": [
-      "E"
-    ],
+    "answer": ["E"],
     "explain": "（113 考古組詳解）\n(A) 有些基因的異常，較容易引發自體免疫疾病\n(B) 內分泌也能調控免疫系統，例如 CRH-ACTH-Cortisol 的路徑（長期壓力下活化）的最終產物Cortisol 會抑制免疫反應",
-    "topics": [
-      "免疫療法"
-    ],
+    "topics": ["免疫療法"],
     "pattern": "選正確／單一概念題",
     "note": "原檔「免疫療法」第 13 題（出題老師林秋烽）。原檔在「免疫療法」單元，但內容是免疫學基本概念，掛在免疫學基本概念章。"
   },
@@ -8848,13 +8832,9 @@
         "t": "活化 NK cell"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "（113 考古組詳解）\n研究發現，靈芝多醣具有的抗癌活性的途徑之一，是因為它能誘導出結合癌細胞表面特異表現的醣分子抗體，然後啟動抗體毒殺效果，消滅癌細胞。而此抗體抗原複合物能提高 NK 的毒殺能力， 同時也能活化補體系統促進巨噬細胞途徑的免疫",
-    "topics": [
-      "免疫療法"
-    ],
+    "topics": ["免疫療法"],
     "pattern": "選正確／單一概念題",
     "note": "原檔「免疫療法」第 14 題（出題老師林秋烽）。"
   },
@@ -8884,13 +8864,9 @@
         "t": "1，2，3，4"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（113 考古組詳解）\n選項 3：NK 細胞雖然非專一性免疫，但 NK 細胞具有類似 T 細胞受體（TCR）的表面構造，能夠去辨識 MHC 和抗原片段的複合物。（T 細胞是辨識 MHC Ⅰ和外來抗原片段的複合物，而 NK細胞則是辨識 HLA-E、HLA-C──MHC Ⅰ的一種──和 MHC Ⅰ leader peptide 片段的複合物）\n＊免疫複習: NK 可以透過 NKG2A (inhibitory receptor) 辨識 MHC I 以確保這是正常細胞。\n選項 4：NK 細胞表面有免疫球蛋白的 Fc 受體，即 CD16",
-    "topics": [
-      "免疫療法"
-    ],
+    "topics": ["免疫療法"],
     "pattern": "選正確／單一概念題",
     "note": "原檔「免疫療法」第 16 題（出題老師林秋烽）。"
   },
@@ -8920,13 +8896,9 @@
         "t": "1，2，3，4"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（113 考古組詳解）\nADCC（Antibody-dependent cell-mediated cytotoxicity）是當抗體與抗原結合形成複合物後，能夠提升免疫細胞毒殺的能力，是 NK 細胞的一種正向活化機制（CD16，FC receptor）。而在吞噬細胞（如嗜中性球或巨噬細胞）中，抗體與抗原的複合物則是提升吞噬細胞吞噬的能力，即調理作用（同樣是利用 CD16，FC receptor），廣義上也可算是一種 ADCC",
-    "topics": [
-      "免疫療法"
-    ],
+    "topics": ["免疫療法"],
     "pattern": "選正確／單一概念題",
     "note": "原檔「免疫療法」第 17 題（出題老師林秋烽）。"
   },
@@ -8956,13 +8928,9 @@
         "t": "all of the above"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（113 考古組詳解）\n(A)(B)為 T 細胞活化的 signal 2，且為抑制型。\n(C) TIM-3 與抑制第一型 T 輔助細胞的表現及抑制該輔助 T 細胞製造 IFN-γ 有關",
-    "topics": [
-      "免疫療法"
-    ],
+    "topics": ["免疫療法"],
     "pattern": "選正確／單一概念題",
     "note": "原檔「免疫療法」第 37 題（出題老師林秋烽）。108 期末考古第 35 題同概念（選項是 PD-L1 而非 TIM-3）。"
   },
@@ -8996,13 +8964,9 @@
         "t": "None of the above"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "（113 考古組詳解）\n(A)(C) Tc 和 IFN-γ 都會促進免疫反應抑制腫瘤生長",
-    "topics": [
-      "免疫療法"
-    ],
+    "topics": ["免疫療法"],
     "pattern": "選正確／單一概念題",
     "note": "原檔「免疫療法」第 38 題（出題老師林秋烽）。"
   },
@@ -9036,13 +9000,9 @@
         "t": "None of the above"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（113 考古組詳解）\n（原詳解只有答案）",
-    "topics": [
-      "免疫療法"
-    ],
+    "topics": ["免疫療法"],
     "pattern": "選正確／單一概念題",
     "note": "原檔「免疫療法」第 39 題（出題老師林秋烽）。原詳解只有答案。"
   },
@@ -9076,13 +9036,9 @@
         "t": "None of the above"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（113 考古組詳解）\n(A)第一代 CAR-T 細胞具有 CD3，能進行胞內訊息傳遞，可以執行胞殺功能\n(B)第二代有輔助生長因子，故能夠分化增生\n(C)CAR-T 只是 TCR 被人工改造後的 T 細胞，不影響其分泌細胞激素\n＊補充：第三代具有 TNF-𝛼superfamily，可以延長壽命",
-    "topics": [
-      "免疫療法"
-    ],
+    "topics": ["免疫療法"],
     "pattern": "選正確／單一概念題",
     "note": "原檔「免疫療法」第 40 題（出題老師林秋烽）。"
   },
@@ -9116,13 +9072,9 @@
         "t": "None of the above"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "（113 考古組詳解）\n(A) 裸鼠由於該缺陷，導致胸腺無法發育，T 細胞難以成熟\n(C) 裸鼠由於缺乏 T 細胞，導致 NK 細胞更加發達",
-    "topics": [
-      "免疫療法"
-    ],
+    "topics": ["免疫療法"],
     "pattern": "選正確／單一概念題",
     "note": "原檔「免疫療法」第 43 題（出題老師林秋烽）。"
   },
@@ -9156,13 +9108,9 @@
         "t": "None of the above"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（113 考古組詳解）\n(A) MDSC（myeloid-derived suppressor cells）可以釋放能抑制免疫細胞的物質\n(B) tumor associated macrophage 可行 Type 2 免疫反應，分泌 IL10，抑制 T 細胞\n(C) 調節 T 細胞分泌 IL-10 及 TGF-β 兩抑制型細胞激素",
-    "topics": [
-      "免疫療法"
-    ],
+    "topics": ["免疫療法"],
     "pattern": "選正確／單一概念題",
     "note": "原檔「免疫療法」第 46 題（出題老師林秋烽）。108 期末考古第 34 題反過來問「哪個不是免疫抑制」（答案 E）。"
   },
@@ -9196,13 +9144,9 @@
         "t": "None of the above"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "（113 考古組詳解）\n(B) 相反，應是 IL10 多，IFN-γ 少\n(C) 低 MHC 表達才對",
-    "topics": [
-      "免疫療法"
-    ],
+    "topics": ["免疫療法"],
     "pattern": "選正確／單一概念題",
     "note": "原檔「免疫療法」第 47 題（出題老師林秋烽）。108 期末考古第 36 題同概念。"
   },
@@ -9236,13 +9180,9 @@
         "t": "None of the above"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（113 考古組詳解，108 期末考古）\n胞殺 T 細胞、自然殺手細胞，以及自然殺傷 T 細胞（Natural killer T cells，為 T 細胞的一種，非NK）皆可分泌 IFN-γ",
-    "topics": [
-      "108 期末考古"
-    ],
+    "topics": ["108 期末考古"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -9275,13 +9215,9 @@
         "t": "None of the above"
       }
     ],
-    "answer": [
-      "E"
-    ],
+    "answer": ["E"],
     "explain": "（113 考古組詳解，108 期末考古）\n調節 T 細胞、MDSC（myeloid-derived suppressor cell）與 TAM（tumor associated macrophage）都可以抑制免疫細胞的活性。",
-    "topics": [
-      "108 期末考古"
-    ],
+    "topics": ["108 期末考古"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -9314,13 +9250,9 @@
         "t": "None of the above"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（113 考古組詳解，108 期末考古）\n(A) 為 T 細胞活化的 signal 2，且為抑制型\n(B) 為 T 細胞活化的 signal 2，且為抑制型\n(C) TIM-3 與抑制第一型 T 輔助細胞的表現及抑制該輔助 T 細胞製造 IFN-γ 有關",
-    "topics": [
-      "108 期末考古"
-    ],
+    "topics": ["108 期末考古"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -9353,13 +9285,9 @@
         "t": "None of the above"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "（113 考古組詳解，108 期末考古）\n腫瘤會行免疫編輯來降低免疫抗原性，目的就是不要讓自己被發現，然而增加抗原性跟增強免疫都會讓自己容易被發現",
-    "topics": [
-      "108 期末考古"
-    ],
+    "topics": ["108 期末考古"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -9392,13 +9320,9 @@
         "t": "None of the above"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（113 考古組詳解，108 期末考古）\n腫瘤細胞本身能製造出可以抑制免疫反應發生的細胞激素（TGF−beta、IL-10、IDO、PDL1），這些 factors 可以抑制 T 細胞的活化與作用，促成腫瘤脫逃免疫作用",
-    "topics": [
-      "108 期末考古"
-    ],
+    "topics": ["108 期末考古"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -9431,13 +9355,9 @@
         "t": "None of the above"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "（113 考古組詳解，108 期末考古）\n下圖為 CAR T 的發展，第一代到第三代，故答案選(D)，第四代有另外加入抑制 T cell 的部分",
-    "topics": [
-      "108 期末考古"
-    ],
+    "topics": ["108 期末考古"],
     "pattern": "選正確／單一概念題",
     "note": "原詳解附 CAR-T 各代構造圖（本題庫未收圖）；CD3ζ＝第一代、CD28＝第二代、4-1BB＝第三代。"
   }
