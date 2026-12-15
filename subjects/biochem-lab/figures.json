@@ -63,5 +63,16 @@
   ],
   "keywords": "ion exchange pI cation exchanger anion exchanger CM SP DEAE Q salt gradient IMAC His-tag Ni-NTA imidazole elution",
   "caption": "<strong>pH < pI 帶正電 → 陽離子交換（樹脂帶負電）</strong>，反之用陰離子交換；His-tag 黏 Ni-NTA，用<strong>高濃度 imidazole</strong> 洗下來。"
+ },
+ {
+  "id": "re-map-2026",
+  "chapter": "restriction",
+  "title": "今年 RE map test 的圖譜與推導順序",
+  "topics": [
+   "畫限制酶圖譜",
+   "判斷線狀或環狀"
+  ],
+  "keywords": "restriction map RE map test circular 10000 bp ApaI BamHI ClaI EcoRI EcoRV XhoI double digest",
+  "caption": "選<strong>只切一刀、雙切組合又最多</strong>的 ApaI 當 0，從切位少的推到多的；每次兩個候選，用<strong>另一組雙切</strong>淘汰。左右鏡像也算對。"
  }
 ]

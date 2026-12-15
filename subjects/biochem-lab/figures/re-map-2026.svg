@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 400" role="img" aria-label="2026 年 10 月 15 日 RE map test 的答案：10,000 bp 環狀 DNA，以 ApaI 為 0，順時針依序是 EcoRV 600、BamHI 1400、EcoRI 2400、XhoI 2800、ClaI 3000、XhoI 4500、EcoRI 5500、EcoRV 6500、XhoI 6800、EcoRI 7500、BamHI 9500。">
+<defs><marker id="remap2-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="remap2-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="remap2-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="remap2-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="remap2-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">A · 環狀圖譜（ApaI = 0，順時針）</text>
+<circle cx="225" cy="212" r="120" class="none" style="stroke:var(--violet);stroke-width:3"/>
+<text x="225" y="208" text-anchor="middle" class="tb" style="font-size:15px;">10,000 bp</text>
+<text x="225" y="228" text-anchor="middle" class="ts">circular（環狀）</text>
+<path d="M225 99 L225 76" class="lr" style="stroke-width:2.2"/>
+<text x="225" y="72" text-anchor="middle" class="tb" style="font-size:12px;">ApaI 0</text>
+<path d="M266.598 106.935 L275.065 85.5504" class="lr" style="stroke-width:2.2"/>
+<text x="277.274" y="82.1122" class="tb" style="font-size:12px;">EcoRV 600</text>
+<path d="M312.068 139.971 L329.79 125.31" class="lr" style="stroke-width:2.2"/>
+<text x="334.413" y="124.211" class="tb" style="font-size:12px;">BamHI 1400</text>
+<path d="M337.777 204.905 L360.732 203.46" class="lr" style="stroke-width:2.2"/>
+<text x="366.72" y="206.958" class="tb" style="font-size:12px;">EcoRI 2400</text>
+<path d="M335.998 233.174 L358.591 237.484" class="lr" style="stroke-width:2.2"/>
+<text x="364.485" y="242.983" class="tb" style="font-size:12px;">XhoI 2800</text>
+<path d="M332.469 246.919 L354.344 254.026" class="lr" style="stroke-width:2.2"/>
+<text x="360.05" y="260.498" class="tb" style="font-size:12px;">ClaI 3000</text>
+<path d="M259.919 319.469 L267.026 341.344" class="lr" style="stroke-width:2.2"/>
+<text x="268.88" y="352.952" class="tb" style="font-size:12px;">XhoI 4500</text>
+<path d="M190.081 319.469 L182.974 341.344" class="lr" style="stroke-width:2.2"/>
+<text x="181.12" y="352.952" text-anchor="end" class="tb" style="font-size:12px;">EcoRI 5500</text>
+<path d="M133.581 278.42 L114.974 291.939" class="lr" style="stroke-width:2.2"/>
+<text x="110.12" y="300.641" text-anchor="end" class="tb" style="font-size:12px;">EcoRV 6500</text>
+<path d="M122.755 260.113 L101.944 269.906" class="lr" style="stroke-width:2.2"/>
+<text x="96.5146" y="277.312" text-anchor="end" class="tb" style="font-size:12px;">XhoI 6800</text>
+<path d="M112 212 L89 212" class="lr" style="stroke-width:2.2"/>
+<text x="83" y="216" text-anchor="end" class="tb" style="font-size:12px;">EcoRI 7500</text>
+<path d="M190.081 104.531 L182.974 82.6563" class="lr" style="stroke-width:2.2"/>
+<text x="181.12" y="79.0479" text-anchor="end" class="tb" style="font-size:12px;">BamHI 9500</text>
+<path d="M440 30 L440 385" class="lt"/>
+<text x="454" y="20" class="th">B · 推的順序（切位少 → 多）</text>
+<rect x="454" y="34" width="312" height="43" rx="10" class="bv"/><text x="464" y="52.375" class="tb" style="font-size:12.5px">1. ApaI = 0</text><text x="464" y="67.375" class="ts" style="font-size:11px">只切一刀，又和其他 5 種酶都有雙切</text>
+<rect x="454" y="84" width="312" height="43" rx="10" class="bv"/><text x="464" y="102.375" class="tb" style="font-size:12.5px">2. ClaI = 3000</text><text x="464" y="117.375" class="ts" style="font-size:11px">ApaI＋ClaI：3000、7000</text>
+<rect x="454" y="134" width="312" height="43" rx="10" class="bw"/><text x="464" y="152.375" class="tb" style="font-size:12.5px">3. BamHI = 1400、9500</text><text x="464" y="167.375" class="ts" style="font-size:11px">BamHI＋ClaI 有 1600 → 淘汰 (500, 8600)</text>
+<rect x="454" y="184" width="312" height="43" rx="10" class="bw"/><text x="464" y="202.375" class="tb" style="font-size:12.5px">4. EcoRV = 600、6500</text><text x="464" y="217.375" class="ts" style="font-size:11px">BamHI＋EcoRV 有 800 → 淘汰 (3500, 9400)</text>
+<rect x="454" y="234" width="312" height="43" rx="10" class="bw"/><text x="464" y="252.375" class="tb" style="font-size:12.5px">5. EcoRI = 2400、5500、7500</text><text x="464" y="267.375" class="ts" style="font-size:11px">ClaI 把 3100 切成 600＋2500</text>
+<rect x="454" y="284" width="312" height="43" rx="10" class="bw"/><text x="464" y="302.375" class="tb" style="font-size:12.5px">6. XhoI = 2800、4500、6800</text><text x="464" y="317.375" class="ts" style="font-size:11px">ClaI 把 1700 切成 200＋1500</text>
+<rect x="454" y="338" width="312" height="48" rx="10" class="bp"/><text x="464" y="358.875" class="tb" style="font-size:12.5px">驗算：BamHI＋XhoI</text><text x="464" y="373.875" class="ts" style="font-size:11px">間距 1400、1700、2300、2700、1900 ✓</text>
+</svg>

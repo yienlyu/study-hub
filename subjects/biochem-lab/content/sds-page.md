@@ -1,8 +1,8 @@
 === summary ===
-# SDS-PAGE 鑄膠、電泳與染色 內容整理
+# SDS-PAGE 鑄膠、電泳與染色 內容整理（依百十四共筆整理、對照百十三共筆）
 
-> 2026/11/26 W12 實驗課（鄭嘉雄）：SDS-PAGE 鑄膠。講義：SDS-PAGE Gel preparation（9 頁，I'm@TMU「SDS-PAGE 蛋白質電泳鑄膠講義」）；今年沒有錄影；共筆：百十三共筆 W7、W8（百十四共筆還沒出）。
-> 📌 W14（12/10）電泳與染色還沒上，第 6–9 節先依百十三共筆與 114 考古整理，上課後再更新。
+> 2026/11/26 W12 鑄膠、2026/12/10 W14 電泳與染色（鄭嘉雄）。講義：SDS-PAGE Gel preparation（9 頁）、**SDS-PAGE electrophoresis（18 頁）**；今年沒有錄影。共筆：百十四共筆 生化實 W11「SDS-PAGE 膠體製備」（組長蕭沐璿）、百十三共筆 W7、W8。
+> 📌 第 6–7 節依 W14 講義整理；百十四共筆的電泳／染色篇還沒出（12/15 查過 Drive）。
 
 ## 1. 原理 ⭐⭐⭐
 - **SDS**（sodium dodecyl sulfate，陰離子界面活性劑）讓蛋白質**變性**（denaturation）並包上**均勻的負電** → 電荷／質量比相同，只剩**分子量**（molecular weight）決定移動速度。
@@ -19,7 +19,9 @@
 | SDS | 讓蛋白質變性、帶負電 |
 | Tris-HCl | 緩衝（上膠 pH 6.8、下膠 pH 8.8） |
 
-- APS 和 TEMED **最後鑄膠時才加**；加越多聚合越快、鏈越短。
+- APS 和 TEMED **最後鑄膠時才加**；加越多聚合越快、鏈越短、膠的彈性越差。
+- 實作只加 APS、TEMED，但**老師強調上、下膠裡其他化學物質也要知道，可能會考**（百十四共筆）。
+- **T%** ＝（acrylamide ＋ bis 的重量 g）÷ 膠體總體積 mL × 100%。用 30% acrylamide 配：下膠 30% × 1333/4000 ≈ **10%**；上膠 30% × 266/2000 ≈ **4%**。
 - **β-mercaptoethanol 不是膠的成分**（它在 sample buffer）；**PAGE 是縮寫不是成分**。
 
 ## 3. 上膠與下膠 ⭐⭐⭐
@@ -33,21 +35,24 @@
 
 <div data-fig="sds-stacking"></div>
 
-## 4. Sample buffer ⭐⭐⭐
-| 成分 | 作用 |
-|---|---|
-| Tris-HCl pH 6.8 | 緩衝 |
-| **SDS** | 變性、給負電 |
-| **β-mercaptoethanol／DTT** | **還原劑，打斷雙硫鍵** |
-| **Glycerol（約 30%）** | **增加密度**，讓樣品沉入 well |
-| **Bromophenol blue（0.02%）** | 追蹤染料（dye front） |
+## 4. Sample buffer ⭐⭐⭐（老師說會考）
+今年 W14 講義 p.2 的配方（五個成分和作用都要會，藥劑名寫英文）：
+
+| 成分 | 講義濃度 | 作用 |
+|---|---|---|
+| **Tris-HCl pH 6.8** | 250 mM | 緩衝（buffer） |
+| **SDS** | 10% | 讓蛋白質變性（denature）、給負電 |
+| **Glycerol** | 30% | **增加密度**（increase sample weight），讓樣品沉入 well |
+| **β-mercaptoethanol**（或 DTT） | 5%（DTT 0.5 M） | **還原劑，打斷雙硫鍵**（disulfide bonds） |
+| **Bromophenol blue** | 0.02% | 藍色追蹤染料（dye front） |
 - **為什麼要加甘油？**（考古考過，講義只列成分、沒有解釋）
   - 甘油比水重，讓**樣品的密度大於上方的 running buffer** → 加樣時樣品會**靠重力自己沉到 well 底部**，不會飄起來擴散到緩衝液裡、也不會溢到隔壁孔造成汙染。
   - 實務上的好處：tip **不必硬插到 well 底部**，在孔口慢慢打就會自己沉下去（113 共筆「問題與討論」第 1 題的答法：「增加樣本的重量，方便 load sample 不用把 tip 插到很下面，可藉由重力自然往下掉進 well 裡」）。
   - ⚠️ 不要和 **bromophenol blue** 搞混：讓你「看得到」樣品、追蹤電泳跑到哪裡的是溴酚藍；甘油只負責**沉下去**。
-- 混合後 **95 °C 煮 10 分鐘**變性，冷卻混勻再上樣。
+- 加熱變性：**今年 W14 講義是 100 °C 水浴 5 分鐘**，再 13,000 rpm 離心 1 分鐘；百十四 W11 共筆寫 95 °C 10 分鐘。考「本學期」時依講義。
 - **nX buffer 的配法**：1 份 buffer ＋ (n − 1) 份樣品。
   - 3X、總量 150 µL → **SB 50 µL ＋ P 100 µL**。
+  - **今年實作：5X，樣品 20 µL ＋ buffer 5 µL ＝ 25 µL**（1 份 buffer ＋ 4 份樣品）。
   - 5X、well 最多 25 µL → 樣品最多 20 µL；要放 40 µg → 樣品濃度至少 **2 µg/µL**。
 
 ## 5. 鑄膠流程（W12，11/26）
@@ -68,18 +73,46 @@
 3. **上面加水壓膠**：讓膠面平整、隔絕空氣（氧氣會抑制自由基聚合）、排出氣泡（113 共筆：異丙醇效果更好）。
 4. 倒掉水 → 上膠加 APS、TEMED → 注滿到 short plate 上緣 → **插齒梳**（insert the comb）。
 5. 凝固後取出膠片，用擦手紙包好保存。
-- 凝固不均：溫度太低或 APS／TEMED 沒混勻；有氣泡會讓色帶扭曲。
+- 凝固不均：溫度太低或 APS／TEMED 沒混勻（可增加 APS、TEMED 的量，玻璃片要洗乾淨）；有氣泡會讓色帶扭曲或出現直線條。
+- 注膠時 pipette 不要打到底，避免產生氣泡；已有氣泡就稍微傾斜，讓它浮到表面破掉。
+- 組裝時 spacer plate 的字朝前；一手壓中央、一手扣卡榫，避免玻璃受力不均破裂。
 
-## 6. 電泳與染色（W14） ⭐⭐
-- 樣品與 **protein marker（分子量標準）**一起上樣，蛋白質往正極跑。
-- 跑完**拆膠時去掉上膠**（remove the stacking gel），只染**下膠（running gel）**。
-- 染色前要**用水洗膠，洗掉 SDS**：SDS 和 CBB 都帶負電會互斥，SDS 沒洗乾淨就染不上（或呈色變慢）。
-- 染劑 **Coomassie brilliant blue（CBB）**：結合**帶正電的胺基酸（Lys、Arg、His）**與疏水區。
-  - **G-250 比 R-250 多兩個甲基**；兩者溶解試劑、可偵測的濃度範圍、脫色液都不同。Bradford 定量用 G-250。
+## 6. 電泳與染色（W14，12/10） ⭐⭐⭐
 
-## 7. 估算分子量 ⭐⭐
-- **Rf = 蛋白質移動距離 ÷ dye front 移動距離**。
-- 以 **log（分子量）對 Rf（mobility）作圖** → 直線、**成反比**；用 marker 的標準曲線代入未知蛋白的 Rf 求分子量。
+### 步驟（今年講義）
+1. **架電泳槽**：膠片放入電泳槽，加 **Tris-glycine buffer（pH 8.3）**；負極側液面到玻璃片頂端，正極側液面高過膠片底部。
+2. **處理樣本**：蛋白質 B、P 各取 **20 µL**，各加 **5 µL 5X sample buffer**（標 BS、PS）→ 混勻、裝防爆夾 → **100 °C 煮 5 分鐘** → 13,000 rpm 離心 1 分鐘。
+3. **上樣**：第 1 孔 **protein marker 5 µL**（老師加），第 2、3 孔 BS、PS 各 **20 µL**。
+4. **電泳**：**168 V、60 分鐘**。負極在上、正極在下，帶負電的蛋白質往下跑。
+5. **拆膠**：移除玻璃片、**去掉上層膠**（remove the stacking gel），只留下層膠。
+6. **洗膠**：清水洗 3 次，再換清水搖 5 分鐘、重複 3 次 → 目的是**洗掉 SDS**。
+7. **染色**：加 **CBB G-250**，放震盪器上搖，條帶出現後**回收染劑**，清水再洗 3 次，放白板上拍照算分子量。
+
+- 為什麼要洗掉 SDS：SDS 和 CBB 都帶負電會互斥，SDS 沒洗乾淨就染不上（或呈色變慢）。
+
+### CBB G-250 vs R-250（講義 p.6，考古常考）
+| | **G-250**（本學期用） | **R-250** |
+|---|---|---|
+| 溶解 | **水**（water） | **酸性溶液**（acid solution） |
+| 游離態 → 結合蛋白後 | 紅 → **藍** | 紅棕 → **深藍** |
+| 反應時間 | 2 分鐘內達平衡、1 小時內穩定 | 1 小時內 |
+| 偵測範圍 | 0–1 mg/mL，也用來**定量蛋白質**（Bradford） | 25 ng/mL 以上 |
+| 脫色（destain） | **水**（water） | **醋酸**（acetic acid） |
+| 結構 | **多兩個甲基**（methyl groups） | 少兩個甲基 |
+
+- CBB 在**酸性**條件下主要結合**鹼性胺基酸**（basic amino acids）：**Arg、Lys、His**；結合的染劑分子數約和蛋白質的**正電荷數**成正比。
+- 膠染劑與定量試劑通常配成很酸的溶液，含 25–50% methanol。
+
+### 看懂膠圖（講義 p.9）
+*E. coli* 表現重組蛋白：lane 1 全部蛋白（total protein）→ lane 2 誘導後（induction），**目標蛋白那條帶變粗** → lane 3 純化後（purified），**只剩一條帶**。
+
+## 7. 估算分子量 ⭐⭐⭐
+- **Rf = 蛋白質移動距離 ÷ dye front 移動距離**（同一個起點量起，介於 0–1）。
+- 以 marker 的 **log（MW）對 Rf 作圖** → 直線、斜率為負；求回歸式與 **R²（要 > 0.99）** → 代入 BS、PS 的 Rf 求 log（MW）→ 取 10 的次方得分子量。
+- 今年 marker 的條帶：180、135、100、75、63、48、35、25、17、11 kDa。
+- 例：回歸式 log MW = −1.2 × Rf ＋ 2.4，蛋白質跑 4 cm、dye front 跑 8 cm → Rf = 0.5 → log MW = 1.8 → 約 **63 kDa**。
+- ⚠️ 講義 p.17 圖上的 y = −0.113x ＋ 2.3082 和橫軸 Rf 對不起來（Rf = 1 代進去約 157 kDa，圖上卻落在最小的 marker 附近），應是用 marker 序號 1、2、3… 當 x 算的。寫報告要用自己的 Rf 重新回歸。
+- **實驗報告要有**：染色圖、log MW vs Rf 圖、回歸式與 R²、算出的分子量。
 
 ## 8. 其他電泳
 | 類型 | 特點 |
@@ -97,10 +130,30 @@
 - **p.4 PAGE types**：Native PAGE 旁註「**no denature**」（不變性 → 保留酵素活性）；Gradient PAGE 旁註「**濃度 gradient**」（膠濃度呈梯度）。
 - **p.6 SDS-PAGE Gel**：Stacking gel 旁註「**4% 固定**」；Resolution gel 旁註「**resolution n% 會調整**」→ 上膠一律 4%、大孔，只負責濃縮；下膠的百分比依要分離的蛋白大小調整（高 % 孔小分小蛋白、低 % 孔大分大蛋白）。
 
-=== slides ===
-# 上課重點（W12 SDS-PAGE Gel preparation 講義、113 共筆）
+## ✍️ 我的上課筆記（W14 SDS-PAGE electrophoresis 講義手寫）
+- **p.2 Protein Sample Buffer** 旁註「**會考！**」→ 五個成分、濃度與作用（見第 4 節）。
+- **p.3 SDS 與 β-mercaptoethanol**：旁註「雙硫鍵斷裂、**構形會改變**」（S–S → 兩個 SH）。
+- **p.6–7 染色**：畫線的是 G-250 的 **0–1 mg/mL**、**destain with water**，R-250 的 **25 ng/mL**、**destain with acetic acid**；以及 very acidic、25–50% methanol、酸性下結合 **basic amino acids（Arg、Lys、His）**。
 
-## 📑 slides 重點（鄭嘉雄，9 頁）
+## 百十三共筆對照
+- 百十三的樣品處理與 W11 百十四共筆相同（95 °C、10 分鐘），今年 W14 講義改為 100 °C、5 分鐘。
+- 配方表（上、下膠）兩屆共筆相同；今年課堂用預混液，自己加的 APS、TEMED 量不同（見第 5 節）。
+
+=== slides ===
+# 上課重點（W12 鑄膠、W14 電泳與染色講義）
+
+## 📑 slides 重點：W14 SDS-PAGE electrophoresis（鄭嘉雄，18 頁）
+| 頁 | 重點 |
+|---|---|
+| p.2–3 Sample buffer | 五個成分與作用（**會考**）；SDS 讓蛋白展開帶負電，β-ME 把 S–S 還原成 SH |
+| p.4–5 Electrophoresis | 負極在上、正極在下；running buffer **8.3**、上膠 **6.8**、下膠 **8.8**；glycine 在上膠幾乎不帶電，形成 ion empty layer，把蛋白夾成一條線 |
+| p.6–8 Staining | G-250 vs R-250；酸性下結合 **Arg、Lys、His** |
+| p.9 Example | E. coli 全蛋白 → 誘導後 → 純化後 |
+| p.11–15 步驟 | 樣品 20 µL ＋ 5X buffer 5 µL、100 °C 5 分鐘、marker 5 µL、樣品上 20 µL、**168 V 60 分鐘** |
+| p.16–17 分子量 | log MW vs Rf，R² > 0.99 |
+| p.18 報告 | 染色圖、log MW vs Rf 圖、回歸式與 R²、樣品分子量 |
+
+## 📑 slides 重點：W12 鑄膠（鄭嘉雄，9 頁）
 | 頁 | 重點 |
 |---|---|
 | p.2 Purpose | 從樣品分離蛋白質：cell lysates、E. coli expression、其他萃取物 |
@@ -128,6 +181,11 @@
 === exam ===
 # 考點分析
 
+## 🎙️ 老師課堂提示
+- **Sample buffer 的成分與作用會考**（W14 講義 p.2）。
+- 上、下膠裡 APS、TEMED 以外的化學物質也可能會考（百十四共筆 W11）。
+- 問答題的藥劑名要寫**英文**（期末考須知）：SDS、glycerol、β-mercaptoethanol、bromophenol blue、Tris-HCl、acrylamide、bis-acrylamide、APS、TEMED、Coomassie brilliant blue。
+
 ## 🔥 高頻考點（114 鄭嘉雄老師部分共 43 題，是生化實驗考古最大宗）
 - **APS 提供自由基、TEMED 傳電子、acrylamide 是主結構、bis 交聯**。
 - **β-ME 打斷雙硫鍵**（β-ME breaks disulfide bonds）；**SDS 變性並給負電**；**glycerol 讓樣品下沉**。
@@ -153,5 +211,6 @@
 | ✗ 高濃度膠跑得快 | ✓ 高濃度膠孔小、**跑得慢** |
 | ✗ 上膠 pH 8.8 | ✓ 上膠 **6.8**、下膠 **8.8** |
 | ✗ 染上膠和下膠 | ✓ 拆膠時去掉上膠，**只染下膠** |
+| ✗ G-250 用醋酸脫色 | ✓ G-250 用**水**；R-250 才用 **acetic acid** |
 | ✗ 洗膠是為了去鹽 | ✓ 洗膠是為了**去 SDS** |
 | ✗ 3X buffer：SB 3 µL ＋ P 150 µL | ✓ 總量 150 µL：**SB 50 ＋ P 100** |

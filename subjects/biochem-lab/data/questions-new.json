@@ -460,5 +460,303 @@
    "Bradford 與 CBB"
   ],
   "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "new-15",
+  "source": "模擬新題",
+  "chapter": "sds-page",
+  "type": "mcq",
+  "stem": "本學期 SDS-PAGE 實驗使用 5X sample buffer。若取 20 µL 蛋白質樣品，應加入多少 5X sample buffer？",
+  "options": [
+   {
+    "k": "A",
+    "t": "4 µL"
+   },
+   {
+    "k": "B",
+    "t": "5 µL"
+   },
+   {
+    "k": "C",
+    "t": "10 µL"
+   },
+   {
+    "k": "D",
+    "t": "20 µL"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "5X 就是 1 份 buffer ＋ 4 份樣品：20 ÷ 4 ＝ **5 µL**，總體積 25 µL。(A) 4 µL 是把 20 直接除以 5，稀釋後仍有約 0.83X，不到 1X；(C) 會變成約 1.67X、(D) 會變成 2.5X，都太濃。（W14 講義 p.13）",
+  "topics": [
+   "樣品配製計算"
+  ],
+  "pattern": "計算題"
+ },
+ {
+  "id": "new-16",
+  "source": "模擬新題",
+  "chapter": "sds-page",
+  "type": "mcq",
+  "stem": "關於 Coomassie Brilliant Blue G-250 與 R-250 的比較，下列何者正確？",
+  "options": [
+   {
+    "k": "A",
+    "t": "G-250 用水脫色，R-250 用 acetic acid 脫色"
+   },
+   {
+    "k": "B",
+    "t": "G-250 比 R-250 少兩個甲基"
+   },
+   {
+    "k": "C",
+    "t": "R-250 可溶於水，G-250 要溶於酸性溶液"
+   },
+   {
+    "k": "D",
+    "t": "兩者主要都結合酸性胺基酸（Asp、Glu）"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "G-250：溶於水、**用水脫色**；R-250：溶於酸性溶液、**用 acetic acid 脫色**，所以 (A) 對、(C) 顛倒。(B) 是 G-250 **多**兩個甲基。(D) CBB 在酸性下結合**鹼性**胺基酸 Arg、Lys、His。（W14 講義 p.6–7）",
+  "topics": [
+   "CBB 染色",
+   "染色與分子量估算"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "new-17",
+  "source": "模擬新題",
+  "chapter": "sds-page",
+  "type": "mcq",
+  "stem": "SDS-PAGE 電泳結束後，下列步驟順序何者正確？",
+  "options": [
+   {
+    "k": "A",
+    "t": "去除上層膠 → 清水洗膠 → CBB G-250 染色 → 清水清洗 → 拍照"
+   },
+   {
+    "k": "B",
+    "t": "CBB G-250 染色 → 去除上層膠 → 清水洗膠 → 拍照"
+   },
+   {
+    "k": "C",
+    "t": "清水洗膠 → 去除下層膠 → CBB G-250 染色 → 拍照"
+   },
+   {
+    "k": "D",
+    "t": "去除上層膠 → CBB G-250 染色 → acetic acid 脫色 → 拍照"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "先拆膠去掉**上層膠**，再用清水**洗掉 SDS**（SDS 和 CBB 都帶負電會互斥），接著染色、清水洗、拍照。(B) 沒先洗掉 SDS 就染色；(C) 下層膠才有分開的蛋白質，不能丟；(D) 少了洗 SDS，而且 acetic acid 脫色是 R-250 用的。（W14 講義 p.14）",
+  "topics": [
+   "電泳操作",
+   "染色與分子量估算"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "new-18",
+  "source": "模擬新題",
+  "chapter": "sds-page",
+  "type": "mcq",
+  "stem": "SDS-PAGE 標準曲線為 log(MW) = −1.2 × Rf + 2.4（MW 單位 kDa）。某蛋白質移動 4 cm，dye front 移動 8 cm，該蛋白質的分子量約為多少？（log 63 ≈ 1.8）",
+  "options": [
+   {
+    "k": "A",
+    "t": "18 kDa"
+   },
+   {
+    "k": "B",
+    "t": "35 kDa"
+   },
+   {
+    "k": "C",
+    "t": "63 kDa"
+   },
+   {
+    "k": "D",
+    "t": "180 kDa"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "Rf ＝ 4 ÷ 8 ＝ 0.5；log MW ＝ −1.2 × 0.5 ＋ 2.4 ＝ 1.8 → MW ≈ **63 kDa**。(A) 18 是把 1.8 當成分子量再乘 10；(B) 35 kDa 的 log 約 1.54，對應 Rf 約 0.72；(D) 180 kDa 的 log 約 2.26，對應 Rf 約 0.12。",
+  "topics": [
+   "估算分子量",
+   "染色與分子量估算"
+  ],
+  "pattern": "計算題"
+ },
+ {
+  "id": "new-19",
+  "source": "模擬新題",
+  "chapter": "restriction",
+  "type": "mcq",
+  "stem": "pGEM-T TMU 質體全長 4164 bp、為環狀，EcoRI 切位在 53 與 1220。以 EcoRI 完全切割後，電泳可見哪些片段？",
+  "options": [
+   {
+    "k": "A",
+    "t": "只有 4164 bp 一條"
+   },
+   {
+    "k": "B",
+    "t": "1167 與 2997 bp"
+   },
+   {
+    "k": "C",
+    "t": "53、1167 與 2944 bp"
+   },
+   {
+    "k": "D",
+    "t": "1220 與 2944 bp"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "環狀 DNA 有 2 個切位 → 2 段：1220 − 53 ＝ **1167**，4164 − 1167 ＝ **2997**。(A) 是單一切位（BamHI 或 XhoI）的結果；(C) 是把它當**線狀** DNA 才會有的三段；(D) 直接拿座標 1220 當片段長度，忘了扣掉 53。",
+  "topics": [
+   "限制酶圖譜與片段判讀"
+  ],
+  "pattern": "計算題"
+ },
+ {
+  "id": "new-20",
+  "source": "模擬新題",
+  "chapter": "restriction",
+  "type": "mcq",
+  "stem": "pTMU 以 BamHI＋XhoI 雙切與以 EcoRI 單切，洋菜膠上的帶型幾乎相同（約 3 kb 與 1.1–1.2 kb）。最合理的解釋為何？",
+  "options": [
+   {
+    "k": "A",
+    "t": "兩組反應都切不完全"
+   },
+   {
+    "k": "B",
+    "t": "BamHI 與 EcoRI 的辨識序列相同"
+   },
+   {
+    "k": "C",
+    "t": "兩組切位都位在插入片段兩端，切出的片段大小只差幾十 bp"
+   },
+   {
+    "k": "D",
+    "t": "質體是線狀，所以任何酵素都切出兩段"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "BamHI、XhoI 各在 TMU insert 的一端，EcoRI 的兩個切位也在兩端，切出的片段只差約 27 bp，膠上分不開。(A) 切不完全會多出約 4.2 kb 的線狀帶；(B) BamHI 是 GGATCC、EcoRI 是 GAATTC；(D) pTMU 是環狀，BamHI 單切只有一條帶就是證據。",
+  "topics": [
+   "限制酶圖譜與片段判讀"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "new-21",
+  "source": "模擬新題",
+  "chapter": "restriction",
+  "type": "mcq",
+  "stem": "下列何者**不是**講義列出會讓 BamHI 出現 star activity 的條件？",
+  "options": [
+   {
+    "k": "A",
+    "t": "Glycerol 濃度 > 12%"
+   },
+   {
+    "k": "B",
+    "t": "酵素與 DNA 的比例 > 25 U/µg"
+   },
+   {
+    "k": "C",
+    "t": "以 Mn²⁺ 存在的條件反應"
+   },
+   {
+    "k": "D",
+    "t": "反應液的鹽濃度偏高"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "講義 p.10 列的是 glycerol > 12%、酵素過量（> 25 U/µg）、**低鹽**（low-salt）與 Mn²⁺，所以「鹽濃度偏高」不是。(A)(B)(C) 都是講義明列的條件。",
+  "topics": [
+   "限制酶特性與命名"
+  ],
+  "pattern": "選錯誤／例外題"
+ },
+ {
+  "id": "new-22",
+  "source": "模擬新題",
+  "chapter": "plasmid",
+  "type": "mcq",
+  "stem": "以傳統鹼萃取法與管柱純化法（S1 含 RNase A）萃取同一質體，洋菜膠電泳結果最主要的差異為何？",
+  "options": [
+   {
+    "k": "A",
+    "t": "只有管柱法看得到 supercoiled DNA"
+   },
+   {
+    "k": "B",
+    "t": "傳統鹼萃取法可見 RNA 條帶，管柱法則無"
+   },
+   {
+    "k": "C",
+    "t": "管柱法的質體分子量較小"
+   },
+   {
+    "k": "D",
+    "t": "傳統鹼萃取法的 DNA 會往負極移動"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "差別在 **RNA 條帶**：傳統鹼萃取法沒加 RNase A，膠的下方會看到 RNA。(A) 兩種方法都看得到 SC；(C) 同一個質體，長度相同；(D) 核酸都帶負電，一律往正極跑。（學習單 Q8）",
+  "topics": [
+   "洋菜膠電泳判讀",
+   "鹼萃取法"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "new-23",
+  "source": "模擬新題",
+  "chapter": "restriction",
+  "type": "short",
+  "stem": "講義 p.24：某 DNA 以下列限制酶切割，片段大小（kb）如表。\n(1) 此 DNA 為線狀或環狀？全長多少？\n(2) 畫出限制酶圖譜。\n\n| 酵素 | 片段（kb） |\n|---|---|\n| BamHI | 5 |\n| NcoI | 5 |\n| XhoI | 5 |\n| EcoRI | 3.1、1.9 |\n| BamHI＋NcoI | 4.4、0.6 |\n| BamHI＋XhoI | 4、1 |\n| NcoI＋XhoI | 4.6、0.4 |\n| BamHI＋EcoRI | 3.1、1.3、0.6 |\n| XhoI＋EcoRI | 3.1、1.6、0.3 |\n| EcoRI＋NcoI | 3.1、1.2、0.7 |",
+  "options": [],
+  "answer": [],
+  "answerText": "(1) **環狀，5 kb**\n\n(2) EcoRI 0 → BamHI 0.6 → NcoI 1.2 → XhoI 1.6 → EcoRI 1.9 → 繞回 0（剩下的 3.1 kb 沒有其他切位）。左右鏡像也對。",
+  "explain": "**環狀**：BamHI、NcoI、XhoI 單切都只有一條 5 kb，但兩兩雙切會變兩條，表示各切了一刀。\n\n**定位**：EcoRI 的 3.1 在三組雙切裡都沒變 → B、N、X 都在 1.9 kb 那段裡。以 EcoRI ＝ 0 和 1.9 為兩端，B 是 0.6 或 1.3、X 是 0.3 或 1.6、N 是 0.7 或 1.2。B–X 相差 1 → B 0.6、X 1.6；N–B 相差 0.6、N–X 相差 0.4 → N 1.2。\n\n答案由網站依講義數據推算，並驗算過每一組雙切。",
+  "topics": [
+   "限制酶圖譜（physical map）"
+  ],
+  "pattern": "簡答題"
+ },
+ {
+  "id": "new-24",
+  "source": "I'm@TMU 練習題",
+  "chapter": "restriction",
+  "type": "short",
+  "stem": "2026/10/15 RE map test：某 10,000 bp DNA 以六種限制酶單切、雙切，片段大小（bp）如表。畫出限制酶圖譜，並標出每個切位的位置。\n\n| 酵素 | 片段（bp） |\n|---|---|\n| ApaI | 10000 |\n| BamHI | 8100、1900 |\n| ClaI | 10000 |\n| EcoRI | 4900、3100、2000 |\n| EcoRV | 5900、4100 |\n| XhoI | 6000、2300、1700 |\n| ApaI＋BamHI | 8100、1400、500 |\n| ApaI＋ClaI | 7000、3000 |\n| ApaI＋EcoRI | 3100、2500、2400、2000 |\n| ApaI＋EcoRV | 5900、3500、600 |\n| ApaI＋XhoI | 3200、2800、2300、1700 |\n| BamHI＋ClaI | 6500、1900、1600 |\n| BamHI＋EcoRI | 3100、2000、2000、1900、1000 |\n| BamHI＋EcoRV | 5100、3000、1100、800 |\n| BamHI＋XhoI | 2700、2300、1900、1700、1400 |\n| ClaI＋EcoRI | 4900、2500、2000、600 |\n| ClaI＋XhoI | 6000、2300、1500、200 |",
+  "options": [],
+  "answer": [],
+  "answerText": "**環狀，10,000 bp，共 12 個切位**（以 ApaI 為 0）：\n\n| 酵素 | 位置 |\n|---|---|\n| ApaI | 0 |\n| ClaI | 3000 |\n| BamHI | 1400、9500 |\n| EcoRV | 600、6500 |\n| EcoRI | 2400、5500、7500 |\n| XhoI | 2800、4500、6800 |\n\n左右鏡像也對。",
+  "explain": "順序：ApaI ＝ 0 → ClaI 3000 → BamHI（用 BamHI＋ClaI 的 1600 淘汰另一組）→ EcoRV（用 BamHI＋EcoRV 的 800 淘汰另一組）→ EcoRI → XhoI。\n\n**驗算**：BamHI＋XhoI 的切位 1400、2800、4500、6800、9500，間距是 1400、1700、2300、2700、1900，和膠圖相符。\n\n逐步推導和圖譜見 restriction 章「內容整理」第 7 節。答案由網站推算，11 組雙切都驗算過，除了鏡像沒有其他解；不是老師公布的答案。",
+  "topics": [
+   "限制酶圖譜（physical map）"
+  ],
+  "pattern": "簡答題"
  }
 ]

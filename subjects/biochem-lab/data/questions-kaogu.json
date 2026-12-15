@@ -1423,7 +1423,8 @@
   "topics": [
    "染劑、loading dye 與照膠"
   ],
-  "pattern": "選正確／單一概念題"
+  "pattern": "多選題",
+  "multi": true
  },
  {
   "id": "k114-chou-12",
@@ -2469,7 +2470,8 @@
   "topics": [
    "染色與分子量估算"
   ],
-  "pattern": "選正確／單一概念題"
+  "pattern": "多選題",
+  "multi": true
  },
  {
   "id": "k114-cheng-28",
@@ -2506,7 +2508,8 @@
    "Stacking 與 pH（6.8／8.8／8.3）",
    "染色與分子量估算"
   ],
-  "pattern": "選正確／單一概念題"
+  "pattern": "多選題",
+  "multi": true
  },
  {
   "id": "k114-cheng-29",
