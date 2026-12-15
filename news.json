@@ -2,18 +2,6 @@
   "_說明": "更新通知：新的一則加在 items 最前面，id 不可重複（日期-編號）。開著舊版的分頁會跳「有新版本，重新整理」；重新整理後跳小視窗顯示 title 與 points。",
   "items": [
     {
-      "id": "20261215-2",
-      "date": "2026-12-15",
-      "subjectLabel": "微免・寄生蟲・生化實驗",
-      "href": "#/s/micro-immuno/c/filo-reo-bunya-arena/summary",
-      "title": "新增雙極性 RNA 示意圖，修好 4 題詳解表格",
-      "points": [
-        "微免：沙狀病毒加上雙極性（ambisense）RNA 示意圖；Norovirus 比較表更正兩格：HAV 是 (+) ssRNA、HDV 有套膜（借 HBV 的 HBsAg）。",
-        "寄生蟲：阿米巴、T. cruzi／L. infantum、恙蟎與斑疹傷寒的詳解表格恢復正常。",
-        "生化實驗：質體 DNA 純化步驟 10 題綁成題組，依序作答；NanoDrop 題註明今年講義沒教。"
-      ]
-    },
-    {
       "id": "20261215-1",
       "date": "2026-12-15",
       "subjectLabel": "生化實驗",
