@@ -767,5 +767,35 @@
   ],
   "keywords": "purine de novo PRPP synthetase glutamine PRPP amidotransferase phosphoribosylamine committed step IMP inosinate adenylosuccinate synthetase lyase fumarate AMP IMP dehydrogenase XMP xanthylate GMP synthetase GTP ATP feedback purinosome",
   "caption": "PRPP → <strong>Gln-PRPP amidotransferase</strong>（committed，IMP／AMP／GMP 抑制）→ 九步蓋環 → <strong>IMP</strong>；IMP → AMP 用 <strong>Asp ＋ GTP</strong>（AMP 抑制），IMP → XMP → GMP 用 <strong>Gln ＋ ATP</strong>（GMP 抑制）。"
+ },
+ {
+  "id": "receptor-desensitization",
+  "chapter": "ch12",
+  "title": "β-adrenergic 受體去敏感（βARK、β-arrestin）",
+  "topics": [
+   "GPCR 與 cAMP／PKA"
+  ],
+  "keywords": "desensitization resensitization beta-adrenergic receptor kinase betaARK GRK2 beta-arrestin Gbetagamma endocytosis phosphorylation C-terminal Ser PKA",
+  "caption": "Gβγ 招募 <strong>βARK</strong> → 磷酸化受體 <strong>C 端 Ser</strong> → <strong>β-arrestin</strong> 結合、擋住 G 蛋白 → 內吞（去敏感）→ 去磷酸化後回到膜上（再敏感）。"
+ },
+ {
+  "id": "prb-e2f",
+  "chapter": "ch12",
+  "title": "pRb–E2F 與 p53–p21：G1/S 的開關",
+  "topics": [
+   "細胞週期與癌症"
+  ],
+  "keywords": "pRb retinoblastoma E2F cyclin D CDK4/6 cyclin E CDK2 p53 p21 MRN ATM ATR G1 arrest restriction point DNA damage",
+  "caption": "<strong>磷酸化的 pRb 放開 E2F</strong> → G1 進 S。DNA 受損時 <strong>p53 → p21</strong> 抑制 cyclin E–CDK2，pRb 抓住 E2F → <strong>G1 arrest</strong>。"
+ },
+ {
+  "id": "apoptosis-pathways",
+  "chapter": "ch12",
+  "title": "細胞凋亡：外在與內在路徑",
+  "topics": [
+   "細胞週期與癌症"
+  ],
+  "keywords": "apoptosis programmed cell death caspase-8 caspase-9 caspase-3 caspase-6 caspase-7 Fas CD95 FasL TNF TNFR1 FADD TRADD Bid Bax Bak cytochrome c Apaf-1 apoptosome extrinsic intrinsic",
+  "caption": "<strong>外在 = caspase-8</strong>（Fas、TNF），<strong>內在 = caspase-9</strong>（cytochrome c＋Apaf-1），最後都到 <strong>caspase-3、6、7</strong>；caspase-8 切 Bid 連到粒線體。"
  }
 ]

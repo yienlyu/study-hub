@@ -386,7 +386,7 @@
   "num": 11,
   "chapter": "ch12",
   "type": "mcq",
-  "stem": "Isoproterenol has the same catechol–ethanolamine structure as epinephrine, except that the amino nitrogen carries an isopropyl group instead of a methyl group. What is isoproterenol?",
+  "stem": "The structure of isoproterenol (left) and epinephrine (right) are shown below. What is isoproterenol?",
   "options": [
    {
     "k": "A",
@@ -409,11 +409,13 @@
    "A"
   ],
   "explain": "Isoproterenol 是 epinephrine 的合成類似物（N 上是異丙基），能與 β-adrenergic receptor 結合並引起和 epinephrine 相同的反應 → agonist（β 選擇性 agonist）。\n對照：antagonist 結合受體但不活化（如 propranolol）；inverse agonist 會降低受體的基礎活性。",
-  "note": "原題附 isoproterenol 與 epinephrine 的結構圖，本站改用文字描述差異。",
+  "img": [
+   "figures/questions/k113f-ch12-11.webp"
+  ],
   "topics": [
    "激素與受體藥理"
   ],
-  "pattern": "選錯誤（否定）題"
+  "pattern": "選正確／單一概念題"
  },
  {
   "id": "k113f-ch12-12",

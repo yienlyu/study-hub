@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 440" role="img" aria-label="pRb 與 E2F 控制 G1 進 S。左邊 DNA 完整：cyclin D-CDK4/6 先磷酸化 pRb，cyclin E-CDK2 再磷酸化，磷酸化的 pRb 放開 E2F，E2F 啟動 DNA 合成酵素的基因，細胞由 G1 進入 S。右邊 DNA 受損：MRN 偵測雙股斷裂，ATM 與 ATR 活化 p53，p53 增加 p21，p21 抑制 cyclin E-CDK2，pRb 無法充分磷酸化而抓住 E2F，細胞停在 G1。">
+<defs><marker id="prbe2f-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="prbe2f-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="prbe2f-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="prbe2f-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="prbe2f-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">A · DNA 完整：可以分裂</text>
+<text x="404" y="20" class="th">B · DNA 受損：停下來修</text>
+<path d="M390 30 L390 426" class="lt"/>
+<rect x="40" y="36" width="310" height="46" rx="10" class="bv"/><text x="195" y="55.875" text-anchor="middle" class="tb" style="font-size:12.5px">生長因子 → Ras–Raf–MEK–ERK</text><text x="195" y="70.875" text-anchor="middle" class="ts" style="font-size:11px">cyclin、CDK 表現增加</text>
+<rect x="40" y="112" width="310" height="46" rx="10" class="bv"/><text x="195" y="131.875" text-anchor="middle" class="tb" style="font-size:12.5px">Cyclin D–CDK4/6 → Cyclin E–CDK2</text><text x="195" y="146.875" text-anchor="middle" class="ts" style="font-size:11px">活化，依序磷酸化 pRb</text>
+<g class="hot" data-tip="磷酸化讓 pRb &lt;b&gt;失去&lt;/b&gt;抑制能力。「磷酸化的 pRb 抓住 E2F」是常見的錯誤選項。" data-label="pRb-P：鬆手"><rect x="40" y="210" width="310" height="56" rx="10" class="bg"/><text x="195" y="234.875" text-anchor="middle" class="tb" style="font-size:12.5px">pRb-P：鬆手</text><text x="195" y="249.875" text-anchor="middle" class="ts" style="font-size:11px">磷酸化的 pRb 抓不住 E2F</text></g>
+<rect x="40" y="296" width="310" height="46" rx="10" class="bg"/><text x="195" y="315.875" text-anchor="middle" class="tb" style="font-size:12.5px">E2F 游離、活化</text><text x="195" y="330.875" text-anchor="middle" class="ts" style="font-size:11px">轉錄 DNA 合成所需的酵素</text>
+<rect x="40" y="378" width="310" height="44" rx="10" class="bg"/><text x="195" y="405.25" text-anchor="middle" class="tb" style="font-size:15px">G1 → S</text>
+<path d="M195 82 L195 110" class="lg" marker-end="url(#prbe2f-fg)"/>
+<path d="M195 158 L195 208" class="lg" marker-end="url(#prbe2f-fg)"/>
+<path d="M195 266 L195 294" class="lg" marker-end="url(#prbe2f-fg)"/>
+<path d="M195 342 L195 376" class="lg" marker-end="url(#prbe2f-fg)"/>
+<g class="hot" data-tip="老師：&lt;b&gt;MRN&lt;/b&gt; 是 sensor，知道就好，不用背。" data-label="雙股斷裂／輻射 → MRN → ATM／ATR"><rect x="430" y="36" width="310" height="46" rx="10" class="bw"/><text x="585" y="55.875" text-anchor="middle" class="tb" style="font-size:12.5px">雙股斷裂／輻射 → MRN → ATM／ATR</text><text x="585" y="70.875" text-anchor="middle" class="ts" style="font-size:11px">偵測並傳出損傷訊號</text></g>
+<g class="hot" data-tip="&lt;b&gt;p53&lt;/b&gt; 是轉錄因子、tumor suppressor；&lt;b&gt;p21&lt;/b&gt; 是 CDK inhibitor。p53 不直接作用在 E2F。" data-label="p53 活化"><rect x="430" y="112" width="130" height="46" rx="10" class="bw"/><text x="495" y="131.875" text-anchor="middle" class="tb" style="font-size:12.5px">p53 活化</text><text x="495" y="146.875" text-anchor="middle" class="ts" style="font-size:11px">→ p21 轉錄↑</text></g>
+<rect x="600" y="112" width="140" height="46" rx="10" class="br"/><text x="670" y="131.875" text-anchor="middle" class="tb" style="font-size:12.5px">Cyclin E–CDK2</text><text x="670" y="146.875" text-anchor="middle" class="ts" style="font-size:11px">被 p21 抑制</text>
+<path d="M560 135 L596 135" class="lr dash"/>
+<path d="M596 128 L596 142" class="lr" style="stroke-width:2.4"/>
+<text x="578" y="126" text-anchor="middle" class="ts tr">p21</text>
+<rect x="430" y="210" width="310" height="56" rx="10" class="br"/><text x="585" y="234.875" text-anchor="middle" class="tb" style="font-size:12.5px">pRb：抓緊</text><text x="585" y="249.875" text-anchor="middle" class="ts" style="font-size:11px">沒有充分磷酸化，扣住 E2F</text>
+<rect x="430" y="296" width="310" height="46" rx="10" class="br"/><text x="585" y="315.875" text-anchor="middle" class="tb" style="font-size:12.5px">E2F 被扣住、不活化</text><text x="585" y="330.875" text-anchor="middle" class="ts" style="font-size:11px">DNA 合成的基因不表現</text>
+<g class="hot" data-tip="讓細胞有時間修 DNA；修不好就走向 &lt;b&gt;apoptosis&lt;/b&gt;。p53 突變時這個煞車就沒了。" data-label="G1 arrest"><rect x="430" y="378" width="310" height="44" rx="10" class="br"/><text x="585" y="405.25" text-anchor="middle" class="tb" style="font-size:15px">G1 arrest</text></g>
+<path d="M495 82 L495 110" class="lr" marker-end="url(#prbe2f-fr)"/>
+<path d="M670 158 L670 208" class="lr" marker-end="url(#prbe2f-fr)"/>
+<text x="660" y="188" text-anchor="end" class="ts">不能磷酸化 pRb</text>
+<path d="M585 266 L585 294" class="lr" marker-end="url(#prbe2f-fr)"/>
+<path d="M585 342 L585 376" class="lr" marker-end="url(#prbe2f-fr)"/>
+</svg>
