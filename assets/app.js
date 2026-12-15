@@ -502,7 +502,9 @@
   const loadPrivate = async () =>
     (
       await Promise.all(
-        (await Private.entries()).map((x) => loadSubject(x.id).catch(() => null)),
+        (await Private.entries()).map((x) =>
+          loadSubject(x.id).catch(() => null),
+        ),
       )
     ).filter((s) => s && !s.meta.hidden);
   const loadLight = async () =>
@@ -678,7 +680,8 @@
   // 內容是否相同（不管物件的 key 順序：Postgres jsonb 會重排 key）
   const sameJSON = (a, b) => {
     if (a === b) return true;
-    if (!a || !b || typeof a !== "object" || typeof b !== "object") return false;
+    if (!a || !b || typeof a !== "object" || typeof b !== "object")
+      return false;
     if (Array.isArray(a) !== Array.isArray(b)) return false;
     const ka = Object.keys(a),
       kb = Object.keys(b);
@@ -1250,8 +1253,7 @@
     if (document.hidden) {
       Cloud.flush().catch(() => {});
       Cloud.stateNow();
-    }
-    else if (Date.now() - (Cloud.lastSync || 0) > 60e3) Cloud.sync();
+    } else if (Date.now() - (Cloud.lastSync || 0) > 60e3) Cloud.sync();
   });
   const userName = (u) =>
     u?.user_metadata?.display_name ||
@@ -1499,7 +1501,11 @@
         if (seg[2] === "c" && seg[3])
           return await pageChapter(sid, seg[3], seg[4] || "summary", q);
         if (seg[2] === "sheet")
-          return await pageSheet(sid, seg[3] || "", seg[4] ? { ...q, item: seg[4] } : q);
+          return await pageSheet(
+            sid,
+            seg[3] || "",
+            seg[4] ? { ...q, item: seg[4] } : q,
+          );
         if (seg[2] === "practice") return await pagePractice(sid, q);
         if (seg[2] === "mock") return await pageMock(sid, q);
         if (seg[2] === "cbt") return await pageCBT(sid, q);
@@ -2048,7 +2054,11 @@
         step(1);
       } else if (!typing && e.key === "-") {
         step(-1);
-      } else if (!typing && multi && (e.key === "ArrowLeft" || e.key === "ArrowRight")) {
+      } else if (
+        !typing &&
+        multi &&
+        (e.key === "ArrowLeft" || e.key === "ArrowRight")
+      ) {
         e.preventDefault();
         go(e.key === "ArrowLeft" ? -1 : 1);
       } else if (e.key === "Tab") {
@@ -2159,9 +2169,7 @@
     const list = grp
       ? [
           ...new Set(
-            [...grp.querySelectorAll("[data-zoom]")].map(
-              (x) => x.dataset.zoom,
-            ),
+            [...grp.querySelectorAll("[data-zoom]")].map((x) => x.dataset.zoom),
           ),
         ]
       : [];
@@ -6938,8 +6946,7 @@
         ...q,
         mode: tab === "ova" || q.mode === "ova" ? "ova" : "station",
       });
-    if (tab === "worms" && q.item && m.worms)
-      return pageWorm(subj, q.item, q);
+    if (tab === "worms" && q.item && m.worms) return pageWorm(subj, q.item, q);
     if (tab === "worms" || (!tab && !m.sheet && m.worms))
       return pageWorms(subj, q);
     const figs = subj.figs || [];
@@ -7206,8 +7213,18 @@
         }
         ${photos(st, "station")}
         ${
-          new Set(ov.flatMap((it) => labTaxa(lab, it).filter((t) => tx.includes(t)))).size > 1
-            ? tx.map((t) => photos(ov.filter((it) => labTaxa(lab, it).includes(t)), "ova", t)).join("")
+          new Set(
+            ov.flatMap((it) => labTaxa(lab, it).filter((t) => tx.includes(t))),
+          ).size > 1
+            ? tx
+                .map((t) =>
+                  photos(
+                    ov.filter((it) => labTaxa(lab, it).includes(t)),
+                    "ova",
+                    t,
+                  ),
+                )
+                .join("")
             : photos(ov, "ova")
         }
         <nav class="wp-pn noprint" aria-label="上一隻、下一隻">
@@ -7230,9 +7247,15 @@
         });
         // ← → 換上一隻／下一隻（放大檢視開著時不搶）
         const onKey = (e) => {
-          if (document.querySelector(".figzoom") || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return;
-          if (e.key === "ArrowLeft") location.hash = `#/s/${sid}/sheet/worms/${prev.id}${q.g ? `?${qs({ g: q.g })}` : ""}`;
-          if (e.key === "ArrowRight") location.hash = `#/s/${sid}/sheet/worms/${next.id}${q.g ? `?${qs({ g: q.g })}` : ""}`;
+          if (
+            document.querySelector(".figzoom") ||
+            /INPUT|TEXTAREA|SELECT/.test(e.target.tagName)
+          )
+            return;
+          if (e.key === "ArrowLeft")
+            location.hash = `#/s/${sid}/sheet/worms/${prev.id}${q.g ? `?${qs({ g: q.g })}` : ""}`;
+          if (e.key === "ArrowRight")
+            location.hash = `#/s/${sid}/sheet/worms/${next.id}${q.g ? `?${qs({ g: q.g })}` : ""}`;
         };
         addEventListener("keydown", onKey);
         onLeave(() => removeEventListener("keydown", onKey));
@@ -7565,7 +7588,8 @@
     const wrong = [];
     for (const v of cand) {
       if (wrong.length >= 3) break;
-      if (seen.has(base(v)) || clash.some((c) => base(v).startsWith(c))) continue;
+      if (seen.has(base(v)) || clash.some((c) => base(v).startsWith(c)))
+        continue;
       seen.add(base(v));
       wrong.push(v);
     }
@@ -7650,7 +7674,9 @@
       );
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       lab.peer = (await res.json())
-        .filter((r) => !OVA_PEER_SKIP.has(r.id) && lab.ovaList.includes(r.taxon))
+        .filter(
+          (r) => !OVA_PEER_SKIP.has(r.id) && lab.ovaList.includes(r.taxon),
+        )
         .map((r) => ({
           id: `peer-${r.id}`,
           t: [r.taxon],
@@ -8340,7 +8366,7 @@
     const order = lab.ovaList.filter((t) => lab.taxa[t]);
     return `<div class="lab-eggs"><h3>蟲卵等比例大小</h3><p class="muted lab-qt-note">每種卵用同一個比例尺畫（長 × 寬取範圍中間值），彼此大小比例正確；形狀、卵蓋、刺等特徵是示意。${lab.taxa.dipylidium ? "犬複殖器絛蟲畫的是單顆卵，照片常見的卵囊可達約 200 μm。" : ""}</p><div class="lab-eggs-scroll"><svg class="egg-svg" viewBox="0 0 ${cols * cw} ${rows * ch + 26}" role="img" aria-label="混合蟲卵 ${ids.length} 種等比例大小圖">${cells}${bar}</svg></div>
       <h3 style="margin-top:22px">每種蟲卵的分辨重點</h3><p class="muted lab-qt-note">放大的示意圖（不是等比例），編號標出看玻片時要抓的特徵。毛細線蟲三種、大型有蓋卵三種、兩種裂頭絛蟲的畫法依助教在黑板畫的辨識重點。</p>
-      ${path ? `<figure class="egg-board"><a href="${esc(path)}/figures/ta-board-ova.webp" target="_blank" rel="noopener"><img src="${esc(path)}/figures/ta-board-ova.webp" width="1125" height="1455" alt="助教黑板：易混淆蟲卵的關鍵辨識特徵。①有兩端卵蓋：肝毛細線蟲一體成形、菲律賓毛細線蟲有突出、鞭蟲尖狀。②大型卵：薑片蟲左右對稱、牛羊肝吸蟲左右較不對稱且拉長、棘口吸蟲卵蓋切口大且龜裂。③曼氏裂頭絛蟲卵蓋平整、對端尖；廣節裂頭絛蟲卵蓋不平、對端較平。" loading="lazy" decoding="async"></a><figcaption class="muted">助教黑板：易混淆蟲卵的關鍵辨識特徵（加看時間後畫，同學拍照整理；點圖放大）</figcaption></figure>` : ""}
+      ${path ? `<figure class="egg-board"><a href="${esc(path)}/figures/ta-board-ova.webp" target="_blank" rel="noopener"><img src="${esc(path)}/figures/ta-board-ova.webp" width="1125" height="1455" alt="助教黑板：易混淆蟲卵的關鍵辨識特徵。①有兩端卵蓋：肝毛細線蟲一體成形、菲律賓毛細線蟲有突出、鞭蟲尖狀。②大型卵：薑片蟲左右對稱、牛羊肝吸蟲左右較不對稱且拉長、棘口吸蟲卵蓋切口大且龜裂。③曼氏裂頭絛蟲卵蓋平整、對端尖；廣節裂頭絛蟲卵蓋不平、對端較平。" loading="lazy" decoding="async"></a><figcaption class="muted">助教黑板：易混淆蟲卵的關鍵辨識特徵</figcaption></figure>` : ""}
       <div class="egg-grid">${order.map((t) => labEggConcept(lab, t)).join("")}</div></div>`;
   }
   async function pageLab(subj, q) {
@@ -8361,9 +8387,7 @@
     const g = q.g || "";
     // 圖檔來源（可複選）：src＝逗號分隔；空的＝預設，老師給的（上課圖檔／考古／Mixed ova 圖譜），疾管署圖譜、同學上傳要另外勾
     const srcKeysAll = M.srcs.map(([k]) => k);
-    const srcDef = srcKeysAll.filter(
-      (k) => k !== "cdc" && k !== "peer",
-    );
+    const srcDef = srcKeysAll.filter((k) => k !== "cdc" && k !== "peer");
     const srcParse = (v) => {
       const xs = (v || "").split(",").filter((k) => srcKeysAll.includes(k));
       return xs.length ? srcKeysAll.filter((k) => xs.includes(k)) : srcDef;
@@ -8437,11 +8461,7 @@
         <div class="note" style="margin-top:16px">${ic(M.icon)}<div><b>${esc(M.h)}</b><br>${M.rule}</div></div>
         <div class="card lab-setup">
           <div class="lab-filter"><span class="eyebrow">類別</span><div class="chips">${chip("g", "", "全部", pick({ g: "" }).length)}${groups.map((x) => chip("g", x, x, pick({ g: x }).length)).join("")}${missN ? chip("g", "miss", "答錯過", pick({ g: "miss" }).length) : ""}</div></div>
-          ${
-            mode === "ova"
-              ? ""
-              : ""
-          }
+          ${mode === "ova" ? "" : ""}
           ${
             mode === "station"
               ? `<div class="lab-filter"><span class="eyebrow">題型</span><div class="chips">${Object.entries(
@@ -8738,7 +8758,9 @@
       notes.clear();
       for (const n of N.data) {
         delete n.ova_photos;
-        (notes.get(n.photo_id) || notes.set(n.photo_id, []).get(n.photo_id)).push(n);
+        (
+          notes.get(n.photo_id) || notes.set(n.photo_id, []).get(n.photo_id)
+        ).push(n);
       }
       const nt = new Set(P.data.map((r) => r.taxon)).size;
       status.textContent = P.data.length
@@ -8787,7 +8809,7 @@
           "",
         )}<label class="chip"><input type="radio" name="mag" value="${OVA_MAG_FORGOT}"${edit && !OVA_MAGS.includes(row.mag) ? " checked" : ""}>${OVA_MAG_FORGOT}</label></div></fieldset>
         <label class="ovb-f"><span>判斷方式 <span class="muted small">（一行一點）</span></span><textarea class="input" name="body" rows="4" maxlength="600" placeholder="例如：&#10;小型、左右對稱&#10;卵蓋接縫處有肩峰突起&#10;背景乾淨時表面看起來髒髒的">${esc(row?.body || "")}</textarea></label>
-        <label class="ovb-f"><span>上傳者</span><input class="input" name="name" maxlength="20" value="${esc(row ? row.name : myName())}" placeholder="${esc(Cloud.user ? userName(Cloud.user) || "同學" : "匿名")}"><span class="muted small">${Cloud.user ? "留空就用帳號名字；不想具名可以填「匿名」" : "留空就是「匿名」。沒登入也能上傳，但只有用這個瀏覽器才能再編輯或刪除；<a href=\"#/me\">登入</a>後換裝置也可以"}</span></label>
+        <label class="ovb-f"><span>上傳者</span><input class="input" name="name" maxlength="20" value="${esc(row ? row.name : myName())}" placeholder="${esc(Cloud.user ? userName(Cloud.user) || "同學" : "匿名")}"><span class="muted small">${Cloud.user ? "留空就用帳號名字；不想具名可以填「匿名」" : '留空就是「匿名」。沒登入也能上傳，但只有用這個瀏覽器才能再編輯或刪除；<a href="#/me">登入</a>後換裝置也可以'}</span></label>
         <div class="toolbar"><span class="small muted ovb-msg" aria-live="polite"></span><span class="spacer"></span><button class="btn sm" type="button" data-x>取消</button><button class="btn accent sm" type="submit">${edit ? ic("check") + "儲存" : ic("plus") + "上傳"}</button></div>
       </form>`;
       document.body.appendChild(dlg);
@@ -8984,8 +9006,7 @@
       zoom.addEventListener("click", (e) => {
         const g = e.target.closest("[data-go]");
         if (g) return zoomGo(+g.dataset.go);
-        if (e.target.closest("[data-close]") || zoomBlank(e, zoom))
-          closeZoom();
+        if (e.target.closest("[data-close]") || zoomBlank(e, zoom)) closeZoom();
       });
       $("[data-close]", zoom).focus();
     }
@@ -9100,7 +9121,9 @@
       btn.disabled = false;
       if (error) {
         const m = error.message || "";
-        return toast(noTable(m) || /ova_notes/.test(m) ? setupMsg : `送出失敗：${m}`);
+        return toast(
+          noTable(m) || /ova_notes/.test(m) ? setupMsg : `送出失敗：${m}`,
+        );
       }
       (notes.get(pid) || notes.set(pid, []).get(pid)).push(data);
       f.note.value = "";
@@ -9115,8 +9138,7 @@
       },
       true,
     );
-    const onResize = () =>
-      root.querySelectorAll(".ovb-block").forEach(updNav);
+    const onResize = () => root.querySelectorAll(".ovb-block").forEach(updNav);
     addEventListener("resize", onResize);
     onLeave(() => removeEventListener("resize", onResize));
     addEventListener("sh:cloud", onCloud);
@@ -9245,7 +9267,21 @@
           })
           .join("")}</ul>
         <p class="muted lab-from">${it.stage ? `${esc(it.stage)} · ` : ""}出處：${esc(it.from)}</p>
-        ${it.id.startsWith("peer-") ? `<p class="muted lab-from">${it.how ? `上傳者的判斷方式：${esc(it.how.split(/\n+/).map((l) => l.trim()).filter(Boolean).join("；"))}。` : ""}答案是同學自己判斷的，可能有誤。<a href="#/s/${sid}/sheet/ovabook?${qs({ t: ts[0] })}">到蟲卵尋寶遊戲！看這種卵</a></p>` : ""}
+        ${
+          it.id.startsWith("peer-")
+            ? `<p class="muted lab-from">${
+                it.how
+                  ? `上傳者的判斷方式：${esc(
+                      it.how
+                        .split(/\n+/)
+                        .map((l) => l.trim())
+                        .filter(Boolean)
+                        .join("；"),
+                    )}。`
+                  : ""
+              }答案是同學自己判斷的，可能有誤。<a href="#/s/${sid}/sheet/ovabook?${qs({ t: ts[0] })}">到蟲卵尋寶遊戲！看這種卵</a></p>`
+            : ""
+        }
         ${mode === "station" ? tipHTML(ts[0], r) : ovaTipHTML(ts, r)}
       </div>`;
     };
@@ -10877,15 +10913,14 @@
       const c = (ch = sb.channel(`board-${++boardSeq}`));
       // 重新連線前就有的留言：這次沒載到的代表已被刪除（或超出載入範圍）
       const old = [...msgs.keys()];
-      c
-        .on(
-          "postgres_changes",
-          { event: "INSERT", schema: "public", table: "board_messages" },
-          (p) => {
-            msgs.set(p.new.id, p.new);
-            paint();
-          },
-        )
+      c.on(
+        "postgres_changes",
+        { event: "INSERT", schema: "public", table: "board_messages" },
+        (p) => {
+          msgs.set(p.new.id, p.new);
+          paint();
+        },
+      )
         .on(
           "postgres_changes",
           { event: "DELETE", schema: "public", table: "board_messages" },
@@ -11180,24 +11215,23 @@
                 k: `${f.keywords || ""} ${(f.topics || []).join(" ")}`,
               }
             : isSlide(f)
-            ? {
-                g: "觀念圖",
-                icon: "slides",
-                t: `${f.title}（上課 slides）`,
-                s: `${f.deck} · p.${f.page}`,
-                href: `#/s/${sid}/c/${f.chapter}/slides?${qs({ fig: f.id })}`,
-                k: (f.topics || []).join(" "),
-              }
-            : {
-                g: "觀念圖",
-                icon: "image",
-                t: f.title,
-                s: `Fig. ${pad2(s.figById[f.id].n)} · ${s.chMap[f.chapter]?.title || ""}`,
-                href: `#/s/${sid}/c/${f.chapter}/summary?${qs({ find: f.title })}`,
-                k: `${f.keywords || ""} ${(f.topics || []).join(" ")}`,
-              },
+              ? {
+                  g: "觀念圖",
+                  icon: "slides",
+                  t: `${f.title}（上課 slides）`,
+                  s: `${f.deck} · p.${f.page}`,
+                  href: `#/s/${sid}/c/${f.chapter}/slides?${qs({ fig: f.id })}`,
+                  k: (f.topics || []).join(" "),
+                }
+              : {
+                  g: "觀念圖",
+                  icon: "image",
+                  t: f.title,
+                  s: `Fig. ${pad2(s.figById[f.id].n)} · ${s.chMap[f.chapter]?.title || ""}`,
+                  href: `#/s/${sid}/c/${f.chapter}/summary?${qs({ find: f.title })}`,
+                  k: `${f.keywords || ""} ${(f.topics || []).join(" ")}`,
+                },
         );
-      // 章節內文：每個標題、條列、表格列都能被搜到
       const blocks = await Promise.all(
         s.meta.chapters.map(async (c) => [c, await loadContent(s, c.id)]),
       );
