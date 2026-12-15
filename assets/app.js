@@ -2414,6 +2414,7 @@
         ? s.meta.cards.map((cd, i) => ({
             s,
             ...cd,
+            examDate: cardExamDate(cd),
             chapters: (s.meta.groups || [])
               .filter((g) => {
                 const o = cardOfGroup(s.meta, g);
@@ -2581,6 +2582,14 @@
   // ------------------------------------------------------------ pages: subject
   // subject.json 有 "cards"（例：寄生蟲 紙筆／跑台、混合蟲卵）時，科目頁可以只看其中一張卡的範圍：
   // 該卡＝groups 標題以「期末・<cat>」開頭的組；第一張卡另外包含沒被任何卡認領的組（例：已考完的期中）。
+  // 卡片的 examDate 可以是陣列（例：混合蟲卵依學號分兩天）：取還沒過的第一天，都過了取最後一天
+  function cardExamDate(card) {
+    const d = card.examDate;
+    if (!Array.isArray(d)) return d;
+    return (
+      d.find((x) => new Date(`${x}T23:59:59+08:00`) >= new Date()) || d.at(-1)
+    );
+  }
   function subjectPart(subj, part) {
     const cards = subj.meta.cards || [];
     const card = cards.find((c) => c.cat === part);
@@ -2599,7 +2608,7 @@
         title: card.title,
         term: card.term || subj.meta.term,
         description: card.description || subj.meta.description,
-        examDate: card.examDate || subj.meta.examDate,
+        examDate: cardExamDate(card) || subj.meta.examDate,
         groups: gs,
         chapters: subj.meta.chapters.filter((c) => ids.has(c.id)),
       },
