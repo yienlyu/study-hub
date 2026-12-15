@@ -238,16 +238,18 @@
     clearTimeout(t._h);
     t._h = setTimeout(() => t.classList.remove("show"), 2000);
   };
-  const fetchJSON = async (u) => {
-    const r = await fetch(u, { cache: "no-cache" });
-    if (!r.ok) throw new Error(`${u}：${r.status}`);
-    return r.json();
-  };
+  // 內容檔：subjects/summary.json 的 v 記著每個檔案的版本，網址帶版本就能放心用瀏覽器快取，有新版本會立刻換網址。
+  // 用一般快取（GitHub Pages 設 10 分鐘），就算忘了重建 summary.json，最多也只舊 10 分鐘。
+  // 沒有版本的檔案每次都跟伺服器確認。
   const fetchText = async (u) => {
-    const r = await fetch(u, { cache: "no-cache" });
+    const v = DB.summary?.v?.[u.replace(/^subjects\//, "")];
+    const r = await fetch(v ? `${u}?v=${v}` : u, {
+      cache: v ? "default" : "no-cache",
+    });
     if (!r.ok) throw new Error(`${u}：${r.status}`);
     return r.text();
   };
+  const fetchJSON = async (u) => JSON.parse(await fetchText(u));
   const cssVar = (n) =>
     getComputedStyle(document.documentElement).getPropertyValue(n).trim();
   const fmtTime = (ms) => {
@@ -291,13 +293,17 @@
   addEventListener("scroll", onScroll, { passive: true });
 
   // ------------------------------------------------------------ data
-  const DB = { index: null, subjects: {} };
+  const DB = { index: null, subjects: {}, summary: null, light: {} };
+  // 本機預覽不用 summary.json：內容剛改、還沒 commit 時它是舊的
+  const IS_DEV = /^(localhost|127\.0\.0\.1|\[::1\]|)$/.test(location.hostname);
   async function loadIndex() {
     if (!DB.index) {
-      const [idx, terms] = await Promise.all([
+      const [idx, terms, summary] = await Promise.all([
         fetchJSON("subjects/index.json"),
         fetchJSON("subjects/terms.json").catch(() => null),
+        IS_DEV ? null : fetchJSON("subjects/summary.json").catch(() => null),
       ]);
+      DB.summary = summary;
       DB.index = idx;
       DB.terms = terms || { current: "", terms: [] };
     }
@@ -366,15 +372,7 @@
       delete subjLoading[sid];
     }));
   }
-  async function loadSubject0(sid) {
-    const idx = await loadIndex();
-    const ent =
-      idx.find((x) => x.id === sid) ||
-      (await Private.entries()).find((x) => x.id === sid);
-    if (!ent) throw new Error(`找不到科目「${sid}」`);
-    const get = (f) =>
-      ent.private ? Private.json(`${sid}/${f}`) : fetchJSON(`${ent.path}/${f}`);
-    const meta = await get("subject.json");
+  function pickMock(meta) {
     // 原始模擬考清單留一份，算「期中／期末全部範圍」用
     meta.mocks = [].concat(meta.mock || []);
     // "mock" 可以是一份或陣列（期中、期末⋯）：每份的 until（考試結束時間，或只寫日期＝當天結束）過了就自動換下一份
@@ -389,6 +387,18 @@
                 /T/.test(x.until) ? x.until : `${x.until}T23:59:59+08:00`,
               ) > new Date(),
           ) || null;
+    return meta;
+  }
+  async function loadSubject0(sid) {
+    const idx = await loadIndex();
+    const ent =
+      idx.find((x) => x.id === sid) ||
+      (await Private.entries()).find((x) => x.id === sid);
+    if (!ent) throw new Error(`找不到科目「${sid}」`);
+    const get = (f) =>
+      ent.private ? Private.json(`${sid}/${f}`) : fetchJSON(`${ent.path}/${f}`);
+    const meta = await get("subject.json");
+    pickMock(meta);
     const lists = await Promise.all(
       (meta.questionFiles || []).map((f) => get(f).catch(() => [])),
     );
@@ -468,6 +478,35 @@
       ).filter((s) => s && !s.meta.hidden)
     );
   }
+  // 首頁、練習區、學習軌跡只需要科目設定與題數：公開科目用 summary.json 的摘要（light：沒有 questions），
+  // 已經完整載入過、或摘要裡沒有的科目用完整版
+  async function loadPublicLight() {
+    const idx = await loadIndex();
+    return (
+      await Promise.all(
+        idx.map((x) => {
+          if (DB.subjects[x.id]) return DB.subjects[x.id];
+          const e = DB.summary?.subs?.[x.id];
+          if (!e) return loadSubject(x.id).catch(() => null);
+          return (DB.light[x.id] ||= {
+            meta: pickMock(e.meta),
+            path: x.path,
+            private: false,
+            light: true,
+            ids: e.ids,
+          });
+        }),
+      )
+    ).filter((s) => s && !s.meta.hidden);
+  }
+  const loadPrivate = async () =>
+    (
+      await Promise.all(
+        (await Private.entries()).map((x) => loadSubject(x.id).catch(() => null)),
+      )
+    ).filter((s) => s && !s.meta.hidden);
+  const loadLight = async () =>
+    (await Promise.all([loadPublicLight(), loadPrivate()])).flat();
   async function loadContent(subj, cid) {
     if (subj.content[cid]) return subj.content[cid];
     let raw = "";
@@ -636,6 +675,18 @@
       }
     },
   };
+  // 內容是否相同（不管物件的 key 順序：Postgres jsonb 會重排 key）
+  const sameJSON = (a, b) => {
+    if (a === b) return true;
+    if (!a || !b || typeof a !== "object" || typeof b !== "object") return false;
+    if (Array.isArray(a) !== Array.isArray(b)) return false;
+    const ka = Object.keys(a),
+      kb = Object.keys(b);
+    return (
+      ka.length === kb.length &&
+      ka.every((k) => Object.hasOwn(b, k) && sameJSON(a[k], b[k]))
+    );
+  };
   // 合併本機與雲端狀態：每題取較新的紀錄；收藏 / 已讀取較晚修改的一方；清除紀錄（reset）之前的進度一律丟掉。
   function mergeState(L, R) {
     const M = { prog: {}, stars: {}, read: {}, reset: {}, T: {} };
@@ -745,6 +796,7 @@
     lastSync: store.get("sh:cloud:lastSync", null),
     _ft: 0,
     _st: 0,
+    _dirty: 0, // 有還沒同步的狀態：第一次變動的時間
     emit(changed = false) {
       paintAcct();
       dispatchEvent(new CustomEvent("sh:cloud", { detail: { changed } }));
@@ -1004,11 +1056,26 @@
     },
     stateSoon() {
       if (!this.user) return;
+      // 停手 20 秒才同步；一直作答時最久 60 秒同步一次；切走分頁時馬上同步（visibilitychange）
+      this._dirty ||= Date.now();
       clearTimeout(this._st);
-      this._st = setTimeout(() => {
-        if (this.busy) return this.stateSoon();
-        this.syncState().catch((e) => this.fail(e));
-      }, 4000);
+      this._st = setTimeout(
+        () => this.stateNow(),
+        Math.max(0, Math.min(20e3, this._dirty + 60e3 - Date.now())),
+      );
+    },
+    stateNow() {
+      clearTimeout(this._st);
+      if (!this.user || !this._dirty) return;
+      if (this.busy) {
+        this._st = setTimeout(() => this.stateNow(), 4000);
+        return;
+      }
+      this._dirty = 0;
+      this.syncState().catch((e) => {
+        this._dirty ||= Date.now();
+        this.fail(e);
+      });
     },
     // 上傳還沒送出的逐筆紀錄（id 由本機產生，重送不會重複）
     async flush() {
@@ -1098,6 +1165,8 @@
     async syncState() {
       if (!this.user) return false;
       await loadIndex();
+      // 先有私人科目清單，localState 才會包含私人科目；否則合併時雲端舊紀錄會蓋掉本機還沒同步的進度
+      await Private.entries();
       const { data, error } = await this.sb
         .from("user_state")
         .select("data")
@@ -1118,6 +1187,8 @@
       } finally {
         this.applying = false;
       }
+      // 雲端已經是同樣內容就不重寫
+      if (data && sameJSON(M, data.data)) return changed;
       const { error: e2 } = await this.sb.from("user_state").upsert({
         user_id: this.user.id,
         data: M,
@@ -1176,7 +1247,10 @@
   };
   document.addEventListener("visibilitychange", () => {
     if (!Cloud.user) return;
-    if (document.hidden) Cloud.flush().catch(() => {});
+    if (document.hidden) {
+      Cloud.flush().catch(() => {});
+      Cloud.stateNow();
+    }
     else if (Date.now() - (Cloud.lastSync || 0) > 60e3) Cloud.sync();
   });
   const userName = (u) =>
@@ -1248,7 +1322,24 @@
       .concat(DEFAULT_SOURCES)
       .find((s) => s.label === src)?.pill || "line";
 
+  // light 科目（summary.json 摘要）：只有各章題目 id
+  function idStats(subj, ids) {
+    const prog = getProg(subj.meta.id);
+    let done = 0,
+      right = 0;
+    for (const id of ids) {
+      const r = prog[id];
+      if (!r) continue;
+      done++;
+      if (r.last === "c") right++;
+    }
+    return { total: ids.length, done, right, wrong: done - right };
+  }
   function chapterStats(subj, cid) {
+    if (subj.light) {
+      const st = idStats(subj, subj.ids[cid] || []);
+      return { ...st, mastery: pct(st.right, st.total) };
+    }
     const list = subj.questions.filter(
       (q) => q.chapter === cid && !q.imageOnly,
     );
@@ -1276,6 +1367,10 @@
     };
   }
   function subjectStats(subj) {
+    if (subj.light) {
+      const st = idStats(subj, Object.values(subj.ids).flat());
+      return { ...st, acc: pct(st.right, st.done) };
+    }
     const list = subj.questions.filter((q) => !q.imageOnly);
     const prog = getProg(subj.meta.id);
     let done = 0,
@@ -1369,7 +1464,7 @@
     enhanceProse($app);
     mount?.();
   }
-  async function route() {
+  function runCleanup() {
     cleanup.forEach((f) => {
       try {
         f();
@@ -1378,6 +1473,9 @@
       }
     });
     cleanup = [];
+  }
+  async function route() {
+    runCleanup();
     hideTip();
     closeFigZoom(true);
     const { seg, q } = parseHash();
@@ -2357,8 +2455,35 @@
   }
 
   // ------------------------------------------------------------ pages: home
+  let homeSeq = 0;
   async function pageHome(q = {}) {
-    const allSubs = await loadAllSubjects();
+    const seq = ++homeSeq;
+    const pub = await loadPublicLight();
+    // 私人科目要等登入與 Supabase：先畫公開科目，載好再補畫。已經載過、或目前選的是私人科目的分頁時才一起等
+    const want = q.term || store.get("sh:homeTerm", null);
+    const privReady = Private.list?.every((x) => DB.subjects[x.id]);
+    const waitPriv =
+      privReady ||
+      (Cloud.on && want && !(DB.terms?.terms || []).some((t) => t.id === want));
+    const allSubs = waitPriv ? [...pub, ...(await loadPrivate())] : pub;
+    if (seq !== homeSeq || parseHash().seg.length) return;
+    if (!waitPriv)
+      loadPrivate()
+        .then(async (priv) => {
+          if (!priv.length || seq !== homeSeq || parseHash().seg.length) return;
+          const y = scrollY,
+            open = $("#termBtn")?.getAttribute("aria-expanded") === "true";
+          runCleanup();
+          softNav = true;
+          try {
+            await pageHome(q);
+          } finally {
+            softNav = false;
+          }
+          if (open) $("#termBtn")?.click();
+          scrollTo({ top: y });
+        })
+        .catch(() => {});
     // 學期分層：只列選到的學期；切換紀錄在本機（換學期時改 subjects/terms.json 的 current）
     const T = DB.terms || { terms: [] };
     // 私人科目可以帶自己的分頁（subject.json 的 "semester"＋"semesterTitle"），不寫進公開的 terms.json，
@@ -5076,7 +5201,7 @@
   }
 
   async function pagePracticePick() {
-    const subs = await loadAllSubjects();
+    const subs = await loadLight();
     setChrome(null, "practice");
     const lastSid = store.get("sh:lastSubject", null);
     const cards = subs
@@ -9873,10 +9998,17 @@
   }
 
   async function pageMe() {
-    const subs = await loadAllSubjects();
+    const subs = await loadLight();
     setChrome(null, "me");
     const byId = Object.fromEntries(subs.map((s) => [s.meta.id, s]));
     const log = getLog();
+    // 「最近作答」要顯示題目文字：只有這幾科載入完整題庫
+    await Promise.all(
+      [...new Set(log.slice(-12).map((e) => e[1]))].map(async (id) => {
+        if (byId[id]?.light)
+          byId[id] = await loadSubject(id).catch(() => byId[id]);
+      }),
+    );
     const today = new Date();
     today.setHours(0, 0, 0, 0);
     const at = (i) =>
@@ -10007,7 +10139,7 @@
           <span class="stem">${lm[1] === "ova" ? "混合蟲卵" : "跑台"}圖片練習：${esc(names)}</span>
           <span class="meta">${esc(s?.meta.short || e[1])} · ${fmtWhen(e[4])}</span></a>`;
         }
-        const q = s?.qById[e[2]];
+        const q = s?.qById?.[e[2]];
         const stem = q ? q.stem.replace(/\s+/g, " ").slice(0, 160) : e[2];
         return `<a class="recent-row" href="#/s/${esc(e[1])}/q/${esc(e[2])}">
           <span class="res ${e[3] ? "ok" : "no"}">${ic(e[3] ? "check" : "x")}${e[3] ? "答對" : "答錯"}</span>
@@ -10794,7 +10926,7 @@
   const cmdk = $("#cmdk");
   let cmdIndex = null,
     cmdIndexP = null;
-  // 同時被預載和開面板呼叫時共用同一個 promise，失敗就清掉讓下次重試
+  // 面板重複開啟時共用同一個 promise，失敗就清掉讓下次重試
   const buildIndex = () =>
     (cmdIndexP ||= makeIndex().catch((e) => {
       cmdIndexP = null;
@@ -11464,10 +11596,8 @@
     checkBoardUnread().catch(() => {});
     MoodWatch.init();
     PlayLimit.init();
-    // 閒置時先建搜尋索引，按 ⌘K / 時就不用等
-    (window.requestIdleCallback || ((f) => setTimeout(f, 1500)))(() =>
-      buildIndex().catch(() => {}),
-    );
+    // 搜尋索引等打開搜尋時才建（openPalette）：建索引要下載所有科目的全部章節，
+    // 私人科目還會逐檔向 Supabase 下載，不能每次開站都做
   };
   if (window.marked) boot();
   else addEventListener("load", boot, { once: true });
