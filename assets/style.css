@@ -6567,6 +6567,11 @@ blockquote .math-block {
   overflow-wrap: anywhere;
   color: var(--ink-2);
 }
+.board-list p a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
 .board-list li.mine b {
   color: var(--violet);
 }

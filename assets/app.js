@@ -10329,6 +10329,41 @@
       hour12: false,
     });
   };
+  // 留言內文：跳脫 HTML，並把 http(s):// 與 www. 開頭的網址變成連結。
+  // 只收 ASCII 網址字元，所以後面直接接中文或全形標點也不會被吃進去。
+  const BOARD_URL =
+    /(?:https?:\/\/|www\.)[A-Za-z0-9\-._~:/?#[\]@!$&'()*+,;=%]+/gi;
+  const linkify = (text) => {
+    const s = String(text ?? "");
+    let out = "",
+      last = 0;
+    for (const m of s.matchAll(BOARD_URL)) {
+      let u = m[0];
+      // 前面緊接英數字或 @ 的（例如 email）不算
+      if (/[A-Za-z0-9@./_-]/.test(s[m.index - 1] || "")) continue;
+      // 句尾標點與沒有成對的右括號不算網址的一部分
+      for (;;) {
+        const c = u.at(-1);
+        if (
+          /[.,;:!?'*]/.test(c) ||
+          (c === ")" && u.split(")").length > u.split("(").length) ||
+          (c === "]" && u.split("]").length > u.split("[").length)
+        )
+          u = u.slice(0, -1);
+        else break;
+      }
+      const href = /^www\./i.test(u) ? `https://${u}` : u;
+      if (!/^https?:\/\/[^/]/i.test(href)) continue;
+      try {
+        new URL(href);
+      } catch {
+        continue;
+      }
+      out += `${esc(s.slice(last, m.index))}<a href="${esc(href)}" target="_blank" rel="noopener noreferrer nofollow">${esc(u)}</a>`;
+      last = m.index + u.length;
+    }
+    return out + esc(s.slice(last));
+  };
   // 在 root 裡畫出留言區（發言框＋即時列表），回傳 cleanup。#/board 頁與右下角浮動面板共用。
   let boardSeq = 0;
   const BOARD_SEEN = "sh:board:seen";
@@ -10440,7 +10475,7 @@
       return `<li data-id="${m.id}"${m.floor ? ` data-floor="${m.floor}"` : ""}${mine ? ' class="mine"' : ""}>
         <span class="board-av">${m.avatar ? `<img src="${esc(m.avatar)}" alt="" referrerpolicy="no-referrer" loading="lazy">` : ic("user")}</span>
         <div><div class="board-meta">${m.floor ? `<span class="board-floor">#${m.floor}</span>` : ""}<b>${esc(m.name || "同學")}</b>${m.guest ? '<span class="board-guest">訪客</span>' : ""}<time datetime="${esc(m.created_at)}" title="${esc(new Date(m.created_at).toLocaleString("zh-TW"))}">${boardTime(m.created_at)}</time><span class="board-acts">${m.floor ? `<button type="button" class="board-act" data-reply="${m.floor}" aria-label="回覆 #${m.floor}" title="回覆">${ic("reply")}</button>` : ""}${mine ? `<button type="button" class="board-act board-del" data-del="${m.id}" aria-label="刪除這則留言" title="刪除">${ic("trash")}</button>` : ""}</span></div>
-        ${quote}<p>${esc(m.body)}</p>${reactBar(m)}</div></li>`;
+        ${quote}<p>${linkify(m.body)}</p>${reactBar(m)}</div></li>`;
     };
     const paint = () => {
       const arr = [...msgs.values()].sort((a, b) => b.id - a.id);
