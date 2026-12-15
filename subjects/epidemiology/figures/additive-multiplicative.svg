@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 350" role="img" aria-label="抽菸與石綿對肺癌的複合效應。相加模式看發生率：背景 1.1、抽菸多 8.4、石綿多 5.6，預期 15.1，實際 45.0（每千人），實際大於預期是協同。相乘模式看 RR：8.64 乘 6.09 預期 52.6，實際 40.9，實際小於預期是拮抗。同一份資料兩種模式結論相反。">
+<defs><marker id="additi-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="additi-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="additi-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="additi-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="additi-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">A · 相加模式：看 incidence（每 1,000 人）</text>
+<rect x="34" y="261.6" width="48" height="4.4" rx="0" class="fm"/>
+<text x="58" y="255.6" text-anchor="middle" class="tb" style="font-size:12.5px;">1.1</text>
+<text x="58" y="283" text-anchor="middle" class="tb" style="font-size:12px;">都沒有</text>
+<rect x="104" y="261.6" width="48" height="4.4" rx="0" class="fm"/>
+<rect x="104" y="239.2" width="48" height="22.4" rx="0" class="fw"/>
+<text x="128" y="233.2" text-anchor="middle" class="tb" style="font-size:12.5px;">6.7</text>
+<text x="128" y="283" text-anchor="middle" class="tb" style="font-size:12px;">只石綿</text>
+<rect x="174" y="261.6" width="48" height="4.4" rx="0" class="fm"/>
+<rect x="174" y="228" width="48" height="33.6" rx="0" class="fv"/>
+<text x="198" y="222" text-anchor="middle" class="tb" style="font-size:12.5px;">9.5</text>
+<text x="198" y="283" text-anchor="middle" class="tb" style="font-size:12px;">只抽菸</text>
+<rect x="244" y="261.6" width="48" height="4.4" rx="0" class="fm"/>
+<rect x="244" y="239.2" width="48" height="22.4" rx="0" class="fw"/>
+<rect x="244" y="205.6" width="48" height="33.6" rx="0" class="fv"/>
+<text x="268" y="199.6" text-anchor="middle" class="tb" style="font-size:12.5px;">15.1</text>
+<text x="268" y="283" text-anchor="middle" class="tb" style="font-size:12px;">預期</text>
+<rect x="314" y="261.6" width="48" height="4.4" rx="0" class="fm"/>
+<rect x="314" y="239.2" width="48" height="22.4" rx="0" class="fw"/>
+<rect x="314" y="205.6" width="48" height="33.6" rx="0" class="fv"/>
+<rect x="314" y="86" width="48" height="119.6" rx="0" class="fr"/>
+<text x="338" y="80" text-anchor="middle" class="tb" style="font-size:12.5px;">45.0</text>
+<text x="338" y="283" text-anchor="middle" class="tb" style="font-size:12px;">實際</text>
+<path d="M24 266 L376 266" class="ln"/>
+<text x="306" y="130" text-anchor="end" class="ts tr">多出來的</text>
+<text x="306" y="146" text-anchor="end" class="tb tr">29.9</text>
+<text x="34" y="56" class="ts">把「各自多出來的」疊起來</text>
+<text x="34" y="73" class="tb" style="font-size:12px;">1.1 + 5.6 + 8.4 = 15.1</text>
+<rect x="24" y="294" width="352" height="46" rx="10" class="br"/><text x="200" y="314.05" text-anchor="middle" class="tb" style="font-size:13px">實際 > 預期 → 協同（正向）</text><text x="200" y="329.05" text-anchor="middle" class="ts" style="font-size:11px">扣掉背景：43.9 > 14.0</text>
+<path d="M392 30 L392 340" class="lt"/>
+<text x="408" y="20" class="th">B · 相乘模式：看 RR（除以背景 1.1）</text>
+<rect x="420" y="262.6" width="48" height="3.4" rx="0" class="fm"/>
+<text x="444" y="256.6" text-anchor="middle" class="tb" style="font-size:12.5px;">1</text>
+<text x="444" y="283" text-anchor="middle" class="tb" style="font-size:12px;">都沒有</text>
+<rect x="490" y="245.294" width="48" height="20.706" rx="0" class="fw"/>
+<text x="514" y="239.294" text-anchor="middle" class="tb" style="font-size:12.5px;">6.09</text>
+<text x="514" y="283" text-anchor="middle" class="tb" style="font-size:12px;">只石綿</text>
+<rect x="560" y="236.624" width="48" height="29.376" rx="0" class="fv"/>
+<text x="584" y="230.624" text-anchor="middle" class="tb" style="font-size:12.5px;">8.64</text>
+<text x="584" y="283" text-anchor="middle" class="tb" style="font-size:12px;">只抽菸</text>
+<rect x="630" y="87.092" width="48" height="178.908" rx="0" class="fk" style="opacity:.45"/>
+<text x="654" y="81.092" text-anchor="middle" class="tb" style="font-size:12.5px;">52.6</text>
+<text x="654" y="283" text-anchor="middle" class="tb" style="font-size:12px;">預期</text>
+<rect x="700" y="126.94" width="48" height="139.06" rx="0" class="fr"/>
+<text x="724" y="120.94" text-anchor="middle" class="tb" style="font-size:12.5px;">40.9</text>
+<text x="724" y="283" text-anchor="middle" class="tb" style="font-size:12px;">實際</text>
+<path d="M410 266 L762 266" class="ln"/>
+<text x="420" y="56" class="ts">把兩個 RR 乘起來</text>
+<text x="420" y="73" class="tb" style="font-size:12px;">6.09 × 8.64 = 52.6</text>
+<rect x="410" y="294" width="352" height="46" rx="10" class="bv"/><text x="586" y="314.05" text-anchor="middle" class="tb" style="font-size:13px">實際 &lt; 預期 → 拮抗（負向）</text><text x="586" y="329.05" text-anchor="middle" class="ts" style="font-size:11px">40.9 &lt; 52.6</text>
+</svg>

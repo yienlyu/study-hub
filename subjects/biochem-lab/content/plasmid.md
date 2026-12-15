@@ -73,6 +73,8 @@
 - **鹼萃取法 vs kit 在膠上最明顯的差別是 RNA 條帶**：傳統鹼萃取法沒加 RNase A，膠的下方看得到 RNA；kit 的 S1 有 RNase A，看不到。兩者都能看到 SC、OC 等構型。
 - 未切的質體**不能直接對 ladder 讀大小**：ladder 是線狀 DNA，SC 跑得比同長度的線狀快。
 
+<div data-fig="plasmid-gel"></div>
+
 | 膠上看到 | 可能原因 |
 |---|---|
 | 條帶很淡或沒有 | DNA 回收太少、上樣失敗 |

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 370" role="img" aria-label="隱孢子蟲生活史：吞入厚壁卵囊，釋出四個子孢子，侵入腸上皮在納蟲空泡發育成 Type 1 meront，釋出裂殖子反覆感染其他細胞；部分轉成 Type 2 meront，形成大、小配子體，結合成合子，再變成兩種卵囊：厚壁卵囊隨糞便排出感染別人，薄壁卵囊留在腸道破裂造成自體感染。">
+<defs><marker id="crypto-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="crypto-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="crypto-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="crypto-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="crypto-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<rect x="196" y="30" width="572" height="262" rx="10" class="bp"/>
+<text x="756" y="50" text-anchor="end" class="ts">人的小腸上皮（細胞內、細胞質外的納蟲空泡）</text>
+<g class="hot" data-tip="感染期。卵囊裡&lt;b&gt;沒有孢子囊&lt;/b&gt;，直接是 &lt;b&gt;4 個裸露的子孢子&lt;/b&gt;。弓蟲是 2 個孢子囊 × 4 ＝ 8 個。" data-label="厚壁卵囊"><rect x="14" y="66" width="150" height="66" rx="10" class="bw"/><text x="89" y="88.375" text-anchor="middle" class="tb" style="font-size:12.5px">厚壁卵囊</text><text x="89" y="103.375" text-anchor="middle" class="ts" style="font-size:11px">內有 4 個子孢子</text><text x="89" y="118.375" text-anchor="middle" class="ts" style="font-size:11px">耐氯、經水傳播</text></g>
+<rect x="212" y="66" width="150" height="66" rx="10" class="bx"/><text x="287" y="88.375" text-anchor="middle" class="tb" style="font-size:12.5px">子孢子 sporozoite</text><text x="287" y="103.375" text-anchor="middle" class="ts" style="font-size:11px">釋出後侵入上皮</text><text x="287" y="118.375" text-anchor="middle" class="ts" style="font-size:11px">在納蟲空泡裡發育</text>
+<rect x="420" y="66" width="150" height="66" rx="10" class="bx"/><text x="495" y="88.375" text-anchor="middle" class="tb" style="font-size:12.5px">Type 1 meront</text><text x="495" y="103.375" text-anchor="middle" class="ts" style="font-size:11px">無性生殖</text><text x="495" y="118.375" text-anchor="middle" class="ts" style="font-size:11px">不造成出血</text>
+<rect x="610" y="66" width="146" height="66" rx="10" class="bx"/><text x="683" y="95.875" text-anchor="middle" class="tb" style="font-size:12.5px">裂殖子 merozoite</text><text x="683" y="110.875" text-anchor="middle" class="ts" style="font-size:11px">破裂釋出</text>
+<path d="M164 99 L210 99" class="ln" marker-end="url(#crypto-fk)"/>
+<text x="180" y="92" text-anchor="middle" class="ts">吞入</text>
+<path d="M362 99 L418 99" class="ln" marker-end="url(#crypto-fk)"/>
+<path d="M570 88 L608 88" class="ln" marker-end="url(#crypto-fk)"/>
+<path d="M608 112 L572 112" class="lr" marker-end="url(#crypto-fr)"/>
+<text x="590" y="150" text-anchor="middle" class="ts tr">反覆感染其他細胞</text>
+<rect x="610" y="196" width="146" height="66" rx="10" class="bv"/><text x="683" y="225.875" text-anchor="middle" class="tb" style="font-size:12.5px">Type 2 meront</text><text x="683" y="240.875" text-anchor="middle" class="ts" style="font-size:11px">走向有性生殖</text>
+<path d="M700 132 L700 194" class="lv" marker-end="url(#crypto-fv)"/>
+<text x="708" y="176" class="ts">部分</text>
+<rect x="420" y="196" width="150" height="66" rx="10" class="bv"/><text x="495" y="225.875" text-anchor="middle" class="tb" style="font-size:12.5px">大、小配子體</text><text x="495" y="240.875" text-anchor="middle" class="ts" style="font-size:11px">雌＋雄 → 合子</text>
+<path d="M608 229 L572 229" class="lv" marker-end="url(#crypto-fv)"/>
+<g class="hot" data-tip="薄壁卵囊在腸道內就釋出子孢子 → &lt;b&gt;自體感染&lt;/b&gt;。免疫低下的病人因此會慢性、嚴重腹瀉。" data-label="薄壁卵囊"><rect x="212" y="196" width="150" height="66" rx="10" class="br"/><text x="287" y="225.875" text-anchor="middle" class="tb" style="font-size:12.5px">薄壁卵囊</text><text x="287" y="240.875" text-anchor="middle" class="ts" style="font-size:11px">留在腸道、破裂</text></g>
+<path d="M418 229 L364 229" class="lv" marker-end="url(#crypto-fv)"/>
+<path d="M287 194 L287 134" class="lr" marker-end="url(#crypto-fr)" style="stroke-width:2.6"/>
+<text x="295" y="168" class="tb tr">自體感染</text>
+<path d="M495 264 L495 322 L89 322 L89 134" class="ln" marker-end="url(#crypto-fk)"/>
+<text x="292" y="314" text-anchor="middle" class="tb">厚壁卵囊：隨糞便排出 → 汙染水源 → 感染別人</text>
+<text x="14" y="354" class="ts" style="font-size:11.5px;">會不會自體感染，就看卵囊的壁：薄＝自己再感染，厚＝傳給別人。</text>
+<rect x="470" y="344" width="14" height="12" rx="3" class="bw"/>
+<text x="490" y="354" class="ts">感染期</text>
+<rect x="533" y="344" width="14" height="12" rx="3" class="bx"/>
+<text x="553" y="354" class="ts">無性</text>
+<rect x="585" y="344" width="14" height="12" rx="3" class="bv"/>
+<text x="605" y="354" class="ts">有性生殖</text>
+<rect x="659" y="344" width="14" height="12" rx="3" class="br"/>
+<text x="679" y="354" class="ts">自體感染</text>
+</svg>

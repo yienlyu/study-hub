@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" role="img" aria-label="披衣菌生長週期：有感染力的 EB 黏附並被胞吞進入細胞，轉變為會複製的 RB，RB 在包含體裡二分裂，再轉回 EB，最後以裂解或反胞吞釋出，感染下一個細胞。">
+<defs><marker id="chlamy-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="chlamy-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="chlamy-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="chlamy-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="chlamy-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">EB 負責感染，RB 負責複製</text>
+<rect x="196" y="34" width="570" height="196" rx="26" class="bp"/>
+<text x="750" y="54" text-anchor="end" class="ts">宿主細胞內</text>
+<rect x="14" y="80" width="140" height="84" rx="10" class="br"/><text x="84" y="104.75" text-anchor="middle" class="tb" style="font-size:15px">EB</text><text x="84" y="119.75" text-anchor="middle" class="ts" style="font-size:11px">elementary body</text><text x="84" y="134.75" text-anchor="middle" class="ts" style="font-size:11px">小、硬、有感染力</text><text x="84" y="149.75" text-anchor="middle" class="ts" style="font-size:11px">0.2–0.3 µm</text>
+<rect x="222" y="80" width="140" height="84" rx="10" class="bv"/><text x="292" y="104.75" text-anchor="middle" class="tb" style="font-size:15px">RB</text><text x="292" y="119.75" text-anchor="middle" class="ts" style="font-size:11px">reticulate body</text><text x="292" y="134.75" text-anchor="middle" class="ts" style="font-size:11px">大、脆弱、沒感染力</text><text x="292" y="149.75" text-anchor="middle" class="ts" style="font-size:11px">1 µm</text>
+<rect x="424" y="80" width="140" height="84" rx="10" class="bv"/><text x="494" y="112.25" text-anchor="middle" class="tb" style="font-size:15px">包含體</text><text x="494" y="127.25" text-anchor="middle" class="ts" style="font-size:11px">inclusion body</text><text x="494" y="142.25" text-anchor="middle" class="ts" style="font-size:11px">RB 二分裂、越來越多</text>
+<rect x="612" y="80" width="140" height="84" rx="10" class="br"/><text x="682" y="119.75" text-anchor="middle" class="tb" style="font-size:15px">RB → EB</text><text x="682" y="134.75" text-anchor="middle" class="ts" style="font-size:11px">轉回有感染力的型態</text>
+<path d="M154 122 L220 122" class="lr" marker-end="url(#chlamy-fr)"/>
+<text x="175" y="72" text-anchor="middle" class="tb tr" style="font-size:12px;">胞吞</text>
+<path d="M362 122 L422 122" class="lv" marker-end="url(#chlamy-fv)"/>
+<text x="392" y="116" text-anchor="middle" class="ts">複製</text>
+<path d="M564 122 L610 122" class="ln" marker-end="url(#chlamy-fk)"/>
+<text x="292" y="186" text-anchor="middle" class="ts">EB 進來後變身</text>
+<path d="M682 166 L682 252 L84 252 L84 168" class="lr" marker-end="url(#chlamy-fr)" style="stroke-width:2.4"/>
+<text x="383" y="246" text-anchor="middle" class="tb tr">釋出（裂解或反胞吞）→ 感染下一個細胞</text>
+<text x="390" y="288" text-anchor="middle" class="tb" style="font-size:13px;">記法：E＝Enter（進入、感染）；R＝Replicate（複製）。</text>
+<text x="390" y="310" text-anchor="middle" class="ts" style="font-size:11.5px;">EB 的 RNA：DNA 約 1：1、抗 trypsin；RB 約 3：1、對 trypsin 敏感。</text>
+</svg>

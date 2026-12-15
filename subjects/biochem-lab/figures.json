@@ -74,5 +74,26 @@
   ],
   "keywords": "restriction map RE map test circular 10000 bp ApaI BamHI ClaI EcoRI EcoRV XhoI double digest",
   "caption": "選<strong>只切一刀、雙切組合又最多</strong>的 ApaI 當 0，從切位少的推到多的；每次兩個候選，用<strong>另一組雙切</strong>淘汰。左右鏡像也算對。"
+ },
+ {
+  "id": "plasmid-gel",
+  "chapter": "plasmid",
+  "title": "質體三種型態在膠上的位置",
+  "topics": [
+   "質體型態與移動速度",
+   "洋菜膠電泳"
+  ],
+  "keywords": "supercoiled linear open circular nicked plasmid agarose gel mobility RNA chromosomal DNA contamination ladder",
+  "caption": "由快到慢：<strong>超螺旋 > 線狀 > 開環</strong>，所以超螺旋在最下面。未切常見兩條帶，<strong>單切只剩線狀一條</strong>。條帶位置是示意。"
+ },
+ {
+  "id": "sds-mw-rf",
+  "chapter": "sds-page",
+  "title": "估算分子量：Rf → log MW → kDa",
+  "topics": [
+   "估算分子量"
+  ],
+  "keywords": "SDS-PAGE molecular weight estimation Rf relative mobility dye front log MW standard curve regression marker kDa",
+  "caption": "<strong>Rf＝蛋白質距離 ÷ dye front 距離</strong>；marker 的 <strong>log MW 對 Rf</strong> 是斜率為負的直線；代入後要<strong>取 10 的次方</strong>才是 kDa。圖中數字是筆記的例題，不是今年的實驗數據。"
  }
 ]

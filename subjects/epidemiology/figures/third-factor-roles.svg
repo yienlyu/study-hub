@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 320" role="img" aria-label="第三因子的三種角色。干擾因子：和暴露有關、是疾病的危險因子、不在因果路徑上，要控制。中介因子：暴露先影響中介因子再影響疾病，位在因果路徑上，不是干擾因子。修飾因子：讓暴露與疾病的關聯強度在不同層不一樣，要報告而不是控制。">
+<defs><marker id="thirdf-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="thirdf-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="thirdf-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="thirdf-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="thirdf-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">A · 干擾 confounder</text>
+<rect x="10" y="32" width="244" height="170" rx="10" class="bp"/>
+<rect x="22" y="146" width="72" height="38" rx="10" class="bx"/><text x="58" y="169.375" text-anchor="middle" class="tb" style="font-size:12.5px">暴露 E</text>
+<rect x="170" y="146" width="72" height="38" rx="10" class="bx"/><text x="206" y="169.375" text-anchor="middle" class="tb" style="font-size:12.5px">疾病 D</text>
+<text x="272" y="20" class="th">B · 中介 mediator</text>
+<rect x="268" y="32" width="244" height="170" rx="10" class="bp"/>
+<rect x="280" y="146" width="72" height="38" rx="10" class="bx"/><text x="316" y="169.375" text-anchor="middle" class="tb" style="font-size:12.5px">暴露 E</text>
+<rect x="428" y="146" width="72" height="38" rx="10" class="bx"/><text x="464" y="169.375" text-anchor="middle" class="tb" style="font-size:12.5px">疾病 D</text>
+<text x="530" y="20" class="th">C · 修飾 effect modifier</text>
+<rect x="526" y="32" width="244" height="170" rx="10" class="bp"/>
+<rect x="538" y="146" width="72" height="38" rx="10" class="bx"/><text x="574" y="169.375" text-anchor="middle" class="tb" style="font-size:12.5px">暴露 E</text>
+<rect x="686" y="146" width="72" height="38" rx="10" class="bx"/><text x="722" y="169.375" text-anchor="middle" class="tb" style="font-size:12.5px">疾病 D</text>
+<rect x="88" y="46" width="88" height="42" rx="10" class="br"/><text x="132" y="63.875" text-anchor="middle" class="tb" style="font-size:12.5px">干擾因子</text><text x="132" y="78.875" text-anchor="middle" class="ts" style="font-size:11px">例：年齡</text>
+<path d="M104 90 L62 143" class="lr" marker-end="url(#thirdf-fr)" marker-start="url(#thirdf-fr)"/>
+<path d="M160 90 L202 143" class="lr" marker-end="url(#thirdf-fr)"/>
+<text x="72" y="112" text-anchor="end" class="ts tr">有關</text>
+<text x="192" y="112" class="ts tr">危險因子</text>
+<path d="M96 165 L168 165" class="ln dash" marker-end="url(#thirdf-fk)"/>
+<text x="132" y="159" text-anchor="middle" class="ts">？</text>
+<rect x="346" y="46" width="88" height="42" rx="10" class="bw"/><text x="390" y="63.875" text-anchor="middle" class="tb" style="font-size:12.5px">中介因子</text><text x="390" y="78.875" text-anchor="middle" class="ts" style="font-size:11px">在路徑上</text>
+<path d="M320 143 L362 91" class="ln" marker-end="url(#thirdf-fk)"/>
+<path d="M418 91 L460 143" class="ln" marker-end="url(#thirdf-fk)"/>
+<text x="328" y="112" text-anchor="end" class="ts">E 造成它</text>
+<text x="452" y="112" class="ts">再造成 D</text>
+<rect x="604" y="46" width="88" height="42" rx="10" class="bv"/><text x="648" y="63.875" text-anchor="middle" class="tb" style="font-size:12.5px">修飾因子</text><text x="648" y="78.875" text-anchor="middle" class="ts" style="font-size:11px">例：喝酒</text>
+<path d="M612 165 L684 165" class="ln" marker-end="url(#thirdf-fk)" style="stroke-width:3"/>
+<path d="M648 90 L648 156" class="lv" marker-end="url(#thirdf-fv)"/>
+<text x="656" y="118" class="ts tv">改變這條的強度</text>
+<rect x="10" y="214" width="244" height="66" rx="10" class="br"/><text x="132" y="236.725" text-anchor="middle" class="tb" style="font-size:13.5px">控制它 control it</text><text x="132" y="251.725" text-anchor="middle" class="ts" style="font-size:11px">各層 OR 相近，但和 crude 不同</text><text x="132" y="266.725" text-anchor="middle" class="ts" style="font-size:11px">設計或分析階段都能控制</text>
+<rect x="268" y="214" width="244" height="66" rx="10" class="bw"/><text x="390" y="236.725" text-anchor="middle" class="tb" style="font-size:13.5px">不是干擾因子</text><text x="390" y="251.725" text-anchor="middle" class="ts" style="font-size:11px">表格看不出來，靠生物學、文獻</text><text x="390" y="266.725" text-anchor="middle" class="ts" style="font-size:11px">年齡不會是中介：暴露改變不了年齡</text>
+<rect x="526" y="214" width="244" height="66" rx="10" class="bv"/><text x="648" y="236.725" text-anchor="middle" class="tb" style="font-size:13.5px">報告它 report it</text><text x="648" y="251.725" text-anchor="middle" class="ts" style="font-size:11px">各層 OR 差很多（異質）</text><text x="648" y="266.725" text-anchor="middle" class="ts" style="font-size:11px">＝交互作用，分層報告</text>
+<text x="390" y="306" text-anchor="middle" class="ts" style="font-size:11.5px;">記法：看第三因子的箭頭。指向 E 和 D ＝干擾；夾在 E、D 中間＝中介；指向「E→D 那條線」＝修飾。</text>
+</svg>

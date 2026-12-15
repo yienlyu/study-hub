@@ -797,5 +797,56 @@
   ],
   "keywords": "apoptosis programmed cell death caspase-8 caspase-9 caspase-3 caspase-6 caspase-7 Fas CD95 FasL TNF TNFR1 FADD TRADD Bid Bax Bak cytochrome c Apaf-1 apoptosome extrinsic intrinsic",
   "caption": "<strong>外在 = caspase-8</strong>（Fas、TNF），<strong>內在 = caspase-9</strong>（cytochrome c＋Apaf-1），最後都到 <strong>caspase-3、6、7</strong>；caspase-8 切 Bid 連到粒線體。"
+ },
+ {
+  "id": "translation-initiation",
+  "chapter": "ch27",
+  "title": "原核與真核怎麼找到起始 AUG",
+  "topics": [
+   "胺基酸活化與 initiation"
+  ],
+  "keywords": "translation initiation Shine-Dalgarno 16S rRNA 30S fMet P site IF2 cap scanning 40S first AUG eIF polycistronic monocistronic",
+  "caption": "給序列找起點：<strong>原核</strong>選<strong>每一個前面有 SD 的 AUG</strong>；<strong>真核</strong>選<strong>離 cap 最近的第一個 AUG</strong>。"
+ },
+ {
+  "id": "translation-elongation",
+  "chapter": "ch27",
+  "title": "延長的三步循環與能量計算",
+  "topics": [
+   "Elongation",
+   "能量計算（原核）"
+  ],
+  "keywords": "translation elongation EF-Tu EF-Ts EF-G A site P site E site peptidyl transferase 23S rRNA translocation GTP energy calculation",
+  "caption": "胜肽鏈在第 ② 步<strong>先轉到 A site</strong>，第 ③ 步才跟著移到 P site。每個胜肽鍵用 <strong>2 個 GTP</strong>（進 A site＋轉位），形成鍵本身不另外用。"
+ },
+ {
+  "id": "reverse-transcription",
+  "chapter": "ch26",
+  "title": "反轉錄怎麼開始：tRNA primer 與跳到 3′ 端",
+  "topics": [
+   "RNA-dependent synthesis of RNA and DNA"
+  ],
+  "keywords": "reverse transcription retrovirus LTR repeat R tRNA primer RNase H strand transfer circularization template integration reverse transcriptase",
+  "caption": "<strong>模板是病毒 RNA，tRNA 是 primer</strong>。第一小段 DNA 做到 5′ 端就沒路了，靠<strong>兩端相同的重複序列</strong>跳到 3′ 端才能繼續。第二股的細節省略。"
+ },
+ {
+  "id": "dna-repair-four",
+  "chapter": "ch25",
+  "title": "四種 DNA 修復並排比較",
+  "topics": [
+   "DNA 修復"
+  ],
+  "keywords": "DNA repair mismatch MutS MutL MutH GATC Dam methylation base excision glycosylase AP site nucleotide excision UvrABC photolyase pyrimidine dimer Pol I Pol III ligase",
+  "caption": "差別在<strong>切掉多少</strong>：mismatch 切一長段（<strong>Pol III</strong> 補）、BER 先切一個鹼基、NER 切一小段、direct repair <strong>什麼都不切</strong>所以不用 ligase。"
+ },
+ {
+  "id": "rnr-regulation",
+  "chapter": "ch22n",
+  "title": "Ribonucleotide reductase 的調控接力",
+  "topics": [
+   "Ribonucleotide reductase 與 dTMP"
+  ],
+  "keywords": "ribonucleotide reductase RNR allosteric regulation activity site substrate specificity site ATP dATP dTTP dGTP NDP UDP CDP GDP ADP",
+  "caption": "專一性位點像接力：<strong>dTTP → 還原 GDP</strong>、<strong>dGTP → 還原 ADP</strong>；最後 <strong>dATP</strong> 接到整體開關，把<strong>整個酵素關掉</strong>。"
  }
 ]

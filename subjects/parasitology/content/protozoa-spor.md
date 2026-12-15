@@ -44,6 +44,8 @@
 - **診斷**（diagnosis）：**糞便鏡檢最不敏感（約 30%）**，**改良抗酸染色（modified acid-fast）**可提高；**PCR 高敏感、可分基因型**；單株抗體抗原檢測敏感度高。
 - **治療**（treatment）：免疫正常 **nitazoxanide**；**HIV 病人沒有有效治療**。
 
+<div data-fig="cryptosporidium-cycle"></div>
+
 ## 4. 瘧原蟲 _Plasmodium_ spp. ⭐⭐⭐
 
 - **世界上最重要的病媒傳染病**；由**瘧蚊（*Anopheles*）**傳播；Ronald Ross、Patrick Manson；「瘴癘」。2010 年約 2.19 億病例、66 萬死亡，91% 在非洲。

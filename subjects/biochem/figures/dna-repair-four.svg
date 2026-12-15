@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 400" role="img" aria-label="大腸桿菌四種 DNA 修復的比較。Mismatch repair：MutS、MutL 認錯配，MutH 在沒甲基化的 GATC 切新股，Pol III 補、ligase 接。Base-excision repair：DNA glycosylase 切掉鹼基形成 AP site，AP endonuclease 切骨架，Pol I 補、ligase 接。Nucleotide-excision repair：UvrABC 切掉一段 12 到 13 個核苷酸，Pol I 補、ligase 接。Direct repair：photolyase 直接拆開嘧啶二聚體，什麼都不切，不需要聚合酶也不需要 ligase；人類沒有 photolyase。">
+<defs><marker id="dnarep-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="dnarep-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="dnarep-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="dnarep-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="dnarep-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="8" y="94" class="tb" style="font-size:12px;">損傷</text>
+<text x="8" y="172" class="tb" style="font-size:12px;">誰動手</text>
+<text x="8" y="238" class="tb" style="font-size:12px;">切掉什麼</text>
+<text x="8" y="296" class="tb" style="font-size:12px;">誰補</text>
+<text x="8" y="344" class="tb" style="font-size:12px;">Ligase</text>
+<text x="158" y="22" text-anchor="middle" class="tb" style="font-size:13.5px;">Mismatch repair</text>
+<rect x="74" y="34" width="168" height="100" rx="10" class="bp"/>
+<path d="M88 70 L228 70" class="ln" style="stroke-width:2.6"/>
+<path d="M88 98 L228 98" class="ln" style="stroke-width:2.6"/>
+<path d="M96 70 L96 98" class="ln" style="stroke-width:1.2"/>
+<path d="M111.5 70 L111.5 98" class="ln" style="stroke-width:1.2"/>
+<path d="M127 70 L127 98" class="ln" style="stroke-width:1.2"/>
+<path d="M142.5 70 L142.5 98" class="ln" style="stroke-width:1.2"/>
+<path d="M158 70 L158 98" class="ln" style="stroke-width:1.2"/>
+<path d="M173.5 70 L169.5 81" class="lr" style="stroke-width:3"/>
+<path d="M173.5 98 L177.5 87" class="lr" style="stroke-width:3"/>
+<path d="M189 70 L189 98" class="ln" style="stroke-width:1.2"/>
+<path d="M204.5 70 L204.5 98" class="ln" style="stroke-width:1.2"/>
+<path d="M220 70 L220 98" class="ln" style="stroke-width:1.2"/>
+<circle cx="111" cy="70" r="5" class="fg"/>
+<text x="111" y="60" text-anchor="middle" class="ts" style="font-size:10px;">舊股 CH₃</text>
+<path d="M127 120 L127 101" class="lr" marker-end="url(#dnarep-fr)"/>
+<text x="134" y="124" class="ts tr" style="font-size:10.5px;">切新股</text>
+<rect x="74" y="144" width="168" height="54" rx="10" class="bv"/><text x="158" y="168.125" text-anchor="middle" class="tb" style="font-size:12.5px">MutS–MutL 認錯配</text><text x="158" y="182.625" text-anchor="middle" class="ts" style="font-size:10.5px">MutH 切沒甲基化的股</text>
+<rect x="74" y="208" width="168" height="54" rx="10" class="bx"/><text x="158" y="232.125" text-anchor="middle" class="tb" style="font-size:12.5px">新股一長段</text><text x="158" y="246.625" text-anchor="middle" class="ts" style="font-size:10.5px">GATC 切口 → 錯配處</text>
+<rect x="74" y="272" width="168" height="38" rx="10" class="bv"/><text x="158" y="295.725" text-anchor="middle" class="tb" style="font-size:13.5px">Pol III</text>
+<rect x="74" y="320" width="168" height="38" rx="10" class="bx"/><text x="158" y="343.725" text-anchor="middle" class="tb" style="font-size:13.5px">要</text>
+<text x="334" y="22" text-anchor="middle" class="tb" style="font-size:13.5px;">Base-excision</text>
+<rect x="250" y="34" width="168" height="100" rx="10" class="bp"/>
+<path d="M264 70 L404 70" class="ln" style="stroke-width:2.6"/>
+<path d="M264 98 L404 98" class="ln" style="stroke-width:2.6"/>
+<path d="M272 70 L272 98" class="ln" style="stroke-width:1.2"/>
+<path d="M287.5 70 L287.5 98" class="ln" style="stroke-width:1.2"/>
+<path d="M303 70 L303 98" class="ln" style="stroke-width:1.2"/>
+<path d="M318.5 70 L318.5 98" class="ln" style="stroke-width:1.2"/>
+<path d="M334 98 L334 89" class="ln"/>
+<circle cx="334" cy="78" r="5.5" class="fr"/>
+<path d="M349.5 70 L349.5 98" class="ln" style="stroke-width:1.2"/>
+<path d="M365 70 L365 98" class="ln" style="stroke-width:1.2"/>
+<path d="M380.5 70 L380.5 98" class="ln" style="stroke-width:1.2"/>
+<path d="M396 70 L396 98" class="ln" style="stroke-width:1.2"/>
+<text x="334" y="124" text-anchor="middle" class="ts" style="font-size:10.5px;">鹼基壞了</text>
+<rect x="250" y="144" width="168" height="54" rx="10" class="bw"/><text x="334" y="168.125" text-anchor="middle" class="tb" style="font-size:12.5px">DNA glycosylase</text><text x="334" y="182.625" text-anchor="middle" class="ts" style="font-size:10.5px">再由 AP endonuclease</text>
+<rect x="250" y="208" width="168" height="54" rx="10" class="bx"/><text x="334" y="232.125" text-anchor="middle" class="tb" style="font-size:12.5px">先只切掉「鹼基」</text><text x="334" y="246.625" text-anchor="middle" class="ts" style="font-size:10.5px">→ AP site → 切骨架</text>
+<rect x="250" y="272" width="168" height="38" rx="10" class="bx"/><text x="334" y="295.725" text-anchor="middle" class="tb" style="font-size:13.5px">Pol I</text>
+<rect x="250" y="320" width="168" height="38" rx="10" class="bx"/><text x="334" y="343.725" text-anchor="middle" class="tb" style="font-size:13.5px">要</text>
+<text x="510" y="22" text-anchor="middle" class="tb" style="font-size:13.5px;">Nucleotide-excision</text>
+<rect x="426" y="34" width="168" height="100" rx="10" class="bp"/>
+<path d="M440 70 L580 70" class="ln" style="stroke-width:2.6"/>
+<path d="M440 98 L580 98" class="ln" style="stroke-width:2.6"/>
+<path d="M448 70 L448 98" class="ln" style="stroke-width:1.2"/>
+<path d="M463.5 70 L463.5 98" class="ln" style="stroke-width:1.2"/>
+<path d="M479 70 L479 98" class="ln" style="stroke-width:1.2"/>
+<path d="M494.5 70 L494.5 78" class="lr" style="stroke-width:3"/>
+<path d="M494.5 98 L494.5 90" class="ln"/>
+<path d="M510 70 L510 78" class="lr" style="stroke-width:3"/>
+<path d="M510 98 L510 90" class="ln"/>
+<path d="M525.5 70 L525.5 78" class="lr" style="stroke-width:3"/>
+<path d="M525.5 98 L525.5 90" class="ln"/>
+<path d="M541 70 L541 98" class="ln" style="stroke-width:1.2"/>
+<path d="M556.5 70 L556.5 98" class="ln" style="stroke-width:1.2"/>
+<path d="M572 70 L572 98" class="ln" style="stroke-width:1.2"/>
+<path d="M472 61 L472 76" class="lr" style="stroke-width:2.4"/>
+<path d="M548 61 L548 76" class="lr" style="stroke-width:2.4"/>
+<text x="510" y="60" text-anchor="middle" class="ts tr" style="font-size:10.5px;">兩邊各切一刀</text>
+<text x="510" y="124" text-anchor="middle" class="ts" style="font-size:10.5px;">大片變形</text>
+<rect x="426" y="144" width="168" height="54" rx="10" class="br"/><text x="510" y="168.125" text-anchor="middle" class="tb" style="font-size:12.5px">ABC excinuclease</text><text x="510" y="182.625" text-anchor="middle" class="ts" style="font-size:10.5px">UvrA、UvrB、UvrC</text>
+<rect x="426" y="208" width="168" height="54" rx="10" class="bx"/><text x="510" y="232.125" text-anchor="middle" class="tb" style="font-size:12.5px">一小段寡核苷酸</text><text x="510" y="246.625" text-anchor="middle" class="ts" style="font-size:10.5px">原核 12–13 nt</text>
+<rect x="426" y="272" width="168" height="38" rx="10" class="bx"/><text x="510" y="295.725" text-anchor="middle" class="tb" style="font-size:13.5px">Pol I</text>
+<rect x="426" y="320" width="168" height="38" rx="10" class="bx"/><text x="510" y="343.725" text-anchor="middle" class="tb" style="font-size:13.5px">要</text>
+<text x="686" y="22" text-anchor="middle" class="tb" style="font-size:13.5px;">Direct repair</text>
+<rect x="602" y="34" width="168" height="100" rx="10" class="bp"/>
+<path d="M616 70 L756 70" class="ln" style="stroke-width:2.6"/>
+<path d="M616 98 L756 98" class="ln" style="stroke-width:2.6"/>
+<path d="M624 70 L624 98" class="ln" style="stroke-width:1.2"/>
+<path d="M639.5 70 L639.5 98" class="ln" style="stroke-width:1.2"/>
+<path d="M655 70 L655 98" class="ln" style="stroke-width:1.2"/>
+<path d="M670.5 70 L670.5 98" class="ln" style="stroke-width:1.2"/>
+<path d="M686 98 L686 90" class="ln"/>
+<path d="M686 70 L686 80" class="lr" style="stroke-width:3"/>
+<path d="M701.5 98 L701.5 90" class="ln"/>
+<path d="M701.5 70 L701.5 80" class="lr" style="stroke-width:3"/>
+<path d="M717 70 L717 98" class="ln" style="stroke-width:1.2"/>
+<path d="M732.5 70 L732.5 98" class="ln" style="stroke-width:1.2"/>
+<path d="M748 70 L748 98" class="ln" style="stroke-width:1.2"/>
+<path d="M686 80 L701.5 80" class="lr" style="stroke-width:3"/>
+<text x="686" y="124" text-anchor="middle" class="ts" style="font-size:10.5px;">嘧啶二聚體（UV）</text>
+<rect x="602" y="144" width="168" height="54" rx="10" class="bg"/><text x="686" y="168.125" text-anchor="middle" class="tb" style="font-size:12.5px">Photolyase</text><text x="686" y="182.625" text-anchor="middle" class="ts" style="font-size:10.5px">FADH⁻、folate</text>
+<rect x="602" y="208" width="168" height="54" rx="10" class="bx"/><text x="686" y="232.125" text-anchor="middle" class="tb" style="font-size:12.5px">什麼都不切</text><text x="686" y="246.625" text-anchor="middle" class="ts" style="font-size:10.5px">直接把二聚體拆開</text>
+<rect x="602" y="272" width="168" height="38" rx="10" class="bx"/><text x="686" y="295.725" text-anchor="middle" class="tb" style="font-size:13.5px">不用補</text>
+<rect x="602" y="320" width="168" height="38" rx="10" class="br"/><text x="686" y="343.725" text-anchor="middle" class="tb" style="font-size:13.5px">不要</text>
+<text x="390" y="384" text-anchor="middle" class="ts" style="font-size:11.5px;">常考的兩個特例：用 Pol III 的是 mismatch repair；不需要 ligase 的是 direct repair（人類沒有 photolyase）。</text>
+</svg>

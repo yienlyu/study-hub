@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 350" role="img" aria-label="HIV 病程示意曲線：急性期病毒量大幅上升、CD4 下降後部分回升；潛伏期病毒量維持低點、沒有症狀、抗體維持，但 CD4 持續下降；最後 CD4 低於 200，病毒量再度上升、抗體下降，進入 AIDS。">
+<defs><marker id="hivcou-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="hivcou-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="hivcou-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="hivcou-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="hivcou-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<rect x="50" y="34" width="170" height="228" rx="0" class="bw" style="opacity:.55"/>
+<text x="135" y="22" text-anchor="middle" class="tb" style="font-size:12.5px;">Stage 1 急性（天、週）</text>
+<rect x="220" y="34" width="330" height="228" rx="0" class="bp" style="opacity:.55"/>
+<text x="385" y="22" text-anchor="middle" class="tb" style="font-size:12.5px;">Stage 2 臨床潛伏（年）</text>
+<rect x="550" y="34" width="180" height="228" rx="0" class="br" style="opacity:.55"/>
+<text x="640" y="22" text-anchor="middle" class="tb" style="font-size:12.5px;">Stage 3 AIDS（CD4 &lt; 200）</text>
+<path d="M50 262 L752 262" class="ln" marker-end="url(#hivcou-fk)"/>
+<text x="752" y="279" text-anchor="end" class="ts">時間 →</text>
+<path d="M54 62 C86 62 86 150 118 150 C159 150 159 100 200 100 C370 100 370 206 540 206 C632 206 632 252 724 252" class="lv" style="fill:none;stroke-width:3.2"/>
+<text x="250" y="92" class="tb tv">CD4 T 細胞</text>
+<path d="M62 262 C90 262 90 58 118 58 C170 58 170 226 222 226 C366 226 366 214 510 214 C617 214 617 56 724 56" class="lr" style="fill:none;stroke-width:3.2"/>
+<text x="130" y="54" class="tb tr">病毒量</text>
+<path d="M112 262 C181 262 181 138 250 138 C385 138 385 132 520 132 C622 132 622 218 724 218" class="lg dash" style="fill:none;stroke-width:2.2"/>
+<text x="400" y="126" text-anchor="middle" class="tb" style="font-size:12px;fill:var(--good)">抗 HIV 抗體</text>
+<text x="490" y="176" text-anchor="middle" class="tb" style="font-size:12px;">死亡交叉</text>
+<path d="M518 180 L545 202" class="ln" marker-end="url(#hivcou-fk)"/>
+<text x="385" y="250" text-anchor="middle" class="tb" style="font-size:12px;">沒有症狀，但還是會傳染</text>
+<rect x="50" y="286" width="226" height="46" rx="10" class="bw"/><text x="163" y="305.875" text-anchor="middle" class="tb" style="font-size:12.5px">先用 CCR5（M-tropic）</text><text x="163" y="320.875" text-anchor="middle" class="ts" style="font-size:11px">腸道 CD4 很快耗竭</text>
+<rect x="288" y="286" width="226" height="46" rx="10" class="bp"/><text x="401" y="305.875" text-anchor="middle" class="tb" style="font-size:12.5px">CD8 壓住病毒</text><text x="401" y="320.875" text-anchor="middle" class="ts" style="font-size:11px">淋巴結裡仍持續複製</text>
+<rect x="526" y="286" width="226" height="46" rx="10" class="br"/><text x="639" y="305.875" text-anchor="middle" class="tb" style="font-size:12.5px">轉成 CXCR4（T-tropic）</text><text x="639" y="320.875" text-anchor="middle" class="ts" style="font-size:11px">伺機性感染、癌症</text>
+</svg>

@@ -642,5 +642,37 @@
   ],
   "keywords": "causal pie Rothman sufficient cause component cause necessary cause HIV AIDS smoking lung cancer",
   "caption": "<strong>一個完整圓派＝一個充分致因</strong>；出現在<strong>每一個</strong>圓派的那塊就是<strong>必要因子</strong>。慢性病多半是「都不是」。"
+ },
+ {
+  "id": "third-factor-roles",
+  "chapter": "confounding",
+  "title": "第三因子：干擾、中介還是修飾",
+  "topics": [
+   "干擾因子的三個條件",
+   "交互作用"
+  ],
+  "keywords": "confounder mediator effect modifier interaction causal path DAG third factor control it report it",
+  "caption": "看<strong>第三因子的箭頭指向哪裡</strong>：同時連到 E 和 D 是<strong>干擾</strong>（control it）；夾在路徑中間是<strong>中介</strong>；指向「E→D 這條線」是<strong>修飾</strong>（report it）。"
+ },
+ {
+  "id": "crude-vs-strata",
+  "chapter": "confounding",
+  "title": "用 OR 數線判斷干擾方向與交互作用",
+  "topics": [
+   "用分層分析判斷干擾",
+   "干擾的方向"
+  ],
+  "keywords": "crude OR stratum-specific positive negative confounding away from the null toward the null interaction heterogeneity",
+  "caption": "先看<strong>兩層像不像</strong>：差很多 → 交互作用。相近的話看 crude：<strong>比各層離 1 更遠＝正向</strong>（高估），<strong>更靠近 1＝負向</strong>（低估）。小於 1 的保護作用也適用。"
+ },
+ {
+  "id": "additive-multiplicative",
+  "chapter": "confounding",
+  "title": "同一份資料：相加是協同、相乘是拮抗",
+  "topics": [
+   "複合效應：相加與相乘模式"
+  ],
+  "keywords": "additive multiplicative interaction synergistic antagonistic joint effect observed expected smoking asbestos lung cancer RERI",
+  "caption": "差在<strong>「預期」怎麼算</strong>：相加是把各自多出來的<strong>加</strong>起來，相乘是把 RR <strong>乘</strong>起來。石綿例的實際值剛好落在兩個預期中間，所以結論相反。"
  }
 ]

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 390" role="img" aria-label="轉譯起始的比較。原核：30S 裡 16S rRNA 的 3′ 端與 mRNA 上的 SD 序列互補，把核糖體帶到 SD 下游的 AUG；一條 mRNA 可以有多個 SD 與 AUG，做出多種蛋白質；第一個是 fMet，直接進 P site，用 1 個 GTP。真核：40S 認 5′ cap，往 3′ 端掃描，停在第一個 AUG；第一個是 Met，用 ATP 與 GTP 共 2 個。">
+<defs><marker id="transl-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="transl-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="transl-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="transl-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="transl-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<path d="M40 112 L744 112" class="ln" style="stroke-width:3"/>
+<text x="26" y="117" text-anchor="middle" class="tb">5′</text>
+<text x="758" y="117" text-anchor="middle" class="tb">3′</text>
+<path d="M40 308 L744 308" class="ln" style="stroke-width:3"/>
+<text x="26" y="313" text-anchor="middle" class="tb">5′</text>
+<text x="758" y="313" text-anchor="middle" class="tb">3′</text>
+<text x="14" y="20" class="th">A · 原核：找 SD，每個「前面有 SD 的 AUG」都能開始</text>
+<rect x="110" y="99" width="70" height="26" rx="10" class="bw"/><text x="145" y="116.2" text-anchor="middle" class="tb" style="font-size:12px">SD</text>
+<rect x="206" y="99" width="60" height="26" rx="10" class="bg"/><text x="236" y="116.2" text-anchor="middle" class="tb" style="font-size:12px">AUG</text>
+<rect x="366" y="99" width="60" height="26" rx="10" class="bp"/><text x="396" y="116.2" text-anchor="middle" class="tb" style="font-size:12px">AUG</text>
+<rect x="520" y="99" width="70" height="26" rx="10" class="bw"/><text x="555" y="116.2" text-anchor="middle" class="tb" style="font-size:12px">SD</text>
+<rect x="616" y="99" width="60" height="26" rx="10" class="bg"/><text x="646" y="116.2" text-anchor="middle" class="tb" style="font-size:12px">AUG</text>
+<path d="M96 92 q0 -50 92 -50 q92 0 92 50 z" class="bv"/>
+<text x="188" y="62" text-anchor="middle" class="tb">30S</text>
+<text x="145" y="84" text-anchor="middle" class="ts tv" style="font-size:10.5px;">16S rRNA 3′ 端</text>
+<path d="M130 88 L130 98" class="lv"/>
+<path d="M145 88 L145 98" class="lv"/>
+<path d="M160 88 L160 98" class="lv"/>
+<path d="M330 52 L246 94" class="lg" marker-end="url(#transl-fg)"/>
+<text x="336" y="48" class="tb" style="font-size:12px;">fMet-tRNA 直接進 P site（IF2-GTP）</text>
+<text x="336" y="65" class="ts">唯一不經過 A site 的胺基酸</text>
+<text x="145" y="142" text-anchor="middle" class="ts">互補配對</text>
+<text x="236" y="142" text-anchor="middle" class="tb" style="fill:var(--good)">起始</text>
+<text x="396" y="142" text-anchor="middle" class="ts">沒有 SD → 只是 Met</text>
+<text x="646" y="142" text-anchor="middle" class="tb" style="font-size:12px;fill:var(--good)">起始（第二種蛋白質）</text>
+<text x="40" y="166" class="ts" style="font-size:11.5px;">起始的能量：1 個（GTP）　·　70S initiation complex　·　polycistronic</text>
+<path d="M14 180 L766 180" class="lt"/>
+<text x="14" y="214" class="th">B · 真核：認 5′ cap，往 3′ 掃描，停在第一個 AUG</text>
+<rect x="46" y="295" width="60" height="26" rx="10" class="bw"/><text x="76" y="312.2" text-anchor="middle" class="tb" style="font-size:12px">cap</text>
+<rect x="300" y="295" width="60" height="26" rx="10" class="bg"/><text x="330" y="312.2" text-anchor="middle" class="tb" style="font-size:12px">AUG</text>
+<rect x="480" y="295" width="60" height="26" rx="10" class="bp"/><text x="510" y="312.2" text-anchor="middle" class="tb" style="font-size:12px">AUG</text>
+<rect x="650" y="295" width="80" height="26" rx="10" class="bx"/><text x="690" y="312.2" text-anchor="middle" class="tb" style="font-size:12px">poly(A)</text>
+<path d="M52 288 q0 -44 60 -44 q60 0 60 44 z" class="bv"/>
+<text x="112" y="274" text-anchor="middle" class="tb">40S</text>
+<path d="M178 272 L296 272" class="lv" marker-end="url(#transl-fv)" style="stroke-width:2.4"/>
+<text x="237" y="266" text-anchor="middle" class="ts">掃描 scanning</text>
+<path d="M400 254 L340 290" class="lg" marker-end="url(#transl-fg)"/>
+<text x="406" y="252" class="tb" style="font-size:12px;">Met-tRNA（沒有 formyl）也在 P site</text>
+<text x="330" y="338" text-anchor="middle" class="tb" style="fill:var(--good)">起始</text>
+<text x="510" y="338" text-anchor="middle" class="ts">第二個 AUG 通常不用</text>
+<text x="40" y="364" class="ts" style="font-size:11.5px;">起始的能量：2 個（ATP、GTP）　·　80S initiation complex　·　monocistronic</text>
+</svg>

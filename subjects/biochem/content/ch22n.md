@@ -94,6 +94,8 @@
   - **Thymidylate synthase 與 DHFR 是細胞合成 thymine 的唯一路徑** → 抗癌藥的重要標的。
   - 百十四共筆：老師強調 **thymidylate synthase 很重要**、**DHFR 要記住**；**dUMP 是 dTMP 的直接前驅物（immediate precursor）**，DNA 裡看得到 T 看不到 U，就是因為原料要先到 dUMP、去氧之後再甲基化成 dTMP。沒有 DHFR → DHF 無法回到 THF → 甲基來源斷絕 → dTMP 停擺。
 
+<div data-fig="rnr-regulation"></div>
+
 <div data-fig="dtmp-cycle"></div>
 
 ## 7. 核苷酸分解 ⭐⭐

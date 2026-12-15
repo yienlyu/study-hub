@@ -1912,5 +1912,15 @@
   ],
   "keywords": "mechanical biological transmission propagative cyclo-propagative cyclo-developmental transovarian transstadial dengue malaria filariasis scrub typhus",
   "caption": "生物式三型：<strong>繁殖型</strong>（登革熱）只增殖、<strong>發育繁殖型</strong>（瘧疾）增殖又發育、<strong>發育型</strong>（絲蟲）只發育不增殖；遺傳式：經卵（恙蟲病）、跨蟲期（洛磯山斑疹熱）。"
+ },
+ {
+  "id": "cryptosporidium-cycle",
+  "chapter": "protozoa-spor",
+  "title": "隱孢子蟲生活史：薄壁自體感染、厚壁排出",
+  "topics": [
+   "隱孢子蟲"
+  ],
+  "keywords": "Cryptosporidium parvum life cycle thick-walled thin-walled oocyst sporozoite type 1 meront type 2 meront merozoite autoinfection",
+  "caption": "Type 1 meront <strong>無性</strong>反覆感染；Type 2 走向<strong>有性生殖</strong>。最後<strong>薄壁卵囊</strong>留在腸道 → 自體感染，<strong>厚壁卵囊</strong>隨糞便排出 → 傳給別人。"
  }
 ]

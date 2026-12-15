@@ -30,6 +30,8 @@
 4. **包含體內的 RBs 再轉回 EBs 並被釋出細胞**。
 5. **釋出方式：裂解（lysis）或反胞吞（reverse endocytosis）**。
 
+<div data-fig="chlamydia-cycle"></div>
+
 - 另有**持續體（persistent bodies, PBs）**的狀態。
 
 🔥 **EBs vs RBs 對照（百十二／百十一的補充表，很好用）**

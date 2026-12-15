@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 360" role="img" aria-label="Ribonucleotide reductase 的調控：整體開關位點結合 ATP 開、結合 dATP 關。受質專一性位點決定還原誰：ATP 或 dATP 促進 UDP、CDP 還原，產生的 dTTP 促進 GDP 還原，產生的 dGTP 促進 ADP 還原，產生的 dATP 累積後把整個酵素關掉，讓四種 dNTP 保持平衡。">
+<defs><marker id="rnrreg-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="rnrreg-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="rnrreg-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="rnrreg-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="rnrreg-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">接力：前一棒的產物，決定下一棒還原誰</text>
+<rect x="14" y="36" width="228" height="178" rx="10" class="bp"/>
+<rect x="28" y="48" width="200" height="42" rx="10" class="bv"/><text x="128" y="66.225" text-anchor="middle" class="tb" style="font-size:13.5px">ATP（或 dATP）</text><text x="128" y="81.225" text-anchor="middle" class="ts" style="font-size:11px">接在專一性位點</text>
+<path d="M128 92 L128 120" class="lv" marker-end="url(#rnrreg-fv)"/>
+<text x="136" y="110" class="ts tv">改成還原</text>
+<rect x="24" y="124" width="84" height="34" rx="10" class="bx"/><text x="66" y="145.375" text-anchor="middle" class="tb" style="font-size:12.5px">UDP、CDP</text>
+<rect x="144" y="124" width="88" height="34" rx="10" class="bx"/><text x="188" y="145.375" text-anchor="middle" class="tb" style="font-size:12.5px">dUDP、dCDP</text>
+<path d="M109 144 L142 144" class="ln" marker-end="url(#rnrreg-fk)"/>
+<text x="125" y="136" text-anchor="middle" class="ts">RNR</text>
+<path d="M188 160 L188 178" class="ln" marker-end="url(#rnrreg-fk)"/>
+<rect x="144" y="180" width="88" height="28" rx="10" class="bg"/><text x="188" y="198.725" text-anchor="middle" class="tb" style="font-size:13.5px">dTTP</text>
+<text x="136" y="199" text-anchor="end" class="ts">最後做出</text>
+<rect x="276" y="36" width="228" height="178" rx="10" class="bp"/>
+<rect x="290" y="48" width="200" height="42" rx="10" class="bv"/><text x="390" y="66.225" text-anchor="middle" class="tb" style="font-size:13.5px">dTTP</text><text x="390" y="81.225" text-anchor="middle" class="ts" style="font-size:11px">接在專一性位點</text>
+<path d="M390 92 L390 120" class="lv" marker-end="url(#rnrreg-fv)"/>
+<text x="398" y="110" class="ts tv">改成還原</text>
+<rect x="286" y="124" width="84" height="34" rx="10" class="bx"/><text x="328" y="145.375" text-anchor="middle" class="tb" style="font-size:12.5px">GDP</text>
+<rect x="406" y="124" width="88" height="34" rx="10" class="bx"/><text x="450" y="145.375" text-anchor="middle" class="tb" style="font-size:12.5px">dGDP</text>
+<path d="M371 144 L404 144" class="ln" marker-end="url(#rnrreg-fk)"/>
+<text x="387" y="136" text-anchor="middle" class="ts">RNR</text>
+<path d="M450 160 L450 178" class="ln" marker-end="url(#rnrreg-fk)"/>
+<rect x="406" y="180" width="88" height="28" rx="10" class="bg"/><text x="450" y="198.725" text-anchor="middle" class="tb" style="font-size:13.5px">dGTP</text>
+<text x="398" y="199" text-anchor="end" class="ts">變多</text>
+<rect x="538" y="36" width="228" height="178" rx="10" class="bp"/>
+<rect x="552" y="48" width="200" height="42" rx="10" class="bv"/><text x="652" y="66.225" text-anchor="middle" class="tb" style="font-size:13.5px">dGTP</text><text x="652" y="81.225" text-anchor="middle" class="ts" style="font-size:11px">接在專一性位點</text>
+<path d="M652 92 L652 120" class="lv" marker-end="url(#rnrreg-fv)"/>
+<text x="660" y="110" class="ts tv">改成還原</text>
+<rect x="548" y="124" width="84" height="34" rx="10" class="bx"/><text x="590" y="145.375" text-anchor="middle" class="tb" style="font-size:12.5px">ADP</text>
+<rect x="668" y="124" width="88" height="34" rx="10" class="bx"/><text x="712" y="145.375" text-anchor="middle" class="tb" style="font-size:12.5px">dADP</text>
+<path d="M633 144 L666 144" class="ln" marker-end="url(#rnrreg-fk)"/>
+<text x="649" y="136" text-anchor="middle" class="ts">RNR</text>
+<path d="M712 160 L712 178" class="ln" marker-end="url(#rnrreg-fk)"/>
+<rect x="668" y="180" width="88" height="28" rx="10" class="br"/><text x="712" y="198.725" text-anchor="middle" class="tb" style="font-size:13.5px">dATP</text>
+<text x="660" y="199" text-anchor="end" class="ts">變多</text>
+<path d="M234 194 L260 194 L260 69 L288 69" class="lg" marker-end="url(#rnrreg-fg)" style="stroke-width:2.4"/>
+<path d="M496 194 L522 194 L522 69 L550 69" class="lg" marker-end="url(#rnrreg-fg)" style="stroke-width:2.4"/>
+<path d="M712 210 L712 288 L600 288" class="lr" marker-end="url(#rnrreg-fr)" style="stroke-width:2.8"/>
+<text x="704" y="250" text-anchor="end" class="tb tr">夠了，關掉</text>
+<text x="14" y="240" class="th">整體開關（activity site）</text>
+<rect x="14" y="252" width="180" height="72" rx="10" class="bg"/><text x="104" y="285.4" text-anchor="middle" class="tb" style="font-size:14px">ATP → 開</text><text x="104" y="300.4" text-anchor="middle" class="ts" style="font-size:11px">細胞有能量，可以做 DNA</text>
+<rect x="400" y="252" width="198" height="72" rx="10" class="br"/><text x="499" y="285.4" text-anchor="middle" class="tb" style="font-size:14px">dATP → 整個關掉</text><text x="499" y="300.4" text-anchor="middle" class="ts" style="font-size:11px">四種 NDP 都不還原</text>
+<rect x="222" y="256" width="150" height="64" rx="10" class="bv"/><text x="297" y="278.25" text-anchor="middle" class="tb" style="font-size:15px">RNR</text><text x="297" y="293.25" text-anchor="middle" class="ts" style="font-size:11px">受質是 NDP（二磷酸）</text><text x="297" y="308.25" text-anchor="middle" class="ts" style="font-size:11px">四種共用一個酵素</text>
+<path d="M196 288 L220 288" class="lg" marker-end="url(#rnrreg-fg)"/>
+<path d="M398 288 L376 288" class="lr" style="stroke-width:2.4"/>
+<path d="M376 279 L376 297" class="lr" style="stroke-width:3"/>
+<text x="14" y="350" class="ts" style="font-size:11.5px;">口訣：先 pyrimidine（U、C）→ dTTP 叫它做 G → dGTP 叫它做 A → dATP 叫停。沒有 TDP 這個受質。</text>
+</svg>

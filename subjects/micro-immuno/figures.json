@@ -1735,5 +1735,45 @@
   ],
   "keywords": "ambisense 雙極性 arenavirus 沙狀病毒 Lassa LCMV Phlebovirus S segment N protein glycoprotein antigenome genome hairpin 髮夾 transcription replication",
   "caption": "同一條 S 股上有兩個方向相反的基因：<strong>N</strong> 直接從 genome 轉錄；<strong>醣蛋白（GP）</strong>要<strong>先複製出 antigenome，再轉錄</strong>。(+) 向的區段也<strong>不能直接轉譯</strong>，一定要先有 mRNA。"
+ },
+ {
+  "id": "rh-hdn",
+  "chapter": "hypersensitivity",
+  "title": "Rh 不合：第一胎致敏，下一胎溶血",
+  "topics": [
+   "Type II：抗體媒介細胞毒性"
+  ],
+  "keywords": "hemolytic disease of the newborn HDN RhD Rh incompatibility IgG placenta memory B cell anti-RhD Rhesus prophylaxis type II hypersensitivity",
+  "caption": "第一胎生產時<strong>致敏</strong>（IgM＋記憶細胞），再懷 RhD⁺ 胎兒時才做出能<strong>通過胎盤的 IgG</strong>。Anti-RhD 要在生產後<strong>立刻打給母親</strong>。"
+ },
+ {
+  "id": "hbv-serology",
+  "chapter": "toga-flavi-hep",
+  "title": "B 型肝炎血清標記：急性痊癒 vs 慢性",
+  "topics": [
+   "B 型肝炎的血清學標記"
+  ],
+  "keywords": "hepatitis B HBV serology HBsAg HBeAg anti-HBc IgM anti-HBe anti-HBs window period acute chronic vaccine 空窗期 乙肝兩對半",
+  "caption": "<strong>空窗期</strong>＝HBsAg 已消失、anti-HBs 還沒出現，只能靠 <strong>anti-HBc IgM</strong>。慢性感染<strong>驗不到 anti-HBs</strong>；疫苗只會有 anti-HBs。"
+ },
+ {
+  "id": "hiv-course",
+  "chapter": "retro-prion",
+  "title": "HIV 病程：CD4、病毒量、抗體",
+  "topics": [
+   "HIV 的致病機轉與免疫"
+  ],
+  "keywords": "HIV AIDS natural history CD4 count viral load antibody acute infection clinical latency CCR5 CXCR4 M-tropic T-tropic opportunistic infection",
+  "caption": "病毒量<strong>高 → 低 → 高</strong>，CD4 <strong>一路往下</strong>（急性期後短暫回升）。潛伏期沒症狀但<strong>仍會傳染</strong>；<strong>CD4 &lt; 200</strong> 就是 AIDS。曲線高低是示意。"
+ },
+ {
+  "id": "chlamydia-cycle",
+  "chapter": "chlamydia-rickettsia",
+  "title": "披衣菌生長週期：EB 與 RB",
+  "topics": [
+   "生長週期"
+  ],
+  "keywords": "Chlamydia developmental cycle elementary body EB reticulate body RB inclusion body endocytosis binary fission 披衣菌 基體 網狀體 包含體",
+  "caption": "<strong>EB 進入、RB 複製</strong>：EB 有感染力但代謝低；進細胞後變 RB，在包含體裡分裂，再變回 EB 釋出。"
  }
 ]

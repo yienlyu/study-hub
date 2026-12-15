@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 360" role="img" aria-label="Rh 不合造成新生兒溶血症：RhD 陰性母親第一次懷 RhD 陽性胎兒，生產胎盤剝離時胎兒紅血球進入母體，母親產生 IgM 與記憶型 B 細胞，第一胎通常沒事；再懷 RhD 陽性胎兒時，記憶型 B 細胞快速做出 IgG，通過胎盤攻擊胎兒紅血球，造成貧血與 bilirubin 上升。每次生下 RhD 陽性嬰兒後立刻給母親 anti-RhD，先清掉胎兒紅血球，母親就不會致敏。">
+<defs><marker id="rhhdn-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="rhhdn-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="rhhdn-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="rhhdn-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="rhhdn-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="16" y="20" class="th">① 第一胎：生產時</text>
+<rect x="14" y="32" width="236" height="196" rx="10" class="bp"/>
+<text x="274" y="20" class="th">② 生產後：致敏</text>
+<rect x="272" y="32" width="236" height="196" rx="10" class="bp"/>
+<text x="532" y="20" class="th">③ 再懷 RhD⁺ 胎兒</text>
+<rect x="530" y="32" width="236" height="196" rx="10" class="bp"/>
+<rect x="28" y="46" width="208" height="40" rx="10" class="bv"/><text x="132" y="63.05" text-anchor="middle" class="tb" style="font-size:13px">RhD⁻ 母親</text><text x="132" y="78.05" text-anchor="middle" class="ts" style="font-size:11px">沒看過 RhD</text>
+<rect x="28" y="122" width="208" height="40" rx="10" class="bw"/><text x="132" y="139.05" text-anchor="middle" class="tb" style="font-size:13px">RhD⁺ 胎兒</text><text x="132" y="154.05" text-anchor="middle" class="ts" style="font-size:11px">通常平安出生</text>
+<path d="M132 120 L132 89" class="lr" marker-end="url(#rhhdn-fr)" style="stroke-width:2.6"/>
+<text x="140" y="109" class="ts tr">胎兒紅血球漏進母體</text>
+<text x="132" y="188" text-anchor="middle" class="tb" style="font-size:12px;">胎盤剝離時才大量接觸</text>
+<text x="132" y="206" text-anchor="middle" class="ts">所以傷到的不是這一胎</text>
+<rect x="286" y="46" width="208" height="40" rx="10" class="bv"/><text x="390" y="63.05" text-anchor="middle" class="tb" style="font-size:13px">初次反應：IgM</text><text x="390" y="78.05" text-anchor="middle" class="ts" style="font-size:11px">IgM 過不了胎盤</text>
+<path d="M390 88 L390 120" class="lv" marker-end="url(#rhhdn-fv)"/>
+<rect x="286" y="122" width="208" height="40" rx="10" class="bv"/><text x="390" y="139.05" text-anchor="middle" class="tb" style="font-size:13px">留下記憶型 B 細胞</text><text x="390" y="154.05" text-anchor="middle" class="ts" style="font-size:11px">這是真正的關鍵</text>
+<text x="390" y="188" text-anchor="middle" class="tb" style="font-size:12px;">母親從此「認得」RhD</text>
+<text x="390" y="206" text-anchor="middle" class="ts">自己沒有症狀</text>
+<rect x="544" y="46" width="208" height="40" rx="10" class="br"/><text x="648" y="63.05" text-anchor="middle" class="tb" style="font-size:13px">次級反應：大量 IgG</text><text x="648" y="78.05" text-anchor="middle" class="ts" style="font-size:11px">IgG 能通過胎盤</text>
+<path d="M648 88 L648 120" class="lr" marker-end="url(#rhhdn-fr)" style="stroke-width:2.6"/>
+<text x="656" y="108" class="ts tr">穿過胎盤</text>
+<rect x="544" y="122" width="208" height="40" rx="10" class="br"/><text x="648" y="139.05" text-anchor="middle" class="tb" style="font-size:13px">胎兒紅血球被破壞</text><text x="648" y="154.05" text-anchor="middle" class="ts" style="font-size:11px">Type II 過敏</text>
+<text x="648" y="188" text-anchor="middle" class="tb" style="font-size:12px;">貧血、肝脾腫大</text>
+<text x="648" y="206" text-anchor="middle" class="ts">bilirubin 沉積在腦部</text>
+<path d="M250 130 L270 130" class="ln" marker-end="url(#rhhdn-fk)"/>
+<path d="M508 130 L528 130" class="ln" marker-end="url(#rhhdn-fk)"/>
+<rect x="120" y="264" width="540" height="58" rx="10" class="bg"/><text x="390" y="289.975" text-anchor="middle" class="tb" style="font-size:13.5px">Rhesus prophylaxis：生下 RhD⁺ 嬰兒後，立刻給「母親」打 anti-RhD</text><text x="390" y="305.475" text-anchor="middle" class="ts" style="font-size:11.5px">先清掉胎兒紅血球 → B 細胞沒被活化 → 沒有記憶細胞</text>
+<path d="M261 262 L261 150" class="lr dash"/>
+<path d="M254 150 L268 150" class="lr" style="stroke-width:2.4"/>
+<text x="270" y="250" class="tb" style="font-size:12px;fill:var(--good)">在這裡擋住</text>
+<text x="390" y="346" text-anchor="middle" class="ts" style="font-size:11.5px;">每次生下 RhD⁺ 嬰兒都要打；打給母親，不是打給胎兒或新生兒。已經致敏就來不及了。</text>
+</svg>

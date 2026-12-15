@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" role="img" aria-label="用 SDS-PAGE 估算分子量的三步驟：先量蛋白質移動距離除以 dye front 移動距離得到 Rf；再用 marker 的 log 分子量對 Rf 作圖得到斜率為負的直線；最後把樣品 Rf 代入回歸式。例：跑 4 公分、dye front 8 公分，Rf 等於 0.5，log MW 等於負 1.2 乘 0.5 加 2.4 等於 1.8，分子量約 63 kDa。">
+<defs><marker id="sdsmwr-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="sdsmwr-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="sdsmwr-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="sdsmwr-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="sdsmwr-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">① 量 Rf</text>
+<rect x="50" y="36" width="190" height="250" rx="4" class="bv"/>
+<path d="M50 56 L240 56" class="ln"/>
+<path d="M50 264 L240 264" class="lr" style="stroke-dasharray:6 4"/>
+<rect x="66" y="79.0861" width="34" height="4" rx="2" class="fk"/>
+<text x="44" y="85.0861" text-anchor="end" class="ts" style="font-size:10.5px;">180</text>
+<rect x="66" y="100.742" width="34" height="4" rx="2" class="fk"/>
+<text x="44" y="106.742" text-anchor="end" class="ts" style="font-size:10.5px;">135</text>
+<rect x="66" y="123.333" width="34" height="4" rx="2" class="fk"/>
+<text x="44" y="129.333" text-anchor="end" class="ts" style="font-size:10.5px;">100</text>
+<rect x="66" y="144.989" width="34" height="4" rx="2" class="fk"/>
+<text x="44" y="150.989" text-anchor="end" class="ts" style="font-size:10.5px;">75</text>
+<rect x="66" y="158.114" width="34" height="4" rx="2" class="fk"/>
+<text x="44" y="164.114" text-anchor="end" class="ts" style="font-size:10.5px;">63</text>
+<rect x="66" y="178.585" width="34" height="4" rx="2" class="fk"/>
+<text x="44" y="184.585" text-anchor="end" class="ts" style="font-size:10.5px;">48</text>
+<rect x="66" y="202.362" width="34" height="4" rx="2" class="fk"/>
+<text x="44" y="208.362" text-anchor="end" class="ts" style="font-size:10.5px;">35</text>
+<rect x="66" y="227.69" width="34" height="4" rx="2" class="fk"/>
+<text x="44" y="233.69" text-anchor="end" class="ts" style="font-size:10.5px;">25</text>
+<rect x="66" y="256.722" width="34" height="4" rx="2" class="fk"/>
+<text x="44" y="262.722" text-anchor="end" class="ts" style="font-size:10.5px;">17</text>
+<rect x="122" y="156" width="34" height="8" rx="2" class="fr"/>
+<text x="83" y="50" text-anchor="middle" class="ts">marker</text>
+<text x="139" y="50" text-anchor="middle" class="ts">樣品</text>
+<path d="M172 58 L172 159" class="lr" marker-end="url(#sdsmwr-fr)"/>
+<text x="178" y="112" class="tb tr">4 cm</text>
+<path d="M216 58 L216 262" class="ln" marker-end="url(#sdsmwr-fk)"/>
+<text x="210" y="234" text-anchor="end" class="tb">8 cm</text>
+<text x="234" y="279" text-anchor="end" class="ts tr">dye front</text>
+<text x="145" y="306" text-anchor="middle" class="tb" style="font-size:13.5px;">Rf = 4 ÷ 8 = 0.5</text>
+<text x="145" y="323" text-anchor="middle" class="ts">兩段都從同一個起點量</text>
+<path d="M262 30 L262 320" class="lt"/>
+<text x="276" y="20" class="th">② Marker 畫 log MW 對 Rf 的直線</text>
+<path d="M320 280 L574 280" class="ln" marker-end="url(#sdsmwr-fk)"/>
+<path d="M320 280 L320 44" class="ln" marker-end="url(#sdsmwr-fk)"/>
+<text x="574" y="312" text-anchor="end" class="tb">Rf</text>
+<text x="328" y="50" class="tb">log MW</text>
+<text x="320" y="296" text-anchor="middle" class="ts">0</text>
+<text x="440" y="296" text-anchor="middle" class="ts">0.5</text>
+<text x="560" y="296" text-anchor="middle" class="ts">1</text>
+<text x="314" y="254.667" text-anchor="end" class="ts">1.2</text>
+<text x="314" y="166.667" text-anchor="end" class="ts">1.8</text>
+<text x="314" y="78.6667" text-anchor="end" class="ts">2.4</text>
+<path d="M320 74.6667 L560 250.667" class="lv" style="stroke-width:2.4"/>
+<circle cx="348.945" cy="95.8934" r="4" class="fk"/>
+<circle cx="373.933" cy="114.218" r="4" class="fk"/>
+<circle cx="400" cy="133.333" r="4" class="fk"/>
+<circle cx="424.988" cy="151.658" r="4" class="fk"/>
+<circle cx="440.132" cy="162.763" r="4" class="fk"/>
+<circle cx="463.752" cy="180.085" r="4" class="fk"/>
+<circle cx="491.186" cy="200.203" r="4" class="fk"/>
+<circle cx="520.412" cy="221.635" r="4" class="fk"/>
+<circle cx="553.91" cy="246.201" r="4" class="fk"/>
+<path d="M440 280 L440 170.667" class="lr dash" marker-end="url(#sdsmwr-fr)"/>
+<path d="M432 162.667 L322 162.667" class="lr dash" marker-end="url(#sdsmwr-fr)"/>
+<circle cx="440" cy="162.667" r="6" class="fr"/>
+<text x="446" y="108" class="tb tv" style="font-size:12px;">log MW = −1.2 Rf + 2.4</text>
+<text x="446" y="125" class="ts">斜率為負；R² 要 > 0.99</text>
+<path d="M584 30 L584 320" class="lt"/>
+<text x="598" y="20" class="th">③ 代入、取 10 次方</text>
+<rect x="598" y="44" width="168" height="60" rx="10" class="br"/><text x="682" y="70.875" text-anchor="middle" class="tb" style="font-size:12.5px">−1.2 × 0.5 + 2.4</text><text x="682" y="85.875" text-anchor="middle" class="ts" style="font-size:11px">= 1.8（這是 log MW）</text>
+<path d="M682 106 L682 130" class="ln" marker-end="url(#sdsmwr-fk)"/>
+<rect x="598" y="132" width="168" height="60" rx="10" class="bg"/><text x="682" y="159.4" text-anchor="middle" class="tb" style="font-size:14px">10^1.8 ≈ 63 kDa</text><text x="682" y="174.4" text-anchor="middle" class="ts" style="font-size:11px">別忘了最後這一步</text>
+<rect x="598" y="216" width="168" height="84" rx="10" class="bw"/><text x="682" y="239.875" text-anchor="middle" class="tb" style="font-size:12.5px">越小跑越遠</text><text x="682" y="254.875" text-anchor="middle" class="ts" style="font-size:11px">分子量小 → Rf 大</text><text x="682" y="269.875" text-anchor="middle" class="ts" style="font-size:11px">Rf 一定在 0–1 之間</text><text x="682" y="284.875" text-anchor="middle" class="ts" style="font-size:11px">x 軸用自己量的 Rf</text>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 440" role="img" aria-label="反轉錄的步驟：病毒 RNA 兩端有重複序列 R。一，tRNA 和 5′ 端附近的序列配對當 primer。二，反轉錄酶往 RNA 的 5′ 端合成一小段 DNA。三，RNase H 水解對面的 RNA。四，這段 DNA 的重複序列改和 RNA 3′ 端的重複序列配對。五，繼續合成第一股 DNA，RNase H 去掉 RNA，再以 DNA 為模板合成第二股，得到雙股 DNA，嵌入染色體。模板是病毒 RNA，tRNA 是 primer。">
+<defs><marker id="revers-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="revers-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="revers-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="revers-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="revers-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="10" y="44" class="tb" style="font-size:12.5px;">① tRNA 當 primer</text>
+<text x="10" y="61" class="ts" style="font-size:10.5px;">和 5′ 端附近的序列配對</text>
+<text x="10" y="118" class="tb" style="font-size:12.5px;">② 合成一小段 DNA</text>
+<text x="10" y="135" class="ts" style="font-size:10.5px;">往 RNA 的 5′ 端做</text>
+<text x="10" y="192" class="tb" style="font-size:12.5px;">③ RNase H 切 RNA</text>
+<text x="10" y="209" class="ts" style="font-size:10.5px;">只切 RNA–DNA hybrid 的 RNA</text>
+<text x="10" y="266" class="tb" style="font-size:12.5px;">④ 跳到 3′ 端</text>
+<text x="10" y="283" class="ts" style="font-size:10.5px;">兩端重複，所以能再配對（環化）</text>
+<text x="10" y="340" class="tb" style="font-size:12.5px;">⑤ 做完兩股</text>
+<text x="10" y="357" class="ts" style="font-size:10.5px;">第一股 → 去掉 RNA → 第二股</text>
+<path d="M210 44 L700 44" class="lr" style="stroke-width:3"/>
+<rect x="210" y="36" width="44" height="16" rx="3" class="br"/>
+<text x="232" y="48" text-anchor="middle" class="tb" style="font-size:11px;">R</text>
+<rect x="656" y="36" width="44" height="16" rx="3" class="br"/>
+<text x="678" y="48" text-anchor="middle" class="tb" style="font-size:11px;">R</text>
+<text x="202" y="48" text-anchor="end" class="ts">5′</text>
+<text x="708" y="48" class="ts">3′</text>
+<path d="M322 60 h30 v14 m-8 0 h16" class="lg" style="stroke-width:4;fill:none"/>
+<text x="370" y="74" class="ts">tRNA（病毒顆粒自己帶進來的）</text>
+<text x="495" y="36" text-anchor="middle" class="ts tr">病毒 RNA＝模板</text>
+<path d="M210 118 L700 118" class="lr" style="stroke-width:3"/>
+<rect x="210" y="110" width="44" height="16" rx="3" class="br"/>
+<text x="232" y="122" text-anchor="middle" class="tb" style="font-size:11px;">R</text>
+<rect x="656" y="110" width="44" height="16" rx="3" class="br"/>
+<text x="678" y="122" text-anchor="middle" class="tb" style="font-size:11px;">R</text>
+<text x="202" y="122" text-anchor="end" class="ts">5′</text>
+<text x="708" y="122" class="ts">3′</text>
+<path d="M322 134 h30 v14 m-8 0 h16" class="lg" style="stroke-width:4;fill:none"/>
+<path d="M320 136 L210 136" class="lv" marker-end="url(#revers-fv)" style="stroke-width:2.2"/>
+<text x="370" y="148" class="ts">紫色＝DNA，做到 RNA 的 5′ 端就沒路了</text>
+<path d="M210 192 L320 192" class="lr" style="stroke-dasharray:3 5;stroke-width:2"/>
+<path d="M320 192 L700 192" class="lr" style="stroke-width:3"/>
+<rect x="656" y="184" width="44" height="16" rx="3" class="br"/>
+<text x="678" y="196" text-anchor="middle" class="tb" style="font-size:11px;">R</text>
+<text x="202" y="196" text-anchor="end" class="ts">5′</text>
+<text x="708" y="196" class="ts">3′</text>
+<path d="M322 208 h30 v14 m-8 0 h16" class="lg" style="stroke-width:4;fill:none"/>
+<path d="M320 208 L210 208" class="lv" style="stroke-width:3"/>
+<text x="370" y="222" class="ts">DNA 變單股，空出來了</text>
+<path d="M240 216 C 270 248, 580 222, 674 256" class="lv dash" marker-end="url(#revers-fv)" style="fill:none"/>
+<path d="M210 266 L320 266" class="lr" style="stroke-dasharray:3 5;stroke-width:2"/>
+<path d="M320 266 L700 266" class="lr" style="stroke-width:3"/>
+<rect x="656" y="258" width="44" height="16" rx="3" class="br"/>
+<text x="678" y="270" text-anchor="middle" class="tb" style="font-size:11px;">R</text>
+<text x="202" y="270" text-anchor="end" class="ts">5′</text>
+<text x="708" y="270" class="ts">3′</text>
+<path d="M700 282 L656 282" class="lv" style="stroke-width:3"/>
+<path d="M700 282 L728 282" class="lv" style="stroke-width:3"/>
+<path d="M728 282 h30 v14 m-8 0 h16" class="lg" style="stroke-width:4;fill:none"/>
+<path d="M652 282 L340 282" class="lv dash" marker-end="url(#revers-fv)"/>
+<text x="500" y="298" text-anchor="middle" class="ts tv">接著往左做，得到第一股 DNA</text>
+<path d="M210 338 L700 338" class="lv" style="stroke-width:3"/>
+<path d="M210 348 L700 348" class="lv" style="stroke-width:3"/>
+<rect x="210" y="331" width="60" height="24" rx="3" class="bv"/>
+<text x="240" y="347" text-anchor="middle" class="tb" style="font-size:11px;">LTR</text>
+<rect x="640" y="331" width="60" height="24" rx="3" class="bv"/>
+<text x="670" y="347" text-anchor="middle" class="tb" style="font-size:11px;">LTR</text>
+<text x="455" y="368" text-anchor="middle" class="tb tv" style="font-size:12px;">雙股 DNA → 進細胞核 → 嵌入宿主染色體</text>
+<rect x="10" y="382" width="760" height="48" rx="10" class="bw"/><text x="390" y="402.875" text-anchor="middle" class="tb" style="font-size:12.5px">同一個酵素、三種活性：以 RNA 為模板做 DNA ／ RNase H ／ 以 DNA 為模板做 DNA</text><text x="390" y="417.875" text-anchor="middle" class="ts" style="font-size:11px">沒有 3′→5′ exonuclease → 沒有校正 → 突變率高</text>
+</svg>

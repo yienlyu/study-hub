@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 400" role="img" aria-label="轉譯延長的三步循環：第一步 EF-Tu-GTP 把下一個 aminoacyl-tRNA 帶進 A site，用 1 個 GTP；第二步 23S rRNA 催化，胜肽鏈由 P site 的 tRNA 轉到 A site 的 tRNA，不另外用能量；第三步 EF-G 用 1 個 GTP 讓核糖體往 mRNA 3′ 端移一個 codon，空 tRNA 到 E site、帶胜肽鏈的 tRNA 到 P site，A site 空出來，再回到第一步。每個胜肽鍵用 2 個 GTP。">
+<defs><marker id="transl-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="transl-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="transl-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="transl-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="transl-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">每加一個胺基酸，重複這三步（原核）</text>
+<rect x="16" y="46" width="224" height="148" rx="26" class="bp"/>
+<rect x="30" y="92" width="60" height="74" rx="8" class="bx"/>
+<text x="60" y="184" text-anchor="middle" class="tb">E</text>
+<rect x="98" y="92" width="60" height="74" rx="8" class="bx"/>
+<text x="128" y="184" text-anchor="middle" class="tb">P</text>
+<path d="M128 106 V150 M118 150 H138" class="ln" style="stroke-width:4;fill:none"/>
+<circle cx="124" cy="100" r="6" class="fv"/>
+<circle cx="132" cy="89" r="6" class="fv"/>
+<circle cx="124" cy="78" r="6" class="fv"/>
+<rect x="166" y="92" width="60" height="74" rx="8" class="bx"/>
+<text x="196" y="184" text-anchor="middle" class="tb">A</text>
+<path d="M196 106 V150 M186 150 H206" class="lg" style="stroke-width:4;fill:none"/>
+<circle cx="192" cy="100" r="6" class="fw"/>
+<path d="M12 202 L244 202" class="ln" style="stroke-width:3"/>
+<text x="128" y="40" text-anchor="middle" class="tb" style="font-size:13px;">① 進入 A site</text>
+<rect x="278" y="46" width="224" height="148" rx="26" class="bp"/>
+<rect x="292" y="92" width="60" height="74" rx="8" class="bx"/>
+<text x="322" y="184" text-anchor="middle" class="tb">E</text>
+<rect x="360" y="92" width="60" height="74" rx="8" class="bx"/>
+<text x="390" y="184" text-anchor="middle" class="tb">P</text>
+<path d="M390 106 V150 M380 150 H400" class="ln" style="stroke-width:4;fill:none"/>
+<rect x="428" y="92" width="60" height="74" rx="8" class="bx"/>
+<text x="458" y="184" text-anchor="middle" class="tb">A</text>
+<path d="M458 106 V150 M448 150 H468" class="lg" style="stroke-width:4;fill:none"/>
+<circle cx="454" cy="100" r="6" class="fw"/>
+<circle cx="462" cy="89" r="6" class="fv"/>
+<circle cx="454" cy="78" r="6" class="fv"/>
+<circle cx="462" cy="67" r="6" class="fv"/>
+<path d="M274 202 L506 202" class="ln" style="stroke-width:3"/>
+<text x="390" y="40" text-anchor="middle" class="tb" style="font-size:13px;">② 形成胜肽鍵</text>
+<rect x="540" y="46" width="224" height="148" rx="26" class="bp"/>
+<rect x="554" y="92" width="60" height="74" rx="8" class="bx"/>
+<text x="584" y="184" text-anchor="middle" class="tb">E</text>
+<path d="M584 106 V150 M574 150 H594" class="ln" style="stroke-width:4;fill:none"/>
+<rect x="622" y="92" width="60" height="74" rx="8" class="bx"/>
+<text x="652" y="184" text-anchor="middle" class="tb">P</text>
+<path d="M652 106 V150 M642 150 H662" class="lg" style="stroke-width:4;fill:none"/>
+<circle cx="648" cy="100" r="6" class="fw"/>
+<circle cx="656" cy="89" r="6" class="fv"/>
+<circle cx="648" cy="78" r="6" class="fv"/>
+<circle cx="656" cy="67" r="6" class="fv"/>
+<rect x="690" y="92" width="60" height="74" rx="8" class="bx"/>
+<text x="720" y="184" text-anchor="middle" class="tb">A</text>
+<path d="M536 202 L768 202" class="ln" style="stroke-width:3"/>
+<text x="652" y="40" text-anchor="middle" class="tb" style="font-size:13px;">③ 轉位 translocation</text>
+<path d="M242 120 L276 120" class="ln" marker-end="url(#transl-fk)"/>
+<path d="M504 120 L538 120" class="ln" marker-end="url(#transl-fk)"/>
+<text x="8" y="218" class="ts">5′</text>
+<text x="772" y="218" text-anchor="end" class="ts">3′</text>
+<rect x="16" y="226" width="224" height="64" rx="10" class="bw"/><text x="128" y="247.55" text-anchor="middle" class="tb" style="font-size:13px">1 GTP（EF-Tu）</text><text x="128" y="262.55" text-anchor="middle" class="ts" style="font-size:11px">EF-Tu-GTP 帶 tRNA 進來</text><text x="128" y="277.55" text-anchor="middle" class="ts" style="font-size:11px">EF-Ts 讓 EF-Tu 換回 GTP</text>
+<rect x="278" y="226" width="224" height="64" rx="10" class="bg"/><text x="390" y="247.55" text-anchor="middle" class="tb" style="font-size:13px">不另外用能量</text><text x="390" y="262.55" text-anchor="middle" class="ts" style="font-size:11px">23S rRNA 催化（ribozyme）</text><text x="390" y="277.55" text-anchor="middle" class="ts" style="font-size:11px">整條鏈轉到 A site 的 tRNA 上</text>
+<rect x="540" y="226" width="224" height="64" rx="10" class="bw"/><text x="652" y="247.55" text-anchor="middle" class="tb" style="font-size:13px">1 GTP（EF-G）</text><text x="652" y="262.55" text-anchor="middle" class="ts" style="font-size:11px">往 3′ 端移一個 codon</text><text x="652" y="277.55" text-anchor="middle" class="ts" style="font-size:11px">空 tRNA 從 E site 離開</text>
+<path d="M652 292 L652 308 L128 308 L128 293" class="lv" marker-end="url(#transl-fv)"/>
+<text x="390" y="304" text-anchor="middle" class="ts tv">A site 空了 → 回到 ①</text>
+<text x="14" y="336" class="th">算總能量（終產物 300 個胺基酸、fMet 之後切掉）</text>
+<rect x="14" y="346" width="178" height="46" rx="10" class="bp"/><text x="103" y="365.875" text-anchor="middle" class="tb" style="font-size:12.5px">活化 301 × 2 = 602</text><text x="103" y="380.875" text-anchor="middle" class="ts" style="font-size:11px">ATP → AMP 算 2 個</text>
+<rect x="204" y="346" width="100" height="46" rx="10" class="bp"/><text x="254" y="365.875" text-anchor="middle" class="tb" style="font-size:12.5px">起始 1</text><text x="254" y="380.875" text-anchor="middle" class="ts" style="font-size:11px">GTP</text>
+<rect x="316" y="346" width="178" height="46" rx="10" class="bw"/><text x="405" y="365.875" text-anchor="middle" class="tb" style="font-size:12.5px">延長 300 × 2 = 600</text><text x="405" y="380.875" text-anchor="middle" class="ts" style="font-size:11px">每個胜肽鍵 2 個</text>
+<rect x="506" y="346" width="100" height="46" rx="10" class="bp"/><text x="556" y="365.875" text-anchor="middle" class="tb" style="font-size:12.5px">終止 1</text><text x="556" y="380.875" text-anchor="middle" class="ts" style="font-size:11px">GTP</text>
+<rect x="618" y="346" width="148" height="46" rx="10" class="br"/><text x="692" y="365.875" text-anchor="middle" class="tb" style="font-size:12.5px">合計 1204</text><text x="692" y="380.875" text-anchor="middle" class="ts" style="font-size:11px">不含活化是 602</text>
+</svg>

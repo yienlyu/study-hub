@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 360" role="img" aria-label="在 OR 數線上比較 crude 與各層：crude 比各層離 1 更遠是正向干擾（2.0 對 1.2；0.5 對 0.85）；crude 比各層更靠近 1 是負向干擾（2.0 對 3.2；0.5 對 0.35）；crude 等於各層沒有干擾（3.0 對 3.0）；兩層差很多而且 crude 落在中間是交互作用（4.8 對 11.9 與 1.1）。">
+<defs><marker id="crudev-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="crudev-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="crudev-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="crudev-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="crudev-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">Crude 和各層，誰離 1 比較遠？</text>
+<path d="M300 46 L300 320" class="ln" style="stroke-width:2"/>
+<path d="M170 320 L170 326" class="ln"/>
+<text x="170" y="341" text-anchor="middle" class="ts">0.25</text>
+<path d="M235 320 L235 326" class="ln"/>
+<text x="235" y="341" text-anchor="middle" class="ts">0.5</text>
+<path d="M300 320 L300 326" class="ln"/>
+<text x="300" y="341" text-anchor="middle" class="tb">1</text>
+<path d="M365 320 L365 326" class="ln"/>
+<text x="365" y="341" text-anchor="middle" class="ts">2</text>
+<path d="M430 320 L430 326" class="ln"/>
+<text x="430" y="341" text-anchor="middle" class="ts">4</text>
+<path d="M495 320 L495 326" class="ln"/>
+<text x="495" y="341" text-anchor="middle" class="ts">8</text>
+<path d="M560 320 L560 326" class="ln"/>
+<text x="560" y="341" text-anchor="middle" class="ts">16</text>
+<path d="M170 320 L560 320" class="ln"/>
+<text x="300" y="40" text-anchor="middle" class="ts">沒有關聯</text>
+<text x="570" y="341" class="ts">OR（對數刻度）</text>
+<text x="14" y="66" class="tb" style="font-size:12px;">crude 2</text>
+<text x="14" y="82" class="ts">各層 1.2、1.2</text>
+<path d="M170 68 L560 68" class="lt"/>
+<path d="M328.097 68 L354 68" class="lr" marker-end="url(#crudev-fr)" style="stroke-width:2"/>
+<circle cx="317.097" cy="61" r="5.5" class="fv"/>
+<circle cx="317.097" cy="75" r="5.5" class="fv"/>
+<rect x="359" y="62" width="12" height="12" rx="2" class="fr"/>
+<rect x="590" y="49" width="178" height="38" rx="10" class="br"/><text x="679" y="65.125" text-anchor="middle" class="tb" style="font-size:12.5px">正向干擾</text><text x="679" y="79.625" text-anchor="middle" class="ts" style="font-size:10.5px">crude 高估</text>
+<text x="14" y="110" class="tb" style="font-size:12px;">crude 0.5</text>
+<text x="14" y="126" class="ts">各層 0.85、0.85</text>
+<path d="M170 112 L560 112" class="lt"/>
+<path d="M273.76 112 L246 112" class="lr" marker-end="url(#crudev-fr)" style="stroke-width:2"/>
+<circle cx="284.76" cy="105" r="5.5" class="fv"/>
+<circle cx="284.76" cy="119" r="5.5" class="fv"/>
+<rect x="229" y="106" width="12" height="12" rx="2" class="fr"/>
+<rect x="590" y="93" width="178" height="38" rx="10" class="br"/><text x="679" y="109.125" text-anchor="middle" class="tb" style="font-size:12.5px">正向干擾</text><text x="679" y="123.625" text-anchor="middle" class="ts" style="font-size:10.5px">保護作用被高估</text>
+<text x="14" y="154" class="tb" style="font-size:12px;">crude 2</text>
+<text x="14" y="170" class="ts">各層 3.2、3.2</text>
+<path d="M170 156 L560 156" class="lt"/>
+<path d="M398.075 156 L376 156" class="ln" marker-end="url(#crudev-fk)" style="stroke-width:2"/>
+<circle cx="409.075" cy="149" r="5.5" class="fv"/>
+<circle cx="409.075" cy="163" r="5.5" class="fv"/>
+<rect x="359" y="150" width="12" height="12" rx="2" class="fr"/>
+<rect x="590" y="137" width="178" height="38" rx="10" class="bw"/><text x="679" y="153.125" text-anchor="middle" class="tb" style="font-size:12.5px">負向干擾</text><text x="679" y="167.625" text-anchor="middle" class="ts" style="font-size:10.5px">crude 低估</text>
+<text x="14" y="198" class="tb" style="font-size:12px;">crude 0.5</text>
+<text x="14" y="214" class="ts">各層 0.35、0.35</text>
+<path d="M170 200 L560 200" class="lt"/>
+<path d="M212.553 200 L224 200" class="ln" marker-end="url(#crudev-fk)" style="stroke-width:2"/>
+<circle cx="201.553" cy="193" r="5.5" class="fv"/>
+<circle cx="201.553" cy="207" r="5.5" class="fv"/>
+<rect x="229" y="194" width="12" height="12" rx="2" class="fr"/>
+<rect x="590" y="181" width="178" height="38" rx="10" class="bw"/><text x="679" y="197.125" text-anchor="middle" class="tb" style="font-size:12.5px">負向干擾</text><text x="679" y="211.625" text-anchor="middle" class="ts" style="font-size:10.5px">保護作用被低估</text>
+<text x="14" y="242" class="tb" style="font-size:12px;">crude 3</text>
+<text x="14" y="258" class="ts">各層 3、3</text>
+<path d="M170 244 L560 244" class="lt"/>
+<circle cx="403.023" cy="237" r="5.5" class="fv"/>
+<circle cx="403.023" cy="251" r="5.5" class="fv"/>
+<rect x="397.023" y="238" width="12" height="12" rx="2" class="fr"/>
+<rect x="590" y="225" width="178" height="38" rx="10" class="bp"/><text x="679" y="241.125" text-anchor="middle" class="tb" style="font-size:12.5px">沒有干擾</text><text x="679" y="255.625" text-anchor="middle" class="ts" style="font-size:10.5px">crude＝各層</text>
+<text x="14" y="286" class="tb" style="font-size:12px;">crude 4.8</text>
+<text x="14" y="302" class="ts">各層 1.1、11.9</text>
+<path d="M170 288 L560 288" class="lt"/>
+<path d="M308.938 288 L532.238 288" class="lv" style="stroke-width:2"/>
+<circle cx="308.938" cy="288" r="5.5" class="fv"/>
+<circle cx="532.238" cy="288" r="5.5" class="fv"/>
+<rect x="441.097" y="282" width="12" height="12" rx="2" class="fr"/>
+<rect x="590" y="269" width="178" height="38" rx="10" class="bv"/><text x="679" y="285.125" text-anchor="middle" class="tb" style="font-size:12.5px">交互作用</text><text x="679" y="299.625" text-anchor="middle" class="ts" style="font-size:10.5px">兩層差很多</text>
+<rect x="14" y="333" width="11" height="11" rx="2" class="fr"/>
+<text x="30" y="343" class="ts">crude</text>
+<circle cx="78" cy="339" r="5.5" class="fv"/>
+<text x="88" y="343" class="ts">各層</text>
+</svg>

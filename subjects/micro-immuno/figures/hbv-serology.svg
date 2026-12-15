@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 370" role="img" aria-label="B 型肝炎血清標記的時間曲線。急性感染後痊癒：HBsAg 先出現，HBeAg 隨後出現並較早消失，anti-HBc 是最早出現的抗體，HBeAg 消失後出現 anti-HBe，HBsAg 消失到 anti-HBs 出現之間是空窗期，此時驗 anti-HBc IgM，最後 anti-HBs 出現代表痊癒。慢性感染：HBsAg 持續陽性，anti-HBc 陽性，一直沒有 anti-HBs。">
+<defs><marker id="hbvser-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="hbvser-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="hbvser-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="hbvser-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="hbvser-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">A · 急性感染 → 痊癒</text>
+<text x="484" y="20" class="th">B · 慢性感染</text>
+<rect x="252" y="36" width="62" height="214" rx="4" class="bw"/>
+<text x="283" y="52" text-anchor="middle" class="tb" style="font-size:12px;">空窗期</text>
+<path d="M30 250 L452 250" class="ln" marker-end="url(#hbvser-fk)"/>
+<path d="M30 250 L30 34" class="ln" marker-end="url(#hbvser-fk)"/>
+<text x="452" y="267" text-anchor="end" class="ts">時間 →</text>
+<path d="M490 250 L764 250" class="ln" marker-end="url(#hbvser-fk)"/>
+<path d="M490 250 L490 34" class="ln" marker-end="url(#hbvser-fk)"/>
+<text x="764" y="267" text-anchor="end" class="ts">時間 →</text>
+<path d="M50 250 C95 250 95 80 140 80 C196 80 196 250 252 250" class="lr" style="fill:none;stroke-width:3"/>
+<text x="112" y="72" text-anchor="middle" class="tb tr">HBsAg</text>
+<path d="M72 250 C105 250 105 150 138 150 C171.5 150 171.5 250 205 250" class="lr dash" style="fill:none;stroke-width:2"/>
+<text x="138" y="182" text-anchor="middle" class="ts tr">HBeAg</text>
+<path d="M100 250 C167.5 250 167.5 112 235 112 C337.5 112 337.5 122 440 122" class="ln" style="fill:none;stroke-width:2.4"/>
+<text x="440" y="140" text-anchor="end" class="tb" style="font-size:12px;">總 anti-HBc</text>
+<path d="M100 250 C163 250 163 178 226 178 C288 178 288 250 350 250" class="ln dash" style="fill:none;stroke-width:1.8"/>
+<text x="230" y="196" text-anchor="middle" class="ts">IgM</text>
+<path d="M205 250 C267.5 250 267.5 196 330 196 C385 196 385 202 440 202" class="none" style="fill:none;stroke:var(--warn);stroke-width:2.4"/>
+<text x="440" y="194" text-anchor="end" class="ts">anti-HBe</text>
+<path d="M314 250 C352 250 352 80 390 80 C415 80 415 74 440 74" class="lg" style="fill:none;stroke-width:3"/>
+<text x="440" y="64" text-anchor="end" class="tb" style="fill:var(--good)">anti-HBs</text>
+<text x="283" y="268" text-anchor="middle" class="tb" style="font-size:11.5px;">驗 anti-HBc IgM</text>
+<text x="60" y="268" text-anchor="middle" class="ts">感染</text>
+<path d="M468 30 L468 284" class="lt"/>
+<path d="M500 250 C535 250 535 80 570 80 C663 80 663 84 756 84" class="lr" style="fill:none;stroke-width:3"/>
+<text x="756" y="74" text-anchor="end" class="tb tr">HBsAg 一直在</text>
+<path d="M530 250 C570 250 570 122 610 122 C683 122 683 126 756 126" class="ln" style="fill:none;stroke-width:2.4"/>
+<text x="756" y="118" text-anchor="end" class="tb" style="font-size:12px;">anti-HBc</text>
+<path d="M515 250 C547.5 250 547.5 168 580 168 C635 168 635 176 690 176 C723 176 723 196 756 196" class="lr dash" style="fill:none;stroke-width:2"/>
+<text x="690" y="166" text-anchor="middle" class="ts tr">HBeAg：有＝傳染力高</text>
+<text x="640" y="234" text-anchor="middle" class="tb" style="font-size:12.5px;">始終沒有 anti-HBs</text>
+<rect x="14" y="292" width="176" height="50" rx="10" class="bg"/><text x="102" y="313.875" text-anchor="middle" class="tb" style="font-size:12.5px">只有 anti-HBs(+)</text><text x="102" y="328.875" text-anchor="middle" class="ts" style="font-size:11px">打過疫苗</text>
+<rect x="206" y="292" width="176" height="50" rx="10" class="bg"/><text x="294" y="313.875" text-anchor="middle" class="tb" style="font-size:12.5px">anti-HBs＋anti-HBc</text><text x="294" y="328.875" text-anchor="middle" class="ts" style="font-size:11px">感染過、已痊癒</text>
+<rect x="398" y="292" width="176" height="50" rx="10" class="bw"/><text x="486" y="313.875" text-anchor="middle" class="tb" style="font-size:12.5px">只有 anti-HBc IgM</text><text x="486" y="328.875" text-anchor="middle" class="ts" style="font-size:11px">空窗期</text>
+<rect x="590" y="292" width="176" height="50" rx="10" class="br"/><text x="678" y="313.875" text-anchor="middle" class="tb" style="font-size:12.5px">HBsAg＋anti-HBc</text><text x="678" y="328.875" text-anchor="middle" class="ts" style="font-size:11px">無 anti-HBs → 慢性</text>
+<text x="390" y="362" text-anchor="middle" class="ts">曲線高低與時間是示意；慢性與否還要看 HBsAg 持續多久。</text>
+</svg>

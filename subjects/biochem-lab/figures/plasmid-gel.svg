@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" role="img" aria-label="質體在洋菜膠上的條帶：同樣大小的質體，開環跑最慢在最上面，線狀在中間，超螺旋跑最快在下面。未切質體常見開環與超螺旋兩條帶；單一切位切開後只剩線狀一條帶。上樣孔附近的訊號是染色體 DNA 殘留，膠下方一團瀰散是 RNA 殘留或降解。Ladder 是線狀 DNA，所以未切質體不能直接對 ladder 讀大小。">
+<defs><marker id="plasmi-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="plasmi-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="plasmi-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="plasmi-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="plasmi-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">同一個質體、同樣大小，三種型態</text>
+<rect x="60" y="36" width="330" height="262" rx="6" class="bp"/>
+<text x="34" y="56" text-anchor="middle" class="tb" style="font-size:18px;">−</text>
+<text x="34" y="296" text-anchor="middle" class="tb" style="font-size:18px;">+</text>
+<path d="M34 66 L34 276" class="ln" marker-end="url(#plasmi-fk)"/>
+<rect x="74" y="42" width="48" height="9" rx="2" class="fc"/>
+<text x="98" y="316" text-anchor="middle" class="tb" style="font-size:12px;">Ladder</text>
+<rect x="152" y="42" width="48" height="9" rx="2" class="fc"/>
+<text x="176" y="316" text-anchor="middle" class="tb" style="font-size:12px;">未切</text>
+<rect x="230" y="42" width="48" height="9" rx="2" class="fc"/>
+<text x="254" y="316" text-anchor="middle" class="tb" style="font-size:12px;">單切</text>
+<rect x="308" y="42" width="48" height="9" rx="2" class="fc"/>
+<text x="332" y="316" text-anchor="middle" class="tb" style="font-size:12px;">有殘留</text>
+<rect x="80" y="88" width="36" height="4" rx="2" class="fm"/>
+<rect x="80" y="112" width="36" height="4" rx="2" class="fm"/>
+<rect x="80" y="142" width="36" height="4" rx="2" class="fm"/>
+<rect x="80" y="176" width="36" height="4" rx="2" class="fm"/>
+<rect x="80" y="212" width="36" height="4" rx="2" class="fm"/>
+<rect x="80" y="246" width="36" height="4" rx="2" class="fm"/>
+<path d="M124 101 L386 101" class="lt" style="stroke-dasharray:2 5"/>
+<path d="M124 143 L386 143" class="lt" style="stroke-dasharray:2 5"/>
+<path d="M124 191 L386 191" class="lt" style="stroke-dasharray:2 5"/>
+<rect x="156" y="98" width="40" height="4" rx="2" class="fr"/>
+<rect x="156" y="188" width="40" height="8" rx="2" class="fv"/>
+<rect x="234" y="140" width="40" height="8" rx="2" class="fg"/>
+<rect x="312" y="98" width="40" height="4" rx="2" class="fr"/>
+<rect x="312" y="188" width="40" height="8" rx="2" class="fv"/>
+<rect x="310" y="58" width="44" height="10" rx="3" class="fw"/>
+<rect x="308" y="250" width="48" height="32" rx="12" class="fw" style="opacity:.45"/>
+<text x="404" y="67" class="ts">← 孔附近：染色體 DNA 殘留</text>
+<text x="404" y="271" class="ts">← 下方一團：RNA 殘留或降解</text>
+<text x="474" y="100" class="tb" style="font-size:12.5px;">開環 OC（nicked）：最慢</text>
+<text x="474" y="116" class="ts">單股有切口，鬆開成大圈</text>
+<text x="474" y="142" class="tb" style="font-size:12.5px;">線狀 L：中間</text>
+<text x="474" y="158" class="ts">單一切位切一刀就變這樣</text>
+<text x="474" y="190" class="tb" style="font-size:12.5px;">超螺旋 SC：最快</text>
+<text x="474" y="206" class="ts">纏得緊、體積小，鑽得快</text>
+<circle cx="432" cy="102" r="15" class="none" style="stroke:var(--safranin,#b8324a);stroke-width:2;stroke-dasharray:86 8"/>
+<path d="M415 144 L449 144" class="lg" style="stroke-width:3"/>
+<path d="M415 192 q6 -12 12 0 t12 0 t12 0 M415 192 q6 12 12 0 t12 0 t12 0" class="lv" style="stroke-width:2;fill:none"/>
+<rect x="404" y="284" width="362" height="38" rx="10" class="bw"/><text x="585" y="307.2" text-anchor="middle" class="tb" style="font-size:12px">未切質體不能對 ladder 讀大小：ladder 是線狀 DNA</text>
+</svg>
