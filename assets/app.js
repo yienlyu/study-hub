@@ -1824,8 +1824,11 @@
           ? esc(f.deck || "Source")
           : `Slides · p.${f.page}`
       : `Fig. ${pad2(f.n)}`;
+  // 圖檔路徑：科目資料夾內的相對路徑，或完整網址（同學上傳的照片在 Supabase）
+  const imgSrc = (subj, src) =>
+    esc(/^https?:/.test(src) ? src : `${subj.path}/${src}`);
   const slideImg = (subj, f, cls = "") =>
-    `<img class="${cls}" src="${esc(subj.path)}/${esc(f.src)}" width="${f.w || 1400}" height="${f.h || 788}" loading="lazy" decoding="async" alt="${esc(f.url ? `${f.title}（圖片來源：${f.deck || f.url}）` : `上課投影片：${f.title}（${f.deck} 第 ${f.page} 頁）`)}">`;
+    `<img class="${cls}" src="${imgSrc(subj, f.src)}" width="${f.w || 1400}" height="${f.h || 788}" loading="lazy" decoding="async" alt="${esc(f.url ? `${f.title}（圖片來源：${f.deck || f.url}）` : `上課投影片：${f.title}（${f.deck} 第 ${f.page} 頁）`)}">`;
   const slideCaption = (f) =>
     f.nosrc
       ? esc(f.caption || "")
@@ -7514,6 +7517,7 @@
         ["atlas", "Mixed ova 圖譜"],
         ["deck", "上課圖檔"],
         ["cdc", "疾管署圖譜"],
+        ["peer", "同學上傳"],
       ],
     },
   };
@@ -7604,22 +7608,72 @@
         ? "atlas"
         : it.id.startsWith("cdc-")
           ? "cdc"
-          : "deck"; // 同學 Quizlet（qz-）的玻片照併在「上課圖檔」
+          : it.id.startsWith("peer-")
+            ? "peer"
+            : "deck"; // 同學 Quizlet（qz-）的玻片照併在「上課圖檔」
   async function loadLab(subj) {
     if (subj.lab) return subj.lab;
     const d = await fetchJSON(`${subj.path}/${subj.meta.labId}`);
     // 放大檢視沿用 figzoom；nosrc：說明列不顯示出處，作答前不洩漏是哪一份圖檔
-    for (const it of [...d.station, ...d.ova])
-      subj.figById[`lab:${it.id}`] = {
-        type: "slide",
-        nosrc: true,
-        src: it.src,
-        w: it.w,
-        h: it.h,
-        title: "放大看",
-        caption: "",
-      };
+    for (const it of [...d.station, ...d.ova]) labZoomFig(subj, it);
     return (subj.lab = d);
+  }
+  const labZoomFig = (subj, it) => {
+    subj.figById[`lab:${it.id}`] = {
+      type: "slide",
+      nosrc: true,
+      src: it.src,
+      w: it.w,
+      h: it.h,
+      title: "放大看",
+      caption: "",
+    };
+  };
+  // 混合蟲卵的「同學上傳」來源：蟲卵尋寶遊戲！的照片（Supabase ova_photos，所有人可讀），進練習頁時才抓。
+  // 放在 lab.peer，不併進 lab.ova：蟲卡等頁面的「練習照片」只列老師給的圖檔。
+  // 照片上寫了學名／蟲名的會洩漏答案，逐張看過後列在這裡，不進練習（尋寶頁照常顯示）。看到 id 80 為止。
+  const OVA_PEER_SKIP = new Set([
+    32, 33, 34, 35, 36, 37, 38, 40, 53, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64,
+    74, 75, 77, 78,
+  ]);
+  async function loadOvaPeer(subj, lab) {
+    if (!Cloud.on) return (lab.peer = []);
+    // 5 分鐘內不重抓；失敗就沿用上次的，30 秒後再試
+    if (lab.peer && Date.now() < lab.peerNext) return lab.peer;
+    const base = CFG.supabaseUrl.replace(/\/+$/, "");
+    const ctl = new AbortController();
+    const timer = setTimeout(() => ctl.abort(), 5000);
+    try {
+      const res = await fetch(
+        `${base}/rest/v1/ova_photos?${qs({ select: "id,taxon,path,w,h,mag,body,name", subject: `eq.${subj.meta.id}`, order: "id", limit: 1000 })}`,
+        { headers: { apikey: CFG.supabaseAnonKey }, signal: ctl.signal },
+      );
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      lab.peer = (await res.json())
+        .filter((r) => !OVA_PEER_SKIP.has(r.id) && lab.ovaList.includes(r.taxon))
+        .map((r) => ({
+          id: `peer-${r.id}`,
+          t: [r.taxon],
+          from: ["同學上傳（蟲卵尋寶遊戲！）", r.name || "同學", r.mag]
+            .filter(Boolean)
+            .join(" · "),
+          how: r.body || "",
+          src: `${base}/storage/v1/object/public/ova-photos/${r.path.split("/").map(encodeURIComponent).join("/")}`,
+          w: r.w || 1200,
+          h: r.h || 1600,
+        }));
+      lab.peerErr = false;
+      lab.peerNext = Date.now() + 5 * 60e3;
+      for (const it of lab.peer) labZoomFig(subj, it);
+    } catch (e) {
+      console.warn("同學上傳的蟲卵照片載入失敗", e);
+      lab.peer ||= [];
+      lab.peerErr = true;
+      lab.peerNext = Date.now() + 30e3;
+    } finally {
+      clearTimeout(timer);
+    }
+    return lab.peer;
   }
   // 中文名「滿洲泥螺（中華肝吸蟲第一中間宿主）」→ 括號說明換行、字小一號
   const labZh = (zh) =>
@@ -8297,11 +8351,19 @@
     const M = LAB_MODE[mode];
     const missKey = `sh:${sid}:lab-miss`;
     const miss = new Set(store.get(missKey, []));
-    const all = lab[mode];
+    let all = lab[mode];
+    if (mode === "ova") {
+      const h0 = location.hash;
+      const peer = await loadOvaPeer(subj, lab);
+      if (location.hash !== h0) return; // 等待時已經換頁
+      all = [...all, ...peer];
+    }
     const g = q.g || "";
-    // 圖檔來源（可複選）：src＝逗號分隔；空的＝預設，老師給的（上課圖檔／考古／Mixed ova 圖譜），疾管署圖譜要另外勾
+    // 圖檔來源（可複選）：src＝逗號分隔；空的＝預設，老師給的（上課圖檔／考古／Mixed ova 圖譜），疾管署圖譜、同學上傳要另外勾
     const srcKeysAll = M.srcs.map(([k]) => k);
-    const srcDef = srcKeysAll.filter((k) => k !== "cdc");
+    const srcDef = srcKeysAll.filter(
+      (k) => k !== "cdc" && k !== "peer",
+    );
     const srcParse = (v) => {
       const xs = (v || "").split(",").filter((k) => srcKeysAll.includes(k));
       return xs.length ? srcKeysAll.filter((k) => xs.includes(k)) : srcDef;
@@ -8403,7 +8465,7 @@
             })
             .join(
               "",
-            )}</div><p class="muted lab-qt-note">預設只勾老師給的圖檔（上課圖檔、考古照片${mode === "ova" ? "、Mixed ova 圖譜" : ""}），和考試最接近。疾管署圖譜（衛生福利部疾病管制署《人體腸道寄生蟲圖譜》${mode === "station" ? "《人體血液寄生蟲圖譜》" : ""}，只收會考的種類）和考試的玻片、標本不一定長得一樣，想多練再勾。</p></div>
+            )}</div><p class="muted lab-qt-note">預設只勾老師給的圖檔（上課圖檔、考古照片${mode === "ova" ? "、Mixed ova 圖譜" : ""}），和考試最接近。疾管署圖譜（衛生福利部疾病管制署《人體腸道寄生蟲圖譜》${mode === "station" ? "《人體血液寄生蟲圖譜》" : ""}，只收會考的種類）和考試的玻片、標本不一定長得一樣，想多練再勾。${mode === "ova" ? `「同學上傳」是大家放在<a href="#/s/${sid}/sheet/ovabook">蟲卵尋寶遊戲！</a>的練習玻片照，答案是上傳者自己判斷的，可能有誤；照片上寫了學名的不會出現。${lab.peerErr ? "<b>（這次載入失敗，稍後重新整理再試）</b>" : ""}` : ""}</p></div>
           <div class="lab-filter"><span class="eyebrow">大小提示</span><div class="chips">${chip("sz", "", "顯示")}${chip("sz", "0", "不顯示")}</div><p class="muted lab-qt-note">照片看不出實際大小，作答時在照片上方標出${mode === "ova" ? "蟲卵的長 × 寬（μm）；下面的學名表附等比例大小圖" : "標本的實際大小（蟲體 cm／mm、原蟲 μm）"}。考試時看得到實體標本與固定倍率，所以預設顯示；想練更難就關掉。</p></div>
           <div class="toolbar" style="margin-top:6px">
             ${
@@ -8716,7 +8778,7 @@
         ${
           edit
             ? `<div class="ovb-pv"><img src="${esc(url(row.path))}" alt=""></div>`
-            : `<label class="ovb-f"><span>照片</span><input class="input" type="file" name="file" accept="image/*" required></label><div class="ovb-pv" hidden></div>`
+            : `<label class="ovb-f"><span>照片</span><input class="input" type="file" name="file" accept="image/*" required><span class="muted small">照片會進混合蟲卵圖片練習，請不要在照片上寫學名或蟲名</span></label><div class="ovb-pv" hidden></div>`
         }
         <fieldset class="ovb-f"><legend>放大倍率</legend><div class="chips">${OVA_MAGS.map(
           (x) =>
@@ -8819,6 +8881,7 @@
             }
             rows.set(data.id, data);
           }
+          lab.peerNext = 0; // 圖片練習的「同學上傳」下次重抓
           closeDlg();
           paint();
           paintMe();
@@ -9182,6 +9245,7 @@
           })
           .join("")}</ul>
         <p class="muted lab-from">${it.stage ? `${esc(it.stage)} · ` : ""}出處：${esc(it.from)}</p>
+        ${it.id.startsWith("peer-") ? `<p class="muted lab-from">${it.how ? `上傳者的判斷方式：${esc(it.how.split(/\n+/).map((l) => l.trim()).filter(Boolean).join("；"))}。` : ""}答案是同學自己判斷的，可能有誤。<a href="#/s/${sid}/sheet/ovabook?${qs({ t: ts[0] })}">到蟲卵尋寶遊戲！看這種卵</a></p>` : ""}
         ${mode === "station" ? tipHTML(ts[0], r) : ovaTipHTML(ts, r)}
       </div>`;
     };
@@ -9253,7 +9317,7 @@
           <p class="q-stem">${stem}</p>
           ${q.sz === "0" ? "" : labSizeHint(lab, it)}
           <div class="lab-split">
-          <button type="button" class="lab-photo" data-zoom="lab:${esc(it.id)}" aria-label="放大照片"><img src="${esc(subj.path)}/${esc(it.src)}" width="${it.w}" height="${it.h}" alt="第 ${S.i + 1} 張練習照片" decoding="async"></button>
+          <button type="button" class="lab-photo" data-zoom="lab:${esc(it.id)}" aria-label="放大照片"><img src="${imgSrc(subj, it.src)}" width="${it.w}" height="${it.h}" alt="第 ${S.i + 1} 張練習照片" decoding="async"></button>
           <form class="lab-form" autocomplete="off">
             ${
               mc && nameStep
@@ -9468,7 +9532,7 @@
             ? `<div class="lab-miss-grid" data-sid="${esc(sid)}">${bad
                 .map((it) => {
                   const r = S.res[pool.indexOf(it)];
-                  return `<article class="card lab-miss"><button type="button" class="lab-photo sm" data-zoom="lab:${esc(it.id)}" aria-label="放大照片"><img src="${esc(subj.path)}/${esc(it.src)}" width="${it.w}" height="${it.h}" alt="答錯的照片" loading="lazy" decoding="async"></button>
+                  return `<article class="card lab-miss"><button type="button" class="lab-photo sm" data-zoom="lab:${esc(it.id)}" aria-label="放大照片"><img src="${imgSrc(subj, it.src)}" width="${it.w}" height="${it.h}" alt="答錯的照片" loading="lazy" decoding="async"></button>
                   <div>${labTaxa(lab, it)
                     .map(
                       (tid, k) =>
@@ -10120,15 +10184,20 @@
     for (const e of recentLog)
       if (labRe.test(e[2]) && byId[e[1]]?.meta.labId && !labs[e[1]])
         labs[e[1]] = await loadLab(byId[e[1]]).catch(() => null);
+    for (const e of recentLog)
+      if (/^ova:peer-/.test(e[2]) && labs[e[1]])
+        await loadOvaPeer(byId[e[1]], labs[e[1]]);
     const recent = recentLog
       .map((e) => {
         const s = byId[e[1]];
         const lm = e[2].match(labRe);
         if (lm) {
           const lab = labs[e[1]];
-          const it = lab?.[lm[1] === "ova" ? "ova" : "station"].find(
-            (x) => x.id === lm[2],
-          );
+          const it = (
+            lm[1] === "ova"
+              ? [...(lab?.ova || []), ...(lab?.peer || [])]
+              : lab?.station || []
+          ).find((x) => x.id === lm[2]);
           const names = it
             ? labTaxa(lab, it)
                 .map((t) => lab.taxa[t].sci)
