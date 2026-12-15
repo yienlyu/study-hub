@@ -1725,5 +1725,15 @@
   "url": "https://www.youtube.com/watch?v=dUYIUFlsEJ8",
   "w": 1400,
   "h": 881
+ },
+ {
+  "id": "ambisense-rna",
+  "chapter": "filo-reo-bunya-arena",
+  "title": "雙極性（ambisense）RNA：兩個方向都做得出蛋白",
+  "topics": [
+   "Bunyaviridae, Arenaviridae, Filoviridae, and GI Tract Viral Infection"
+  ],
+  "keywords": "ambisense 雙極性 arenavirus 沙狀病毒 Lassa LCMV Phlebovirus S segment N protein glycoprotein antigenome genome hairpin 髮夾 transcription replication",
+  "caption": "同一條 S 股上有兩個方向相反的基因：<strong>N</strong> 直接從 genome 轉錄；<strong>醣蛋白（GP）</strong>要<strong>先複製出 antigenome，再轉錄</strong>。(+) 向的區段也<strong>不能直接轉譯</strong>，一定要先有 mRNA。"
  }
 ]

@@ -3201,7 +3201,7 @@
   "answer": [
    "B"
   ],
-  "explain": "棘阿米巴角膜炎（Acanthamoeba keratitis）由棘阿米巴（Acanthamoeba spp.）感染導致。幾種阿米巴與它們造成的疾病如下表所示：寄生蟲疾病症狀棘阿米巴 Acanthamoeba spp. 肉芽腫阿米巴腦膜炎（GAE） CNS 局部病變，原發感染部位會有肉芽腫反應痢疾阿米巴 Entamoeba histolytica 阿米巴症（Amebiasis）下痢、赤痢、腹痛、絞痛、裡急後重迪斯帕阿米巴 Entamoeba dispar 無無症狀福氏內格里阿米巴 Naegleria fowleri 原發性阿米巴腦膜腦炎（PAM）嚴重前頭痛、發燒、噁心、嘔吐、頸部僵直、全身癲癇、 Kernig’s sign",
+  "explain": "棘阿米巴角膜炎（Acanthamoeba keratitis）由棘阿米巴（*Acanthamoeba* spp.）感染導致，不是痢疾阿米巴 → 選 (B)。幾種阿米巴與它們造成的疾病如下表所示：\n\n| 寄生蟲 | 疾病 | 症狀 |\n|---|---|---|\n| 棘阿米巴 *Acanthamoeba* spp. | 肉芽腫阿米巴腦膜炎（GAE） | CNS 局部病變，原發感染部位會有肉芽腫反應 |\n| 痢疾阿米巴 *Entamoeba histolytica* | 阿米巴症（Amebiasis） | 下痢、赤痢、腹痛、絞痛、裡急後重 |\n| 迪斯帕阿米巴 *Entamoeba dispar* | 無 | 無症狀 |\n| 福氏內格里阿米巴 *Naegleria fowleri* | 原發性阿米巴腦膜腦炎（PAM） | 嚴重前頭痛、發燒、噁心、嘔吐、頸部僵直、全身癲癇、Kernig’s sign |",
   "topics": [
    "阿米巴與腸腔道原蟲"
   ],
@@ -3405,7 +3405,7 @@
   "answer": [
    "D"
   ],
-  "explain": "內臟型利什曼原蟲是造成黑熱病而非黑水熱，且黑熱病要潛伏兩週到十八個月才會發病其餘比較列如下表： Trypanosoma cruzi Leishmania infantum 傳播方式後位傳播：錐椿吸血時讓存於糞便的後循環期錐蟲體從傷口進入人體白蛉吸血時將口部的前鞭毛體傳入人體急性期特徵 Chagoma、Romaña’s sign 有潛伏期躲避宿主免疫抑制 C3b 和 C4b、負向調控 Th1C4b、負向調控 Th1：感染樹狀細胞以降低 IL 6、IL-12、TNF α、CD40 住在巨噬細胞內躲避宿主免疫系統識別、負向調控 Th1 感染型 Metacyclic trypomastigote promastigote 〔註〕Leishmania infantum 是一種內臟型利什曼原蟲。",
+  "explain": "內臟型利什曼原蟲是造成黑熱病而非黑水熱，且黑熱病要潛伏兩週到十八個月才會發病。其餘比較如下表：\n\n| | *Trypanosoma cruzi* | *Leishmania infantum* |\n|---|---|---|\n| 傳播方式 | 後位傳播：錐椿吸血時，讓存於糞便的後循環期錐蟲體從傷口進入人體 | 白蛉吸血時將口部的前鞭毛體傳入人體 |\n| 急性期特徵 | Chagoma、Romaña’s sign | 有潛伏期 |\n| 躲避宿主免疫 | 抑制 C3b 和 C4b；負向調控 Th1：感染樹狀細胞以降低 IL-6、IL-12、TNF-α、CD40 | 住在巨噬細胞內躲避宿主免疫系統識別、負向調控 Th1 |\n| 感染型 | Metacyclic trypomastigote | Promastigote |\n\n〔註〕*Leishmania infantum* 是一種內臟型利什曼原蟲。",
   "topics": [
    "血液鞭毛蟲"
   ],

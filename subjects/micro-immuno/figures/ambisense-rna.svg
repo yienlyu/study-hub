@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 474" role="img" aria-label="雙極性（ambisense）RNA 示意圖，以沙狀病毒的 S 股為例。基因體 3′ 端半段是 N 基因、負向，可以直接當模板轉錄出 N mRNA，做出 N protein。5′ 端半段是醣蛋白 GP 基因、正向，要先複製出互補的 antigenome，這一段變成負向，才能當模板轉錄出 GP mRNA，做出醣蛋白。兩個基因中間是髮夾結構。">
+<defs><marker id="ambise-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="ambise-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="ambise-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="ambise-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="ambise-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">沙狀病毒 S 股：一條 RNA，兩個方向相反的基因</text>
+<rect x="185" y="38" width="160" height="32" rx="10" class="bv"/><text x="265" y="58.375" text-anchor="middle" class="tb" style="font-size:12.5px">N protein（核蛋白）</text>
+<path d="M265 112 L265 73" class="lv" marker-end="url(#ambise-fv)"/>
+<text x="275" y="97" class="ts">轉譯</text>
+<path d="M150 120 L380 120" class="lv" style="stroke-width:3"/>
+<text x="142" y="125" text-anchor="end" class="tb">5′</text>
+<text x="388" y="125" class="tb">3′</text>
+<text x="414" y="125" class="tb">N mRNA（+）</text>
+<path d="M265 178 L265 128" class="lv" marker-end="url(#ambise-fv)"/>
+<text x="275" y="157" class="tv">① 直接轉錄</text>
+<path d="M128 197 L692 197" class="ln"/>
+<g class="hot" data-tip="&lt;b&gt;(−) 向&lt;/b&gt;的區段可以直接當模板，轉錄出 mRNA。" data-label="N 基因：(−) 向"><rect x="150" y="180" width="230" height="34" rx="10" class="bv"/><text x="265" y="201.375" text-anchor="middle" class="tb" style="font-size:12.5px">N 基因：(−) 向</text></g>
+<g class="hot" data-tip="雖然是 &lt;b&gt;(+) 向&lt;/b&gt;，&lt;b&gt;仍不能直接轉譯&lt;/b&gt;：要先複製成 antigenome，再轉錄出 mRNA。" data-label="GP 基因：(+) 向"><rect x="440" y="180" width="230" height="34" rx="10" class="bx"/><text x="555" y="201.375" text-anchor="middle" class="tb" style="font-size:12.5px">GP 基因：(+) 向</text></g>
+<text x="122" y="202" text-anchor="end" class="tb">3′</text>
+<text x="698" y="202" class="tb">5′</text>
+<text x="14" y="194" class="tb">Genome</text>
+<text x="14" y="210" class="ts">病毒帶進來的</text>
+<path d="M406 197 V179 a8 8 0 1 1 8 0 V197" class="lr"/>
+<path d="M406 281 V263 a8 8 0 1 1 8 0 V281" class="lr"/>
+<text x="410" y="158" text-anchor="middle" class="ts tr">髮夾 hairpin</text>
+<path d="M555 216 L555 262" class="lr" marker-end="url(#ambise-fr)"/>
+<text x="565" y="243" class="tr">② 先複製</text>
+<path d="M128 281 L692 281" class="ln"/>
+<g class="hot" data-tip="這一段在 antigenome 上是 (+) 向，不當 mRNA 的模板；它用來再複製出新的 genome。" data-label="N 區段：(+) 向"><rect x="150" y="264" width="230" height="34" rx="10" class="bx"/><text x="265" y="285.375" text-anchor="middle" class="tb" style="font-size:12.5px">N 區段：(+) 向</text></g>
+<g class="hot" data-tip="複製後變成 &lt;b&gt;(−) 向&lt;/b&gt;，才能當模板轉錄出 GP mRNA。" data-label="GP 區段：(−) 向"><rect x="440" y="264" width="230" height="34" rx="10" class="br"/><text x="555" y="285.375" text-anchor="middle" class="tb" style="font-size:12.5px">GP 區段：(−) 向</text></g>
+<text x="122" y="286" text-anchor="end" class="tb">5′</text>
+<text x="698" y="286" class="tb">3′</text>
+<text x="14" y="278" class="tb">Antigenome</text>
+<text x="14" y="294" class="ts">互補的全長</text>
+<path d="M555 300 L555 344" class="lr" marker-end="url(#ambise-fr)"/>
+<text x="565" y="326" class="tr">③ 再轉錄</text>
+<path d="M440 354 L670 354" class="lr" style="stroke-width:3"/>
+<text x="432" y="359" text-anchor="end" class="tb">3′</text>
+<text x="678" y="359" class="tb">5′</text>
+<text x="410" y="359" text-anchor="end" class="tb">GP mRNA（+）</text>
+<path d="M555 362 L555 390" class="lr" marker-end="url(#ambise-fr)"/>
+<text x="565" y="380" class="ts">轉譯</text>
+<rect x="475" y="392" width="160" height="32" rx="10" class="br"/><text x="555" y="412.375" text-anchor="middle" class="tb" style="font-size:12.5px">GP（醣蛋白）</text>
+<rect x="14" y="380" width="400" height="78" rx="10" class="bp"/><text x="214" y="408.375" text-anchor="middle" class="tb" style="font-size:12.5px">判斷口訣：(−) 向的區段才能當 mRNA 的模板</text><text x="214" y="423.375" text-anchor="middle" class="ts" style="font-size:11px">一般 (−) 股病毒：只有 genome 能轉錄出 mRNA</text><text x="214" y="438.375" text-anchor="middle" class="ts" style="font-size:11px">雙極性病毒：genome 和 antigenome 都能轉錄出 mRNA</text>
+</svg>

@@ -6193,7 +6193,7 @@
       }
     ],
     "answer": ["E"],
-    "explain": "（113 考古組詳解）\nNorovirus 屬 Calicviridae，和 HEV 同為無套膜，(＋) ssRNA 病毒，icosahedra caspid，兩者形態上相似(參考老師 PPT 第 71 頁)，因此答案選(E)\n＊比較表格＊科 套膜 核酸諾羅病毒 Calicviridae － (＋) RNA輪狀病毒 Reoviridae － (＋/－) dsRNA HAV Picornaviridae － (－) ssRNA HBV Hepadnaviridae ＋ Partial double strand DNA HDV 擬病毒(Viroid-like) － (－) ssRNA HEV Calicvirus-like － (＋) RNA (過去曾屬於 Calicviridae)",
+    "explain": "（113 考古組詳解）\nNorovirus 屬 Caliciviridae，和 HEV 同為無套膜、(＋) ssRNA 病毒，icosahedral capsid，兩者形態上相似（參考老師 PPT 第 71 頁），因此答案選 (E)。\n\n**比較表格**\n\n| 病毒 | 科 | 套膜 | 核酸 |\n|---|---|---|---|\n| **諾羅病毒（Norovirus）** | Caliciviridae | － | (＋) ssRNA |\n| 輪狀病毒（Rotavirus） | Reoviridae | － | (＋/－) dsRNA |\n| HAV | Picornaviridae | － | **(＋) ssRNA** ※1 |\n| HBV | Hepadnaviridae | ＋ | Partial double strand DNA |\n| HDV | 擬病毒（Viroid-like） | ＋（借 HBV 的 HBsAg）※2 | (－) ssRNA |\n| **HEV** | Calicivirus-like（過去曾屬於 Caliciviridae） | － | (＋) ssRNA |\n\n⚠️ 考古組原表有兩格已更正：\n- ※1 HAV 原表寫 (－) ssRNA；Picornaviridae 是 **(＋) ssRNA**。\n- ※2 HDV 原表寫無套膜；HDV 的 RNA 本身像 viroid，但完整病毒顆粒外面包著 **HBV 提供的 HBsAg 套膜**，所以要靠 HBV 才能傳播。",
     "topics": [
       "Bunyaviridae, Arenaviridae, Filoviridae, and GI Tract Viral Infection"
     ],
