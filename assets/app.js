@@ -8485,7 +8485,7 @@
             })
             .join(
               "",
-            )}</div><p class="muted lab-qt-note">預設只勾老師給的圖檔（上課圖檔、考古照片${mode === "ova" ? "、Mixed ova 圖譜" : ""}），和考試最接近。疾管署圖譜（衛生福利部疾病管制署《人體腸道寄生蟲圖譜》${mode === "station" ? "《人體血液寄生蟲圖譜》" : ""}，只收會考的種類）和考試的玻片、標本不一定長得一樣，想多練再勾。${mode === "ova" ? `「同學上傳」是大家放在<a href="#/s/${sid}/sheet/ovabook">蟲卵尋寶遊戲！</a>的練習玻片照，答案是上傳者自己判斷的，可能有誤；照片上寫了學名的不會出現。${lab.peerErr ? "<b>（這次載入失敗，稍後重新整理再試）</b>" : ""}` : ""}</p></div>
+            )}</div><p class="muted lab-qt-note">預設只勾老師給的圖檔（上課圖檔、考古照片${mode === "ova" ? "、Mixed ova 圖譜" : ""}），和考試最接近。疾管署圖譜（衛生福利部疾病管制署《人體腸道寄生蟲圖譜》${mode === "station" ? "《人體血液寄生蟲圖譜》" : ""}，只收會考的種類）和考試的玻片、標本不一定長得一樣，想多練再勾。${mode === "ova" ? `「同學上傳」是大家放在<a href="#/s/${sid}/sheet/ovabook">蟲卵尋寶遊戲！</a>的練習玻片照，答案是上傳者自己判斷的，可能有誤。${lab.peerErr ? "<b>（這次載入失敗，稍後重新整理再試）</b>" : ""}` : ""}</p></div>
           <div class="lab-filter"><span class="eyebrow">大小提示</span><div class="chips">${chip("sz", "", "顯示")}${chip("sz", "0", "不顯示")}</div><p class="muted lab-qt-note">照片看不出實際大小，作答時在照片上方標出${mode === "ova" ? "蟲卵的長 × 寬（μm）；下面的學名表附等比例大小圖" : "標本的實際大小（蟲體 cm／mm、原蟲 μm）"}。考試時看得到實體標本與固定倍率，所以預設顯示；想練更難就關掉。</p></div>
           <div class="toolbar" style="margin-top:6px">
             ${
@@ -10756,8 +10756,14 @@
         const li = form.closest("li");
         for (const x of [...list.children]) if (x !== li) x.remove();
         const html = (f) => arr.filter(f).map(item).join("");
-        li.insertAdjacentHTML("beforebegin", html((m) => m.id > editing));
-        li.insertAdjacentHTML("afterend", html((m) => m.id < editing));
+        li.insertAdjacentHTML(
+          "beforebegin",
+          html((m) => m.id > editing),
+        );
+        li.insertAdjacentHTML(
+          "afterend",
+          html((m) => m.id < editing),
+        );
       } else
         list.innerHTML = arr.length
           ? arr.map(item).join("")
