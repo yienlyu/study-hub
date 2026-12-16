@@ -34,15 +34,15 @@
 
 ## 4. 致病性 _E. coli_（大腸桿菌） ⭐⭐⭐
 
-| 型              | 疾病                                | 黏附（adhesion）                         | 毒素 / 機制                                                                               | 關鍵字            |
-| --------------- | ----------------------------------- | ---------------------------- | ----------------------------------------------------------------------------------------- | ----------------- |
-| **UPEC**        | **UTI（90%）**、腎盂腎炎（pyelonephritis）            | **P pili**、AAF、Dr fimbriae | Hemolysin                                                                                 | 泌尿道            |
-| **ETEC**（enterotoxigenic E. coli，產腸毒素型）        | **旅行者腹瀉**、水瀉、**不發燒**    | CFA/I–III                    | **LT（heat-labile，≈ cholera toxin，↑cAMP）**、**ST（heat-stable，↑cGMP）**               | 不破壞腸細胞      |
+| 型                                                                                      | 疾病                                                                               | 黏附（adhesion）             | 毒素 / 機制                                                                               | 關鍵字            |
+| --------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- | ---------------------------- | ----------------------------------------------------------------------------------------- | ----------------- |
+| **UPEC**                                                                                | **UTI（90%）**、腎盂腎炎（pyelonephritis）                                         | **P pili**、AAF、Dr fimbriae | Hemolysin                                                                                 | 泌尿道            |
+| **ETEC**（enterotoxigenic E. coli，產腸毒素型）                                         | **旅行者腹瀉**、水瀉、**不發燒**                                                   | CFA/I–III                    | **LT（heat-labile，≈ cholera toxin，↑cAMP）**、**ST（heat-stable，↑cGMP）**               | 不破壞腸細胞      |
 | **EHEC（enterohemorrhagic E. coli，腸出血型） / STEC**（Shiga toxin-producing E. coli） | **血便、出血性結腸炎、HUS**（hemolytic uremic syndrome，溶血性尿毒症候群）、無發燒 | BFP、**intimin–Tir**         | **Shiga toxin（Stx1/2 = verocytotoxin）**：B 接 **Gb3**、A 切 **60S rRNA** → 抑制蛋白合成 | **O157:H7**、牛肉 |
-| **EPEC**（enteropathogenic E. coli，腸致病型）        | 嬰兒水瀉                            | BFP、intimin（同 EHEC）      | **無 Shiga toxin**；attaching & effacing                                                  | 不破壞 / 不侵入   |
-| **EIEC**（enteroinvasive E. coli，腸侵襲型）        | 類志賀菌痢、高燒                    | invasive plasmid antigens    | hemolysin                                                                                 | 侵入              |
-| **EAEC**（enteroaggregative E. coli，腸聚集型）        | 孩童水瀉、無發燒                    | AAF                          | EAST（類 STa）                                                                            | 聚集              |
-| **AIEC**（adherent-invasive E. coli）        | 與 **Crohn's disease** 相關         | —                            | 胞內繁殖                                                                                  | —                 |
+| **EPEC**（enteropathogenic E. coli，腸致病型）                                          | 嬰兒水瀉                                                                           | BFP、intimin（同 EHEC）      | **無 Shiga toxin**；attaching & effacing                                                  | 不破壞 / 不侵入   |
+| **EIEC**（enteroinvasive E. coli，腸侵襲型）                                            | 類志賀菌痢、高燒                                                                   | invasive plasmid antigens    | hemolysin                                                                                 | 侵入              |
+| **EAEC**（enteroaggregative E. coli，腸聚集型）                                         | 孩童水瀉、無發燒                                                                   | AAF                          | EAST（類 STa）                                                                            | 聚集              |
+| **AIEC**（adherent-invasive E. coli）                                                   | 與 **Crohn's disease** 相關                                                        | —                            | 胞內繁殖                                                                                  | —                 |
 
 <div data-fig="ecoli-pathotypes"></div>
 
@@ -76,7 +76,7 @@
   - Bubonic（淋巴腺，50–75%）、Septicemic（~100%）、**Pneumonic（人傳人飛沫（droplet），~100%）**；streptomycin；無有效疫苗。
 - **Y. enterocolitica**：**4°C 可生長（cold enrichment）** → 冰箱食物；小腸結腸炎、**假性闌尾炎**（pseudoappendicitis）、reactive arthritis。
 
-## ✍️ 我的上課筆記
+## ✍️ 上課筆記
 
 - **p.2 G(−) 桿菌總表**：「**細菌造成疾病是因為有 exotoxin**」；_Pseudomonas_ **好氧**（aerobic） → 住 **skin and lung（氧氣充足）**；腸道裡沒有氧 → 腸桿菌科、弧菌都是兼性厭氧，彎曲桿菌、幽門桿菌微厭氧，_B. fragilis_ 絕對厭氧。
 - **p.6 腸桿菌科特徵**：★ **Oxidase (−)：只有腸桿菌科是 negative**（對照 _Vibrio_ oxidase (+)）。乳糖不發酵表：_Salmonella_（motile +）、_Proteus mirabilis_（手寫 **H₂S +**）、_Shigella_（motile −）、_Y. enterocolitica_（手寫 **H₂S −**）；_Salmonella_、_Shigella_ 被框起來。
@@ -91,18 +91,19 @@
 === slides ===
 
 # 上課重點
+
 > ✅ 2026/10/16 上課（鍾筱菁）上到 _Yersinia_ 開頭；**10/22 颱風假改同步遠距**（「腸桿菌及弧菌-2」）上完 _Yersinia_、_Klebsiella_、_Proteus_ 與弧菌。以下依講義「腸桿菌及弧菌.pptx」整理；兩次錄影重點在本頁最後。弧菌部分也收在「Neisseria、Helicobacter、Pseudomonas、Vibrio」章。
 
 ## 開場與總論
 
-| 主題         | slides 重點                                                                                        |
-| ------------ | -------------------------------------------------------------------------------------------------- |
-| G− 桿菌      | 拉肚子、發燒、肚子痛；腸道裡沒有氧                                                                 |
-| 腸道菌相（microbiota）     | 菌相失衡與過敏、感冒、肥胖、自體免疫有關；微生物刺激免疫可抗癌；菌相與 COVID-19                    |
-| 腸桿菌科特徵 | **兼性厭氧**；**catalase (+)、oxidase (−)**；**發酵葡萄糖**                                        |
-| 培養         | **MacConkey agar**（膽鹽抑制 G+；乳糖發酵（lactose fermentation））；**Hektoen enteric agar**（_Salmonella_、_Shigella_）  |
-| 毒力 I       | **LPS = 內毒素**，**lipid A** 有毒性 → **DIC**；LPS 作用：致熱、活化白血球、活化血小板與凝血、休克 |
-| 毒力 II      | 莢膜逃避吞噬；細胞內存活（_S._ Typhi）；抗原相位變異；外毒素；抗藥基因匣的基因轉移                 |
+| 主題                   | slides 重點                                                                                                               |
+| ---------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| G− 桿菌                | 拉肚子、發燒、肚子痛；腸道裡沒有氧                                                                                        |
+| 腸道菌相（microbiota） | 菌相失衡與過敏、感冒、肥胖、自體免疫有關；微生物刺激免疫可抗癌；菌相與 COVID-19                                           |
+| 腸桿菌科特徵           | **兼性厭氧**；**catalase (+)、oxidase (−)**；**發酵葡萄糖**                                                               |
+| 培養                   | **MacConkey agar**（膽鹽抑制 G+；乳糖發酵（lactose fermentation））；**Hektoen enteric agar**（_Salmonella_、_Shigella_） |
+| 毒力 I                 | **LPS = 內毒素**，**lipid A** 有毒性 → **DIC**；LPS 作用：致熱、活化白血球、活化血小板與凝血、休克                        |
+| 毒力 II                | 莢膜逃避吞噬；細胞內存活（_S._ Typhi）；抗原相位變異；外毒素；抗藥基因匣的基因轉移                                        |
 
 ## _Escherichia coli_
 
@@ -119,14 +120,14 @@
 
 ## _Salmonella_
 
-| 項目         | slides 重點                                                                                                          |
-| ------------ | -------------------------------------------------------------------------------------------------------------------- |
-| 血清型       | 超過 2,500 種；**O（菌體）、Vi（莢膜）、H（鞭毛）**；O 抗原分 A、B、C1、C2、D、E 群                                  |
-| Vi 抗原      | **只有血清型 Typhi 有**，可作為疫苗抗原（Typhi = O9,12 : H:d : Vi）                                                  |
-| 命名         | _Salmonella enterica_ serotype Typhi → _S._ Typhi；另有 _S. bongori_、_S. subterranea_                               |
-| 毒力         | **Pathogenicity island I**：Ssps（侵入蛋白）、**type III secretion system**；**Pathogenicity island II**：細胞內存活 |
-| 感染劑量（infectious dose）     | 約 **10⁵ CFU**                                                                                                       |
-| Typhoid Mary | **健康帶原約 3%**；_S._ Typhi **人為唯一宿主**                                                                       |
+| 項目                        | slides 重點                                                                                                          |
+| --------------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| 血清型                      | 超過 2,500 種；**O（菌體）、Vi（莢膜）、H（鞭毛）**；O 抗原分 A、B、C1、C2、D、E 群                                  |
+| Vi 抗原                     | **只有血清型 Typhi 有**，可作為疫苗抗原（Typhi = O9,12 : H:d : Vi）                                                  |
+| 命名                        | _Salmonella enterica_ serotype Typhi → _S._ Typhi；另有 _S. bongori_、_S. subterranea_                               |
+| 毒力                        | **Pathogenicity island I**：Ssps（侵入蛋白）、**type III secretion system**；**Pathogenicity island II**：細胞內存活 |
+| 感染劑量（infectious dose） | 約 **10⁵ CFU**                                                                                                       |
+| Typhoid Mary                | **健康帶原約 3%**；_S._ Typhi **人為唯一宿主**                                                                       |
 
 ## _Shigella_
 
@@ -140,27 +141,27 @@
 
 ## _Yersinia_（耶氏桿菌）
 
-| 項目                | slides 重點                                                                                                                                                                           |
-| ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 特性                | G−、兼性厭氧；發酵；oxidase (−)；抵抗吞噬殺菌；**type III secretion system**：YopH、YopE、YopJ/P                                                                                      |
+| 項目                | slides 重點                                                                                                                                                                                       |
+| ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 特性                | G−、兼性厭氧；發酵；oxidase (−)；抵抗吞噬殺菌；**type III secretion system**：YopH、YopE、YopJ/P                                                                                                  |
 | _Y. pestis_         | 都市型與森林型鼠疫；人畜共通（zoonosis）；**跳蚤**傳播（「飢餓的跳蚤」）；**F1 莢膜蛋白**（診斷用、疫苗標的）；兩個 plasmid：**f1** 基因（莢膜）、**pla**（plasminogen activator，分解 C3b、C5a） |
-| 鼠疫                | **腺鼠疫**：死亡率 50–75%，一週內死亡；**敗血型**；**肺鼠疫**（~100%）；預防性抗生素 **streptomycin、tetracycline**；**沒有有效疫苗**（WHO 不建議大規模接種）                         |
-| _Y. enterocolitica_ | 小腸結腸炎（1–2 週）、**反應性關節炎**、兒童**假性闌尾炎**；**4 °C 可生長** → 冰箱食物；**cold enrichment**                                                                           |
+| 鼠疫                | **腺鼠疫**：死亡率 50–75%，一週內死亡；**敗血型**；**肺鼠疫**（~100%）；預防性抗生素 **streptomycin、tetracycline**；**沒有有效疫苗**（WHO 不建議大規模接種）                                     |
+| _Y. enterocolitica_ | 小腸結腸炎（1–2 週）、**反應性關節炎**、兒童**假性闌尾炎**；**4 °C 可生長** → 冰箱食物；**cold enrichment**                                                                                       |
 
 ## 其他腸桿菌
 
-| 菌                      | slides 重點                                                                                                                                                |
-| ----------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 菌                      | slides 重點                                                                                                                                                                 |
+| ----------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | _Klebsiella pneumoniae_ | G−、不會動、**厚莢膜**、乳糖發酵；口、皮膚、腸道正常菌；慢性肺病、**糖尿病、酒癮**患者的**血痰肺炎**；也造成導尿管相關 UTI、膽囊炎、骨髓炎（osteomyelitis）、腦膜炎、敗血症 |
-| _Proteus mirabilis_     | **swarming（群游）**；泌尿道感染；**urease (+)** → 尿液 pH ↑ → **腎結石**                                                                                  |
+| _Proteus mirabilis_     | **swarming（群游）**；泌尿道感染；**urease (+)** → 尿液 pH ↑ → **腎結石**                                                                                                   |
 
 ## _Vibrio_（弧菌）
 
-| 項目                  | slides 重點                                                                                                                                                                                                                |
-| --------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 特性                  | **彎曲桿菌**；發酵、兼性厭氧；**有鞘的極鞭毛**、會動；**oxidase (+)**；**需要鹽**、耐鹽鹼；**TCBS（thiosulfate-citrate-bile salts-sucrose agar） agar**                                                                                                                   |
-| _V. cholerae_         | O 抗原 > 200 群，**O1 與 O139 產霍亂毒素**；O1 血清型 Inaba、Ogawa、Hikojima，生物型 Classical、El Tor；**O1 無莢膜**（non-O1 有）；**感染劑量高（> 10⁷，怕胃酸）**；**人為唯一宿主**，人傳人少見，主要經汙染的食物與水    |
-| 霍亂毒力              | **cholera toxin → ↑cAMP → 米湯樣腹瀉**；毒素基因在噬菌體 **CTXφ**；accessory cholera enterotoxin、zonula occludens toxin；**toxin-coregulated pilus（TCP）**、趨化蛋白                                                     |
+| 項目                  | slides 重點                                                                                                                                                                                                                             |
+| --------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 特性                  | **彎曲桿菌**；發酵、兼性厭氧；**有鞘的極鞭毛**、會動；**oxidase (+)**；**需要鹽**、耐鹽鹼；**TCBS（thiosulfate-citrate-bile salts-sucrose agar） agar**                                                                                 |
+| _V. cholerae_         | O 抗原 > 200 群，**O1 與 O139 產霍亂毒素**；O1 血清型 Inaba、Ogawa、Hikojima，生物型 Classical、El Tor；**O1 無莢膜**（non-O1 有）；**感染劑量高（> 10⁷，怕胃酸）**；**人為唯一宿主**，人傳人少見，主要經汙染的食物與水                 |
+| 霍亂毒力              | **cholera toxin → ↑cAMP → 米湯樣腹瀉**；毒素基因在噬菌體 **CTXφ**；accessory cholera enterotoxin、zonula occludens toxin；**toxin-coregulated pilus（TCP）**、趨化蛋白                                                                  |
 | _V. parahaemolyticus_ | 腸炎弧菌（副溶血弧菌）；生或未煮熟海鮮 → 胃腸炎；傷口感染；**Kanagawa hemolysin**（heat-stable，在人 O 型血或兔血洋菜上 β 溶血（hemolysis））；日本生魚片                                                                               |
 | _V. vulnificus_       | 創傷弧菌；美國 **90% 弧菌相關死亡**；**肝病（肝硬化（cirrhosis）、肝癌）患者死亡率高**；壞死性傷口感染（傷口接觸海水、魚刺）、**水泡性皮膚炎**；吃生蠔 → 侵襲性敗血症；毒力：**多醣莢膜**（抗吞噬）、cytolysins、proteases、collagenase |
 
@@ -236,14 +237,14 @@
 
 ## ⚠️ 陷阱整理
 
-| 容易選錯                                     | 正確                                                                                                |
-| -------------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| 容易選錯                                       | 正確                                                                                                  |
+| ---------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
 | ✗ 腸桿菌科 oxidase (+)                         | ✓ **oxidase (−)**、catalase (+)、發酵 glucose、還原 nitrate（_Vibrio_、_Pseudomonas_ 才是 oxidase +） |
 | ✗ _Salmonella_、_Shigella_ 在 MacConkey 呈粉紅 | ✓ 兩者**不發酵乳糖 → 無色**；粉紫的是 _E. coli_、_Klebsiella_、_Enterobacter_                         |
 | ✗ _Shigella_ 有鞭毛、產 H₂S                    | ✓ **_Shigella_ 無鞭毛、H₂S (−)**；_Salmonella_ 有周鞭毛、H₂S (+)                                      |
 | ✗ _Shigella_ 感染劑量很高                      | ✓ **_Shigella_ 10–100 CFU**；_Salmonella_ 約 10⁵；_V. cholerae_ > 10⁷                                 |
 | ✗ Teichoic acid 是腸桿菌抗原                   | ✓ Teichoic acid 是 **G(+)**；腸桿菌是 O（LPS）、K（莢膜；_Salmonella_ 為 Vi）、H（鞭毛）              |
-| ✗ ETEC 造成血便                                | ✓ ETEC：**旅行者水瀉、不發燒**（LT ↑cAMP、ST（heat-stable enterotoxin，耐熱腸毒素） ↑cGMP）                                                  |
+| ✗ ETEC 造成血便                                | ✓ ETEC：**旅行者水瀉、不發燒**（LT ↑cAMP、ST（heat-stable enterotoxin，耐熱腸毒素） ↑cGMP）           |
 | ✗ EPEC 產 Shiga toxin                          | ✓ **EPEC 無 Shiga toxin**；EHEC（O157:H7）才有 → HUS                                                  |
 | ✗ Shiga toxin 增加 cAMP                        | ✓ Shiga toxin **切 60S rRNA → 抑制蛋白合成**（B 次單元接 Gb3）                                        |
 | ✗ UPEC 用 BFP 黏附                             | ✓ UPEC 用 **P pili**（腎盂腎炎）；BFP 是 EPEC／EHEC                                                   |

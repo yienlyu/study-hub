@@ -144,17 +144,6 @@ _E. coli_ 表現重組蛋白：lane 1 全部蛋白（total protein）→ lane 2 
 - Marker 和樣品都**沒有往下跑**：**電極接反**、**running buffer pH 錯誤**。
 - 染色後呈色很慢或很淡：**樣品量太少**、**SDS 沒洗乾淨**。
 
-## ✍️ 我的上課筆記（W12 SDS-PAGE Gel preparation 講義手寫）
-
-- **p.4 PAGE types**：Native PAGE 旁註「**no denature**」（不變性 → 保留酵素活性）；Gradient PAGE 旁註「**濃度 gradient**」（膠濃度呈梯度）。
-- **p.6 SDS-PAGE Gel**：Stacking gel 旁註「**4% 固定**」；Resolution gel 旁註「**resolution n% 會調整**」→ 上膠一律 4%、大孔，只負責濃縮；下膠的百分比依要分離的蛋白大小調整（高 % 孔小分小蛋白、低 % 孔大分大蛋白）。
-
-## ✍️ 我的上課筆記（W14 SDS-PAGE electrophoresis 講義手寫）
-
-- **p.2 Protein Sample Buffer** 旁註「**會考！**」→ 五個成分、濃度與作用（見第 4 節）。
-- **p.3 SDS 與 β-mercaptoethanol**：旁註「雙硫鍵斷裂、**構形會改變**」（S–S → 兩個 SH）。
-- **p.6–7 染色**：畫線的是 G-250 的 **0–1 mg/mL**、**destain with water**，R-250 的 **25 ng/mL**、**destain with acetic acid**；以及 very acidic、25–50% methanol、酸性下結合 **basic amino acids（Arg、Lys、His）**。
-
 ## 百十四共筆補充（W6 蛋白質電泳）
 
 **原理補充**
