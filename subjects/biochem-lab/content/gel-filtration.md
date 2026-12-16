@@ -47,7 +47,7 @@
   3. 收集：沿管壁慢慢加 PBS，維持 3–4 cm 液面；**每 10 滴收一管，共 10 管**。
   4. 分析：
      - **Methyl orange**：各取 100 µL 讀 **OD 450 nm**。
-     - **BSA**：各取 50 µL ＋ 200 µL Bradford reagent，室溫 5 分鐘，讀 **OD 630 nm**（今年 protocol 與錄影都寫 630；Bradford 的吸收峰是 595 nm，ELISA reader 用 630 濾片，考題問 Bradford 波長仍答 595）。
+     - **BSA**：各取 50 µL ＋ 200 µL Bradford reagent，室溫 5 分鐘，讀 **OD 595 nm**（Bradford 的吸收峰；考題問 Bradford 波長答 **595**）。⚠️ 今年 protocol 兩種都有：總覽頁寫 OD 630，步驟頁與百十四共筆寫 OD 595；錄影說 ELISA reader 讀 630。
 - 收集管數：錄影說收 8、9、10 根都可以；收 n 根就再拿 n 根新管稀釋加 Bradford，共 2n 管，每管取 100 µL 進 **96 孔盤**用 ELISA reader 讀值（methyl orange 組看 450、Bradford 組看 630）。
 - 預期：**BSA 的峰在前、methyl orange 的峰在後**，兩個峰分得越開越好（作業依此給分）。
 
@@ -63,7 +63,7 @@
 | Advantages | 不受溫度、pH、離子強度影響；吸附少；沖提體積對應分子量 |
 | Applications | Desalting、純化、估分子量 |
 | 影響因素 | 流速、管柱體積與尺寸 |
-| Protocol | Sephadex G-50、1× PBS、BSA ＋ methyl orange；OD 450 ／ Bradford OD 630 |
+| Protocol | Sephadex G-50、1× PBS、BSA ＋ methyl orange；OD 450 ／ Bradford OD 595（步驟頁；總覽頁寫 630） |
 | 作業評分 | 兩峰分開一格 90 分；沒分開 88 分；與預期相反 85 分 |
 
 ## 🎙️ 上課錄影重點（陳顧中，gel filtration principle 預錄影片）
