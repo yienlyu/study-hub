@@ -6587,6 +6587,27 @@ blockquote .math-block {
   border: 1px solid var(--rule-strong);
   color: var(--ink-3);
 }
+.board-edited {
+  font-size: 0.75rem;
+  color: var(--ink-3);
+}
+.board-edit {
+  display: grid;
+  gap: 8px;
+  margin-top: 8px;
+}
+.board-edit textarea {
+  resize: vertical;
+  min-height: 72px;
+}
+.board-edit .toolbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.board-edit .spacer {
+  flex: 1;
+}
 .board-guest-row {
   display: flex;
   gap: 10px;

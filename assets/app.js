@@ -10673,6 +10673,8 @@
       return lo;
     };
     let replyTo = null;
+    // 正在編輯的留言 id；編輯中那一則的 DOM 不重畫，免得打到一半（含注音選字）被洗掉
+    let editing = null;
     let alive = true,
       ch = null,
       tick = 0,
@@ -10736,14 +10738,30 @@
         : "";
       return `<li data-id="${m.id}"${m.floor ? ` data-floor="${m.floor}"` : ""}${mine ? ' class="mine"' : ""}>
         <span class="board-av">${m.avatar ? `<img src="${esc(m.avatar)}" alt="" referrerpolicy="no-referrer" loading="lazy">` : ic("user")}</span>
-        <div><div class="board-meta">${m.floor ? `<span class="board-floor">#${m.floor}</span>` : ""}<b>${esc(m.name || "同學")}</b>${m.guest ? '<span class="board-guest">訪客</span>' : ""}<time datetime="${esc(m.created_at)}" title="${esc(new Date(m.created_at).toLocaleString("zh-TW"))}">${boardTime(m.created_at)}</time><span class="board-acts">${m.floor ? `<button type="button" class="board-act" data-reply="${m.floor}" aria-label="回覆 #${m.floor}" title="回覆">${ic("reply")}</button>` : ""}${mine ? `<button type="button" class="board-act board-del" data-del="${m.id}" aria-label="刪除這則留言" title="刪除">${ic("trash")}</button>` : ""}</span></div>
-        ${quote}<p>${linkify(m.body)}</p>${reactBar(m)}</div></li>`;
+        <div><div class="board-meta">${m.floor ? `<span class="board-floor">#${m.floor}</span>` : ""}<b>${esc(m.name || "同學")}</b>${m.guest ? '<span class="board-guest">訪客</span>' : ""}<time datetime="${esc(m.created_at)}" title="${esc(new Date(m.created_at).toLocaleString("zh-TW"))}">${boardTime(m.created_at)}</time>${m.edited_at ? `<span class="board-edited" title="${esc(new Date(m.edited_at).toLocaleString("zh-TW"))} 編輯">已編輯</span>` : ""}${
+          editing === m.id
+            ? `</div>
+        ${quote}<form class="board-edit"><textarea class="input" name="body" maxlength="500" rows="3" required aria-label="編輯留言">${esc(m.body)}</textarea>
+          <div class="toolbar"><span class="small muted board-count">${m.body.length} / 500</span><span class="spacer"></span><button class="btn sm ghost" type="button" data-edit-cancel>取消</button><button class="btn accent sm" type="submit">儲存</button></div></form></div></li>`
+            : `<span class="board-acts">${m.floor ? `<button type="button" class="board-act" data-reply="${m.floor}" aria-label="回覆 #${m.floor}" title="回覆">${ic("reply")}</button>` : ""}${mine ? `<button type="button" class="board-act" data-edit="${m.id}" aria-label="編輯這則留言" title="編輯">${ic("pen")}</button><button type="button" class="board-act board-del" data-del="${m.id}" aria-label="刪除這則留言" title="刪除">${ic("trash")}</button>` : ""}</span></div>
+        ${quote}<p>${linkify(m.body)}</p>${reactBar(m)}</div></li>`
+        }`;
     };
     const paint = () => {
       const arr = [...msgs.values()].sort((a, b) => b.id - a.id);
-      list.innerHTML = arr.length
-        ? arr.map(item).join("")
-        : `<li class="board-empty muted">還沒有人留言，來當第一個吧！</li>`;
+      if (editing && !msgs.has(editing)) editing = null; // 編輯到一半被刪掉
+      const form = editing && $(".board-edit", list);
+      if (form) {
+        // 只換掉前後的留言，編輯中那一則留在原地
+        const li = form.closest("li");
+        for (const x of [...list.children]) if (x !== li) x.remove();
+        const html = (f) => arr.filter(f).map(item).join("");
+        li.insertAdjacentHTML("beforebegin", html((m) => m.id > editing));
+        li.insertAdjacentHTML("afterend", html((m) => m.id < editing));
+      } else
+        list.innerHTML = arr.length
+          ? arr.map(item).join("")
+          : `<li class="board-empty muted">還沒有人留言，來當第一個吧！</li>`;
       if (arr.length) markBoardSeen(arr[0].id);
     };
     const paintCompose = () => {
@@ -10822,6 +10840,62 @@
         $("textarea", box)?.focus();
       }
     });
+    const setEdit = (id) => {
+      const cur = $(".board-edit", list);
+      if (id && cur && cur.body.value.trim() !== msgs.get(editing)?.body) {
+        toast("先儲存或取消正在編輯的留言");
+        return cur.body.focus();
+      }
+      editing = null;
+      paint();
+      if (!id) return;
+      editing = id;
+      paint();
+      const ta = $(".board-edit textarea", list);
+      if (!ta) return;
+      ta.focus();
+      ta.setSelectionRange(ta.value.length, ta.value.length);
+    };
+    list.addEventListener("input", (e) => {
+      const f = e.target.closest(".board-edit");
+      if (f) $(".board-count", f).textContent = `${f.body.value.length} / 500`;
+    });
+    list.addEventListener("keydown", (e) => {
+      const f = e.target.closest(".board-edit");
+      if (!f || e.isComposing) return;
+      if (e.key === "Enter" && (e.metaKey || e.ctrlKey)) f.requestSubmit();
+      else if (e.key === "Escape") {
+        e.stopPropagation(); // 只取消編輯，不關浮動面板
+        setEdit(null);
+      }
+    });
+    list.addEventListener("submit", async (e) => {
+      const f = e.target.closest(".board-edit");
+      if (!f) return;
+      e.preventDefault();
+      const id = editing,
+        body = f.body.value.trim(),
+        btn = $("button[type=submit]", f);
+      if (!body || btn.disabled) return;
+      if (body === msgs.get(id)?.body) return setEdit(null);
+      btn.disabled = true;
+      const { data, error } = await Cloud.sb.rpc("board_edit", {
+        p_id: id,
+        p_body: body,
+        p_key: msgs.get(id)?.guest ? boardKey() : null,
+      });
+      btn.disabled = false;
+      if (error)
+        return toast(
+          /board_edit|schema cache/.test(error.message)
+            ? "還沒建立編輯功能：請在 Supabase SQL Editor 執行 supabase/schema.sql 第 6 段"
+            : `儲存失敗：${error.message}`,
+        );
+      if (!data?.length) return toast("儲存失敗：找不到這則留言，或不是你留的");
+      if (msgs.has(id)) msgs.set(id, data[0]);
+      if (editing === id) setEdit(null);
+      else paint();
+    });
     const jump = (f) => {
       const li = $(`li[data-floor="${f}"]`, list);
       if (!li) return toast(`#${f} 不在目前載入的留言裡`);
@@ -10869,6 +10943,9 @@
         e.preventDefault();
         return jump(+j.dataset.jump);
       }
+      const ed = e.target.closest("[data-edit]");
+      if (ed) return setEdit(+ed.dataset.edit);
+      if (e.target.closest("[data-edit-cancel]")) return setEdit(null);
       const b = e.target.closest("[data-del]");
       if (!b) return;
       if (b.dataset.armed !== "1") {
@@ -10921,6 +10998,15 @@
           paint();
         },
       )
+        .on(
+          "postgres_changes",
+          { event: "UPDATE", schema: "public", table: "board_messages" },
+          (p) => {
+            if (!msgs.has(p.new.id)) return;
+            msgs.set(p.new.id, p.new);
+            paint();
+          },
+        )
         .on(
           "postgres_changes",
           { event: "DELETE", schema: "public", table: "board_messages" },
