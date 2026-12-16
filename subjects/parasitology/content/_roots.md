@@ -44,7 +44,7 @@
 | para- + gonimus | 旁邊 + 生殖 | Paragonimus westermani（肺吸蟲） |
 | meta- + gonimus | 之後 + 生殖 | Metagonimus yokogawai（橫川吸蟲） |
 | hetero- + -phyes | 不同 + 體形 | Heterophyes heterophyes |
-| fasciol- + hepat- | 小帶子 + 肝 | Fasciola hepatica（肝蛭） |
+| fasciol- + hepat- | 小帶子 + 肝 | Fasciola hepatica（牛羊肝吸蟲） |
 | -opsis | 看起來像 | Fasciolopsis buski（像 Fasciola 的薑片蟲） |
 | echino- + -stoma | 刺 + 口 | Echinostoma（口吸盤周圍有刺） |
 | dicro- + -coelium | 分叉 + 腔 | Dicrocoelium dendriticum（槍狀肝吸蟲） |
@@ -85,7 +85,7 @@
 | larva currens | 奔跑的幼蟲 | Strongyloides 的快速移動皮疹 |
 | pruritus ani | 肛門搔癢 | Enterobius（用肛圍擦拭法，不驗糞便） |
 | Calabar／Katayama／Mazzotti | 地名、人名 | Calabar swelling（Loa loa）、Katayama fever、Mazzotti test |
-| **-bendazole** | benzimidazole 類（抑制 β-tubulin） | mebendazole、albendazole、thiabendazole、triclabendazole（肝蛭） |
-| -quantel | praziquantel | 吸蟲、絛蟲首選（肝蛭例外） |
+| **-bendazole** | benzimidazole 類（抑制 β-tubulin） | mebendazole、albendazole、thiabendazole、triclabendazole（牛羊肝吸蟲） |
+| -quantel | praziquantel | 吸蟲、絛蟲首選（牛羊肝吸蟲例外） |
 | -mectin | ivermectin | Strongyloides、Onchocerca |
 | di- + ethyl- + carbamazine | DEC | 淋巴絲蟲 |
