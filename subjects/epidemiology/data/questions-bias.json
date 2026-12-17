@@ -1,0 +1,843 @@
+[
+ {
+  "id": "k114f-17",
+  "source": "114 期末考古",
+  "num": 17,
+  "chapter": "bias",
+  "type": "mcq",
+  "stem": "Which of the following is a result of systematic error?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Confounding"
+   },
+   {
+    "k": "B",
+    "t": "Sampling variability"
+   },
+   {
+    "k": "C",
+    "t": "Bias"
+   },
+   {
+    "k": "D",
+    "t": "Ecological fallacy"
+   },
+   {
+    "k": "E",
+    "t": "Interaction"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "講義直接寫 **systematic error＝bias**，影響效度（validity）。\n- (B) 抽樣變異是**隨機誤差**，影響信度。\n- (A) 干擾的關聯是真的存在，只是不是因果。\n- (D) 生態謬誤是把群體層級的結果推論到個人。\n- (E) 交互作用是真實的效應差異，要報告。",
+  "topics": [
+   "系統性誤差 vs 隨機誤差"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k114f-18",
+  "source": "114 期末考古",
+  "num": 18,
+  "chapter": "bias",
+  "type": "mcq",
+  "stem": "Information bias occurs when:",
+  "options": [
+   {
+    "k": "A",
+    "t": "There is an error in the measurement of exposure or outcome variables."
+   },
+   {
+    "k": "B",
+    "t": "There is an error due to systematic differences between participants and non-participants related to exposure."
+   },
+   {
+    "k": "C",
+    "t": "A lack of generalizability due to restriction."
+   },
+   {
+    "k": "D",
+    "t": "Prevalent cases instead of incident cases are used."
+   },
+   {
+    "k": "E",
+    "t": "A third variable that can distort the observed association between exposure and disease."
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "資訊偏差＝**暴露或結果量錯、分錯**，發生在資料收集階段。\n- (B) 是選樣偏差。\n- (C) 是外在效度（外推性）的問題。\n- (D) 是盛行病例–發生病例偏差，屬於選樣偏差。\n- (E) 是干擾。",
+  "topics": [
+   "資訊偏差"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k114f-19",
+  "source": "114 期末考古",
+  "num": 19,
+  "chapter": "bias",
+  "type": "mcq",
+  "stem": "Selection bias occurs when:",
+  "options": [
+   {
+    "k": "A",
+    "t": "The statistical power is limited due to small sample size."
+   },
+   {
+    "k": "B",
+    "t": "A third variable that can distort the observed association between exposure and disease."
+   },
+   {
+    "k": "C",
+    "t": "There is an error in the measurement of exposure or outcome variables."
+   },
+   {
+    "k": "D",
+    "t": "There is an error due to systematic differences between participants and non-participants related to exposure."
+   },
+   {
+    "k": "E",
+    "t": "There is an error when classifying a continuous variable as a categorical variable."
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "選樣偏差＝**參與者和未參與者有系統性差異**，問題在「誰進到研究裡」。\n- (A) 樣本小是隨機誤差。\n- (B) 是干擾。\n- (C)(E) 是測量或分類的問題，屬於資訊偏差。",
+  "topics": [
+   "選樣偏差"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k114f-20",
+  "source": "114 期末考古",
+  "num": 20,
+  "chapter": "bias",
+  "type": "mcq",
+  "stem": "A case-control study assessed the association between lifestyle factors and chronic kidney disease. The researcher recruited patients with chronic kidney disease who visited the Taipei Medical University Hospital clinic and recruited healthy controls from the people who participated in community health examinations in the Xinyi District. What potential bias may occur if there is a systematic difference in source population among cases and controls?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Loss-to follow up bias"
+   },
+   {
+    "k": "B",
+    "t": "Self-selection bias"
+   },
+   {
+    "k": "C",
+    "t": "Healthy worker effect"
+   },
+   {
+    "k": "D",
+    "t": "Berkson's bias"
+   },
+   {
+    "k": "E",
+    "t": "Non-response bias"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "病例來自**醫院**、對照來自**社區**，兩組的來源族群不同，是和就醫、住院機率有關的選樣偏差 → **Berkson's bias**。講義的改善方法：病例和對照從**同一個來源族群**找。\n- (A) 失訪是世代研究的問題。\n- (B) 社區健檢確實是自願參加，但題目問的是「來源族群不同」。\n- (C) 健康工人效應是在職者比一般人健康。\n- (E) 題目沒有提到拒絕參加的人。",
+  "topics": [
+   "Berkson's bias",
+   "選樣偏差"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k114f-36",
+  "source": "114 期末考古",
+  "num": 36,
+  "chapter": "bias",
+  "type": "short",
+  "stem": "A case-control study (50 cases and 200 controls) examined the association between opioid use during pregnancy and birth defects. Based on self-report, opioid use was reported by 10 cases and 20 controls. Due to social stigma, 10% of cases who reported no opioid use were actually opioid users (i.e., exposure was underreported among cases), whereas no misclassification occurred among controls. Calculate the OBSERVED and TRUE odds ratio (ORs) and state the TYPE OF MISCLASSIFICATION and the DIRECTION OF BIAS.\n\n| Observed | Birth defects | No birth defects |\n|---|---|---|\n| Opioid use | 10 | 20 |\n| No opioid use |  |  |\n| Total | 50 | 200 |",
+  "options": [],
+  "answer": [],
+  "answerText": "Observed OR＝2.250；True OR＝3.500；有差異性錯分（differential）；趨零偏差（towards the null），低估",
+  "explain": "**觀察值**：病例未用藥 50 − 10＝40；對照未用藥 200 − 20＝180。\nObserved OR＝(10 × 180) ÷ (20 × 40)＝**2.250**\n\n**真值**：自述未用藥的 40 名病例中有 10%＝**4 人**其實有用藥，搬過去 → 病例 14、36；對照不變 20、180。\nTrue OR＝(14 × 180) ÷ (20 × 36)＝**3.500**\n\n- **類型**：只有病例漏報、對照沒有 → 錯分和疾病狀態有關 → **有差異性錯分（differential）**。\n- **方向**：2.25 比 3.5 更接近 1 → **趨零（towards the null）**，關聯被**低估**。\n\n注意 10% 的分母是「自述未用藥的病例」40 人，不是全部 50 人。這也是**報告偏差**（社會污名）的例子。",
+  "topics": [
+   "錯分計算",
+   "報告偏差"
+  ],
+  "pattern": "計算題"
+ },
+ {
+  "id": "k1151-14-02",
+  "source": "1151 週考古",
+  "num": 2,
+  "chapter": "bias",
+  "type": "mcq",
+  "stem": "It has been suggested that physicians may examine women who use oral contraceptives more often or more thoroughly than women who do not. If so, and if an association is observed between phlebitis and oral contraceptive use, the association may be due to:",
+  "options": [
+   {
+    "k": "A",
+    "t": "Selection bias"
+   },
+   {
+    "k": "B",
+    "t": "Interviewer bias"
+   },
+   {
+    "k": "C",
+    "t": "Surveillance bias"
+   },
+   {
+    "k": "D",
+    "t": "Non-response bias"
+   },
+   {
+    "k": "E",
+    "t": "Recall bias"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "用藥的人被檢查得**更勤、更仔細** → 疾病更容易被找到 → **偵測偏差（surveillance bias）**，屬於資訊偏差。\n- (B) 訪談者偏差是訪問時對病例問得更仔細。\n- (E) 回憶偏差是受試者回想暴露的差異。",
+  "topics": [
+   "偵測偏差"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k1151-14-03",
+  "source": "1151 週考古",
+  "num": 3,
+  "chapter": "bias",
+  "type": "mcq",
+  "stem": "The investigator explored the association between oral contraceptives and breast cancer, and found that subjects who used oral contraceptives had higher incidence of breast cancer than those of non-user, which of the following bias of this study may have?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Loss to follow up"
+   },
+   {
+    "k": "B",
+    "t": "Recall bias"
+   },
+   {
+    "k": "C",
+    "t": "Ecological fallacy"
+   },
+   {
+    "k": "D",
+    "t": "Selection bias"
+   },
+   {
+    "k": "E",
+    "t": "Interviewer bias"
+   },
+   {
+    "k": "F",
+    "t": "Surveillance bias"
+   },
+   {
+    "k": "G",
+    "t": "Non-response bias"
+   }
+  ],
+  "answer": [
+   "F"
+  ],
+  "explain": "和上一題同樣的情境：使用口服避孕藥的人較常就醫、較常檢查，乳癌更容易被發現 → **偵測偏差（surveillance bias）**。\n這題比的是**發生率**（世代的比較方式），回憶偏差和訪談者偏差主要出現在病例對照研究。",
+  "topics": [
+   "偵測偏差"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k1151-14-04",
+  "source": "1151 週考古",
+  "num": 4,
+  "chapter": "bias",
+  "type": "mcq",
+  "stem": "某醫院各類病人住院率為皮膚癌 5%、高血壓 15%、骨折 20%。某一醫師以院內病人為抽樣對象做皮膚癌與高血壓的關聯性的探討，而以骨折病人為對照組，結果發現有高血壓者其患皮膚病之危險性為非高血壓者之 1.9 倍。這其中可能有何種偏差？",
+  "options": [
+   {
+    "k": "A",
+    "t": "Berkson's bias"
+   },
+   {
+    "k": "B",
+    "t": "selective survival"
+   },
+   {
+    "k": "C",
+    "t": "information bias"
+   },
+   {
+    "k": "D",
+    "t": "Hawthorne effect"
+   },
+   {
+    "k": "E",
+    "t": "over matching"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "病例和對照都是**住院病人**，而且各種病的**住院率不同** → 住院樣本裡的暴露比例不能代表一般人 → **Berkson's bias（入院率偏差）**。\n- (B) 選擇性存活是用盛行病例時的問題。\n- (D) 霍桑效應是知道自己被觀察而改變行為。\n- (E) 過度配對是把和暴露有關的變項也配掉了，看不出差別。",
+  "topics": [
+   "Berkson's bias"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k1151-14-06",
+  "source": "1151 週考古",
+  "num": 6,
+  "chapter": "bias",
+  "type": "mcq",
+  "stem": "Based on the following description, what source of bias is least likely to be present in this study?\n\n“In a case-control study of the relationship of radiation exposure and thyroid cancer, 50 cases admitted for thyroid cancer and 100 “controls” admitted during the same period for treatment of hernias were studied. Only the cases were interviewed, and 20 of the cases were found to have been exposed to x-ray therapy in the past, based on the interviews and medical records. The controls were not interviewed, but a review of their hospital records when they were admitted for hernia surgery revealed that only 2 controls had been exposed to x-ray therapy in the past.”",
+  "options": [
+   {
+    "k": "A",
+    "t": "Recall bias"
+   },
+   {
+    "k": "B",
+    "t": "Bias due to controls being nonrepresentative of the non-disease population"
+   },
+   {
+    "k": "C",
+    "t": "Bias due to use of different methods of ascertainment of exposure in the cases and controls"
+   },
+   {
+    "k": "D",
+    "t": "Bias due to loss of subjects from the control group over time"
+   },
+   {
+    "k": "E",
+    "t": "Selection bias for exposure to x-ray therapy in the past"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "病例對照研究是**往回問過去的暴露**，沒有追蹤，所以不會有**追蹤漏失**（世代研究的問題）。\n- (A) 只訪問病例，可能有回憶偏差。\n- (B) 對照是疝氣住院病人，不一定能代表沒病的人。\n- (C) 病例用訪談＋病歷、對照只看病歷，方法不同。\n- (E) 住院的病例和對照，過去接受 X 光治療的機會可能不同。",
+  "topics": [
+   "追蹤漏失",
+   "研究設計與偏差"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "k1151-14-17",
+  "source": "1151 週考古",
+  "num": 17,
+  "chapter": "bias",
+  "type": "mcq",
+  "stem": "A study shown that HBV infection is associated with breast cancer (odds ratio, OR=2.0). But there is non-differential misclassification for the evaluation for HBV status. What is the real risk (OR) between HBV and breast cancer?",
+  "options": [
+   {
+    "k": "A",
+    "t": "More than 2.0"
+   },
+   {
+    "k": "B",
+    "t": "Less than 2.0"
+   },
+   {
+    "k": "C",
+    "t": "Equal to 2.0"
+   },
+   {
+    "k": "D",
+    "t": "All of the above"
+   },
+   {
+    "k": "E",
+    "t": "More information is needed to judge the risk"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "**無差異性錯分通常把結果往虛無值 1.0 拉（趨零、低估）**。觀察到的 2.0 已經被拉低 → 真正的 OR **大於 2.0**。\n如果是**有差異性**錯分，方向不一定，才需要更多資訊。",
+  "topics": [
+   "無差異性錯分"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k1151-14-16",
+  "source": "1151 週考古",
+  "num": 16,
+  "chapter": "ecologic-cross",
+  "type": "mcq",
+  "stem": "According this study (Am J Epidemiology 2011; 173; 667-675), using a multiregional sample of women in 37 countries over time, authors found that country-level GDP was associated with a decreased level of overweight inequality. However, this decrease in inequality was brought about by a disproportionately faster increase in overweight prevalence among the lower wealth groups in comparison to the higher wealth groups. Therefore, we inferred that the low social Taiwanese adult females are more likely to be too heavy. Is this conclusion right or wrong?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Yes; the lower SES of women, the higher the proportion of overweight."
+   },
+   {
+    "k": "B",
+    "t": "No; this study used the SES database, which includes information bias."
+   },
+   {
+    "k": "C",
+    "t": "No; body mass index was used. This data includes selection bias."
+   },
+   {
+    "k": "D",
+    "t": "No; population level study usually has the ecology fallacy."
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "資料是**國家層級**，拿來推論台灣的個別女性，就是**生態謬誤（ecological fallacy）**。",
+  "topics": [
+   "生態謬誤"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k1151-14-20",
+  "source": "1151 週考古",
+  "num": 20,
+  "chapter": "ecologic-cross",
+  "type": "mcq",
+  "stem": "A study was to explore the relationship between serum selenium level and incidence of cardiovascular disease to select 300 counties in Taiwan. Each county recruited 40-60 years old 500 residents to collect their blood and determine serum selenium level. To assess the correlation between average serums selenium level of residents and incidence of cardiovascular disease of each county.\n\nThe study method of above mention, which of the following is true?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Cross sectional study"
+   },
+   {
+    "k": "B",
+    "t": "Cohort study"
+   },
+   {
+    "k": "C",
+    "t": "Case control study"
+   },
+   {
+    "k": "D",
+    "t": "Ecological study"
+   },
+   {
+    "k": "E",
+    "t": "Community trial"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "雖然有抽每個人的血，但分析時用的是**每個縣的平均硒濃度**和**每個縣的發生率**，分析單位是縣 → **生態研究**。",
+  "topics": [
+   "生態研究"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k1151-14-21",
+  "source": "1151 週考古",
+  "num": 21,
+  "chapter": "ecologic-cross",
+  "type": "mcq",
+  "stem": "A study was to explore the relationship between serum selenium level and incidence of cardiovascular disease to select 300 counties in Taiwan. Each county recruited 40-60 years old 500 residents to collect their blood and determine serum selenium level. To assess the correlation between average serums selenium level of residents and incidence of cardiovascular disease of each county.\n\nWhat is the most important weakness of this kind of study?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Loss to follow up"
+   },
+   {
+    "k": "B",
+    "t": "Recall bias"
+   },
+   {
+    "k": "C",
+    "t": "Ecological fallacy"
+   },
+   {
+    "k": "D",
+    "t": "Selection bias"
+   },
+   {
+    "k": "E",
+    "t": "Interviewer bias"
+   },
+   {
+    "k": "F",
+    "t": "Surveillance bias"
+   },
+   {
+    "k": "G",
+    "t": "Non-response bias"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "生態研究最大的缺點是**生態謬誤**：群體層級的相關不能直接推論到個人。",
+  "topics": [
+   "生態謬誤"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k1151-14-19",
+  "source": "1151 週考古",
+  "num": 19,
+  "chapter": "confounding",
+  "type": "mcq",
+  "stem": "The Treatment Options for Type 2 Diabetes in Adolescents and Youth (TODAY) study was a multicenter, randomized, and clinical trial. Eligible 669 patients 10 to 17 years of age were treated with metformin (at a dose of 1000 mg twice daily) to attain a glycated hemoglobin level of less than 8% and were randomly assigned to continued treatment with metformin alone or to metformin combined with rosiglitazone (4mg twice a day) or a lifestyle-intervention program focusing on weight loss through eating and activity behaviors. Which one is WRONG?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Randomization balances the distribution of measured confounders but unmeasured factors and the number of subjects among 3 groups."
+   },
+   {
+    "k": "B",
+    "t": "Site investigators, study personnel, and participants were not aware of the assignments to the metformin-alone and metformin-plus-rosiglitazone groups, and study medication was encapsulated to ensure masking (blind)."
+   },
+   {
+    "k": "C",
+    "t": "Treatment failure was analyzed with the use of time-to-event survival methods."
+   },
+   {
+    "k": "D",
+    "t": "The study protocol (available at clinicaltrial.org) was approved by the institutional review board of each participating institution."
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "隨機分派的最大優點是**同時平衡已知與未知（unmeasured）的干擾因子**；(A) 用 but 把未知因子排除在外，所以錯。\n- (B) 兩個藥物組可以做到盲性；生活介入組沒辦法，選項也只說藥物組。\n- (C) 看「多久後治療失敗」，用存活分析是對的。\n- (D) 多中心試驗要由各機構 IRB 通過。\n（舊版答案是 C，百十三考古組改為 A。）",
+  "topics": [
+   "隨機分派",
+   "控制干擾：設計階段"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "new-bi-01",
+  "source": "模擬新題",
+  "num": 1,
+  "chapter": "bias",
+  "type": "short",
+  "stem": "某病例對照研究的真實四格如下，真正的 OR＝4.0。\n\n| 真實情況 | 病例 | 對照 |\n|---|---|---|\n| 暴露 | 250 | 100 |\n| 未暴露 | 250 | 400 |\n\n若病例與對照中，未暴露者都有 10% 被錯分為暴露，請計算觀察到的 OR（四捨五入到小數第三位），並說明錯分類型與偏差方向。",
+  "options": [],
+  "answer": [],
+  "answerText": "Observed OR＝3.143；無差異性錯分；趨零偏差（低估）",
+  "explain": "病例：250 × 10%＝25 人搬到暴露 → 275、225。對照：400 × 10%＝40 人搬到暴露 → 140、360。\nObserved OR＝(275 × 360) ÷ (140 × 225)＝**3.143**（講義寫 3.1）。\n\n兩組錯分比例相同 → **無差異性錯分**；3.143 < 4.0，更接近 1 → **趨零、低估**。",
+  "topics": [
+   "錯分計算",
+   "無差異性錯分"
+  ],
+  "pattern": "計算題"
+ },
+ {
+  "id": "new-bi-02",
+  "source": "模擬新題",
+  "num": 2,
+  "chapter": "bias",
+  "type": "short",
+  "stem": "某病例對照研究的真實四格如下，真正的 OR＝4.0。\n\n| 真實情況 | 病例 | 對照 |\n|---|---|---|\n| 暴露 | 250 | 100 |\n| 未暴露 | 250 | 400 |\n\n若未暴露的病例有 20%、未暴露的對照有 5% 被錯分為暴露，請計算觀察到的 OR，並說明錯分類型與偏差方向。",
+  "options": [],
+  "answer": [],
+  "answerText": "Observed OR＝4.750；有差異性錯分；離零偏差（高估）",
+  "explain": "病例：250 × 20%＝50 人 → 300、200。對照：400 × 5%＝20 人 → 120、380。\nObserved OR＝(300 × 380) ÷ (120 × 200)＝**4.750**。\n\n兩組錯分比例不同 → **有差異性錯分**；4.75 > 4.0，離 1 更遠 → **離零、高估**。\n（講義 p.29 括號寫 underestimate，應為 overestimate。）",
+  "topics": [
+   "錯分計算",
+   "有差異性錯分"
+  ],
+  "pattern": "計算題"
+ },
+ {
+  "id": "new-bi-03",
+  "source": "模擬新題",
+  "num": 3,
+  "chapter": "bias",
+  "type": "mcq",
+  "stem": "某保護因子真正的 OR＝0.7，研究卻得到 OR＝0.5。下列敘述何者正確？",
+  "options": [
+   {
+    "k": "A",
+    "t": "趨零偏差，低估保護效果"
+   },
+   {
+    "k": "B",
+    "t": "趨零偏差，高估保護效果"
+   },
+   {
+    "k": "C",
+    "t": "離零偏差，低估保護效果"
+   },
+   {
+    "k": "D",
+    "t": "離零偏差，高估保護效果"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "判斷方向看**離 1.0 更遠還是更近**。0.5 比 0.7 離 1 更遠 → **離零**；保護效果從降低 30% 變成降低 50% → **高估**。",
+  "topics": [
+   "偏差的方向"
+  ],
+  "pattern": "判讀題"
+ },
+ {
+  "id": "new-bi-04",
+  "source": "模擬新題",
+  "num": 4,
+  "chapter": "bias",
+  "type": "mcq",
+  "stem": "關於隨機誤差與系統性誤差，下列敘述何者正確？",
+  "options": [
+   {
+    "k": "A",
+    "t": "增加樣本數可以同時減少兩者"
+   },
+   {
+    "k": "B",
+    "t": "隨機誤差影響效度，系統性誤差影響信度"
+   },
+   {
+    "k": "C",
+    "t": "系統性誤差就是偏差，會降低內在效度"
+   },
+   {
+    "k": "D",
+    "t": "信賴區間越窄，代表偏差越小"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "系統性誤差＝偏差，影響**內在效度**。\n- (A) 增加樣本數只減少隨機誤差。\n- (B) 寫反了：隨機誤差影響**信度**。\n- (D) 信賴區間反映的是精確度；很窄的區間也可能整個偏掉。",
+  "topics": [
+   "系統性誤差 vs 隨機誤差"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "new-bi-05",
+  "source": "模擬新題",
+  "num": 5,
+  "chapter": "bias",
+  "type": "mcq",
+  "stem": "研究者用「目前存活的大腸直腸癌病人」探討性別與大腸直腸癌的關係，發現女性比例偏高。但已知男性的發生率略高，而女性病人存活較久。最可能的偏差是？",
+  "options": [
+   {
+    "k": "A",
+    "t": "回憶偏差"
+   },
+   {
+    "k": "B",
+    "t": "盛行病例–發生病例偏差"
+   },
+   {
+    "k": "C",
+    "t": "追蹤漏失"
+   },
+   {
+    "k": "D",
+    "t": "訪談者偏差"
+   },
+   {
+    "k": "E",
+    "t": "Berkson's bias"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "盛行病例偏向**活得久**的人，女性存活較久所以比例被拉高 → **盛行病例–發生病例偏差（prevalence-incidence bias）**，屬於選樣偏差。\n改善：用**發生病例**；必須用盛行病例時，已死亡的病例也要納入。",
+  "topics": [
+   "盛行病例–發生病例偏差"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "new-bi-06",
+  "source": "模擬新題",
+  "num": 6,
+  "chapter": "bias",
+  "type": "mcq",
+  "stem": "某病例對照研究探討子宮頸抹片對子宮頸癌死亡的保護作用，對照組用白天家戶訪問找，在家的多半是沒有工作的女性；而有工作的女性較常做抹片。這會如何影響結果？",
+  "options": [
+   {
+    "k": "A",
+    "t": "高估抹片的保護效果"
+   },
+   {
+    "k": "B",
+    "t": "低估抹片的保護效果"
+   },
+   {
+    "k": "C",
+    "t": "沒有影響，因為病例組不受影響"
+   },
+   {
+    "k": "D",
+    "t": "方向無法判斷"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "對照組沒有工作的女性過多 → 對照組的抹片比例**被低估** → 病例與對照的差距變小 → **低估保護效果**（趨零）。\n這是講義的未回覆偏差例子。評估方法：病例、對照分開，各自比較有回覆和沒回覆的人。",
+  "topics": [
+   "未回覆偏差"
+  ],
+  "pattern": "判讀題"
+ },
+ {
+  "id": "new-bi-07",
+  "source": "模擬新題",
+  "num": 7,
+  "chapter": "bias",
+  "type": "mcq",
+  "stem": "世代研究中要評估追蹤漏失是否造成偏差，下列哪一種做法最適當？",
+  "options": [
+   {
+    "k": "A",
+    "t": "比較暴露組與非暴露組的追蹤率是否相同"
+   },
+   {
+    "k": "B",
+    "t": "比較病例組與對照組的回覆率是否相同"
+   },
+   {
+    "k": "C",
+    "t": "在暴露組與非暴露組內，分別比較追蹤到與失訪者的基線特徵"
+   },
+   {
+    "k": "D",
+    "t": "增加樣本數後重新計算信賴區間"
+   },
+   {
+    "k": "E",
+    "t": "對訪談者設盲"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "講義：**只看兩組的追蹤率無法判斷**有沒有偏差；要在暴露組、非暴露組**各自**比較追蹤到和失訪的人。\n(B) 是未回覆偏差會看錯的指標；(E) 處理的是訪談者偏差。",
+  "topics": [
+   "追蹤漏失"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "new-bi-08",
+  "source": "模擬新題",
+  "num": 8,
+  "chapter": "bias",
+  "type": "mcq",
+  "stem": "下列偏差與研究設計或例子的配對，何者錯誤？",
+  "options": [
+   {
+    "k": "A",
+    "t": "診斷懷疑偏差：世代研究中，知道受試者有暴露而更仔細診斷"
+   },
+   {
+    "k": "B",
+    "t": "暴露懷疑偏差：病例對照研究中，知道受試者有病而更努力找暴露"
+   },
+   {
+    "k": "C",
+    "t": "回憶偏差：先天畸形兒的母親更記得孕期的感染"
+   },
+   {
+    "k": "D",
+    "t": "健康工人效應：屬於資訊偏差，因為工人低報自己的疾病"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "健康工人效應是**選樣偏差**（自我選樣）：身體不好的人本來就不會在職，所以工作者的罹病率、死亡率比一般人低，和低報無關。\n(A)(B) 記法：**世代知道暴露、病例對照知道疾病**，知道的那一邊影響另一邊的判定。",
+  "topics": [
+   "自我選樣偏差",
+   "資訊偏差"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "new-bi-09",
+  "source": "模擬新題",
+  "num": 9,
+  "chapter": "bias",
+  "type": "mcq",
+  "stem": "研究衛生棉條與毒性休克症候群時，訪談者對病例問得比對照更仔細，得到 OR＝7.6；驗證暴露資料後 OR＝5.3。下列敘述何者錯誤？",
+  "options": [
+   {
+    "k": "A",
+    "t": "這是訪談者偏差"
+   },
+   {
+    "k": "B",
+    "t": "原本的結果高估了關聯"
+   },
+   {
+    "k": "C",
+    "t": "驗證後仍有正向關聯，所以關聯不完全是偏差造成"
+   },
+   {
+    "k": "D",
+    "t": "增加受訪人數就能避免這種偏差"
+   },
+   {
+    "k": "E",
+    "t": "讓訪談者不知道誰是病例可以減少這種偏差"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "偏差是**系統性誤差**，增加人數沒有用。改善要靠**設盲、訓練訪談者、標準化表格**；評估可以抽一部分人重新訪談。",
+  "topics": [
+   "訪談者偏差"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "new-bi-10",
+  "source": "模擬新題",
+  "num": 10,
+  "chapter": "bias",
+  "type": "mcq",
+  "stem": "關於偏差與干擾的比較，下列敘述何者正確？",
+  "options": [
+   {
+    "k": "A",
+    "t": "兩者造成的關聯都不是真的存在"
+   },
+   {
+    "k": "B",
+    "t": "偏差得到的是無效的結果；干擾的關聯真的存在，只是不是因果"
+   },
+   {
+    "k": "C",
+    "t": "兩者都可以在分析階段用多變項迴歸完全排除"
+   },
+   {
+    "k": "D",
+    "t": "偏差只會高估關聯，干擾只會低估關聯"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "講義總結：偏差的結果**不是真的**；相對地，**干擾的關聯是真的，只是不是因果**。\n- (C) 偏差主要靠設計與收資料時預防，事後多半補不回來。\n- (D) 兩者都可能高估或低估。",
+  "topics": [
+   "偏差 vs 干擾"
+  ],
+  "pattern": "選正確／單一概念題"
+ }
+]

@@ -227,6 +227,46 @@ $$\kappa = \frac{P_o - P_c}{1 - P_c}$$
 - 判讀：0.41–0.60 moderate、0.61–0.80 substantial、≥ 0.81 almost perfect。
 - 陳老師說**不考算一致率和 Kappa**，但要知道它們的意義。一致率高但 κ 低 → 盛行率極低、$P_c$ 很高。
 
+## 期末公式：考卷附哪些、要背哪些
+@ch measure-assoc
+依 12/18 講義最後一頁的公式表。
+
+**考卷會附**：
+
+$$
+\text{AR} = \text{Risk}_E - \text{Risk}_{\bar{E}}
+\text{AR\%} = \frac{\text{Risk}_E - \text{Risk}_{\bar{E}}}{\text{Risk}_E} \times 100\%
+\text{PAR} = \text{Risk}_{pop} - \text{Risk}_{\bar{E}}
+\text{PAR\%} = \frac{\text{Risk}_{pop} - \text{Risk}_{\bar{E}}}{\text{Risk}_{pop}} \times 100\%
+$$
+
+沒有交互作用時的預期複合效應（OR 同樣算法）：
+
+$$
+\text{相加：} I_{11} - I_{00} = (I_{10} - I_{00}) + (I_{01} - I_{00})
+\text{相加：} RR_{XY} = RR_X + RR_Y - 1
+\text{相乘：} RR_{XY} = RR_X \times RR_Y
+$$
+
+**公式表沒有，要自己記**：
+
+$$
+RR = \frac{a/(a+b)}{c/(c+d)}
+OR = \frac{ad}{bc}
+OR_{\text{配對}} = \frac{b}{c}
+$$
+
+- 四格表：列是暴露（有、無），欄是疾病（有、無）。配對 OR 的 b 是「病例有暴露、對照沒有」的對數，c 是「病例沒有、對照有暴露」的對數。
+
+## 錯分怎麼算
+@ch bias
+1. 從**被錯分的那一格**算人數（人數 × 錯分比例）。
+2. 搬到另一格，病例總數、對照總數不變。
+3. 重算 OR，和真正的 OR 比：離 1 更近是**趨零（低估）**，更遠是**離零（高估）**。
+4. 兩組錯分比例相同是**無差異性**，不同是**有差異性**。
+
+例：真 OR 4.0（250／100／250／400）。兩組未暴露者都錯分 10% → **3.14**；病例 20%、對照 5% → **4.75**。
+
 ## 率 vs 比例速查
 @ch morbidity,mortality,prognosis
 - 白老師：流病裡稱得上「率」的只有**發生率、死亡率、盛行率**（incidence, mortality, prevalence）。
