@@ -10550,7 +10550,7 @@
     );
   }
 
-  // ------------------------------------------------------------ 即時留言板（Supabase Realtime）
+  // ------------------------------------------------------------ 留言板（開著時每 20 秒輪詢，不用 Realtime）
   // 資料表與權限見 supabase/schema.sql 第 6 段。任何人可看，登入後可留言、刪自己的。
   const boardTime = (iso) => {
     const d = new Date(iso),
@@ -10601,8 +10601,8 @@
     }
     return out + esc(s.slice(last));
   };
-  // 在 root 裡畫出留言區（發言框＋即時列表），回傳 cleanup。#/board 頁與右下角浮動面板共用。
-  let boardSeq = 0;
+  // 在 root 裡畫出留言區（發言框＋列表），回傳 cleanup。#/board 頁與右下角浮動面板共用。
+  const BOARD_POLL = 20e3;
   const BOARD_SEEN = "sh:board:seen";
   const markBoardSeen = (id) => {
     if (id > (store.get(BOARD_SEEN, 0) || 0)) store.set(BOARD_SEEN, id);
@@ -10676,9 +10676,7 @@
     // 正在編輯的留言 id；編輯中那一則的 DOM 不重畫，免得打到一半（含注音選字）被洗掉
     let editing = null;
     let alive = true,
-      ch = null,
       tick = 0,
-      failed = false,
       myKey = "";
     boardKeyHash().then((h) => {
       myKey = h;
@@ -10693,31 +10691,28 @@
       clearInterval(tick);
       removeEventListener("sh:cloud", onCloud);
       document.removeEventListener("visibilitychange", onVis);
-      disconnect();
+      clearTimeout(pollT);
     };
-    // 分頁藏到背景超過 30 秒就斷開即時連線（沒人看時不讓資料庫一直輪詢）；切回來重新連線並補上漏掉的留言
-    const HIDE_MS = 30e3;
-    let hideT = 0,
-      hiddenAt = 0;
-    const disconnect = () => {
-      clearTimeout(hideT);
-      const c = ch;
-      ch = null;
-      if (c) Cloud.sb?.removeChannel(c);
+    // 開著時每 20 秒抓一次；分頁藏到背景就停，切回來馬上補抓。
+    // rev／writing：自己送出、編輯、刪除、按心情期間抓到的可能是舊資料，丟掉重抓，免得畫面跳回去
+    let pollT = 0,
+      polling = false,
+      lastSig = null,
+      rev = 0,
+      writing = 0;
+    const write = async (req) => {
+      rev++;
+      writing++;
+      try {
+        return await req;
+      } finally {
+        writing--;
+        rev++;
+      }
     };
     const onVis = () => {
-      clearTimeout(hideT);
-      if (document.hidden) {
-        hiddenAt = Date.now();
-        hideT = setTimeout(disconnect, HIDE_MS);
-        return;
-      }
-      // 手機背景分頁的計時器可能沒跑，所以也看實際藏了多久
-      const away = hiddenAt && Date.now() - hiddenAt > HIDE_MS;
-      hiddenAt = 0;
-      if (ch && !away && !failed) return;
-      disconnect();
-      connect();
+      clearTimeout(pollT);
+      if (!document.hidden) poll();
     };
     const noTable = (m) =>
       /board_messages/.test(m) || /exist|schema cache/.test(m);
@@ -10809,11 +10804,9 @@
         if (replyTo) row.reply_to = replyTo;
         store.set("sh:board:name", row.name);
         if (!Cloud.user) row.owner_key = boardKey();
-        const { data, error } = await Cloud.sb
-          .from("board_messages")
-          .insert(row)
-          .select()
-          .single();
+        const { data, error } = await write(
+          Cloud.sb.from("board_messages").insert(row).select().single(),
+        );
         btn.disabled = false;
         if (error) {
           const m = error.message || "";
@@ -10885,11 +10878,13 @@
       if (!body || btn.disabled) return;
       if (body === msgs.get(id)?.body) return setEdit(null);
       btn.disabled = true;
-      const { data, error } = await Cloud.sb.rpc("board_edit", {
-        p_id: id,
-        p_body: body,
-        p_key: msgs.get(id)?.guest ? boardKey() : null,
-      });
+      const { data, error } = await write(
+        Cloud.sb.rpc("board_edit", {
+          p_id: id,
+          p_body: body,
+          p_key: msgs.get(id)?.guest ? boardKey() : null,
+        }),
+      );
       btn.disabled = false;
       if (error)
         return toast(
@@ -10920,11 +10915,13 @@
         const on = !reacts.get(mid)?.[kind]?.has(who);
         addReact({ message_id: mid, kind, reactor: who }, on); // 先畫，失敗再還原
         paint();
-        const { error } = await Cloud.sb.rpc("board_react", {
-          p_id: mid,
-          p_kind: kind,
-          p_key: Cloud.user ? null : boardKey(),
-        });
+        const { error } = await write(
+          Cloud.sb.rpc("board_react", {
+            p_id: mid,
+            p_kind: kind,
+            p_key: Cloud.user ? null : boardKey(),
+          }),
+        );
         if (error) {
           addReact({ message_id: mid, kind, reactor: who }, !on);
           paint();
@@ -10963,12 +10960,14 @@
       }
       const id = +b.dataset.del;
       const m = msgs.get(id);
-      const { data: ok, error } = m?.guest
-        ? await Cloud.sb.rpc("board_delete_guest", {
-            p_id: id,
-            p_key: boardKey(),
-          })
-        : await Cloud.sb.from("board_messages").delete().eq("id", id);
+      const { data: ok, error } = await write(
+        m?.guest
+          ? Cloud.sb.rpc("board_delete_guest", {
+              p_id: id,
+              p_key: boardKey(),
+            })
+          : Cloud.sb.from("board_messages").delete().eq("id", id),
+      );
       if (error) return toast(`刪除失敗：${error.message}`);
       if (m?.guest && !ok) return toast("刪除失敗：找不到這則留言");
       msgs.delete(id);
@@ -10987,89 +10986,70 @@
       document.addEventListener("visibilitychange", onVis);
       // 「幾分鐘前」每分鐘更新
       tick = setInterval(paint, 60e3);
-      connect();
-      if (document.hidden) onVis();
+      poll();
     })();
-    async function connect() {
-      const sb = Cloud.sb;
-      failed = false;
-      const c = (ch = sb.channel(`board-${++boardSeq}`));
-      // 重新連線前就有的留言：這次沒載到的代表已被刪除（或超出載入範圍）
-      const old = [...msgs.keys()];
-      c.on(
-        "postgres_changes",
-        { event: "INSERT", schema: "public", table: "board_messages" },
-        (p) => {
-          msgs.set(p.new.id, p.new);
-          paint();
-        },
-      )
-        .on(
-          "postgres_changes",
-          { event: "UPDATE", schema: "public", table: "board_messages" },
-          (p) => {
-            if (!msgs.has(p.new.id)) return;
-            msgs.set(p.new.id, p.new);
-            paint();
-          },
-        )
-        .on(
-          "postgres_changes",
-          { event: "DELETE", schema: "public", table: "board_messages" },
-          (p) => {
-            if (p.old?.id != null && msgs.delete(p.old.id)) paint();
-          },
-        )
-        .on(
-          "postgres_changes",
-          { event: "*", schema: "public", table: "board_reactions" },
-          (p) => {
-            const r = p.eventType === "DELETE" ? p.old : p.new;
-            if (!r?.message_id || !msgs.has(r.message_id)) return;
-            addReact(r, p.eventType !== "DELETE");
-            paint();
-          },
-        )
-        .subscribe((st) => {
-          if (failed || c !== ch) return;
-          status.textContent =
-            st === "SUBSCRIBED"
-              ? "即時連線中"
-              : st === "CHANNEL_ERROR" || st === "TIMED_OUT"
-                ? "即時連線中斷，重新整理頁面試試"
-                : "連線中⋯";
-          status.classList.toggle("live", st === "SUBSCRIBED");
-        });
-      const { data, error } = await sb
+    async function poll() {
+      if (!alive || polling) return;
+      clearTimeout(pollT);
+      polling = true;
+      let wait = BOARD_POLL;
+      try {
+        if ((await load()) === false) wait = 1000;
+        if (!alive) return;
+        status.textContent = `每 ${BOARD_POLL / 1000} 秒自動更新`;
+        status.classList.add("live");
+      } catch (e) {
+        if (!alive) return;
+        const m = e?.message || String(e);
+        status.classList.remove("live");
+        status.textContent = noTable(m)
+          ? "還沒建立留言板資料表：請在 Supabase SQL Editor 執行 supabase/schema.sql"
+          : `載入失敗，稍後自動重試：${m}`;
+      } finally {
+        polling = false;
+        if (alive && !document.hidden) pollT = setTimeout(poll, wait);
+      }
+    }
+    // 先抓輕量清單（id、編輯時間、心情），只有新的或編輯過的才抓全文。回傳 false＝期間有自己的寫入，要重抓
+    async function load() {
+      const sb = Cloud.sb,
+        at = rev;
+      const stale = () => writing > 0 || rev !== at;
+      const { data: heads, error } = await sb
         .from("board_messages")
-        .select("*")
+        .select("id, edited_at, board_reactions(message_id, kind, reactor)")
         .order("id", { ascending: false })
         .limit(limit);
-      if (!alive || c !== ch) return;
-      if (error) {
-        failed = true;
-        status.classList.remove("live");
-        status.textContent = noTable(error.message)
-          ? "還沒建立留言板資料表：請在 Supabase SQL Editor 執行 supabase/schema.sql"
-          : `載入失敗：${error.message}`;
-        return;
+      if (error) throw error;
+      const need = heads
+        .filter((h) => {
+          const m = msgs.get(h.id);
+          return !m || m.edited_at !== h.edited_at;
+        })
+        .map((h) => h.id);
+      let full = [];
+      if (need.length) {
+        const r = await sb.from("board_messages").select("*").in("id", need);
+        if (r.error) throw r.error;
+        full = r.data;
       }
-      for (const id of old) msgs.delete(id);
-      for (const m of data) msgs.set(m.id, m);
-      paint();
-      if (data.length) {
-        const { data: rs } = await sb
-          .from("board_reactions")
-          .select("message_id, kind, reactor")
-          .in(
-            "message_id",
-            data.map((m) => m.id),
-          );
-        if (!alive || c !== ch || !rs) return;
-        reacts.clear();
-        for (const r of rs) addReact(r, true);
-        paint();
-      }
+      if (!alive) return;
+      if (stale()) return false;
+      const ids = new Set(heads.map((h) => h.id));
+      let gone = false;
+      for (const id of [...msgs.keys()])
+        if (!ids.has(id)) gone = msgs.delete(id);
+      for (const m of full) msgs.set(m.id, m);
+      const rs = heads.flatMap((h) => h.board_reactions || []);
+      reacts.clear();
+      for (const r of rs) addReact(r, true);
+      const sig = rs
+        .map((r) => `${r.message_id}|${r.kind}|${r.reactor}`)
+        .sort()
+        .join();
+      // 沒有變動就不重畫
+      if (gone || full.length || sig !== lastSig) paint();
+      lastSig = sig;
     }
     return cleanup;
   }
@@ -11080,13 +11060,13 @@
       `<div class="wrap board">
         <div class="eyebrow" style="padding-top:28px">Board · Live</div>
         <h1 class="display h-l" style="margin-top:12px">留言板</h1>
-        <p class="lede">心得、提醒、討論、聊天⋯⋯，歡迎來到留言板！新留言會即時出現。</p>
+        <p class="lede">心得、提醒、討論、聊天⋯⋯，歡迎來到留言板！新留言約 20 秒內出現。</p>
         <div class="card board-main" id="bdRoot"></div>
       </div>`,
     );
     onLeave(mountBoard($("#bdRoot")));
   }
-  // 右下角留言板按鈕（在音樂扭蛋上方）：點開浮動面板。面板關著的時候不維持即時連線。
+  // 右下角留言板按鈕（在音樂扭蛋上方）：點開浮動面板。面板關著的時候不輪詢。
   function mountBoardFab() {
     if (!Cloud.on) return;
     document.body.insertAdjacentHTML(
@@ -11136,7 +11116,7 @@
     addEventListener("hashchange", sync);
     sync();
   }
-  // 上方列與右下角的留言板 icon：有沒看過的新留言時亮紅點（只在載入時查一次最新一則，不維持即時連線）
+  // 上方列與右下角的留言板 icon：有沒看過的新留言時亮紅點（只在載入時查一次最新一則，不輪詢）
   async function checkBoardUnread() {
     if (!Cloud.on) return;
     await Cloud.ready;
