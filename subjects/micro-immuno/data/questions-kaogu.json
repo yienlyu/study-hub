@@ -13411,7 +13411,8 @@
     "answer": ["B"],
     "explain": "典型過敏原的特性：多為小分子量、可溶於水的蛋白質（或醣蛋白），分子穩定、常具酵素活性（如塵蟎的 Der p 1 是 protease，能破壞上皮屏障），以低劑量經黏膜進入 → 選 B。\n(A) 應為可溶於水；(C) 常具有酵素活性；(D) 分子穩定。",
     "topics": ["過敏反應"],
-    "pattern": "選正確／單一概念題"
+    "pattern": "選正確／單一概念題",
+    "note": "114 期末記題第 45 題也考過。"
   },
   {
     "id": "k113-mid111-68",
@@ -13442,7 +13443,8 @@
     "answer": ["D"],
     "explain": "Type 1: mast cell, IgE; Type 2: antibody; Type 3: immune complex; Type 4: T cell mediated",
     "topics": ["過敏反應"],
-    "pattern": "選正確／單一概念題"
+    "pattern": "選正確／單一概念題",
+    "note": "114 期末記題第 50 題也考過。"
   },
   {
     "id": "k113-mid111-69",

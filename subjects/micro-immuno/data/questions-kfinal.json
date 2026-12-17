@@ -1160,7 +1160,8 @@
     "answer": ["D"],
     "explain": "**CMV 沒有確立的致癌性**（它造成先天缺陷與伺機性感染，不造成腫瘤）。\n\n其他都有「臨床或實驗上」的致癌關聯：\n- **KSHV（HHV-8）**→ Kaposi's sarcoma（臨床）\n- **HPV-16／18** → 子宮頸癌（臨床）\n- **Adenovirus** → 人類沒有，但**動物實驗會致瘤**（題目寫 clinical **or experimental**）\n- **Polyomavirus（SV40、BK、JC）** → 動物模式致癌\n\n⚠️ Herpesvirus 裡與癌症直接相關的只有 **EBV（鼻咽癌、Burkitt's lymphoma）與 KSHV**。\n\n📍 papova-adeno-parvo 章 §2 為什麼這幾個病毒跟癌症有關。",
     "topics": ["腫瘤病毒", "KSHV", "HPV"],
-    "pattern": "選錯誤／否定題"
+    "pattern": "選錯誤／否定題",
+    "note": "114 期末記題第 11 題也考過。"
   },
   {
     "id": "k113-hspx-03",
@@ -1196,7 +1197,7 @@
     "explain": "(D) 錯：**VZV 初次感染（水痘）的主要族群是學齡兒童**；新生兒與免疫低下者是**併發重症**的高危族群，不是「主要感染族群」。**移植病人是 CMV 的高危族群**，不是 VZV。\n\n(B) 對：麻疹疫苗普及後，**CMV 取代麻疹成為先天缺陷最常見的病毒原因**。\n(E) 對：HHV-6 多在 2 歲以下、HHV-7 多在 2–5 歲，都造成 **exanthem subitum（玫瑰疹／第六病）**。\n\n📍 herpes-pox 章 §5 VZV、§7 CMV、§8 HHV-6、HHV-7、HHV-8。",
     "topics": ["VZV", "CMV", "HHV-6／HHV-7"],
     "pattern": "選錯誤／否定題",
-    "note": "本單元第 30 題、108 期末考古第 52 題同題。"
+    "note": "本單元第 30 題、108 期末考古第 52 題同題。114 期末記題第 5 題也考過。"
   },
   {
     "id": "k113-hspx-04",
@@ -1268,7 +1269,7 @@
     "explain": "(D) 錯得很徹底：**Orf 是「羊」的 parapoxvirus**（接觸傳染性膿瘡口炎），不是猴子、也不等於 variola major。**Variola major 是天花的重症型，人類是唯一宿主。**\n\n(A) 對：**vaccinia 來自牛痘**，是人類第一個疫苗（Jenner）。\n(C) 對：Orf 是**人畜共通**，接觸病羊會得。\n(E) 對：**molluscum contagiosum（傳染性軟疣）**靠直接接觸與污染物（毛巾、衣物）傳染。\n\n📍 herpes-pox 章 §10 痘病毒（Poxviruses）。",
     "topics": ["Poxvirus", "Orf", "天花"],
     "pattern": "選錯誤／否定題",
-    "note": "本單元第 32 題、108 期末考古第 54 題同題。"
+    "note": "本單元第 32 題、108 期末考古第 54 題同題。114 期末記題第 6 題也考過。"
   },
   {
     "id": "k113-hspx-06",
@@ -9708,5 +9709,1061 @@
     ],
     "pattern": "選正確／單一概念題",
     "note": "記題缺選項 (C)；(E) 有爭議，正解以 (B) 最合理。"
+  },
+  {
+    "id": "k114f-01",
+    "source": "114 期末記題",
+    "section": "114 期末記題",
+    "num": 1,
+    "chapter": "toga-flavi-hep",
+    "type": "mcq",
+    "stem": "下列敘述何者錯誤？",
+    "options": [
+      {
+        "k": "A",
+        "t": "B 型肝炎的疫苗可以預防 D 型肝炎"
+      },
+      {
+        "k": "B",
+        "t": "在全世界的範圍中，B 型肝炎較 C 型肝炎流行"
+      },
+      {
+        "k": "C",
+        "t": "只有 B 型肝炎和 C 型肝炎會致癌"
+      },
+      {
+        "k": "D",
+        "t": "A 型肝炎和 E 型肝炎的慢性帶原者，在沒有抗病毒治療的國家中比較常見"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "（記題沒有附答案，網站依講義判斷）**A 肝、E 肝經糞口傳染，是急性感染，一般沒有慢性帶原** → D 錯。\n(A) HDV 要靠 HBV 的 HBsAg 包裝才能傳播，所以打 B 肝疫苗就能防 D 肝。(C) 會走向慢性肝炎、肝癌的主要是 B、C 肝。",
+    "topics": [
+      "肝炎病毒"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "k114f-02",
+    "source": "114 期末記題",
+    "section": "114 期末記題",
+    "num": 2,
+    "chapter": "toga-flavi-hep",
+    "type": "mcq",
+    "stem": "下列有關 D 型肝炎的敘述何者有誤？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Nucleocapsid 中有環狀 (−) ssRNA"
+      },
+      {
+        "k": "B",
+        "t": "D 型肝炎病毒是不完整的病毒，需要 helper virus 提供複製必須的聚合酶"
+      },
+      {
+        "k": "C",
+        "t": "D 型肝炎的傳播，可能是與 B 型肝炎合併感染，或是 B 型肝炎帶原者的重複感染"
+      },
+      {
+        "k": "D",
+        "t": "D 型肝炎病毒類似植物病原體類病毒（viroid）"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "（記題沒有附答案，網站依講義判斷）HBV 提供的是**套膜 HBsAg（包裝、吸附、傳播）**，不是聚合酶；HDV 的基因體複製用的是**宿主細胞的 RNA polymerase II** → B 錯。",
+    "topics": [
+      "肝炎病毒"
+    ],
+    "pattern": "選錯誤／否定題",
+    "note": "(D) 記題原文為「D 型肝炎來自於類病毒植物病原體」，依講義「像植物的類病毒」修順。"
+  },
+  {
+    "id": "k114f-12",
+    "source": "114 期末記題",
+    "section": "114 期末記題",
+    "num": 12,
+    "chapter": "toga-flavi-hep",
+    "type": "mcq",
+    "stem": "下列何種病毒具有高度變異性（hypermutable）？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Vaccinia"
+      },
+      {
+        "k": "B",
+        "t": "Smallpox"
+      },
+      {
+        "k": "C",
+        "t": "HBV"
+      },
+      {
+        "k": "D",
+        "t": "HCV"
+      },
+      {
+        "k": "E",
+        "t": "HSV-1"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "（記題沒有附答案，網站依講義判斷）**HCV 的 NS5B RNA 聚合酶沒有校正功能**，產生大量 quasispecies，所以難做疫苗 → 選 D。\nVaccinia、smallpox、HSV-1 都是 DNA 病毒，變異少。HBV 複製會經過反轉錄，變異比一般 DNA 病毒多，但不如 HCV。",
+    "topics": [
+      "肝炎病毒"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k114f-13",
+    "source": "114 期末記題",
+    "section": "114 期末記題",
+    "num": 13,
+    "chapter": "toga-flavi-hep",
+    "type": "mcq",
+    "stem": "以下哪種診斷方式最常用於檢測日本腦炎病毒感染？",
+    "options": [
+      {
+        "k": "A",
+        "t": "IgG 檢測"
+      },
+      {
+        "k": "B",
+        "t": "核酸擴增（RT-PCR）"
+      },
+      {
+        "k": "C",
+        "t": "病毒培養"
+      },
+      {
+        "k": "D",
+        "t": "抗原快速檢測"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "（記題沒有附答案，網站依講義判斷）日本腦炎靠**血清學（抗體）**診斷：發病時病毒血症多半已過，RT-PCR 與病毒培養的陽性率低 → 選項中選 A。\n⚠️ 實務上首選是血清或腦脊髓液的 **IgM**；IgG 要看恢復期效價上升。",
+    "topics": [
+      "黃病毒"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "(A) 記題寫 IgG，原卷可能是 IgM；兩種寫法都是選血清學這一項。"
+  },
+  {
+    "id": "k114f-14",
+    "source": "114 期末記題",
+    "section": "114 期末記題",
+    "num": 14,
+    "chapter": "toga-flavi-hep",
+    "type": "mcq",
+    "stem": "Togaviridae 與 Flaviviridae 病毒的共同特徵是什麼？",
+    "options": [
+      {
+        "k": "A",
+        "t": "無套膜"
+      },
+      {
+        "k": "B",
+        "t": "單股負向 RNA 病毒"
+      },
+      {
+        "k": "C",
+        "t": "透過節肢動物傳播"
+      },
+      {
+        "k": "D",
+        "t": "非幾何形病毒外殼"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "（記題沒有附答案，網站依講義判斷）兩科都是**有套膜、(+) ssRNA、二十面體核衣殼**，且多數成員由**節肢動物**傳播 → 選 C。\n⚠️ 例外：德國麻疹病毒與 HCV 不經節肢動物傳播。",
+    "topics": [
+      "披衣與黃病毒"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k114f-19",
+    "source": "114 期末記題",
+    "section": "114 期末記題",
+    "num": 19,
+    "chapter": "filo-reo-bunya-arena",
+    "type": "mcq",
+    "stem": "下列何者是 RNA 病毒？",
+    "options": [
+      {
+        "k": "A",
+        "t": "絲狀病毒（Filovirus）"
+      },
+      {
+        "k": "B",
+        "t": "Reovirus"
+      },
+      {
+        "k": "C",
+        "t": "Retrovirus"
+      },
+      {
+        "k": "D",
+        "t": "以上皆是"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "（記題沒有附答案，網站依講義判斷）三者都是 RNA 病毒：**Filovirus (−) ssRNA、Reovirus dsRNA（分段）、Retrovirus (+) ssRNA（兩條相同）** → 選 D。",
+    "topics": [
+      "病毒基因體"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "記題題幹只寫「RNA病毒」，依選項補成完整問句。"
+  },
+  {
+    "id": "k114f-20",
+    "source": "114 期末記題",
+    "section": "114 期末記題",
+    "num": 20,
+    "chapter": "filo-reo-bunya-arena",
+    "type": "mcq",
+    "stem": "關於 Ebola virus，何者錯誤？",
+    "options": [
+      {
+        "k": "A",
+        "t": "經由腸胃道傳染"
+      },
+      {
+        "k": "B",
+        "t": "感染上皮細胞、單核球細胞"
+      },
+      {
+        "k": "C",
+        "t": "造成 cytokine storm"
+      },
+      {
+        "k": "D",
+        "t": "造成病毒性出血熱"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "（記題沒有附答案，網站依講義判斷）伊波拉主要經**直接接觸病人的血液與體液**傳染，不是腸胃道 → A 錯。",
+    "topics": [
+      "絲狀病毒"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "k114f-21",
+    "source": "114 期末記題",
+    "section": "114 期末記題",
+    "num": 21,
+    "chapter": "filo-reo-bunya-arena",
+    "type": "mcq",
+    "stem": "關於絲狀病毒何者正確？",
+    "options": [
+      {
+        "k": "A",
+        "t": "可以透過蝙蝠或猴子傳染人類，也可以人傳人"
+      },
+      {
+        "k": "B",
+        "t": "2018 年伊波拉病毒曾在海地發生大流行"
+      },
+      {
+        "k": "C",
+        "t": "病毒基因屬於正股 RNA"
+      },
+      {
+        "k": "D",
+        "t": "伊波拉病毒顆粒是子彈形狀"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "（記題沒有附答案，網站依講義判斷）蝙蝠是可能的天然宿主，猴子可傳給人，人與人之間也會經體液傳染 → 選 A。\n(B) 2018 年的大流行在**剛果民主共和國**。(C) 是 **(−) ssRNA**。(D) 是**絲狀**；子彈形是狂犬病病毒（Rhabdovirus）。",
+    "topics": [
+      "絲狀病毒"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k114f-25",
+    "source": "114 期末記題",
+    "section": "114 期末記題",
+    "num": 25,
+    "chapter": "filo-reo-bunya-arena",
+    "type": "mcq",
+    "stem": "關於本洋病毒科（Bunyaviridae）的敘述何者正確？",
+    "options": [
+      {
+        "k": "A",
+        "t": "核酸為負股 RNA"
+      },
+      {
+        "k": "B",
+        "t": "許多本洋病毒科的病毒會導致腦膜炎"
+      },
+      {
+        "k": "C",
+        "t": "加州腦炎病毒（California encephalitis virus）透過蚊子傳播"
+      },
+      {
+        "k": "D",
+        "t": "以上皆是"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "（記題沒有附答案，網站依講義判斷）本洋病毒是分三段的 **(−) ssRNA**；加州腦炎病毒群（如 La Crosse virus）由**蚊子**傳播，可引起腦炎／腦膜腦炎 → 選 D。",
+    "topics": [
+      "本洋病毒"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k114f-26",
+    "source": "114 期末記題",
+    "section": "114 期末記題",
+    "num": 26,
+    "chapter": "filo-reo-bunya-arena",
+    "type": "mcq",
+    "stem": "關於沙狀病毒（Arenavirus）的敘述何者錯誤？",
+    "options": [
+      {
+        "k": "A",
+        "t": "為人畜共通病毒"
+      },
+      {
+        "k": "B",
+        "t": "以節肢動物為媒介傳播"
+      },
+      {
+        "k": "C",
+        "t": "會導致淋巴性脈絡叢腦膜炎（lymphocytic choriomeningitis）"
+      },
+      {
+        "k": "D",
+        "t": "拉薩熱（Lassa fever）是沙狀病毒引起的病毒性出血熱中最著名的一種"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "（記題沒有附答案，網站依講義判斷）沙狀病毒的宿主是**齧齒類**，人因接觸或吸入其排泄物而感染，**不靠節肢動物** → B 錯。",
+    "topics": [
+      "沙狀病毒"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "k114f-28",
+    "source": "114 期末記題",
+    "section": "114 期末記題",
+    "num": 28,
+    "chapter": "retro-prion",
+    "type": "mcq",
+    "stem": "下列何者不是 HIV 的傳染途徑？",
+    "options": [
+      {
+        "k": "A",
+        "t": "血液"
+      },
+      {
+        "k": "B",
+        "t": "性行為"
+      },
+      {
+        "k": "C",
+        "t": "母子垂直傳染"
+      },
+      {
+        "k": "D",
+        "t": "親密接觸（擁抱、親吻）"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "（記題沒有附答案，網站依講義判斷）HIV 經**血液、性行為、母子垂直**傳染；擁抱、親吻等日常接觸不會傳染 → 選 D。",
+    "topics": [
+      "HIV"
+    ],
+    "pattern": "選錯誤／否定題",
+    "note": "記題沒有記下題幹，依選項與前後題的單元補上。"
+  },
+  {
+    "id": "k114f-29",
+    "source": "114 期末記題",
+    "section": "114 期末記題",
+    "num": 29,
+    "chapter": "retro-prion",
+    "type": "mcq",
+    "stem": "下列有關反轉錄病毒（retrovirus）的敘述，何者錯誤？",
+    "options": [
+      {
+        "k": "A",
+        "t": "有兩條單股 RNA"
+      },
+      {
+        "k": "B",
+        "t": "DNA 分子會嵌入宿主染色體形成 provirus"
+      },
+      {
+        "k": "C",
+        "t": "帶有 reverse transcriptase"
+      },
+      {
+        "k": "D",
+        "t": "Simple retrovirus 帶有 gag、env、pol 及調節基因（tat、rev、tax、rex）"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "（記題沒有附答案，網站依講義判斷）**Simple 只有 gag、pol、env；complex（lentivirus、HTLV）才有 tat、rev、tax、rex 等調節基因** → D 錯。",
+    "topics": [
+      "反轉錄病毒"
+    ],
+    "pattern": "選錯誤／否定題",
+    "note": "記題沒有記下題幹，依選項補上。"
+  },
+  {
+    "id": "k114f-30",
+    "source": "114 期末記題",
+    "section": "114 期末記題",
+    "num": 30,
+    "chapter": "retro-prion",
+    "type": "mcq",
+    "stem": "下列有關反轉錄病毒（retrovirus）的敘述，何者錯誤？",
+    "options": [
+      {
+        "k": "A",
+        "t": "病毒 DNA 只嵌入宿主染色體的固定區域"
+      },
+      {
+        "k": "B",
+        "t": "基因體為兩套 RNA"
+      },
+      {
+        "k": "C",
+        "t": "以宿主 tRNA 當作引子"
+      },
+      {
+        "k": "D",
+        "t": "帶有 reverse transcriptase"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "（記題沒有附答案，網站依講義判斷）Provirus 是**隨機嵌入**宿主染色體，沒有固定位置 → A 錯。",
+    "topics": [
+      "反轉錄病毒"
+    ],
+    "pattern": "選錯誤／否定題",
+    "note": "記題沒有記下題幹，依選項補上。"
+  },
+  {
+    "id": "k114f-31",
+    "source": "114 期末記題",
+    "section": "114 期末記題",
+    "num": 31,
+    "chapter": "retro-prion",
+    "type": "mcq",
+    "stem": "下列關於 HIV 感染過程的敘述何者錯誤？",
+    "options": [
+      {
+        "k": "A",
+        "t": "急性感染期時 CD8 T cell 可以有效殺死受感染的細胞"
+      },
+      {
+        "k": "B",
+        "t": "HIV 感染過程不會有任何抗體產生，因此容易導致受感染細胞死亡"
+      },
+      {
+        "k": "C",
+        "t": "急性期之後病程進入潛伏期（latent period），血液內病毒量下降，並為無症狀時期"
+      },
+      {
+        "k": "D",
+        "t": "感染後期 CD4 T cell 低於一定數量，無法維持 CD8 T cell 活性，病毒大量增加，最終導致免疫缺陷"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "（記題沒有附答案，網站依講義判斷）感染 HIV **會產生抗體**（篩檢就是驗 anti-HIV），只是無法清除病毒 → B 錯。",
+    "topics": [
+      "HIV"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "k114f-32",
+    "source": "114 期末記題",
+    "section": "114 期末記題",
+    "num": 32,
+    "chapter": "retro-prion",
+    "type": "mcq",
+    "stem": "有關 PrP^C 與 PrP^Sc，何者錯誤？",
+    "options": [
+      {
+        "k": "A",
+        "t": "兩者其實只差在構型"
+      },
+      {
+        "k": "B",
+        "t": "兩者皆具有 protease resistance"
+      },
+      {
+        "k": "C",
+        "t": "PrP^Sc 會導致羊搔癢症（scrapie）"
+      },
+      {
+        "k": "D",
+        "t": "PrP^Sc 的轉型率較高（protein turnover）"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "（記題沒有附答案，網站依講義判斷）**只有 PrP^Sc 抗蛋白酶**，PrP^C 會被分解 → 選 B。",
+    "topics": [
+      "Prion"
+    ],
+    "pattern": "選錯誤／否定題",
+    "note": "⚠️ (D) 若指代謝週轉也是錯的：講義 Table 56-2 中 PrP^Sc 以「天」計（慢）、PrP^C 以「小時」計。可能是記題記錯，以 (B) 最明確。"
+  },
+  {
+    "id": "k114f-37",
+    "source": "114 期末記題",
+    "section": "114 期末記題",
+    "num": 37,
+    "chapter": "ortho-paramyxo",
+    "type": "mcq",
+    "stem": "有關流感病毒減毒疫苗（live attenuated influenza vaccine）的敘述，下列何者錯誤？",
+    "options": [
+      {
+        "k": "A",
+        "t": "適當生長溫度是攝氏 25 度"
+      },
+      {
+        "k": "B",
+        "t": "大部分在鼻咽部感染"
+      },
+      {
+        "k": "C",
+        "t": "容易刺激 IgA 抗體的產生"
+      },
+      {
+        "k": "D",
+        "t": "適用於 60 歲以上的成人"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "（記題沒有附答案，網站依講義判斷）鼻噴減毒流感疫苗只核准用於 **2–49 歲**的健康人，老人應打不活化疫苗 → D 錯。\n疫苗株是**冷適應株**（25 °C 可生長），只在較涼的鼻咽部複製，能誘導黏膜 **IgA**。",
+    "topics": [
+      "流感疫苗"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "k114f-38",
+    "source": "114 期末記題",
+    "section": "114 期末記題",
+    "num": 38,
+    "chapter": "ortho-paramyxo",
+    "type": "mcq",
+    "stem": "抗病毒藥物奧司他韋（oseltamivir）主要是抑制下列哪一個酵素？",
+    "options": [
+      {
+        "k": "A",
+        "t": "蛋白質酶（protease）"
+      },
+      {
+        "k": "B",
+        "t": "神經胺酸酶（neuraminidase）"
+      },
+      {
+        "k": "C",
+        "t": "胸腺嘧啶激酶（thymidine kinase）"
+      },
+      {
+        "k": "D",
+        "t": "反轉錄酶（reverse transcriptase）"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "（記題沒有附答案，網站依講義判斷）Oseltamivir（克流感）抑制 **neuraminidase**，使新病毒無法從細胞表面釋出；A、B 型流感都有效 → 選 B。",
+    "topics": [
+      "抗流感藥物"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k114f-77",
+    "source": "114 期末記題",
+    "section": "114 期末記題",
+    "num": 77,
+    "chapter": "haemophilus",
+    "type": "mcq",
+    "stem": "有關兔熱病（tularemia）及其病原菌，何者正確？",
+    "options": [
+      {
+        "k": "A",
+        "t": "絕對需氧，一般培養基可以快速生長"
+      },
+      {
+        "k": "B",
+        "t": "在全球熱帶地區盛行"
+      },
+      {
+        "k": "C",
+        "t": "主要透過食用已受污染的動物肉品傳染給人"
+      },
+      {
+        "k": "D",
+        "t": "此病原菌具高感染性，以呼吸道吸入是最具毒力的感染途徑"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "（記題沒有附答案，網站依講義判斷）*Francisella tularensis* 感染劑量極低，**吸入型（肺型）最嚴重**，也因此是生物武器候選 → 選 D。\n(A) 雖絕對需氧，但需要 cysteine 的特殊培養基，長得慢。(B) 主要在北半球溫帶。(C) 主要經蜱叮咬或接觸受感染動物。",
+    "topics": [
+      "兔熱病"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k114f-78",
+    "source": "114 期末記題",
+    "section": "114 期末記題",
+    "num": 78,
+    "chapter": "haemophilus",
+    "type": "mcq",
+    "stem": "關於退伍軍人桿菌（Legionella）的感染途徑，何者正確？",
+    "options": [
+      {
+        "k": "A",
+        "t": "人傳人傳播，容易造成大流行"
+      },
+      {
+        "k": "B",
+        "t": "由皮膚或傷口接觸被污染的土壤或水源感染"
+      },
+      {
+        "k": "C",
+        "t": "經呼吸道吸入被污染的氣膠所感染"
+      },
+      {
+        "k": "D",
+        "t": "會形成 spore 抵抗惡劣環境，由誤食孢子感染"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "（記題沒有附答案，網站依講義判斷）退伍軍人菌存在冷卻水塔、空調等水中，人因**吸入受污染的氣膠**而感染；**不會人傳人**，也不產孢 → 選 C。",
+    "topics": [
+      "退伍軍人菌"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k114f-79",
+    "source": "114 期末記題",
+    "section": "114 期末記題",
+    "num": 79,
+    "chapter": "mycobacteria",
+    "type": "mcq",
+    "stem": "分枝桿菌的細胞壁組成有何特點？",
+    "options": [
+      {
+        "k": "A",
+        "t": "含分枝桿菌酸（mycolic acid）"
+      },
+      {
+        "k": "B",
+        "t": "含高比例肽聚糖"
+      },
+      {
+        "k": "C",
+        "t": "主要由 LPS 組成"
+      },
+      {
+        "k": "D",
+        "t": "不具細胞壁"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "（記題沒有附答案，網站依講義判斷）細胞壁富含脂質，代表成分是 **mycolic acid**，所以抗酸染色陽性、耐乾燥與消毒劑 → 選 A。\nLPS 是 G(−) 菌外膜；沒有細胞壁的是黴漿菌。",
+    "topics": [
+      "分枝桿菌"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k114f-85",
+    "source": "114 期末記題",
+    "section": "114 期末記題",
+    "num": 85,
+    "chapter": "mycobacteria",
+    "type": "mcq",
+    "stem": "有關丙酸痤瘡桿菌（Propionibacterium／Cutibacterium acnes）的敘述，何者正確？",
+    "options": [
+      {
+        "k": "A",
+        "t": "好氧菌"
+      },
+      {
+        "k": "B",
+        "t": "伺機感染者，與植入物感染有關"
+      },
+      {
+        "k": "C",
+        "t": "G(−)，造成 acnes 的病原菌"
+      },
+      {
+        "k": "D",
+        "t": "致病機轉是 exotoxin 造成的發炎"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "（記題沒有附答案，網站依講義判斷）*C. acnes* 是皮膚常在的**厭氧 G(+) 桿菌**，除了青春痘，也會伺機感染**人工關節等植入物** → 選 B。",
+    "topics": [
+      "Cutibacterium"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "記題題幹只寫菌名，依選項補成完整問句。"
+  },
+  {
+    "id": "k114f-86",
+    "source": "114 期末記題",
+    "section": "114 期末記題",
+    "num": 86,
+    "chapter": "clostridium-anaerobes",
+    "type": "mcq",
+    "stem": "Tetanus（破傷風）的診斷方式為何？",
+    "options": [
+      {
+        "k": "A",
+        "t": "臨床症狀"
+      },
+      {
+        "k": "B",
+        "t": "血液中測 tetanus toxin 毒素"
+      },
+      {
+        "k": "C",
+        "t": "血液中測 tetanus 菌體"
+      },
+      {
+        "k": "D",
+        "t": "從傷口組織培養菌"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "（記題沒有附答案，網站依講義判斷）破傷風**靠臨床症狀（牙關緊閉、漸進式痙攣）診斷**：菌難養、毒素難測 → 選 A。",
+    "topics": [
+      "破傷風"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "108 期末考古第 29 題考同一觀念。"
+  },
+  {
+    "id": "k114f-87",
+    "source": "114 期末記題",
+    "section": "114 期末記題",
+    "num": 87,
+    "chapter": "clostridium-anaerobes",
+    "type": "mcq",
+    "stem": "Clostridium perfringens 中造成壞死性腸炎（necrotizing enteritis）的毒素為何？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Alpha toxin"
+      },
+      {
+        "k": "B",
+        "t": "Beta toxin"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "（記題沒有附答案，網站依講義判斷）**Beta toxin** 在細胞膜上打洞，造成腸壁壞死，由 **C 型**菌株引起 → 選 B。\nAlpha toxin（lecithinase）五型都有，與氣性壞疽有關。",
+    "topics": [
+      "C. perfringens"
+    ],
+    "pattern": "選正確／單一概念題",
+    "note": "記題只記下兩個選項。"
+  },
+  {
+    "id": "k114f-88",
+    "source": "114 期末記題",
+    "section": "114 期末記題",
+    "num": 88,
+    "chapter": "clostridium-anaerobes",
+    "type": "mcq",
+    "stem": "下列有關偽膜性腸炎的敘述何者錯誤？",
+    "options": [
+      {
+        "k": "A",
+        "t": "和抗生素治療有關"
+      },
+      {
+        "k": "B",
+        "t": "和食物中毒有關"
+      },
+      {
+        "k": "C",
+        "t": "產生的白色偽膜是黏蛋白和白血球等"
+      },
+      {
+        "k": "D",
+        "t": "可以用糞便移植治療"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "（記題沒有附答案，網站依講義判斷）偽膜性腸炎是**抗生素破壞腸道菌叢後 *C. difficile* 過度生長**所致，不是食物中毒 → B 錯。\n食物中毒相關的梭菌是 *C. perfringens* 與 *C. botulinum*。",
+    "topics": [
+      "C. difficile"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "k114f-89",
+    "source": "114 期末記題",
+    "section": "114 期末記題",
+    "num": 89,
+    "chapter": "clostridium-anaerobes",
+    "type": "mcq",
+    "stem": "下列有關 Bacteroides fragilis 的敘述，何者錯誤？",
+    "options": [
+      {
+        "k": "A",
+        "t": "為革蘭氏染色陽性菌"
+      },
+      {
+        "k": "B",
+        "t": "為內源性感染常見致病菌，且屬厭氧菌"
+      },
+      {
+        "k": "C",
+        "t": "具有莢膜（capsule）"
+      },
+      {
+        "k": "D",
+        "t": "可產生 heat-labile zinc metalloprotease"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "（記題沒有附答案，網站依講義判斷）*B. fragilis* 是**厭氧 G(−) 桿菌** → A 錯。其餘都是講義列出的特徵。",
+    "topics": [
+      "Bacteroides"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "k114f-90",
+    "source": "114 期末記題",
+    "section": "114 期末記題",
+    "num": 90,
+    "chapter": "clostridium-anaerobes",
+    "type": "mcq",
+    "stem": "下列有關 botulinum toxin 的敘述，何者錯誤？",
+    "options": [
+      {
+        "k": "A",
+        "t": "可抑制乙醯膽鹼（acetylcholine）釋放，阻斷神經訊號傳遞"
+      },
+      {
+        "k": "B",
+        "t": "可應用於醫美以改善皮膚皺紋"
+      },
+      {
+        "k": "C",
+        "t": "醫美使用的 Botox 為改良後類毒素，不影響自主神經系統"
+      },
+      {
+        "k": "D",
+        "t": "抗原性低，可重複施打，目前無常規疫苗"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "（記題沒有附答案，網站依講義判斷）Botox 是**純化、低劑量的活性 A 型毒素**，不是去毒化的類毒素；它也會阻斷自主神經的膽鹼性末梢（所以能治多汗症） → C 錯。",
+    "topics": [
+      "C. botulinum"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "k114f-91",
+    "source": "114 期末記題",
+    "section": "114 期末記題",
+    "num": 91,
+    "chapter": "spiro-myco",
+    "type": "mcq",
+    "stem": "下列有關 syphilis（梅毒）的敘述，何者正確？",
+    "options": [
+      {
+        "k": "A",
+        "t": "致病菌為 Borrelia burgdorferi"
+      },
+      {
+        "k": "B",
+        "t": "僅能經由性行為傳染"
+      },
+      {
+        "k": "C",
+        "t": "第三期梅毒具有高度傳染力"
+      },
+      {
+        "k": "D",
+        "t": "可透過 VDRL（Venereal Disease Research Laboratory）檢驗進行診斷"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "（記題沒有附答案，網站依講義判斷）VDRL、RPR 是梅毒的**篩檢試驗**（nontreponemal），陽性再用 FTA-ABS 等確認 → 選 D。\n(A) 是 *Treponema pallidum*；*B. burgdorferi* 引起萊姆病。(B) 還有垂直傳染。(C) 有傳染力的是第一、二期。",
+    "topics": [
+      "梅毒"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k114f-93",
+    "source": "114 期末記題",
+    "section": "114 期末記題",
+    "num": 93,
+    "chapter": "chlamydia-rickettsia",
+    "type": "mcq",
+    "stem": "下列何者不是經由 vector 傳播而感染？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Plague"
+      },
+      {
+        "k": "B",
+        "t": "Trachoma"
+      },
+      {
+        "k": "C",
+        "t": "Lyme disease"
+      },
+      {
+        "k": "D",
+        "t": "Typhus fever"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "（記題沒有附答案，網站依講義判斷）**Trachoma（砂眼，*C. trachomatis*）**主要經**手、毛巾等接觸眼分泌物**傳染 → 選 B。\nPlague 由跳蚤、Lyme disease 由硬蜱、typhus fever 由體蝨或跳蚤傳播。",
+    "topics": [
+      "傳播媒介"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "k114f-94",
+    "source": "114 期末記題",
+    "section": "114 期末記題",
+    "num": 94,
+    "chapter": "chlamydia-rickettsia",
+    "type": "mcq",
+    "stem": "下列何者不是 Chlamydia 被歸類為細菌的原因？",
+    "options": [
+      {
+        "k": "A",
+        "t": "具有 peptidoglycan（PDG）"
+      },
+      {
+        "k": "B",
+        "t": "具有 outer membrane"
+      },
+      {
+        "k": "C",
+        "t": "同時具有 DNA 與 RNA"
+      },
+      {
+        "k": "D",
+        "t": "對抗生素具敏感性"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "（記題沒有附答案，網站依講義判斷）披衣菌**幾乎沒有 peptidoglycan**，所以不能拿來當歸類為細菌的理由；外膜、同時有 DNA 與 RNA、對抗生素敏感都是 → 選 A。\n🎙️ 老師補充：有論文證明它有，但只是短暫（transient）出現。",
+    "topics": [
+      "披衣菌"
+    ],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "k114f-95",
+    "source": "114 期末記題",
+    "section": "114 期末記題",
+    "num": 95,
+    "chapter": "chlamydia-rickettsia",
+    "type": "mcq",
+    "stem": "下列有關 Coxiella burnetii 的敘述，何者錯誤？",
+    "options": [
+      {
+        "k": "A",
+        "t": "為絕對細胞內寄生菌"
+      },
+      {
+        "k": "B",
+        "t": "為 Q fever 的致病原"
+      },
+      {
+        "k": "C",
+        "t": "急性感染時主要測量對 phase II 抗原的 IgG 抗體"
+      },
+      {
+        "k": "D",
+        "t": "具生化武器潛力，其 large cell variant 具有 spore-like 結構"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "（記題沒有附答案，網站依講義判斷）類孢子、抗環境壓力的是 **small cell variant（SCV）**；large cell variant（LCV）是代謝活躍型 → D 錯。\n急性期只驗到 **phase II** 抗體，慢性期 phase I、II 都有。",
+    "topics": [
+      "Q fever"
+    ],
+    "pattern": "選錯誤／否定題"
   }
 ]

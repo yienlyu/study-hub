@@ -1970,5 +1970,376 @@
       "Reoviridae"
     ],
     "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "newf-58",
+    "source": "模擬新題",
+    "chapter": "vaccine",
+    "type": "mcq",
+    "stem": "Which of the following vaccines contains killed (inactivated) virus?",
+    "options": [
+      {
+        "k": "A",
+        "t": "MMR vaccine"
+      },
+      {
+        "k": "B",
+        "t": "Sabin polio vaccine"
+      },
+      {
+        "k": "C",
+        "t": "Varicella vaccine"
+      },
+      {
+        "k": "D",
+        "t": "Rabies vaccine"
+      },
+      {
+        "k": "E",
+        "t": "Intranasal influenza vaccine"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "**狂犬病疫苗是死毒**；同類還有 A 肝、Salk（IPV）、注射型流感。\n\nMMR、Sabin（OPV）、水痘、鼻噴流感都是**活減毒**疫苗。\n\n📍 講義 p.7–8 病毒疫苗表。",
+    "topics": [
+      "疫苗類型"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "newf-59",
+    "source": "模擬新題",
+    "chapter": "vaccine",
+    "type": "mcq",
+    "stem": "DTaP 三個成分的疫苗類型，下列配對何者正確？",
+    "options": [
+      {
+        "k": "A",
+        "t": "白喉：減毒活菌；破傷風：類毒素；百日咳：類毒素"
+      },
+      {
+        "k": "B",
+        "t": "白喉：類毒素；破傷風：類毒素；百日咳：非細胞性次單位"
+      },
+      {
+        "k": "C",
+        "t": "白喉：類毒素；破傷風：接合型；百日咳：減毒活菌"
+      },
+      {
+        "k": "D",
+        "t": "三者都是全菌不活化疫苗"
+      },
+      {
+        "k": "E",
+        "t": "三者都是核酸疫苗"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "**D、T 是 toxoid，aP 是 acellular（非細胞性）subunit**。\n\n類毒素是去毒化的毒素，不是微生物本身；百日咳疫苗則取菌體片段。\n\n📍 講義 p.9、p.10、p.13。",
+    "topics": [
+      "疫苗類型"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "newf-60",
+    "source": "模擬新題",
+    "chapter": "vaccine",
+    "type": "mcq",
+    "stem": "Why does conjugating a capsular polysaccharide to a carrier protein improve the immune response in young children?",
+    "options": [
+      {
+        "k": "A",
+        "t": "The polysaccharide is converted into a live organism"
+      },
+      {
+        "k": "B",
+        "t": "The carrier protein directly lyses the bacteria"
+      },
+      {
+        "k": "C",
+        "t": "Carrier peptides are presented on MHC class II and recruit helper T cells, allowing IgG and memory responses"
+      },
+      {
+        "k": "D",
+        "t": "The polysaccharide is presented on MHC class I to CD8 T cells"
+      },
+      {
+        "k": "E",
+        "t": "The carrier protein prevents any B cell activation"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "多醣是 **T-independent 抗原**，只能直接活化 B 細胞，主要產生 IgM、沒有記憶，幼兒尤其反應差。\n\n接上 carrier protein 後，**蛋白的 peptide 上 MHC II → helper T 幫忙 → IgG ＋ 記憶 B 細胞**。例：Hib、肺炎鏈球菌 PCV。\n\n📍 講義 p.12–13。",
+    "topics": [
+      "接合型疫苗"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "newf-61",
+    "source": "模擬新題",
+    "chapter": "vaccine",
+    "type": "mcq",
+    "stem": "Which of the following is a function of an adjuvant?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Extending the presence of antigen"
+      },
+      {
+        "k": "B",
+        "t": "Helping antigen-presenting cells take up the antigen"
+      },
+      {
+        "k": "C",
+        "t": "Activating macrophages and lymphocytes"
+      },
+      {
+        "k": "D",
+        "t": "Supporting cytokine production"
+      },
+      {
+        "k": "E",
+        "t": "All of the above"
+      }
+    ],
+    "answer": [
+      "E"
+    ],
+    "explain": "這四項就是講義列的**佐劑四大功能** → 選 E。\n\n常見佐劑：**alum**、Freund's adjuvant（礦物油 ± 分枝桿菌）、squalene、IL-1／IL-2／IL-12。\n\n📍 講義 p.19。",
+    "topics": [
+      "佐劑"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "newf-62",
+    "source": "模擬新題",
+    "chapter": "vaccine",
+    "type": "mcq",
+    "stem": "The virus-like particles (VLPs) in the currently licensed prophylactic HPV vaccine are composed of:",
+    "options": [
+      {
+        "k": "A",
+        "t": "Major capsid protein (L1)"
+      },
+      {
+        "k": "B",
+        "t": "Attenuated whole HPV"
+      },
+      {
+        "k": "C",
+        "t": "Hemagglutinin and neuraminidase"
+      },
+      {
+        "k": "D",
+        "t": "Hepatitis B surface antigen"
+      },
+      {
+        "k": "E",
+        "t": "HPV DNA encoding a polymerase"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "預防型 HPV 疫苗是 **L1 major capsid protein 自行組裝成的 VLP**，裡面沒有病毒核酸，不會感染。\n\n(C) 是流感次單位疫苗；(D) 是 B 肝疫苗。\n\n📍 講義 p.10。",
+    "topics": [
+      "次單位疫苗"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "newf-63",
+    "source": "模擬新題",
+    "chapter": "vaccine",
+    "type": "mcq",
+    "stem": "Which of the following is an example of a heterotypic vaccine?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Tetanus toxoid for tetanus"
+      },
+      {
+        "k": "B",
+        "t": "Salk vaccine for poliomyelitis"
+      },
+      {
+        "k": "C",
+        "t": "Cowpox (vaccinia) for smallpox"
+      },
+      {
+        "k": "D",
+        "t": "Recombinant HBsAg for hepatitis B"
+      },
+      {
+        "k": "E",
+        "t": "Hib conjugate vaccine for Hib meningitis"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "**Heterotypic（異種型）疫苗**用另一種相近的病原來產生交叉保護。講義的兩個例子：**cowpox → 天花、BCG（牛型分枝桿菌）→ 結核**。\n\n其餘選項的抗原都來自目標病原本身。\n\n📍 講義 p.12、15。",
+    "topics": [
+      "疫苗名詞"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "newf-64",
+    "source": "模擬新題",
+    "chapter": "vaccine",
+    "type": "mcq",
+    "stem": "一名曾感染登革病毒第一型的病人，兩年後感染第二型，出現登革出血熱。依 antibody-dependent enhancement（ADE）的假說，最合理的機轉為何？",
+    "options": [
+      {
+        "k": "A",
+        "t": "第一型抗體完全中和第二型病毒，使免疫反應過強"
+      },
+      {
+        "k": "B",
+        "t": "病人缺乏任何可結合第二型病毒的抗體"
+      },
+      {
+        "k": "C",
+        "t": "第二型病毒改用 CD4 作為受體"
+      },
+      {
+        "k": "D",
+        "t": "既有抗體能結合但不能中和第二型病毒，免疫複合物經 Fc receptor 進入細胞"
+      },
+      {
+        "k": "E",
+        "t": "補體缺乏使病毒無法進入細胞"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explain": "**ADE＝抗體結合但不中和**：免疫複合物被帶 **Fc receptor** 的單核球／巨噬細胞吃進去，病毒反而更容易進入細胞並大量複製。\n\n抗體效價太低時也會發生。提出者 **Halstead** 把人的抗體被動輸入恆河猴，再接種病毒來證明。\n\n📍 講義 p.23–26。",
+    "topics": [
+      "ADE"
+    ],
+    "pattern": "臨床情境題"
+  },
+  {
+    "id": "newf-65",
+    "source": "模擬新題",
+    "chapter": "vaccine",
+    "type": "mcq",
+    "stem": "以登革病毒 NS1 作為疫苗抗原，主要的安全疑慮為何？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Anti-NS1 抗體會與血小板、血管內皮細胞及 fibrinogen 交叉反應"
+      },
+      {
+        "k": "B",
+        "t": "NS1 會使疫苗株回復毒力"
+      },
+      {
+        "k": "C",
+        "t": "Anti-NS1 抗體會使 HIV 檢驗呈陽性"
+      },
+      {
+        "k": "D",
+        "t": "NS1 會嵌入宿主染色體"
+      },
+      {
+        "k": "E",
+        "t": "NS1 無法引起任何抗體反應"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explain": "登革疫苗的兩難：**anti-E → ADE；anti-NS1 → 自體免疫**（與血小板、內皮細胞、fibrinogen 交叉反應，屬 molecular mimicry）。\n\n(C) 是昆士蘭大學 COVID 疫苗用 HIV 蛋白片段當分子夾所造成的問題。\n\n📍 講義 p.28–30、p.33。",
+    "topics": [
+      "ADE",
+      "疫苗與自體免疫"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "newf-66",
+    "source": "模擬新題",
+    "chapter": "vaccine",
+    "type": "mcq",
+    "stem": "Which statement about nucleic acid vaccines is correct?",
+    "options": [
+      {
+        "k": "A",
+        "t": "They contain live attenuated virus"
+      },
+      {
+        "k": "B",
+        "t": "They consist of purified bacterial toxoid"
+      },
+      {
+        "k": "C",
+        "t": "mRNA vaccines must integrate into the host genome to work"
+      },
+      {
+        "k": "D",
+        "t": "Antigen expression in every recipient is guaranteed"
+      },
+      {
+        "k": "E",
+        "t": "The host's own cells produce the antigen; a DNA vaccine must be transcribed first, whereas mRNA is translated directly"
+      }
+    ],
+    "answer": [
+      "E"
+    ],
+    "explain": "核酸疫苗送進去的是**抗原的遺傳訊息**，由宿主細胞自己做出抗原。**DNA 要先轉錄，mRNA 直接轉譯**，不需嵌入染色體。\n\n(D) 老師特別提醒：打了核酸疫苗不保證做得出抗原蛋白，免疫力差的人尤其如此。講義例子：馬用 **West Nile** DNA 疫苗。\n\n📍 講義 p.11。",
+    "topics": [
+      "核酸疫苗"
+    ],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "newf-67",
+    "source": "模擬新題",
+    "chapter": "vaccine",
+    "type": "mcq",
+    "stem": "1955 年的 Cutter incident 造成約 200 名兒童感染小兒麻痺病毒，原因為何？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Sabin 口服疫苗在腸道回復毒力"
+      },
+      {
+        "k": "B",
+        "t": "Salk 疫苗中的病毒不活化不完全"
+      },
+      {
+        "k": "C",
+        "t": "疫苗佐劑 alum 過量"
+      },
+      {
+        "k": "D",
+        "t": "疫苗被破傷風毒素污染"
+      },
+      {
+        "k": "E",
+        "t": "接種者先前已有非中和性抗體"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explain": "Cutter Laboratories 生產的 **Salk（不活化）疫苗有病毒沒有完全殺死**（insufficiently killed virus）。\n\n(A) 回復毒力是 **Sabin 口服減毒疫苗**的風險（VAPP），兩者別混淆。\n\n📍 講義 p.5。",
+    "topics": [
+      "疫苗歷史與安全"
+    ],
+    "pattern": "選正確／單一概念題"
   }
 ]
