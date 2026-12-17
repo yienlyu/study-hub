@@ -399,9 +399,28 @@
       ent.private ? Private.json(`${sid}/${f}`) : fetchJSON(`${ent.path}/${f}`);
     const meta = await get("subject.json");
     pickMock(meta);
-    const lists = await Promise.all(
-      (meta.questionFiles || []).map((f) => get(f).catch(() => [])),
-    );
+    // 掛在這一科底下的私人題庫：只有名單上的帳號會多出這些來源與題目，載不到就當作沒有
+    const addonKey = Private.addonIds(sid).join();
+    const [lists, addons] = await Promise.all([
+      Promise.all(
+        (meta.questionFiles || []).map((f) => get(f).catch(() => [])),
+      ),
+      Promise.all(
+        Private.addonIds(sid).map((id) => Private.addon(id).catch(() => null)),
+      ),
+    ]);
+    // 載入途中名單變了（剛登入、登出）：依新的名單重載
+    if (addonKey !== Private.addonIds(sid).join()) return loadSubject0(sid);
+    for (const a of addons.filter(Boolean)) {
+      const src = meta.sources || DEFAULT_SOURCES;
+      const at = src.findIndex((x) => x.kind === "new");
+      meta.sources = [
+        ...src.slice(0, at < 0 ? src.length : at),
+        ...a.sources,
+        ...(at < 0 ? [] : src.slice(at)),
+      ];
+      lists.push(...a.lists);
+    }
     const questions = lists.flat();
     // 題組：「承上題…」「Continued.」「[Group X, continued]」接在同檔前一題後面；「（題組 a–b）」開頭相同的連續題目同一組。
     // q.grp = 組頭 id，groups[組頭] = 依原順序的整組題目。隨機出題時整組一起出、順序不變。
@@ -739,6 +758,8 @@
   // 內容不放公開 repo：檔案在 Supabase storage 的 private bucket「private-subjects/<科目 id>/…」，
   // 誰能看由 public.private_access（user_id, subject, title）決定；RLS 只讓使用者讀到自己的列與被授權的檔案。
   // 沒登入或沒權限時 entries() 是空的，這些科目在網站上完全不存在。
+  // 名單的 parent 有填科目 id 時，那一列不是獨立科目，而是掛在該科底下的題庫（addon）：
+  // subject.json 只要 sources 與 questionFiles，載入該科時併進去。
   const PRIV_BUCKET = "private-subjects";
   // 私人科目（台大碩班、丙組、USMLE）開關：false 時網站完全不載入；Supabase 檔案與權限不受影響
   const PRIVATE_ENABLED = true;
@@ -750,20 +771,55 @@
       return (this._p = (async () => {
         if (!PRIVATE_ENABLED) return (this.list = []);
         await Cloud.ready;
+        if (Cloud.sb && !Cloud.user) this.setAddons([]);
         if (!Cloud.sb || !Cloud.user) return (this.list = []);
         const { data, error } = await Cloud.sb
           .from("private_access")
-          .select("subject, title");
+          .select("subject, title, parent");
         if (error) {
           console.warn("private_access", error);
           return (this.list = []);
         }
-        return (this.list = (data || []).map((r) => ({
-          id: r.subject,
-          private: true,
-          title: r.title || "",
-        })));
+        this.setAddons((data || []).filter((r) => r.parent));
+        return (this.list = (data || [])
+          .filter((r) => !r.parent)
+          .map((r) => ({
+            id: r.subject,
+            private: true,
+            title: r.title || "",
+          })));
       })());
+    },
+    // 這台裝置上次登入時查到的掛載清單 { 科目 id: [題庫 id] }。只是提示（沒有的人不用等登入），
+    // 真正的權限由 storage 的 RLS 把關
+    addonIds: (sid) =>
+      (PRIVATE_ENABLED && store.get("sh:addons", {})[sid]) || [],
+    setAddons(rows) {
+      const old = store.get("sh:addons", {}),
+        now = {};
+      for (const r of rows) (now[r.parent] ||= []).push(r.subject);
+      for (const ids of Object.values(now)) ids.sort();
+      const diff = Object.keys({ ...old, ...now }).filter(
+        (p) => (old[p] || []).join() !== (now[p] || []).join(),
+      );
+      if (!diff.length) return;
+      store.set("sh:addons", now);
+      for (const p of diff) delete DB.subjects[p];
+      cmdIndex = cmdIndexP = null;
+      // 正在看那一科：重畫，題目才會出現／消失
+      const sid = (/^#\/s\/([^/?]+)/.exec(location.hash) || [])[1];
+      if (diff.includes(sid)) setTimeout(route, 0);
+    },
+    async addon(id) {
+      await Cloud.ready;
+      if (!Cloud.user) return null;
+      const m = await this.json(`${id}/subject.json`);
+      return {
+        sources: m.sources || [],
+        lists: await Promise.all(
+          (m.questionFiles || []).map((f) => this.json(`${id}/${f}`)),
+        ),
+      };
     },
     async blob(path) {
       await Cloud.ready;
@@ -783,6 +839,8 @@
     // 登入狀態改變：清掉私人科目快取，下一次 route 重新判斷權限
     reset() {
       for (const e of this.list || []) delete DB.subjects[e.id];
+      this.setAddons([]);
+      cmdIndex = cmdIndexP = null;
       this.list = null;
       this._p = null;
     },
