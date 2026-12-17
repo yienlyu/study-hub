@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 400" role="img" aria-label="免疫檢查點 CTLA-4 與 PD-1。左邊在淋巴結的活化早期：樹突細胞的 B7 接 CD28 是油門，接 CTLA-4 是煞車，CTLA-4 親和力比 CD28 高 20 倍以上，ipilimumab 擋住 CTLA-4。右邊在腫瘤旁的作用期：腫瘤的 PD-L1 接 T 細胞的 PD-1 讓 T 細胞關機，pembrolizumab、nivolumab 擋 PD-1，atezolizumab 擋 PD-L1。">
+<defs><marker id="checkp-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="checkp-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="checkp-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="checkp-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="checkp-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">CTLA-4：活化早期，在淋巴結</text>
+<text x="404" y="20" class="th">PD-1：作用期，在腫瘤旁</text>
+<path d="M390 30 L390 340" class="lt"/>
+<rect x="14" y="40" width="96" height="210" rx="16" class="bg"/>
+<text x="62" y="140" text-anchor="middle" class="tb" style="font-size:13.5px;">樹突細胞</text>
+<text x="62" y="158" text-anchor="middle" class="ts" style="font-size:12px;">APC</text>
+<rect x="280" y="40" width="96" height="210" rx="16" class="bv"/>
+<text x="328" y="150" text-anchor="middle" class="tb" style="font-size:13.5px;">T 細胞</text>
+<rect x="96" y="62" width="56" height="28" rx="10" class="bp"/><text x="124" y="80.025" text-anchor="middle" class="tb" style="font-size:11.5px">MHC</text>
+<rect x="234" y="62" width="60" height="28" rx="10" class="bp"/><text x="264" y="80.025" text-anchor="middle" class="tb" style="font-size:11.5px">TCR</text>
+<path d="M152 76 L234 76" class="ln" style="stroke-width:4"/>
+<text x="193" y="57" text-anchor="middle" class="tb " style="font-size:11.5px;">signal 1</text>
+<rect x="96" y="124" width="56" height="28" rx="10" class="bp"/><text x="124" y="142.025" text-anchor="middle" class="tb" style="font-size:11.5px">B7</text>
+<rect x="234" y="124" width="60" height="28" rx="10" class="bp"/><text x="264" y="142.025" text-anchor="middle" class="tb" style="font-size:11.5px">CD28</text>
+<path d="M152 138 L234 138" class="lg" style="stroke-width:4"/>
+<text x="193" y="119" text-anchor="middle" class="tb " style="font-size:11.5px;">油門（＋）</text>
+<rect x="96" y="196" width="56" height="28" rx="10" class="bp"/><text x="124" y="214.025" text-anchor="middle" class="tb" style="font-size:11.5px">B7</text>
+<rect x="234" y="196" width="60" height="28" rx="10" class="bp"/><text x="264" y="214.025" text-anchor="middle" class="tb" style="font-size:11.5px">CTLA-4</text>
+<path d="M152 210 L234 210" class="lr" style="stroke-width:4"/>
+<text x="193" y="191" text-anchor="middle" class="tb tr" style="font-size:11.5px;">煞車（−）</text>
+<text x="193" y="240" text-anchor="middle" class="ts" style="font-size:11px;">搶 B7，親和力高 20 倍</text>
+<rect x="14" y="266" width="362" height="64" rx="10" class="br"/><text x="195" y="286.9" text-anchor="middle" class="tb" style="font-size:14px">Ipilimumab（anti-CTLA-4）</text><text x="195" y="302.9" text-anchor="middle" class="ts" style="font-size:12px">擋住煞車 → B7 重新接上 CD28</text><text x="195" y="318.9" text-anchor="middle" class="ts" style="font-size:12px">CTLA-4 也大量表現在 Treg</text>
+<rect x="404" y="40" width="96" height="210" rx="16" class="br"/>
+<text x="452" y="148" text-anchor="middle" class="tb" style="font-size:13.5px;">腫瘤細胞</text>
+<rect x="670" y="40" width="96" height="210" rx="16" class="bv"/>
+<text x="718" y="140" text-anchor="middle" class="tb" style="font-size:13px;">effector</text>
+<text x="718" y="157" text-anchor="middle" class="tb" style="font-size:13px;">T 細胞</text>
+<rect x="486" y="70" width="56" height="28" rx="10" class="bp"/><text x="514" y="88.025" text-anchor="middle" class="tb" style="font-size:11.5px">MHC I</text>
+<rect x="624" y="70" width="60" height="28" rx="10" class="bp"/><text x="654" y="88.025" text-anchor="middle" class="tb" style="font-size:11.5px">TCR</text>
+<path d="M542 84 L624 84" class="ln" style="stroke-width:4"/>
+<text x="583" y="65" text-anchor="middle" class="tb " style="font-size:11.5px;">signal 1</text>
+<rect x="486" y="170" width="56" height="28" rx="10" class="bp"/><text x="514" y="188.025" text-anchor="middle" class="tb" style="font-size:11.5px">PD-L1</text>
+<rect x="624" y="170" width="60" height="28" rx="10" class="bp"/><text x="654" y="188.025" text-anchor="middle" class="tb" style="font-size:11.5px">PD-1</text>
+<path d="M542 184 L624 184" class="lr" style="stroke-width:4"/>
+<text x="583" y="165" text-anchor="middle" class="tb tr" style="font-size:11.5px;">煞車（−）</text>
+<text x="583" y="214" text-anchor="middle" class="ts" style="font-size:11.5px;">T 細胞耗竭、凋亡</text>
+<rect x="404" y="266" width="362" height="64" rx="10" class="br"/><text x="585" y="286.725" text-anchor="middle" class="tb" style="font-size:13.5px">Pembrolizumab、nivolumab（anti-PD-1）</text><text x="585" y="302.725" text-anchor="middle" class="ts" style="font-size:12px">atezolizumab 擋的是 PD-L1</text><text x="585" y="318.725" text-anchor="middle" class="ts" style="font-size:12px">擋哪一邊都可以，T 細胞恢復毒殺</text>
+<rect x="14" y="346" width="752" height="44" rx="10" class="bw"/><text x="390" y="372.725" text-anchor="middle" class="tb" style="font-size:13.5px">都是「放開煞車」，不是直接踩油門；煞車放掉的代價是自體免疫副作用（irAE）</text>
+</svg>

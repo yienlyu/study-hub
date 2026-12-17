@@ -1,0 +1,2023 @@
+[
+ {
+  "id": "k114f-04",
+  "source": "114 期末考古",
+  "num": 4,
+  "chapter": "ch12",
+  "type": "mcq",
+  "stem": "What is the correct order for the following members of the MAP kinase cascade? (1) MEK (2) ERK (3) Raf (4) RTK",
+  "options": [
+   {
+    "k": "A",
+    "t": "4 → 2 → 3 → 1"
+   },
+   {
+    "k": "B",
+    "t": "2 → 1 → 3 → 4"
+   },
+   {
+    "k": "C",
+    "t": "4 → 3 → 1 → 2"
+   },
+   {
+    "k": "D",
+    "t": "4 → 1 → 2 → 3"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "（考古未附答案，網站依課本判斷）RTK →（Grb2、Sos、Ras）→ **Raf → MEK → ERK**。Raf 是 MAPKKK、MEK 是 MAPKK、ERK 是 MAPK，每一級磷酸化下一級。",
+  "topics": [
+   "RTK 與胰島素訊號"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k114f-05",
+  "source": "114 期末考古",
+  "num": 5,
+  "chapter": "ch12",
+  "type": "mcq",
+  "stem": "Steroid hormone response elements (SREs) are ______, which, when bound to ______, alter gene expression at the level of ______.",
+  "options": [
+   {
+    "k": "A",
+    "t": "Intron sequences; steroid hormones; RNA splicing"
+   },
+   {
+    "k": "B",
+    "t": "Regulatory DNA sequences; hormone-receptor complexes; transcription"
+   },
+   {
+    "k": "C",
+    "t": "Protein motifs; secondary messengers; translation"
+   },
+   {
+    "k": "D",
+    "t": "Promoter regions; RNA polymerase; post-translational modification"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "（考古未附答案，網站依課本判斷）荷爾蒙反應元件（HRE）是一段**調控用的 DNA 序列**；和它結合的是**荷爾蒙–受體複合物**，不是荷爾蒙自己；改變的是**轉錄**。\n(A) 與剪接無關。\n(C) HRE 是 DNA，不是蛋白質 motif；類固醇也不走第二傳訊者。\n(D) 結合的不是 RNA polymerase，也不是轉譯後修飾。",
+  "topics": [
+   "核受體與類固醇激素"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k114f-06",
+  "source": "114 期末考古",
+  "num": 6,
+  "chapter": "ch12",
+  "type": "mcq",
+  "stem": "InsP₃ binds to ______ channels in the endoplasmic reticulum, while DAG activates ______.",
+  "options": [
+   {
+    "k": "A",
+    "t": "Na⁺; protein kinase A"
+   },
+   {
+    "k": "B",
+    "t": "Na⁺; protein kinase C"
+   },
+   {
+    "k": "C",
+    "t": "Ca²⁺; protein kinase A"
+   },
+   {
+    "k": "D",
+    "t": "Ca²⁺; protein kinase C"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "（考古未附答案，網站依課本判斷）PLC 把 PIP₂ 切成 IP₃ 和 DAG：**IP₃ 打開內質網的 Ca²⁺ 通道**，**DAG（加上 Ca²⁺）活化 PKC**。PKA 是由 cAMP 活化。這題 109、113 期末也考過。",
+  "topics": [
+   "IP3／DAG／Ca²⁺"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k114f-07",
+  "source": "114 期末考古",
+  "num": 7,
+  "chapter": "ch12",
+  "type": "mcq",
+  "stem": "Which of the following pathways correctly shows how glycogen synthase is activated in response to the activation of IRS-1 by insulin binding?",
+  "options": [
+   {
+    "k": "A",
+    "t": "IRS-1 causes activation of protein kinase B, which phosphorylates glycogen synthase kinase, thus preventing phosphorylation of glycogen synthase."
+   },
+   {
+    "k": "B",
+    "t": "IRS-1 activates a cascade that ultimately phosphorylates ERK, which then binds to glycogen synthase."
+   },
+   {
+    "k": "C",
+    "t": "IRS-1 activates phosphoinositide 3-kinase and the resulting PIP₃ is an allosteric activator of glycogen synthase."
+   },
+   {
+    "k": "D",
+    "t": "IRS-1 activates guanylate cyclase and the resulting cGMP binds to glycogen synthase kinase, thus preventing phosphorylation of glycogen synthase."
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "（考古未附答案，網站依課本判斷）IRS-1 → PI3K → PIP₃ → **PKB（Akt）→ 磷酸化 GSK3，使它失活** → glycogen synthase 不再被磷酸化 → 維持活性。\n(B) ERK 走 MAPK 路徑，調控基因表現與增生。\n(C) PIP₃ 是用來活化 PKB，不直接作用在 glycogen synthase。\n(D) 和 cGMP 無關。\n這題 109、百十二、113 的期末考古都有。",
+  "topics": [
+   "RTK 與胰島素訊號"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k114f-25",
+  "source": "114 期末考古",
+  "num": 25,
+  "chapter": "ch26",
+  "type": "mcq",
+  "stem": "Which of the following sequences is most likely to contain the eukaryotic RNA polymerase II polyadenylation signal?（記題者註：111-2 國考）",
+  "options": [
+   {
+    "k": "A",
+    "t": "5'-AUUCAUGUGCGGCGCGCCGCAGCUCCUAGCUUUUU-3'"
+   },
+   {
+    "k": "B",
+    "t": "5'-GUGCGGCGAUUCAUCGCCGCAGCUCCUAGCUUUUU-3'"
+   },
+   {
+    "k": "C",
+    "t": "5'-GUGCGGCGAUUCAUCGCCGCUUUUUAGCUCCUAGC-3'"
+   },
+   {
+    "k": "D",
+    "t": "5'-AAAAAUUUUUUAAUAAAAGGGGGGGGUUUUUUGG-3'"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "（考古未附答案，網站依課本判斷）Poly(A) addition signal 是 **AAUAAA**，只有 (D) 有（…UUU**AAUAAA**AGG…），而且下游接 G／U-rich 序列。\n(A)(B) 後面的「髮夾＋一串 U」像原核 ρ-independent 終止子。\n(C) 也沒有 AAUAAA。",
+  "topics": [
+   "mRNA 加工：cap、poly(A)、splicing"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k114f-27",
+  "source": "114 期末考古",
+  "num": 27,
+  "chapter": "ch26",
+  "type": "mcq",
+  "stem": "During transcription elongation by prokaryotic RNA polymerase, which subunit participates least?",
+  "options": [
+   {
+    "k": "A",
+    "t": "α (alpha)"
+   },
+   {
+    "k": "B",
+    "t": "β (beta)"
+   },
+   {
+    "k": "C",
+    "t": "β′ (beta prime)"
+   },
+   {
+    "k": "D",
+    "t": "σ (sigma)"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "（考古未附答案，網站依課本判斷）**σ 只負責辨識 promoter（起始）**，合成約 8–9 個核苷酸後就離開；延長由 core enzyme（α₂ββ′ω）進行。",
+  "topics": [
+   "RNA polymerase 與 σ factor"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "k114f-28",
+  "source": "114 期末考古",
+  "num": 28,
+  "chapter": "ch26",
+  "type": "mcq",
+  "stem": "In vertebrates, which enzyme synthesizes 5S rRNA and tRNA?",
+  "options": [
+   {
+    "k": "A",
+    "t": "RNA polymerase I"
+   },
+   {
+    "k": "B",
+    "t": "RNA polymerase II"
+   },
+   {
+    "k": "C",
+    "t": "RNA polymerase III"
+   },
+   {
+    "k": "D",
+    "t": "Ribosomal RNase"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "（考古未附答案，網站依課本判斷）**Pol III：tRNA、5S rRNA**。Pol I 做 28S、18S、5.8S rRNA；Pol II 做 mRNA 和多數 snRNA。109 期末、百十二考古有中文版。",
+  "topics": [
+   "rRNA／tRNA 與 RNA 穩定性",
+   "RNA polymerase 與 σ factor"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k114f-29",
+  "source": "114 期末考古",
+  "num": 29,
+  "chapter": "ch26",
+  "type": "mcq",
+  "stem": "In vertebrates, which enzyme synthesizes 18S rRNA and 28S rRNA?",
+  "options": [
+   {
+    "k": "A",
+    "t": "RNA polymerase I"
+   },
+   {
+    "k": "B",
+    "t": "RNA polymerase II"
+   },
+   {
+    "k": "C",
+    "t": "RNA polymerase III"
+   },
+   {
+    "k": "D",
+    "t": "Ribosomal RNase"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "（考古未附答案，網站依課本判斷）**Pol I** 轉錄出 45S pre-rRNA，再切成 18S、5.8S、28S。只有 **5S** 是 Pol III 做的。",
+  "topics": [
+   "rRNA／tRNA 與 RNA 穩定性",
+   "RNA polymerase 與 σ factor"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k114f-30",
+  "source": "114 期末考古",
+  "num": 30,
+  "chapter": "ch26",
+  "type": "mcq",
+  "stem": "Which of the following possesses reverse transcriptase activity?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Telomerase"
+   },
+   {
+    "k": "B",
+    "t": "Hammerhead ribozyme"
+   },
+   {
+    "k": "C",
+    "t": "RNase P"
+   },
+   {
+    "k": "D",
+    "t": "RNA polymerase III"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "（考古未附答案，網站依課本判斷）**Telomerase 用自帶的 RNA 當模板合成 DNA**，就是反轉錄酶（TERT）。\n(B) Hammerhead ribozyme 切 RNA。\n(C) RNase P 切 tRNA 前驅物的 5′ 端，也是 ribozyme。\n(D) 以 DNA 為模板合成 RNA。",
+  "topics": [
+   "反轉錄與 telomerase"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k114f-31",
+  "source": "114 期末考古",
+  "num": 31,
+  "chapter": "ch27",
+  "type": "mcq",
+  "stem": "Most eukaryotic cells have 40–50 different tRNAs. Which sequence is common in all tRNAs?（記題的 C、D 選項相同）",
+  "options": [
+   {
+    "k": "A",
+    "t": "3′ end containing –CCA–OH 3′"
+   },
+   {
+    "k": "B",
+    "t": "3′ end containing –AAC–OH 3′"
+   },
+   {
+    "k": "C",
+    "t": "5′ end containing –CCA–p 5′"
+   },
+   {
+    "k": "D",
+    "t": "5′ end containing –CCA–p 5′"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "（考古未附答案，網站依課本判斷）所有成熟 tRNA 的 **3′ 端都是 CCA–OH**，胺基酸就接在最後一個 A 的 3′-OH 上（acceptor stem）。",
+  "topics": [
+   "tRNA 與胺基酸活化"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k114f-35",
+  "source": "114 期末考古",
+  "num": 35,
+  "chapter": "ch27",
+  "type": "mcq",
+  "stem": "Translation elongation includes the following steps: ① aminoacyl-tRNA binding to ribosome ② peptide bond formation ③ translocation ④ tRNA exits the ribosome. What is the order of reactions?",
+  "options": [
+   {
+    "k": "A",
+    "t": "① ② ③ ④"
+   },
+   {
+    "k": "B",
+    "t": "③ ① ② ④"
+   },
+   {
+    "k": "C",
+    "t": "③ ④ ① ②"
+   },
+   {
+    "k": "D",
+    "t": "① ③ ② ④"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "（考古未附答案，網站依課本判斷）新的 aa-tRNA 進 **A site**（EF-Tu、GTP）→ **peptidyl transferase**（23S rRNA）形成肽鍵 → **translocation**（EF-G、GTP）往 3′ 端移一個 codon → 空的 tRNA 從 **E site** 離開。",
+  "topics": [
+   "轉譯延長"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k114f-37",
+  "source": "114 期末考古",
+  "num": 37,
+  "chapter": "ch27",
+  "type": "mcq",
+  "stem": "Ribosomes recognize the initiation codon AUG to start protein synthesis. Which initiator amino acid is used?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Met is used in eukaryotes and bacteria"
+   },
+   {
+    "k": "B",
+    "t": "fMet (N-formyl-Met) is used in eukaryotes and bacteria"
+   },
+   {
+    "k": "C",
+    "t": "Met is used in eukaryotes, fMet (N-formyl-Met) is used in bacteria"
+   },
+   {
+    "k": "D",
+    "t": "fMet (N-formyl-Met) is used in eukaryotes, Met is used in bacteria"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "（考古未附答案，網站依課本判斷）**細菌用 fMet、真核用 Met**。記題把 N-formyl-Met 簡寫成「N-Met」，這裡改寫清楚。",
+  "topics": [
+   "轉譯起始"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k114f-40",
+  "source": "114 期末考古",
+  "num": 40,
+  "chapter": "ch28",
+  "type": "mcq",
+  "stem": "What is the primary function of eukaryotic HDAC?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Regulating gene transcription"
+   },
+   {
+    "k": "B",
+    "t": "Increasing histone abundance"
+   },
+   {
+    "k": "C",
+    "t": "Regulating mRNA translation"
+   },
+   {
+    "k": "D",
+    "t": "Increasing stability of eIF4G"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "（考古未附答案，網站依課本判斷）HDAC（histone deacetylase）把組蛋白 Lys 上的乙醯基拿掉 → 恢復正電、和 DNA 纏更緊 → **轉錄下降**。它調控的是轉錄，不影響組蛋白的量、也不管轉譯。109 期末、百十二考古有中文版。",
+  "topics": [
+   "真核調控：enhancer、甲基化、RNA"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k114f-45",
+  "source": "114 期末考古",
+  "num": 45,
+  "chapter": "ch22n",
+  "type": "mcq",
+  "stem": "Which one is NOT a target of control in the de novo synthesis of purine nucleotides?",
+  "options": [
+   {
+    "k": "A",
+    "t": "PRPP synthetase"
+   },
+   {
+    "k": "B",
+    "t": "Adenylosuccinate synthetase"
+   },
+   {
+    "k": "C",
+    "t": "PRPP amidotransferase"
+   },
+   {
+    "k": "D",
+    "t": "Ribonucleotide reductase"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "（考古未附答案，網站依課本判斷）Purine de novo 合成的調控點：**PRPP synthetase、glutamine-PRPP amidotransferase**（主要）、以及 IMP 分岔後的 **adenylosuccinate synthetase**（AMP 抑制）和 IMP dehydrogenase（GMP 抑制）。\n(D) RNR 是把 NDP 還原成 dNDP，不在 purine de novo 路徑裡。",
+  "topics": [
+   "Purine 合成與調控"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "k109f-01",
+  "source": "109 期末考古",
+  "num": 1,
+  "chapter": "ch22n",
+  "type": "mcq",
+  "stem": "The major control of de novo pyrimidine nucleotide synthesis in man is:",
+  "options": [
+   {
+    "k": "A",
+    "t": "feedback inhibition of glutamine-PRPP amidotransferase."
+   },
+   {
+    "k": "B",
+    "t": "feedback inhibition of aspartate transcarbamylase."
+   },
+   {
+    "k": "C",
+    "t": "availability of N-acetyl glutamate."
+   },
+   {
+    "k": "D",
+    "t": "substrate availability."
+   },
+   {
+    "k": "E",
+    "t": "competitive inhibition of carbamoyl phosphate synthetase II."
+   }
+  ],
+  "answer": [
+   "E"
+  ],
+  "explain": "人的限速步驟是 **CPS II**（細胞質），被 UTP 抑制。\n(A) 是 purine 合成。\n(B) ATCase 是**細菌**的調控點；人的 ATCase 活性很高，不是限速步驟。\n(C) N-acetylglutamate 活化的是粒線體 **CPS I**（尿素循環）。\n原檔提醒：如果考卷沒有 (E)，才選 (B)。",
+  "topics": [
+   "Pyrimidine 合成"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k109f-02",
+  "source": "109 期末考古",
+  "num": 2,
+  "chapter": "ch22n",
+  "type": "mcq",
+  "stem": "The formation of dATP for DNA synthesis occurs primarily by:",
+  "options": [
+   {
+    "k": "A",
+    "t": "de novo synthesis beginning with dPRPP"
+   },
+   {
+    "k": "B",
+    "t": "salvaging using A-PRT"
+   },
+   {
+    "k": "C",
+    "t": "converting ADP to dADP using thioredoxin"
+   },
+   {
+    "k": "D",
+    "t": "converting dIMP to dAMP using 5,10-methylene THF"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "**RNR 把 ADP 還原成 dADP**（還原力來自 thioredoxin），再由 nucleoside diphosphate kinase 變 dATP。\n(A) 沒有 dPRPP 這條路。\n(B) APRT 做出 AMP，不是去氧型。\n(D) methylene-THF 用在 dUMP → dTMP。",
+  "topics": [
+   "Ribonucleotide reductase 與 dTMP"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k109f-03",
+  "source": "109 期末考古",
+  "num": 3,
+  "chapter": "ch22n",
+  "type": "mcq",
+  "stem": "Which of the following would NOT be expected to contribute to hyperuricemia (gout)?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Unusually high levels of PRPP"
+   },
+   {
+    "k": "B",
+    "t": "Inhibition of xanthine oxidase"
+   },
+   {
+    "k": "C",
+    "t": "Unusually high turnover of nucleic acids"
+   },
+   {
+    "k": "D",
+    "t": "High activity of adenosine deaminase"
+   },
+   {
+    "k": "E",
+    "t": "Deficiency of HGPRT"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "**抑制 xanthine oxidase 會減少尿酸**，正是 allopurinol 的作用。\n(A) PRPP 多 → purine 合成多。\n(C) 核酸分解多 → 尿酸多。\n(D) ADA 把 adenosine 變 inosine，往尿酸走。\n(E) HGPRT 缺乏 → salvage 不足、PRPP 堆積。",
+  "topics": [
+   "核苷酸分解與痛風"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "k109f-05",
+  "source": "109 期末考古",
+  "num": 5,
+  "chapter": "ch22n",
+  "type": "mcq",
+  "stem": "Allopurinol is an inhibitor of xanthine oxidase. Administration of allopurinol to a patient with gout and normal HGPRT levels would be expected to lead to all of the following EXCEPT:",
+  "options": [
+   {
+    "k": "A",
+    "t": "decreased urate in the urine."
+   },
+   {
+    "k": "B",
+    "t": "an increase of hypoxanthine in the blood."
+   },
+   {
+    "k": "C",
+    "t": "increased levels of PRPP."
+   },
+   {
+    "k": "D",
+    "t": "increased xanthine in the blood."
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "Xanthine oxidase 被擋住 → 尿酸下降、hypoxanthine 與 xanthine 上升。HGPRT 正常時，這些鹼基會走 salvage，**消耗 PRPP**，所以 PRPP 是**下降**，de novo 合成也跟著變慢。",
+  "topics": [
+   "核苷酸分解與痛風",
+   "抗代謝藥物"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "k109f-06",
+  "source": "109 期末考古",
+  "num": 6,
+  "chapter": "ch22n",
+  "type": "mcq",
+  "stem": "Name the genetic disorder caused by deficiency of HGPRT.",
+  "options": [
+   {
+    "k": "A",
+    "t": "SCID"
+   },
+   {
+    "k": "B",
+    "t": "Lesch-Nyhan syndrome"
+   },
+   {
+    "k": "C",
+    "t": "Cystic fibrosis"
+   },
+   {
+    "k": "D",
+    "t": "Down syndrome"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "**Lesch-Nyhan syndrome**：HGPRT 缺乏、X 染色體隱性，高尿酸、神經症狀與自殘。\n(A) SCID 的其中一個原因是 **ADA** 缺乏。",
+  "topics": [
+   "Salvage、Lesch-Nyhan 與 SCID"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k109f-07",
+  "source": "109 期末考古",
+  "num": 7,
+  "chapter": "ch22n",
+  "type": "mcq",
+  "stem": "During nucleotide synthesis, the activity of thymidylate synthase is inhibited by which antitumor agent?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Aminopterin"
+   },
+   {
+    "k": "B",
+    "t": "Methotrexate"
+   },
+   {
+    "k": "C",
+    "t": "5-FU"
+   },
+   {
+    "k": "D",
+    "t": "Azaserine"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "**5-FU → FdUMP，自殺型抑制 thymidylate synthase**。\n(A)(B) 抑制 DHFR，是間接減少 dTMP。\n(D) Azaserine 抑制 glutamine amidotransferase。",
+  "topics": [
+   "抗代謝藥物",
+   "Ribonucleotide reductase 與 dTMP"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k109f-08",
+  "source": "109 期末考古",
+  "num": 8,
+  "chapter": "ch25",
+  "type": "mcq",
+  "stem": "大腸桿菌 DNA 聚合酶 I（DNA polymerase I）的何種酵素活性會參與執行 nick translation？",
+  "options": [
+   {
+    "k": "A",
+    "t": "polymerase 與 5′→3′ exonuclease"
+   },
+   {
+    "k": "B",
+    "t": "polymerase 與 3′→5′ exonuclease"
+   },
+   {
+    "k": "C",
+    "t": "5′→3′ 與 3′→5′ exonuclease"
+   },
+   {
+    "k": "D",
+    "t": "polymerase、5′→3′ 與 3′→5′ exonuclease"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "在 nick 處，**5′→3′ exonuclease 往前切掉 primer，polymerase 同時在後面補 DNA**，nick 就往 3′ 端移動。3′→5′ exonuclease 是校正用的。百十二考古也收錄。",
+  "topics": [
+   "DNA polymerase 種類與活性"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k109f-10",
+  "source": "109 期末考古",
+  "num": 10,
+  "chapter": "ch25",
+  "type": "mcq",
+  "stem": "聚合酶連鎖反應（PCR）不需要下列何種物質？",
+  "options": [
+   {
+    "k": "A",
+    "t": "DNA 雙股模板（template）"
+   },
+   {
+    "k": "B",
+    "t": "引子（primer）"
+   },
+   {
+    "k": "C",
+    "t": "去氧核醣核酸聚合酶（DNA polymerase）"
+   },
+   {
+    "k": "D",
+    "t": "反轉錄酶（reverse transcriptase）"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "PCR 要模板、兩段 primer、dNTP、耐熱 DNA polymerase。**反轉錄酶是 RT-PCR** 先把 RNA 變 cDNA 才需要。百十二考古也收錄。",
+  "topics": [
+   "PCR"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "k109f-11",
+  "source": "109 期末考古",
+  "num": 11,
+  "chapter": "ch25",
+  "type": "mcq",
+  "stem": "下列有關真核生物 DNA 複製的敘述，何者錯誤？",
+  "options": [
+   {
+    "k": "A",
+    "t": "主要由 DNA polymerase I 進行 DNA 複製"
+   },
+   {
+    "k": "B",
+    "t": "複製起始需要 RNA 引子（primer）"
+   },
+   {
+    "k": "C",
+    "t": "Helicase 可解開雙股螺旋 DNA"
+   },
+   {
+    "k": "D",
+    "t": "Replication protein A（RPA）可和單股 DNA 結合"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "DNA Pol I 是**原核**的酵素，而且主要工作是去 primer。真核複製靠 **Pol ε（leading）、Pol δ（lagging）**，Pol α 做 primer。原檔詳解寫「應為 Pol III」，那是原核的答案。\n(D) RPA 就是真核的 SSB。",
+  "topics": [
+   "DNA polymerase 種類與活性",
+   "Replication fork：primase、helicase、Okazaki"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "k109f-12",
+  "source": "109 期末考古",
+  "num": 12,
+  "chapter": "ch25",
+  "type": "mcq",
+  "stem": "在人類細胞中，每一條染色體有幾個複製原點（replication origin）？",
+  "options": [
+   {
+    "k": "A",
+    "t": "1"
+   },
+   {
+    "k": "B",
+    "t": "2"
+   },
+   {
+    "k": "C",
+    "t": "3"
+   },
+   {
+    "k": "D",
+    "t": "＞3"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "真核染色體有**很多個 origin** 同時開始；*E. coli* 只有一個 oriC。",
+  "topics": [
+   "複製起始與方向"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k109f-13",
+  "source": "109 期末考古",
+  "num": 13,
+  "chapter": "ch24",
+  "type": "mcq",
+  "stem": "與染色體結合的蛋白質中，有五種具有明顯的胺基酸共識序列，富含 lysine、arginine，是染色質的主要結構蛋白。請問是哪一種蛋白質？",
+  "options": [
+   {
+    "k": "A",
+    "t": "支架蛋白（scaffolding proteins）"
+   },
+   {
+    "k": "B",
+    "t": "核仁蛋白（nucleolus proteins）"
+   },
+   {
+    "k": "C",
+    "t": "組織蛋白（histone proteins）"
+   },
+   {
+    "k": "D",
+    "t": "轉錄因子（transcription factors）"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "**Histone 五種：H1、H2A、H2B、H3、H4**，富含帶正電的 Lys、Arg，和 DNA 的磷酸根以正負電結合。",
+  "topics": [
+   "DNA 結構與染色體"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k109f-15",
+  "source": "109 期末考古",
+  "num": 15,
+  "chapter": "ch25",
+  "type": "mcq",
+  "stem": "下列有關 *E. coli* DNA 複製之敘述，何者正確？",
+  "options": [
+   {
+    "k": "A",
+    "t": "複製原點附近有許多富含 GC 之序列"
+   },
+   {
+    "k": "B",
+    "t": "由 DNA 聚合酶 I 負責前導股（leading strand）之合成"
+   },
+   {
+    "k": "C",
+    "t": "需要從一段 RNA 引子開始合成"
+   },
+   {
+    "k": "D",
+    "t": "單股 DNA 結合蛋白負責打開雙股"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "DNA polymerase 不能從頭開始，一定要 **RNA primer 的 3′-OH**。\n(A) origin 是 **AT-rich**，比較好打開（兩份記題的鹼基寫法不清楚，這裡改成 GC）。\n(B) 應該是 Pol III。\n(D) 打開雙股的是 helicase（DnaB），SSB 只負責防止重新配對。",
+  "topics": [
+   "Replication fork：primase、helicase、Okazaki",
+   "複製起始與方向"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k109f-16",
+  "source": "109 期末考古",
+  "num": 16,
+  "chapter": "ch25",
+  "type": "mcq",
+  "stem": "大腸桿菌的 DNA polymerase I 本身不具有下列何種活性？",
+  "options": [
+   {
+    "k": "A",
+    "t": "3′→5′ exonuclease 活性"
+   },
+   {
+    "k": "B",
+    "t": "DNA gyrase 活性"
+   },
+   {
+    "k": "C",
+    "t": "5′→3′ DNA polymerase 活性"
+   },
+   {
+    "k": "D",
+    "t": "5′→3′ exonuclease 活性"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "Pol I 一條蛋白有三種活性：聚合、3′→5′ 校正、5′→3′ 去 primer。**Gyrase 是 topoisomerase II**，另一個酵素。",
+  "topics": [
+   "DNA polymerase 種類與活性"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "k109f-19",
+  "source": "109 期末考古",
+  "num": 19,
+  "chapter": "ch28",
+  "type": "mcq",
+  "stem": "下列有關操縱組（operon）的敘述，何者錯誤？",
+  "options": [
+   {
+    "k": "A",
+    "t": "只在真核生物上發現"
+   },
+   {
+    "k": "B",
+    "t": "包含 promoter"
+   },
+   {
+    "k": "C",
+    "t": "包含 operator"
+   },
+   {
+    "k": "D",
+    "t": "包含 structural genes"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "Operon 是**原核**的安排：promoter＋operator＋一串結構基因，一起轉錄成 polycistronic mRNA。",
+  "topics": [
+   "Lac operon 與 CRP"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "k109f-22",
+  "source": "109 期末考古",
+  "num": 22,
+  "chapter": "ch24",
+  "type": "mcq",
+  "stem": "下列何種鹼基不存在於一般 RNA 分子？",
+  "options": [
+   {
+    "k": "A",
+    "t": "腺嘌呤（adenine）"
+   },
+   {
+    "k": "B",
+    "t": "尿嘧啶（uracil）"
+   },
+   {
+    "k": "C",
+    "t": "胞嘧啶（cytosine）"
+   },
+   {
+    "k": "D",
+    "t": "胸腺嘧啶（thymine）"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "RNA 用 **U**，DNA 用 **T**。（tRNA 的 TψC loop 有少量修飾出來的 T，所以題目說「一般」RNA。）",
+  "topics": [
+   "DNA 結構與染色體"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "k109f-25",
+  "source": "109 期末考古",
+  "num": 25,
+  "chapter": "ch27",
+  "type": "mcq",
+  "stem": "下列何者是轉譯時的第一個胺基酸？",
+  "options": [
+   {
+    "k": "A",
+    "t": "Leucine"
+   },
+   {
+    "k": "B",
+    "t": "Cysteine"
+   },
+   {
+    "k": "C",
+    "t": "Methionine"
+   },
+   {
+    "k": "D",
+    "t": "Tyrosine"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "起始密碼子 **AUG → Met**（細菌是 fMet）。",
+  "topics": [
+   "轉譯起始",
+   "遺傳密碼與 wobble"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k109f-26",
+  "source": "109 期末考古",
+  "num": 26,
+  "chapter": "ch27",
+  "type": "mcq",
+  "stem": "下列何者是編碼子與反編碼子配對時，擺動假說（wobble hypothesis）的最佳詮釋？",
+  "options": [
+   {
+    "k": "A",
+    "t": "指每一 tRNA 都只能辨認一個特定的編碼子"
+   },
+   {
+    "k": "B",
+    "t": "指某些 tRNA 能辨認不同胺基酸的各種編碼子"
+   },
+   {
+    "k": "C",
+    "t": "指反編碼子上的第一個鹼基具有較彈性的配對能力"
+   },
+   {
+    "k": "D",
+    "t": "指反編碼子的第三個鹼基只能作 Watson-Crick 式的配對"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "**反編碼子第 1 位（5′ 端）對編碼子第 3 位（3′ 端）**，這個位置配對比較鬆。\n(A) 一個 tRNA 可以認好幾個編碼子。\n(B) 認的是**同一個胺基酸**的不同編碼子。\n(D) 敘述本身沒錯，但不是擺動假說的重點。",
+  "topics": [
+   "遺傳密碼與 wobble"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k109f-27",
+  "source": "109 期末考古",
+  "num": 27,
+  "chapter": "ch27",
+  "type": "mcq",
+  "stem": "一種 tRNA 可辨識同一胺基酸的不同編碼，其原因為何？",
+  "options": [
+   {
+    "k": "A",
+    "t": "tRNA 上反編碼子（anticodon）的 5′ 端鹼基具有搖擺配對的能力"
+   },
+   {
+    "k": "B",
+    "t": "tRNA 上反編碼子的 3′ 端鹼基具有搖擺配對的能力"
+   },
+   {
+    "k": "C",
+    "t": "反編碼子與 mRNA 編碼子的 5′ 端鹼基可做彈性配對"
+   },
+   {
+    "k": "D",
+    "t": "轉譯自不同的轉譯起點"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "兩股反向平行：**anticodon 的 5′ 端（第 1 位）對 codon 的 3′ 端（第 3 位）**，這裡才有 wobble。\n(B)(C) 都把方向寫反了。",
+  "topics": [
+   "遺傳密碼與 wobble"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k109f-28",
+  "source": "109 期末考古",
+  "num": 28,
+  "chapter": "ch27",
+  "type": "mcq",
+  "stem": "S-D 序列（Shine-Dalgarno sequence）是位於 mRNA 轉譯起點上游的 AG 豐富序列，其功能為何？",
+  "options": [
+   {
+    "k": "A",
+    "t": "與 23S rRNA 的 3′ 端結合，使啟動子區域正確排列以利轉譯"
+   },
+   {
+    "k": "B",
+    "t": "與 16S rRNA 的 3′ 端結合，使啟動子區域正確排列以利轉譯"
+   },
+   {
+    "k": "C",
+    "t": "與 23S rRNA 的 3′ 端結合，使轉譯起點正確排列以利轉譯"
+   },
+   {
+    "k": "D",
+    "t": "與 16S rRNA 的 3′ 端結合，使轉譯起點正確排列以利轉譯"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "SD 和 **30S 裡的 16S rRNA 3′ 端**互補，把 **AUG 對到 P site**。\n(A)(C) 23S 在 50S，負責 peptidyl transferase。\n(A)(B) 啟動子（promoter）是**轉錄**用的，mRNA 上沒有。",
+  "topics": [
+   "轉譯起始"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k109f-29",
+  "source": "109 期末考古",
+  "num": 29,
+  "chapter": "ch27",
+  "type": "mcq",
+  "stem": "關於原核細胞蛋白質合成的起始階段，下列敘述何者正確？",
+  "options": [
+   {
+    "k": "A",
+    "t": "fMet-tRNA 可同時使用在起始與延伸階段"
+   },
+   {
+    "k": "B",
+    "t": "fMet-tRNA 結合在 80S 起始複合體的 P site"
+   },
+   {
+    "k": "C",
+    "t": "mRNA 5′ 端的 Shine-Dalgarno 序列會與 30S 核糖體中 16S rRNA 的 3′ 端配對"
+   },
+   {
+    "k": "D",
+    "t": "起始因子 IF1 會促進 fMet-tRNA 結合在 A site"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "(A) fMet-tRNA 只用在起始，中間的 Met 用另一種 tRNA。\n(B) 原核是 **70S**，80S 是真核。\n(D) fMet-tRNA 由 **IF2–GTP** 帶到 **P site**；**IF1 是擋住 A site**。",
+  "topics": [
+   "轉譯起始"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k109f-30",
+  "source": "109 期末考古",
+  "num": 30,
+  "chapter": "ch28",
+  "type": "mcq",
+  "stem": "增強子（enhancer）可以調控基因表現，下列何者為最正確的敘述？",
+  "options": [
+   {
+    "k": "A",
+    "t": "位於 poly(A) tail"
+   },
+   {
+    "k": "B",
+    "t": "位於 intron"
+   },
+   {
+    "k": "C",
+    "t": "可在基因上游或下游被移動而不失其活性"
+   },
+   {
+    "k": "D",
+    "t": "其序列需一定方向（orientation）來有效調控基因表現"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "Enhancer 的特色是**和位置、方向都無關**：上游、下游、轉 180° 都有效。\n(B) 有些 enhancer 在 intron 裡，但不是定義。\n(D) 說反了。",
+  "topics": [
+   "真核調控：enhancer、甲基化、RNA"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k109f-32",
+  "source": "109 期末考古",
+  "num": 32,
+  "chapter": "ch28",
+  "type": "mcq",
+  "stem": "下列哪一種真核細胞調控蛋白質會與增強子（enhancer）結合，以促進基因轉錄？",
+  "options": [
+   {
+    "k": "A",
+    "t": "轉錄活化子（transcription activators）"
+   },
+   {
+    "k": "B",
+    "t": "TATA-結合蛋白（TBP）"
+   },
+   {
+    "k": "C",
+    "t": "輔活化子（coactivators）"
+   },
+   {
+    "k": "D",
+    "t": "基準轉錄因子（basal transcription factors）"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "**Activator 直接結合 enhancer**；coactivator（如 Mediator）是**橋樑**，接在 activator 和 Pol II 之間，自己不結合 DNA；TBP 和基準轉錄因子在 **promoter**。",
+  "topics": [
+   "真核調控：enhancer、甲基化、RNA"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k109f-33",
+  "source": "109 期末考古",
+  "num": 33,
+  "chapter": "ch27",
+  "type": "mcq",
+  "stem": "由 900 個鹼基配對組成的 DNA 片段，不含非轉譯部分，其 mRNA 所轉譯產生的多肽分子量約為多少？",
+  "options": [
+   {
+    "k": "A",
+    "t": "900"
+   },
+   {
+    "k": "B",
+    "t": "5000"
+   },
+   {
+    "k": "C",
+    "t": "30000"
+   },
+   {
+    "k": "D",
+    "t": "100000"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "900 ÷ 3 = **300 個胺基酸**；每個約 110，300 × 110 ≈ 33,000，最接近 **30,000**。",
+  "topics": [
+   "遺傳密碼與 wobble"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "g112-01",
+  "source": "百十二共筆考古",
+  "num": 1,
+  "chapter": "ch24",
+  "type": "mcq",
+  "stem": "下列何者能與單股 DNA 序列 5′-AGACTGGTC-3′ 最穩定地雜交（hybridization）？",
+  "options": [
+   {
+    "k": "A",
+    "t": "5′-CTGGTCAGA-3′"
+   },
+   {
+    "k": "B",
+    "t": "5′-GACCAGTCT-3′"
+   },
+   {
+    "k": "C",
+    "t": "5′-AGACTGGTC-3′"
+   },
+   {
+    "k": "D",
+    "t": "5′-TCTGACCAG-3′"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "互補股要**反向**：先寫互補 3′-TCTGACCAG-5′，再倒過來寫成 5′-GACCAGTCT-3′。\n(D) 有互補但方向沒倒，是最常見的陷阱。",
+  "topics": [
+   "DNA 結構與染色體"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "g112-03",
+  "source": "百十二共筆考古",
+  "num": 3,
+  "chapter": "ch25",
+  "type": "mcq",
+  "stem": "在人類細胞中，DNA 複製時以何種物質為引子（primer）？",
+  "options": [
+   {
+    "k": "A",
+    "t": "DNA"
+   },
+   {
+    "k": "B",
+    "t": "RNA"
+   },
+   {
+    "k": "C",
+    "t": "蛋白質"
+   },
+   {
+    "k": "D",
+    "t": "不需引子"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "Primer 是**一小段 RNA**，真核由 **DNA Pol α–primase** 合成。",
+  "topics": [
+   "Replication fork：primase、helicase、Okazaki"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "g112-04",
+  "source": "百十二共筆考古",
+  "num": 4,
+  "chapter": "ch25",
+  "type": "mcq",
+  "stem": "大腸桿菌在 DNA 複製過程中，關於延遲股（lagging strand）的合成，下列敘述何者正確？",
+  "options": [
+   {
+    "k": "A",
+    "t": "主要由 DNA 聚合酶 I 負責催化反應"
+   },
+   {
+    "k": "B",
+    "t": "是一種持續性的合成反應"
+   },
+   {
+    "k": "C",
+    "t": "由 3′→5′ 的方向進行合成反應"
+   },
+   {
+    "k": "D",
+    "t": "需先合成岡崎片段（Okazaki fragment）"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "(A) 主要是 **Pol III**，Pol I 去 primer。\n(B) Lagging strand 是**不連續**。\n(C) 所有 DNA 合成都是 **5′→3′**。",
+  "topics": [
+   "Replication fork：primase、helicase、Okazaki"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "g112-09",
+  "source": "百十二共筆考古",
+  "num": 9,
+  "chapter": "ch24",
+  "type": "mcq",
+  "stem": "下列何者是 DNA 片段 5′-ATTGCAG-3′ 的互補核酸股？",
+  "options": [
+   {
+    "k": "A",
+    "t": "5′-CUGCAAU-3′"
+   },
+   {
+    "k": "B",
+    "t": "5′-TAACGTC-3′"
+   },
+   {
+    "k": "C",
+    "t": "5′-ATTCGTC-3′"
+   },
+   {
+    "k": "D",
+    "t": "5′-ATTGCAG-3′"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "互補再倒過來是 5′-CTGCAAT-3′；選項把 T 寫成 U，就是 **RNA 股 5′-CUGCAAU-3′**，一樣互補。\n(B) 互補但方向沒倒。",
+  "topics": [
+   "DNA 結構與染色體"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "g112-11",
+  "source": "百十二共筆考古",
+  "num": 11,
+  "chapter": "ch25",
+  "type": "mcq",
+  "stem": "引子（primer）是 DNA 複製時的必須材料，下列何者為其主要功能？",
+  "options": [
+   {
+    "k": "A",
+    "t": "誘發 DNA 生合成的起點及方向，並決定生合成的終點"
+   },
+   {
+    "k": "B",
+    "t": "幫助 DNA 雙螺旋解旋，誘發 DNA 的生合成"
+   },
+   {
+    "k": "C",
+    "t": "確定 DNA 生合成的起點及方向，提供一個羥基（–OH）作為延伸之用"
+   },
+   {
+    "k": "D",
+    "t": "可決定前導股，但無法決定遲緩股的形成"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "DNA polymerase 只會往 **3′-OH** 上加核苷酸，primer 就是提供這個 3′-OH。\n(A) 不決定終點。\n(B) 解旋是 helicase。\n(D) 兩股都要 primer，lagging 還要很多個。",
+  "topics": [
+   "Replication fork：primase、helicase、Okazaki"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "g112-14",
+  "source": "百十二共筆考古",
+  "num": 14,
+  "chapter": "ch25",
+  "type": "mcq",
+  "stem": "在 DNA 複製中，下列何種酵素功能主要是用以增加 DNA 複製的準確度？",
+  "options": [
+   {
+    "k": "A",
+    "t": "單股 DNA 結合蛋白"
+   },
+   {
+    "k": "B",
+    "t": "3′→5′ 外切核酸酶"
+   },
+   {
+    "k": "C",
+    "t": "DNA 連接酶"
+   },
+   {
+    "k": "D",
+    "t": "DNA 解螺旋酶"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "**3′→5′ exonuclease＝proofreading**，切掉剛加錯的核苷酸再重來。",
+  "topics": [
+   "DNA polymerase 種類與活性"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "g112-15",
+  "source": "百十二共筆考古",
+  "num": 15,
+  "chapter": "ch25",
+  "type": "mcq",
+  "stem": "下列何種蛋白質不會參與 DNA 複製？",
+  "options": [
+   {
+    "k": "A",
+    "t": "DNA topoisomerase"
+   },
+   {
+    "k": "B",
+    "t": "helicase"
+   },
+   {
+    "k": "C",
+    "t": "single-stranded DNA binding protein"
+   },
+   {
+    "k": "D",
+    "t": "DNA-dependent RNA polymerase"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "答案給 (D)，指的是**轉錄**用的 RNA polymerase。\n⚠️ 嚴格說，primase 也是以 DNA 為模板合成 RNA（DNA-dependent RNA polymerase）；(A)(B)(C) 都確定參與複製，所以還是選 (D)。",
+  "topics": [
+   "Replication fork：primase、helicase、Okazaki"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "g112-28",
+  "source": "百十二共筆考古",
+  "num": 28,
+  "chapter": "ch27",
+  "type": "mcq",
+  "stem": "遺傳密碼（codon）與反密碼（anticodon）的相互作用是經由哪一種化學鍵結？",
+  "options": [
+   {
+    "k": "A",
+    "t": "氫鍵"
+   },
+   {
+    "k": "B",
+    "t": "離子鍵"
+   },
+   {
+    "k": "C",
+    "t": "肽鍵"
+   },
+   {
+    "k": "D",
+    "t": "縮醛鍵"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "鹼基配對靠**氫鍵**。肽鍵是胺基酸之間的鍵。",
+  "topics": [
+   "遺傳密碼與 wobble"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "g112-33",
+  "source": "百十二共筆考古",
+  "num": 33,
+  "chapter": "ch28",
+  "type": "mcq",
+  "stem": "DNA 的序列中，下列何者較易被甲基化？",
+  "options": [
+   {
+    "k": "A",
+    "t": "TATA box"
+   },
+   {
+    "k": "B",
+    "t": "CpG site"
+   },
+   {
+    "k": "C",
+    "t": "CAAT box"
+   },
+   {
+    "k": "D",
+    "t": "Telomere"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "真核 DNA 甲基化主要在 **5′-CG-3′（CpG）的 cytosine**；promoter 附近的 CpG island 被甲基化 → 基因關閉。",
+  "topics": [
+   "真核調控：enhancer、甲基化、RNA"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "g112-34",
+  "source": "百十二共筆考古",
+  "num": 34,
+  "chapter": "ch28",
+  "type": "mcq",
+  "stem": "關於真核生物基因表現的敘述，下列何者錯誤？",
+  "options": [
+   {
+    "k": "A",
+    "t": "mRNA 的表現主要由 RNA polymerase II 負責"
+   },
+   {
+    "k": "B",
+    "t": "mRNA 的 3′ 端會進行磷酸化（phosphorylation）以穩定其結構"
+   },
+   {
+    "k": "C",
+    "t": "DNA 上 CpG island 的甲基化可造成基因無法表現"
+   },
+   {
+    "k": "D",
+    "t": "Histone 上的乙醯化程度可影響基因的表現"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "mRNA 3′ 端是加 **poly(A) tail**（polyadenylation），不是磷酸化。",
+  "topics": [
+   "真核調控：enhancer、甲基化、RNA"
+  ],
+  "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "g112-36",
+  "source": "百十二共筆考古",
+  "num": 36,
+  "chapter": "ch28",
+  "type": "mcq",
+  "stem": "大腸桿菌利用弱化作用（attenuation）調控色胺酸操縱子（trp operon），下列敘述何者正確？",
+  "options": [
+   {
+    "k": "A",
+    "t": "弱化機制是調控色胺酸生合成酵素表現的唯一機制"
+   },
+   {
+    "k": "B",
+    "t": "前導肽（leader peptide）直接對 RNA 聚合酶作用，以弱化轉錄"
+   },
+   {
+    "k": "C",
+    "t": "前導肽上的色胺酸編碼子（Trp codons）是主要的遺傳設計，可用以偵測細胞中色胺酸的含量"
+   },
+   {
+    "k": "D",
+    "t": "當色胺酸在細胞中的量很低時，會引發弱化作用"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "核糖體走到兩個 Trp codon：Trp 少就卡住（2:3 配對、繼續轉錄），Trp 多就順利通過（**3:4 髮夾、終止**）。\n(A) 還有 **Trp repressor**。\n(B) 起作用的是 RNA 髮夾，不是前導肽。\n(D) 說反了，Trp **多**才弱化。",
+  "topics": [
+   "Trp operon 與 attenuation"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "g112-38",
+  "source": "百十二共筆考古",
+  "num": 38,
+  "chapter": "ch28",
+  "type": "mcq",
+  "stem": "Jacob 和 Monod 發現一些突變株不管有沒有誘導物（乳糖等）存在，皆可大量表現 β-galactosidase，是因為：",
+  "options": [
+   {
+    "k": "A",
+    "t": "突變影響 β-galactosidase mRNA 的轉譯"
+   },
+   {
+    "k": "B",
+    "t": "突變影響 β-galactosidase mRNA 的轉錄後修飾"
+   },
+   {
+    "k": "C",
+    "t": "突變使 operon 無法受 Lac repressor 調控"
+   },
+   {
+    "k": "D",
+    "t": "突變造成 Lac repressor 的 DNA 結合能力變強"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "**Constitutive 突變**：repressor 壞掉（lacI⁻），或 operator 壞掉、repressor 接不上（Oᶜ）→ 一直開著。\n(D) 結合變強會一直**關**著。",
+  "topics": [
+   "Lac operon 與 CRP"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "newf-01",
+  "source": "模擬新題",
+  "num": 1,
+  "chapter": "ch27",
+  "type": "mcq",
+  "stem": "Codon 5′-GAC-3′ 會和下列哪一個 anticodon 完全互補？",
+  "options": [
+   {
+    "k": "A",
+    "t": "5′-CUG-3′"
+   },
+   {
+    "k": "B",
+    "t": "5′-GUC-3′"
+   },
+   {
+    "k": "C",
+    "t": "5′-GAC-3′"
+   },
+   {
+    "k": "D",
+    "t": "5′-CAG-3′"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "反向平行：codon 5′-GAC-3′ 對 3′-CUG-5′，倒過來寫成 **5′-GUC-3′**。\n(A) 互補但方向沒倒。",
+  "topics": [
+   "遺傳密碼與 wobble"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "newf-02",
+  "source": "模擬新題",
+  "num": 2,
+  "chapter": "ch27",
+  "type": "mcq",
+  "stem": "Anticodon 第 1 位（5′ 端）是 inosine（I）時，可以辨識 codon 第 3 位的哪些鹼基？",
+  "options": [
+   {
+    "k": "A",
+    "t": "只有 C"
+   },
+   {
+    "k": "B",
+    "t": "U、C、A"
+   },
+   {
+    "k": "C",
+    "t": "A、G"
+   },
+   {
+    "k": "D",
+    "t": "U、C、A、G"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "**I 可以配 U、C、A**，是最彈性的一個；anticodon 第 1 位是 U 配 A／G，G 配 C／U，C 只配 G，A 只配 U。",
+  "topics": [
+   "遺傳密碼與 wobble"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "newf-03",
+  "source": "模擬新題",
+  "num": 3,
+  "chapter": "ch27",
+  "type": "mcq",
+  "stem": "遺傳密碼具有簡併性（degeneracy），意思是：",
+  "options": [
+   {
+    "k": "A",
+    "t": "一個 codon 可以代表好幾種胺基酸"
+   },
+   {
+    "k": "B",
+    "t": "一種胺基酸可以有好幾個 codon"
+   },
+   {
+    "k": "C",
+    "t": "相鄰的 codon 會重疊"
+   },
+   {
+    "k": "D",
+    "t": "stop codon 也代表胺基酸"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "**一個胺基酸可有多個 codon**（只有 Met、Trp 是一個）。反過來不成立：一個 codon 只代表一種胺基酸，這叫不含糊（unambiguous）。",
+  "topics": [
+   "遺傳密碼與 wobble"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "newf-04",
+  "source": "模擬新題",
+  "num": 4,
+  "chapter": "ch27",
+  "type": "mcq",
+  "stem": "關於 aminoacyl-tRNA synthetase，下列敘述何者正確？",
+  "options": [
+   {
+    "k": "A",
+    "t": "只辨識 codon"
+   },
+   {
+    "k": "B",
+    "t": "把胺基酸接到 tRNA 的 5′ 端"
+   },
+   {
+    "k": "C",
+    "t": "活化時 ATP 變成 AMP＋PPi，等於用掉 2 個高能磷酸鍵"
+   },
+   {
+    "k": "D",
+    "t": "所有胺基酸共用同一個酵素"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "胺基酸＋ATP → aminoacyl-AMP＋PPi，再轉到 tRNA **3′ 端 CCA 的 A**。\n(A) 辨識的是**胺基酸和 tRNA**，不看 codon。\n(D) 原則上一種胺基酸一個酵素。",
+  "topics": [
+   "tRNA 與胺基酸活化"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "newf-05",
+  "source": "模擬新題",
+  "num": 5,
+  "chapter": "ch27",
+  "type": "mcq",
+  "stem": "細菌轉譯延長時，把 aminoacyl-tRNA 送進 A site 的是：",
+  "options": [
+   {
+    "k": "A",
+    "t": "EF-Tu–GTP"
+   },
+   {
+    "k": "B",
+    "t": "EF-G–GTP"
+   },
+   {
+    "k": "C",
+    "t": "IF2–GTP"
+   },
+   {
+    "k": "D",
+    "t": "RF3–GTP"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "**EF-Tu 送貨進 A site**，EF-Ts 幫它換回 GTP；**EF-G 負責 translocation**；IF2 用在起始，把 fMet-tRNA 帶到 P site。",
+  "topics": [
+   "轉譯延長"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "newf-06",
+  "source": "模擬新題",
+  "num": 6,
+  "chapter": "ch27",
+  "type": "mcq",
+  "stem": "形成肽鍵的 peptidyl transferase 活性來自：",
+  "options": [
+   {
+    "k": "A",
+    "t": "50S 的 23S rRNA"
+   },
+   {
+    "k": "B",
+    "t": "30S 的 16S rRNA"
+   },
+   {
+    "k": "C",
+    "t": "EF-G"
+   },
+   {
+    "k": "D",
+    "t": "aminoacyl-tRNA synthetase"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "催化者是 **23S rRNA（ribozyme）**，不是蛋白質。16S rRNA 負責對 SD 序列、檢查 codon–anticodon 配對。",
+  "topics": [
+   "轉譯延長"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "newf-07",
+  "source": "模擬新題",
+  "num": 7,
+  "chapter": "ch27",
+  "type": "mcq",
+  "stem": "核糖體的 A site 遇到 UAA 時，會發生什麼事？",
+  "options": [
+   {
+    "k": "A",
+    "t": "帶有對應 anticodon 的 tRNA 進入 A site"
+   },
+   {
+    "k": "B",
+    "t": "release factor 進入 A site，促使多肽水解釋出"
+   },
+   {
+    "k": "C",
+    "t": "EF-Tu 帶 fMet-tRNA 進入"
+   },
+   {
+    "k": "D",
+    "t": "核糖體跳過這個 codon 繼續"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "Stop codon（**UAA、UAG、UGA**）沒有對應的 tRNA，由 **release factor** 辨認，讓 peptidyl-tRNA 水解、放出多肽。",
+  "topics": [
+   "轉譯終止與抑制劑"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "newf-08",
+  "source": "模擬新題",
+  "num": 8,
+  "chapter": "ch27",
+  "type": "mcq",
+  "stem": "真核轉譯起始時，40S 次單元如何找到起始密碼子？",
+  "options": [
+   {
+    "k": "A",
+    "t": "和 mRNA 上的 Shine-Dalgarno 序列配對"
+   },
+   {
+    "k": "B",
+    "t": "認 5′ cap，往 3′ 端掃描到第一個 AUG"
+   },
+   {
+    "k": "C",
+    "t": "直接結合 poly(A) tail 旁的 AUG"
+   },
+   {
+    "k": "D",
+    "t": "由 23S rRNA 找 AUG"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "真核沒有 SD 序列，靠 **eIF4F 認 5′ cap → 40S 掃描 → 第一個 AUG**。所以 5′ cap 除了保護 mRNA，也參與轉譯起始。",
+  "topics": [
+   "轉譯起始"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "newf-09",
+  "source": "模擬新題",
+  "num": 9,
+  "chapter": "ch24",
+  "type": "mcq",
+  "stem": "Apoptosis 的細胞抽出 DNA 跑洋菜膠，會看到約 180–200 bp 倍數的條帶，主要是因為：",
+  "options": [
+   {
+    "k": "A",
+    "t": "DNase 在 nucleosome 之間的 linker DNA 切斷"
+   },
+   {
+    "k": "B",
+    "t": "DNase 只切 histone octamer 上的 DNA"
+   },
+   {
+    "k": "C",
+    "t": "Telomere 縮短成固定長度"
+   },
+   {
+    "k": "D",
+    "t": "Topoisomerase 把 DNA 變成超螺旋"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "纏在 histone 上的 DNA 受保護，**內切酶只切得到 linker**，所以片段是核小體單位的整數倍（DNA ladder）。Necrosis 是隨機切斷，呈 smear。",
+  "topics": [
+   "DNA 結構與染色體"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "newf-10",
+  "source": "模擬新題",
+  "num": 10,
+  "chapter": "ch24",
+  "type": "mcq",
+  "stem": "細菌 DNA gyrase 的作用是：",
+  "options": [
+   {
+    "k": "A",
+    "t": "切一股，不用 ATP，放鬆負超螺旋"
+   },
+   {
+    "k": "B",
+    "t": "切兩股，用 ATP，引入負超螺旋"
+   },
+   {
+    "k": "C",
+    "t": "切兩股，不用 ATP，引入正超螺旋"
+   },
+   {
+    "k": "D",
+    "t": "解開複製叉的氫鍵"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "Gyrase 是細菌的 **type II topoisomerase：切兩股、用 ATP、引入負超螺旋**，解除複製叉前方的正超螺旋。\n(A) 是 type I。\n(D) 是 helicase。",
+  "topics": [
+   "DNA 結構與染色體"
+  ],
+  "pattern": "選正確／單一概念題"
+ }
+]

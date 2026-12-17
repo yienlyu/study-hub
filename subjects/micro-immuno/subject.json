@@ -28,7 +28,8 @@
         "picorna-cov",
         "ortho-paramyxo",
         "filo-reo-bunya-arena",
-        "toga-flavi-hep",
+        "toga-flavi",
+        "hepatitis",
         "retro-prion"
       ]
     },
@@ -237,7 +238,7 @@
           "title": "披衣病毒、黃病毒與肝炎病毒",
           "points": 8,
           "n": 8,
-          "from": ["toga-flavi-hep"]
+          "from": ["toga-flavi", "hepatitis"]
         },
         {
           "title": "反轉錄病毒、傳染性蛋白",
@@ -489,9 +490,17 @@
       "slides": true
     },
     {
-      "id": "toga-flavi-hep",
-      "title": "披衣病毒、黃病毒與肝炎病毒",
-      "en": "Togaviruses, Flaviviruses & Hepatitis viruses",
+      "id": "toga-flavi",
+      "title": "披衣病毒與黃病毒",
+      "en": "Togaviruses & Flaviviruses",
+      "teacher": "林良宗",
+      "week": "W11-1（11/18）",
+      "slides": true
+    },
+    {
+      "id": "hepatitis",
+      "title": "肝炎病毒",
+      "en": "Hepatitis viruses",
       "teacher": "林良宗",
       "week": "W11-1（11/18）",
       "slides": true

@@ -9,6 +9,7 @@
   "questionFiles": [
     "data/questions-gongbi.json",
     "data/questions-k113f.json",
+    "data/questions-kfinal.json",
     "data/questions-k114.json",
     "data/questions-class.json",
     "data/questions-prac.json",
@@ -26,6 +27,24 @@
       "label": "113 期末考古",
       "kind": "exam",
       "pill": "bad"
+    },
+    {
+      "key": "k114f",
+      "label": "114 期末考古",
+      "kind": "exam",
+      "pill": "good"
+    },
+    {
+      "key": "k109f",
+      "label": "109 期末考古",
+      "kind": "exam",
+      "pill": "line"
+    },
+    {
+      "key": "g112",
+      "label": "百十二共筆考古",
+      "kind": "exam",
+      "pill": "violet"
     },
     {
       "key": "k114",
@@ -105,7 +124,7 @@
       "when": "12/22（二）10:40–11:50，考場 2303、2305",
       "until": "2026-12-22T11:50+08:00",
       "minutes": 70,
-      "note": "配分依 I'm@TMU 12/4 公告：鄭嘉雄 14%、黃彥華 14%、施純明 72%。範圍：鄭嘉雄 Ch22 核苷酸、黃彥華 Ch12 訊息傳遞、施純明 Ch24–Ch28；題數參考期中約 50 題。Ch27 去年沒有考古，暫時抽不到題目。",
+      "note": "配分依 I'm@TMU 12/4 公告：鄭嘉雄 14%、黃彥華 14%、施純明 72%。範圍：鄭嘉雄 Ch22 核苷酸、黃彥華 Ch12 訊息傳遞、施純明 Ch24–Ch28；題數參考期中約 50 題。",
       "sections": [
         {
           "title": "鄭嘉雄：Ch22 核苷酸代謝",
@@ -236,7 +255,7 @@
     ],
     [
       "113 期末考古：142 題，Ch25 DNA 複製最多。",
-      "去年期末考古收錄 Ch22 核苷酸補充（43 題國考題）、Ch24–25（43 題，依內容拆成 Ch24 5 題、Ch25 38 題）、Ch26（27 題）、Ch28（15 題）與 Ch12（14 題）。Ch27 去年沒有考古。DNA polymerase I／III 的外切酶活性、Okazaki fragment、primase、RNA polymerase 與 σ factor、lac operon 是反覆出現的考點。"
+      "去年期末考古收錄 Ch22 核苷酸補充（43 題國考題）、Ch24–25（43 題，依內容拆成 Ch24 5 題、Ch25 38 題）、Ch26（27 題）、Ch28（15 題）與 Ch12（14 題）。Ch27 沒有獨立的考古檔，題目取自 109、114 期末考古與百十二共筆考古（10 題），另補 8 題模擬新題。DNA polymerase I／III 的外切酶活性、Okazaki fragment、primase、RNA polymerase 與 σ factor、lac operon 是反覆出現的考點。"
     ],
     [
       "（期中）期中考配分：黃彥華 42 分、陳顧中 58 分。",

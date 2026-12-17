@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 340" role="img" aria-label="Apoptosis 的 DNA ladder 怎麼來。DNA 纏在組蛋白八聚體上的部分受保護，DNase 只能切核小體之間的 linker，所以片段長度是 180 bp 的倍數。洋菜膠上，正常細胞的大片段留在孔附近，apoptosis 呈 180、360、540、720 的階梯，necrosis 隨機切斷呈一片瀰散。">
+<defs><marker id="dnalad-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="dnalad-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="dnalad-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="dnalad-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="dnalad-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">① DNase 只切得到 linker</text>
+<path d="M94 96 L136 96" class="lv" style="stroke-width:4"/>
+<path d="M115 52 L115 86" class="lr" marker-end="url(#dnalad-fr)"/>
+<text x="115" y="46" text-anchor="middle" class="tb tr" style="font-size:12px;">切</text>
+<circle cx="62" cy="96" r="28" class="bw"/>
+<circle cx="62" cy="96" r="32" class="none" style="fill:none;stroke:var(--violet);stroke-width:4"/>
+<text x="62" y="93" text-anchor="middle" class="ts" style="font-size:10.5px;">histone</text>
+<text x="62" y="107" text-anchor="middle" class="ts" style="font-size:10.5px;">八聚體</text>
+<path d="M200 96 L242 96" class="lv" style="stroke-width:4"/>
+<path d="M221 52 L221 86" class="lr dash" marker-end="url(#dnalad-fr)"/>
+<text x="221" y="46" text-anchor="middle" class="ts" style="font-size:12px;">這次沒切到</text>
+<circle cx="168" cy="96" r="28" class="bw"/>
+<circle cx="168" cy="96" r="32" class="none" style="fill:none;stroke:var(--violet);stroke-width:4"/>
+<text x="168" y="93" text-anchor="middle" class="ts" style="font-size:10.5px;">histone</text>
+<text x="168" y="107" text-anchor="middle" class="ts" style="font-size:10.5px;">八聚體</text>
+<path d="M306 96 L348 96" class="lv" style="stroke-width:4"/>
+<path d="M327 52 L327 86" class="lr" marker-end="url(#dnalad-fr)"/>
+<text x="327" y="46" text-anchor="middle" class="tb tr" style="font-size:12px;">切</text>
+<circle cx="274" cy="96" r="28" class="bw"/>
+<circle cx="274" cy="96" r="32" class="none" style="fill:none;stroke:var(--violet);stroke-width:4"/>
+<text x="274" y="93" text-anchor="middle" class="ts" style="font-size:10.5px;">histone</text>
+<text x="274" y="107" text-anchor="middle" class="ts" style="font-size:10.5px;">八聚體</text>
+<circle cx="380" cy="96" r="28" class="bw"/>
+<circle cx="380" cy="96" r="32" class="none" style="fill:none;stroke:var(--violet);stroke-width:4"/>
+<text x="380" y="93" text-anchor="middle" class="ts" style="font-size:10.5px;">histone</text>
+<text x="380" y="107" text-anchor="middle" class="ts" style="font-size:10.5px;">八聚體</text>
+<path d="M16 96 L30 96" class="lv" style="stroke-width:4"/>
+<path d="M412 96 L430 96" class="lv" style="stroke-width:4"/>
+<text x="62" y="150" text-anchor="middle" class="tb" style="font-size:13px;">180 bp</text>
+<text x="221" y="150" text-anchor="middle" class="tb" style="font-size:13px;">360 bp</text>
+<text x="380" y="150" text-anchor="middle" class="tb" style="font-size:13px;">180 bp</text>
+<path d="M136 136 L306 136" class="lt"/>
+<rect x="14" y="172" width="416" height="46" rx="10" class="bg"/><text x="222" y="199.725" text-anchor="middle" class="tb" style="font-size:13.5px">有的 linker 沒切到 → 片段是 180 的 1、2、3、4…倍</text>
+<rect x="14" y="230" width="202" height="96" rx="10" class="bv"/><text x="115" y="258.725" text-anchor="middle" class="tb" style="font-size:13.5px">Apoptosis</text><text x="115" y="274.725" text-anchor="middle" class="ts" style="font-size:12px">要 ATP、細胞縮小</text><text x="115" y="290.725" text-anchor="middle" class="ts" style="font-size:12px">膜完整、沒有發炎</text><text x="115" y="306.725" text-anchor="middle" class="ts" style="font-size:12px">ladder</text>
+<rect x="228" y="230" width="202" height="96" rx="10" class="br"/><text x="329" y="258.725" text-anchor="middle" class="tb" style="font-size:13.5px">Necrosis</text><text x="329" y="274.725" text-anchor="middle" class="ts" style="font-size:12px">不要 ATP、細胞腫脹破裂</text><text x="329" y="290.725" text-anchor="middle" class="ts" style="font-size:12px">內容物流出、會發炎</text><text x="329" y="306.725" text-anchor="middle" class="ts" style="font-size:12px">smear</text>
+<path d="M448 30 L448 326" class="lt"/>
+<text x="464" y="20" class="th">② 跑洋菜膠</text>
+<rect x="500" y="44" width="206" height="264" rx="6" class="bp"/>
+<rect x="516" y="50" width="44" height="8" rx="2" class="fc"/>
+<text x="538" y="328" text-anchor="middle" class="tb" style="font-size:13px;">正常</text>
+<rect x="582" y="50" width="44" height="8" rx="2" class="fc"/>
+<text x="604" y="328" text-anchor="middle" class="tb" style="font-size:13px;">凋亡</text>
+<rect x="648" y="50" width="44" height="8" rx="2" class="fc"/>
+<text x="670" y="328" text-anchor="middle" class="tb" style="font-size:13px;">壞死</text>
+<rect x="518" y="70" width="40" height="12" rx="3" class="fk"/>
+<rect x="584" y="122" width="40" height="7" rx="2" class="fv" style="opacity:0.5"/>
+<path d="M628 126 L712 126" class="lt" style="stroke-dasharray:2 5"/>
+<text x="716" y="130" class="tb" style="font-size:12px;">720 bp</text>
+<rect x="584" y="154" width="40" height="7" rx="2" class="fv" style="opacity:0.65"/>
+<path d="M628 158 L712 158" class="lt" style="stroke-dasharray:2 5"/>
+<text x="716" y="162" class="tb" style="font-size:12px;">540 bp</text>
+<rect x="584" y="196" width="40" height="7" rx="2" class="fv" style="opacity:0.85"/>
+<path d="M628 200 L712 200" class="lt" style="stroke-dasharray:2 5"/>
+<text x="716" y="204" class="tb" style="font-size:12px;">360 bp</text>
+<rect x="584" y="262" width="40" height="7" rx="2" class="fv" style="opacity:1"/>
+<path d="M628 266 L712 266" class="lt" style="stroke-dasharray:2 5"/>
+<text x="716" y="270" class="tb" style="font-size:12px;">180 bp</text>
+<rect x="650" y="80" width="40" height="5.4" rx="0" class="fr" style="opacity:0.10"/>
+<rect x="650" y="85" width="40" height="5.4" rx="0" class="fr" style="opacity:0.12"/>
+<rect x="650" y="90" width="40" height="5.4" rx="0" class="fr" style="opacity:0.15"/>
+<rect x="650" y="95" width="40" height="5.4" rx="0" class="fr" style="opacity:0.17"/>
+<rect x="650" y="100" width="40" height="5.4" rx="0" class="fr" style="opacity:0.20"/>
+<rect x="650" y="105" width="40" height="5.4" rx="0" class="fr" style="opacity:0.22"/>
+<rect x="650" y="110" width="40" height="5.4" rx="0" class="fr" style="opacity:0.24"/>
+<rect x="650" y="115" width="40" height="5.4" rx="0" class="fr" style="opacity:0.26"/>
+<rect x="650" y="120" width="40" height="5.4" rx="0" class="fr" style="opacity:0.28"/>
+<rect x="650" y="125" width="40" height="5.4" rx="0" class="fr" style="opacity:0.30"/>
+<rect x="650" y="130" width="40" height="5.4" rx="0" class="fr" style="opacity:0.32"/>
+<rect x="650" y="135" width="40" height="5.4" rx="0" class="fr" style="opacity:0.33"/>
+<rect x="650" y="140" width="40" height="5.4" rx="0" class="fr" style="opacity:0.35"/>
+<rect x="650" y="145" width="40" height="5.4" rx="0" class="fr" style="opacity:0.36"/>
+<rect x="650" y="150" width="40" height="5.4" rx="0" class="fr" style="opacity:0.37"/>
+<rect x="650" y="155" width="40" height="5.4" rx="0" class="fr" style="opacity:0.38"/>
+<rect x="650" y="160" width="40" height="5.4" rx="0" class="fr" style="opacity:0.39"/>
+<rect x="650" y="165" width="40" height="5.4" rx="0" class="fr" style="opacity:0.39"/>
+<rect x="650" y="170" width="40" height="5.4" rx="0" class="fr" style="opacity:0.40"/>
+<rect x="650" y="175" width="40" height="5.4" rx="0" class="fr" style="opacity:0.40"/>
+<rect x="650" y="180" width="40" height="5.4" rx="0" class="fr" style="opacity:0.40"/>
+<rect x="650" y="185" width="40" height="5.4" rx="0" class="fr" style="opacity:0.40"/>
+<rect x="650" y="190" width="40" height="5.4" rx="0" class="fr" style="opacity:0.39"/>
+<rect x="650" y="195" width="40" height="5.4" rx="0" class="fr" style="opacity:0.39"/>
+<rect x="650" y="200" width="40" height="5.4" rx="0" class="fr" style="opacity:0.38"/>
+<rect x="650" y="205" width="40" height="5.4" rx="0" class="fr" style="opacity:0.37"/>
+<rect x="650" y="210" width="40" height="5.4" rx="0" class="fr" style="opacity:0.36"/>
+<rect x="650" y="215" width="40" height="5.4" rx="0" class="fr" style="opacity:0.35"/>
+<rect x="650" y="220" width="40" height="5.4" rx="0" class="fr" style="opacity:0.33"/>
+<rect x="650" y="225" width="40" height="5.4" rx="0" class="fr" style="opacity:0.32"/>
+<rect x="650" y="230" width="40" height="5.4" rx="0" class="fr" style="opacity:0.30"/>
+<rect x="650" y="235" width="40" height="5.4" rx="0" class="fr" style="opacity:0.28"/>
+<rect x="650" y="240" width="40" height="5.4" rx="0" class="fr" style="opacity:0.26"/>
+<rect x="650" y="245" width="40" height="5.4" rx="0" class="fr" style="opacity:0.24"/>
+<rect x="650" y="250" width="40" height="5.4" rx="0" class="fr" style="opacity:0.22"/>
+<rect x="650" y="255" width="40" height="5.4" rx="0" class="fr" style="opacity:0.20"/>
+<rect x="650" y="260" width="40" height="5.4" rx="0" class="fr" style="opacity:0.17"/>
+<rect x="650" y="265" width="40" height="5.4" rx="0" class="fr" style="opacity:0.15"/>
+<rect x="650" y="270" width="40" height="5.4" rx="0" class="fr" style="opacity:0.12"/>
+<rect x="650" y="275" width="40" height="5.4" rx="0" class="fr" style="opacity:0.10"/>
+<text x="492" y="60" text-anchor="end" class="tb" style="font-size:16px;">−</text>
+<text x="492" y="304" text-anchor="end" class="tb" style="font-size:14px;">＋</text>
+<path d="M484 72 L484 284" class="ln" marker-end="url(#dnalad-fk)"/>
+</svg>

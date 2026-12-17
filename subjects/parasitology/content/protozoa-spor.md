@@ -82,6 +82,8 @@
 
 - 周邊血通常只看到 ring form 與 gametocyte；**惡性瘧的晚期活動體（trophozoite）與裂殖體黏在深部血管（sequestration）**。
 
+<div data-fig="malaria-smear"></div>
+
 ### 臨床表現 ⭐⭐⭐
 
 - **瘧疾發作（paroxysm）**：**畏寒顫抖（10–15 分）→ 發燒（2–6 小時）→ 出汗**；紅血球破裂釋出 merozoite 與代謝毒素 → 巨噬細胞活化、TNF-α 等致熱原。

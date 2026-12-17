@@ -496,7 +496,7 @@
     "source": "113 考古",
     "section": "Orthomyxoviridae & Paramyxoviridae",
     "num": 16,
-    "chapter": "toga-flavi-hep",
+    "chapter": "toga-flavi",
     "type": "mcq",
     "stem": "Which virus is classified in the same family with Chikungunya virus?",
     "options": [
@@ -522,7 +522,7 @@
       }
     ],
     "answer": ["C"],
-    "explain": "**Chikungunya（屈公病）與 Rubella 同屬 Togaviridae**：前者是 *Alphavirus*，後者是 *Rubivirus*。\n\n(B) 登革與 (E) HCV 都是 **Flaviviridae**；(D) Lassa 是 Arenaviridae；(A) 麻疹是 Paramyxoviridae。\n\n📍 toga-flavi-hep 章 §1 Togaviridae 與 Flaviviridae 的共同特徵。",
+    "explain": "**Chikungunya（屈公病）與 Rubella 同屬 Togaviridae**：前者是 *Alphavirus*，後者是 *Rubivirus*。\n\n(B) 登革與 (E) HCV 都是 **Flaviviridae**；(D) Lassa 是 Arenaviridae；(A) 麻疹是 Paramyxoviridae。\n\n📍 toga-flavi 章 §1 Togaviridae 與 Flaviviridae 的共同特徵。",
     "topics": ["Togaviridae", "屈公病", "病毒分類"],
     "pattern": "選正確／單一概念題"
   },
@@ -531,7 +531,7 @@
     "source": "113 考古",
     "section": "Orthomyxoviridae & Paramyxoviridae",
     "num": 17,
-    "chapter": "toga-flavi-hep",
+    "chapter": "toga-flavi",
     "type": "mcq",
     "stem": "The infection route of rubella virus is ＿＿＿.",
     "options": [
@@ -557,7 +557,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "**德國麻疹走呼吸道飛沫**，和麻疹一樣——這是 Togaviridae 裡的大例外：**同科的 alphavirus（屈公、EEE…）靠蚊子，只有 rubella 靠飛沫**。\n\n另外 rubella 可**垂直傳染**造成先天性德國麻疹症候群（CRS）。\n\n📍 toga-flavi-hep 章 §4 德國麻疹病毒（Rubella virus）。",
+    "explain": "**德國麻疹走呼吸道飛沫**，和麻疹一樣——這是 Togaviridae 裡的大例外：**同科的 alphavirus（屈公、EEE…）靠蚊子，只有 rubella 靠飛沫**。\n\n另外 rubella 可**垂直傳染**造成先天性德國麻疹症候群（CRS）。\n\n📍 toga-flavi 章 §4 德國麻疹病毒（Rubella virus）。",
     "topics": ["德國麻疹 rubella", "傳染途徑"],
     "pattern": "選正確／單一概念題"
   },
@@ -846,7 +846,7 @@
     "source": "113 考古",
     "section": "Orthomyxoviridae & Paramyxoviridae",
     "num": 27,
-    "chapter": "toga-flavi-hep",
+    "chapter": "toga-flavi",
     "type": "mcq",
     "stem": "下列何種 RNA 病毒可造成胎兒感染及嚴重的先天性畸形發育？",
     "options": [
@@ -868,7 +868,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "題目限定 **RNA 病毒**，(A) CMV、(C) parvovirus B19、(D) VZV **都是 DNA 病毒**，所以只剩 (B) **rubella**。\n\n先天性德國麻疹症候群（CRS）三大表現：**先天性心臟病、白內障、感覺神經性耳聾**，另有血小板低下與腦室鈣化。\n\n📍 toga-flavi-hep 章 §4 德國麻疹病毒（Rubella virus）。",
+    "explain": "題目限定 **RNA 病毒**，(A) CMV、(C) parvovirus B19、(D) VZV **都是 DNA 病毒**，所以只剩 (B) **rubella**。\n\n先天性德國麻疹症候群（CRS）三大表現：**先天性心臟病、白內障、感覺神經性耳聾**，另有血小板低下與腦室鈣化。\n\n📍 toga-flavi 章 §4 德國麻疹病毒（Rubella virus）。",
     "topics": ["德國麻疹 rubella", "先天性感染 TORCH"],
     "pattern": "選正確／單一概念題"
   },
@@ -1487,7 +1487,7 @@
     "source": "113 考古",
     "section": "Herpesvirus & Poxvirus",
     "num": 12,
-    "chapter": "toga-flavi-hep",
+    "chapter": "toga-flavi",
     "type": "mcq",
     "stem": "會發生 immune enhancement 的病毒為？（Which of the following has immune enhancement?）",
     "options": [
@@ -1509,7 +1509,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "**ADE（antibody-dependent enhancement）的經典例子就是登革病毒。**\n\n機制：第一次感染某一型登革產生的抗體，遇到**不同血清型**時無法中和，反而用 **Fc 段掛在免疫細胞的 Fc receptor** 上，把病毒「帶」進巨噬細胞 → 病毒量爆增 → **二次感染容易變成登革出血熱（DHF）／登革休克症候群（DSS）**。\n\n📍 toga-flavi-hep 章 §7 登革熱病毒（DENV）、DHF 的致病機轉假說。",
+    "explain": "**ADE（antibody-dependent enhancement）的經典例子就是登革病毒。**\n\n機制：第一次感染某一型登革產生的抗體，遇到**不同血清型**時無法中和，反而用 **Fc 段掛在免疫細胞的 Fc receptor** 上，把病毒「帶」進巨噬細胞 → 病毒量爆增 → **二次感染容易變成登革出血熱（DHF）／登革休克症候群（DSS）**。\n\n📍 toga-flavi 章 §7 登革熱病毒（DENV）、DHF 的致病機轉假說。",
     "topics": ["登革病毒", "ADE"],
     "pattern": "選正確／單一概念題",
     "note": "108 期末考古第 61 題同概念。"
@@ -1892,7 +1892,7 @@
     "source": "113 考古",
     "section": "Herpesvirus & Poxvirus",
     "num": 25,
-    "chapter": "toga-flavi-hep",
+    "chapter": "toga-flavi",
     "type": "mcq",
     "stem": "某孕婦在懷孕 2 個月時出現發燒、流鼻水、頭疼及全身性丘疹等症狀，於 1 星期後痊癒。8 個月後，順利產下一名男嬰，此男嬰於 20 天後出現血小板低下（thrombocytopenia）、先天性心臟病以及腦室鈣化等病徵，該男嬰經心臟手術後情況不錯。依據以上之敘述，該母親於懷孕 2 個月時可能被何病原所感染？（國考）",
     "options": [
@@ -1914,7 +1914,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "**懷孕前三個月 ＋ 母親輕微發燒出疹 ＋ 嬰兒「先天性心臟病」→ 先天性德國麻疹症候群（CRS）。**\n\n鑑別關鍵就是**先天性心臟病**：CMV 也會血小板低下與腦室鈣化，但**不造成先天性心臟病**。\n\nCRS 三大典型：**心臟缺陷（PDA）、白內障、感覺神經性耳聾**。\n\n📍 toga-flavi-hep 章 §4 德國麻疹病毒（Rubella virus）。",
+    "explain": "**懷孕前三個月 ＋ 母親輕微發燒出疹 ＋ 嬰兒「先天性心臟病」→ 先天性德國麻疹症候群（CRS）。**\n\n鑑別關鍵就是**先天性心臟病**：CMV 也會血小板低下與腦室鈣化，但**不造成先天性心臟病**。\n\nCRS 三大典型：**心臟缺陷（PDA）、白內障、感覺神經性耳聾**。\n\n📍 toga-flavi 章 §4 德國麻疹病毒（Rubella virus）。",
     "topics": ["德國麻疹 rubella", "先天性感染 TORCH"],
     "pattern": "臨床情境題"
   },
@@ -1985,7 +1985,7 @@
     "source": "113 考古",
     "section": "Herpesvirus & Poxvirus",
     "num": 28,
-    "chapter": "toga-flavi-hep",
+    "chapter": "toga-flavi",
     "type": "mcq",
     "stem": "某農家飼養了許多家禽（雞、鴨與豬等），隨著夏天的到來經常高溫多雨。家中之老二今年 6 歲，放學回家後開始頭疼、嘔吐，1 天後出現嗜睡，經過 2 至 3 日症狀加劇，嘔吐、意識模糊、抽搐、情緒激動、神智不清以及下肢麻痺等症狀，於 1 星期後退燒，但呈現運動及智能退化的現象。此孩童之病徵是由何病毒感染所引起的？（國考）",
     "options": [
@@ -2007,7 +2007,7 @@
       }
     ],
     "answer": ["C"],
-    "explain": "**養豬 ＋ 夏天多雨（蚊子多）＋ 腦炎後留下運動與智能退化 → 日本腦炎。**\n\nJEV 生態鏈：**蚊（三斑家蚊）↔ 豬（擴大宿主）／水鳥（保存宿主）→ 人（終端宿主）**。人不會再傳給蚊子。\n\n- (B) 狂犬病要有**恐水、畏光**與動物咬傷史；\n- (D) 登革靠埃及斑蚊／白線斑蚊，與豬無關，典型是**高燒、肌肉關節痛、出疹**，不是腦炎。\n\n📍 toga-flavi-hep 章 JEV。",
+    "explain": "**養豬 ＋ 夏天多雨（蚊子多）＋ 腦炎後留下運動與智能退化 → 日本腦炎。**\n\nJEV 生態鏈：**蚊（三斑家蚊）↔ 豬（擴大宿主）／水鳥（保存宿主）→ 人（終端宿主）**。人不會再傳給蚊子。\n\n- (B) 狂犬病要有**恐水、畏光**與動物咬傷史；\n- (D) 登革靠埃及斑蚊／白線斑蚊，與豬無關，典型是**高燒、肌肉關節痛、出疹**，不是腦炎。\n\n📍 toga-flavi 章 JEV。",
     "topics": ["日本腦炎 JEV", "蟲媒病毒"],
     "pattern": "臨床情境題"
   },
@@ -2534,7 +2534,7 @@
     "source": "113 考古",
     "section": "Hepatitis virus",
     "num": 1,
-    "chapter": "toga-flavi-hep",
+    "chapter": "hepatitis",
     "type": "mcq",
     "stem": "The structure of Norovirus is much similar to:",
     "options": [
@@ -2560,7 +2560,7 @@
       }
     ],
     "answer": ["E"],
-    "explain": "**Norovirus（Caliciviridae）與 HEV 形態最像**：都是**無套膜、(＋) ssRNA、正二十面體**。HEV 過去被歸在 Caliciviridae，現在獨立成 **Hepeviridae**，但形態還是像。\n\n- (A) Rotavirus（Reoviridae）：無套膜但是 **dsRNA、三層殼**\n- (B) HAV（Picornaviridae）：也是無套膜 (＋) ssRNA，但基因組織差異較大\n- (C) HBV：**有套膜、部分雙股環狀 DNA**\n- (D) HDV：**類病毒，沒有自己的外殼**（借 HBsAg）\n\n📍 toga-flavi-hep 章 §10 五種肝炎病毒總表。",
+    "explain": "**Norovirus（Caliciviridae）與 HEV 形態最像**：都是**無套膜、(＋) ssRNA、正二十面體**。HEV 過去被歸在 Caliciviridae，現在獨立成 **Hepeviridae**，但形態還是像。\n\n- (A) Rotavirus（Reoviridae）：無套膜但是 **dsRNA、三層殼**\n- (B) HAV（Picornaviridae）：也是無套膜 (＋) ssRNA，但基因組織差異較大\n- (C) HBV：**有套膜、部分雙股環狀 DNA**\n- (D) HDV：**類病毒，沒有自己的外殼**（借 HBsAg）\n\n📍 hepatitis 章 §1 五種肝炎病毒總表。",
     "topics": ["HEV", "Norovirus", "病毒分類"],
     "pattern": "選正確／單一概念題"
   },
@@ -2569,7 +2569,7 @@
     "source": "113 考古",
     "section": "Hepatitis virus",
     "num": 2,
-    "chapter": "toga-flavi-hep",
+    "chapter": "hepatitis",
     "type": "mcq",
     "stem": "Mrs. Wang complained of being easily fatigued and exhibiting abnormality of the liver functions including high serum AST and ALT levels during a routine health check last month. Which laboratory diagnosis may suggest that the patient has been infected by HCV?",
     "options": [
@@ -2591,7 +2591,7 @@
       }
     ],
     "answer": ["C"],
-    "explain": "**HCV 的標準篩檢是 ELISA 測 anti-HCV 抗體**，確認／定量再用 **PCR 測 HCV RNA**。\n\n- (A) HCV **無法常規細胞培養**，不可能分離病毒顆粒；\n- (B)(D) 臨床上**不測 HCV 抗原**（量太低），也沒有常規的 anti-HCV IgM 檢驗。\n\n⚠️ 注意 anti-HCV 陽性**不代表痊癒**（和 HBV 的 anti-HBs 相反）——HCV 的抗體**沒有保護力**，所以 anti-HCV(＋) 要再驗 RNA 才知道是現症還是過去感染。\n\n📍 toga-flavi-hep 章 §16 C 型肝炎病毒（HCV）診斷治療。",
+    "explain": "**HCV 的標準篩檢是 ELISA 測 anti-HCV 抗體**，確認／定量再用 **PCR 測 HCV RNA**。\n\n- (A) HCV **無法常規細胞培養**，不可能分離病毒顆粒；\n- (B)(D) 臨床上**不測 HCV 抗原**（量太低），也沒有常規的 anti-HCV IgM 檢驗。\n\n⚠️ 注意 anti-HCV 陽性**不代表痊癒**（和 HBV 的 anti-HBs 相反）——HCV 的抗體**沒有保護力**，所以 anti-HCV(＋) 要再驗 RNA 才知道是現症還是過去感染。\n\n📍 hepatitis 章 §7 C 型肝炎病毒（HCV）診斷治療。",
     "topics": ["HCV", "肝炎血清學"],
     "pattern": "臨床情境題"
   },
@@ -2600,7 +2600,7 @@
     "source": "113 考古",
     "section": "Hepatitis virus",
     "num": 3,
-    "chapter": "toga-flavi-hep",
+    "chapter": "hepatitis",
     "type": "mcq",
     "stem": "Which of the following is enveloped virus?",
     "options": [
@@ -2622,7 +2622,7 @@
       }
     ],
     "answer": ["C"],
-    "explain": "**HBV 有套膜**（套膜上就是 HBsAg）。\n\n無套膜病毒整理（必背）：\n- **DNA**：adenovirus、papillomavirus、polyomavirus、parvovirus\n- **RNA**：picornavirus（HAV、rhinovirus、polio、coxsackie、entero）、calicivirus（noro）、reovirus（rota）、hepevirus（HEV）\n\n⚠️ 別把 **Reovirus（無套膜）與 Retrovirus（有套膜）**搞混。\n\n📍 toga-flavi-hep 章 §10 五種肝炎病毒總表。",
+    "explain": "**HBV 有套膜**（套膜上就是 HBsAg）。\n\n無套膜病毒整理（必背）：\n- **DNA**：adenovirus、papillomavirus、polyomavirus、parvovirus\n- **RNA**：picornavirus（HAV、rhinovirus、polio、coxsackie、entero）、calicivirus（noro）、reovirus（rota）、hepevirus（HEV）\n\n⚠️ 別把 **Reovirus（無套膜）與 Retrovirus（有套膜）**搞混。\n\n📍 hepatitis 章 §1 五種肝炎病毒總表。",
     "topics": ["有無套膜整理", "HBV"],
     "pattern": "選正確／單一概念題"
   },
@@ -2702,7 +2702,7 @@
     "source": "113 考古",
     "section": "Hepatitis virus",
     "num": 6,
-    "chapter": "toga-flavi-hep",
+    "chapter": "hepatitis",
     "type": "mcq",
     "stem": "Which of the following marker is NOT usually present in a Hepatitis B carrier with chronic active hepatitis?",
     "options": [
@@ -2724,7 +2724,7 @@
       }
     ],
     "answer": ["C"],
-    "explain": "慢性活動性 B 肝帶原者血中有：**HBsAg(＋)、HBeAg(＋)、anti-HBc(＋)、HBV DNA(＋)、Dane particle(＋)**。\n\n**anti-HBs 不會出現**——anti-HBs 代表「痊癒或已接種疫苗」，與帶原狀態互斥（若同時出現可能形成免疫複合體疾病）。\n\n另外 **anti-HBe 出現**代表病毒複製減弱、有機會從慢性恢復（e 抗原轉換）。\n\n📍 toga-flavi-hep 章 §14 B 型肝炎的血清學標記。",
+    "explain": "慢性活動性 B 肝帶原者血中有：**HBsAg(＋)、HBeAg(＋)、anti-HBc(＋)、HBV DNA(＋)、Dane particle(＋)**。\n\n**anti-HBs 不會出現**——anti-HBs 代表「痊癒或已接種疫苗」，與帶原狀態互斥（若同時出現可能形成免疫複合體疾病）。\n\n另外 **anti-HBe 出現**代表病毒複製減弱、有機會從慢性恢復（e 抗原轉換）。\n\n📍 hepatitis 章 §5 B 型肝炎的血清學標記。",
     "topics": ["HBV 血清學", "慢性 B 肝"],
     "pattern": "選錯誤／否定題"
   },
@@ -2733,7 +2733,7 @@
     "source": "113 考古",
     "section": "Hepatitis virus",
     "num": 7,
-    "chapter": "toga-flavi-hep",
+    "chapter": "hepatitis",
     "type": "mcq",
     "stem": "Which of the following viruses could be transmitted during sexual intercourse EXCEPT ＿＿＿.",
     "options": [
@@ -2755,7 +2755,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "**Reovirus（含 rotavirus）走糞口（少數呼吸道），不是性傳染。**\n\nHPV、HIV、HBV 都是典型的性傳染病原；HIV 與 HBV 另有血液／針頭與垂直傳染（現在輸血前會篩 HIV／HBV／HCV）。\n\n📍 toga-flavi-hep 章 §10 五種肝炎病毒總表。",
+    "explain": "**Reovirus（含 rotavirus）走糞口（少數呼吸道），不是性傳染。**\n\nHPV、HIV、HBV 都是典型的性傳染病原；HIV 與 HBV 另有血液／針頭與垂直傳染（現在輸血前會篩 HIV／HBV／HCV）。\n\n📍 hepatitis 章 §1 五種肝炎病毒總表。",
     "topics": ["性傳染病原", "Reovirus"],
     "pattern": "EXCEPT／除外題"
   },
@@ -2764,7 +2764,7 @@
     "source": "113 考古",
     "section": "Hepatitis virus",
     "num": 8,
-    "chapter": "toga-flavi-hep",
+    "chapter": "hepatitis",
     "type": "mcq",
     "stem": "A virus isolated from a patient with liver disease is detergent resistant and its genome is infectious. Which virus do these findings describe?",
     "options": [
@@ -2786,7 +2786,7 @@
       }
     ],
     "answer": ["C"],
-    "explain": "兩個線索各破一半：\n- **detergent resistant（耐清潔劑）→ 無套膜**（界面活性劑溶解的是脂質套膜）→ 排除 (B) HSV、(D) HCV\n- **genome is infectious（基因體本身有感染性）→ (＋) ssRNA**\n- **肝臟疾病** → 排除 (A) HPV（感染上皮）\n\n→ **HAV**（picornaviridae、無套膜、(＋) ssRNA、糞口傳染、耐酸耐熱，所以可經生食貝類傳播）。\n\n📍 toga-flavi-hep 章 HAV。",
+    "explain": "兩個線索各破一半：\n- **detergent resistant（耐清潔劑）→ 無套膜**（界面活性劑溶解的是脂質套膜）→ 排除 (B) HSV、(D) HCV\n- **genome is infectious（基因體本身有感染性）→ (＋) ssRNA**\n- **肝臟疾病** → 排除 (A) HPV（感染上皮）\n\n→ **HAV**（picornaviridae、無套膜、(＋) ssRNA、糞口傳染、耐酸耐熱，所以可經生食貝類傳播）。\n\n📍 hepatitis 章 HAV。",
     "topics": ["HAV", "有無套膜整理"],
     "pattern": "臨床情境題"
   },
@@ -2795,7 +2795,7 @@
     "source": "113 考古",
     "section": "Hepatitis virus",
     "num": 9,
-    "chapter": "toga-flavi-hep",
+    "chapter": "toga-flavi",
     "type": "mcq",
     "stem": "The structure of Chikungunya virus is similar to ＿＿＿.",
     "options": [
@@ -2821,7 +2821,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "**Chikungunya（Alphavirus）與 Rubella（Rubivirus）同屬 Togaviridae**，結構最像。\n\n- (A) 登革、(C) HCV＝**Flaviviridae**\n- (B) Hantavirus＝Bunyavirales\n- (E) 麻疹＝Paramyxoviridae\n\n⚠️ 考試常把「同樣靠蚊子傳播」當誘答——**屈公和登革雖然都是蚊媒，但不同科**。\n\n📍 toga-flavi-hep 章 §1 Togaviridae 與 Flaviviridae 的共同特徵。",
+    "explain": "**Chikungunya（Alphavirus）與 Rubella（Rubivirus）同屬 Togaviridae**，結構最像。\n\n- (A) 登革、(C) HCV＝**Flaviviridae**\n- (B) Hantavirus＝Bunyavirales\n- (E) 麻疹＝Paramyxoviridae\n\n⚠️ 考試常把「同樣靠蚊子傳播」當誘答——**屈公和登革雖然都是蚊媒，但不同科**。\n\n📍 toga-flavi 章 §1 Togaviridae 與 Flaviviridae 的共同特徵。",
     "topics": ["Togaviridae", "屈公病", "病毒分類"],
     "pattern": "選正確／單一概念題",
     "note": "與 W10 第 16 題同概念，問法相反。"
@@ -2853,7 +2853,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "**HEV 不屬於 Picornaviridae**，而是 **Hepeviridae**（過去歸 Caliciviridae）。\n\nPicornaviridae 成員：**Enterovirus（polio、coxsackie、echovirus、EV71）、Rhinovirus、Hepatovirus（HAV）、Aphthovirus（口蹄疫）、Parechovirus**。\n\n⚠️ 五種肝炎病毒**分屬五個不同科**：HAV＝Picornaviridae、HBV＝Hepadnaviridae、HCV＝Flaviviridae、HDV＝類病毒、HEV＝Hepeviridae。\n\n📍 picorna-cov 章 §3 Picornaviridae 分類；toga-flavi-hep 章 §10 五種肝炎病毒總表。",
+    "explain": "**HEV 不屬於 Picornaviridae**，而是 **Hepeviridae**（過去歸 Caliciviridae）。\n\nPicornaviridae 成員：**Enterovirus（polio、coxsackie、echovirus、EV71）、Rhinovirus、Hepatovirus（HAV）、Aphthovirus（口蹄疫）、Parechovirus**。\n\n⚠️ 五種肝炎病毒**分屬五個不同科**：HAV＝Picornaviridae、HBV＝Hepadnaviridae、HCV＝Flaviviridae、HDV＝類病毒、HEV＝Hepeviridae。\n\n📍 picorna-cov 章 §3 Picornaviridae 分類；hepatitis 章 §1 五種肝炎病毒總表。",
     "topics": ["Picornaviridae 分類", "HEV"],
     "pattern": "EXCEPT／除外題"
   },
@@ -2862,7 +2862,7 @@
     "source": "113 考古",
     "section": "Hepatitis virus",
     "num": 11,
-    "chapter": "toga-flavi-hep",
+    "chapter": "hepatitis",
     "type": "mcq",
     "stem": "Which of the following is similar to HCV of the Flavivirus-like genome?",
     "options": [
@@ -2888,7 +2888,7 @@
       }
     ],
     "answer": ["E"],
-    "explain": "**HGV（GB virus C）與 HCV 同屬 Flaviviridae**：有套膜、(＋) ssRNA。\n\n因為五種主要肝炎病毒分屬五個不同科，只要題目問「和 HCV 同科」，答案一定不會是 HAV／HBV／HDV／HEV。\n\n📍 toga-flavi-hep 章 §10 五種肝炎病毒總表。",
+    "explain": "**HGV（GB virus C）與 HCV 同屬 Flaviviridae**：有套膜、(＋) ssRNA。\n\n因為五種主要肝炎病毒分屬五個不同科，只要題目問「和 HCV 同科」，答案一定不會是 HAV／HBV／HDV／HEV。\n\n📍 hepatitis 章 §1 五種肝炎病毒總表。",
     "topics": ["HCV", "肝炎病毒分科"],
     "pattern": "選正確／單一概念題"
   },
@@ -2897,7 +2897,7 @@
     "source": "113 考古",
     "section": "Hepatitis virus",
     "num": 12,
-    "chapter": "toga-flavi-hep",
+    "chapter": "hepatitis",
     "type": "mcq",
     "stem": "下列有關肝病毒的敘述何者錯誤？",
     "options": [
@@ -2919,7 +2919,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "(B) 錯：**HBV 不是反轉錄病毒。**\n\n反轉錄病毒（Retroviridae）要**同時**有兩個條件：\n1. **reverse transcriptase**（RNA → DNA）\n2. **integrase**（把病毒 DNA 插進宿主基因體）\n\n**HBV 有反轉錄酶，但「沒有 integrase」**，所以不歸在 Retroviridae（它自己是 Hepadnaviridae）。HTLV 兩個都有，是真正的反轉錄病毒。\n\n(A) 對：HAV 與 coxsackie 同屬 picornaviridae、都是糞口、都無套膜。\n\n📍 toga-flavi-hep 章 §12 複製（為什麼 DNA 病毒要用反轉錄）；retro-prion 章 §5 反轉錄病毒的七個獨特性質。",
+    "explain": "(B) 錯：**HBV 不是反轉錄病毒。**\n\n反轉錄病毒（Retroviridae）要**同時**有兩個條件：\n1. **reverse transcriptase**（RNA → DNA）\n2. **integrase**（把病毒 DNA 插進宿主基因體）\n\n**HBV 有反轉錄酶，但「沒有 integrase」**，所以不歸在 Retroviridae（它自己是 Hepadnaviridae）。HTLV 兩個都有，是真正的反轉錄病毒。\n\n(A) 對：HAV 與 coxsackie 同屬 picornaviridae、都是糞口、都無套膜。\n\n📍 hepatitis 章 §3 複製（為什麼 DNA 病毒要用反轉錄）；retro-prion 章 §5 反轉錄病毒的七個獨特性質。",
     "topics": ["HBV", "反轉錄病毒定義"],
     "pattern": "選錯誤／否定題"
   },
@@ -2928,7 +2928,7 @@
     "source": "113 考古",
     "section": "Hepatitis virus",
     "num": 13,
-    "chapter": "toga-flavi-hep",
+    "chapter": "hepatitis",
     "type": "mcq",
     "stem": "關於 A 型肝炎病毒（HAV）的敘述，何者錯誤？",
     "options": [
@@ -2950,7 +2950,7 @@
       }
     ],
     "answer": ["C"],
-    "explain": "(C) 錯：**急性感染要看 anti-HAV IgM**；**IgG 代表過去感染或接種過疫苗、已有免疫力**。\n\n(A) 對：HAV 曾被編為 **enterovirus 72**，後來獨立成 Hepatovirus 屬。\n(B) 對：**HAV 與 HEV 只造成急性肝炎、通常自限，不會慢性化、不會變肝癌**（只有 HBV／HCV 會）。\n(D) 對：1988 年上海因文蛤汙染造成約 30 萬人感染。\n\n📍 toga-flavi-hep 章 HAV。",
+    "explain": "(C) 錯：**急性感染要看 anti-HAV IgM**；**IgG 代表過去感染或接種過疫苗、已有免疫力**。\n\n(A) 對：HAV 曾被編為 **enterovirus 72**，後來獨立成 Hepatovirus 屬。\n(B) 對：**HAV 與 HEV 只造成急性肝炎、通常自限，不會慢性化、不會變肝癌**（只有 HBV／HCV 會）。\n(D) 對：1988 年上海因文蛤汙染造成約 30 萬人感染。\n\n📍 hepatitis 章 HAV。",
     "topics": ["HAV", "肝炎血清學"],
     "pattern": "選錯誤／否定題"
   },
@@ -2959,7 +2959,7 @@
     "source": "113 考古",
     "section": "Hepatitis virus",
     "num": 14,
-    "chapter": "toga-flavi-hep",
+    "chapter": "hepatitis",
     "type": "mcq",
     "stem": "Which of the following statements is false?",
     "options": [
@@ -2981,7 +2981,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "(B) 錯：**HAV 與 HEV「沒有」慢性帶原者**——兩者都是急性、自限性的糞口傳染肝炎，所以談不上「哪個國家慢性帶原者多」。\n\n(A) 對：全球約 20 億人曾感染 HBV、約 1.7–3 億人感染 HCV。\n(C) 對：肝癌只與 **HBV／HCV** 相關（HDV 會加速肝硬化、提高風險，但需靠 HBV）。\n(D) 對：**HDV 需要 HBsAg 當外殼 → 打 HBV 疫苗就同時預防 HDV。**\n\n📍 toga-flavi-hep 章 §10 五種肝炎病毒總表。",
+    "explain": "(B) 錯：**HAV 與 HEV「沒有」慢性帶原者**——兩者都是急性、自限性的糞口傳染肝炎，所以談不上「哪個國家慢性帶原者多」。\n\n(A) 對：全球約 20 億人曾感染 HBV、約 1.7–3 億人感染 HCV。\n(C) 對：肝癌只與 **HBV／HCV** 相關（HDV 會加速肝硬化、提高風險，但需靠 HBV）。\n(D) 對：**HDV 需要 HBsAg 當外殼 → 打 HBV 疫苗就同時預防 HDV。**\n\n📍 hepatitis 章 §1 五種肝炎病毒總表。",
     "topics": ["肝炎病毒對照", "HDV"],
     "pattern": "選錯誤／否定題",
     "note": "108 期末考古第 49 題同題。"
@@ -2991,7 +2991,7 @@
     "source": "113 考古",
     "section": "Hepatitis virus",
     "num": 15,
-    "chapter": "toga-flavi-hep",
+    "chapter": "hepatitis",
     "type": "mcq",
     "stem": "Which is false for the characteristics of HDV?",
     "options": [
@@ -3013,7 +3013,7 @@
       }
     ],
     "answer": ["C"],
-    "explain": "(C) 錯：**HDV 缺的是「外殼蛋白」（HBsAg），不是聚合酶。**\n\nHDV 複製自己的 RNA 用的是**宿主的 RNA polymerase II**（這很特別——宿主的 RNA pol II 本來是轉錄 DNA 的，HDV 卻拿它來複製 RNA）。\n\n所以 HDV 是「**缺陷**病毒」：必須與 HBV **coinfection（同時感染）**或在 B 肝帶原者身上 **superinfection（重複感染，病情較重）**。\n\n📍 toga-flavi-hep 章 HDV。",
+    "explain": "(C) 錯：**HDV 缺的是「外殼蛋白」（HBsAg），不是聚合酶。**\n\nHDV 複製自己的 RNA 用的是**宿主的 RNA polymerase II**（這很特別——宿主的 RNA pol II 本來是轉錄 DNA 的，HDV 卻拿它來複製 RNA）。\n\n所以 HDV 是「**缺陷**病毒」：必須與 HBV **coinfection（同時感染）**或在 B 肝帶原者身上 **superinfection（重複感染，病情較重）**。\n\n📍 hepatitis 章 HDV。",
     "topics": ["HDV", "缺陷病毒"],
     "pattern": "選錯誤／否定題",
     "note": "108 期末考古第 50 題同題。"
@@ -3023,7 +3023,7 @@
     "source": "113 考古",
     "section": "Hepatitis virus",
     "num": 16,
-    "chapter": "toga-flavi-hep",
+    "chapter": "hepatitis",
     "type": "mcq",
     "stem": "依下表的 B 型肝炎血清學結果，誰最需要盡快接種 B 肝疫苗？\n\n| Serologic markers | A | B | C | D | E |\n|---|---|---|---|---|---|\n| HBsAg | − | − | − | ＋ | ＋ |\n| HBeAg | − | − | − | ＋ | − |\n| Anti-HBc | − | ＋ | − | ＋ | ＋ |\n| Anti-HBs | − | ＋ | ＋ | − | − |",
     "options": [
@@ -3049,7 +3049,7 @@
       }
     ],
     "answer": ["A"],
-    "explain": "先判讀五個人：\n- **A：全陰 → 從沒感染、也沒接種 → 需要打疫苗** ✓\n- B：anti-HBc(＋) ＋ anti-HBs(＋) → **自然感染後痊癒**，已有免疫\n- C：只有 anti-HBs(＋) → **接種過疫苗**（疫苗只含 HBsAg，不會產生 anti-HBc）\n- D：HBsAg(＋) HBeAg(＋) anti-HBc(＋) → **急性或慢性感染中**\n- E：HBsAg(＋) HBeAg(−) anti-HBc(＋) → **急性後期**\n\n→ 只有 A 需要打。\n\n💡 判讀口訣：**anti-HBc 是「有沒有被病毒感染過」的分水嶺**——疫苗不會讓它變陽性。\n\n📍 toga-flavi-hep 章 §14 B 型肝炎的血清學標記。",
+    "explain": "先判讀五個人：\n- **A：全陰 → 從沒感染、也沒接種 → 需要打疫苗** ✓\n- B：anti-HBc(＋) ＋ anti-HBs(＋) → **自然感染後痊癒**，已有免疫\n- C：只有 anti-HBs(＋) → **接種過疫苗**（疫苗只含 HBsAg，不會產生 anti-HBc）\n- D：HBsAg(＋) HBeAg(＋) anti-HBc(＋) → **急性或慢性感染中**\n- E：HBsAg(＋) HBeAg(−) anti-HBc(＋) → **急性後期**\n\n→ 只有 A 需要打。\n\n💡 判讀口訣：**anti-HBc 是「有沒有被病毒感染過」的分水嶺**——疫苗不會讓它變陽性。\n\n📍 hepatitis 章 §5 B 型肝炎的血清學標記。",
     "topics": ["HBV 血清學", "血清學判讀"],
     "pattern": "臨床情境題"
   },
@@ -3058,7 +3058,7 @@
     "source": "113 考古",
     "section": "Hepatitis virus",
     "num": 17,
-    "chapter": "toga-flavi-hep",
+    "chapter": "hepatitis",
     "type": "mcq",
     "stem": "依上表的血清學結果，誰是因「自然感染」而獲得免疫力？",
     "options": [
@@ -3084,7 +3084,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "**自然感染痊癒 = anti-HBs(＋) ＋ anti-HBc(＋)**（常還有 anti-HBe），而 HBsAg／HBeAg 都已轉陰 → **individual B**。\n\n對照 C 只有 anti-HBs，那是疫苗。\n\n📍 toga-flavi-hep 章 §14 B 型肝炎的血清學標記。",
+    "explain": "**自然感染痊癒 = anti-HBs(＋) ＋ anti-HBc(＋)**（常還有 anti-HBe），而 HBsAg／HBeAg 都已轉陰 → **individual B**。\n\n對照 C 只有 anti-HBs，那是疫苗。\n\n📍 hepatitis 章 §5 B 型肝炎的血清學標記。",
     "topics": ["HBV 血清學", "血清學判讀"],
     "pattern": "選正確／單一概念題",
     "note": "108 期末考古第 51 題同題。"
@@ -3094,7 +3094,7 @@
     "source": "113 考古",
     "section": "Hepatitis virus",
     "num": 18,
-    "chapter": "toga-flavi-hep",
+    "chapter": "hepatitis",
     "type": "mcq",
     "stem": "依上表的血清學結果，誰是因「接種疫苗」而有免疫力？",
     "options": [
@@ -3120,7 +3120,7 @@
       }
     ],
     "answer": ["C"],
-    "explain": "**疫苗免疫 = 只有 anti-HBs(＋)，anti-HBc 為陰性** → **individual C**。\n\n因為 B 肝疫苗是**重組 HBsAg**，不含核心抗原，所以不會刺激出 anti-HBc。這是「疫苗 vs 自然感染」最快的判斷點。\n\n📍 toga-flavi-hep 章 §14 B 型肝炎的血清學標記。",
+    "explain": "**疫苗免疫 = 只有 anti-HBs(＋)，anti-HBc 為陰性** → **individual C**。\n\n因為 B 肝疫苗是**重組 HBsAg**，不含核心抗原，所以不會刺激出 anti-HBc。這是「疫苗 vs 自然感染」最快的判斷點。\n\n📍 hepatitis 章 §5 B 型肝炎的血清學標記。",
     "topics": ["HBV 血清學", "HBV 疫苗"],
     "pattern": "選正確／單一概念題"
   },
@@ -3222,7 +3222,7 @@
     "source": "108 期末考古",
     "section": "108 期末考古",
     "num": 58,
-    "chapter": "toga-flavi-hep",
+    "chapter": "toga-flavi",
     "type": "mcq",
     "stem": "What is the family of Chikungunya virus?",
     "options": [
@@ -3248,7 +3248,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "**Chikungunya ＝ Togaviridae 的 Alphavirus。**同科的另一個屬是 Rubivirus（德國麻疹）。\n\n⚠️ 和登革（Flaviviridae）分清楚：**症狀像、病媒一樣（埃及斑蚊／白線斑蚊），但不同科**。屈公病的特徵是**嚴重且可持續數月的多關節痛**。\n\n📍 toga-flavi-hep 章 Togaviridae。",
+    "explain": "**Chikungunya ＝ Togaviridae 的 Alphavirus。**同科的另一個屬是 Rubivirus（德國麻疹）。\n\n⚠️ 和登革（Flaviviridae）分清楚：**症狀像、病媒一樣（埃及斑蚊／白線斑蚊），但不同科**。屈公病的特徵是**嚴重且可持續數月的多關節痛**。\n\n📍 toga-flavi 章 Togaviridae。",
     "topics": ["Togaviridae", "屈公病"],
     "pattern": "選正確／單一概念題"
   },
@@ -3257,7 +3257,7 @@
     "source": "108 期末考古",
     "section": "108 期末考古",
     "num": 59,
-    "chapter": "toga-flavi-hep",
+    "chapter": "toga-flavi",
     "type": "mcq",
     "stem": "Chikungunya virus is transmitted by mosquitoes, so called:",
     "options": [
@@ -3283,7 +3283,7 @@
       }
     ],
     "answer": ["A"],
-    "explain": "**arbovirus ＝ arthropod-borne virus（節肢動物媒介病毒）**，包含蚊子、蜱、沙蚅傳播的病毒：登革、JEV、屈公、黃熱病、Zika、西尼羅河。\n\n對照：\n- **robovirus ＝ rodent-borne**（囓齒類傳播）→ **Hantavirus、Lassa**\n- tibovirus ＝ tick-borne（蜱傳播，arbovirus 的子集）\n\n📍 toga-flavi-hep 章 §2 Arbovirus 的傳播生態。",
+    "explain": "**arbovirus ＝ arthropod-borne virus（節肢動物媒介病毒）**，包含蚊子、蜱、沙蚅傳播的病毒：登革、JEV、屈公、黃熱病、Zika、西尼羅河。\n\n對照：\n- **robovirus ＝ rodent-borne**（囓齒類傳播）→ **Hantavirus、Lassa**\n- tibovirus ＝ tick-borne（蜱傳播，arbovirus 的子集）\n\n📍 toga-flavi 章 §2 Arbovirus 的傳播生態。",
     "topics": ["蟲媒病毒", "arbovirus"],
     "pattern": "選正確／單一概念題"
   },
@@ -3292,7 +3292,7 @@
     "source": "108 期末考古",
     "section": "108 期末考古",
     "num": 60,
-    "chapter": "toga-flavi-hep",
+    "chapter": "toga-flavi",
     "type": "mcq",
     "stem": "What is the family of dengue virus?",
     "options": [
@@ -3318,7 +3318,7 @@
       }
     ],
     "answer": ["A"],
-    "explain": "**登革病毒 ＝ Flaviviridae 的 Flavivirus**，有 **4 個血清型（DENV-1～4）**——這正是 ADE 的前提：第一次感染某型，二次感染「別型」時反而更嚴重。\n\n同科的還有：**JEV、黃熱病、Zika、西尼羅河、HCV**。\n\n📍 toga-flavi-hep 章 Flaviviridae。",
+    "explain": "**登革病毒 ＝ Flaviviridae 的 Flavivirus**，有 **4 個血清型（DENV-1～4）**——這正是 ADE 的前提：第一次感染某型，二次感染「別型」時反而更嚴重。\n\n同科的還有：**JEV、黃熱病、Zika、西尼羅河、HCV**。\n\n📍 toga-flavi 章 Flaviviridae。",
     "topics": ["Flaviviridae", "登革病毒"],
     "pattern": "選正確／單一概念題"
   },
@@ -3327,7 +3327,7 @@
     "source": "108 期末考古",
     "section": "108 期末考古",
     "num": 61,
-    "chapter": "toga-flavi-hep",
+    "chapter": "toga-flavi",
     "type": "mcq",
     "stem": "Secondary infection of dengue virus may cause severe dengue diseases regarding the induction of:",
     "options": [
@@ -3353,7 +3353,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "**二次感染 → ADE（antibody-dependent enhancement，抗體依賴性增強）→ DHF／DSS。**\n\n機制：第一次感染產生的抗體對**另一個血清型只能結合、不能中和**，抗體的 **Fc 段掛上免疫細胞的 FcγR**，反而把病毒送進巨噬細胞 → 病毒量暴增 ＋ 細胞激素風暴 → **血漿滲漏、血小板低下、出血**。\n\n這也是登革疫苗難做的原因（Dengvaxia 在未感染過的人身上反而提高重症風險）。\n\n📍 toga-flavi-hep 章 §7 登革熱病毒（DENV）、DHF 的致病機轉假說。",
+    "explain": "**二次感染 → ADE（antibody-dependent enhancement，抗體依賴性增強）→ DHF／DSS。**\n\n機制：第一次感染產生的抗體對**另一個血清型只能結合、不能中和**，抗體的 **Fc 段掛上免疫細胞的 FcγR**，反而把病毒送進巨噬細胞 → 病毒量暴增 ＋ 細胞激素風暴 → **血漿滲漏、血小板低下、出血**。\n\n這也是登革疫苗難做的原因（Dengvaxia 在未感染過的人身上反而提高重症風險）。\n\n📍 toga-flavi 章 §7 登革熱病毒（DENV）、DHF 的致病機轉假說。",
     "topics": ["登革病毒", "ADE"],
     "pattern": "選正確／單一概念題"
   },
@@ -9715,7 +9715,7 @@
     "source": "114 期末記題",
     "section": "114 期末記題",
     "num": 1,
-    "chapter": "toga-flavi-hep",
+    "chapter": "hepatitis",
     "type": "mcq",
     "stem": "下列敘述何者錯誤？",
     "options": [
@@ -9750,7 +9750,7 @@
     "source": "114 期末記題",
     "section": "114 期末記題",
     "num": 2,
-    "chapter": "toga-flavi-hep",
+    "chapter": "hepatitis",
     "type": "mcq",
     "stem": "下列有關 D 型肝炎的敘述何者有誤？",
     "options": [
@@ -9786,7 +9786,7 @@
     "source": "114 期末記題",
     "section": "114 期末記題",
     "num": 12,
-    "chapter": "toga-flavi-hep",
+    "chapter": "hepatitis",
     "type": "mcq",
     "stem": "下列何種病毒具有高度變異性（hypermutable）？",
     "options": [
@@ -9825,7 +9825,7 @@
     "source": "114 期末記題",
     "section": "114 期末記題",
     "num": 13,
-    "chapter": "toga-flavi-hep",
+    "chapter": "toga-flavi",
     "type": "mcq",
     "stem": "以下哪種診斷方式最常用於檢測日本腦炎病毒感染？",
     "options": [
@@ -9861,7 +9861,7 @@
     "source": "114 期末記題",
     "section": "114 期末記題",
     "num": 14,
-    "chapter": "toga-flavi-hep",
+    "chapter": "toga-flavi",
     "type": "mcq",
     "stem": "Togaviridae 與 Flaviviridae 病毒的共同特徵是什麼？",
     "options": [

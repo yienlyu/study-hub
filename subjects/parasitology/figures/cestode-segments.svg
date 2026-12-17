@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 400" role="img" aria-label="絛蟲受孕節片比較。廣節裂頭絛蟲節片橫長，子宮像玫瑰花瓣在中央，生殖孔在腹面中線。豬肉絛蟲節片直長，子宮主幹每側 7 到 13 個分支，生殖孔在側緣。牛肉絛蟲每側 15 到 30 個分支。犬複殖器絛蟲像瓜仁，兩側各一個生殖孔，裡面是一個個卵袋。">
+<defs><marker id="cestod-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="cestod-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="cestod-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="cestod-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="cestod-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="100" y="24" text-anchor="middle" class="tb" style="font-size:14px;">廣節裂頭絛蟲</text>
+<text x="100" y="41" text-anchor="middle" class="ts" style="font-size:11.5px;">假葉目</text>
+<text x="294" y="24" text-anchor="middle" class="tb" style="font-size:14px;">豬肉絛蟲</text>
+<text x="294" y="41" text-anchor="middle" class="ts" style="font-size:11.5px;">圓葉目</text>
+<text x="484" y="24" text-anchor="middle" class="tb" style="font-size:14px;">牛肉絛蟲</text>
+<text x="484" y="41" text-anchor="middle" class="ts" style="font-size:11.5px;">圓葉目</text>
+<text x="676" y="24" text-anchor="middle" class="tb" style="font-size:14px;">犬複殖器絛蟲</text>
+<text x="676" y="41" text-anchor="middle" class="ts" style="font-size:11.5px;">圓葉目</text>
+<path d="M196 14 L196 330" class="lr" style="stroke-dasharray:6 4"/>
+<rect x="20" y="120" width="160" height="78" rx="6" class="bp"/>
+<ellipse cx="115.0" cy="163.0" rx="10" ry="6" transform="rotate(0 115.0 163.0)" class="fv" style="opacity:.75"/>
+<ellipse cx="110.6" cy="172.2" rx="10" ry="6" transform="rotate(45 110.6 172.2)" class="fv" style="opacity:.75"/>
+<ellipse cx="100.0" cy="176.0" rx="10" ry="6" transform="rotate(90 100.0 176.0)" class="fv" style="opacity:.75"/>
+<ellipse cx="89.4" cy="172.2" rx="10" ry="6" transform="rotate(135 89.4 172.2)" class="fv" style="opacity:.75"/>
+<ellipse cx="85.0" cy="163.0" rx="10" ry="6" transform="rotate(180 85.0 163.0)" class="fv" style="opacity:.75"/>
+<ellipse cx="89.4" cy="153.8" rx="10" ry="6" transform="rotate(225 89.4 153.8)" class="fv" style="opacity:.75"/>
+<ellipse cx="100.0" cy="150.0" rx="10" ry="6" transform="rotate(270 100.0 150.0)" class="fv" style="opacity:.75"/>
+<ellipse cx="110.6" cy="153.8" rx="10" ry="6" transform="rotate(315 110.6 153.8)" class="fv" style="opacity:.75"/>
+<circle cx="100" cy="131" r="4.5" class="fr"/>
+<path d="M134 84 L105 126" class="lr" marker-end="url(#cestod-fr)"/>
+<text x="136" y="80" text-anchor="middle" class="ts tr" style="font-size:11.5px;">生殖孔在中線</text>
+<text x="100" y="222" text-anchor="middle" class="tb" style="font-size:12.5px;">橫的長方形</text>
+<text x="100" y="240" text-anchor="middle" class="ts" style="font-size:12px;">子宮像玫瑰花瓣</text>
+<rect x="252" y="62" width="84" height="190" rx="6" class="bp"/>
+<path d="M294 78 L294 238" class="lv" style="stroke-width:5"/>
+<path d="M294 84 L277 81 L263 87" class="lv" style="stroke-width:4.4;fill:none"/>
+<path d="M294 102.5 L277 99.5 L263 105.5" class="lv" style="stroke-width:4.4;fill:none"/>
+<path d="M294 121 L277 118 L263 124" class="lv" style="stroke-width:4.4;fill:none"/>
+<path d="M294 139.5 L277 136.5 L263 142.5" class="lv" style="stroke-width:4.4;fill:none"/>
+<path d="M294 158 L277 155 L263 161" class="lv" style="stroke-width:4.4;fill:none"/>
+<path d="M294 176.5 L277 173.5 L263 179.5" class="lv" style="stroke-width:4.4;fill:none"/>
+<path d="M294 195 L277 192 L263 198" class="lv" style="stroke-width:4.4;fill:none"/>
+<path d="M294 213.5 L277 210.5 L263 216.5" class="lv" style="stroke-width:4.4;fill:none"/>
+<path d="M294 232 L277 229 L263 235" class="lv" style="stroke-width:4.4;fill:none"/>
+<path d="M294 84 L311 81 L325 87" class="lv" style="stroke-width:4.4;fill:none"/>
+<path d="M294 102.5 L311 99.5 L325 105.5" class="lv" style="stroke-width:4.4;fill:none"/>
+<path d="M294 121 L311 118 L325 124" class="lv" style="stroke-width:4.4;fill:none"/>
+<path d="M294 139.5 L311 136.5 L325 142.5" class="lv" style="stroke-width:4.4;fill:none"/>
+<path d="M294 158 L311 155 L325 161" class="lv" style="stroke-width:4.4;fill:none"/>
+<path d="M294 176.5 L311 173.5 L325 179.5" class="lv" style="stroke-width:4.4;fill:none"/>
+<path d="M294 195 L311 192 L325 198" class="lv" style="stroke-width:4.4;fill:none"/>
+<path d="M294 213.5 L311 210.5 L325 216.5" class="lv" style="stroke-width:4.4;fill:none"/>
+<path d="M294 232 L311 229 L325 235" class="lv" style="stroke-width:4.4;fill:none"/>
+<circle cx="336" cy="150" r="5" class="fr"/>
+<rect x="442" y="62" width="84" height="190" rx="6" class="bp"/>
+<path d="M484 78 L484 238" class="lv" style="stroke-width:5"/>
+<path d="M484 84 L467 81 L453 87" class="lv" style="stroke-width:2.6;fill:none"/>
+<path d="M484 92.2222 L467 89.2222 L453 95.2222" class="lv" style="stroke-width:2.6;fill:none"/>
+<path d="M484 100.444 L467 97.4444 L453 103.444" class="lv" style="stroke-width:2.6;fill:none"/>
+<path d="M484 108.667 L467 105.667 L453 111.667" class="lv" style="stroke-width:2.6;fill:none"/>
+<path d="M484 116.889 L467 113.889 L453 119.889" class="lv" style="stroke-width:2.6;fill:none"/>
+<path d="M484 125.111 L467 122.111 L453 128.111" class="lv" style="stroke-width:2.6;fill:none"/>
+<path d="M484 133.333 L467 130.333 L453 136.333" class="lv" style="stroke-width:2.6;fill:none"/>
+<path d="M484 141.556 L467 138.556 L453 144.556" class="lv" style="stroke-width:2.6;fill:none"/>
+<path d="M484 149.778 L467 146.778 L453 152.778" class="lv" style="stroke-width:2.6;fill:none"/>
+<path d="M484 158 L467 155 L453 161" class="lv" style="stroke-width:2.6;fill:none"/>
+<path d="M484 166.222 L467 163.222 L453 169.222" class="lv" style="stroke-width:2.6;fill:none"/>
+<path d="M484 174.444 L467 171.444 L453 177.444" class="lv" style="stroke-width:2.6;fill:none"/>
+<path d="M484 182.667 L467 179.667 L453 185.667" class="lv" style="stroke-width:2.6;fill:none"/>
+<path d="M484 190.889 L467 187.889 L453 193.889" class="lv" style="stroke-width:2.6;fill:none"/>
+<path d="M484 199.111 L467 196.111 L453 202.111" class="lv" style="stroke-width:2.6;fill:none"/>
+<path d="M484 207.333 L467 204.333 L453 210.333" class="lv" style="stroke-width:2.6;fill:none"/>
+<path d="M484 215.556 L467 212.556 L453 218.556" class="lv" style="stroke-width:2.6;fill:none"/>
+<path d="M484 223.778 L467 220.778 L453 226.778" class="lv" style="stroke-width:2.6;fill:none"/>
+<path d="M484 232 L467 229 L453 235" class="lv" style="stroke-width:2.6;fill:none"/>
+<path d="M484 84 L501 81 L515 87" class="lv" style="stroke-width:2.6;fill:none"/>
+<path d="M484 92.2222 L501 89.2222 L515 95.2222" class="lv" style="stroke-width:2.6;fill:none"/>
+<path d="M484 100.444 L501 97.4444 L515 103.444" class="lv" style="stroke-width:2.6;fill:none"/>
+<path d="M484 108.667 L501 105.667 L515 111.667" class="lv" style="stroke-width:2.6;fill:none"/>
+<path d="M484 116.889 L501 113.889 L515 119.889" class="lv" style="stroke-width:2.6;fill:none"/>
+<path d="M484 125.111 L501 122.111 L515 128.111" class="lv" style="stroke-width:2.6;fill:none"/>
+<path d="M484 133.333 L501 130.333 L515 136.333" class="lv" style="stroke-width:2.6;fill:none"/>
+<path d="M484 141.556 L501 138.556 L515 144.556" class="lv" style="stroke-width:2.6;fill:none"/>
+<path d="M484 149.778 L501 146.778 L515 152.778" class="lv" style="stroke-width:2.6;fill:none"/>
+<path d="M484 158 L501 155 L515 161" class="lv" style="stroke-width:2.6;fill:none"/>
+<path d="M484 166.222 L501 163.222 L515 169.222" class="lv" style="stroke-width:2.6;fill:none"/>
+<path d="M484 174.444 L501 171.444 L515 177.444" class="lv" style="stroke-width:2.6;fill:none"/>
+<path d="M484 182.667 L501 179.667 L515 185.667" class="lv" style="stroke-width:2.6;fill:none"/>
+<path d="M484 190.889 L501 187.889 L515 193.889" class="lv" style="stroke-width:2.6;fill:none"/>
+<path d="M484 199.111 L501 196.111 L515 202.111" class="lv" style="stroke-width:2.6;fill:none"/>
+<path d="M484 207.333 L501 204.333 L515 210.333" class="lv" style="stroke-width:2.6;fill:none"/>
+<path d="M484 215.556 L501 212.556 L515 218.556" class="lv" style="stroke-width:2.6;fill:none"/>
+<path d="M484 223.778 L501 220.778 L515 226.778" class="lv" style="stroke-width:2.6;fill:none"/>
+<path d="M484 232 L501 229 L515 235" class="lv" style="stroke-width:2.6;fill:none"/>
+<circle cx="526" cy="150" r="5" class="fr"/>
+<text x="344" y="138" class="ts tr" style="font-size:11.5px;">生殖孔</text>
+<text x="344" y="153" class="ts tr" style="font-size:11.5px;">在側緣</text>
+<text x="294" y="274" text-anchor="middle" class="tb" style="font-size:13px;">每側 7–13 支</text>
+<text x="484" y="274" text-anchor="middle" class="tb" style="font-size:13px;">每側 15–30 支</text>
+<text x="294" y="292" text-anchor="middle" class="ts" style="font-size:12px;">頭節有 2 排鉤</text>
+<text x="484" y="292" text-anchor="middle" class="ts" style="font-size:12px;">頭節沒有鉤、沒有額突</text>
+<path d="M658 62 H694 Q728 157 694 252 H658 Q624 157 658 62 z" class="bp"/>
+<circle cx="666.5" cy="80" r="7.6" class="bv"/>
+<circle cx="669.5" cy="80" r="1.6" class="fv"/>
+<circle cx="666.502" cy="83" r="1.6" class="fv"/>
+<circle cx="663.5" cy="80.0048" r="1.6" class="fv"/>
+<circle cx="666.493" cy="77" r="1.6" class="fv"/>
+<circle cx="685.5" cy="80" r="7.6" class="bv"/>
+<circle cx="688.5" cy="80" r="1.6" class="fv"/>
+<circle cx="685.502" cy="83" r="1.6" class="fv"/>
+<circle cx="682.5" cy="80.0048" r="1.6" class="fv"/>
+<circle cx="685.493" cy="77" r="1.6" class="fv"/>
+<circle cx="656" cy="106" r="7.6" class="bv"/>
+<circle cx="659" cy="106" r="1.6" class="fv"/>
+<circle cx="656.002" cy="109" r="1.6" class="fv"/>
+<circle cx="653" cy="106.005" r="1.6" class="fv"/>
+<circle cx="655.993" cy="103" r="1.6" class="fv"/>
+<circle cx="676" cy="106" r="7.6" class="bv"/>
+<circle cx="679" cy="106" r="1.6" class="fv"/>
+<circle cx="676.002" cy="109" r="1.6" class="fv"/>
+<circle cx="673" cy="106.005" r="1.6" class="fv"/>
+<circle cx="675.993" cy="103" r="1.6" class="fv"/>
+<circle cx="696" cy="106" r="7.6" class="bv"/>
+<circle cx="699" cy="106" r="1.6" class="fv"/>
+<circle cx="696.002" cy="109" r="1.6" class="fv"/>
+<circle cx="693" cy="106.005" r="1.6" class="fv"/>
+<circle cx="695.993" cy="103" r="1.6" class="fv"/>
+<circle cx="656" cy="132" r="7.6" class="bv"/>
+<circle cx="659" cy="132" r="1.6" class="fv"/>
+<circle cx="656.002" cy="135" r="1.6" class="fv"/>
+<circle cx="653" cy="132.005" r="1.6" class="fv"/>
+<circle cx="655.993" cy="129" r="1.6" class="fv"/>
+<circle cx="676" cy="132" r="7.6" class="bv"/>
+<circle cx="679" cy="132" r="1.6" class="fv"/>
+<circle cx="676.002" cy="135" r="1.6" class="fv"/>
+<circle cx="673" cy="132.005" r="1.6" class="fv"/>
+<circle cx="675.993" cy="129" r="1.6" class="fv"/>
+<circle cx="696" cy="132" r="7.6" class="bv"/>
+<circle cx="699" cy="132" r="1.6" class="fv"/>
+<circle cx="696.002" cy="135" r="1.6" class="fv"/>
+<circle cx="693" cy="132.005" r="1.6" class="fv"/>
+<circle cx="695.993" cy="129" r="1.6" class="fv"/>
+<circle cx="656" cy="158" r="7.6" class="bv"/>
+<circle cx="659" cy="158" r="1.6" class="fv"/>
+<circle cx="656.002" cy="161" r="1.6" class="fv"/>
+<circle cx="653" cy="158.005" r="1.6" class="fv"/>
+<circle cx="655.993" cy="155" r="1.6" class="fv"/>
+<circle cx="676" cy="158" r="7.6" class="bv"/>
+<circle cx="679" cy="158" r="1.6" class="fv"/>
+<circle cx="676.002" cy="161" r="1.6" class="fv"/>
+<circle cx="673" cy="158.005" r="1.6" class="fv"/>
+<circle cx="675.993" cy="155" r="1.6" class="fv"/>
+<circle cx="696" cy="158" r="7.6" class="bv"/>
+<circle cx="699" cy="158" r="1.6" class="fv"/>
+<circle cx="696.002" cy="161" r="1.6" class="fv"/>
+<circle cx="693" cy="158.005" r="1.6" class="fv"/>
+<circle cx="695.993" cy="155" r="1.6" class="fv"/>
+<circle cx="656" cy="184" r="7.6" class="bv"/>
+<circle cx="659" cy="184" r="1.6" class="fv"/>
+<circle cx="656.002" cy="187" r="1.6" class="fv"/>
+<circle cx="653" cy="184.005" r="1.6" class="fv"/>
+<circle cx="655.993" cy="181" r="1.6" class="fv"/>
+<circle cx="676" cy="184" r="7.6" class="bv"/>
+<circle cx="679" cy="184" r="1.6" class="fv"/>
+<circle cx="676.002" cy="187" r="1.6" class="fv"/>
+<circle cx="673" cy="184.005" r="1.6" class="fv"/>
+<circle cx="675.993" cy="181" r="1.6" class="fv"/>
+<circle cx="696" cy="184" r="7.6" class="bv"/>
+<circle cx="699" cy="184" r="1.6" class="fv"/>
+<circle cx="696.002" cy="187" r="1.6" class="fv"/>
+<circle cx="693" cy="184.005" r="1.6" class="fv"/>
+<circle cx="695.993" cy="181" r="1.6" class="fv"/>
+<circle cx="656" cy="210" r="7.6" class="bv"/>
+<circle cx="659" cy="210" r="1.6" class="fv"/>
+<circle cx="656.002" cy="213" r="1.6" class="fv"/>
+<circle cx="653" cy="210.005" r="1.6" class="fv"/>
+<circle cx="655.993" cy="207" r="1.6" class="fv"/>
+<circle cx="676" cy="210" r="7.6" class="bv"/>
+<circle cx="679" cy="210" r="1.6" class="fv"/>
+<circle cx="676.002" cy="213" r="1.6" class="fv"/>
+<circle cx="673" cy="210.005" r="1.6" class="fv"/>
+<circle cx="675.993" cy="207" r="1.6" class="fv"/>
+<circle cx="696" cy="210" r="7.6" class="bv"/>
+<circle cx="699" cy="210" r="1.6" class="fv"/>
+<circle cx="696.002" cy="213" r="1.6" class="fv"/>
+<circle cx="693" cy="210.005" r="1.6" class="fv"/>
+<circle cx="695.993" cy="207" r="1.6" class="fv"/>
+<circle cx="666.5" cy="236" r="7.6" class="bv"/>
+<circle cx="669.5" cy="236" r="1.6" class="fv"/>
+<circle cx="666.502" cy="239" r="1.6" class="fv"/>
+<circle cx="663.5" cy="236.005" r="1.6" class="fv"/>
+<circle cx="666.493" cy="233" r="1.6" class="fv"/>
+<circle cx="685.5" cy="236" r="7.6" class="bv"/>
+<circle cx="688.5" cy="236" r="1.6" class="fv"/>
+<circle cx="685.502" cy="239" r="1.6" class="fv"/>
+<circle cx="682.5" cy="236.005" r="1.6" class="fv"/>
+<circle cx="685.493" cy="233" r="1.6" class="fv"/>
+<circle cx="641" cy="157" r="5" class="fr"/>
+<circle cx="711" cy="157" r="5" class="fr"/>
+<text x="676" y="274" text-anchor="middle" class="tb" style="font-size:13px;">兩側各一個生殖孔</text>
+<text x="676" y="292" text-anchor="middle" class="ts" style="font-size:12px;">瓜仁狀，裝滿卵袋</text>
+<rect x="14" y="310" width="176" height="78" rx="10" class="bv"/><text x="102" y="331.8" text-anchor="middle" class="tb" style="font-size:13px">假葉目</text><text x="102" y="346.3" text-anchor="middle" class="ts" style="font-size:10.5px">頭節是兩條吸溝</text><text x="102" y="360.8" text-anchor="middle" class="ts" style="font-size:10.5px">有子宮孔：節片不脫落，直接排卵</text><text x="102" y="375.3" text-anchor="middle" class="ts" style="font-size:10.5px">蟲卵有卵蓋</text>
+<rect x="204" y="310" width="562" height="78" rx="10" class="bg"/><text x="485" y="338.05" text-anchor="middle" class="tb" style="font-size:13px">圓葉目</text><text x="485" y="353.55" text-anchor="middle" class="ts" style="font-size:11.5px">頭節是 4 個吸盤；沒有子宮孔 → 受孕節片整節脫落，卵才出來</text><text x="485" y="369.05" text-anchor="middle" class="ts" style="font-size:11.5px">蟲卵沒有卵蓋。短小、縮小包膜絛蟲是例外：節片也是橫的</text>
+</svg>

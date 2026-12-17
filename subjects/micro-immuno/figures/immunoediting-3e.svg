@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 340" role="img" aria-label="腫瘤免疫編輯的 3E。Elimination 清除期：NK、CTL 用 IFN-γ、perforin、TRAIL、FasL 殺掉大多數變異細胞。Equilibrium 平衡期：沒被殺死的細胞繼續突變，逐漸失去 MHC class I，和免疫系統相安無事。Escape 脫逃期：MHC class I 下降、表現 PD-L1，招來 Treg 和 MDSC，腫瘤大量增生。">
+<defs><marker id="immuno-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="immuno-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="immuno-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="immuno-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="immuno-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<rect x="14" y="10" width="236" height="48" rx="10" class="bg"/><text x="132" y="31.325" text-anchor="middle" class="tb" style="font-size:14.5px">① Elimination 清除</text><text x="132" y="46.825" text-anchor="middle" class="ts" style="font-size:11.5px">絕大多數腫瘤停在這裡</text>
+<rect x="14" y="66" width="236" height="150" rx="10" class="bx"/>
+<rect x="272" y="10" width="236" height="48" rx="10" class="bw"/><text x="390" y="31.325" text-anchor="middle" class="tb" style="font-size:14.5px">② Equilibrium 平衡</text><text x="390" y="46.825" text-anchor="middle" class="ts" style="font-size:11.5px">該死的死，不該死的留下</text>
+<rect x="272" y="66" width="236" height="150" rx="10" class="bx"/>
+<rect x="530" y="10" width="236" height="48" rx="10" class="br"/><text x="648" y="31.325" text-anchor="middle" class="tb" style="font-size:14.5px">③ Escape 脫逃</text><text x="648" y="46.825" text-anchor="middle" class="ts" style="font-size:11.5px">長大、轉移</text>
+<rect x="530" y="66" width="236" height="150" rx="10" class="bx"/>
+<path d="M251 34 L270 34" class="ln" marker-end="url(#immuno-fk)"/>
+<path d="M509 34 L528 34" class="ln" marker-end="url(#immuno-fk)"/>
+<circle cx="46" cy="112" r="19" class="bv"/>
+<text x="46" y="116" text-anchor="middle" class="tb" style="font-size:11.5px;">CTL</text>
+<circle cx="46" cy="170" r="19" class="bg"/>
+<text x="46" y="174" text-anchor="middle" class="tb" style="font-size:11.5px;">NK</text>
+<circle cx="218" cy="170" r="19" class="bv"/>
+<text x="218" y="174" text-anchor="middle" class="tb" style="font-size:11.5px;">CTL</text>
+<circle cx="130" cy="112" r="15" class="br" style="stroke-dasharray:3 3;opacity:.55"/>
+<circle cx="130" cy="112" r="6" class="fr" style="opacity:.4"/>
+<path d="M124 98 L124 89" class="lv" style="stroke-width:3"/>
+<path d="M136 98 L136 89" class="lv" style="stroke-width:3"/>
+<circle cx="130" cy="176" r="15" class="br" style="stroke-dasharray:3 3;opacity:.55"/>
+<circle cx="130" cy="176" r="6" class="fr" style="opacity:.4"/>
+<circle cx="188" cy="110" r="15" class="br"/>
+<circle cx="188" cy="110" r="6" class="fr"/>
+<path d="M182 96 L182 87" class="lv" style="stroke-width:3"/>
+<path d="M194 96 L194 87" class="lv" style="stroke-width:3"/>
+<path d="M68 112 L108 112" class="lr" marker-end="url(#immuno-fr)"/>
+<path d="M68 172 L108 175" class="lr" marker-end="url(#immuno-fr)"/>
+<path d="M212 150 L198 130" class="lr" marker-end="url(#immuno-fr)"/>
+<circle cx="308" cy="140" r="19" class="bv"/>
+<text x="308" y="144" text-anchor="middle" class="tb" style="font-size:11.5px;">CTL</text>
+<circle cx="370" cy="112" r="15" class="br"/>
+<circle cx="370" cy="112" r="6" class="fr"/>
+<path d="M364 98 L364 89" class="lv" style="stroke-width:3"/>
+<path d="M376 98 L376 89" class="lv" style="stroke-width:3"/>
+<circle cx="416" cy="112" r="15" class="br"/>
+<circle cx="416" cy="112" r="6" class="fr"/>
+<circle cx="462" cy="112" r="15" class="br"/>
+<circle cx="462" cy="112" r="6" class="fr"/>
+<circle cx="370" cy="176" r="15" class="br"/>
+<circle cx="370" cy="176" r="6" class="fr"/>
+<circle cx="416" cy="176" r="15" class="br"/>
+<circle cx="416" cy="176" r="6" class="fr"/>
+<path d="M410 162 L410 153" class="lv" style="stroke-width:3"/>
+<path d="M422 162 L422 153" class="lv" style="stroke-width:3"/>
+<circle cx="462" cy="176" r="15" class="br" style="stroke-dasharray:3 3;opacity:.55"/>
+<circle cx="462" cy="176" r="6" class="fr" style="opacity:.4"/>
+<path d="M456 162 L456 153" class="lv" style="stroke-width:3"/>
+<path d="M468 162 L468 153" class="lv" style="stroke-width:3"/>
+<path d="M330 140 L346 130" class="lt" style="stroke-dasharray:3 3"/>
+<circle cx="612" cy="102" r="15" class="br"/>
+<circle cx="612" cy="102" r="6" class="fr"/>
+<rect x="625" y="98" width="9" height="8" rx="2" class="fw"/>
+<circle cx="648" cy="102" r="15" class="br"/>
+<circle cx="648" cy="102" r="6" class="fr"/>
+<circle cx="684" cy="102" r="15" class="br"/>
+<circle cx="684" cy="102" r="6" class="fr"/>
+<rect x="697" y="98" width="9" height="8" rx="2" class="fw"/>
+<circle cx="720" cy="102" r="15" class="br"/>
+<circle cx="720" cy="102" r="6" class="fr"/>
+<circle cx="618" cy="142" r="15" class="br"/>
+<circle cx="618" cy="142" r="6" class="fr"/>
+<circle cx="654" cy="142" r="15" class="br"/>
+<circle cx="654" cy="142" r="6" class="fr"/>
+<rect x="667" y="138" width="9" height="8" rx="2" class="fw"/>
+<circle cx="690" cy="142" r="15" class="br"/>
+<circle cx="690" cy="142" r="6" class="fr"/>
+<circle cx="726" cy="142" r="15" class="br"/>
+<circle cx="726" cy="142" r="6" class="fr"/>
+<rect x="739" y="138" width="9" height="8" rx="2" class="fw"/>
+<circle cx="612" cy="182" r="15" class="br"/>
+<circle cx="612" cy="182" r="6" class="fr"/>
+<rect x="625" y="178" width="9" height="8" rx="2" class="fw"/>
+<circle cx="648" cy="182" r="15" class="br"/>
+<circle cx="648" cy="182" r="6" class="fr"/>
+<circle cx="684" cy="182" r="15" class="br"/>
+<circle cx="684" cy="182" r="6" class="fr"/>
+<rect x="697" y="178" width="9" height="8" rx="2" class="fw"/>
+<circle cx="720" cy="182" r="15" class="br"/>
+<circle cx="720" cy="182" r="6" class="fr"/>
+<rect x="538" y="87" width="48" height="30" rx="10" class="bp"/><text x="562" y="105.85" text-anchor="middle" class="tb" style="font-size:11px">Treg</text>
+<rect x="538" y="135" width="48" height="30" rx="10" class="bp"/><text x="562" y="153.85" text-anchor="middle" class="tb" style="font-size:11px">MDSC</text>
+<rect x="538" y="177" width="48" height="30" rx="10" class="bp"/><text x="562" y="195.85" text-anchor="middle" class="tb" style="font-size:11px">M2</text>
+<rect x="14" y="224" width="236" height="54" rx="10" class="bp"/><text x="132" y="247.7" text-anchor="middle" class="tb" style="font-size:12px">IFN-γ、perforin、TRAIL、FasL</text><text x="132" y="262.7" text-anchor="middle" class="ts" style="font-size:11px">CTL 殺有 MHC I 的、NK 殺沒有的</text>
+<rect x="272" y="224" width="236" height="54" rx="10" class="bp"/><text x="390" y="247.7" text-anchor="middle" class="tb" style="font-size:12px">持續突變，慢慢丟掉 MHC I</text><text x="390" y="262.7" text-anchor="middle" class="ts" style="font-size:11px">免疫壓力把「躲得掉的」挑出來</text>
+<rect x="530" y="224" width="236" height="54" rx="10" class="bp"/><text x="648" y="247.7" text-anchor="middle" class="tb" style="font-size:12px">MHC I ↓、IFN-γ 反應 ↓、PD-L1 ↑</text><text x="648" y="262.7" text-anchor="middle" class="ts" style="font-size:11px">分泌 IDO、TGF-β、IL-10</text>
+<rect x="20" y="292" width="3" height="12" rx="1" class="fv"/>
+<rect x="28" y="292" width="3" height="12" rx="1" class="fv"/>
+<text x="38" y="303" class="ts" style="font-size:11.5px;">MHC class I</text>
+<rect x="126" y="294" width="9" height="8" rx="2" class="fw"/>
+<text x="142" y="303" class="ts" style="font-size:11.5px;">PD-L1</text>
+<circle cx="204" cy="298" r="7" class="br" style="stroke-dasharray:3 3"/>
+<text x="216" y="303" class="ts" style="font-size:11.5px;">被殺死的腫瘤細胞</text>
+<text x="14" y="328" class="tb" style="font-size:13px;">免疫先保護、後被利用：從 immunosurveillance（監控）走到 immunoediting（編輯）</text>
+</svg>

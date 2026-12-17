@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 360" role="img" aria-label="密碼子與反密碼子反向平行配對。mRNA 的 codon 5 端 AUC 3 端，對上 tRNA 的 anticodon 3 端 UAG 5 端，寫成 5 到 3 就是 GAU。codon 第三位對 anticodon 第一位，這裡是 wobble 位置。anticodon 第一位是 C 只配 G，A 只配 U，U 配 A 或 G，G 配 C 或 U，I 配 U、C 或 A。">
+<defs><marker id="codona-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="codona-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="codona-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="codona-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="codona-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">① 反向平行配對</text>
+<rect x="60" y="84" width="330" height="44" rx="6" class="bp"/>
+<rect x="60" y="176" width="330" height="44" rx="6" class="bv"/>
+<text x="28" y="112" text-anchor="middle" class="tb" style="font-size:14px;">5′</text>
+<text x="412" y="112" text-anchor="middle" class="tb" style="font-size:14px;">3′</text>
+<text x="28" y="204" text-anchor="middle" class="tb" style="font-size:14px;">3′</text>
+<text x="412" y="204" text-anchor="middle" class="tb" style="font-size:14px;">5′</text>
+<text x="60" y="48" class="tb" style="font-size:13px;">mRNA 的 codon</text>
+<text x="60" y="255" class="tb tv" style="font-size:13px;">tRNA 的 anticodon</text>
+<rect x="290" y="60" width="88" height="182" rx="10" class="bw" style="opacity:.6"/>
+<text x="114" y="115" text-anchor="middle" class="tb" style="font-size:24px;">A</text>
+<text x="114" y="207" text-anchor="middle" class="tb" style="font-size:24px;">U</text>
+<path d="M109 134 L109 170" class="lt" style="stroke-width:2;stroke-dasharray:4 3"/>
+<path d="M119 134 L119 170" class="lt" style="stroke-width:2;stroke-dasharray:4 3"/>
+<text x="114" y="78" text-anchor="middle" class="ts" style="font-size:11.5px;">第 1 位</text>
+<text x="114" y="236" text-anchor="middle" class="ts" style="font-size:11.5px;">第 3 位</text>
+<text x="224" y="115" text-anchor="middle" class="tb" style="font-size:24px;">U</text>
+<text x="224" y="207" text-anchor="middle" class="tb" style="font-size:24px;">A</text>
+<path d="M219 134 L219 170" class="lt" style="stroke-width:2;stroke-dasharray:4 3"/>
+<path d="M229 134 L229 170" class="lt" style="stroke-width:2;stroke-dasharray:4 3"/>
+<text x="224" y="78" text-anchor="middle" class="ts" style="font-size:11.5px;">第 2 位</text>
+<text x="224" y="236" text-anchor="middle" class="ts" style="font-size:11.5px;">第 2 位</text>
+<text x="334" y="115" text-anchor="middle" class="tb" style="font-size:24px;">C</text>
+<text x="334" y="207" text-anchor="middle" class="tb" style="font-size:24px;">G</text>
+<path d="M326 134 L326 170" class="lt" style="stroke-width:2;stroke-dasharray:4 3"/>
+<path d="M334 134 L334 170" class="lt" style="stroke-width:2;stroke-dasharray:4 3"/>
+<path d="M342 134 L342 170" class="lt" style="stroke-width:2;stroke-dasharray:4 3"/>
+<text x="334" y="78" text-anchor="middle" class="ts" style="font-size:11.5px;">第 3 位</text>
+<text x="334" y="236" text-anchor="middle" class="ts" style="font-size:11.5px;">第 1 位</text>
+<text x="334" y="48" text-anchor="middle" class="tb tr" style="font-size:13.5px;">wobble</text>
+<rect x="14" y="266" width="412" height="38" rx="10" class="bg"/><text x="220" y="289.725" text-anchor="middle" class="tb" style="font-size:13.5px">寫答案要倒過來：anticodon 是 5′-GAU-3′</text>
+<path d="M444 30 L444 304" class="lt"/>
+<text x="458" y="20" class="th">② Anticodon 第 1 位（5′ 端）能配誰</text>
+<rect x="458" y="34" width="130" height="44" rx="10" class="bv"/><text x="523" y="61.25" text-anchor="middle" class="tb" style="font-size:15px">C</text>
+<path d="M592 56 L626 56" class="ln" marker-end="url(#codona-fk)"/>
+<rect x="630" y="34" width="136" height="44" rx="10" class="bp"/><text x="698" y="61.25" text-anchor="middle" class="tb" style="font-size:15px">G</text>
+<rect x="458" y="88" width="130" height="44" rx="10" class="bv"/><text x="523" y="115.25" text-anchor="middle" class="tb" style="font-size:15px">A</text>
+<path d="M592 110 L626 110" class="ln" marker-end="url(#codona-fk)"/>
+<rect x="630" y="88" width="136" height="44" rx="10" class="bp"/><text x="698" y="115.25" text-anchor="middle" class="tb" style="font-size:15px">U</text>
+<rect x="458" y="142" width="130" height="44" rx="10" class="bv"/><text x="523" y="169.25" text-anchor="middle" class="tb" style="font-size:15px">U</text>
+<path d="M592 164 L626 164" class="ln" marker-end="url(#codona-fk)"/>
+<rect x="630" y="142" width="136" height="44" rx="10" class="bg"/><text x="698" y="169.25" text-anchor="middle" class="tb" style="font-size:15px">A、G</text>
+<rect x="458" y="196" width="130" height="44" rx="10" class="bv"/><text x="523" y="223.25" text-anchor="middle" class="tb" style="font-size:15px">G</text>
+<path d="M592 218 L626 218" class="ln" marker-end="url(#codona-fk)"/>
+<rect x="630" y="196" width="136" height="44" rx="10" class="bg"/><text x="698" y="223.25" text-anchor="middle" class="tb" style="font-size:15px">C、U</text>
+<rect x="458" y="250" width="130" height="44" rx="10" class="bv"/><text x="523" y="277.25" text-anchor="middle" class="tb" style="font-size:15px">I（inosine）</text>
+<path d="M592 272 L626 272" class="ln" marker-end="url(#codona-fk)"/>
+<rect x="630" y="250" width="136" height="44" rx="10" class="br"/><text x="698" y="277.25" text-anchor="middle" class="tb" style="font-size:15px">U、C、A</text>
+<rect x="14" y="314" width="752" height="38" rx="10" class="bw"/><text x="390" y="337.55" text-anchor="middle" class="tb" style="font-size:13px">Codon 的 3′ 端搖擺 ＝ anticodon 的 5′ 端搖擺，所以一種 tRNA 可以認好幾個同義 codon</text>
+</svg>

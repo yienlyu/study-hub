@@ -1,6 +1,132 @@
 # 考前速記表
 <!-- 每張卡片以「## 標題」開頭；「@ch 章節id」加章節連結、「@fig 圖id」加觀念圖按鈕。內容全部整理自各章重點。 -->
 
+## 期末｜原核 vs 真核總表
+@ch ch25,ch26,ch27,ch28
+| | 原核（*E. coli*） | 真核 |
+|---|---|---|
+| **複製** origin | **一個** oriC | **很多個** |
+| 複製主力 | **Pol III**（Pol I 去 primer） | **Pol ε** leading、**Pol δ** lagging、Pol α 做 primer |
+| 單股結合蛋白／clamp | SSB／β clamp | **RPA**／**PCNA** |
+| 末端 | 環狀，沒有問題 | 線狀 → **telomerase** |
+| **轉錄** RNA Pol | 一種，靠 **σ** 認 promoter | 三種，靠 **TBP／TFII** |
+| Promoter | −10、−35 | TATA box（約 −30） |
+| 起始 → 延長的開關 | σ 離開 | **CTD 磷酸化** |
+| mRNA 加工 | 幾乎沒有 | cap、splicing、poly(A) |
+| **轉譯** 核糖體 | **70S**（30S＋50S） | **80S**（40S＋60S） |
+| 找起始點 | **SD ↔ 16S rRNA** | **5′ cap → 掃描 → 第一個 AUG** |
+| 第一個胺基酸 | **fMet** | Met |
+| mRNA | **polycistronic** | monocistronic |
+| **調控** | **operon**；attenuation（轉錄轉譯同時） | enhancer、histone、DNA 甲基化、RNAi |
+
+## 期末｜染色體、超螺旋與 apoptosis
+@ch ch24
+@fig chromatin-levels, supercoil-lk, dna-ladder
+- **Histone 八聚體＝(H2A、H2B、H3、H4) × 2**；**H1 在外面**，接 linker DNA。富含 **Lys、Arg**。
+- **Lk₀ = bp ÷ 10.5**；**σ = (Lk − Lk₀) ÷ Lk₀**。2,100 bp 少轉 2 圈 → **−0.01**。細胞內是**負超螺旋**。
+- 聚合酶**前方正超螺旋、後方負超螺旋**。
+- 互補股：先配對、再倒過來寫成 5′ → 3′。
+
+| | Apoptosis | Necrosis |
+|---|---|---|
+| ATP | **要** | 不要 |
+| 細胞 | **縮小**、apoptotic body | 腫脹、破裂 |
+| 發炎 | **沒有** | 有 |
+| DNA 膠 | **ladder（180 bp 倍數）** | smear |
+
+## 期末｜DNA 複製
+@ch ch25
+@fig replication-fork, dna-pol-klenow, telomerase
+| 蛋白 | 工作 |
+|---|---|
+| **DnaA** | 認 oriC、打開 AT-rich 的 DUE |
+| DnaC → **DnaB** | 送 **helicase** 上去 |
+| SSB | 防止重新配對 |
+| **DnaG primase** | 做 **RNA primer** |
+| **Pol III** | 主力；β clamp 給 processivity |
+| **Pol I** | **5′→3′ exo 去 primer**，補 DNA |
+| Ligase | 接 nick；*E. coli* 用 **NAD⁺**、真核用 **ATP** |
+| **Gyrase** | Topo II：切兩股、用 ATP、引入負超螺旋 |
+
+- Lagging 順序：**primase → Pol III → Pol I → ligase**。兩股速度一樣（trombone model）。
+- **3′→5′ exo＝校正**（Pol I、II、III 都有）；**5′→3′ exo 只有 Pol I**。**Klenow＝Pol I 去掉 5′→3′ exo**。
+- 標記新 DNA 用 **[α-³²P]dNTP**。**Pol γ＝粒線體**。
+- Telomerase：自帶 RNA、反轉錄酶，延長 **3′ 端**（人 TTAGGG）。
+
+## 期末｜DNA 修復
+@ch ch25
+@fig dna-repair-four
+| 修復 | 關鍵 | Polymerase |
+|---|---|---|
+| **Mismatch** | MutS、MutL、MutH；**沒甲基化的是新股** | **Pol III** |
+| **Base excision** | **DNA glycosylase** → AP site → AP endonuclease | Pol I |
+| **Nucleotide excision** | UvrA、B、C 切一段 | Pol I |
+| **Direct** | **Photolyase** 修 UV dimer；**人沒有** | 不用，也**不用 ligase** |
+
+## 期末｜轉錄與 RNA 加工
+@ch ch26
+@fig prok-transcription, pol2-ctd, splicing-types, mrna-processing
+- **RNA 和 coding（sense）股一樣**，T 換成 U；和 template（antisense）股互補。
+- 原核：holoenzyme（有 σ）起始、core 延長。終止：**GC-rich 髮夾＋一串 U**，或 **ρ（ATP 依賴的 helicase）**。
+
+| 真核 | 做什麼 |
+|---|---|
+| **Pol I** | 28S、18S、5.8S rRNA |
+| **Pol II** | **mRNA**、多數 snRNA |
+| **Pol III** | **tRNA、5S rRNA** |
+
+| 抑制劑 | 擋誰 |
+|---|---|
+| **Rifampin** | 原核（β subunit） |
+| **α-amanitin** | 真核 Pol II |
+| Actinomycin D | 兩者 |
+
+- **CTD 沒磷酸化 → 起始；磷酸化 → 延長**。
+- **5′ cap**：m⁷G、5′-5′ 三磷酸。**Poly(A)**：AAUAAA 下游切斷、**不需模板**。**Histone mRNA 沒有 poly(A)**。
+- Spliceosome：**U1、U2、U4、U5、U6（沒有 U3）**；intron **5′ GU…A…AG 3′**；2′-OH 攻擊 → **lariat**。
+- 反轉錄酶三活性：RNA → DNA、**RNase H**、DNA → DNA；**沒有校正**；**tRNA 當 primer**。AZT、DDI 沒有 3′-OH。
+
+## 期末｜密碼與 tRNA
+@ch ch27
+@fig codon-anticodon
+- 64 個 codon＝61＋3 個 stop（**UAA、UAG、UGA**）。只有一個 codon 的：**Met、Trp**；六個：**Leu、Ser、Arg**。
+- **Anticodon 第 1 位（5′）對 codon 第 3 位（3′）**，wobble 在這裡；**I 配 U、C、A**。
+- Codon 5′-AUC-3′ → anticodon **5′-GAU-3′**。
+- tRNA **3′ 端 CCA** 接胺基酸。活化：ATP → **AMP＋PPi，用 2 個高能鍵**，酵素是 aminoacyl-tRNA synthetase。
+- RNA editing：**apoB-100（肝）→ C 變 U → apoB-48（小腸）**。
+- 粒線體的密碼表有例外。
+
+## 期末｜轉譯步驟、因子與能量
+@ch ch27
+@fig translation-initiation, translation-elongation
+| 階段 | 因子 | 做什麼 | 高能鍵 |
+|---|---|---|---|
+| 活化 | synthetase | 胺基酸接上 tRNA | 每個 aa **2** |
+| 起始 | **IF1** 擋 A site、**IF2–GTP** 帶 fMet-tRNA **進 P site**、IF3 擋 50S | 70S 組好 | **1** |
+| 延長 | **EF-Tu** 送進 A site、EF-Ts 換 GTP | 進貨 | 每鍵 1 |
+| | **23S rRNA**（ribozyme） | 形成肽鍵 | 0 |
+| | **EF-G** | 往 3′ 端移位 | 每鍵 1 |
+| 終止 | **RF** 認 stop codon | 放出多肽 | **1** |
+
+- A 進貨 → P 放胜肽鏈 → **E 離開**。
+- 大小算法：**900 bp → 300 aa → 約 30,000**（每個 aa 約 110）。
+- Targeting：**signal sequence＋SRP → ER**；**NLS＋importin → 細胞核**。降解：E1 → E2 → E3 → proteasome。
+
+## 期末｜基因調控
+@ch ch28
+@fig lac-operon-states, trp-attenuation, mirna-sirna
+| Lac operon | 沒 lactose | 有 lactose |
+|---|---|---|
+| **Glucose 高** | 不轉錄 | 低量 |
+| **Glucose 低**（cAMP 高、CRP 接上） | **不轉錄** | **大量** |
+
+- 真正的 inducer 是 **allolactose**；IPTG 不會被分解。lacI 或 operator 壞掉 → **constitutive**。
+- **Trp 多 → 3:4 髮夾 → 終止**；Trp 少 → 2:3 → 繼續。停的是**轉錄**。
+- **SOS**：RecA 活化 → **LexA 自己切自己**。**Stringent**：缺胺基酸 → RelA → **ppGpp** → rRNA ↓。
+- **Enhancer**：和距離、方向都無關；**activator 直接接上去**，coactivator／mediator 是橋。
+- **HAT 加乙醯基 → 開；HDAC → 關；CpG 甲基化 → 關**。
+- **σ⁷⁰** housekeeping、**σ³²** heat shock。Zinc finger：2 Cys＋2 His 抓 Zn²⁺。
+
 ## β-oxidation 與 ATP 計算
 @ch ch17
 @fig beta-oxidation

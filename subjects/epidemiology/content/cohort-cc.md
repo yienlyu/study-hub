@@ -165,6 +165,8 @@ $$OR_{matched} = \frac{b}{c}$$
 | **可同時評估多個病因（暴露）** | **時序**問題（是暴露造成疾病，還是疾病造成暴露？） |
 | | 適當的 control 很難找 |
 
+<div data-fig="cohort-vs-casecontrol"></div>
+
 ## 4. 世代 vs 病例對照
 
 | | 世代研究 | 病例對照研究 |

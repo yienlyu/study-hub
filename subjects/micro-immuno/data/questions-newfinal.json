@@ -1283,7 +1283,7 @@
   {
     "id": "newf-38",
     "source": "模擬新題",
-    "chapter": "toga-flavi-hep",
+    "chapter": "hepatitis",
     "type": "mcq",
     "stem": "HBV 的 P 蛋白（polymerase）具有多種酵素活性。下列哪一項「不是」它的活性？",
     "options": [
@@ -1307,7 +1307,7 @@
     "answer": [
       "D"
     ],
-    "explain": "**HBV 的 P 蛋白有「反轉錄酶 ＋ DNA 聚合酶 ＋ RNase H ＋ 自己當引子的 terminal protein」四種活性，但「沒有 integrase」。**\n\n這就是為什麼 HBV 雖然用反轉錄，卻**不算反轉錄病毒**——它的基因體在細胞核內以 **cccDNA（episome）**存在，不整合（偶發的整合是意外，與肝癌有關但不是複製必需）。\n\n⚠️ 也因為有反轉錄酶，**lamivudine、tenofovir、entecavir 這些「本來給 HIV 的 NRTI」才能拿來治 B 肝**。\n\n📍 toga-flavi-hep 章 §12 P 蛋白（DNA polymerase）的四種活性、§12 複製（為什麼 DNA 病毒要用反轉錄）。",
+    "explain": "**HBV 的 P 蛋白有「反轉錄酶 ＋ DNA 聚合酶 ＋ RNase H ＋ 自己當引子的 terminal protein」四種活性，但「沒有 integrase」。**\n\n這就是為什麼 HBV 雖然用反轉錄，卻**不算反轉錄病毒**——它的基因體在細胞核內以 **cccDNA（episome）**存在，不整合（偶發的整合是意外，與肝癌有關但不是複製必需）。\n\n⚠️ 也因為有反轉錄酶，**lamivudine、tenofovir、entecavir 這些「本來給 HIV 的 NRTI」才能拿來治 B 肝**。\n\n📍 hepatitis 章 §3 P 蛋白（DNA polymerase）的四種活性、§3 複製（為什麼 DNA 病毒要用反轉錄）。",
     "topics": [
       "HBV",
       "反轉錄病毒定義"
@@ -1318,7 +1318,7 @@
   {
     "id": "newf-39",
     "source": "模擬新題",
-    "chapter": "toga-flavi-hep",
+    "chapter": "hepatitis",
     "type": "mcq",
     "stem": "關於 HBcAg 與 HBeAg 的比較，下列何者錯誤？",
     "options": [
@@ -1342,7 +1342,7 @@
     "answer": [
       "D"
     ],
-    "explain": "(D) 錯：**B 肝疫苗只含重組 HBsAg**，所以接種者**只有 anti-HBs，anti-HBc 永遠陰性**。這正是血清學上區分「打疫苗」與「自然感染痊癒」的關鍵。\n\n| | HBsAg | HBcAg | HBeAg |\n|---|---|---|---|\n| 位置 | 套膜 | **capsid（血中測不到）** | **可分泌** |\n| 意義 | 感染存在 | — | **活躍複製、高傳染力** |\n| 對應抗體的意義 | anti-HBs ＝**免疫** | **anti-HBc ＝ 曾被病毒感染過** | anti-HBe ＝ 複製減弱 |\n\n📍 toga-flavi-hep 章 §12 HBcAg vs HBeAg、§14 B 型肝炎的血清學標記。",
+    "explain": "(D) 錯：**B 肝疫苗只含重組 HBsAg**，所以接種者**只有 anti-HBs，anti-HBc 永遠陰性**。這正是血清學上區分「打疫苗」與「自然感染痊癒」的關鍵。\n\n| | HBsAg | HBcAg | HBeAg |\n|---|---|---|---|\n| 位置 | 套膜 | **capsid（血中測不到）** | **可分泌** |\n| 意義 | 感染存在 | — | **活躍複製、高傳染力** |\n| 對應抗體的意義 | anti-HBs ＝**免疫** | **anti-HBc ＝ 曾被病毒感染過** | anti-HBe ＝ 複製減弱 |\n\n📍 hepatitis 章 §3 HBcAg vs HBeAg、§5 B 型肝炎的血清學標記。",
     "topics": [
       "HBV 血清學",
       "HBV 疫苗"
@@ -1353,7 +1353,7 @@
   {
     "id": "newf-40",
     "source": "模擬新題",
-    "chapter": "toga-flavi-hep",
+    "chapter": "hepatitis",
     "type": "mcq",
     "stem": "關於 C 型肝炎的治療，下列何者正確？",
     "options": [
@@ -1377,7 +1377,7 @@
     "answer": [
       "B"
     ],
-    "explain": "**DAA（direct-acting antivirals，如 sofosbuvir、ledipasvir、glecaprevir/pibrentasvir）口服 8–12 週，SVR12 >95%，副作用小**，已完全取代干擾素。台灣健保全面給付。\n\n其他選項為什麼錯：\n- (C) **HCV「沒有」疫苗**——它的 **E2 蛋白有 hypervariable region、而且準種（quasispecies）多變**，疫苗做不出來。\n- (D) **anti-HCV 沒有保護力**，治癒後**還是會再感染**（這也是和 HBV 最大的差別）。\n\n⚠️ HCV 的自然史：**約 70–85% 會慢性化**（比 HBV 高很多），再走向肝硬化與肝癌。\n\n📍 toga-flavi-hep 章 §16 C 型肝炎病毒（HCV）疾病與自然史、診斷治療。",
+    "explain": "**DAA（direct-acting antivirals，如 sofosbuvir、ledipasvir、glecaprevir/pibrentasvir）口服 8–12 週，SVR12 >95%，副作用小**，已完全取代干擾素。台灣健保全面給付。\n\n其他選項為什麼錯：\n- (C) **HCV「沒有」疫苗**——它的 **E2 蛋白有 hypervariable region、而且準種（quasispecies）多變**，疫苗做不出來。\n- (D) **anti-HCV 沒有保護力**，治癒後**還是會再感染**（這也是和 HBV 最大的差別）。\n\n⚠️ HCV 的自然史：**約 70–85% 會慢性化**（比 HBV 高很多），再走向肝硬化與肝癌。\n\n📍 hepatitis 章 §7 C 型肝炎病毒（HCV）疾病與自然史、診斷治療。",
     "topics": [
       "HCV",
       "抗病毒藥物"
@@ -1388,7 +1388,7 @@
   {
     "id": "newf-41",
     "source": "模擬新題",
-    "chapter": "toga-flavi-hep",
+    "chapter": "hepatitis",
     "type": "mcq",
     "stem": "關於 E 型肝炎病毒（HEV）的敘述，下列何者錯誤？",
     "options": [
@@ -1412,7 +1412,7 @@
     "answer": [
       "D"
     ],
-    "explain": "(D) 錯：**HEV 和 HAV 一樣只造成急性肝炎、不會慢性化、不會肝癌**（例外：器官移植等嚴重免疫低下者偶有慢性 HEV）。\n\nHEV 的兩個必考特點：\n1. **孕婦死亡率高（15–25%，第三孕期最嚴重）**——這是 HEV 最獨特的地方，HAV 沒有。\n2. **基因型 3、4 是人畜共通**（豬），所以先進國家的散發病例多來自生食豬肉／山豬肉；基因型 1、2 只感染人，造成開發中國家的水源性大流行。\n\n📍 toga-flavi-hep 章 §18 E 型肝炎病毒（HEV）、§10 五種肝炎病毒總表。",
+    "explain": "(D) 錯：**HEV 和 HAV 一樣只造成急性肝炎、不會慢性化、不會肝癌**（例外：器官移植等嚴重免疫低下者偶有慢性 HEV）。\n\nHEV 的兩個必考特點：\n1. **孕婦死亡率高（15–25%，第三孕期最嚴重）**——這是 HEV 最獨特的地方，HAV 沒有。\n2. **基因型 3、4 是人畜共通**（豬），所以先進國家的散發病例多來自生食豬肉／山豬肉；基因型 1、2 只感染人，造成開發中國家的水源性大流行。\n\n📍 hepatitis 章 §9 E 型肝炎病毒（HEV）、§1 五種肝炎病毒總表。",
     "topics": [
       "HEV",
       "肝炎病毒對照"
@@ -1423,7 +1423,7 @@
   {
     "id": "newf-42",
     "source": "模擬新題",
-    "chapter": "toga-flavi-hep",
+    "chapter": "toga-flavi",
     "type": "mcq",
     "stem": "關於 Zika 病毒，下列何者錯誤？",
     "options": [
@@ -1447,7 +1447,7 @@
     "answer": [
       "D"
     ],
-    "explain": "(D) 錯：**Zika 約 80% 是無症狀**，有症狀也多半輕微（低燒、紅疹、結膜炎、關節痛），**不是出血熱、死亡率極低**。它可怕的地方在**胎兒影響**與**Guillain–Barré 症候群**，不在急性重症。\n\n(C) 對：**Zika 可經性行為（精液中可存留數月）與輸血傳播**，所以疫區回來的男性建議避孕／安全性行為一段時間——這在蟲媒病毒裡很特別。\n\n⚠️ 對照：**會造成出血熱的 flavivirus 是登革與黃熱病**，不是 Zika。\n\n📍 toga-flavi-hep 章 §8 Zika 病毒（ZIKV）。",
+    "explain": "(D) 錯：**Zika 約 80% 是無症狀**，有症狀也多半輕微（低燒、紅疹、結膜炎、關節痛），**不是出血熱、死亡率極低**。它可怕的地方在**胎兒影響**與**Guillain–Barré 症候群**，不在急性重症。\n\n(C) 對：**Zika 可經性行為（精液中可存留數月）與輸血傳播**，所以疫區回來的男性建議避孕／安全性行為一段時間——這在蟲媒病毒裡很特別。\n\n⚠️ 對照：**會造成出血熱的 flavivirus 是登革與黃熱病**，不是 Zika。\n\n📍 toga-flavi 章 §8 Zika 病毒（ZIKV）。",
     "topics": [
       "Zika",
       "Flaviviridae"
@@ -1457,7 +1457,7 @@
   {
     "id": "newf-43",
     "source": "模擬新題",
-    "chapter": "toga-flavi-hep",
+    "chapter": "toga-flavi",
     "type": "mcq",
     "stem": "一位住在養豬場附近的居民，下列哪一項是預防日本腦炎最有效的措施？",
     "options": [
@@ -1481,7 +1481,7 @@
     "answer": [
       "A"
     ],
-    "explain": "**JEV 沒有抗病毒藥，只能靠疫苗 ＋ 防蚊。**台灣的 JE 疫苗自 2017 年起改為**細胞培養活性減毒嵌合型疫苗（Imojev）**，滿 15 個月與 27 個月各一劑。\n\n為什麼不是 (B)：**JEV 不是吃進去的**——傳播鏈是**蚊（三斑家蚊等）↔ 豬（擴大宿主）／水鳥（保存宿主）→ 人**。人是**終端宿主（dead-end host）**，體內病毒量不足以再傳給蚊子。\n\n⚠️ JEV 感染者**大多無症狀（約 1/250 才發病）**，但一旦腦炎，死亡率 20–30%，存活者半數留下神經後遺症。\n\n📍 toga-flavi-hep 章 §6 日本腦炎病毒（JEV）、§9 Arbovirus 感染的治療與防治。",
+    "explain": "**JEV 沒有抗病毒藥，只能靠疫苗 ＋ 防蚊。**台灣的 JE 疫苗自 2017 年起改為**細胞培養活性減毒嵌合型疫苗（Imojev）**，滿 15 個月與 27 個月各一劑。\n\n為什麼不是 (B)：**JEV 不是吃進去的**——傳播鏈是**蚊（三斑家蚊等）↔ 豬（擴大宿主）／水鳥（保存宿主）→ 人**。人是**終端宿主（dead-end host）**，體內病毒量不足以再傳給蚊子。\n\n⚠️ JEV 感染者**大多無症狀（約 1/250 才發病）**，但一旦腦炎，死亡率 20–30%，存活者半數留下神經後遺症。\n\n📍 toga-flavi 章 §6 日本腦炎病毒（JEV）、§9 Arbovirus 感染的治療與防治。",
     "topics": [
       "日本腦炎 JEV",
       "疫苗整理",

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 350" role="img" aria-label="miRNA 與 siRNA。miRNA 由細胞自己的基因轉錄出髮夾前驅物，siRNA 來自長的雙股 RNA，常是外來或人工合成。兩者都由 Dicer 切成 21 到 25 個核苷酸，裝進 RISC。和 mRNA 部分互補時抑制轉譯，完全互補時由 Ago2 切斷 mRNA。">
+<defs><marker id="mirnas-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="mirnas-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="mirnas-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="mirnas-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="mirnas-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">miRNA</text>
+<text x="404" y="20" class="th">siRNA</text>
+<rect x="14" y="34" width="200" height="56" rx="10" class="bv"/><text x="114" y="59.05" text-anchor="middle" class="tb" style="font-size:13px">細胞自己的基因轉錄</text><text x="114" y="74.05" text-anchor="middle" class="ts" style="font-size:11px">RNA 自己折成髮夾</text>
+<path d="M232 76 H296 C 322 76, 322 48, 296 48 H232" class="lv" style="stroke-width:3;fill:none"/>
+<path d="M240 50 L240 74" class="lt"/>
+<path d="M251 50 L251 74" class="lt"/>
+<path d="M262 50 L262 74" class="lt"/>
+<path d="M273 50 L273 74" class="lt"/>
+<path d="M284 50 L284 74" class="lt"/>
+<path d="M295 50 L295 74" class="lt"/>
+<rect x="404" y="34" width="200" height="56" rx="10" class="bg"/><text x="504" y="59.05" text-anchor="middle" class="tb" style="font-size:13px">長的雙股 RNA</text><text x="504" y="74.05" text-anchor="middle" class="ts" style="font-size:11px">病毒、轉位子，或人工送入</text>
+<path d="M622 52 L752 52" class="lg" style="stroke-width:3"/>
+<path d="M622 72 L752 72" class="lg" style="stroke-width:3"/>
+<path d="M630 53 L630 71" class="lt"/>
+<path d="M641.5 53 L641.5 71" class="lt"/>
+<path d="M653 53 L653 71" class="lt"/>
+<path d="M664.5 53 L664.5 71" class="lt"/>
+<path d="M676 53 L676 71" class="lt"/>
+<path d="M687.5 53 L687.5 71" class="lt"/>
+<path d="M699 53 L699 71" class="lt"/>
+<path d="M710.5 53 L710.5 71" class="lt"/>
+<path d="M722 53 L722 71" class="lt"/>
+<path d="M733.5 53 L733.5 71" class="lt"/>
+<path d="M745 53 L745 71" class="lt"/>
+<path d="M114 92 L114 118 L290 118 L290 128" class="ln" marker-end="url(#mirnas-fk)"/>
+<path d="M504 92 L504 118 L490 118 L490 128" class="ln" marker-end="url(#mirnas-fk)"/>
+<rect x="214" y="130" width="352" height="42" rx="10" class="bw"/><text x="390" y="156.075" text-anchor="middle" class="tb" style="font-size:14.5px">Dicer 切成 21–25 nt 的小片段</text>
+<path d="M390 174 L390 188" class="ln" marker-end="url(#mirnas-fk)"/>
+<rect x="214" y="190" width="352" height="42" rx="10" class="bp"/><text x="390" y="216.075" text-anchor="middle" class="tb" style="font-size:14.5px">裝進 RISC，留一股去找 mRNA</text>
+<path d="M290 234 L290 250 L196 250 L196 262" class="lv" marker-end="url(#mirnas-fv)"/>
+<path d="M490 234 L490 250 L584 250 L584 262" class="lr" marker-end="url(#mirnas-fr)"/>
+<rect x="14" y="264" width="364" height="74" rx="10" class="bv"/><text x="196" y="289.9" text-anchor="middle" class="tb" style="font-size:14px">部分互補 → 擋住轉譯</text><text x="196" y="305.9" text-anchor="middle" class="ts" style="font-size:12px">miRNA 多半走這條，常接在 3′ UTR</text><text x="196" y="321.9" text-anchor="middle" class="ts" style="font-size:12px">一個 miRNA 可以管很多 mRNA</text>
+<rect x="402" y="264" width="364" height="74" rx="10" class="br"/><text x="584" y="289.9" text-anchor="middle" class="tb" style="font-size:14px">完全互補 → Ago2 切斷 mRNA</text><text x="584" y="305.9" text-anchor="middle" class="ts" style="font-size:12px">siRNA 走這條，專一性高</text><text x="584" y="321.9" text-anchor="middle" class="ts" style="font-size:12px">實驗室 knockdown、siRNA 藥物</text>
+</svg>

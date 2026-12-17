@@ -1748,7 +1748,7 @@
  },
  {
   "id": "hbv-serology",
-  "chapter": "toga-flavi-hep",
+  "chapter": "hepatitis",
   "title": "B 型肝炎血清標記：急性痊癒 vs 慢性",
   "topics": [
    "B 型肝炎的血清學標記"
@@ -1775,5 +1775,35 @@
   ],
   "keywords": "Chlamydia developmental cycle elementary body EB reticulate body RB inclusion body endocytosis binary fission 披衣菌 基體 網狀體 包含體",
   "caption": "<strong>EB 進入、RB 複製</strong>：EB 有感染力但代謝低；進細胞後變 RB，在包含體裡分裂，再變回 EB 釋出。"
+ },
+ {
+  "id": "immunoediting-3e",
+  "chapter": "tumor-immunity",
+  "title": "腫瘤免疫編輯：3E",
+  "topics": [
+   "免疫監控與 3E 理論"
+  ],
+  "keywords": "cancer immunoediting elimination equilibrium escape immunosurveillance MHC class I loss NK CTL Treg MDSC PD-L1",
+  "caption": "<strong>清除 → 平衡 → 脫逃</strong>。平衡期的免疫壓力把沒有 MHC I 的細胞挑出來，脫逃期再用 PD-L1、Treg、MDSC 關掉免疫。"
+ },
+ {
+  "id": "checkpoint-blockade",
+  "chapter": "tumor-immunity",
+  "title": "免疫檢查點：CTLA-4 與 PD-1",
+  "topics": [
+   "免疫檢查點"
+  ],
+  "keywords": "immune checkpoint CTLA-4 PD-1 PD-L1 B7 CD28 ipilimumab pembrolizumab nivolumab atezolizumab ICI irAE 2018 Nobel",
+  "caption": "<strong>CTLA-4 在早期和 CD28 搶 B7</strong>；<strong>PD-1 在腫瘤旁被 PD-L1 關掉</strong>。抗體的作用是<strong>解除煞車</strong>。"
+ },
+ {
+  "id": "vaccine-types",
+  "chapter": "vaccine",
+  "title": "疫苗六種類型一張看完",
+  "topics": [
+   "疫苗類型"
+  ],
+  "keywords": "vaccine types attenuated inactivated toxoid subunit conjugate nucleic acid mRNA MMR Salk Sabin DTaP Hib HPV VLP 疫苗",
+  "caption": "先問打進去的是<strong>整個病原、毒素、片段，還是核酸</strong>。<strong>多醣接上載體蛋白</strong>，才有 T 細胞幫忙、IgG 和記憶。"
  }
 ]

@@ -1922,5 +1922,26 @@
   ],
   "keywords": "Cryptosporidium parvum life cycle thick-walled thin-walled oocyst sporozoite type 1 meront type 2 meront merozoite autoinfection",
   "caption": "Type 1 meront <strong>無性</strong>反覆感染；Type 2 走向<strong>有性生殖</strong>。最後<strong>薄壁卵囊</strong>留在腸道 → 自體感染，<strong>厚壁卵囊</strong>隨糞便排出 → 傳給別人。"
+ },
+ {
+  "id": "malaria-smear",
+  "chapter": "protozoa-spor",
+  "title": "四種瘧原蟲的血片怎麼分",
+  "topics": [
+   "孢子蟲"
+  ],
+  "keywords": "malaria blood smear Plasmodium falciparum vivax malariae ovale ring trophozoite schizont gametocyte Schüffner band rosette crescent 血片 跑台",
+  "caption": "先看<strong>紅血球有沒有變大、有沒有點</strong>，再看蟲：<strong>新月形＝惡性</strong>、<strong>帶狀或菊花狀＝三日</strong>、<strong>變大＋點＝間日</strong>、<strong>橢圓鬚邊＋點＝卵圓</strong>。"
+ },
+ {
+  "id": "cestode-segments",
+  "chapter": "cestodes-cyclo",
+  "title": "受孕節片比較：假葉目與圓葉目",
+  "topics": [
+   "圓葉目絛蟲",
+   "假葉目絛蟲"
+  ],
+  "keywords": "gravid proglottid uterine branches genital pore Diphyllobothrium Taenia solium saginata Dipylidium egg capsule 受孕節片 子宮分支",
+  "caption": "<strong>豬肉 7–13 支、牛肉 15–30 支</strong>；生殖孔在<strong>中線＝假葉目</strong>、在<strong>側緣＝圓葉目</strong>、<strong>兩側各一個＝犬複殖器絛蟲</strong>。"
  }
 ]

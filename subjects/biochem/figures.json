@@ -868,5 +868,65 @@
   ],
   "keywords": "trp operon attenuation attenuator leader peptide trpL Trp codon hairpin 2:3 3:4 pair terminator ribosome stall 色胺酸 衰減作用",
   "caption": "核糖體停在哪裡，決定誰和誰配對：<strong>Trp 多 → 3:4 → 終止</strong>；<strong>Trp 少 → 2:3 → 繼續</strong>。"
+ },
+ {
+  "id": "dna-ladder",
+  "chapter": "ch24",
+  "title": "Apoptosis 為什麼會出現 DNA ladder",
+  "topics": [
+   "DNA 結構與染色體"
+  ],
+  "keywords": "apoptosis necrosis DNA ladder nucleosome linker DNase endonuclease agarose gel 180 bp smear 細胞凋亡 壞死",
+  "caption": "纏在 histone 上的 DNA 受保護，<strong>只有 linker 會被切</strong>，所以片段是 <strong>180 bp 的倍數</strong>；necrosis 隨機切斷，呈 smear。"
+ },
+ {
+  "id": "dna-pol-klenow",
+  "chapter": "ch25",
+  "title": "Pol I 的三種活性、Klenow 與 Pol III",
+  "topics": [
+   "DNA polymerase 種類與活性"
+  ],
+  "keywords": "DNA polymerase I III Klenow fragment exonuclease 5'→3' 3'→5' proofreading nick translation primer removal 校正",
+  "caption": "<strong>3′→5′ ＝ 校正</strong>，三種 DNA Pol 都有；<strong>5′→3′ exo ＝ 去 primer</strong>，只有 Pol I。<strong>Klenow ＝ Pol I 去掉 5′→3′ exo</strong>。"
+ },
+ {
+  "id": "pol2-ctd",
+  "chapter": "ch26",
+  "title": "Pol II 起始與 CTD 磷酸化",
+  "topics": [
+   "RNA polymerase 與 σ factor"
+  ],
+  "keywords": "RNA polymerase II CTD phosphorylation TFIIH TBP TATA box TFII initiation elongation serine 磷酸化",
+  "caption": "老師圈起來的重點：<strong>CTD 沒磷酸化做起始，磷酸化後進入延長</strong>，結束再去磷酸化。只有真核 Pol II 有。"
+ },
+ {
+  "id": "splicing-types",
+  "chapter": "ch26",
+  "title": "三種剪接：誰攻擊、有沒有 lariat",
+  "topics": [
+   "mRNA 加工：cap、poly(A)、splicing"
+  ],
+  "keywords": "splicing group I group II spliceosome lariat ribozyme self-splicing snRNP U1 U2 U4 U5 U6 guanosine adenosine 2'-OH 剪接",
+  "caption": "<strong>Group I 用外來 G 的 3′-OH，intron 是線狀</strong>；<strong>group II 和 spliceosome 用內部 A 的 2′-OH，形成 lariat</strong>。"
+ },
+ {
+  "id": "codon-anticodon",
+  "chapter": "ch27",
+  "title": "Codon 與 anticodon：方向和 wobble",
+  "topics": [
+   "遺傳密碼與 wobble"
+  ],
+  "keywords": "codon anticodon antiparallel wobble hypothesis inosine tRNA mRNA degeneracy 搖擺 反密碼子 密碼子",
+  "caption": "先配對、再倒過來寫。<strong>codon 第 3 位對 anticodon 第 1 位</strong>，就是 wobble 的位置；<strong>I 可以配 U、C、A</strong>。"
+ },
+ {
+  "id": "mirna-sirna",
+  "chapter": "ch28",
+  "title": "RNAi：miRNA 與 siRNA",
+  "topics": [
+   "真核調控：enhancer、甲基化、RNA"
+  ],
+  "keywords": "RNA interference RNAi miRNA siRNA Dicer RISC Ago2 argonaute 3' UTR knockdown RNA 干擾",
+  "caption": "<strong>Dicer 切雙股 RNA</strong>，<strong>切 mRNA 的是 RISC 裡的 Ago2</strong>。部分互補擋轉譯，完全互補就切斷。"
  }
 ]

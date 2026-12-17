@@ -674,5 +674,44 @@
   ],
   "keywords": "additive multiplicative interaction synergistic antagonistic joint effect observed expected smoking asbestos lung cancer RERI",
   "caption": "差在<strong>「預期」怎麼算</strong>：相加是把各自多出來的<strong>加</strong>起來，相乘是把 RR <strong>乘</strong>起來。石綿例的實際值剛好落在兩個預期中間，所以結論相反。"
+ },
+ {
+  "id": "cohort-vs-casecontrol",
+  "chapter": "cohort-cc",
+  "title": "四格表的三種讀法：RR、OR、配對 OR",
+  "topics": [
+   "世代研究",
+   "病例對照研究",
+   "配對 OR",
+   "OR 計算",
+   "RR 計算與解釋"
+  ],
+  "keywords": "cohort case-control 2x2 table relative risk odds ratio matched pairs discordant RR OR",
+  "caption": "先看<strong>一開始固定的是誰</strong>：固定暴露<strong>橫著看算 RR</strong>；固定病例<strong>直著看算 OR</strong>；配對資料只用<strong>不一致的兩格 b/c</strong>。"
+ },
+ {
+  "id": "misclassification",
+  "chapter": "bias",
+  "title": "錯分怎麼把 OR 推近或推遠",
+  "topics": [
+   "錯分計算",
+   "無差異性錯分",
+   "有差異性錯分",
+   "偏差的方向"
+  ],
+  "keywords": "misclassification differential nondifferential toward the null away from the null information bias odds ratio",
+  "caption": "先算<strong>搬了幾個人</strong>，再重算 OR。兩組錯的比例相同<strong>通常趨零</strong>，比例不同<strong>方向不一定</strong>。「趨零」是往 <strong>1</strong> 靠近，不是往 0。"
+ },
+ {
+  "id": "prevalence-bathtub",
+  "chapter": "ecologic-cross",
+  "title": "盛行率的浴缸：P ≈ I × D",
+  "topics": [
+   "盛行／發生偏差",
+   "存活偏差",
+   "橫斷研究限制"
+  ],
+  "keywords": "prevalence incidence duration bathtub model prevalence-incidence bias survival Neyman cross-sectional",
+  "caption": "橫斷研究量到的是<strong>缸裡的水</strong>。水多可能是<strong>流入快</strong>（發生率高），也可能是<strong>流出慢</strong>（活得久）。"
  }
 ]

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 300" role="img" aria-label="盛行率的浴缸模型。水龍頭流入是新發生病例，代表發生率；缸裡的水是盛行病例；排水口流出是死亡或痊癒。盛行率約等於發生率乘以病程。橫斷研究只量得到缸裡的水，水多可能是流入快，也可能是流出慢，所以存活久的病人會被高估。">
+<defs><marker id="preval-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="preval-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="preval-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="preval-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="preval-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">橫斷研究只看得到缸裡的水</text>
+<path d="M40 60 H150 V92" class="ln" style="stroke-width:12;fill:none"/>
+<path d="M150 100 L150 146" class="lv" marker-end="url(#preval-fv)" style="stroke-width:5"/>
+<text x="40" y="46" class="tb tv" style="font-size:13px;">流入：新發生病例（發生率 I）</text>
+<rect x="92" y="160" width="296" height="72" rx="4" class="bv" style="stroke:none"/>
+<path d="M84 116 V206 Q84 236 114 236 H366 Q396 236 396 206 V116" class="ln" style="stroke-width:5;fill:none"/>
+<text x="240" y="194" text-anchor="middle" class="tb" style="font-size:14.5px;">缸裡的水：盛行病例 P</text>
+<text x="240" y="214" text-anchor="middle" class="ts" style="font-size:11.5px;">這個時間點所有還活著的病人</text>
+<path d="M340 240 L340 280" class="lr" marker-end="url(#preval-fr)" style="stroke-width:5"/>
+<text x="328" y="270" text-anchor="end" class="tb tr" style="font-size:13px;">流出：死亡或痊癒</text>
+<rect x="440" y="40" width="326" height="46" rx="10" class="bw"/><text x="603" y="61.1" text-anchor="middle" class="tb" style="font-size:16px">P ≈ I × D</text><text x="603" y="76.1" text-anchor="middle" class="ts" style="font-size:11px">D＝病程；病程越長，水積得越多</text>
+<rect x="440" y="98" width="326" height="56" rx="10" class="bv"/><text x="603" y="115.375" text-anchor="middle" class="tb" style="font-size:12.5px">水變多的兩種原因</text><text x="603" y="130.375" text-anchor="middle" class="ts" style="font-size:11px">流入快：發生率真的高</text><text x="603" y="145.375" text-anchor="middle" class="ts" style="font-size:11px">流出慢：病人活得久（治療進步也會）</text>
+<rect x="440" y="166" width="326" height="56" rx="10" class="br"/><text x="603" y="183.375" text-anchor="middle" class="tb" style="font-size:12.5px">所以橫斷研究會誤判</text><text x="603" y="198.375" text-anchor="middle" class="ts" style="font-size:11px">很快死亡的病例沒被收到＝存活偏差</text><text x="603" y="213.375" text-anchor="middle" class="ts" style="font-size:11px">分不出是影響發生，還是影響存活</text>
+<rect x="440" y="234" width="326" height="50" rx="10" class="bg"/><text x="603" y="255.875" text-anchor="middle" class="tb" style="font-size:12.5px">想看病因</text><text x="603" y="270.875" text-anchor="middle" class="ts" style="font-size:11px">用世代研究收新發生病例（incident cases）</text>
+</svg>

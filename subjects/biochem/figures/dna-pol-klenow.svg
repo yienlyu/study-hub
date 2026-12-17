@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 400" role="img" aria-label="DNA polymerase I 有三個活性：5 端到 3 端外切酶去除 primer、3 端到 5 端外切酶校正、5 端到 3 端聚合。蛋白酶切掉小片段後剩下 Klenow fragment，保留聚合與校正，沒有 5 到 3 外切酶，所以不能做 nick translation。Pol III 是複製主力，有聚合與校正，沒有 5 到 3 外切酶。">
+<defs><marker id="dnapol-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="dnapol-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="dnapol-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="dnapol-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="dnapol-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">Pol I：一條蛋白、三種活性</text>
+<text x="14" y="76" class="tb" style="font-size:12px;">N 端</text>
+<rect x="48" y="44" width="190" height="60" rx="10" class="br"/><text x="143" y="71.05" text-anchor="middle" class="tb" style="font-size:13px">5′→3′ exonuclease</text><text x="143" y="86.05" text-anchor="middle" class="ts" style="font-size:11px">往前切掉 RNA primer</text>
+<rect x="242" y="44" width="190" height="60" rx="10" class="bw"/><text x="337" y="71.05" text-anchor="middle" class="tb" style="font-size:13px">3′→5′ exonuclease</text><text x="337" y="86.05" text-anchor="middle" class="ts" style="font-size:11px">倒退切掉錯的＝校正</text>
+<rect x="436" y="44" width="290" height="60" rx="10" class="bv"/><text x="581" y="71.05" text-anchor="middle" class="tb" style="font-size:13px">5′→3′ polymerase</text><text x="581" y="86.05" text-anchor="middle" class="ts" style="font-size:11px">把 dNTP 接到 3′-OH</text>
+<text x="732" y="76" class="tb" style="font-size:12px;">C 端</text>
+<path d="M240 34 L240 116" class="lr" style="stroke-width:3;stroke-dasharray:5 4"/>
+<text x="246" y="130" class="ts tr" style="font-size:11.5px;">蛋白酶切這裡</text>
+<path d="M48 142 L236 142" class="lr" style="stroke-width:3"/>
+<text x="142" y="160" text-anchor="middle" class="tb tr" style="font-size:13px;">小片段</text>
+<path d="M244 142 L726 142" class="lv" style="stroke-width:3"/>
+<text x="485" y="160" text-anchor="middle" class="tb tv" style="font-size:13.5px;">大片段＝Klenow fragment</text>
+<text x="14" y="194" class="tb" style="font-size:12.5px;"></text>
+<text x="267" y="194" text-anchor="middle" class="tb" style="font-size:12.5px;">5′→3′ 聚合</text>
+<text x="411" y="194" text-anchor="middle" class="tb" style="font-size:12.5px;">3′→5′ 校正</text>
+<text x="555" y="194" text-anchor="middle" class="tb" style="font-size:12.5px;">5′→3′ 去 primer</text>
+<text x="699" y="194" text-anchor="middle" class="tb" style="font-size:12.5px;">用途</text>
+<rect x="10" y="206" width="760" height="32" rx="6" class="bp"/>
+<text x="22" y="227" class="tb" style="font-size:13px;">DNA Pol I</text>
+<text x="267" y="228" text-anchor="middle" class="tb tv" style="font-size:15px;">✓</text>
+<text x="411" y="228" text-anchor="middle" class="tb tv" style="font-size:15px;">✓</text>
+<text x="555" y="228" text-anchor="middle" class="tb tv" style="font-size:15px;">✓</text>
+<text x="699" y="227" text-anchor="middle" class="ts" style="font-size:12px;">去 primer、修補</text>
+<rect x="10" y="242" width="760" height="32" rx="6" class="bx"/>
+<text x="22" y="263" class="tb" style="font-size:13px;">Klenow fragment</text>
+<text x="267" y="264" text-anchor="middle" class="tb tv" style="font-size:15px;">✓</text>
+<text x="411" y="264" text-anchor="middle" class="tb tv" style="font-size:15px;">✓</text>
+<text x="555" y="264" text-anchor="middle" class="tb tr" style="font-size:15px;">✗</text>
+<text x="699" y="263" text-anchor="middle" class="ts" style="font-size:12px;">實驗室合成 DNA</text>
+<rect x="10" y="278" width="760" height="32" rx="6" class="bp"/>
+<text x="22" y="299" class="tb" style="font-size:13px;">DNA Pol III</text>
+<text x="267" y="300" text-anchor="middle" class="tb tv" style="font-size:15px;">✓</text>
+<text x="411" y="300" text-anchor="middle" class="tb tv" style="font-size:15px;">✓</text>
+<text x="555" y="300" text-anchor="middle" class="tb tr" style="font-size:15px;">✗</text>
+<text x="699" y="299" text-anchor="middle" class="ts" style="font-size:12px;">複製主力</text>
+<rect x="10" y="314" width="760" height="32" rx="6" class="bx"/>
+<text x="22" y="335" class="tb" style="font-size:13px;">RNA polymerase</text>
+<text x="267" y="336" text-anchor="middle" class="tb tv" style="font-size:15px;">✓</text>
+<text x="411" y="336" text-anchor="middle" class="tb tr" style="font-size:15px;">✗</text>
+<text x="555" y="336" text-anchor="middle" class="tb tr" style="font-size:15px;">✗</text>
+<text x="699" y="335" text-anchor="middle" class="ts" style="font-size:12px;">轉錄，不需 primer</text>
+<rect x="14" y="356" width="752" height="34" rx="10" class="bw"/><text x="390" y="377.55" text-anchor="middle" class="tb" style="font-size:13px">Nick translation 需要 5′→3′ exo ＋ polymerase → 只有完整的 Pol I 做得到，Klenow 不行</text>
+</svg>

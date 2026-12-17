@@ -2,6 +2,98 @@
 
 <!-- 每張卡片以「## 標題」開頭；「@ch 章節id」加章節連結、「@fig 圖id」加觀念圖按鈕。內容全部整理自各章重點。 -->
 
+## 期末｜四型過敏
+@ch hypersensitivity
+@fig hypersensitivity-types, type1-sensitization, rh-hdn
+| 型 | 誰造成 | 抗原 | 例子 |
+|---|---|---|---|
+| **I** 立即型 | **IgE＋mast cell**、TH2 | 過敏原 | 氣喘、過敏性鼻炎、anaphylaxis |
+| **II** 抗體細胞毒 | IgG／IgM | **細胞或組織表面** | 輸血反應、**Rh 溶血**、Goodpasture |
+| **III** 免疫複合體 | IgG 複合物＋補體 | **可溶性** | SLE、RA、farmer's lung、持續感染 |
+| **IV** 遲發型 | **T 細胞**、macrophage | 細胞內、半抗原 | 接觸性皮膚炎、結核菌素、肉芽腫 |
+
+- **Rh 不合每次必考**：**Rh⁻ 母、Rh⁺ 胎兒**；第一胎致敏、**下一胎**發病；生產後打 **anti-RhD 給媽媽**；過胎盤的是 **IgG**。
+- Type IV 三種時間：接觸性 2–3 天、結核菌素 48–72 小時、**肉芽腫 21–28 天（epithelioid、giant cell）**。
+
+## 期末｜自體免疫
+@ch autoimmunity
+@fig autoimmune-mechanisms
+| 疾病 | 攻擊誰 | 範圍 |
+|---|---|---|
+| Hashimoto | thyroglobulin、TPO → 功能**低下** | 器官專一 |
+| **Graves** | **TSH receptor（刺激型）** → **亢進** | 器官專一 |
+| Type 1 DM | 胰臟 β 細胞 | 器官專一 |
+| **SLE** | DNA、histone；**ANA**；type III | **全身** |
+| **RA** | **RF＝IgM 抗 IgG 的 Fc**；type III | **全身** |
+
+| 四大途徑（必考） | 例子 |
+|---|---|
+| 隱蔽抗原釋放 | 眼外傷的**水晶體**、心肌梗塞 |
+| **分子擬態** | 狂犬病疫苗後腦炎 |
+| Class II MHC 不當表現 | IDDM 的 β 細胞 |
+| 多株 B 細胞活化 | **LPS、EBV** |
+
+## 期末｜移植與排斥
+@ch transplant
+@fig rejection-types, allorecognition, immunosuppressant-targets, hvg-gvh
+| 排斥 | 時間 | 主角 |
+|---|---|---|
+| **超急性** | 分鐘–小時 | **既存抗體**＋補體 → 血栓 |
+| **急性** | 天–週 | **T 細胞**和／或抗體 |
+| 慢性 | 月–年 | 血管內膜增厚、纖維化 |
+
+- **直接辨識＝供者 APC**（初期排斥）；**間接辨識＝受者 APC**，放在自己的 class II 上。
+- MHC 全合仍會排斥 → **minor H 抗原**（H-Y）。
+- **Crossmatch：受者血清＋供者白血球** → 預測超急性排斥。
+
+| 藥 | 標的 |
+|---|---|
+| **Cyclosporine、tacrolimus** | **calcineurin** → IL-2 ↓ |
+| **Sirolimus** | **mTOR** |
+| Belatacept | B7–CD28 共刺激 |
+| Basiliximab | CD25（IL-2R） |
+| Mycophenolate、azathioprine | 核苷酸合成 |
+
+- **GVHD＝供者 T 細胞打受者**（皮膚、腸、肝）；去除 T 細胞會減少 GVHD，也削弱 **GVL**。
+
+## 期末｜腫瘤免疫
+@ch tumor-immunity
+@fig immunoediting-3e, checkpoint-blockade
+| 3E | 重點 |
+|---|---|
+| **Elimination** | NK、CTL 清除；IFN-γ、perforin、TRAIL、FasL |
+| **Equilibrium** | 持續突變、慢慢失去 MHC I |
+| **Escape** | MHC I ↓、招募 **Treg、MDSC** |
+
+- **有 MHC I → CTL 殺；沒有 MHC I → NK 殺**。
+- 抑制環境：**Treg（CD4⁺CD25⁺FOXP3⁺）、MDSC、M2（TAM）、IDO、TGF-β、IL-10**。
+
+| | CTLA-4 | PD-1 |
+|---|---|---|
+| 配體 | **B7（CD80／86）**，和 CD28 搶 | **PD-L1** |
+| 作用時機 | 早期、淋巴結 | 後期、腫瘤旁 |
+| 抗體 | **ipilimumab** | **pembrolizumab、nivolumab** |
+
+- **CAR＝scFv＋共刺激域（CD28／4-1BB）＋CD3ζ**；1G 只有 CD3ζ、2G 加一個、3G 加兩個。**不受 MHC 限制**；副作用 **CRS → 抗 IL-6R**。
+- Rituximab → CD20；trastuzumab → HER2；omalizumab → IgE。
+
+## 期末｜疫苗
+@ch vaccine
+@fig vaccine-types
+| 類型 | 例子 |
+|---|---|
+| **減毒活** | **MMR、水痘、帶狀疱疹、Sabin、鼻噴流感**、BCG |
+| **不活化** | **Salk、狂犬病、A 肝、注射流感** |
+| **類毒素** | **白喉、破傷風** |
+| **次單位** | **B 肝（HBsAg）、HPV（VLP）、非細胞性百日咳** |
+| **接合型** | **Hib**、肺炎鏈球菌 PCV |
+| 核酸 | COVID-19 mRNA、馬用 West Nile DNA |
+
+- **接合型的理由**：多醣是 **T-independent**（只有 IgM、沒記憶）→ 接 carrier protein → T 細胞幫忙 → **IgG＋記憶**。
+- 佐劑：延長抗原停留、幫助 APC 攝取、活化 macrophage 與淋巴球、促進細胞激素。代表：**alum**、Freund's。
+- **ADE**：抗體**能結合、不能中和** → 經 **Fc receptor** 把病毒帶進細胞；登革第二次感染不同血清型。
+- **Cutter 事件＝Salk（不活化不完全）**。
+
 ## 細菌構造：必有 vs 不一定有
 
 @ch bact-structure

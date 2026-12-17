@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 350" role="img" aria-label="Pol II 起始與 CTD 磷酸化。第一步 TBP 結合 TATA box，帶著 TFII 因子把 DNA 折彎。第二步 CTD 沒有磷酸化的 Pol II 加入，形成起始複合體。第三步 TFIIH 把 CTD 的 serine 磷酸化，Pol II 離開 promoter 進入延長。轉錄結束後去磷酸化，回到第二步可以重新起始。">
+<defs><marker id="pol2ct-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="pol2ct-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="pol2ct-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="pol2ct-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="pol2ct-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">① 認 promoter</text>
+<text x="272" y="20" class="th">② 起始：CTD 沒有磷酸</text>
+<text x="530" y="20" class="th">③ 延長：CTD 磷酸化</text>
+<path d="M260 30 L260 250" class="lt"/>
+<path d="M518 30 L518 250" class="lt"/>
+<path d="M14 176 L246 176" class="ln" style="stroke-width:2.2"/>
+<path d="M14 184 L246 184" class="ln" style="stroke-width:2.2"/>
+<path d="M272 176 L504 176" class="ln" style="stroke-width:2.2"/>
+<path d="M272 184 L504 184" class="ln" style="stroke-width:2.2"/>
+<path d="M530 176 L762 176" class="ln" style="stroke-width:2.2"/>
+<path d="M530 184 L762 184" class="ln" style="stroke-width:2.2"/>
+<rect x="44" y="170" width="66" height="20" rx="4" class="bw"/>
+<text x="77" y="184" text-anchor="middle" class="tb" style="font-size:12px;">TATA</text>
+<text x="77" y="210" text-anchor="middle" class="ts" style="font-size:11.5px;">約 −30</text>
+<rect x="44" y="126" width="66" height="40" rx="10" class="bg"/><text x="77" y="150.55" text-anchor="middle" class="tb" style="font-size:13px">TBP</text>
+<rect x="116" y="126" width="112" height="40" rx="10" class="bp"/><text x="172" y="150.2" text-anchor="middle" class="tb" style="font-size:12px">TFIIA、B、D</text>
+<text x="130" y="84" text-anchor="middle" class="tb" style="font-size:12.5px;">TBP 先到，把 DNA 折彎</text>
+<text x="130" y="102" text-anchor="middle" class="ts" style="font-size:12px;">角色像原核的 σ</text>
+<rect x="286" y="170" width="60" height="20" rx="4" class="bw"/>
+<text x="316" y="184" text-anchor="middle" class="tb" style="font-size:12px;">TATA</text>
+<rect x="282" y="124" width="68" height="44" rx="10" class="bp"/><text x="316" y="142.875" text-anchor="middle" class="tb" style="font-size:12.5px">TFII</text><text x="316" y="157.875" text-anchor="middle" class="ts" style="font-size:11px">含 TFIIH</text>
+<rect x="356" y="122" width="104" height="48" rx="10" class="bv"/><text x="408" y="150.9" text-anchor="middle" class="tb" style="font-size:14px">Pol II</text>
+<path d="M460 146 q14 -22 22 -4 t12 -20 t8 -22" class="lv" style="stroke-width:3.4;fill:none"/>
+<text x="494" y="92" text-anchor="middle" class="tb tv" style="font-size:12px;">CTD</text>
+<text x="388" y="66" text-anchor="middle" class="tb" style="font-size:12.5px;">停在 promoter 上</text>
+<text x="372" y="222" text-anchor="middle" class="ts" style="font-size:12px;">closed → open complex</text>
+<rect x="614" y="122" width="104" height="48" rx="10" class="bv"/><text x="666" y="150.9" text-anchor="middle" class="tb" style="font-size:14px">Pol II</text>
+<path d="M718 146 q14 -22 22 -4 t12 -20 t8 -22" class="lv" style="stroke-width:3.4;fill:none"/>
+<text x="752" y="92" text-anchor="middle" class="tb tv" style="font-size:12px;">CTD</text>
+<circle cx="729" cy="130" r="8" class="fr"/>
+<text x="729" y="134" text-anchor="middle" class="tw" style="font-size:10.5px;">P</text>
+<circle cx="741" cy="146" r="8" class="fr"/>
+<text x="741" y="150" text-anchor="middle" class="tw" style="font-size:10.5px;">P</text>
+<circle cx="752" cy="124" r="8" class="fr"/>
+<text x="752" y="128" text-anchor="middle" class="tw" style="font-size:10.5px;">P</text>
+<path d="M570 208 L730 208" class="lg" marker-end="url(#pol2ct-fg)" style="stroke-width:3"/>
+<text x="650" y="230" text-anchor="middle" class="ts" style="font-size:12px;">離開 promoter，往下合成 RNA</text>
+<path d="M614 150 q-28 -6 -38 -30 t-26 -34" class="lr" style="stroke-width:2.6;fill:none"/>
+<text x="550" y="78" text-anchor="middle" class="tb tr" style="font-size:12px;">RNA</text>
+<rect x="330" y="258" width="190" height="36" rx="10" class="br"/><text x="425" y="280.375" text-anchor="middle" class="tb" style="font-size:12.5px">TFIIH 加上磷酸（Ser）</text>
+<path d="M520 276 L640 276 L640 240" class="lr" marker-end="url(#pol2ct-fr)"/>
+<rect x="14" y="258" width="224" height="36" rx="10" class="bg"/><text x="126" y="280.375" text-anchor="middle" class="tb" style="font-size:12.5px">結束後去磷酸化，再起始一次</text>
+<path d="M690 240 L690 304 L126 304 L126 296" class="lg dash" marker-end="url(#pol2ct-fg)"/>
+<rect x="14" y="314" width="752" height="30" rx="10" class="bw"/><text x="390" y="333.55" text-anchor="middle" class="tb" style="font-size:13px">沒磷酸 → initiation；有磷酸 → elongation。原核沒有 CTD，換成 σ 離開</text>
+</svg>

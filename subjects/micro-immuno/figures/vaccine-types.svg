@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 440" role="img" aria-label="疫苗類型比較。減毒活疫苗是整個活的弱化病原，例如 MMR、水痘、Sabin。不活化疫苗是整個殺死的病原，例如 Salk、狂犬病、A 型肝炎。類毒素是去毒的毒素，例如白喉、破傷風。次單位是一個片段，例如 B 肝、HPV、非細胞性百日咳。接合型是多醣接上載體蛋白，例如 Hib、肺炎鏈球菌。核酸疫苗讓宿主自己做抗原，例如 COVID-19 mRNA。">
+<defs><marker id="vaccin-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="vaccin-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="vaccin-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="vaccin-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="vaccin-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<rect x="14" y="10" width="240" height="156" rx="12" class="bg"/>
+<text x="98" y="38" class="tb" style="font-size:14.5px;">減毒活疫苗</text>
+<text x="98" y="58" class="ts" style="font-size:11.5px;">整個病原，活的、變弱</text>
+<path d="M74 54 L82 54" class="lg" style="stroke-width:3"/>
+<path d="M70.5623 64.5801 L77.0344 69.2824" class="lg" style="stroke-width:3"/>
+<path d="M61.5623 71.119 L64.0344 78.7275" class="lg" style="stroke-width:3"/>
+<path d="M50.4377 71.119 L47.9656 78.7275" class="lg" style="stroke-width:3"/>
+<path d="M41.4377 64.5801 L34.9656 69.2824" class="lg" style="stroke-width:3"/>
+<path d="M38 54 L30 54" class="lg" style="stroke-width:3"/>
+<path d="M41.4377 43.4199 L34.9656 38.7176" class="lg" style="stroke-width:3"/>
+<path d="M50.4377 36.881 L47.9656 29.2725" class="lg" style="stroke-width:3"/>
+<path d="M61.5623 36.881 L64.0344 29.2725" class="lg" style="stroke-width:3"/>
+<path d="M70.5623 43.4199 L77.0344 38.7176" class="lg" style="stroke-width:3"/>
+<circle cx="56" cy="54" r="18" class="fg"/>
+<text x="28" y="106" class="tb" style="font-size:12.5px;">MMR、水痘、帶狀疱疹</text>
+<text x="28" y="124" class="tb" style="font-size:12.5px;">Sabin、鼻噴流感、BCG</text>
+<text x="28" y="152" class="ts" style="font-size:11.5px;">強、持久，可能回復毒力</text>
+<rect x="270" y="10" width="240" height="156" rx="12" class="bp"/>
+<text x="354" y="38" class="tb" style="font-size:14.5px;">不活化疫苗</text>
+<text x="354" y="58" class="ts" style="font-size:11.5px;">整個病原，殺死</text>
+<path d="M330 54 L338 54" class="lt" style="stroke-width:3"/>
+<path d="M326.562 64.5801 L333.034 69.2824" class="lt" style="stroke-width:3"/>
+<path d="M317.562 71.119 L320.034 78.7275" class="lt" style="stroke-width:3"/>
+<path d="M306.438 71.119 L303.966 78.7275" class="lt" style="stroke-width:3"/>
+<path d="M297.438 64.5801 L290.966 69.2824" class="lt" style="stroke-width:3"/>
+<path d="M294 54 L286 54" class="lt" style="stroke-width:3"/>
+<path d="M297.438 43.4199 L290.966 38.7176" class="lt" style="stroke-width:3"/>
+<path d="M306.438 36.881 L303.966 29.2725" class="lt" style="stroke-width:3"/>
+<path d="M317.562 36.881 L320.034 29.2725" class="lt" style="stroke-width:3"/>
+<path d="M326.562 43.4199 L333.034 38.7176" class="lt" style="stroke-width:3"/>
+<circle cx="312" cy="54" r="18" class="fc"/>
+<path d="M292 34 L332 74" class="lr" style="stroke-width:3.4"/>
+<path d="M332 34 L292 74" class="lr" style="stroke-width:3.4"/>
+<text x="284" y="106" class="tb" style="font-size:12.5px;">Salk、狂犬病、A 肝</text>
+<text x="284" y="124" class="tb" style="font-size:12.5px;">注射流感</text>
+<text x="284" y="152" class="ts" style="font-size:11.5px;">安全、較弱，要多劑</text>
+<rect x="526" y="10" width="240" height="156" rx="12" class="bw"/>
+<text x="610" y="38" class="tb" style="font-size:14.5px;">類毒素 toxoid</text>
+<text x="610" y="58" class="ts" style="font-size:11.5px;">只有去毒的毒素</text>
+<path d="M548 68 Q544 36 568 34 Q592 36 588 68 L574 68 Q568 52 562 68 z" class="fw"/>
+<text x="540" y="106" class="tb" style="font-size:12.5px;">白喉、破傷風</text>
+<text x="540" y="124" class="tb" style="font-size:12.5px;">（DTaP 的 D 和 T）</text>
+<text x="540" y="152" class="ts" style="font-size:11.5px;">抗體中和毒素</text>
+<rect x="14" y="176" width="240" height="156" rx="12" class="bv"/>
+<text x="98" y="204" class="tb" style="font-size:14.5px;">次單位 subunit</text>
+<text x="98" y="224" class="ts" style="font-size:11.5px;">只有一個片段</text>
+<circle cx="71" cy="220" r="7.5" class="fv"/>
+<circle cx="63.5" cy="232.99" r="7.5" class="fv"/>
+<circle cx="48.5" cy="232.99" r="7.5" class="fv"/>
+<circle cx="41" cy="220" r="7.5" class="fv"/>
+<circle cx="48.5" cy="207.01" r="7.5" class="fv"/>
+<circle cx="63.5" cy="207.01" r="7.5" class="fv"/>
+<circle cx="56" cy="220" r="7.5" class="fv"/>
+<text x="28" y="272" class="tb" style="font-size:12.5px;">B 肝 HBsAg、HPV 的 VLP</text>
+<text x="28" y="290" class="tb" style="font-size:12.5px;">非細胞性百日咳（aP）</text>
+<text x="28" y="318" class="ts" style="font-size:11.5px;">安全，常要佐劑</text>
+<rect x="270" y="176" width="240" height="156" rx="12" class="br"/>
+<text x="354" y="204" class="tb" style="font-size:14.5px;">接合型 conjugate</text>
+<text x="354" y="224" class="ts" style="font-size:11.5px;">多醣＋載體蛋白</text>
+<circle cx="294" cy="222" r="11" class="fv"/>
+<rect x="306" y="213" width="8" height="8" rx="2" class="fr"/>
+<rect x="314" y="221" width="8" height="8" rx="2" class="fr"/>
+<rect x="322" y="213" width="8" height="8" rx="2" class="fr"/>
+<rect x="330" y="221" width="8" height="8" rx="2" class="fr"/>
+<text x="284" y="272" class="tb" style="font-size:12.5px;">Hib、肺炎鏈球菌 PCV</text>
+<text x="284" y="290" class="tb" style="font-size:12.5px;">流腦</text>
+<text x="284" y="318" class="ts" style="font-size:11.5px;">讓 T 細胞能幫忙</text>
+<rect x="526" y="176" width="240" height="156" rx="12" class="bx"/>
+<text x="610" y="204" class="tb" style="font-size:14.5px;">核酸 mRNA／DNA</text>
+<text x="610" y="224" class="ts" style="font-size:11.5px;">宿主自己做抗原</text>
+<path d="M542 220 q6.5 -22 13 0 t13 0 t13 0 t13 0" class="lv" style="stroke-width:3.4;fill:none"/>
+<text x="540" y="272" class="tb" style="font-size:12.5px;">COVID-19 mRNA</text>
+<text x="540" y="290" class="tb" style="font-size:12.5px;">馬用 West Nile DNA</text>
+<text x="540" y="318" class="ts" style="font-size:11.5px;">快；看個人能不能表現</text>
+<rect x="14" y="344" width="752" height="86" rx="10" class="bw"/><text x="390" y="367.9" text-anchor="middle" class="tb" style="font-size:14px">為什麼多醣要接蛋白？</text><text x="390" y="383.9" text-anchor="middle" class="ts" style="font-size:12px">只有多醣：T-independent → 只活化 B 細胞 → IgM、沒有記憶，幼兒幾乎無效</text><text x="390" y="399.9" text-anchor="middle" class="ts" style="font-size:12px">接上載體蛋白：B 細胞把蛋白切成胜肽放上 MHC II → Th 幫忙 → IgG、記憶 B 細胞</text><text x="390" y="415.9" text-anchor="middle" class="ts" style="font-size:12px">陷阱：DTaP 的 D、T 是 toxoid，aP 是 subunit；Cutter 事件是 Salk 沒殺乾淨</text>
+</svg>
