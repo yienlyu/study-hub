@@ -422,9 +422,16 @@
       lists.push(...a.lists);
     }
     const questions = lists.flat();
-    // 題組：「承上題…」「Continued.」「[Group X, continued]」接在同檔前一題後面；「（題組 a–b）」開頭相同的連續題目同一組。
+    // 題組：「承上題…」「依上表…」「Continued.」「[Group X, continued]」接在同檔前一題後面；「（題組 a–b）」開頭相同、
+    // 或題幹前 80 字以上完全相同（共用情境／表格）的連續題目同一組。
+    // q.lead = 要看前題才能作答的題目所依據的那一題，畫面上會連同表格、附圖一起顯示在題幹上方（leadBox）。
     // q.grp = 組頭 id，groups[組頭] = 依原順序的整組題目。隨機出題時整組一起出、順序不變。
     const groups = {};
+    const samePrefix = (a, b) => {
+      let i = 0;
+      while (i < a.length && a[i] === b[i]) i++;
+      return i;
+    };
     for (const list of lists) {
       let prev = null;
       for (const q of list) {
@@ -433,18 +440,25 @@
         // 「（題組 k／n）」：第 k 題接在「（題組 k-1／n）」後面
         const kn = (t) => /^（題組\s*(\d+)\s*[／/]\s*(\d+)）$/.exec(t || "");
         const [cur, pre] = [kn(tag), kn(prev?._tag)];
+        const refs =
+          /^(承上|[依由據]上[表圖題]|根據上[表圖題]|上[表圖])/.test(body) ||
+          // 英文題組：「Continued.」開頭，或「[Group A, continued]」（前面可有配分）
+          /^continued\b/i.test(body) ||
+          /^(\([^)]*\)\s*)?\[[^\]]*,\s*continued\]/i.test(body) ||
+          /\b(same [\w ]+ shown above|the problem above|the above recurrence|as above\))/i.test(
+            body,
+          );
         const join =
           prev &&
-          (/^承上題/.test(body) ||
-            // 英文題組：「Continued.」開頭，或「[Group A, continued]」（前面可有配分）
-            /^continued\b/i.test(body) ||
-            /^(\([^)]*\)\s*)?\[[^\]]*,\s*continued\]/i.test(body) ||
+          (refs ||
+            samePrefix(q.stem || "", prev.stem || "") >= 80 ||
             (tag && tag === prev._tag) ||
             (cur && pre && cur[2] === pre[2] && +cur[1] === +pre[1] + 1));
         if (join) {
           q.grp = prev.grp || prev.id;
           prev.grp = q.grp;
           (groups[q.grp] ||= [prev]).push(q);
+          if (refs) q.lead = prev.lead || prev;
         }
         Object.defineProperty(q, "_tag", { value: tag, configurable: true });
         prev = q;
@@ -3025,10 +3039,14 @@
     ["practice", "練習", "pen"],
   ];
   // 題目的 "passage"：閱讀測驗／克漏字的文章，顯示在題幹上方（可收合）
-  const passageBox = (q) =>
-    q.passage
+  // 題目的 lead（loadSubject 判斷）：「承上題」類題目依據的前題，連同表格、附圖顯示在題幹上方
+  const passageBox = (subj, q) =>
+    (q.passage
       ? `<details class="q-passage" open><summary>${esc(q.passageTitle || "閱讀文章")}</summary><div class="q-passage-body">${rich(q.passage)}</div></details>`
-      : "";
+      : "") +
+    (q.lead
+      ? `<details class="q-passage q-lead" open><summary>題組前題${q.lead.num ? `（第 ${q.lead.num} 題）` : ""}</summary><div class="q-lead-body">${rich(q.lead.stem)}${qImgs(subj, q.lead)}</div></details>`
+      : "");
   // subject.json 的 "tabs"：{ 分頁: "新名稱" }，值為空字串就不顯示該分頁（例：隱藏科目沒有「上課重點」）
   const subjTabs = (subj) =>
     TABS.filter(([k]) => subj.meta.tabs?.[k] !== "").map(([k, t, icn]) => [
@@ -5701,7 +5719,7 @@
       const last = S.i === pool.length - 1;
       return `<article class="card qcard" aria-labelledby="qstem">
         ${qMeta(subj, qq)}
-        ${passageBox(qq)}<div class="q-stem" id="qstem">${rich(qq.stem)}</div>
+        ${passageBox(subj, qq)}<div class="q-stem" id="qstem">${rich(qq.stem)}</div>
         ${qImgs(subj, qq)}${opts}${multiBar}${shortBox}
         <div aria-live="polite">${verdict}</div>
         <div class="q-foot">
@@ -6219,7 +6237,7 @@
         <div class="cbt-body">
           <main class="cbt-main">
             <div class="cbt-qhead"><span class="cbt-qno">第 ${S.i + 1} 題</span><span class="small muted">${esc(subj.chMap[qq.chapter]?.title || "")}</span>${S.flag[S.i] ? `<span class="pill warn">${ic("flag")}已標記</span>` : ""}</div>
-            <div class="q-stem cbt-stem">${rich(qq.stem)}</div>
+            ${passageBox(subj, qq)}<div class="q-stem cbt-stem">${rich(qq.stem)}</div>
             ${qImgs(subj, qq)}
             <div class="cbt-opts" role="radiogroup" aria-label="選項">${qq.options
               .map(
@@ -6516,7 +6534,7 @@
       const last = S.i === pool.length - 1;
       return `<article class="card qcard" aria-labelledby="qstem">
         <div class="q-meta"><span class="pill line">${esc(M.sections[S.sec[S.i]].title)}</span>${S.flag[S.i] ? `<span class="pill warn">${ic("flag")}已標記</span>` : ""}</div>
-        ${passageBox(qq)}<div class="q-stem" id="qstem">${rich(qq.stem)}</div>
+        ${passageBox(subj, qq)}<div class="q-stem" id="qstem">${rich(qq.stem)}</div>
         ${qImgs(subj, qq)}
         <div class="options" role="radiogroup" aria-label="選項">${qq.options
           .map(
@@ -6734,7 +6752,7 @@
         <div class="flash-inner">
           <section class="card flash-face front"${S.flipped ? " inert" : ""}>
             ${qMeta(subj, x)}
-            ${passageBox(x)}<div class="q-stem">${rich(x.stem)}</div>${qImgs(subj, x)}${opts}
+            ${passageBox(subj, x)}<div class="q-stem">${rich(x.stem)}</div>${qImgs(subj, x)}${opts}
             <div class="flip-hint"><button class="btn accent lg" type="button" id="flip">${ic("rotate")}翻面看答案<span class="kbd-hint hide-touch"><kbd>Space</kbd></span></button></div>
           </section>
           <section class="card flash-face back"${S.flipped ? "" : " inert"}>
@@ -6849,7 +6867,7 @@
     const ans = q.answer || [];
     return `<article class="card bq${open ? " open" : ""}">
       ${qMeta(subj, q)}
-      ${passageBox(q)}<div class="q-stem">${rich(q.stem)}</div>${qImgs(subj, q)}
+      ${passageBox(subj, q)}<div class="q-stem">${rich(q.stem)}</div>${qImgs(subj, q)}
       ${(q.options || []).length ? `<ol>${q.options.map((o) => `<li class="${ans.includes(o.k) && !q.noAnswer ? "ans" : ""}"><span class="k">${o.k}</span><span>${optTxt(o.t)}</span></li>`).join("")}</ol>` : ""}
       <details${open ? " open" : ""}><summary>${ic("eye")}答案與詳解</summary>
         <div class="verdict neutral" style="margin-top:0"><div class="verdict-head">答案：${ans.length || q.noAnswer ? `${ansText(q)}${q.multi ? "（多選題）" : ""}` : q.answerText ? "見參考答案" : "無正確選項"}</div><div class="verdict-body">

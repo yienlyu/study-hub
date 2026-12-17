@@ -1649,7 +1649,9 @@
    "孢子蟲"
   ],
   "pattern": "選正確／單一概念題",
-  "imageOnly": true
+  "img": [
+   "figures/questions/k113-pz-02.webp"
+  ]
  },
  {
   "id": "k113-pz-03",
@@ -3444,7 +3446,7 @@
    "孢子蟲"
   ],
   "pattern": "選正確／單一概念題",
-  "imageOnly": true
+  "note": "原考古檔沒有附 MRI 圖；影像重點題幹已用文字寫出，不影響作答。"
  },
  {
   "id": "k113-arth-01",

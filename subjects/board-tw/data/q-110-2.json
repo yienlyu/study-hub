@@ -6504,7 +6504,10 @@
   ],
   "explain": "",
   "topics": [],
-  "pattern": "單選題"
+  "pattern": "單選題",
+  "img": [
+   "figures/questions/tw1102-m2-097.webp"
+  ]
  },
  {
   "id": "tw1102-m2-098",
@@ -6579,7 +6582,7 @@
   "paper": "110 年第二次・醫學（二）",
   "chapter": "m2-path",
   "type": "mcq",
-  "stem": "病人35歲，長有腦瘤（如圖），顯微鏡下觀察很像釉胚（enamel organ）長出的腫瘤。其診斷應是：\n（本題有圖，請見[原卷 PDF](https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=110101&c=301&s=22&q=1) 第 100 題）",
+  "stem": "病人35歲，長有腦瘤（如圖），顯微鏡下觀察很像釉胚（enamel organ）長出的腫瘤。其診斷應是：",
   "options": [
    {
     "k": "A",
@@ -6604,6 +6607,8 @@
   "explain": "",
   "topics": [],
   "pattern": "單選題",
-  "hasFigure": true
+  "img": [
+   "figures/questions/tw1102-m2-100.webp"
+  ]
  }
 ]

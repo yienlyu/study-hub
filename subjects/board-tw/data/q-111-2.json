@@ -402,7 +402,7 @@
   "paper": "111 年第二次・醫學（一）",
   "chapter": "m1-anat",
   "type": "mcq",
-  "stem": "下列那一部位損傷會出現如圖的視野缺損情形？\n（本題有圖，請見[原卷 PDF](https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111100&c=301&s=11&q=1) 第 13 題）",
+  "stem": "下列那一部位損傷會出現如圖的視野缺損情形？",
   "options": [
    {
     "k": "A",
@@ -427,7 +427,9 @@
   "explain": "",
   "topics": [],
   "pattern": "單選題",
-  "hasFigure": true
+  "img": [
+   "figures/questions/tw1112-m1-013.webp"
+  ]
  },
  {
   "id": "tw1112-m1-014",
@@ -1856,7 +1858,7 @@
   "paper": "111 年第二次・醫學（一）",
   "chapter": "m1-physio",
   "type": "mcq",
-  "stem": "有關心電圖中各個波形與波間距離所代表的生理現象，下列何者錯誤？\n（本題有圖，請見[原卷 PDF](https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111100&c=301&s=11&q=1) 第 57 題）",
+  "stem": "有關心電圖中各個波形與波間距離所代表的生理現象，下列何者錯誤？",
   "options": [
    {
     "k": "A",
@@ -1880,8 +1882,7 @@
   ],
   "explain": "",
   "topics": [],
-  "pattern": "單選題",
-  "hasFigure": true
+  "pattern": "單選題"
  },
  {
   "id": "tw1112-m1-058",
@@ -6205,7 +6206,10 @@
   ],
   "explain": "",
   "topics": [],
-  "pattern": "單選題"
+  "pattern": "單選題",
+  "img": [
+   "figures/questions/tw1112-m2-088.webp"
+  ]
  },
  {
   "id": "tw1112-m2-089",
@@ -6379,7 +6383,7 @@
   "paper": "111 年第二次・醫學（二）",
   "chapter": "m2-path",
   "type": "mcq",
-  "stem": "65 歲男病人呈現嚴重的蛋白尿。腎臟切片檢查顯示腎絲球病變中並無免疫複合體或補體沉積。根據本題圖示及病人臨床表現，下列腎病中何者是最可能的病理診斷？\n（本題有圖，請見[原卷 PDF](https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111100&c=301&s=22&q=1) 第 94 題）",
+  "stem": "65 歲男病人呈現嚴重的蛋白尿。腎臟切片檢查顯示腎絲球病變中並無免疫複合體或補體沉積。根據本題圖示及病人臨床表現，下列腎病中何者是最可能的病理診斷？",
   "options": [
    {
     "k": "A",
@@ -6404,7 +6408,9 @@
   "explain": "",
   "topics": [],
   "pattern": "單選題",
-  "hasFigure": true
+  "img": [
+   "figures/questions/tw1112-m2-094.webp"
+  ]
  },
  {
   "id": "tw1112-m2-095",

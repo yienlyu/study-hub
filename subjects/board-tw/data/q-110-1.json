@@ -2481,7 +2481,7 @@
   "paper": "110 年第一次・醫學（一）",
   "chapter": "m1-biochem",
   "type": "mcq",
-  "stem": "一個Michaelis-Menten酵素催化反應加入抑制劑後，反應速率和受質濃度關係以雙倒數法作圖（LineweaverBurk plot），若所得直線與未加抑制劑所得之直線相交於y-軸（如附圖），則此種抑制劑的抑制型態為何？\n（本題有圖，請見[原卷 PDF](https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=110020&c=301&s=11&q=1) 第 76 題）",
+  "stem": "一個Michaelis-Menten酵素催化反應加入抑制劑後，反應速率和受質濃度關係以雙倒數法作圖（LineweaverBurk plot），若所得直線與未加抑制劑所得之直線相交於y-軸（如附圖），則此種抑制劑的抑制型態為何？",
   "options": [
    {
     "k": "A",
@@ -2506,7 +2506,9 @@
   "explain": "",
   "topics": [],
   "pattern": "單選題",
-  "hasFigure": true
+  "img": [
+   "figures/questions/tw1101-m1-076.webp"
+  ]
  },
  {
   "id": "tw1101-m1-077",

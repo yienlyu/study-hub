@@ -2514,23 +2514,23 @@
   "paper": "114 年第一次・醫學（一）",
   "chapter": "m1-biochem",
   "type": "mcq",
-  "stem": "NAD+ 的化學結構應為下列何者？\n（選項含圖或特殊符號，網站無法完整顯示，請見[原卷 PDF](https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=114020&c=301&s=0101&q=1) 第 77 題）",
+  "stem": "NAD+ 的化學結構應為下列何者？",
   "options": [
    {
     "k": "A",
-    "t": ""
+    "t": "（見圖 A）"
    },
    {
     "k": "B",
-    "t": ""
+    "t": "（見圖 B）"
    },
    {
     "k": "C",
-    "t": ""
+    "t": "（見圖 C）"
    },
    {
     "k": "D",
-    "t": ""
+    "t": "（見圖 D）"
    }
   ],
   "answer": [],
@@ -2538,7 +2538,9 @@
   "topics": [],
   "pattern": "單選題",
   "noAnswer": true,
-  "hasFigure": true
+  "img": [
+   "figures/questions/tw1141-m1-077.webp"
+  ]
  },
  {
   "id": "tw1141-m1-078",

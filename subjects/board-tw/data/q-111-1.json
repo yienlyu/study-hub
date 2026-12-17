@@ -930,7 +930,7 @@
   "paper": "111 年第一次・醫學（一）",
   "chapter": "m1-anat",
   "type": "mcq",
-  "stem": "下列那一條神經，支配圖中黑色區域的表皮感覺？\n（本題有圖，請見[原卷 PDF](https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111020&c=301&s=11&q=1) 第 29 題）",
+  "stem": "下列那一條神經，支配圖中黑色區域的表皮感覺？",
   "options": [
    {
     "k": "A",
@@ -955,7 +955,9 @@
   "explain": "",
   "topics": [],
   "pattern": "單選題",
-  "hasFigure": true
+  "img": [
+   "figures/questions/tw1111-m1-029.webp"
+  ]
  },
  {
   "id": "tw1111-m1-030",
@@ -6574,7 +6576,7 @@
   "paper": "111 年第一次・醫學（二）",
   "chapter": "m2-path",
   "type": "mcq",
-  "stem": "72歲婦女因下腹脹痛來門診。超音波顯示，左右兩側骨盆腔有實質性卵巢腫瘤，其顯微鏡下腫瘤特徵如附圖，則該卵巢有可能是下列何種診斷？\n（本題有圖，請見[原卷 PDF](https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111020&c=301&s=22&q=1) 第 100 題）",
+  "stem": "72歲婦女因下腹脹痛來門診。超音波顯示，左右兩側骨盆腔有實質性卵巢腫瘤，其顯微鏡下腫瘤特徵如附圖，則該卵巢有可能是下列何種診斷？",
   "options": [
    {
     "k": "A",
@@ -6599,6 +6601,8 @@
   "explain": "",
   "topics": [],
   "pattern": "單選題",
-  "hasFigure": true
+  "img": [
+   "figures/questions/tw1111-m2-100.webp"
+  ]
  }
 ]

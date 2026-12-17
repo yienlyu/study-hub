@@ -1092,7 +1092,7 @@
     "num": 4,
     "chapter": "ecologic-cross",
     "type": "mcq",
-    "stem": "A study result describes the relationship between breast cancer incidence and average dietary fat consumption in each country. What kind of study design is it?",
+    "stem": "（題組 4–5）A study result describes the relationship between breast cancer incidence and average dietary fat consumption in each country. What kind of study design is it?",
     "options": [
       {
         "k": "A",
@@ -1126,7 +1126,7 @@
     "num": 5,
     "chapter": "ecologic-cross",
     "type": "mcq",
-    "stem": "A study describes the relationship between breast cancer incidence and average dietary fat consumption in each country. What problem may you have in interpreting the study findings?",
+    "stem": "（題組 4–5）A study describes the relationship between breast cancer incidence and average dietary fat consumption in each country. What problem may you have in interpreting the study findings?",
     "options": [
       {
         "k": "A",
@@ -1315,7 +1315,10 @@
     "topics": [
       "研究設計辨認"
     ],
-    "pattern": "選正確／單一概念題"
+    "pattern": "選正確／單一概念題",
+    "img": [
+      "figures/questions/k108f-12.webp"
+    ]
   },
   {
     "id": "k108f-15",
@@ -2357,7 +2360,7 @@
     "num": 24,
     "chapter": "causation",
     "type": "mcq",
-    "stem": "A study reported the protective effect of NSAIDs use on colorectal cancer by different cumulative days of NSAIDs as shown in the Table. Which of Hill's guidelines best applies to this example?",
+    "stem": "A study reported the protective effect of NSAIDs use on colorectal cancer by different cumulative days of NSAIDs as shown in the Table. Which of Hill's guidelines best applies to this example?\n\nAssociation between NSAID use and colorectal cancer, grouped by different cumulative days of NSAIDs:\n\n| Cumulative days | Crude OR (95% CI) |\n|---|---|\n| Nonuser | Reference |\n| 1–365 days | 0.96 (0.93–0.99) |\n| 366–730 days | 0.83 (0.77–0.89) |\n| >730 days | 0.74 (0.67–0.83) |\n| Total | P trend < 10⁻³ |",
     "options": [
       {
         "k": "A",
@@ -2387,8 +2390,7 @@
     "topics": [
       "Hill 準則"
     ],
-    "pattern": "選正確／單一概念題",
-    "note": "原題附表（各累積用藥天數的風險），網站未附。"
+    "pattern": "選正確／單一概念題"
   },
   {
     "id": "k114f-35",

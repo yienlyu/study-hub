@@ -6312,7 +6312,7 @@
   "paper": "113 年第二次・醫學（二）",
   "chapter": "m2-path",
   "type": "mcq",
-  "stem": "30歲男性因健康檢查時發現迴腸末端有一個1公分的黏膜下腫瘤因而接受手術。病理醫師檢查該腫瘤的切面是黃色的，在顯微鏡下觀察如附圖，細胞含chromogranin及synaptophysin。下列何者為最可能的診斷？\n（本題有圖，請見[原卷 PDF](https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113090&c=301&s=22&q=1) 第 92 題）",
+  "stem": "30歲男性因健康檢查時發現迴腸末端有一個1公分的黏膜下腫瘤因而接受手術。病理醫師檢查該腫瘤的切面是黃色的，在顯微鏡下觀察如附圖，細胞含chromogranin及synaptophysin。下列何者為最可能的診斷？",
   "options": [
    {
     "k": "A",
@@ -6337,7 +6337,9 @@
   "explain": "",
   "topics": [],
   "pattern": "單選題",
-  "hasFigure": true
+  "img": [
+   "figures/questions/tw1132-m2-092.webp"
+  ]
  },
  {
   "id": "tw1132-m2-093",

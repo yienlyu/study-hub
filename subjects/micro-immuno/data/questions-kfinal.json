@@ -3025,7 +3025,7 @@
     "num": 16,
     "chapter": "hepatitis",
     "type": "mcq",
-    "stem": "依下表的 B 型肝炎血清學結果，誰最需要盡快接種 B 肝疫苗？\n\n| Serologic markers | A | B | C | D | E |\n|---|---|---|---|---|---|\n| HBsAg | − | − | − | ＋ | ＋ |\n| HBeAg | − | − | − | ＋ | − |\n| Anti-HBc | − | ＋ | − | ＋ | ＋ |\n| Anti-HBs | − | ＋ | ＋ | − | − |",
+    "stem": "（題組 16–18）依下表的 B 型肝炎血清學結果，誰最需要盡快接種 B 肝疫苗？\n\n| Serologic markers | A | B | C | D | E |\n|---|---|---|---|---|---|\n| HBsAg | − | − | − | ＋ | ＋ |\n| HBeAg | − | − | − | ＋ | − |\n| Anti-HBc | − | ＋ | − | ＋ | ＋ |\n| Anti-HBs | − | ＋ | ＋ | − | − |",
     "options": [
       {
         "k": "A",
@@ -3060,7 +3060,7 @@
     "num": 17,
     "chapter": "hepatitis",
     "type": "mcq",
-    "stem": "依上表的血清學結果，誰是因「自然感染」而獲得免疫力？",
+    "stem": "（題組 16–18）依下表的血清學結果，誰是因「自然感染」而獲得免疫力？\n\n| Serologic markers | A | B | C | D | E |\n|---|---|---|---|---|---|\n| HBsAg | − | − | − | ＋ | ＋ |\n| HBeAg | − | − | − | ＋ | − |\n| Anti-HBc | − | ＋ | − | ＋ | ＋ |\n| Anti-HBs | − | ＋ | ＋ | − | − |",
     "options": [
       {
         "k": "A",
@@ -3096,7 +3096,7 @@
     "num": 18,
     "chapter": "hepatitis",
     "type": "mcq",
-    "stem": "依上表的血清學結果，誰是因「接種疫苗」而有免疫力？",
+    "stem": "（題組 16–18）依下表的血清學結果，誰是因「接種疫苗」而有免疫力？\n\n| Serologic markers | A | B | C | D | E |\n|---|---|---|---|---|---|\n| HBsAg | − | − | − | ＋ | ＋ |\n| HBeAg | − | − | − | ＋ | − |\n| Anti-HBc | − | ＋ | − | ＋ | ＋ |\n| Anti-HBs | − | ＋ | ＋ | − | − |",
     "options": [
       {
         "k": "A",

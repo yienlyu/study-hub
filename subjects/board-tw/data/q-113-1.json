@@ -1489,7 +1489,7 @@
   "paper": "113 年第一次・醫學（一）",
   "chapter": "m1-histo",
   "type": "mcq",
-  "stem": "附圖中的上皮（epithelium）主要出現於下列何者？\n（本題有圖，請見[原卷 PDF](https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113020&c=301&s=11&q=1) 第 46 題）",
+  "stem": "附圖中的上皮（epithelium）主要出現於下列何者？",
   "options": [
    {
     "k": "A",
@@ -1514,7 +1514,9 @@
   "explain": "",
   "topics": [],
   "pattern": "單選題",
-  "hasFigure": true
+  "img": [
+   "figures/questions/tw1131-m1-046.webp"
+  ]
  },
  {
   "id": "tw1131-m1-047",
@@ -6542,7 +6544,7 @@
   "paper": "113 年第一次・醫學（二）",
   "chapter": "m2-path",
   "type": "mcq",
-  "stem": "圖中所示是一個具有高度傳染性的腦組織鏡下所見，罹患該病的患者容易有下列何種情形？\n（本題有圖，請見[原卷 PDF](https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113020&c=301&s=22&q=1) 第 99 題）",
+  "stem": "圖中所示是一個具有高度傳染性的腦組織鏡下所見，罹患該病的患者容易有下列何種情形？",
   "options": [
    {
     "k": "A",
@@ -6567,7 +6569,9 @@
   "explain": "",
   "topics": [],
   "pattern": "單選題",
-  "hasFigure": true
+  "img": [
+   "figures/questions/tw1131-m2-099.webp"
+  ]
  },
  {
   "id": "tw1131-m2-100",
@@ -6576,7 +6580,7 @@
   "paper": "113 年第一次・醫學（二）",
   "chapter": "m2-path",
   "type": "mcq",
-  "stem": "圖示是腦底 Willis 氏環，其中有一處病變，最可能引發下列何者？\n（本題有圖，請見[原卷 PDF](https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113020&c=301&s=22&q=1) 第 100 題）",
+  "stem": "圖示是腦底 Willis 氏環，其中有一處病變，最可能引發下列何者？",
   "options": [
    {
     "k": "A",
@@ -6601,6 +6605,8 @@
   "explain": "",
   "topics": [],
   "pattern": "單選題",
-  "hasFigure": true
+  "img": [
+   "figures/questions/tw1131-m2-100.webp"
+  ]
  }
 ]

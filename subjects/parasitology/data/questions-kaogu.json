@@ -555,7 +555,9 @@
     "explain": "由食道中的串珠狀構造（stichosome），可推測答案應為鞭蟲。",
     "topics": ["土源性蠕蟲"],
     "pattern": "選正確／單一概念題",
-    "imageOnly": true
+    "img": [
+      "figures/questions/k113-nem-17.webp"
+    ]
   },
   {
     "id": "k113-nem-18",
@@ -4067,7 +4069,9 @@
     "explain": "",
     "topics": ["總論：宿主與寄生型態"],
     "pattern": "簡答題",
-    "imageOnly": true
+    "img": [
+      "figures/questions/k113-nem-w07.webp"
+    ]
   },
   {
     "id": "k113-nem-w08",

@@ -6886,6 +6886,13 @@ body.on-board .bd-fab {
   max-height: 46vh;
   overflow: auto;
 }
+.q-lead-body {
+  padding: 0 16px 14px;
+  line-height: 1.75;
+}
+.q-lead-body .q-imgs {
+  margin: 10px 0 0;
+}
 .answer-text.mono {
   font-family: var(--f-mono);
   font-size: 0.9em;
