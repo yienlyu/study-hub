@@ -10550,7 +10550,7 @@
     );
   }
 
-  // ------------------------------------------------------------ 留言板（開著時每 20 秒輪詢，不用 Realtime）
+  // ------------------------------------------------------------ 留言板（點開時用 Realtime Broadcast 即時連線；沒點開時每 10 分鐘查一次有沒有新留言）
   // 資料表與權限見 supabase/schema.sql 第 6 段。任何人可看，登入後可留言、刪自己的。
   const boardTime = (iso) => {
     const d = new Date(iso),
@@ -10602,7 +10602,11 @@
     return out + esc(s.slice(last));
   };
   // 在 root 裡畫出留言區（發言框＋列表），回傳 cleanup。#/board 頁與右下角浮動面板共用。
-  const BOARD_POLL = 20e3;
+  // 即時連線只傳「有變動」的通知（Broadcast，不用 postgres_changes，不會一直輪詢 WAL），收到才去抓資料。
+  const BOARD_POLL = 20e3; // 即時連線斷掉時的備援輪詢
+  const BOARD_SAFETY = 60e3; // 連線中也每分鐘對一次，補上漏掉的通知
+  const BOARD_CHECK = 10 * 60e3; // 沒點開留言板時多久查一次新留言
+  let boardOpen = 0; // 目前開著幾個留言區（頁面或浮動面板）
   const BOARD_SEEN = "sh:board:seen";
   const markBoardSeen = (id) => {
     if (id > (store.get(BOARD_SEEN, 0) || 0)) store.set(BOARD_SEEN, id);
@@ -10678,6 +10682,7 @@
     let alive = true,
       tick = 0,
       myKey = "";
+    boardOpen++;
     boardKeyHash().then((h) => {
       myKey = h;
       if (alive && msgs.size) paint();
@@ -10692,11 +10697,56 @@
       removeEventListener("sh:cloud", onCloud);
       document.removeEventListener("visibilitychange", onVis);
       clearTimeout(pollT);
+      disconnect();
+      boardOpen--;
     };
-    // 開著時每 20 秒抓一次；分頁藏到背景就停，切回來馬上補抓。
+    // 分頁藏到背景超過 30 秒就斷線，切回來重新連線並馬上補抓。
+    const HIDE_MS = 30e3;
+    let ch = null,
+      live = false,
+      lost = false,
+      hideT = 0,
+      hintT = 0;
+    const disconnect = () => {
+      clearTimeout(hideT);
+      clearTimeout(hintT);
+      hintT = 0;
+      const c = ch;
+      ch = null;
+      live = false;
+      if (c) Cloud.sb?.removeChannel(c);
+    };
+    const connect = () => {
+      if (!alive || ch) return;
+      const c = (ch = Cloud.sb.channel("board"));
+      c.on("broadcast", { event: "changed" }, () => {
+        // 短時間內的多則通知併成一次；加一點隨機，避免所有人同一瞬間去抓
+        if (c !== ch || hintT) return;
+        hintT = setTimeout(
+          () => {
+            hintT = 0;
+            poll();
+          },
+          200 + Math.random() * 400,
+        );
+      }).subscribe((st) => {
+        if (c !== ch) return;
+        const was = live;
+        live = st === "SUBSCRIBED";
+        lost = !live;
+        // 剛連上：補抓連線前的變動；剛斷線：改走備援輪詢
+        if (live !== was && !document.hidden) poll();
+      });
+    };
+    // 自己寫入成功後通知其他開著留言板的人
+    const notify = () =>
+      ch
+        ?.send({ type: "broadcast", event: "changed", payload: {} })
+        .catch(() => {});
     // rev／writing：自己送出、編輯、刪除、按心情期間抓到的可能是舊資料，丟掉重抓，免得畫面跳回去
     let pollT = 0,
       polling = false,
+      again = false,
       lastSig = null,
       rev = 0,
       writing = 0;
@@ -10704,7 +10754,9 @@
       rev++;
       writing++;
       try {
-        return await req;
+        const res = await req;
+        if (!res.error) notify();
+        return res;
       } finally {
         writing--;
         rev++;
@@ -10712,7 +10764,14 @@
     };
     const onVis = () => {
       clearTimeout(pollT);
-      if (!document.hidden) poll();
+      clearTimeout(hideT);
+      if (document.hidden) {
+        hideT = setTimeout(disconnect, HIDE_MS);
+        return;
+      }
+      if (!live) disconnect(); // 藏在背景時斷掉的，重新連
+      connect();
+      poll();
     };
     const noTable = (m) =>
       /board_messages/.test(m) || /exist|schema cache/.test(m);
@@ -10986,18 +11045,24 @@
       document.addEventListener("visibilitychange", onVis);
       // 「幾分鐘前」每分鐘更新
       tick = setInterval(paint, 60e3);
+      if (!document.hidden) connect();
       poll();
     })();
     async function poll() {
-      if (!alive || polling) return;
+      if (!alive) return;
+      if (polling) return void (again = true); // 抓到一半又有變動：抓完再抓一次
       clearTimeout(pollT);
       polling = true;
-      let wait = BOARD_POLL;
+      let retry = false;
       try {
-        if ((await load()) === false) wait = 1000;
+        retry = (await load()) === false;
         if (!alive) return;
-        status.textContent = `每 ${BOARD_POLL / 1000} 秒自動更新`;
-        status.classList.add("live");
+        status.textContent = live
+          ? "即時連線中"
+          : lost
+            ? `即時連線中斷，每 ${BOARD_POLL / 1000} 秒自動更新`
+            : "連線中⋯";
+        status.classList.toggle("live", live);
       } catch (e) {
         if (!alive) return;
         const m = e?.message || String(e);
@@ -11007,6 +11072,9 @@
           : `載入失敗，稍後自動重試：${m}`;
       } finally {
         polling = false;
+        const wait =
+          again || retry ? 1000 : live ? BOARD_SAFETY : BOARD_POLL;
+        again = false;
         if (alive && !document.hidden) pollT = setTimeout(poll, wait);
       }
     }
@@ -11060,13 +11128,13 @@
       `<div class="wrap board">
         <div class="eyebrow" style="padding-top:28px">Board · Live</div>
         <h1 class="display h-l" style="margin-top:12px">留言板</h1>
-        <p class="lede">心得、提醒、討論、聊天⋯⋯，歡迎來到留言板！新留言約 20 秒內出現。</p>
+        <p class="lede">心得、提醒、討論、聊天⋯⋯，歡迎來到留言板！新留言會即時出現。</p>
         <div class="card board-main" id="bdRoot"></div>
       </div>`,
     );
     onLeave(mountBoard($("#bdRoot")));
   }
-  // 右下角留言板按鈕（在音樂扭蛋上方）：點開浮動面板。面板關著的時候不輪詢。
+  // 右下角留言板按鈕（在音樂扭蛋上方）：點開浮動面板。面板關著的時候不維持即時連線。
   function mountBoardFab() {
     if (!Cloud.on) return;
     document.body.insertAdjacentHTML(
@@ -11116,9 +11184,15 @@
     addEventListener("hashchange", sync);
     sync();
   }
-  // 上方列與右下角的留言板 icon：有沒看過的新留言時亮紅點（只在載入時查一次最新一則，不輪詢）
+  // 右下角的留言板 icon：有沒看過的新留言時亮紅點。
+  // 載入時查一次最新一則，之後分頁在前景且沒點開留言板時每 10 分鐘查一次；切回分頁時隔滿 10 分鐘也查。
+  let boardChecked = 0;
   async function checkBoardUnread() {
-    if (!Cloud.on) return;
+    const idle = () => !boardOpen && !document.hidden;
+    if (!Cloud.on || !idle()) return;
+    if (Date.now() - boardChecked < BOARD_CHECK - 5000) return;
+    if ($("#bdFab.ping")) return; // 已經亮著就不用再查
+    boardChecked = Date.now();
     await Cloud.ready;
     const { data } =
       (await Cloud.sb
@@ -11127,11 +11201,14 @@
         .order("id", { ascending: false })
         .limit(1)) || {};
     const last = data?.[0]?.id || 0;
-    if (
-      last > (store.get(BOARD_SEEN, 0) || 0) &&
-      !location.hash.startsWith("#/board")
-    )
+    if (last > (store.get(BOARD_SEEN, 0) || 0) && idle())
       $$("#bdFab").forEach((b) => b.classList.add("ping"));
+  }
+  function watchBoardUnread() {
+    const check = () => checkBoardUnread().catch(() => {});
+    check();
+    setInterval(check, BOARD_CHECK);
+    document.addEventListener("visibilitychange", check);
   }
 
   // ------------------------------------------------------------ command palette
@@ -11804,7 +11881,7 @@
     route();
     paintAcct();
     Cloud.init();
-    checkBoardUnread().catch(() => {});
+    watchBoardUnread();
     MoodWatch.init();
     PlayLimit.init();
     // 搜尋索引等打開搜尋時才建（openPalette）：建索引要下載所有科目的全部章節，
