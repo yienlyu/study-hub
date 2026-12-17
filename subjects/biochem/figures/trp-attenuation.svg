@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 400" role="img" aria-label="Trp operon 的 attenuation。Trp 多時，核糖體順利通過第 1 段的兩個 Trp codon，蓋住第 2 段，第 3 段和第 4 段配對成 GC-rich 髮夾，後面接一串 U，轉錄提早終止。Trp 少時，核糖體卡在第 1 段的 Trp codon，第 2 段和第 3 段配對，第 4 段落單，不形成終止髮夾，轉錄繼續。">
+<defs><marker id="trpatt-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="trpatt-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="trpatt-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="trpatt-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="trpatt-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="22" class="th">Trp 多：核糖體通過 Trp codon，蓋住第 2 段</text>
+<path d="M30 140 L590 140" class="ln" style="stroke-width:2.4"/>
+<text x="14" y="144" class="ts">5′</text>
+<rect x="60" y="126" width="90" height="28" rx="5" class="bp"/>
+<text x="105" y="145" text-anchor="middle" class="tb" style="font-size:14px;">1</text>
+<rect x="190" y="126" width="90" height="28" rx="5" class="bp"/>
+<text x="235" y="145" text-anchor="middle" class="tb" style="font-size:14px;">2</text>
+<rect x="320" y="126" width="90" height="28" rx="5" class="br"/>
+<text x="365" y="145" text-anchor="middle" class="tb" style="font-size:14px;">3</text>
+<rect x="450" y="126" width="90" height="28" rx="5" class="br"/>
+<text x="495" y="145" text-anchor="middle" class="tb" style="font-size:14px;">4</text>
+<text x="105" y="170" text-anchor="middle" class="ts tr" style="font-size:11.5px;">Trp–Trp codon</text>
+<text x="565" y="132" text-anchor="middle" class="tb tr" style="font-size:12px;">UUUU</text>
+<path d="M365 124 C 365 68, 495 68, 495 124" class="lr" style="stroke-width:3;fill:none"/>
+<text x="430" y="76" text-anchor="middle" class="ts" style="font-size:11.5px;">配對</text>
+<rect x="112" y="78" width="160" height="42" rx="10" class="bv"/><text x="192" y="96.125" text-anchor="middle" class="tb" style="font-size:12.5px">核糖體</text><text x="192" y="110.625" text-anchor="middle" class="ts" style="font-size:10.5px">蓋住 1–2 段</text>
+<rect x="618" y="94" width="150" height="76" rx="10" class="br"/><text x="693" y="121.9" text-anchor="middle" class="tb" style="font-size:14px">轉錄提早終止</text><text x="693" y="136.9" text-anchor="middle" class="ts" style="font-size:11px">3:4 GC-rich 髮夾</text><text x="693" y="151.9" text-anchor="middle" class="ts" style="font-size:11px">＋一串 U＝終止子</text>
+<text x="14" y="198" class="th">Trp 少：核糖體卡在 Trp codon</text>
+<path d="M30 316 L590 316" class="ln" style="stroke-width:2.4"/>
+<text x="14" y="320" class="ts">5′</text>
+<rect x="60" y="302" width="90" height="28" rx="5" class="bp"/>
+<text x="105" y="321" text-anchor="middle" class="tb" style="font-size:14px;">1</text>
+<rect x="190" y="302" width="90" height="28" rx="5" class="bg"/>
+<text x="235" y="321" text-anchor="middle" class="tb" style="font-size:14px;">2</text>
+<rect x="320" y="302" width="90" height="28" rx="5" class="bg"/>
+<text x="365" y="321" text-anchor="middle" class="tb" style="font-size:14px;">3</text>
+<rect x="450" y="302" width="90" height="28" rx="5" class="bp"/>
+<text x="495" y="321" text-anchor="middle" class="tb" style="font-size:14px;">4</text>
+<text x="105" y="346" text-anchor="middle" class="ts tr" style="font-size:11.5px;">Trp–Trp codon</text>
+<text x="565" y="308" text-anchor="middle" class="tb" style="font-size:12px;">UUUU</text>
+<path d="M235 300 C 235 244, 365 244, 365 300" class="lg" style="stroke-width:3;fill:none"/>
+<text x="300" y="252" text-anchor="middle" class="ts" style="font-size:11.5px;">配對</text>
+<rect x="50" y="254" width="110" height="42" rx="10" class="bv"/><text x="105" y="272.125" text-anchor="middle" class="tb" style="font-size:12.5px">核糖體</text><text x="105" y="286.625" text-anchor="middle" class="ts" style="font-size:10.5px">停在第 1 段</text>
+<rect x="618" y="270" width="150" height="76" rx="10" class="bg"/><text x="693" y="297.9" text-anchor="middle" class="tb" style="font-size:14px">轉錄繼續</text><text x="693" y="312.9" text-anchor="middle" class="ts" style="font-size:11px">2:3 先配對</text><text x="693" y="327.9" text-anchor="middle" class="ts" style="font-size:11px">3:4 就形成不了</text>
+<rect x="14" y="360" width="752" height="34" rx="10" class="bw"/><text x="390" y="381.55" text-anchor="middle" class="tb" style="font-size:13px">感應的是 Trp-tRNA 夠不夠；停掉的是轉錄，不是轉譯</text>
+</svg>

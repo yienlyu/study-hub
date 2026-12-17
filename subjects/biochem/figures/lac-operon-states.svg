@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 440" role="img" aria-label="Lac operon 的四種狀態。葡萄糖高、沒有乳糖：CRP 沒接上，repressor 擋在 operator，不轉錄。葡萄糖低、沒有乳糖：CRP–cAMP 接上，但 repressor 還在，仍不轉錄。葡萄糖高、有乳糖：repressor 離開，CRP 沒接上，低量轉錄。葡萄糖低、有乳糖：repressor 離開，CRP–cAMP 接上，大量轉錄。">
+<defs><marker id="lacope-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="lacope-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="lacope-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="lacope-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="lacope-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">看兩件事：repressor 走了沒（lactose）、CRP 接上沒（glucose）</text>
+<text x="14" y="74" class="tb" style="font-size:12.5px;">Glucose 高・沒有 lactose</text>
+<text x="14" y="92" class="ts" style="font-size:11.5px;">cAMP 低</text>
+<path d="M190 94 L620 94" class="ln" style="stroke-width:2"/>
+<rect x="204" y="82" width="74" height="24" rx="4" class="bx"/>
+<text x="241" y="98" text-anchor="middle" class="ts" style="font-size:11px;">CRP site</text>
+<rect x="282" y="82" width="74" height="24" rx="4" class="bp"/>
+<text x="319" y="98" text-anchor="middle" class="ts" style="font-size:11px;">promoter</text>
+<rect x="360" y="82" width="74" height="24" rx="4" class="bx"/>
+<text x="397" y="98" text-anchor="middle" class="ts" style="font-size:11px;">operator</text>
+<rect x="446" y="82" width="162" height="24" rx="4" class="bp"/>
+<text x="527" y="98" text-anchor="middle" class="ts" style="font-size:11px;">lacZ・lacY・lacA</text>
+<rect x="360" y="48" width="74" height="32" rx="10" class="br"/><text x="397" y="68.025" text-anchor="middle" class="tb" style="font-size:11.5px">repressor</text>
+<rect x="640" y="68" width="126" height="40" rx="10" class="br"/><text x="703" y="92.725" text-anchor="middle" class="tb" style="font-size:13.5px">不轉錄</text>
+<text x="14" y="162" class="tb" style="font-size:12.5px;">Glucose 低・沒有 lactose</text>
+<text x="14" y="180" class="ts" style="font-size:11.5px;">cAMP 高</text>
+<path d="M190 182 L620 182" class="ln" style="stroke-width:2"/>
+<rect x="204" y="170" width="74" height="24" rx="4" class="bx"/>
+<text x="241" y="186" text-anchor="middle" class="ts" style="font-size:11px;">CRP site</text>
+<rect x="282" y="170" width="74" height="24" rx="4" class="bp"/>
+<text x="319" y="186" text-anchor="middle" class="ts" style="font-size:11px;">promoter</text>
+<rect x="360" y="170" width="74" height="24" rx="4" class="bx"/>
+<text x="397" y="186" text-anchor="middle" class="ts" style="font-size:11px;">operator</text>
+<rect x="446" y="170" width="162" height="24" rx="4" class="bp"/>
+<text x="527" y="186" text-anchor="middle" class="ts" style="font-size:11px;">lacZ・lacY・lacA</text>
+<rect x="204" y="136" width="74" height="32" rx="10" class="bg"/><text x="241" y="155.85" text-anchor="middle" class="tb" style="font-size:11px">CRP–cAMP</text>
+<rect x="360" y="136" width="74" height="32" rx="10" class="br"/><text x="397" y="156.025" text-anchor="middle" class="tb" style="font-size:11.5px">repressor</text>
+<rect x="640" y="156" width="126" height="40" rx="10" class="br"/><text x="703" y="180.725" text-anchor="middle" class="tb" style="font-size:13.5px">不轉錄</text>
+<text x="14" y="250" class="tb" style="font-size:12.5px;">Glucose 高・有 lactose</text>
+<text x="14" y="268" class="ts" style="font-size:11.5px;">cAMP 低</text>
+<path d="M190 270 L620 270" class="ln" style="stroke-width:2"/>
+<rect x="204" y="258" width="74" height="24" rx="4" class="bx"/>
+<text x="241" y="274" text-anchor="middle" class="ts" style="font-size:11px;">CRP site</text>
+<rect x="282" y="258" width="74" height="24" rx="4" class="bp"/>
+<text x="319" y="274" text-anchor="middle" class="ts" style="font-size:11px;">promoter</text>
+<rect x="360" y="258" width="74" height="24" rx="4" class="bx"/>
+<text x="397" y="274" text-anchor="middle" class="ts" style="font-size:11px;">operator</text>
+<rect x="446" y="258" width="162" height="24" rx="4" class="bp"/>
+<text x="527" y="274" text-anchor="middle" class="ts" style="font-size:11px;">lacZ・lacY・lacA</text>
+<rect x="282" y="224" width="74" height="32" rx="10" class="bv"/><text x="319" y="244.025" text-anchor="middle" class="tb" style="font-size:11.5px">RNA Pol</text>
+<path d="M446 242 L516 242" class="lg" marker-end="url(#lacope-fg)" style="stroke-width:1.8"/>
+<rect x="640" y="244" width="126" height="40" rx="10" class="bw"/><text x="703" y="268.725" text-anchor="middle" class="tb" style="font-size:13.5px">低量轉錄</text>
+<text x="14" y="338" class="tb" style="font-size:12.5px;">Glucose 低・有 lactose</text>
+<text x="14" y="356" class="ts" style="font-size:11.5px;">cAMP 高</text>
+<path d="M190 358 L620 358" class="ln" style="stroke-width:2"/>
+<rect x="204" y="346" width="74" height="24" rx="4" class="bx"/>
+<text x="241" y="362" text-anchor="middle" class="ts" style="font-size:11px;">CRP site</text>
+<rect x="282" y="346" width="74" height="24" rx="4" class="bp"/>
+<text x="319" y="362" text-anchor="middle" class="ts" style="font-size:11px;">promoter</text>
+<rect x="360" y="346" width="74" height="24" rx="4" class="bx"/>
+<text x="397" y="362" text-anchor="middle" class="ts" style="font-size:11px;">operator</text>
+<rect x="446" y="346" width="162" height="24" rx="4" class="bp"/>
+<text x="527" y="362" text-anchor="middle" class="ts" style="font-size:11px;">lacZ・lacY・lacA</text>
+<rect x="204" y="312" width="74" height="32" rx="10" class="bg"/><text x="241" y="331.85" text-anchor="middle" class="tb" style="font-size:11px">CRP–cAMP</text>
+<rect x="282" y="312" width="74" height="32" rx="10" class="bv"/><text x="319" y="332.025" text-anchor="middle" class="tb" style="font-size:11.5px">RNA Pol</text>
+<path d="M446 330 L606 330" class="lg" marker-end="url(#lacope-fg)" style="stroke-width:4"/>
+<rect x="640" y="332" width="126" height="40" rx="10" class="bg"/><text x="703" y="356.725" text-anchor="middle" class="tb" style="font-size:13.5px">大量轉錄</text>
+<rect x="14" y="394" width="752" height="38" rx="10" class="bv"/><text x="390" y="417.55" text-anchor="middle" class="tb" style="font-size:13px">Repressor 還在，CRP 接上也沒用；兩個條件都對，才會大量轉錄</text>
+</svg>

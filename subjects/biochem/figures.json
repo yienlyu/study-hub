@@ -848,5 +848,25 @@
   ],
   "keywords": "ribonucleotide reductase RNR allosteric regulation activity site substrate specificity site ATP dATP dTTP dGTP NDP UDP CDP GDP ADP",
   "caption": "專一性位點像接力：<strong>dTTP → 還原 GDP</strong>、<strong>dGTP → 還原 ADP</strong>；最後 <strong>dATP</strong> 接到整體開關，把<strong>整個酵素關掉</strong>。"
+ },
+ {
+  "id": "lac-operon-states",
+  "chapter": "ch28",
+  "title": "Lac operon 的四種狀態",
+  "topics": [
+   "Lac operon 與 CRP"
+  ],
+  "keywords": "lac operon lactose glucose cAMP CRP repressor operator promoter allolactose inducer IPTG catabolite repression 乳糖操縱組",
+  "caption": "<strong>Lactose 決定能不能開</strong>（repressor 離開 operator），<strong>glucose 決定開多大</strong>（glucose 低 → cAMP 高 → CRP 接上）。"
+ },
+ {
+  "id": "trp-attenuation",
+  "chapter": "ch28",
+  "title": "Trp operon 的 attenuation：2:3 還是 3:4",
+  "topics": [
+   "Trp operon 與 attenuation"
+  ],
+  "keywords": "trp operon attenuation attenuator leader peptide trpL Trp codon hairpin 2:3 3:4 pair terminator ribosome stall 色胺酸 衰減作用",
+  "caption": "核糖體停在哪裡，決定誰和誰配對：<strong>Trp 多 → 3:4 → 終止</strong>；<strong>Trp 少 → 2:3 → 繼續</strong>。"
  }
 ]
