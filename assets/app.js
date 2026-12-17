@@ -1200,18 +1200,6 @@
       if (e2) throw e2;
       return changed;
     },
-    // 更新通知已讀：登入的人按「知道了」時記一筆，後台可以查誰還沒看。
-    // 資料表還沒建（沒跑新版 schema.sql）時只在 console 提示，不影響網站。
-    // ids 可以是一則或多則（小視窗一次列出好幾則時每則都記）
-    async markNewsSeen(ids = store.get("sh:newsSeen", null)) {
-      ids = [].concat(ids || []).filter(Boolean);
-      if (!this.sb || !this.user || !ids.length) return;
-      const { error } = await this.sb.from("news_seen").upsert(
-        ids.map((news_id) => ({ user_id: this.user.id, news_id })),
-        { onConflict: "user_id,news_id", ignoreDuplicates: true },
-      );
-      if (error) console.warn("news_seen:", error.message);
-    },
     async sync() {
       if (!this.user || this.busy) return;
       this.busy = true;
@@ -1222,7 +1210,6 @@
         await this.flush();
         changed = (await this.pullAttempts()) || changed;
         changed = (await this.syncState()) || changed;
-        this.markNewsSeen().catch(() => {});
         this.lastSync = Date.now();
         store.set("sh:cloud:lastSync", this.lastSync);
         this.status = "";
@@ -11722,7 +11709,7 @@
   // 1. 舊版分頁開著時：每 5 分鐘（分頁在前景時）＋切回分頁時檢查，兩次至少隔 5 分鐘；版本變了就跳小卡提醒「重新整理」。
   //    跳出提醒後仍繼續檢查：又有更新時小卡換成最新一則，並註明「共 N 則更新」。
   // 2. 重新整理後：沒看過的更新（上次已讀那則之後的全部）跳一個小視窗，最多列 5 則，其餘註明則數；
-  //    按「知道了」記為已讀，列出的每一則都記到雲端 news_seen。
+  //    按「知道了」記為已讀，只記在本機（sh:newsSeen），不寫雲端。
   //    → news.json 舊的不要刪，否則上次已讀那則找不到，只會顯示最新一則。
   const News = {
     items: [],
@@ -11849,10 +11836,7 @@
       addEventListener("resize", fade);
       requestAnimationFrame(fade);
       const close = () => {
-        if (this.items[0]) {
-          store.set(this.seenKey, this.items[0].id);
-          Cloud.markNewsSeen(u.map((x) => x.id)).catch(() => {});
-        }
+        if (this.items[0]) store.set(this.seenKey, this.items[0].id);
         el.remove();
         removeEventListener("keydown", esc_);
         removeEventListener("resize", fade);
