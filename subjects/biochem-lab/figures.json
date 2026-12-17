@@ -54,17 +54,6 @@
   "caption": "上膠 <strong>pH 6.8</strong> 讓 glycine 跑最慢、Cl⁻ 最快，把蛋白質<strong>夾成一條線</strong>；下膠 pH 8.8 才依分子量分開，小的跑得遠。"
  },
  {
-  "id": "ion-exchange",
-  "chapter": "purification",
-  "title": "離子交換與 IMAC 怎麼選、怎麼洗",
-  "topics": [
-   "離子交換層析（ion exchange chromatography）",
-   "親和層析與 His-tag／IMAC"
-  ],
-  "keywords": "ion exchange pI cation exchanger anion exchanger CM SP DEAE Q salt gradient IMAC His-tag Ni-NTA imidazole elution",
-  "caption": "<strong>pH < pI 帶正電 → 陽離子交換（樹脂帶負電）</strong>，反之用陰離子交換；His-tag 黏 Ni-NTA，用<strong>高濃度 imidazole</strong> 洗下來。"
- },
- {
   "id": "re-map-2026",
   "chapter": "restriction",
   "title": "今年 RE map test 的圖譜與推導順序",

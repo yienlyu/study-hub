@@ -67,7 +67,7 @@
     },
     {
       "title": "SDS-PAGE（鄭嘉雄）W12–W14",
-      "chapters": ["sds-page", "purification"]
+      "chapters": ["sds-page"]
     }
   ],
   "mock": [
@@ -77,7 +77,7 @@
       "when": "12/17（四）16:10–17:20",
       "until": "2026-12-17T17:20+08:00",
       "minutes": 70,
-      "note": "配分依 I'm@TMU 公告（11/26）：陳顧中 32%、鄭嘉雄 34%、周志銘 34%；題數是參考 114 實驗考古估的。正式考試選擇題劃卡、另有問答題（畫限制酶圖譜、SDS-PAGE 實驗設計），這裡只出選擇題。114 A 班期中考古另考了離子交換、His-tag／Ni-NTA 親和層析（講義沒有），已收進「蛋白質純化與層析概論」並併入鄭老師那一節。",
+      "note": "配分依 I'm@TMU 公告（11/26）：陳顧中 32%、鄭嘉雄 34%、周志銘 34%；題數是參考 114 實驗考古估的。正式考試選擇題劃卡、另有問答題（畫限制酶圖譜、SDS-PAGE 實驗設計），這裡只出選擇題。",
       "sections": [
         {
           "title": "陳顧中：Pipetman、蛋白質定量、膠體過濾",
@@ -95,7 +95,7 @@
           "title": "鄭嘉雄：SDS-PAGE",
           "points": 34,
           "n": 17,
-          "from": ["sds-page", "purification"]
+          "from": ["sds-page"]
         }
       ],
       "newRatio": 0.2
@@ -141,14 +141,6 @@
       "teacher": "鄭嘉雄",
       "week": "W12、W14（11/26、12/10）",
       "slides": true
-    },
-    {
-      "id": "purification",
-      "title": "蛋白質純化與層析概論",
-      "en": "Protein Purification & Chromatography",
-      "teacher": "（講義未收，考古補充）",
-      "week": "考古補充",
-      "slides": false
     }
   ],
   "insights": [
