@@ -2620,7 +2620,7 @@
       `
       <section class="wrap hero">
         <div>
-          <div class="eyebrow"><b>Study Hub</b> · 考前複習工作台</div>
+          <div class="eyebrow"><b>Study Hub</b> · 考前複習工作台${Online.html()}</div>
           <h1 class="display h-xl">讀成<em>直覺</em></h1>
           <p class="lede">內容整理、上課重點、考點分析和互動練習放在同一個地方。每答一題，右邊的培養皿就長出一顆菌落：紫色是答對，粉紅是還要再看的題目。</p>
           <div class="hero-actions">
@@ -10537,6 +10537,65 @@
     );
   }
 
+  // ------------------------------------------------------------ 目前在線人數
+  // 分頁在前景時每 10 分鐘呼叫 online_ping()：回報匿名 ID，同時拿回最近 12 分鐘內有回報的人數。
+  // 不用 Realtime Presence，免得每個訪客都占一條即時連線。資料表與函式見 supabase/schema.sql 第 9 段。
+  const Online = (() => {
+    const EVERY = 10 * 60e3;
+    let n = 0, // 0＝還不知道或查不到，不顯示
+      last = 0,
+      timer = 0,
+      off = false;
+    const text = () => (n ? `目前 ${n} 人在線` : "");
+    const html = () =>
+      `<span class="online" data-online title="最近約 10 分鐘內開著網站的人數"${n ? "" : " hidden"}>${text()}</span>`;
+    const paint = () =>
+      $$("[data-online]").forEach((el) => {
+        el.textContent = text();
+        el.hidden = !n;
+      });
+    // 隨機匿名 ID：同一個瀏覽器的多個分頁共用，只算一人；和帳號、留言板鑰匙無關
+    const id = () => {
+      let k = store.get("sh:online:id", "");
+      if (!/^[0-9a-f]{32}$/.test(k)) {
+        k = [...crypto.getRandomValues(new Uint8Array(16))]
+          .map((b) => b.toString(16).padStart(2, "0"))
+          .join("");
+        store.set("sh:online:id", k);
+      }
+      return k;
+    };
+    async function ping() {
+      clearTimeout(timer);
+      if (off || document.hidden) return;
+      const wait = last + EVERY - Date.now();
+      if (wait > 0) return void (timer = setTimeout(ping, wait));
+      last = Date.now();
+      timer = setTimeout(ping, EVERY);
+      try {
+        await Cloud.ready;
+        if (!Cloud.sb) return;
+        const { data, error } = await Cloud.sb.rpc("online_ping", {
+          p_id: id(),
+        });
+        // 資料庫還沒建這個函式：這次開站就不再問
+        if (error?.code === "PGRST202") off = true;
+        n = error ? 0 : Number(data) || 0;
+      } catch {
+        n = 0;
+      }
+      paint();
+    }
+    return {
+      html,
+      init() {
+        if (!Cloud.on) return;
+        document.addEventListener("visibilitychange", ping);
+        ping();
+      },
+    };
+  })();
+
   // ------------------------------------------------------------ 留言板（點開時用 Realtime Broadcast 即時連線；沒點開時每 10 分鐘查一次有沒有新留言）
   // 資料表與權限見 supabase/schema.sql 第 6 段。任何人可看，登入後可留言、刪自己的。
   const boardTime = (iso) => {
@@ -11113,7 +11172,7 @@
     if (!Cloud.on) return render(emptyState("留言板未啟用"));
     render(
       `<div class="wrap board">
-        <div class="eyebrow" style="padding-top:28px">Board · Live</div>
+        <div class="eyebrow" style="padding-top:28px">Board · Live${Online.html()}</div>
         <h1 class="display h-l" style="margin-top:12px">留言板</h1>
         <p class="lede">心得、提醒、討論、聊天⋯⋯，歡迎來到留言板！新留言會即時出現。</p>
         <div class="card board-main" id="bdRoot"></div>
@@ -11129,7 +11188,7 @@
       `<button type="button" class="bd-fab" id="bdFab" title="留言板" aria-label="留言板" aria-expanded="false" aria-controls="bdPop">${ic("chat")}</button>
       <aside class="card bd-pop" id="bdPop" role="dialog" aria-labelledby="bdH" hidden>
         <header class="mx-pop-head">
-          <div><div class="eyebrow">Board · Live</div><h2 class="display" id="bdH">留言板</h2></div>
+          <div><div class="eyebrow">Board · Live${Online.html()}</div><h2 class="display" id="bdH">留言板</h2></div>
           <span><a class="btn sm ghost" href="#/board" aria-label="開啟完整留言板" title="開啟完整頁面">${ic("arrowUR")}</a><button class="btn sm ghost" type="button" id="bdClose" aria-label="關閉">${ic("x")}</button></span>
         </header>
         <div id="bdPopBody"></div>
@@ -11866,6 +11925,7 @@
     paintAcct();
     Cloud.init();
     watchBoardUnread();
+    Online.init();
     MoodWatch.init();
     PlayLimit.init();
     // 搜尋索引等打開搜尋時才建（openPalette）：建索引要下載所有科目的全部章節，

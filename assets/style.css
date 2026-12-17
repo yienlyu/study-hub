@@ -305,6 +305,27 @@ main#app {
   color: var(--ink);
   font-weight: 600;
 }
+/* 目前在線人數 */
+.online {
+  display: inline-block;
+  margin-left: 12px;
+  white-space: nowrap;
+  letter-spacing: 0.04em;
+  color: var(--good);
+}
+.online[hidden] {
+  display: none;
+}
+.online::before {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+  margin-right: 6px;
+  vertical-align: 2px;
+}
 .display {
   font-family: var(--f-serif);
   font-weight: 400;
