@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 400" role="img" aria-label="Acrylamide 的結構與聚合。Acrylamide 是 CH2=CH–CO–NH2，只有一個碳碳雙鍵，只能接成直鏈。Bis-acrylamide 是兩個 acrylamide 用一個 CH2 接起來，有兩個雙鍵，可以同時接進兩條鏈，是交聯劑。APS 產生自由基，TEMED 催化並傳遞電子，自由基打開雙鍵，一個接一個聚合成長鏈；bis 把長鏈橫向連起來，形成網狀孔洞。T% 越高孔越小，蛋白質跑得越慢。">
+<defs><marker id="acryla-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="acryla-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="acryla-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="acryla-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="acryla-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">① 單體的結構</text>
+<rect x="10" y="32" width="280" height="142" rx="10" class="bp"/>
+<text x="22" y="54" class="tb" style="font-size:12.5px;">Acrylamide（單體，有神經毒性）</text>
+<text x="58" y="113" text-anchor="middle" class="tb tr" style="font-size:14px;">CH₂</text>
+<text x="118" y="113" text-anchor="middle" class="tb tr" style="font-size:14px;">CH</text>
+<text x="174" y="113" text-anchor="middle" class="tb" style="font-size:14px;">C</text>
+<text x="232" y="113" text-anchor="middle" class="tb" style="font-size:14px;">NH₂</text>
+<text x="174" y="76" text-anchor="middle" class="tb" style="font-size:14px;">O</text>
+<path d="M76 105.4 L104 105.4" class="lr" style="stroke-width:2.2"/>
+<path d="M76 110.6 L104 110.6" class="lr" style="stroke-width:2.2"/>
+<path d="M131 108 L165 108" class="ln" style="stroke-width:2.2"/>
+<path d="M183 108 L215 108" class="ln" style="stroke-width:2.2"/>
+<path d="M176.6 81 L176.6 97" class="ln" style="stroke-width:2.2"/>
+<path d="M171.4 81 L171.4 97" class="ln" style="stroke-width:2.2"/>
+<text x="88" y="136" text-anchor="middle" class="tb tr" style="font-size:12px;">1 個 C=C</text>
+<text x="203" y="136" text-anchor="middle" class="ts">amide（醯胺基）</text>
+<text x="150" y="162" text-anchor="middle" class="ts" style="font-size:12px;">只有一個雙鍵 → 只能接成直鏈</text>
+<rect x="10" y="184" width="280" height="162" rx="10" class="bp"/>
+<text x="22" y="206" class="tb" style="font-size:12.5px;">Bis-acrylamide（交聯劑 cross-linker）</text>
+<text x="30" y="262" text-anchor="middle" class="tb tr" style="font-size:11px;">CH₂</text>
+<text x="68" y="262" text-anchor="middle" class="tb tr" style="font-size:11px;">CH</text>
+<text x="97" y="262" text-anchor="middle" class="tb" style="font-size:11px;">C</text>
+<text x="122" y="262" text-anchor="middle" class="tb" style="font-size:11px;">NH</text>
+<text x="153" y="262" text-anchor="middle" class="tb tv" style="font-size:11px;">CH₂</text>
+<text x="184" y="262" text-anchor="middle" class="tb" style="font-size:11px;">NH</text>
+<text x="209" y="262" text-anchor="middle" class="tb" style="font-size:11px;">C</text>
+<text x="236" y="262" text-anchor="middle" class="tb tr" style="font-size:11px;">CH</text>
+<text x="268" y="262" text-anchor="middle" class="tb tr" style="font-size:11px;">CH₂</text>
+<path d="M42 255.4 L59 255.4" class="lr" style="stroke-width:2.2"/>
+<path d="M42 260.6 L59 260.6" class="lr" style="stroke-width:2.2"/>
+<path d="M77 258 L92 258" class="ln" style="stroke-width:2.2"/>
+<path d="M102 258 L113 258" class="ln" style="stroke-width:2.2"/>
+<path d="M131 258 L142 258" class="ln" style="stroke-width:2.2"/>
+<path d="M165 258 L175 258" class="ln" style="stroke-width:2.2"/>
+<path d="M193 258 L204 258" class="ln" style="stroke-width:2.2"/>
+<path d="M214 258 L227 258" class="ln" style="stroke-width:2.2"/>
+<path d="M245 255.4 L257 255.4" class="lr" style="stroke-width:2.2"/>
+<path d="M245 260.6 L257 260.6" class="lr" style="stroke-width:2.2"/>
+<text x="97" y="234" text-anchor="middle" class="tb" style="font-size:11px;">O</text>
+<path d="M99.6 237 L99.6 250" class="ln" style="stroke-width:2.2"/>
+<path d="M94.4 237 L94.4 250" class="ln" style="stroke-width:2.2"/>
+<text x="209" y="234" text-anchor="middle" class="tb" style="font-size:11px;">O</text>
+<path d="M211.6 237 L211.6 250" class="ln" style="stroke-width:2.2"/>
+<path d="M206.4 237 L206.4 250" class="ln" style="stroke-width:2.2"/>
+<text x="50" y="284" text-anchor="middle" class="tb tr" style="font-size:12px;">C=C</text>
+<text x="250" y="284" text-anchor="middle" class="tb tr" style="font-size:12px;">C=C</text>
+<text x="153" y="284" text-anchor="middle" class="ts tv">中間的 CH₂ 當橋</text>
+<text x="150" y="312" text-anchor="middle" class="ts" style="font-size:12px;">＝ 兩個 acrylamide 用 CH₂ 接起來</text>
+<text x="150" y="332" text-anchor="middle" class="ts" style="font-size:12px;">兩個雙鍵 → 可以同時接進兩條鏈</text>
+<path d="M304 30 L304 346" class="lt"/>
+<text x="318" y="20" class="th">② 自由基聚合</text>
+<rect x="318" y="34" width="184" height="50" rx="10" class="br"/><text x="410" y="56.125" text-anchor="middle" class="tb" style="font-size:12.5px">APS</text><text x="410" y="70.625" text-anchor="middle" class="ts" style="font-size:10.5px">產生自由基（SO₄•⁻），啟動聚合</text>
+<rect x="318" y="108" width="184" height="50" rx="10" class="bw"/><text x="410" y="130.125" text-anchor="middle" class="tb" style="font-size:12.5px">TEMED</text><text x="410" y="144.625" text-anchor="middle" class="ts" style="font-size:10.5px">催化劑：傳遞電子、穩定自由基</text>
+<path d="M410 85 L410 106" class="ln" marker-end="url(#acryla-fk)"/>
+<path d="M410 159 L410 180" class="ln" marker-end="url(#acryla-fk)"/>
+<rect x="318" y="182" width="184" height="50" rx="10" class="bp"/><text x="410" y="203.875" text-anchor="middle" class="tb" style="font-size:12.5px">自由基打開 C=C</text><text x="410" y="218.875" text-anchor="middle" class="ts" style="font-size:11px">一個接一個往下接</text>
+<path d="M410 233 L410 254" class="ln" marker-end="url(#acryla-fk)"/>
+<rect x="318" y="256" width="184" height="90" rx="10" class="bv"/>
+<text x="410" y="274" text-anchor="middle" class="tb" style="font-size:12.5px;">Polyacrylamide 直鏈</text>
+<text x="410" y="300" text-anchor="middle" class="tb" style="font-size:14px;">–[ CH₂–CH ]ₙ–</text>
+<path d="M424 305 L424 317" class="ln" style="stroke-width:2.2"/>
+<text x="424" y="330" text-anchor="middle" class="tb" style="font-size:11px;">CONH₂</text>
+<text x="330" y="334" class="ts" style="font-size:10.5px;">雙鍵變單鍵</text>
+<path d="M516 30 L516 346" class="lt"/>
+<text x="530" y="20" class="th">③ Bis 交聯成網，留下孔洞</text>
+<rect x="530" y="34" width="238" height="150" rx="10" class="bx"/>
+<text x="542" y="54" class="tb" style="font-size:12.5px;">T% 低：孔大</text>
+<text x="758" y="54" text-anchor="end" class="ts">上膠 ≈ 4%</text>
+<path d="M546 76 q17.1667 5 34.3333 0 q17.1667 -5 34.3333 0 q17.1667 5 34.3333 0 q17.1667 -5 34.3333 0 q17.1667 5 34.3333 0 q17.1667 -5 34.3333 0" class="ln" style="stroke-width:2.4;fill:none"/>
+<path d="M546 122 q17.1667 5 34.3333 0 q17.1667 -5 34.3333 0 q17.1667 5 34.3333 0 q17.1667 -5 34.3333 0 q17.1667 5 34.3333 0 q17.1667 -5 34.3333 0" class="ln" style="stroke-width:2.4;fill:none"/>
+<path d="M546 168 q17.1667 5 34.3333 0 q17.1667 -5 34.3333 0 q17.1667 5 34.3333 0 q17.1667 -5 34.3333 0 q17.1667 5 34.3333 0 q17.1667 -5 34.3333 0" class="ln" style="stroke-width:2.4;fill:none"/>
+<path d="M580.333 76 L580.333 122" class="lv" style="stroke-width:3"/>
+<path d="M649 76 L649 122" class="lv" style="stroke-width:3"/>
+<path d="M717.667 76 L717.667 122" class="lv" style="stroke-width:3"/>
+<path d="M614.667 122 L614.667 168" class="lv" style="stroke-width:3"/>
+<path d="M683.333 122 L683.333 168" class="lv" style="stroke-width:3"/>
+<path d="M752 122 L752 168" class="lv" style="stroke-width:3"/>
+<rect x="530" y="196" width="238" height="150" rx="10" class="bx"/>
+<text x="542" y="216" class="tb" style="font-size:12.5px;">T% 高：孔小</text>
+<text x="758" y="216" text-anchor="end" class="ts">下膠 ≈ 10%，跑得慢</text>
+<path d="M546 238 q8.58333 5 17.1667 0 q8.58333 -5 17.1667 0 q8.58333 5 17.1667 0 q8.58333 -5 17.1667 0 q8.58333 5 17.1667 0 q8.58333 -5 17.1667 0 q8.58333 5 17.1667 0 q8.58333 -5 17.1667 0 q8.58333 5 17.1667 0 q8.58333 -5 17.1667 0 q8.58333 5 17.1667 0 q8.58333 -5 17.1667 0" class="ln" style="stroke-width:2.4;fill:none"/>
+<path d="M546 261 q8.58333 5 17.1667 0 q8.58333 -5 17.1667 0 q8.58333 5 17.1667 0 q8.58333 -5 17.1667 0 q8.58333 5 17.1667 0 q8.58333 -5 17.1667 0 q8.58333 5 17.1667 0 q8.58333 -5 17.1667 0 q8.58333 5 17.1667 0 q8.58333 -5 17.1667 0 q8.58333 5 17.1667 0 q8.58333 -5 17.1667 0" class="ln" style="stroke-width:2.4;fill:none"/>
+<path d="M546 284 q8.58333 5 17.1667 0 q8.58333 -5 17.1667 0 q8.58333 5 17.1667 0 q8.58333 -5 17.1667 0 q8.58333 5 17.1667 0 q8.58333 -5 17.1667 0 q8.58333 5 17.1667 0 q8.58333 -5 17.1667 0 q8.58333 5 17.1667 0 q8.58333 -5 17.1667 0 q8.58333 5 17.1667 0 q8.58333 -5 17.1667 0" class="ln" style="stroke-width:2.4;fill:none"/>
+<path d="M546 307 q8.58333 5 17.1667 0 q8.58333 -5 17.1667 0 q8.58333 5 17.1667 0 q8.58333 -5 17.1667 0 q8.58333 5 17.1667 0 q8.58333 -5 17.1667 0 q8.58333 5 17.1667 0 q8.58333 -5 17.1667 0 q8.58333 5 17.1667 0 q8.58333 -5 17.1667 0 q8.58333 5 17.1667 0 q8.58333 -5 17.1667 0" class="ln" style="stroke-width:2.4;fill:none"/>
+<path d="M546 330 q8.58333 5 17.1667 0 q8.58333 -5 17.1667 0 q8.58333 5 17.1667 0 q8.58333 -5 17.1667 0 q8.58333 5 17.1667 0 q8.58333 -5 17.1667 0 q8.58333 5 17.1667 0 q8.58333 -5 17.1667 0 q8.58333 5 17.1667 0 q8.58333 -5 17.1667 0 q8.58333 5 17.1667 0 q8.58333 -5 17.1667 0" class="ln" style="stroke-width:2.4;fill:none"/>
+<path d="M563.167 238 L563.167 261" class="lv" style="stroke-width:3"/>
+<path d="M597.5 238 L597.5 261" class="lv" style="stroke-width:3"/>
+<path d="M631.833 238 L631.833 261" class="lv" style="stroke-width:3"/>
+<path d="M666.167 238 L666.167 261" class="lv" style="stroke-width:3"/>
+<path d="M700.5 238 L700.5 261" class="lv" style="stroke-width:3"/>
+<path d="M734.833 238 L734.833 261" class="lv" style="stroke-width:3"/>
+<path d="M580.333 261 L580.333 284" class="lv" style="stroke-width:3"/>
+<path d="M614.667 261 L614.667 284" class="lv" style="stroke-width:3"/>
+<path d="M649 261 L649 284" class="lv" style="stroke-width:3"/>
+<path d="M683.333 261 L683.333 284" class="lv" style="stroke-width:3"/>
+<path d="M717.667 261 L717.667 284" class="lv" style="stroke-width:3"/>
+<path d="M752 261 L752 284" class="lv" style="stroke-width:3"/>
+<path d="M563.167 284 L563.167 307" class="lv" style="stroke-width:3"/>
+<path d="M597.5 284 L597.5 307" class="lv" style="stroke-width:3"/>
+<path d="M631.833 284 L631.833 307" class="lv" style="stroke-width:3"/>
+<path d="M666.167 284 L666.167 307" class="lv" style="stroke-width:3"/>
+<path d="M700.5 284 L700.5 307" class="lv" style="stroke-width:3"/>
+<path d="M734.833 284 L734.833 307" class="lv" style="stroke-width:3"/>
+<path d="M580.333 307 L580.333 330" class="lv" style="stroke-width:3"/>
+<path d="M614.667 307 L614.667 330" class="lv" style="stroke-width:3"/>
+<path d="M649 307 L649 330" class="lv" style="stroke-width:3"/>
+<path d="M683.333 307 L683.333 330" class="lv" style="stroke-width:3"/>
+<path d="M717.667 307 L717.667 330" class="lv" style="stroke-width:3"/>
+<path d="M752 307 L752 330" class="lv" style="stroke-width:3"/>
+<path d="M534 372 L558 372" class="ln" style="stroke-width:2.4"/>
+<text x="564" y="376" class="ts">acrylamide 長鏈</text>
+<path d="M668 372 L692 372" class="lv" style="stroke-width:3"/>
+<text x="698" y="376" class="ts tv">bis 交聯</text>
+<rect x="10" y="356" width="492" height="34" rx="10" class="bw"/><text x="256" y="377.375" text-anchor="middle" class="tb" style="font-size:12.5px">Acrylamide 接成鏈、bis 把鏈連成網；沒有 bis 就不會凝成膠</text>
+</svg>

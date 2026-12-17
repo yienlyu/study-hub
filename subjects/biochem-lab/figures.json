@@ -95,5 +95,15 @@
   ],
   "keywords": "SDS-PAGE molecular weight estimation Rf relative mobility dye front log MW standard curve regression marker kDa",
   "caption": "<strong>Rf＝蛋白質距離 ÷ dye front 距離</strong>；marker 的 <strong>log MW 對 Rf</strong> 是斜率為負的直線；代入後要<strong>取 10 的次方</strong>才是 kDa。圖中數字是筆記的例題，不是今年的實驗數據。"
+ },
+ {
+  "id": "acrylamide-gel",
+  "chapter": "sds-page",
+  "title": "Acrylamide 的結構與聚合成膠",
+  "topics": [
+   "膠的成分"
+  ],
+  "keywords": "acrylamide bis-acrylamide N,N'-methylenebisacrylamide polyacrylamide structure cross-linker APS TEMED free radical polymerization T% pore size 丙烯醯胺 交聯劑 自由基 聚合 孔洞",
+  "caption": "<strong>Acrylamide 一個 C=C</strong>，只能接成直鏈；<strong>bis 有兩個 C=C</strong>，把兩條鏈連起來成網。<strong>APS 給自由基、TEMED 傳電子</strong>。T% 越高孔越小；網狀圖是示意，未按比例。"
  }
 ]
