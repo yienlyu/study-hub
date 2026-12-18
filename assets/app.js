@@ -498,19 +498,6 @@
       content: {},
     });
   }
-  async function loadAllSubjects() {
-    const idx = await loadIndex();
-    return (
-      // 公開科目＋登入帳號有權限的私人科目；subject.json 有 "hidden": true 的不列（只能從上層科目的隱藏入口進去）
-      (
-        await Promise.all(
-          [...idx, ...(await Private.entries())].map((x) =>
-            loadSubject(x.id).catch(() => null),
-          ),
-        )
-      ).filter((s) => s && !s.meta.hidden)
-    );
-  }
   // 首頁、練習區、學習軌跡只需要科目設定與題數：公開科目用 summary.json 的摘要（light：沒有 questions），
   // 已經完整載入過、或摘要裡沒有的科目用完整版
   async function loadPublicLight() {
@@ -1079,7 +1066,7 @@
         const hashed = [...new Uint8Array(buf)]
           .map((b) => b.toString(16).padStart(2, "0"))
           .join("");
-        google.accounts.id.initialize({
+        window.google.accounts.id.initialize({
           client_id: CFG.googleClientId,
           nonce: hashed,
           use_fedcm_for_button: true,
@@ -1108,7 +1095,7 @@
       await this.gsi();
       if (!el.isConnected) return;
       const hit = $(".gsi-hit", el);
-      google.accounts.id.renderButton(hit, {
+      window.google.accounts.id.renderButton(hit, {
         size: "large",
         shape: "pill",
         text: "signin_with",
@@ -1118,7 +1105,7 @@
     },
     async signOut() {
       await this.flush().catch(() => {});
-      if (window.google?.accounts?.id) google.accounts.id.disableAutoSelect();
+      if (window.google?.accounts?.id) window.google.accounts.id.disableAutoSelect();
       await this.sb.auth.signOut();
       this.user = null;
       this.emit();
@@ -2694,7 +2681,7 @@
       `
       <section class="wrap hero">
         <div>
-          <div class="eyebrow"><b>Study Hub</b> · 考前複習工作台${Online.html()}</div>
+          <div class="eyebrow"><b>Study Hub</b> · 考前複習工作台</div>
           <h1 class="display h-xl">讀成<em>直覺</em></h1>
           <p class="lede">內容整理、上課重點、考點分析和互動練習放在同一個地方。每答一題，右邊的培養皿就長出一顆菌落：紫色是答對，粉紅是還要再看的題目。</p>
           <div class="hero-actions">
@@ -2950,7 +2937,7 @@
         <div class="next-up">
           <a class="card next-card feature" href="#/s/${sid}/c/${cont.id}/summary">
             <span class="eyebrow">${ic("book")}${lastC ? "繼續閱讀" : "從這裡開始"}</span>
-            <h3>第 ${cont.idx} 章　${esc(cont.title)}</h3>
+            <h3>第 ${cont.idx} 章\u3000${esc(cont.title)}</h3>
             <p>${esc(cont.en || "")}</p>
             <span class="go">打開內容整理 ${ic("arrowR")}</span></a>
           ${
@@ -6200,7 +6187,6 @@
   }
   function runCBT(subj) {
     const sid = subj.meta.id;
-    const C = subj.meta.cbt;
     const S = store.get(cbtKey(sid), null);
     if (!S || S.ids.some((id) => !subj.qById[id])) {
       store.set(cbtKey(sid), null);
@@ -7887,7 +7873,7 @@
         const x1 = x(a),
           x2 = Math.max(x(b), x1 + 4),
           y = 12 + i * 16,
-          lab = `${k ? `${esc(k)}　` : ""}${labRange(fmt, a, b)}`,
+          lab = `${k ? `${esc(k)}\u3000` : ""}${labRange(fmt, a, b)}`,
           mid = Math.min(Math.max((x1 + x2) / 2, L + 60), W - L - 60);
         return `<line class="span" x1="${x1}" y1="${ay}" x2="${x2}" y2="${ay}"/><line class="drop" x1="${(x1 + x2) / 2}" y1="${y + 2}" x2="${(x1 + x2) / 2}" y2="${ay - 4}"/><text class="v" x="${mid}" y="${y}" text-anchor="middle">${lab}</text>`;
       })
@@ -8848,7 +8834,7 @@
               .filter((t) => lab.taxa[t].group === g)
               .map(
                 (t) =>
-                  `<option value="${t}"${t === cur ? " selected" : ""}>${esc(lab.taxa[t].sci)}　${esc(lab.taxa[t].zh.replace(/（.*$/, ""))}</option>`,
+                  `<option value="${t}"${t === cur ? " selected" : ""}>${esc(lab.taxa[t].sci)}\u3000${esc(lab.taxa[t].zh.replace(/（.*$/, ""))}</option>`,
               )
               .join("")}</optgroup>`,
         )
@@ -9266,7 +9252,7 @@
         })
         .join("")}</div>`;
     const S = { i: 0, res: pool.map(() => null), t0: Date.now() };
-    const done = (r, k) => r && (qt === "cyc" ? r.cyc.ok != null : !!r.marks);
+    const done = (r) => r && (qt === "cyc" ? r.cyc.ok != null : !!r.marks);
     const okOf = (r) =>
       (qt === "cyc" || r.nameOk || r.over) && (!r.cyc || r.cyc.ok !== false);
     const tally = () =>
@@ -9306,14 +9292,14 @@
         return `<div class="lab-cyc${y?.ok === true ? " ok" : y?.ok === false ? " ng" : ""}">
         <p class="lab-cyc-q"><span class="pill line">${qt === "cyc" ? "跑台題" : "生活史"}</span>${esc(c.q)}</p>
         ${optsHTML(c.opts, c.a, y?.shown ? y.pick : null, (v) => inlineMd(esc(v)), "data-cpick")}
-        ${y?.shown ? `<div class="lab-cyc-a"><b>${y.ok ? "答對" : "答案"}</b>　${inlineMd(esc(c.a))}</div>` : ""}
+        ${y?.shown ? `<div class="lab-cyc-a"><b>${y.ok ? "答對" : "答案"}</b>\u3000${inlineMd(esc(c.a))}</div>` : ""}
       </div>`;
       return `<div class="lab-cyc${y?.ok === true ? " ok" : y?.ok === false ? " ng" : ""}">
         <p class="lab-cyc-q"><span class="pill line">${qt === "cyc" ? "跑台題" : "生活史"}</span>${esc(c.q)}</p>
         <label class="lab-row"><span class="sr-only">你的答案</span><input class="input" name="cyc" type="text" autocomplete="off" placeholder="寫下答案（自己對）" value="${esc(y?.typed || "")}"${y?.shown ? " readonly" : ""}></label>
         ${
           y?.shown
-            ? `<div class="lab-cyc-a"><b>答案</b>　${inlineMd(esc(c.a))}</div>
+            ? `<div class="lab-cyc-a"><b>答案</b>\u3000${inlineMd(esc(c.a))}</div>
           <div class="toolbar">${y.ok == null ? `<div class="self-grade"><button class="btn" type="button" data-self="1">${ic("check")}我答對了</button><button class="btn" type="button" data-self="0">${ic("rotate")}沒答對</button></div>` : `<span class="pill ${y.ok ? "good" : "bad"}">${y.ok ? "自評：答對" : "自評：沒答對"}</span><button class="btn ghost sm" type="button" data-self="${y.ok ? 0 : 1}">${ic("rotate")}改判</button>`}</div>`
             : `<div class="toolbar"><button class="btn accent" type="submit">${ic("eye")}看答案<span class="kbd-hint hide-touch"><kbd>Enter</kbd></span></button></div>`
         }
@@ -10102,7 +10088,6 @@
       c2 = Math.max(q(0.5), c1 + 1),
       c3 = Math.max(q(0.75), c2 + 1);
     const lv = (n) => (!n ? 0 : n <= c1 ? 1 : n <= c2 ? 2 : n <= c3 ? 3 : 4);
-    const rng = (a, b) => (a === b ? `${a}` : `${a}–${b}`);
     let cols = "",
       months = "",
       lastM = -1;
@@ -11617,7 +11602,7 @@
         items.push({
           g: "章節",
           icon: "book",
-          t: `${pad2(s.chMap[c.id].idx)}　${c.title}`,
+          t: `${pad2(s.chMap[c.id].idx)}\u3000${c.title}`,
           s: `${c.en || ""} · ${c.teacher || ""}`,
           href: `#/s/${sid}/c/${c.id}/summary`,
           k: `${c.title} ${c.en} ${c.teacher} ${c.id}`,
