@@ -8,43 +8,44 @@
 
 ## 0. 這堂課的地圖 ⭐⭐
 
-| 類別 | 菌 | 關鍵字 |
-|---|---|---|
-| **產孢厭氧 G＋ 桿菌（Clostridium）** | ***C. difficile*** | **抗生素相關腹瀉、偽膜性腸炎、toxin A／B** |
-| | ***C. perfringens*** | **氣性壞疽、alpha toxin（卵磷脂酶）、食物中毒** |
-| | ***C. septicum*** | **非創傷性（內源性）肌壞死、swarming** |
-| | ***C. tetani*** | **破傷風、tetanospasmin（抑制 GABA → 痙攣）** |
-| | ***C. botulinum*** | **肉毒中毒、botulinum toxin（阻止 ACh 釋放 → 麻痺）** |
-| **不產孢厭氧 G＋** | *Actinomyces*／*Cutibacterium acnes* | **硫磺顆粒／青春痘** |
-| **厭氧 G−** | ***Bacteroides fragilis*** | **腹腔／器官膿瘍、metronidazole**（🎙️ **國考超愛考，所有細節都要記**） |
-| | *Porphyromonas gingivalis* | **牙周炎、黑色菌落** |
+| 類別                                 | 菌                                   | 關鍵字                                                                 |
+| ------------------------------------ | ------------------------------------ | ---------------------------------------------------------------------- |
+| **產孢厭氧 G＋ 桿菌（Clostridium）** | **_C. difficile_**                   | **抗生素相關腹瀉、偽膜性腸炎、toxin A／B**                             |
+|                                      | **_C. perfringens_**                 | **氣性壞疽、alpha toxin（卵磷脂酶）、食物中毒**                        |
+|                                      | **_C. septicum_**                    | **非創傷性（內源性）肌壞死、swarming**                                 |
+|                                      | **_C. tetani_**                      | **破傷風、tetanospasmin（抑制 GABA → 痙攣）**                          |
+|                                      | **_C. botulinum_**                   | **肉毒中毒、botulinum toxin（阻止 ACh 釋放 → 麻痺）**                  |
+| **不產孢厭氧 G＋**                   | _Actinomyces_／_Cutibacterium acnes_ | **硫磺顆粒／青春痘**                                                   |
+| **厭氧 G−**                          | **_Bacteroides fragilis_**           | **腹腔／器官膿瘍、metronidazole**（🎙️ **國考超愛考，所有細節都要記**） |
+|                                      | _Porphyromonas gingivalis_           | **牙周炎、黑色菌落**                                                   |
 
-## 1. 梭菌屬（*Clostridium*）總論 ⭐⭐⭐
+## 1. 梭菌屬（_Clostridium_）總論 ⭐⭐⭐
 
 - **絕對厭氧的革蘭氏陽性桿菌，會形成內孢子（endospore）**。
-  - ⚠️ **另一個會產孢的 G＋ 桿菌屬是 *Bacillus*（枯草芽孢桿菌屬）**。
+  - ⚠️ **另一個會產孢的 G＋ 桿菌屬是 _Bacillus_（枯草芽孢桿菌屬）**。
 - **三個共同特性**：
   - **A. 內孢子** → 能在極差的環境中存活，**本身就是毒力因子**；
   - **B. 在營養豐富、缺氧的環境中快速生長**；
   - **C. 大量產生組織溶解毒素（histolytic toxin）、腸毒素（enterotoxin）、神經毒素（neurotoxin）** —— 🔥 **全部都是外毒素（exotoxin），以蛋白質為主**。
-- **歷史上把所有「會產孢的厭氧 G＋ 桿菌」都歸到 *Clostridium***，所以**菌種繁多**。
+- **歷史上把所有「會產孢的厭氧 G＋ 桿菌」都歸到 _Clostridium_**，所以**菌種繁多**。
 - 🎙️ **人體厭氧菌最多的三個部位：腸胃道、牙齦溝槽、皮膚（角質、毛囊）**。
 - **普遍存在於土壤、水、污水**；**也是腸胃道正常菌叢的一部分**（有些還能**調節免疫**）→ 免疫低下時造成**內源性感染（indigenous infection）**。
 - 🎙️ **本章介紹的 4 隻（difficile、perfringens、tetani、botulinum）是高致病性的**，再加上**近年國考常出的 *C. septicum***。
 - 🎙️ **除了這幾隻致病菌，其他梭菌幾乎無法培養出來。**
 - 🎙️ 補充（老師說**參考就好，國考不一定考**）：用 **16S-rRNA 定序**比較不同 strain 的親疏遠近，發現**腸胃道內的 G＋ 菌幾乎都是 *Clostridium*，且可以調節 T cell**。
 
-## 2. *Clostridium difficile*（困難梭狀桿菌）⭐⭐⭐
+## 2. _Clostridium difficile_（困難梭狀桿菌）⭐⭐⭐
 
-- 🎙️ **名字的由來**：當初培養它的人說「**真難養！**」→ *difficile*。
+- 🎙️ **名字的由來**：當初培養它的人說「**真難養！**」→ _difficile_。
 - **大型、桿狀、絕對厭氧**；**生長快**；🔥 **培養基中有「穀倉的氣味」（barnyard smell）**。
 - 🔥 **腸胃道的正常菌叢** → **內源性感染**。
 
 **臨床疾病**
+
 - **抗生素相關腹瀉（antibiotic-associated diarrhea）**
   - 🎙️ **為什麼醫生強制把抗生素吃完？** 要把細菌殺乾淨，否則會養出抗藥性菌。
-  - 🔥 ***C. difficile* 有抗性的抗生素**：**clindamycin、ampicillin、amoxicillin、cephalosporins、fluoroquinolones**。
-  - 這些抗生素**把腸道好菌殺光**，*C. difficile* 就**大量繁殖** → 腹瀉。🎙️ **所以長期吃抗生素後要補充益生菌。**
+  - 🔥 **_C. difficile_ 有抗性的抗生素**：**clindamycin、ampicillin、amoxicillin、cephalosporins、fluoroquinolones**。
+  - 這些抗生素**把腸道好菌殺光**，_C. difficile_ 就**大量繁殖** → 腹瀉。🎙️ **所以長期吃抗生素後要補充益生菌。**
 - **偽膜性腸炎（pseudomembranous colitis）**
   - 腸壁長出**白色的膿（pseudomembrane）**，內容物是**死亡的白血球、上皮細胞與細菌的混合**。
   - **膿的底部是被破壞的上皮屏障**。
@@ -56,6 +57,7 @@
 | **細胞毒素 Toxin B** | **破壞細胞骨架（cytoskeleton）** |
 
 **治療**
+
 - **抗生素**：🔥 **vancomycin 是臨床常用的**；**penicillin 已經沒用**。**容易反覆復發**。
 - **糞菌移植（transplantation of stool，“rePOOPulate”）**
   - 🔥 **順位：先用 vancomycin，連 vancomycin 都無效時才做糞菌移植。**
@@ -64,20 +66,20 @@
   - ⚠️ 🔥 **安全性不是萬無一失**：約 **2020 年** RePOOPulate 公司的一位**自認健康的捐贈者**，糞便中帶有**出血性大腸桿菌（EHEC）**，**移植給三位病人後三人死亡**。
   - 🎙️ **涉及人倫問題，台灣目前不太使用**：腸胃科學會規定**必須在三等親（至多五等親）之內**，而且**病情非常危急時才做**。
 
-## 3. *Clostridium perfringens*（產氣莢膜梭菌）⭐⭐⭐
+## 3. _Clostridium perfringens_（產氣莢膜梭菌）⭐⭐⭐
 
 - **大型、長方形（rectangular）的革蘭氏陽性桿菌**，**有孢子但很少觀察到**。
 - 依「主要致死毒素」分成 **Type A–E 五型**。
 
 **毒素** —— 🎙️ **都是酵素，會分解身體組織造成壞死（necrosis）**
 
-| 毒素 | 重點 |
-|---|---|
+| 毒素                   | 重點                                                                                                                                                                             |
+| ---------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Alpha toxin** ⭐⭐⭐ | 🔥 **存在於全部五型**；**是卵磷脂酶（lecithinase ＝ phospholipase C）可裂解細胞**；造成**大量溶血、血管通透性增加與出血、組織破壞、肝毒性、心肌功能障礙**；🔥 **氣性壞疽的主因** |
-| **Beta toxin** ⭐⭐ | **在細胞膜上形成孔洞 → 細胞死亡**；🔥 **壞死性腸炎（necrotizing enteritis）的壞死性傷害**（🎙️ **去年國考有考**） |
-| Epsilon toxin | **原毒素（protoxin）**，需活化；破壞消化道上皮、增加血管通透性 |
-| Iota toxin | **Type E 產生**；細胞壞死、血管通透性增加 |
-| **Enterotoxin** | 🔥 **主要由 Type A 產生**，**是一種超級抗原（superantigen）**；在**小腸的鹼性環境中、細菌形成孢子時釋出**；**改變腸膜通透性 → 流失水分與離子 → 腹瀉** |
+| **Beta toxin** ⭐⭐    | **在細胞膜上形成孔洞 → 細胞死亡**；🔥 **壞死性腸炎（necrotizing enteritis）的壞死性傷害**（🎙️ **去年國考有考**）                                                                 |
+| Epsilon toxin          | **原毒素（protoxin）**，需活化；破壞消化道上皮、增加血管通透性                                                                                                                   |
+| Iota toxin             | **Type E 產生**；細胞壞死、血管通透性增加                                                                                                                                        |
+| **Enterotoxin**        | 🔥 **主要由 Type A 產生**，**是一種超級抗原（superantigen）**；在**小腸的鹼性環境中、細菌形成孢子時釋出**；**改變腸膜通透性 → 流失水分與離子 → 腹瀉**                            |
 
 - 🎙️ 老師說 **Epsilon、Iota 比較不重要，不記沒關係**。
 
@@ -93,6 +95,7 @@
 **感染途徑**：**經食物進入**，**靠孢子度過有氧的惡劣環境**，到**無氧的腸胃道萌發**。
 
 **臨床表現**
+
 - **軟組織感染**：**蜂窩性組織炎（cellulitis）、化膿性肌炎（suppurative myositis）、肌壞死（myonecrosis）、氣性壞疽**。
   - **氣性壞疽（gas gangrene）**：**發生在創傷部位**；**局部疼痛、腫脹、發熱、皮膚出現褐／黑色斑塊**，可能**伴隨膿液與氣體**。🎙️ **末端循環不良處容易發生（糖尿病患者）**，**常需截肢**。
 - **腸胃炎**
@@ -103,25 +106,26 @@
 **診斷**：**革蘭氏染色 ＋ 厭氧培養 ＋ 臨床表現**；**毒素檢測（ELISA、PCR）**。
 
 **治療** ⭐⭐
+
 - 🔥 **清創（surgical debridement）是厭氧菌治療的第一步** —— **暴露在空氣中讓細菌死掉**；嚴重者**截肢**。
 - **高劑量 penicillin**。
 - **高壓氧治療（hyperbaric oxygen）**：**抑制厭氧菌、促進細胞再生**（🎙️ 也用在車禍損傷）。
 - **軟組織感染死亡率 40–100%**；**食物中毒是自限性的**。
 - **預防困難：沒有疫苗，而且到處都存在。**
 
-## 4. *Clostridium septicum*（敗血梭狀桿菌）⭐⭐
+## 4. _Clostridium septicum_（敗血梭狀桿菌）⭐⭐
 
 - 🎙️ **近年國考多出，所以老師多教這隻。**
-- **與 *C. perfringens* 類似**，但**有環鞭毛（peritrichous flagella）、移動力強**，🎙️ **類似 *Proteus mirabilis* 會 swarming**。
+- **與 _C. perfringens_ 類似**，但**有環鞭毛（peritrichous flagella）、移動力強**，🎙️ **類似 _Proteus mirabilis_ 會 swarming**。
 - 🔥 **是腸胃道正常菌叢** → **內源性、非創傷性（nontraumatic／spontaneous）感染**。
 - **常發生在**：**隱性結腸癌（occult colon cancer）、急性白血病、糖尿病**病人。
-- **Alpha toxin**：⚠️ **是 pore-forming toxin，與 *C. perfringens* 的 alpha toxin 無關**。
+- **Alpha toxin**：⚠️ **是 pore-forming toxin，與 _C. perfringens_ 的 alpha toxin 無關**。
 - **疾病：肌壞死（myonecrosis）／氣性壞疽**
-  - 🔥 **和 *C. perfringens* 的差別就在感染途徑**：***C. septicum* ＝ 內源性（非創傷）**；***C. perfringens* ＝ 外源性（傷口）**。
+  - 🔥 **和 _C. perfringens_ 的差別就在感染途徑**：**_C. septicum_ ＝ 內源性（非創傷）**；**_C. perfringens_ ＝ 外源性（傷口）**。
   - **腸黏膜受損時，靠 swarming 移動到肌肉造成肌壞死**。
   - **致死率極高，發生後 1–2 天內死亡**。
 
-## 5. *Clostridium tetani*（破傷風梭孢桿菌）⭐⭐⭐
+## 5. _Clostridium tetani_（破傷風梭孢桿菌）⭐⭐⭐
 
 - **大型、革蘭氏陽性、桿狀、有孢子、有移動性**。
 - 🔥 **端孢子（terminal spore）→ 外形像雞腿／鼓棒（drumstick）**。
@@ -135,17 +139,19 @@
 | **Tetanospasmin** ⭐⭐⭐ | 🔥 **A-B toxin**、**質體（plasmid）編碼**、**熱不穩定**、**神經毒素**、**作用於 CNS** |
 
 **Tetanospasmin 的作用機制** ⭐⭐⭐
+
 - 神經傳導物質基礎：**acetylcholine（ACh）引發肌肉收縮**；**GABA 是抑制性神經傳導物質，會抑制 ACh**。
 - 🔥 **Tetanospasmin 阻止 GABA 釋放 → ACh 持續釋放 → 持續收縮（痙攣）**。
 - 🔥 **與 botulinum toxin 都是神經毒素，但機制相反**：
 
-| | **Tetanospasmin** | **Botulinum toxin** |
-|---|---|---|
-| 作用 | **阻止 GABA 釋放** | **阻止 ACh 釋放（切 SNARE）** |
-| 作用部位 | **中樞神經（CNS）** | **運動神經末梢（周邊）** |
-| 結果 | **ACh ↑ → 痙攣（spasm）** | **ACh ↓ → 弛緩性麻痺（flaccid paralysis）** |
+|          | **Tetanospasmin**         | **Botulinum toxin**                         |
+| -------- | ------------------------- | ------------------------------------------- |
+| 作用     | **阻止 GABA 釋放**        | **阻止 ACh 釋放（切 SNARE）**               |
+| 作用部位 | **中樞神經（CNS）**       | **運動神經末梢（周邊）**                    |
+| 結果     | **ACh ↑ → 痙攣（spasm）** | **ACh ↓ → 弛緩性麻痺（flaccid paralysis）** |
 
 **臨床表現**
+
 - **全身性破傷風（generalized tetanus）**
   - 🔥 **三大招牌症狀**：**trismus（牙關緊閉，lockjaw）、risus sardonicus（臉部痙笑）、opisthotonos（角弓反張）** —— 🎙️ **角弓反張像大法師**。
   - 另有**流口水、出汗、煩躁**。
@@ -157,6 +163,7 @@
 **診斷**：🔥 **靠臨床症狀（漸進式痙攣）**；**細菌難養、毒素難分離**，🎙️ **臨床上不會這麼做**（只有公衛參考實驗室會做「細菌→毒素→接種小鼠」）。
 
 **治療與預防**
+
 - **傷口清創**。
 - **破傷風疫苗／免疫球蛋白**：🎙️ **神經毒素作用比較久，所以要在發病前趕快打**。
   - **破傷風抗體（人類免疫球蛋白）＝ 被動免疫**；**類毒素（toxoid）疫苗 ＝ 主動免疫**。
@@ -164,14 +171,15 @@
 - **抗生素：metronidazole（治厭氧菌首選）、penicillin**，**臨床較少使用**。
 - **預防：疫苗（DTaP 的 T 就是 tetanus）**。
 
-## 6. *Clostridium botulinum*（肉毒梭孢桿菌）⭐⭐⭐
+## 6. _Clostridium botulinum_（肉毒梭孢桿菌）⭐⭐⭐
 
-- **與 *C. tetani* 類似**：**大型、革蘭氏陽性、桿狀（像鼓棒）、有端孢子、挑剔型厭氧菌**。
-- 🎙️ **比 *C. tetani* 好養一些**。
+- **與 _C. tetani_ 類似**：**大型、革蘭氏陽性、桿狀（像鼓棒）、有端孢子、挑剔型厭氧菌**。
+- 🎙️ **比 _C. tetani_ 好養一些**。
 - **依毒素分 A–G 血清型**；🔥 **造成人類疾病的是 A、B、E、F 四型**。
-  - 另外：**Type E toxin → *C. butyricum***、**Type F → *C. baratii***、**Type G → *C. argentinense***。
+  - 另外：**Type E toxin → _C. butyricum_**、**Type F → _C. baratii_**、**Type G → _C. argentinense_**。
 
 **Botulinum toxin** ⭐⭐⭐
+
 - 🔥 **目前已知最強的生物毒素** —— 🎙️ **一克可以殺死超過一百萬人**，**是潛在的生物恐怖攻擊武器**。
 - 🔥 **A-B toxin**，本質是**蛋白酶（endopeptidase）**。
 - **機制**：**作用於運動神經** → **切斷 ACh 囊泡的接受器（SNARE protein）** → **ACh 無法釋出** → **肌肉無法收縮 → 麻痺**。
@@ -188,15 +196,18 @@
 - **恢復需要神經末梢再生（時間很長）**；**有良好支持性治療（呼吸器）可把死亡率降到 5–10%**。
 
 **診斷**
+
 - **在食物、病人血清、糞便或胃液中偵測毒素**。
 - 🔥 **檢體加熱 80 °C、10 分鐘殺死所有不產孢的細菌，再培養孢子**。
 
 **治療**
+
 - 🔥 **充足的呼吸支持（呼吸器 3–6 個月，等新突觸再生）**。
 - **metronidazole 或 penicillin**。
 - 🔥 **三價肉毒抗毒素（對抗 A、B、E 型）**。
 
 **預防**
+
 - ⚠️ **沒有疫苗** —— 🔥 **毒素中和後不會產生抗體（沒有抗原性）**。
 - **不要給嬰兒吃蜂蜜**。
 - **市售罐頭用高壓蒸氣（autoclave）去除孢子**。
@@ -209,17 +220,17 @@
 - 🎙️ **因為病症輕微又難養，臨床上大部分不需要特別分離、治療、預防** —— 只有上課提到的這幾隻重要。
 - 🎙️ 共筆的厭氧球菌／G＋ 桿菌疾病對照圖：**不常見但國考考過，老師說可以用排除法**。
 
-### 7.1 *Actinomyces*（放線菌）
+### 7.1 _Actinomyces_（放線菌）
 
 > 🎙️ 這節上課跳過（黃老師的章節已講過），詳見「**分枝桿菌、諾卡氏菌與放線菌**」。
 
 - **Actinomycetes 形容外觀呈線狀的細菌（filamentous bacilli）**。
-- **常見於土壤、大部分不致病**，🔥 **是天然抗生素的重要來源（如 *Streptomyces* 鏈黴菌）**。
+- **常見於土壤、大部分不致病**，🔥 **是天然抗生素的重要來源（如 _Streptomyces_ 鏈黴菌）**。
 - **兼性或絕對厭氧的 G＋ 桿菌**；**上呼吸道、腸胃道、女性生殖道的正常菌叢**。
 - **放線菌症（actinomycosis）**：**慢性肉芽腫病灶**；🔥 **膿瘍與竇道中的橘黃色硫磺顆粒（sulfur granules）是診斷的重要依據**。
 - ⚠️ **Actinomycetes（典型 G＋）與 Nocardia（弱抗酸性）都是線狀細菌**。
 
-### 7.2 *Cutibacterium acnes*（痤瘡丙酸桿菌，舊名 *Propionibacterium acnes*）⭐⭐
+### 7.2 _Cutibacterium acnes_（痤瘡丙酸桿菌，舊名 _Propionibacterium acnes_）⭐⭐
 
 > ⚠️ 🎙️ **兩種名字都會出現在考試中。**
 
@@ -230,13 +241,13 @@
 - **治療**
   - **減少皮脂分泌的藥物**。
   - **抗生素：clindamycin、erythromycin**。
-  - 🔥 **過氧化苯（benzoyl peroxide）—— 產生自由基殺死 *C. acnes***，並使角質乾燥、鬆開阻塞的毛囊。
+  - 🔥 **過氧化苯（benzoyl peroxide）—— 產生自由基殺死 _C. acnes_**，並使角質乾燥、鬆開阻塞的毛囊。
   - **嚴重（結節囊腫型）**：**口服 A 酸（isotretinoin）、外用 A 醇**。
     - 🔥 **副作用：高度致畸胎性（teratogenic）→ 懷孕時絕對不可使用**；**發炎性腸道疾病、潰瘍性腸炎**。
 
 ## 8. 革蘭氏陰性厭氧菌 ⭐⭐⭐
 
-### 8.1 *Bacteroides fragilis*（脆弱類桿菌）⭐⭐⭐
+### 8.1 _Bacteroides fragilis_（脆弱類桿菌）⭐⭐⭐
 
 > 🎙️ **鍾老師說國考超愛考，所有細節都要記。**
 
@@ -255,9 +266,9 @@
 - **治療**
   - 🔥 **metronidazole 是治療厭氧菌的首選抗生素**；另有 **carbapenem、β-lactam／β-lactamase 抑制劑合劑**。
   - ⚠️ **對 penicillin 有抗藥性**；**約 25% 菌株對 clindamycin 也抗藥**。
-  - 🎙️ 補充：**有些原蟲（如 *Giardia lamblia*）也用 metronidazole 治療**。
+  - 🎙️ 補充：**有些原蟲（如 _Giardia lamblia_）也用 metronidazole 治療**。
 
-### 8.2 *Porphyromonas gingivalis*（牙齦卟啉單胞菌）⭐⭐
+### 8.2 _Porphyromonas gingivalis_（牙齦卟啉單胞菌）⭐⭐
 
 - 🎙️ **牙齦溝槽是無氧環境，適合厭氧菌生存**；**它喜歡吃蛋白質（asaccharolytic）、會產生鹼性代謝物**。
 - 🔥 **革蘭氏陰性厭氧菌、會產生黑色素 → 在培養基上形成黑色菌落**。
@@ -271,30 +282,30 @@
 - **結構**：**Subunit A ＝ 毒性發揮處，具酵素活性**；**Subunit B ＝ 使毒素與目標結合**。
 - 縮寫：**PA ＝ protective antigen**、**EF ＝ edema factor**、**LF ＝ lethal factor**。
 
-| 毒素 | 菌種 | 機制 | 病症／現象 | 比較 |
-|---|---|---|---|---|
-| **Anthrax toxin（LF＋PA）** | *Bacillus anthracis* | **殺死巨噬細胞** | 細胞死亡 | |
-| **Anthrax toxin（EF＋PA）** | *Bacillus anthracis* | **cAMP ↑** | 局部水腫 | |
-| **Cholera toxin** | *Vibrio cholerae* | **cAMP ↑** | **水瀉** | 類似 LT |
-| **Heat-labile enterotoxin（LT）** | **ETEC** | **cAMP ↑** | **水瀉** | 類似 cholera toxin |
-| **Pertussis toxin** | *Bordetella pertussis* | **cAMP ↑** | **氣管分泌物 ↑、咳嗽** | |
-| **Diphtheria toxin** | *Corynebacterium diphtheriae* | **阻斷 EF-2** | **蛋白質合成 ↓、細胞死亡** | 類似 Pseudomonas exotoxin A |
-| **Pseudomonas exotoxin A** | *Pseudomonas aeruginosa* | **阻斷 EF-2** | 蛋白質合成 ↓、細胞死亡 | 類似 diphtheria toxin |
-| **Shiga toxin** | *Shigella* spp. | **與 60S 結合** | 蛋白質合成 ↓、細胞死亡 | 類似 Shiga-like toxin |
-| **Shiga-like toxin** | **EHEC** | **與 60S 結合** | 蛋白質合成 ↓、細胞死亡 | 類似 Shiga toxin |
-| **Botulinum toxin** | *Clostridium botulinum* | **ACh ↓** | **弛緩性麻痺** | 與 tetanospasmin **相反** |
-| **Tetanospasmin** | *Clostridium tetani* | **GABA ↓、ACh ↑** | **痙攣** | 與 botulinum **相反** |
+| 毒素                              | 菌種                          | 機制              | 病症／現象                 | 比較                        |
+| --------------------------------- | ----------------------------- | ----------------- | -------------------------- | --------------------------- |
+| **Anthrax toxin（LF＋PA）**       | _Bacillus anthracis_          | **殺死巨噬細胞**  | 細胞死亡                   |                             |
+| **Anthrax toxin（EF＋PA）**       | _Bacillus anthracis_          | **cAMP ↑**        | 局部水腫                   |                             |
+| **Cholera toxin**                 | _Vibrio cholerae_             | **cAMP ↑**        | **水瀉**                   | 類似 LT                     |
+| **Heat-labile enterotoxin（LT）** | **ETEC**                      | **cAMP ↑**        | **水瀉**                   | 類似 cholera toxin          |
+| **Pertussis toxin**               | _Bordetella pertussis_        | **cAMP ↑**        | **氣管分泌物 ↑、咳嗽**     |                             |
+| **Diphtheria toxin**              | _Corynebacterium diphtheriae_ | **阻斷 EF-2**     | **蛋白質合成 ↓、細胞死亡** | 類似 Pseudomonas exotoxin A |
+| **Pseudomonas exotoxin A**        | _Pseudomonas aeruginosa_      | **阻斷 EF-2**     | 蛋白質合成 ↓、細胞死亡     | 類似 diphtheria toxin       |
+| **Shiga toxin**                   | _Shigella_ spp.               | **與 60S 結合**   | 蛋白質合成 ↓、細胞死亡     | 類似 Shiga-like toxin       |
+| **Shiga-like toxin**              | **EHEC**                      | **與 60S 結合**   | 蛋白質合成 ↓、細胞死亡     | 類似 Shiga toxin            |
+| **Botulinum toxin**               | _Clostridium botulinum_       | **ACh ↓**         | **弛緩性麻痺**             | 與 tetanospasmin **相反**   |
+| **Tetanospasmin**                 | _Clostridium tetani_          | **GABA ↓、ACh ↑** | **痙攣**                   | 與 botulinum **相反**       |
 
 ## 10. 🔥 以人體為唯一宿主的菌種（老師說會考）⭐⭐⭐
 
-| 分類 | 菌種 |
-|---|---|
-| **革蘭氏陽性桿菌** | ***Corynebacterium diphtheriae*** |
-| **革蘭氏陰性桿菌** | ***Vibrio cholerae*、*Shigella* spp.、*Salmonella typhi*、*Bordetella pertussis*、*Haemophilus influenzae*、*Haemophilus ducreyi*、*Chlamydia trachomatis*** |
-| **革蘭氏陰性球菌** | ***Neisseria meningitidis*、*Neisseria gonorrhoeae*** |
-| **革蘭氏陽性球菌** | ***Streptococcus pneumoniae*、*Streptococcus pyogenes*** |
-| **革蘭氏陰性螺旋菌** | ***Helicobacter pylori*、*Treponema pallidum*** |
-| 其他 | ***Mycobacterium tuberculosis*** |
+| 分類                 | 菌種                                                                                                                                                         |
+| -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **革蘭氏陽性桿菌**   | **_Corynebacterium diphtheriae_**                                                                                                                            |
+| **革蘭氏陰性桿菌**   | **_Vibrio cholerae_、_Shigella_ spp.、_Salmonella typhi_、_Bordetella pertussis_、_Haemophilus influenzae_、_Haemophilus ducreyi_、_Chlamydia trachomatis_** |
+| **革蘭氏陰性球菌**   | **_Neisseria meningitidis_、_Neisseria gonorrhoeae_**                                                                                                        |
+| **革蘭氏陽性球菌**   | **_Streptococcus pneumoniae_、_Streptococcus pyogenes_**                                                                                                     |
+| **革蘭氏陰性螺旋菌** | **_Helicobacter pylori_、_Treponema pallidum_**                                                                                                              |
+| 其他                 | **_Mycobacterium tuberculosis_**                                                                                                                             |
 
 ## 百十二共筆對照
 
@@ -309,7 +320,7 @@
 - **C. acnes**：百十四把**嚴重型（結節囊腫型）的 A 酸治療**與副作用寫得更完整。
 - **B. fragilis 莢膜**：百十二寫「防受到**自體免疫**攻擊」，百十四寫「防受到**免疫細胞的吞噬**攻擊」 —— 🔥 **以百十四／slides 的「抗吞噬（antiphagocytosis）」為準**。
 - **B. fragilis 治療**：百十四補上 **carbapenem 與 β-lactam／β-lactamase 抑制劑**，以及 **25% 菌株對 clindamycin 抗藥**。
-- **人體為唯一宿主的表**：百十四多了 ***Chlamydia trachomatis*、*S. pneumoniae*、*S. pyogenes***。
+- **人體為唯一宿主的表**：百十四多了 **_Chlamydia trachomatis_、_S. pneumoniae_、_S. pyogenes_**。
 
 === slides ===
 
@@ -317,53 +328,53 @@
 
 ## 📑 slides 重點
 
-| 頁次 | 主題 | 重點 |
-|---|---|---|
-| p1–2 | genus *Clostridium* | **（歷史上）會產內孢子的厭氧 G＋ 桿菌**；**土壤、水、污水中普遍存在**；**腸胃道正常菌叢（有些可調節免疫）**；**孢子存活、缺氧快速生長、大量產生組織溶解毒素／腸毒素／神經毒素** |
-| p3–4 | 梭菌疾病總表 | 四隻高致病性菌與對應疾病 |
-| p5 | ***C. difficile*** | **大型厭氧桿菌、生長快、培養基有穀倉味**；**腸道正常菌叢**；**抗生素相關腹瀉、偽膜性腸炎**；**toxin A（enterotoxin）、toxin B（cytotoxin）** |
-| p6 | *C. difficile* 致病 | **Toxin A 吸引嗜中性球、破壞 tight junction**；**Toxin B 破壞細胞骨架** |
-| p7 | *C. difficile* 治療 | **抗生素**（**容易多次復發**）；**糞菌移植 rePOOPulate** |
-| p8 | ***C. perfringens*** | **大型長方形 G＋ 桿菌、孢子少見**；**依主要致死毒素分 A–E 五型**；**Alpha toxin ＝ lecithinase（phospholipase C）、全五型都有、大量溶血／血管通透性／組織破壞／肝毒性／心肌功能障礙**；**Beta toxin → 壞死性腸炎** |
-| p9 | 其他毒素 | **Epsilon（protoxin）**、**Iota（Type E）**、**Enterotoxin（Type A、超級抗原、小腸鹼性環境中產孢時釋出、改變膜通透性）** |
-| p10–11 | 臨床疾病 | **氣性壞疽（gas gangrene）**、**食物中毒**、**壞死性腸炎（pig-bel syndrome；未煮熟豬肉＋地瓜）**、**休克** |
-| p12 | 診斷與治療 | **革蘭氏染色＋厭氧培養**、**腸毒素免疫分析**；**清創／切除＋高劑量 penicillin**、**高壓氧**；**軟組織感染死亡率 40–100%**；**食物中毒自限性**；**預防困難（到處有）** |
-| p13 | ***C. septicum*** | **非創傷性（自發性）肌壞死／氣性壞疽**；**隱性結腸癌、急性白血病、糖尿病**；**腸黏膜受損時 swarming 快速擴散**；**1–2 天內死亡**；**Alpha toxin 是 pore-forming，與 *C. perfringens* 無關** |
-| p14 | ***C. tetani*** | **大型、會動、產孢**；**端孢子、像鼓棒**；**難養、對氧敏感**；**Tetanolysin（類 streptolysin O，被氧氣與血清膽固醇抑制、臨床意義不明）**；**Tetanospasmin（質體編碼、熱不穩定、A-B toxin）** |
-| p15–16 | Tetanospasmin 機制 | **抑制抑制性神經傳導物質 GABA** → ACh 持續釋放 → 痙攣 |
-| p17 | 破傷風 | **全身型：trismus（牙關緊閉）、risus sardonicus（痙笑）、opisthotonos（角弓反張）、流口水、出汗、煩躁**；**自主神經：心律不整、血壓波動、大量出汗、脫水**；**局部型罕見**；**新生兒型（臍帶）死亡率極高** |
-| p18 | 診斷與治療 | **診斷困難（菌難養、毒素難分離）**；**細菌→毒素→小鼠**（僅公衛參考實驗室）；**清創＋penicillin／metronidazole＋人類破傷風免疫球蛋白（被動）**；**類毒素疫苗預防** |
-| p19 | ***C. botulinum*** | **大型、挑剔、產孢、厭氧**；**依毒素 A–G**；**Type E→*C. butyricum*、F→*C. baratii*、G→*C. argentinense***；**人類疾病為 A、B、E、F** |
-| p20 | 毒素機制 | **是一種 endopeptidase**，切 **SNARE** → ACh 無法釋出 |
-| p21 | 肉毒中毒 | **食物型（自製罐頭）：1–3 天 → 視力模糊、瞳孔固定放大、口乾、便秘、腹痛 → 弛緩性麻痺 → 呼吸麻痺**；**恢復需神經末梢再生**；**良好支持治療死亡率 5–10%**；**嬰兒型（蜂蜜、奶粉；嬰兒無健全腸道菌群）**；**傷口型罕見**；**吸入型 ＝ 生物武器、死亡率最高** |
-| p25 | 診斷與治療 | **食物／血清／糞便／胃液中偵測毒素**；**80 °C 加熱 10 分鐘殺死不產孢菌後培養孢子**；**呼吸支持＋metronidazole／penicillin＋三價抗毒素（A、B、E）**；**病後不產生抗體**；**防孢子萌發（酸性 pH 或 ≤ 4 °C）**、**加熱破壞已形成的毒素** |
-| p26–27 | 不產孢厭氧菌 | **皮膚與黏膜的主要菌群**、**挑剔且生長慢**；**臨床上不需特別分離、治療、預防** |
-| p28–29 | *Actinomyces* | **兼性或絕對厭氧 G＋ 桿菌**、**慢性緩慢進展**、**纖細絲狀／菌絲**；**上呼吸道、腸胃道、女性生殖道正常菌叢**；**放線菌症：慢性肉芽腫、膿瘍與竇道中的橘黃色硫磺顆粒（診斷重要依據）**；**頸顏面／胸／腹／骨盆（陰道炎、卵管卵巢膿瘍、輸尿管阻塞）／中樞**；**清創＋長期抗生素** |
-| p30–31 | *P. acnes* | **厭氧但耐氧、catalase (＋)**；**結膜、外耳、口咽、女性生殖道**；**發炎型痤瘡：需要皮脂中的甘油 → 游離脂肪酸 → 發炎 → 嗜中性球酵素破壞毛囊壁 → 化膿 → 膿皰與丘疹**；**減少皮脂、抗生素、benzoyl peroxide（自由基）**；**結節囊腫型 → 口服 A 酸：高度致畸、發炎性腸道疾病、潰瘍性腸炎** |
-| p32 | 厭氧 G− 菌總表 | 人類疾病主要的厭氧 G− 菌與**牙周炎** |
-| p33–34 | ***B. fragilis*** | **大小形狀多形性**、**厭氧培養下比其他菌長得快**；**Bacteroides bile-esculin agar（bile ＋ gentamicin）**；**腸道正常菌叢**；**LPS 內毒素活性低**；**多醣莢膜抗吞噬**；**腸毒素型造成自限性水瀉（heat-labile zinc metalloprotease）**；**胸肺／腹腔／生殖道／皮膚軟組織膿瘍、菌血症**；**抗 penicillin、25% 抗 clindamycin**；**metronidazole、carbapenem、β-lactam＋抑制劑** |
-| p35 | *P. gingivalis* | **G−、產黑色素、asaccharolytic、厭氧**；**快速進展型／成人／全身型青少年牙周炎**；**fimbriae、gingipains、hemagglutinins、LPS**；**纖毛黏附口腔上皮並侵入繁殖** |
-| p37–38 | 附錄 | **神經傳導物質的功能與主要神經傳導物質** |
+| 頁次   | 主題                 | 重點                                                                                                                                                                                                                                                                                                                                                                          |
+| ------ | -------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| p1–2   | genus _Clostridium_  | **（歷史上）會產內孢子的厭氧 G＋ 桿菌**；**土壤、水、污水中普遍存在**；**腸胃道正常菌叢（有些可調節免疫）**；**孢子存活、缺氧快速生長、大量產生組織溶解毒素／腸毒素／神經毒素**                                                                                                                                                                                               |
+| p3–4   | 梭菌疾病總表         | 四隻高致病性菌與對應疾病                                                                                                                                                                                                                                                                                                                                                      |
+| p5     | **_C. difficile_**   | **大型厭氧桿菌、生長快、培養基有穀倉味**；**腸道正常菌叢**；**抗生素相關腹瀉、偽膜性腸炎**；**toxin A（enterotoxin）、toxin B（cytotoxin）**                                                                                                                                                                                                                                  |
+| p6     | _C. difficile_ 致病  | **Toxin A 吸引嗜中性球、破壞 tight junction**；**Toxin B 破壞細胞骨架**                                                                                                                                                                                                                                                                                                       |
+| p7     | _C. difficile_ 治療  | **抗生素**（**容易多次復發**）；**糞菌移植 rePOOPulate**                                                                                                                                                                                                                                                                                                                      |
+| p8     | **_C. perfringens_** | **大型長方形 G＋ 桿菌、孢子少見**；**依主要致死毒素分 A–E 五型**；**Alpha toxin ＝ lecithinase（phospholipase C）、全五型都有、大量溶血／血管通透性／組織破壞／肝毒性／心肌功能障礙**；**Beta toxin → 壞死性腸炎**                                                                                                                                                            |
+| p9     | 其他毒素             | **Epsilon（protoxin）**、**Iota（Type E）**、**Enterotoxin（Type A、超級抗原、小腸鹼性環境中產孢時釋出、改變膜通透性）**                                                                                                                                                                                                                                                      |
+| p10–11 | 臨床疾病             | **氣性壞疽（gas gangrene）**、**食物中毒**、**壞死性腸炎（pig-bel syndrome；未煮熟豬肉＋地瓜）**、**休克**                                                                                                                                                                                                                                                                    |
+| p12    | 診斷與治療           | **革蘭氏染色＋厭氧培養**、**腸毒素免疫分析**；**清創／切除＋高劑量 penicillin**、**高壓氧**；**軟組織感染死亡率 40–100%**；**食物中毒自限性**；**預防困難（到處有）**                                                                                                                                                                                                         |
+| p13    | **_C. septicum_**    | **非創傷性（自發性）肌壞死／氣性壞疽**；**隱性結腸癌、急性白血病、糖尿病**；**腸黏膜受損時 swarming 快速擴散**；**1–2 天內死亡**；**Alpha toxin 是 pore-forming，與 _C. perfringens_ 無關**                                                                                                                                                                                   |
+| p14    | **_C. tetani_**      | **大型、會動、產孢**；**端孢子、像鼓棒**；**難養、對氧敏感**；**Tetanolysin（類 streptolysin O，被氧氣與血清膽固醇抑制、臨床意義不明）**；**Tetanospasmin（質體編碼、熱不穩定、A-B toxin）**                                                                                                                                                                                  |
+| p15–16 | Tetanospasmin 機制   | **抑制抑制性神經傳導物質 GABA** → ACh 持續釋放 → 痙攣                                                                                                                                                                                                                                                                                                                         |
+| p17    | 破傷風               | **全身型：trismus（牙關緊閉）、risus sardonicus（痙笑）、opisthotonos（角弓反張）、流口水、出汗、煩躁**；**自主神經：心律不整、血壓波動、大量出汗、脫水**；**局部型罕見**；**新生兒型（臍帶）死亡率極高**                                                                                                                                                                     |
+| p18    | 診斷與治療           | **診斷困難（菌難養、毒素難分離）**；**細菌→毒素→小鼠**（僅公衛參考實驗室）；**清創＋penicillin／metronidazole＋人類破傷風免疫球蛋白（被動）**；**類毒素疫苗預防**                                                                                                                                                                                                             |
+| p19    | **_C. botulinum_**   | **大型、挑剔、產孢、厭氧**；**依毒素 A–G**；**Type E→*C. butyricum*、F→*C. baratii*、G→*C. argentinense***；**人類疾病為 A、B、E、F**                                                                                                                                                                                                                                         |
+| p20    | 毒素機制             | **是一種 endopeptidase**，切 **SNARE** → ACh 無法釋出                                                                                                                                                                                                                                                                                                                         |
+| p21    | 肉毒中毒             | **食物型（自製罐頭）：1–3 天 → 視力模糊、瞳孔固定放大、口乾、便秘、腹痛 → 弛緩性麻痺 → 呼吸麻痺**；**恢復需神經末梢再生**；**良好支持治療死亡率 5–10%**；**嬰兒型（蜂蜜、奶粉；嬰兒無健全腸道菌群）**；**傷口型罕見**；**吸入型 ＝ 生物武器、死亡率最高**                                                                                                                     |
+| p25    | 診斷與治療           | **食物／血清／糞便／胃液中偵測毒素**；**80 °C 加熱 10 分鐘殺死不產孢菌後培養孢子**；**呼吸支持＋metronidazole／penicillin＋三價抗毒素（A、B、E）**；**病後不產生抗體**；**防孢子萌發（酸性 pH 或 ≤ 4 °C）**、**加熱破壞已形成的毒素**                                                                                                                                         |
+| p26–27 | 不產孢厭氧菌         | **皮膚與黏膜的主要菌群**、**挑剔且生長慢**；**臨床上不需特別分離、治療、預防**                                                                                                                                                                                                                                                                                                |
+| p28–29 | _Actinomyces_        | **兼性或絕對厭氧 G＋ 桿菌**、**慢性緩慢進展**、**纖細絲狀／菌絲**；**上呼吸道、腸胃道、女性生殖道正常菌叢**；**放線菌症：慢性肉芽腫、膿瘍與竇道中的橘黃色硫磺顆粒（診斷重要依據）**；**頸顏面／胸／腹／骨盆（陰道炎、卵管卵巢膿瘍、輸尿管阻塞）／中樞**；**清創＋長期抗生素**                                                                                                 |
+| p30–31 | _P. acnes_           | **厭氧但耐氧、catalase (＋)**；**結膜、外耳、口咽、女性生殖道**；**發炎型痤瘡：需要皮脂中的甘油 → 游離脂肪酸 → 發炎 → 嗜中性球酵素破壞毛囊壁 → 化膿 → 膿皰與丘疹**；**減少皮脂、抗生素、benzoyl peroxide（自由基）**；**結節囊腫型 → 口服 A 酸：高度致畸、發炎性腸道疾病、潰瘍性腸炎**                                                                                        |
+| p32    | 厭氧 G− 菌總表       | 人類疾病主要的厭氧 G− 菌與**牙周炎**                                                                                                                                                                                                                                                                                                                                          |
+| p33–34 | **_B. fragilis_**    | **大小形狀多形性**、**厭氧培養下比其他菌長得快**；**Bacteroides bile-esculin agar（bile ＋ gentamicin）**；**腸道正常菌叢**；**LPS 內毒素活性低**；**多醣莢膜抗吞噬**；**腸毒素型造成自限性水瀉（heat-labile zinc metalloprotease）**；**胸肺／腹腔／生殖道／皮膚軟組織膿瘍、菌血症**；**抗 penicillin、25% 抗 clindamycin**；**metronidazole、carbapenem、β-lactam＋抑制劑** |
+| p35    | _P. gingivalis_      | **G−、產黑色素、asaccharolytic、厭氧**；**快速進展型／成人／全身型青少年牙周炎**；**fimbriae、gingipains、hemagglutinins、LPS**；**纖毛黏附口腔上皮並侵入繁殖**                                                                                                                                                                                                               |
+| p37–38 | 附錄                 | **神經傳導物質的功能與主要神經傳導物質**                                                                                                                                                                                                                                                                                                                                      |
 
 ## 🎙️ 上課錄影重點
 
-> 依今年 **12/4 上課錄影逐字稿（1h05m）**整理。🔥 **老師說「黃字都是國考題」**，以下把她在課堂上明講「這是國考題／我會考」的地方全部標出來。
+> 依今年 12/4 上課錄影逐字稿（1h05m）整理。🔥 **老師說「黃字都是國考題」**，以下把她在課堂上明講「這是國考題／我會考」的地方全部標出來。
 
 ### 開場與總論
 
 - 🎙️ **「這個講義裡面的都是絕對厭氧菌，不管革蘭氏陰性還是陽性，都是絕對厭氧菌 —— 你要記得這個就好了。」**
-- 🎙️ **前後呼應**：**會產孢的革蘭氏陽性菌只有兩屬** —— ***Bacillus*（好氧）與 *Clostridium*（絕對厭氧）**。
-  - 🔥 **「國考會考那種很白痴的題目：『下列何者細菌會有孢子』—— 送分。只有 *Bacillus* 跟 *Clostridium* 才有孢子，其他都沒有。這種送分題不要不會。」**
-- 🎙️ **腸胃道是厭氧環境**，所以腸道的 normal flora／gut microbiome **很大一部分都是 *Clostridium***，但**這些沒辦法做鑑定、也無法分離**，只能用**殘餘下來的「屍體」—— 16S rRNA** 去確認它們真的是 *Clostridium*。
-  - 🎙️ 有一篇 **Science 的 paper**：腸道共生的 *Clostridium* **可以調節 Treg**，雖然比例很小，卻**調節了很重大的免疫反應，尤其是 cancer therapy 的免疫反應**。
+- 🎙️ **前後呼應**：**會產孢的革蘭氏陽性菌只有兩屬** —— **_Bacillus_（好氧）與 _Clostridium_（絕對厭氧）**。
+  - 🔥 **「國考會考那種很白痴的題目：『下列何者細菌會有孢子』—— 送分。只有 _Bacillus_ 跟 _Clostridium_ 才有孢子，其他都沒有。這種送分題不要不會。」**
+- 🎙️ **腸胃道是厭氧環境**，所以腸道的 normal flora／gut microbiome **很大一部分都是 _Clostridium_**，但**這些沒辦法做鑑定、也無法分離**，只能用**殘餘下來的「屍體」—— 16S rRNA** 去確認它們真的是 _Clostridium_。
+  - 🎙️ 有一篇 **Science 的 paper**：腸道共生的 _Clostridium_ **可以調節 Treg**，雖然比例很小，卻**調節了很重大的免疫反應，尤其是 cancer therapy 的免疫反應**。
   - 🎙️ **「想瘦、想美、不要感冒，就是要擁有一肚子好菌」** —— 但這不是今天的範圍。
 - 🎙️ **為什麼要費盡力氣去鑑定這些絕對厭氧菌？「原因沒有其他，就是因為它很毒」** —— 會致病的有**三大特色**：**①一定有 spore（本身就是重要的 virulence factor）②遇到適當（絕對厭氧）環境長得很快、具競爭優勢 ③一定都有毒素**。
 - 🎙️ 課堂問答：**「請問這個毒素是內毒素還是外毒素？」→ 外毒素。「細菌唯一的內毒素是？」→ LPS。** 本章的毒素**全部都是 exotoxin**。
-- 🎙️ **今天講四（五）支**：***difficile*（困難梭狀桿菌）、*perfringens*（產氣梭狀桿菌）、*tetani*（破傷風）、*botulinum*（肉毒）**，加上後來補的 ***septicum***。🎙️ **「你都要記得它們的毒素是什麼。」**
+- 🎙️ **今天講四（五）支**：**_difficile_（困難梭狀桿菌）、_perfringens_（產氣梭狀桿菌）、_tetani_（破傷風）、_botulinum_（肉毒）**，加上後來補的 **_septicum_**。🎙️ **「你都要記得它們的毒素是什麼。」**
 
-### *C. difficile*
+### _C. difficile_
 
-- 🎙️ **名字由來**：課堂問答 →**「不好養」**。**不好養的唯一原因就是絕對厭氧**（🎙️ **「待會我們會講一支更難養的」** ＝ *C. tetani*）。
+- 🎙️ **名字由來**：課堂問答 →**「不好養」**。**不好養的唯一原因就是絕對厭氧**（🎙️ **「待會我們會講一支更難養的」** ＝ _C. tetani_）。
 - 🎙️ **抗生素相關腹瀉的情境**：**亂吃抗生素 → 好菌被殺光 → 它因為「天生對那些抗生素就有耐受性」且長得非常快 → 停藥後第一個長起來 → 偽膜性腸炎**。
   - 🎙️ **「antibiotic-associated diarrhea 和 pseudomembranous colitis 這兩個可以劃等號。」**
   - 🎙️ 老師說造成它的抗生素**「反正就是第一線跟第二線的抗生素，好像是 erythromycin 之類的、clindamycin 好像」**，並說**「大三大四你們就要知道是哪些抗生素造成的」**。
@@ -378,9 +389,9 @@
   - 🎙️ **所以台灣腸胃科學會規定移植必須在三等親（或五等親）之內** —— **「就是爸爸媽媽或兄弟姐妹，移植過去害你死也不會告你這種親屬內」**；**真的快要死的時候才會做**。
   - ⚠️ 🎙️ **不能因為「我想瘦」就去移植別人的瘦瘦菌 —— 現在不行。**
 
-### *C. perfringens*
+### _C. perfringens_
 
-- 🎙️ **看到 *Clostridium* 就要記得它有 spore。**
+- 🎙️ **看到 _Clostridium_ 就要記得它有 spore。**
 - 🎙️ **那張 A–E 分型表怎麼看**：**「就是擁有不同的 toxin 來界定它的 type」** —— A 有 alpha；有 alpha＋beta＋epsilon 是 B；C 是 alpha＋beta……
 - 🔥 🎙️ **「所有的 type 裡面都有 alpha 這個 toxin，它就是一個卵磷脂酶 —— 你只要給我記得這個就好了，我就很開心了。這要記得，這也是國考題。」**
 - 🔥 🎙️ **「擁有 beta 的只有 B 跟 C，這個要稍微記一下，因為這是國考題。」**
@@ -391,7 +402,7 @@
 - 🎙️ **課堂問答：「常在什麼樣的慢性病人身上看到氣性壞疽？」→ 糖尿病**（**末梢循環不良 → 末端厭氧菌滋生**）。**「那怎麼治療？」→ 截肢。**
 - 🎙️ **壞死性腸炎（necrotizing enteritis）**：🎙️ **「肚子一打開就發現腸子都鼓起來了 —— 氣性壞疽在腸胃道裡面。這個大概打開就是關起來了，致死率幾乎百分之百。」**
   - 🎙️ **別名 Pigbel syndrome**（🎙️ 老師說**「我查了，我不知道為什麼它叫 Pigbel」**）。
-  - 🎙️ **新幾內亞**：當地人喜歡**吃不熟的豬肉，還要加地瓜（sweet potato）一起煮**（🎙️ 老師原本說馬鈴薯，當場更正為**地瓜**）；**地瓜會抑制腸胃道殺掉孢子的機制**，加上豬肉不熟 → **「一個很完美的讓 *C. perfringens* 長起來的狀況」**。
+  - 🎙️ **新幾內亞**：當地人喜歡**吃不熟的豬肉，還要加地瓜（sweet potato）一起煮**（🎙️ 老師原本說馬鈴薯，當場更正為**地瓜**）；**地瓜會抑制腸胃道殺掉孢子的機制**，加上豬肉不熟 → **「一個很完美的讓 _C. perfringens_ 長起來的狀況」**。
 - 🔥 🎙️ **治療三件事**：
   1. **「這種外傷型的絕對厭氧菌，第一件事情就是清創。不要忘記，很重要，拜託第一件事情就是清創」** —— 把那個地方破壞掉或截肢；
   2. **抗生素**；
@@ -399,20 +410,20 @@
   - 🎙️ **高壓氧現在的兩個去處：復健科**與**醫美**（🎙️ **「想要漂亮、想要膠原蛋白再生，就把他推進去高壓氧」**）。
 - 🎙️ **沒有疫苗**：🎙️ **「因為到處都有，而且很少人為了食物中毒去開發 vaccine，因為一天到晚食物中毒。」**；**食物中毒本身是自限性的**。
 
-### *C. septicum*
+### _C. septicum_
 
 - 🎙️ **「這只是我後來這幾年才加的，因為它是一個國考題 —— 專門就出了一題出它。」**
-- 🔥 🎙️ **「要跟 *perfringens* 一起記」**：***perfringens* 是外源性（外傷、吃東西）**；***septicum* 是內源性（endogenous）／自發型（spontaneous）的氣性壞疽** —— **「你這個人好好的、沒有外傷，突然有那種要準備截肢的氣性壞疽」**，因為**它住在腸胃道、是 normal flora**。
+- 🔥 🎙️ **「要跟 _perfringens_ 一起記」**：**_perfringens_ 是外源性（外傷、吃東西）**；**_septicum_ 是內源性（endogenous）／自發型（spontaneous）的氣性壞疽** —— **「你這個人好好的、沒有外傷，突然有那種要準備截肢的氣性壞疽」**，因為**它住在腸胃道、是 normal flora**。
 - 🎙️ **常見在**：**腸癌（colon cancer）、急性白血病、糖尿病** —— **「免疫已經低下，還有腸子又破個洞的人」**。
-- 🔥 🎙️ **swarming 要跟 *Proteus* 一起記**：🎙️ **「請問你們上次聽到會 swarming 的細菌是哪一隻？……對，*Proteus*。就是 wiwi, you smell funny, that is swarm 那隻啊。」** —— **它有周鞭毛、鞭毛超多，所以沒辦法在 plate 上形成 colony，會在盤子上游動**。
+- 🔥 🎙️ **swarming 要跟 _Proteus_ 一起記**：🎙️ **「請問你們上次聽到會 swarming 的細菌是哪一隻？……對，_Proteus_。就是 wiwi, you smell funny, that is swarm 那隻啊。」** —— **它有周鞭毛、鞭毛超多，所以沒辦法在 plate 上形成 colony，會在盤子上游動**。
   - ⚠️ 🎙️ 課堂上有人答李斯特菌，老師更正：**「李斯特只是很會動，它是端狀鞭毛、是旋轉」**。
 - 🎙️ **「只要肚子破一個洞，它就會開始到處跑 —— 跑到肌肉裡面產生氣性壞疽，致死率大概就是百分之百，這一兩天內。」**
 - 🔥 🎙️ **「它也有 alpha toxin，不過它的 alpha toxin 跟前面說的那個卵磷脂酶 C 是不同的 —— 它是一種 pore-forming toxin。」**
 
-### *C. tetani*
+### _C. tetani_
 
 - 🎙️ **外型**：**「我是覺得它很像雞腿啊，有沒有很像雞腿？它們就叫做鼓棒狀」** —— **端狀孢子（頭頭的地方就是孢子）**。
-- 🔥 🎙️ **「它是我們今天講的這五隻 *Clostridium* 裡面最難養的 —— 嬌生慣養，它碰到氧氣必死，一定死。」** 所以**通常中破傷風是因為扎到深藏在土裡的釘子**。
+- 🔥 🎙️ **「它是我們今天講的這五隻 _Clostridium_ 裡面最難養的 —— 嬌生慣養，它碰到氧氣必死，一定死。」** 所以**通常中破傷風是因為扎到深藏在土裡的釘子**。
 - 🎙️ **兩個毒素**：
   - **tetanolysin**：🔥 🎙️ **「這個就跳過就算了，不用記 —— 因為臨床重要性不明，它只要碰到 serum、碰到我們的體液它就沒效了，所以我們也不知道它要幹嘛的。」**
   - **tetanospasmin（＝ tetani neurotoxin）**：🔥 **典型的 A-B toxin**，**B binding 到 receptor 把 A 帶進來**，**transfer 是透過神經細胞**。
@@ -431,7 +442,7 @@
 - 🎙️ **治療**：**①清創（暴露氧氣）②抗生素 ③一定要打一劑破傷風（類毒素）疫苗**。
   - ⚠️ 🔥 🎙️ **抗生素是「國考的爭議題」**：**「有一年國考考『下列何者不是破傷風的治療方法』，選項有一個是抗生素，結果那個選項是錯的 —— 可是課本上是說也還是要打抗生素，所以變成爭議題。它可能是想跟你講，打抗生素沒有打疫苗有效。」**
 
-### *C. botulinum*
+### _C. botulinum_
 
 - 🎙️ **A 到 G 型，「你們看看就好」**。
 - 🔥 🎙️ **與破傷風對照**：**「破傷風是抑制 GABA 去抑制 ACh；但 botulinum neurotoxin 比較直接 —— 它就直接抑制 ACh。」** → **肌肉無法收縮（遲緩性麻痺）**。
@@ -450,28 +461,28 @@
 - 🔥🔥 🎙️ **診斷（與破傷風互考，明說是國考題）**：**「botulism 的臨床診斷是去分離『血清（serum／plasma）裡面的毒素』，或是 homemade 罐頭裡面有沒有毒素。」**
   - 🔥 🎙️ **課間小結**：**「不要忘記了 —— 破傷風的診斷是用『症狀診斷』；botulism 的診斷是『血清裡面有沒有毒素』。因為它們兩個都會互考，下面什麼用什麼診斷，選項就有這些，所以這兩個不要混了。」**
 - 🎙️ **治療**：**呼吸器 ＋ 抗生素 ＋ 解毒針（中和抗體）**。
-- 🔥🔥 🎙️ **沒有疫苗的原因（老師特別強調，與 *perfringens* 不同）**：**「沒有疫苗不是因為它到處有哦 —— 是因為這個 neurotoxin 它『天生沒有抗原性』，所以人體本身沒有辦法產生抗體去中和它。」**
+- 🔥🔥 🎙️ **沒有疫苗的原因（老師特別強調，與 _perfringens_ 不同）**：**「沒有疫苗不是因為它到處有哦 —— 是因為這個 neurotoxin 它『天生沒有抗原性』，所以人體本身沒有辦法產生抗體去中和它。」**
 - 🎙️ **預防**：**加熱十分鐘 ＋ 不要給嬰兒吃蜂蜜。**
 
 ### 其他厭氧菌
 
 - 🎙️ **「其他大部分的厭氧菌，臨床上不需要特別的 isolation、治療跟預防 —— 因為需要特別治療和預防的，我們都已經把它給抓出來了。」**
 - 🎙️ **球菌與 G＋ 桿菌那張表「自己看看就好」**，🎙️ **「我每次講自己看看就好，就表示我不會考」** —— 但**國考考了一題**，🎙️ **「我就覺得有點慘絕人寰」**。
-  - 🔥 🎙️ **那題可以用刪去法**：**四個選項有三個是肺部的細菌（TB、pneumonia 之類）還有 *E. coli*，一看就知道是兼性厭氧或好氧** → **答案是那個「你從來沒見過的」—— *Mobiluncus*（陰道的厭氧菌）**。🎙️ **「連我自己都不記得的就是這支。」**
-- 🎙️ ***Actinomyces* 跳過**：🎙️ **「因為我們聽說黃老師有上，我非常開心，因為這跟 TB 一起的，我就不講了 —— 我也不會考。」** **只要記得診斷依據是會產生 abscess、而且有橘黃色顆粒。**
+  - 🔥 🎙️ **那題可以用刪去法**：**四個選項有三個是肺部的細菌（TB、pneumonia 之類）還有 _E. coli_，一看就知道是兼性厭氧或好氧** → **答案是那個「你從來沒見過的」—— _Mobiluncus_（陰道的厭氧菌）**。🎙️ **「連我自己都不記得的就是這支。」**
+- 🎙️ **_Actinomyces_ 跳過**：🎙️ **「因為我們聽說黃老師有上，我非常開心，因為這跟 TB 一起的，我就不講了 —— 我也不會考。」** **只要記得診斷依據是會產生 abscess、而且有橘黃色顆粒。**
 
-### *Cutibacterium acnes*（痘痘菌）
+### _Cutibacterium acnes_（痘痘菌）
 
 - 🎙️ **這是老師自己的研究題目**：**與雙和醫院的皮膚科醫師合作** —— **讓病人貼妙鼻貼拔粉刺，再把粉刺弄到 plate 上培養**，**每個人都有，而且每個人的那一支都不一樣（有些是高毒性的）**；🎙️ **「我們現在就在分為什麼有些人臉上只會造成粉刺、有些人就爛痘，已經知道一些 pattern。有興趣可以來找我做研究。」**
-- 🔥 🎙️ **改名**：**原名 *Propionibacterium acnes*（propioni ＝ 丙酸桿菌）**，**現在改名 *Cutibacterium*（C-U-T-I）**，🎙️ **「你們可以稍微寫一下」**；🎙️ **「你只要記得它尾巴的字就好了 —— acnes，就是痘痘菌。」**
+- 🔥 🎙️ **改名**：**原名 _Propionibacterium acnes_（propioni ＝ 丙酸桿菌）**，**現在改名 _Cutibacterium_（C-U-T-I）**，🎙️ **「你們可以稍微寫一下」**；🎙️ **「你只要記得它尾巴的字就好了 —— acnes，就是痘痘菌。」**
 - 🎙️ **致病**：**喜歡油脂、喜歡 glycerol（皮脂腺裡的油脂）** → **產生 free fatty acid → 發炎 → recruit neutrophil → 破壞細胞 → pus（擠出來白白的那個膿）**。
   - 🎙️ 老師的小鼠實驗：**在耳朵上打痘痘菌、擠出痘痘看裡面含什麼** → **嗜中性白血球放 NET**。
 - 🔥 🎙️ **benzoyl peroxide（過氧化苯）為什麼有效**：**「厭氧菌之所以是厭氧菌、沒辦法暴露在氧氣，就是因為它沒辦法把氧化還原反應產生的 free radical remove 掉 —— 所以你給它一些 free radical，它就會死掉。」**
 - 🎙️ **A 酸**：**「現在女生都是 A 醇，什麼早 C 晚 A」**（**C ＝ 維他命 C、A ＝ A 醇；A 醇代謝到最後是 A 酸**）；**夠嚴重就直接外用或口服 A 酸**。
-  - 🎙️ **口服 A 酸的作用**：**抑制粉刺、縮小皮脂腺 → 抑制 *acnes* 滋生、抑制毛囊發炎**。老師實驗室一位內分泌失調、整臉爛痘的學生吃了 A 酸後**「現在的臉跟雞蛋一樣光滑，真的非常有效」**。
+  - 🎙️ **口服 A 酸的作用**：**抑制粉刺、縮小皮脂腺 → 抑制 _acnes_ 滋生、抑制毛囊發炎**。老師實驗室一位內分泌失調、整臉爛痘的學生吃了 A 酸後**「現在的臉跟雞蛋一樣光滑，真的非常有效」**。
   - ⚠️ 🔥 🎙️ **「但小心一點 —— 它會有高度致畸性，懷孕的婦女不能吃；而且會造成發炎性的 bowel disease，就是會拉肚子（colitis）。」**
 
-### *Bacteroides fragilis*
+### _Bacteroides fragilis_
 
 - 🔥🔥 🎙️ **「這個大概國考十年考了四年，至少。真的我不曉得為什麼這麼會考它。」**；🎙️ **「你們班我會強調這兩支 —— 痘痘菌，還有這支十年考了四次的脆弱類桿菌。」**
 - 🎙️ **它就在期中考那張腸內菌／弧菌／彎曲桿菌的表格最後一條** —— **因為它是絕對厭氧菌，所以放到這一章講**。
@@ -483,10 +494,10 @@
 - 🔥🔥 🎙️ **膿瘍（考過）**：**「它從肚子裡面跑出來以後，就會跑到某個器官 —— 例如 liver、膀胱 —— 用 protease 破壞組織、讓附近的細胞壞死，那它就會躲在裡面，因為它自己製造了一個絕對厭氧環境。」**
   - 🎙️ **國考題：「請問絕對厭氧菌喜歡造成身體哪樣的症狀？」→ abscess（膿瘍）。**
 - 🔥🔥 🎙️ **治療（考過，而且有一年的題目很好笑）**：**metronidazole 是絕對針對厭氧菌的抗生素**。
-  - 🎙️ **「有一年的考試超好笑 ——『請問為什麼可以用 metronidazole 來治療 *B. fragilis* 造成的感染？』答案選項就是『因為它是厭氧菌』。就是這個原因而已。」**
+  - 🎙️ **「有一年的考試超好笑 ——『請問為什麼可以用 metronidazole 來治療 _B. fragilis_ 造成的感染？』答案選項就是『因為它是厭氧菌』。就是這個原因而已。」**
 - 🎙️ **小結老師點名會考的**：**培養基、capsule、那個 enzyme、abscess、怎麼治療 —— 全部都考過。**
 
-### *Porphyromonas gingivalis*
+### _Porphyromonas gingivalis_
 
 - 🎙️ **「這看看就好，因為它是造成牙周炎的，這是牙醫系必備 —— 你們不用記啦。」**（🎙️ 牙醫系則是**必考**。）
 - 🎙️ 還是提了：**會產生黑色素**；**最有名的毒素是 protease ＝ gingipain**；**有纖毛負責黏**、**凝血素**、**LPS**；**會 invade 牙周造成發炎** → **骨頭 resorption（骨蝕現象）→ 牙齒掉下來**。
@@ -497,70 +508,70 @@
 
 ## 🔥 高頻考點
 
-- **梭菌屬共同特徵：絕對厭氧、G＋、產內孢子**；**另一個產孢的 G＋ 桿菌屬是 *Bacillus***。
+- **梭菌屬共同特徵：絕對厭氧、G＋、產內孢子**；**另一個產孢的 G＋ 桿菌屬是 _Bacillus_**。
 - **梭菌的毒素全部是外毒素（蛋白質）**。
-- ***C. difficile*：穀倉味、腸道正常菌叢、抗生素相關腹瀉、偽膜性腸炎、toxin A（吸引嗜中性球、破壞 tight junction）／toxin B（破壞細胞骨架）、vancomycin、糞菌移植**。
-- ⚠️ ***C. difficile* 的 toxin A／B 不是 A-B toxin**。
-- ***C. perfringens*：Alpha toxin ＝ lecithinase（phospholipase C）、五型都有、氣性壞疽主因**。
-- ***C. perfringens* Type A vs Type C**：**A → 氣性壞疽／食物中毒**；**C → 壞死性腸炎（＋Beta toxin）**。
+- **_C. difficile_：穀倉味、腸道正常菌叢、抗生素相關腹瀉、偽膜性腸炎、toxin A（吸引嗜中性球、破壞 tight junction）／toxin B（破壞細胞骨架）、vancomycin、糞菌移植**。
+- ⚠️ **_C. difficile_ 的 toxin A／B 不是 A-B toxin**。
+- **_C. perfringens_：Alpha toxin ＝ lecithinase（phospholipase C）、五型都有、氣性壞疽主因**。
+- **_C. perfringens_ Type A vs Type C**：**A → 氣性壞疽／食物中毒**；**C → 壞死性腸炎（＋Beta toxin）**。
 - **Enterotoxin 是 Type A 產生的超級抗原**。
 - **壞死性腸炎 ＝ pig-bel，未煮熟豬肉＋地瓜，新幾內亞**。
 - **厭氧菌感染治療第一步 ＝ 清創**；**高壓氧**。
-- ***C. septicum*：內源性（非創傷）肌壞死、swarming、隱性結腸癌／白血病／糖尿病、1–2 天內死亡**。
-- ***C. tetani*：端孢子像鼓棒、tetanospasmin 是 A-B toxin、質體編碼、抑制 GABA → 痙攣、作用於 CNS**。
+- **_C. septicum_：內源性（非創傷）肌壞死、swarming、隱性結腸癌／白血病／糖尿病、1–2 天內死亡**。
+- **_C. tetani_：端孢子像鼓棒、tetanospasmin 是 A-B toxin、質體編碼、抑制 GABA → 痙攣、作用於 CNS**。
 - **破傷風三症狀：trismus、risus sardonicus、opisthotonos**；**新生兒型經臍帶**。
 - **Tetanolysin 在人體中沒作用（被氧氣與膽固醇抑制）**。
-- ***C. botulinum*：A–G 型、人類疾病是 A／B／E／F、毒素是 endopeptidase 切 SNARE → ACh 無法釋出 → 弛緩性麻痺**。
+- **_C. botulinum_：A–G 型、人類疾病是 A／B／E／F、毒素是 endopeptidase 切 SNARE → ACh 無法釋出 → 弛緩性麻痺**。
 - **肉毒四種來源：自製罐頭、蜂蜜（嬰兒）、傷口、吸入**；**三價抗毒素 A／B／E**；**沒有疫苗**。
 - **破傷風 vs 肉毒：痙攣 vs 麻痺、GABA vs ACh、CNS vs 周邊運動神經**。
-- ***C. acnes*：耐氧厭氧菌、catalase (＋)、代謝皮脂甘油、benzoyl peroxide 產自由基、A 酸致畸胎**。
-- ***B. fragilis*：絕對厭氧 G−、多形性、bile-esculin agar、多醣莢膜抗吞噬、LPS 活性低、膿瘍、metronidazole、抗 penicillin**。
-- ***P. gingivalis*：黑色菌落、纖毛黏附 → 牙周炎**。
+- **_C. acnes_：耐氧厭氧菌、catalase (＋)、代謝皮脂甘油、benzoyl peroxide 產自由基、A 酸致畸胎**。
+- **_B. fragilis_：絕對厭氧 G−、多形性、bile-esculin agar、多醣莢膜抗吞噬、LPS 活性低、膿瘍、metronidazole、抗 penicillin**。
+- **_P. gingivalis_：黑色菌落、纖毛黏附 → 牙周炎**。
 - 🔥 **A-B toxin 整理表**與🔥 **以人為唯一宿主的菌種表**（老師明說期末會考）。
 
 ## 📝 出題模式
 
-- 「長期使用 clindamycin 後水瀉、大腸鏡見白色偽膜」→ ***C. difficile*（偽膜性腸炎）**。
-- 「培養基出現穀倉（barnyard）氣味的厭氧大桿菌」→ ***C. difficile***。
-- 「車禍傷口腫脹疼痛、皮膚變黑且可摸到氣體」→ ***C. perfringens* 氣性壞疽**；**毒力因子 ＝ alpha toxin（卵磷脂酶）**。
-- 「吃了未煮熟豬肉後腹痛、腹瀉、腸道壞死」→ ***C. perfringens* Type C 壞死性腸炎（Beta toxin）**。
-- 「無外傷史、有結腸癌病史的病人突發肌壞死」→ ***C. septicum***。
-- 「牙關緊閉、臉部痙笑、角弓反張」→ ***C. tetani*（tetanospasmin 抑制 GABA）**。
-- 「吃自製罐頭後視力模糊、瞳孔放大、對稱性下行性弛緩性麻痺」→ ***C. botulinum***。
+- 「長期使用 clindamycin 後水瀉、大腸鏡見白色偽膜」→ **_C. difficile_（偽膜性腸炎）**。
+- 「培養基出現穀倉（barnyard）氣味的厭氧大桿菌」→ **_C. difficile_**。
+- 「車禍傷口腫脹疼痛、皮膚變黑且可摸到氣體」→ **_C. perfringens_ 氣性壞疽**；**毒力因子 ＝ alpha toxin（卵磷脂酶）**。
+- 「吃了未煮熟豬肉後腹痛、腹瀉、腸道壞死」→ **_C. perfringens_ Type C 壞死性腸炎（Beta toxin）**。
+- 「無外傷史、有結腸癌病史的病人突發肌壞死」→ **_C. septicum_**。
+- 「牙關緊閉、臉部痙笑、角弓反張」→ **_C. tetani_（tetanospasmin 抑制 GABA）**。
+- 「吃自製罐頭後視力模糊、瞳孔放大、對稱性下行性弛緩性麻痺」→ **_C. botulinum_**。
 - 「餵食蜂蜜後的嬰兒肌張力低下、便秘」→ **嬰兒型肉毒中毒**。
 - 「哪一種毒素阻止 acetylcholine 釋放？」→ **botulinum toxin**；「**使 acetylcholine 持續釋放？**」→ **tetanospasmin**。
-- 「腹腔手術後出現肝膿瘍，培養出絕對厭氧的 G− 多形性桿菌」→ ***B. fragilis*；用 metronidazole***。
+- 「腹腔手術後出現肝膿瘍，培養出絕對厭氧的 G− 多形性桿菌」→ **_B. fragilis_；用 metronidazole\***。
 - 「哪一隻細菌以人類為唯一宿主？」→ 見總整理表（**C. diphtheriae、V. cholerae、Shigella、S. typhi、B. pertussis、H. influenzae、H. ducreyi、N. meningitidis、N. gonorrhoeae、H. pylori、T. pallidum、M. tuberculosis** 等）。
 
 ## ⚠️ 易混點
 
-| 容易選錯 | 正確 |
-|---|---|
-| ✗ *C. difficile* 的 toxin A 與 toxin B 合起來是一個 A-B toxin | ✓ **是兩個獨立毒素**；**A ＝ 腸毒素（嗜中性球、tight junction）**、**B ＝ 細胞毒素（細胞骨架）** |
-| ✗ *C. difficile* 是外源性感染 | ✓ **腸道正常菌叢 → 內源性**，由**抗生素破壞菌相**引起 |
-| ✗ *C. difficile* 用 penicillin 治療 | ✓ **penicillin 沒用**；**vancomycin（口服）／metronidazole**，嚴重或反覆者**糞菌移植** |
-| ✗ Alpha toxin 只存在某幾型 *C. perfringens* | ✓ **五型全都有**；是**氣性壞疽主因** |
-| ✗ Alpha toxin 是 pore-forming toxin | ✓ ***C. perfringens* 的 alpha toxin 是卵磷脂酶**；**pore-forming 的是 *C. septicum* 的 alpha toxin**（兩者無關） |
-| ✗ 壞死性腸炎是 Type A | ✓ **Type C（alpha ＋ beta toxin）** |
-| ✗ *C. perfringens* 的 enterotoxin 不是超級抗原 | ✓ **是超級抗原**，由 **Type A** 在**產孢時於小腸鹼性環境釋出** |
-| ✗ *C. septicum* 與 *C. perfringens* 的 alpha toxin 相同 | ✓ **完全無關**，機制也不同 |
-| ✗ *C. septicum* 的肌壞死來自外傷 | ✓ **非創傷性、內源性**（腸黏膜受損 → swarming 到肌肉） |
-| ✗ Tetanolysin 是破傷風的主要致病毒素 | ✓ **臨床意義不明**（被氧氣與血清膽固醇抑制）；**致病靠 tetanospasmin** |
-| ✗ Tetanospasmin 直接刺激運動神經放電 | ✓ **是抑制「抑制性」神經傳導物質 GABA 的釋放** |
-| ✗ Tetanospasmin 由染色體基因編碼 | ✓ **質體（plasmid）編碼、熱不穩定** |
-| ✗ 破傷風靠培養或毒素分離來診斷 | ✓ **靠臨床症狀**；菌難養、毒素難分離 |
-| ✗ 破傷風與肉毒的毒素機制相同 | ✓ **相反**：**破傷風 → 痙攣**；**肉毒 → 弛緩性麻痺** |
-| ✗ 肉毒桿菌毒素作用在中樞神經 | ✓ **作用在周邊的運動神經末梢（切 SNARE）**；**tetanospasmin 才作用在 CNS** |
-| ✗ 得過肉毒中毒就有免疫力／有疫苗可打 | ✓ **沒有疫苗**；**毒素中和後不產生抗體（無抗原性）** |
-| ✗ 肉毒抗毒素是四價（A、B、E、F） | ✓ **三價（A、B、E）** |
-| ✗ 嬰兒型肉毒中毒是吃到毒素 | ✓ **吃到孢子**（蜂蜜、奶粉），**在沒有健全腸道菌群的腸道萌發產毒** |
-| ✗ *C. acnes* 是絕對厭氧、碰氧就死 | ✓ **耐氧型厭氧菌**；**catalase (＋) 可去除自由基** |
-| ✗ Benzoyl peroxide 是抗生素 | ✓ **是產生自由基的氧化劑**，並使角質乾燥鬆開毛囊 |
-| ✗ 懷孕時可以用口服 A 酸治療嚴重痘痘 | ✓ **高度致畸胎性，絕對禁用** |
-| ✗ *B. fragilis* 的 LPS 內毒素活性很強 | ✓ **活性較低**；致病靠**莢膜（抗吞噬）與膿瘍形成** |
-| ✗ *B. fragilis* 可用 penicillin | ✓ **有抗藥性**；**首選 metronidazole** |
-| ✗ *B. fragilis* 不能代謝七葉苷 | ✓ **會代謝 esculin、抗 bile** → **bile-esculin agar 篩選** |
-| ✗ 黑色菌落的厭氧 G− 菌是 *B. fragilis* | ✓ **是 *Porphyromonas gingivalis***（產黑色素、造成牙周炎） |
+| 容易選錯                                                      | 正確                                                                                                             |
+| ------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
+| ✗ _C. difficile_ 的 toxin A 與 toxin B 合起來是一個 A-B toxin | ✓ **是兩個獨立毒素**；**A ＝ 腸毒素（嗜中性球、tight junction）**、**B ＝ 細胞毒素（細胞骨架）**                 |
+| ✗ _C. difficile_ 是外源性感染                                 | ✓ **腸道正常菌叢 → 內源性**，由**抗生素破壞菌相**引起                                                            |
+| ✗ _C. difficile_ 用 penicillin 治療                           | ✓ **penicillin 沒用**；**vancomycin（口服）／metronidazole**，嚴重或反覆者**糞菌移植**                           |
+| ✗ Alpha toxin 只存在某幾型 _C. perfringens_                   | ✓ **五型全都有**；是**氣性壞疽主因**                                                                             |
+| ✗ Alpha toxin 是 pore-forming toxin                           | ✓ **_C. perfringens_ 的 alpha toxin 是卵磷脂酶**；**pore-forming 的是 _C. septicum_ 的 alpha toxin**（兩者無關） |
+| ✗ 壞死性腸炎是 Type A                                         | ✓ **Type C（alpha ＋ beta toxin）**                                                                              |
+| ✗ _C. perfringens_ 的 enterotoxin 不是超級抗原                | ✓ **是超級抗原**，由 **Type A** 在**產孢時於小腸鹼性環境釋出**                                                   |
+| ✗ _C. septicum_ 與 _C. perfringens_ 的 alpha toxin 相同       | ✓ **完全無關**，機制也不同                                                                                       |
+| ✗ _C. septicum_ 的肌壞死來自外傷                              | ✓ **非創傷性、內源性**（腸黏膜受損 → swarming 到肌肉）                                                           |
+| ✗ Tetanolysin 是破傷風的主要致病毒素                          | ✓ **臨床意義不明**（被氧氣與血清膽固醇抑制）；**致病靠 tetanospasmin**                                           |
+| ✗ Tetanospasmin 直接刺激運動神經放電                          | ✓ **是抑制「抑制性」神經傳導物質 GABA 的釋放**                                                                   |
+| ✗ Tetanospasmin 由染色體基因編碼                              | ✓ **質體（plasmid）編碼、熱不穩定**                                                                              |
+| ✗ 破傷風靠培養或毒素分離來診斷                                | ✓ **靠臨床症狀**；菌難養、毒素難分離                                                                             |
+| ✗ 破傷風與肉毒的毒素機制相同                                  | ✓ **相反**：**破傷風 → 痙攣**；**肉毒 → 弛緩性麻痺**                                                             |
+| ✗ 肉毒桿菌毒素作用在中樞神經                                  | ✓ **作用在周邊的運動神經末梢（切 SNARE）**；**tetanospasmin 才作用在 CNS**                                       |
+| ✗ 得過肉毒中毒就有免疫力／有疫苗可打                          | ✓ **沒有疫苗**；**毒素中和後不產生抗體（無抗原性）**                                                             |
+| ✗ 肉毒抗毒素是四價（A、B、E、F）                              | ✓ **三價（A、B、E）**                                                                                            |
+| ✗ 嬰兒型肉毒中毒是吃到毒素                                    | ✓ **吃到孢子**（蜂蜜、奶粉），**在沒有健全腸道菌群的腸道萌發產毒**                                               |
+| ✗ _C. acnes_ 是絕對厭氧、碰氧就死                             | ✓ **耐氧型厭氧菌**；**catalase (＋) 可去除自由基**                                                               |
+| ✗ Benzoyl peroxide 是抗生素                                   | ✓ **是產生自由基的氧化劑**，並使角質乾燥鬆開毛囊                                                                 |
+| ✗ 懷孕時可以用口服 A 酸治療嚴重痘痘                           | ✓ **高度致畸胎性，絕對禁用**                                                                                     |
+| ✗ _B. fragilis_ 的 LPS 內毒素活性很強                         | ✓ **活性較低**；致病靠**莢膜（抗吞噬）與膿瘍形成**                                                               |
+| ✗ _B. fragilis_ 可用 penicillin                               | ✓ **有抗藥性**；**首選 metronidazole**                                                                           |
+| ✗ _B. fragilis_ 不能代謝七葉苷                                | ✓ **會代謝 esculin、抗 bile** → **bile-esculin agar 篩選**                                                       |
+| ✗ 黑色菌落的厭氧 G− 菌是 _B. fragilis_                        | ✓ **是 _Porphyromonas gingivalis_**（產黑色素、造成牙周炎）                                                      |
 
 ## 📚 考古題
 
