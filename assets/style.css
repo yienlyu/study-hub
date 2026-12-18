@@ -6574,13 +6574,26 @@ blockquote .math-block {
 }
 .board-meta {
   display: flex;
+  flex-wrap: wrap;
   align-items: baseline;
-  gap: 10px;
+  column-gap: 10px;
   font-size: 0.88rem;
+}
+/* 第二行小字：樓層、時間、已編輯 */
+.board-sub {
+  order: 1;
+  flex-basis: 100%;
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-top: 7px;
+  font-size: 0.75rem;
+  line-height: 1.3;
+  color: var(--ink-3);
 }
 .board-meta time {
   color: var(--ink-3);
-  font-size: 0.78rem;
+  font-size: 0.75rem;
 }
 .board-list p {
   margin: 4px 0 0;
