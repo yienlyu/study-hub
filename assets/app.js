@@ -10901,7 +10901,7 @@
         : "";
       return `<li data-id="${m.id}"${m.floor ? ` data-floor="${m.floor}"` : ""}${mine ? ' class="mine"' : ""}>
         <span class="board-av">${m.avatar ? `<img src="${esc(m.avatar)}" alt="" referrerpolicy="no-referrer" loading="lazy">` : ic("user")}</span>
-        <div><div class="board-meta">${m.floor ? `<span class="board-floor">#${m.floor}</span>` : ""}<b>${esc(m.name || "同學")}</b>${m.guest ? '<span class="board-guest">訪客</span>' : ""}<time datetime="${esc(m.created_at)}" title="${esc(new Date(m.created_at).toLocaleString("zh-TW"))}">${boardTime(m.created_at)}</time>${m.edited_at ? `<span class="board-edited" title="${esc(new Date(m.edited_at).toLocaleString("zh-TW"))} 編輯">已編輯</span>` : ""}${
+        <div><div class="board-meta">${m.floor ? `<span class="board-floor">#${m.floor}</span>` : ""}<b>${esc(m.name || "同學")}</b>${m.admin ? '<span class="board-admin">admin</span>' : ""}${m.guest ? '<span class="board-guest">訪客</span>' : ""}<time datetime="${esc(m.created_at)}" title="${esc(new Date(m.created_at).toLocaleString("zh-TW"))}">${boardTime(m.created_at)}</time>${m.edited_at ? `<span class="board-edited" title="${esc(new Date(m.edited_at).toLocaleString("zh-TW"))} 編輯">已編輯</span>` : ""}${
           editing === m.id
             ? `</div>
         ${quote}<form class="board-edit"><textarea class="input" name="body" maxlength="500" rows="3" required aria-label="編輯留言">${esc(m.body)}</textarea>

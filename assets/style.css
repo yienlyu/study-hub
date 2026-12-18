@@ -6608,6 +6608,14 @@ blockquote .math-block {
   border: 1px solid var(--rule-strong);
   color: var(--ink-3);
 }
+.board-admin {
+  font-size: 0.7rem;
+  padding: 1px 7px;
+  border-radius: 999px;
+  border: 1px solid var(--violet);
+  color: var(--violet);
+  font-weight: 600;
+}
 .board-edited {
   font-size: 0.75rem;
   color: var(--ink-3);
