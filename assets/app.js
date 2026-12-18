@@ -819,7 +819,8 @@
       if (!diff.length) return;
       store.set("sh:addons", now);
       for (const p of diff) delete DB.subjects[p];
-      cmdIndex = cmdIndexP = null;
+      cmdIndex = cmdIndexP = cmdPart = null;
+      cmdGen++;
       // 正在看那一科：重畫，題目才會出現／消失
       const sid = (/^#\/s\/([^/?]+)/.exec(location.hash) || [])[1];
       if (diff.includes(sid)) setTimeout(route, 0);
@@ -854,7 +855,8 @@
     reset() {
       for (const e of this.list || []) delete DB.subjects[e.id];
       this.setAddons([]);
-      cmdIndex = cmdIndexP = null;
+      cmdIndex = cmdIndexP = cmdPart = null;
+      cmdGen++;
       this.list = null;
       this._p = null;
     },
@@ -11335,18 +11337,60 @@
 
   // ------------------------------------------------------------ command palette
   const cmdk = $("#cmdk");
+  // cmdIndex：全部科目都建好的索引；建立途中 cmdPart 是目前已建好的部分（可以先搜），
+  // 每多一科就呼叫 cmdProgress 讓開著的面板重畫
   let cmdIndex = null,
-    cmdIndexP = null;
+    cmdIndexP = null,
+    cmdPart = null,
+    cmdProgress = null,
+    cmdGen = 0; // 登入狀態改變時 +1：舊的建立中索引作廢
   // 面板重複開啟時共用同一個 promise，失敗就清掉讓下次重試
   const buildIndex = () =>
     (cmdIndexP ||= makeIndex().catch((e) => {
       cmdIndexP = null;
       throw e;
     }));
+  // 各科並行載入、各自建索引，載完一科就先放進 cmdPart，不用等最慢的科目（題庫最大的、私人科目）
   async function makeIndex() {
-    const subs = await loadAllSubjects();
-    // 彩蛋：只有搜「遊戲 / 數獨 / 數織 / game…」才會出現
-    const items = [
+    const gen = cmdGen;
+    const head = eggItems();
+    const slots = [];
+    let done = 0,
+      total = 0;
+    const publish = () => {
+      if (gen !== cmdGen) return;
+      cmdPart = { items: head.concat(...slots.filter(Boolean)), done, total };
+      cmdProgress?.();
+    };
+    publish();
+    const run = (ents, base) => {
+      total += ents.length;
+      return Promise.all(
+        ents.map(async (x, i) => {
+          const s = await loadSubject(x.id).catch(() => null);
+          if (s && !s.meta.hidden)
+            slots[base + i] = await subjectItems(s).catch(() => null);
+          done++;
+          publish();
+        }),
+      );
+    };
+    // 公開科目馬上開始；私人科目的名單（要等登入狀態）回來後接在後面
+    const pub = await loadIndex();
+    await Promise.all([
+      run(pub, 0),
+      Private.entries()
+        .catch(() => [])
+        .then((ents) => run(ents, pub.length)),
+    ]);
+    const items = head.concat(...slots.filter(Boolean));
+    if (gen !== cmdGen) return items;
+    cmdPart = null;
+    return (cmdIndex = items);
+  }
+  // 彩蛋：只有搜「遊戲 / 數獨 / 數織 / game…」才會出現
+  function eggItems() {
+    return [
       {
         g: "彩蛋",
         icon: "grid",
@@ -11364,8 +11408,19 @@
         href: `#/play/${g.id}`,
       })),
     ];
-    for (const s of subs) {
-      const sid = s.meta.id;
+  }
+  async function subjectItems(s) {
+    const items = [];
+    const sid = s.meta.id;
+    // 內容檔與速記表、字根表一起抓
+    const [blocks, sheetCards, rootCards] = await Promise.all([
+      Promise.all(
+        s.meta.chapters.map(async (c) => [c, await loadContent(s, c.id)]),
+      ),
+      loadSheet(s),
+      loadSheet(s, "roots"),
+    ]);
+    {
       items.push({
         g: "頁面",
         icon: "home",
@@ -11503,9 +11558,6 @@
                   k: `${f.keywords || ""} ${(f.topics || []).join(" ")}`,
                 },
         );
-      const blocks = await Promise.all(
-        s.meta.chapters.map(async (c) => [c, await loadContent(s, c.id)]),
-      );
       for (const [c, parts] of blocks)
         for (const tab of ["summary", "slides", "exam"]) {
           let sec = "";
@@ -11531,7 +11583,7 @@
             });
           }
         }
-      for (const card of await loadSheet(s))
+      for (const card of sheetCards)
         items.push({
           g: "段落",
           icon: "grid",
@@ -11541,7 +11593,7 @@
           k: mdPlain(card.md).slice(0, 600),
         });
       // 字根表：每一列（字根｜意思｜例字）各是一筆
-      for (const card of await loadSheet(s, "roots"))
+      for (const card of rootCards)
         for (const line of card.md.split("\n")) {
           const cells = line
             .split("|")
@@ -11591,7 +11643,7 @@
             k: `${q.stem} ${(q.options || []).map((o) => o.t).join(" ")}`,
           });
     }
-    return (cmdIndex = items);
+    return items;
   }
   const mdPlain = (t) =>
     String(t || "")
@@ -11624,8 +11676,9 @@
     return h;
   };
   async function openPalette() {
-    // 先開面板，索引還沒好就顯示載入中，建好再重畫
-    let items = cmdIndex || [];
+    // 先開面板，索引還沒好就先搜已建好的科目，每多一科重畫一次
+    const cur = () => cmdIndex || cmdPart?.items || [];
+    let items = cur();
     cmdk.hidden = false;
     cmdk.innerHTML = `<div class="cmdk" role="dialog" aria-modal="true" aria-label="搜尋">
       <div class="cmdk-input">${ic("search")}<input id="cmdkIn" type="text" placeholder="搜尋章節、重點、觀念圖或題目，例如 TLR4、CLIP…" autocomplete="off" role="combobox" aria-expanded="true" aria-controls="cmdkList"><kbd>Esc</kbd></div>
@@ -11700,7 +11753,11 @@
       }
       sel = Math.min(sel, Math.max(0, results.length - 1));
       let lastG = "";
-      list.innerHTML = !cmdIndex
+      const part = !cmdIndex && cmdPart;
+      const more = part
+        ? `<div class="cmdk-group">其他科目載入中（${part.done}／${part.total || "…"}）…</div>`
+        : "";
+      list.innerHTML = !cmdIndex && !items.length
         ? `<div class="cmdk-empty">建立搜尋索引中…</div>`
         : results.length
           ? results
@@ -11710,8 +11767,10 @@
                 lastG = x.g;
                 return `${head}<a class="cmdk-item" href="${x.href}" role="option" id="ci${i}" aria-selected="${i === sel}" data-i="${i}"><span class="ico">${ic(x.icon)}</span><span style="min-width:0"><div class="t">${hl(x.t, terms)}</div><div class="s">${esc(x.s)}</div></span><span class="r">↵</span></a>`;
               })
-              .join("")
-          : `<div class="cmdk-empty">找不到「${esc(input.value)}」。試試英文名稱或中文關鍵字。</div>`;
+              .join("") + more
+          : part
+            ? `<div class="cmdk-empty">已載入的科目裡還沒找到「${esc(input.value)}」，其他科目載入中（${part.done}／${part.total || "…"}）…</div>`
+            : `<div class="cmdk-empty">找不到「${esc(input.value)}」。試試英文名稱或中文關鍵字。</div>`;
       input.setAttribute(
         "aria-activedescendant",
         results.length ? `ci${sel}` : "",
@@ -11766,15 +11825,48 @@
     draw();
     input.focus();
     if (!cmdIndex) {
-      items = await buildIndex();
-      // 等待期間面板可能已關掉或重開
-      if (!cmdk.hidden && input.isConnected) draw();
+      // 每載完一科重畫（最多每 200 ms 一次）；等待期間面板可能已關掉或重開
+      let tm = 0;
+      const redraw = () => {
+        if (cmdk.hidden || !input.isConnected) return;
+        items = cur();
+        draw();
+      };
+      cmdProgress = () => {
+        if (!tm)
+          tm = setTimeout(() => {
+            tm = 0;
+            redraw();
+          }, 200);
+      };
+      buildIndex()
+        .then(() => {
+          clearTimeout(tm);
+          tm = 0;
+          redraw();
+        })
+        .catch(() => {})
+        .finally(() => (cmdProgress = null));
     }
   }
   function closePalette() {
     cmdk.hidden = true;
     cmdk.innerHTML = "";
   }
+  // 搜尋索引預先在背景建好：滑鼠移到搜尋按鈕就開始；桌機在頁面閒置幾秒後也先建
+  // （手機不預先抓，避免沒開搜尋也下載所有科目的題庫）
+  $("#searchBtn").addEventListener("pointerenter", () =>
+    buildIndex().catch(() => {}),
+  );
+  if (!IS_TOUCH)
+    setTimeout(
+      () =>
+        (window.requestIdleCallback || ((f) => setTimeout(f, 0)))(
+          () => buildIndex().catch(() => {}),
+          { timeout: 5000 },
+        ),
+      4000,
+    );
   cmdk.addEventListener("mousedown", (e) => {
     if (e.target === cmdk) closePalette();
   });

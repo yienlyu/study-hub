@@ -988,5 +988,3530 @@
    "蟲卵鑑別"
   ],
   "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "nf-01",
+  "source": "模擬新題",
+  "chapter": "cestodes-pseudo",
+  "type": "mcq",
+  "stem": "【圖題】糞便檢查見下圖蟲卵（×400），約 66 × 44 µm，卵圓、左右對稱，一端有卵蓋（operculum），另一端有小突起。最可能為何者？",
+  "options": [
+   {
+    "k": "A",
+    "t": "Diphyllobothrium latum"
+   },
+   {
+    "k": "B",
+    "t": "Spirometra mansoni（曼氏裂頭絛蟲）"
+   },
+   {
+    "k": "C",
+    "t": "Taenia spp."
+   },
+   {
+    "k": "D",
+    "t": "Hymenolepis diminuta"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "有卵蓋 → 假葉目。D. latum 卵**對稱、頭尾鈍**、末端有小突起；S. mansoni 卵不對稱、頭尾尖，而且人不是它的最終宿主，**人的糞便不會出現曼氏的蟲卵**。Taenia（厚胚膜放射紋）、H. diminuta（荷包蛋、放射紋）都沒有卵蓋。",
+  "topics": [
+   "絛蟲蟲卵",
+   "假葉目"
+  ],
+  "pattern": "選正確／單一概念題",
+  "img": [
+   "figures/questions/nf-pseudo-egg.webp"
+  ]
+ },
+ {
+  "id": "nf-02",
+  "source": "模擬新題",
+  "chapter": "cestodes-pseudo",
+  "type": "mcq",
+  "stem": "【圖題】下圖絛蟲頭節（scolex）呈杏仁形（almond-shaped），背腹各有一條凹陷的溝（箭頭）。關於此目絛蟲，下列何者正確？",
+  "options": [
+   {
+    "k": "A",
+    "t": "頭節有 4 個吸盤與頂突（rostellum）"
+   },
+   {
+    "k": "B",
+    "t": "受孕節片有子宮孔（uterine pore），蟲卵由子宮孔排出"
+   },
+   {
+    "k": "C",
+    "t": "子宮有分支、生殖孔在節片側緣"
+   },
+   {
+    "k": "D",
+    "t": "只需要 1 個中間宿主，或不需要中間宿主"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "圖中是吸溝（bothria）→ **假葉目**（Pseudophyllidea）：有子宮孔、子宮不分支、生殖孔在**腹面中線**、蟲卵有卵蓋、需要 **2 個**中間宿主。A、C、D 都是圓葉目（Cyclophyllidea）的特徵。",
+  "topics": [
+   "假葉目 vs 圓葉目"
+  ],
+  "pattern": "選正確／單一概念題",
+  "img": [
+   "figures/questions/nf-pseudo-scolex.webp"
+  ]
+ },
+ {
+  "id": "nf-03",
+  "source": "模擬新題",
+  "chapter": "cestodes-pseudo",
+  "type": "mcq",
+  "stem": "【圖題】下圖為某假葉目絛蟲的受孕節片（GP），寬約等於長，子宮盤繞成團狀（coiled, globular）。這種絛蟲在人體最常造成的疾病為何？",
+  "options": [
+   {
+    "k": "A",
+    "t": "在小腸長成成蟲，造成維生素 B12 缺乏"
+   },
+   {
+    "k": "B",
+    "t": "幼蟲在皮下、眼、腦移行，造成裂頭蚴症（sparganosis）"
+   },
+   {
+    "k": "C",
+    "t": "腦部囊尾蚴造成癲癇（neurocysticercosis）"
+   },
+   {
+    "k": "D",
+    "t": "肝臟形成包囊（hydatid cyst）"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "子宮**螺旋／團狀** → Spirometra mansoni（D. latum 是玫瑰花瓣分葉狀）。最終宿主是狗、貓；人是第二中間宿主或保幼宿主，幼蟲（plerocercoid / sparganum）在組織移行 → **sparganosis**，治療以手術取出為佳。A 是 D. latum；C 是 T. solium；D 是 E. granulosus。",
+  "topics": [
+   "曼氏裂頭絛蟲"
+  ],
+  "pattern": "選正確／單一概念題",
+  "img": [
+   "figures/questions/nf-pseudo-gp-sm.webp"
+  ]
+ },
+ {
+  "id": "nf-04",
+  "source": "模擬新題",
+  "chapter": "cestodes-pseudo",
+  "type": "mcq",
+  "stem": "【圖題】下圖受孕節片寬大於長（約 2–4 : 1），子宮呈玫瑰花瓣狀（rosette），塞滿深色蟲卵。感染此蟲的病人最可能出現哪一種貧血？",
+  "options": [
+   {
+    "k": "A",
+    "t": "缺鐵性小球性貧血（iron-deficiency anemia）"
+   },
+   {
+    "k": "B",
+    "t": "巨球性（惡性）貧血（megaloblastic / pernicious anemia）"
+   },
+   {
+    "k": "C",
+    "t": "溶血性貧血（hemolytic anemia）"
+   },
+   {
+    "k": "D",
+    "t": "再生不良性貧血（aplastic anemia）"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "玫瑰花瓣狀子宮 → Diphyllobothrium latum。蟲在小腸搶走維生素 **B12** → 巨球性（惡性）貧血。缺鐵性貧血是鉤蟲、鞭蟲、血吸蟲；溶血性貧血是瘧疾、巴貝氏蟲。",
+  "topics": [
+   "廣節裂頭絛蟲",
+   "貧血"
+  ],
+  "pattern": "選正確／單一概念題",
+  "img": [
+   "figures/questions/nf-pseudo-gp-dl.webp"
+  ]
+ },
+ {
+  "id": "nf-05",
+  "source": "模擬新題",
+  "chapter": "cestodes-pseudo",
+  "type": "mcq",
+  "stem": "Which structure is found in both adult and larval cestodes and appears in H&E sections as concentric, basophilic (dark purple-blue) bodies, serving as histological evidence of tapeworm tissue?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Flame cells"
+   },
+   {
+    "k": "B",
+    "t": "Calcareous corpuscles（石灰小體）"
+   },
+   {
+    "k": "C",
+    "t": "Bothria"
+   },
+   {
+    "k": "D",
+    "t": "Microtriches"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "**石灰小體**（calcareous corpuscles，碳酸鈣）在實質組織中，成蟲與幼蟲都有，是絛蟲的特徵構造；病理切片（裂頭蚴症、囊尾蚴症、包蟲症）看到同心圓層狀、嗜鹼性的小體就是絛蟲組織。焰細胞吸蟲也有；吸溝只有假葉目；microthrix 是體表構造。",
+  "topics": [
+   "絛蟲總論"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "nf-06",
+  "source": "模擬新題",
+  "chapter": "cestodes-pseudo",
+  "type": "mcq",
+  "stem": "曼氏裂頭絛蟲（Spirometra mansoni）感染人的途徑，下列何者錯誤？",
+  "options": [
+   {
+    "k": "A",
+    "t": "喝到含 procercoid 劍水蚤（copepod）的生水"
+   },
+   {
+    "k": "B",
+    "t": "生食含 plerocercoid 的蛙肉、蛇肉"
+   },
+   {
+    "k": "C",
+    "t": "以蛙皮、蛇皮敷貼傷口或眼睛"
+   },
+   {
+    "k": "D",
+    "t": "誤食被狗、貓糞便中蟲卵污染的食物"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "假葉目蟲卵要在水中孵出 coracidium、被劍水蚤吃下發育成 procercoid 才有感染力，**蟲卵本身不能感染人**。曼氏的感染期有兩種：**procercoid（喝生水）與 plerocercoid（生食或接觸蛙、蛇）**。",
+  "topics": [
+   "曼氏裂頭絛蟲",
+   "感染途徑"
+  ],
+  "pattern": "選錯誤／EXCEPT 題"
+ },
+ {
+  "id": "nf-07",
+  "source": "模擬新題",
+  "chapter": "cestodes-pseudo",
+  "type": "mcq",
+  "stem": "Which is the correct developmental sequence of Diphyllobothrium latum after the egg hatches in water?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Coracidium → procercoid (copepod) → plerocercoid (freshwater fish)"
+   },
+   {
+    "k": "B",
+    "t": "Oncosphere → cysticercoid (beetle) → cysticercus (pig)"
+   },
+   {
+    "k": "C",
+    "t": "Procercoid (fish) → coracidium (copepod) → plerocercoid (human)"
+   },
+   {
+    "k": "D",
+    "t": "Coracidium → plerocercoid (copepod) → procercoid (fish)"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "卵在水中孵出有纖毛的 **coracidium** → 被劍水蚤（第一中間宿主）吃下成 **procercoid（L1）** → 淡水魚（第二中間宿主）吃下劍水蚤，在肌肉成 **plerocercoid（L2）** → 人生食魚，在小腸長成成蟲。",
+  "topics": [
+   "廣節裂頭絛蟲",
+   "生活史"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "nf-08",
+  "source": "模擬新題",
+  "chapter": "cestodes-pseudo",
+  "type": "mcq",
+  "stem": "關於絛蟲的脫節（apolysis），下列何者正確？",
+  "options": [
+   {
+    "k": "A",
+    "t": "假葉目為 apolytic，受孕節片整段脫落後才釋出蟲卵"
+   },
+   {
+    "k": "B",
+    "t": "假葉目為 anapolytic，蟲卵隨時由子宮孔排出，老化的受孕節片多在腸道內崩解"
+   },
+   {
+    "k": "C",
+    "t": "圓葉目有子宮孔，因此受孕節片不脫落"
+   },
+   {
+    "k": "D",
+    "t": "圓葉目蟲卵有卵蓋，會孵出有纖毛的幼蟲"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "假葉目有子宮孔 → **anapolytic（假脫節）**，蟲卵從子宮孔排出。圓葉目**沒有子宮孔** → **apolytic（真脫節）**，GP 要整段脫落；圓葉目蟲卵無卵蓋、不孵出纖毛幼蟲。",
+  "topics": [
+   "假葉目 vs 圓葉目"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "nf-09",
+  "source": "模擬新題",
+  "chapter": "cestodes-pseudo",
+  "type": "mcq",
+  "stem": "一名常吃自製生鮭魚的病人，糞便檢出有卵蓋、兩端鈍圓的蟲卵。下列處置最合適？",
+  "options": [
+   {
+    "k": "A",
+    "t": "Praziquantel 加瀉藥，並確認頭節（scolex）已排出"
+   },
+   {
+    "k": "B",
+    "t": "Metronidazole 7 天"
+   },
+   {
+    "k": "C",
+    "t": "手術切除蟲體所在的組織"
+   },
+   {
+    "k": "D",
+    "t": "Albendazole 併用類固醇 30 天"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "D. latum：**praziquantel ＋ 瀉藥**把蟲排出，必要時以內視鏡夾出；一定要確認**頭節**排出，頭節或頸部殘留會再長。手術取出是曼氏裂頭蚴症；albendazole＋類固醇是腦部囊尾蚴症。",
+  "topics": [
+   "廣節裂頭絛蟲",
+   "治療"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "nf-10",
+  "source": "模擬新題",
+  "chapter": "cestodes-cyclo",
+  "type": "mcq",
+  "stem": "A 35-year-old man presents with new-onset seizures. Brain CT shows multiple small cystic lesions, some containing an eccentric dot (scolex). Which stage of which parasite did he ingest to acquire this disease?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Cysticerci of Taenia saginata in undercooked beef"
+   },
+   {
+    "k": "B",
+    "t": "Eggs of Taenia solium"
+   },
+   {
+    "k": "C",
+    "t": "Cysticerci of Taenia solium in undercooked pork"
+   },
+   {
+    "k": "D",
+    "t": "Eggs of Taenia saginata"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "腦部囊尾蚴症（neurocysticercosis, NCC）是吃到 **T. solium 蟲卵**（人當中間宿主），最常見症狀是**癲癇**。吃含囊尾蚴的豬肉只會在腸道長成成蟲（taeniasis）。T. saginata 不會造成囊尾蚴症。",
+  "topics": [
+   "豬肉絛蟲",
+   "囊尾蚴症"
+  ],
+  "pattern": "臨床情境題"
+ },
+ {
+  "id": "nf-11",
+  "source": "模擬新題",
+  "chapter": "cestodes-cyclo",
+  "type": "mcq",
+  "stem": "Which cestode can complete its entire life cycle within a single human host, without an intermediate host?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Hymenolepis diminuta"
+   },
+   {
+    "k": "B",
+    "t": "Hymenolepis nana"
+   },
+   {
+    "k": "C",
+    "t": "Dipylidium caninum"
+   },
+   {
+    "k": "D",
+    "t": "Echinococcus granulosus"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "**H. nana** 吃到蟲卵即可感染（卵在腸道孵化、鑽入絨毛發育成 cysticercoid，再回腸腔長成成蟲），可**自體感染**；也可經甲蟲。H. diminuta 一定要甲蟲；D. caninum 要跳蚤；E. granulosus 要以人或羊為中間宿主、狗為終宿主。",
+  "topics": [
+   "短小包膜絛蟲"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "nf-12",
+  "source": "模擬新題",
+  "chapter": "cestodes-cyclo",
+  "type": "mcq",
+  "stem": "A 3-year-old child who sleeps with the family dog passes small, motile, rice-grain-like proglottids; stool examination shows egg packets. Which statement is correct?",
+  "options": [
+   {
+    "k": "A",
+    "t": "The child was infected by ingesting eggs from dog feces"
+   },
+   {
+    "k": "B",
+    "t": "Adult fleas become infected by ingesting the eggs"
+   },
+   {
+    "k": "C",
+    "t": "The child was infected by accidentally swallowing an infected flea"
+   },
+   {
+    "k": "D",
+    "t": "The scolex is unarmed, without a rostellum"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "Dipylidium caninum：**跳蚤幼蟲**吃下蟲卵，跳蚤成蟲體內帶 cysticercoid；人（多為幼兒）**誤食跳蚤**而感染。頭節有可伸縮的頂突與鉤；GP 有雙套生殖器，蟲卵包在**卵袋（egg packet）**中。",
+  "topics": [
+   "犬複殖器絛蟲"
+  ],
+  "pattern": "臨床情境題"
+ },
+ {
+  "id": "nf-13",
+  "source": "模擬新題",
+  "chapter": "cestodes-cyclo",
+  "type": "mcq",
+  "stem": "Regarding Echinococcus granulosus, which statement is FALSE?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Dogs are the definitive host"
+   },
+   {
+    "k": "B",
+    "t": "Humans are accidental intermediate hosts infected by ingesting eggs"
+   },
+   {
+    "k": "C",
+    "t": "Hydatid cysts occur most often in the liver, followed by the lung"
+   },
+   {
+    "k": "D",
+    "t": "Humans are usually infected by eating hydatid cysts in raw sheep viscera"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "吃羊內臟包囊的是**狗**（終宿主）；人是**意外中間宿主**，吃到狗糞中的**蟲卵**而感染。包囊最常在肝，其次是肺；囊破裂可能過敏性休克。",
+  "topics": [
+   "包生絛蟲"
+  ],
+  "pattern": "選錯誤／EXCEPT 題"
+ },
+ {
+  "id": "nf-14",
+  "source": "模擬新題",
+  "chapter": "cestodes-cyclo",
+  "type": "mcq",
+  "stem": "A gravid proglottid from a patient's stool shows about 20 lateral uterine branches on each side. Which statement about this parasite is correct?",
+  "options": [
+   {
+    "k": "A",
+    "t": "It can cause cysticercosis in humans"
+   },
+   {
+    "k": "B",
+    "t": "Its intermediate host is cattle"
+   },
+   {
+    "k": "C",
+    "t": "Its scolex bears a rostellum with two rows of hooks"
+   },
+   {
+    "k": "D",
+    "t": "Its ovary has three lobes"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "子宮分支 **15–30 → T. saginata**（7–13 是 T. solium）。T. saginata 中間宿主是**牛**、頭節無鉤、卵巢 2 葉、不會造成囊尾蚴症。有鉤、三葉卵巢、囊尾蚴症都是 T. solium。",
+  "topics": [
+   "牛肉絛蟲",
+   "三種肉絛蟲比較"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "nf-15",
+  "source": "模擬新題",
+  "chapter": "cestodes-cyclo",
+  "type": "mcq",
+  "stem": "Which pair correctly names (1) the smallest tapeworm that infects the human intestine and (2) the smallest tapeworm overall?",
+  "options": [
+   {
+    "k": "A",
+    "t": "(1) Hymenolepis nana; (2) Echinococcus"
+   },
+   {
+    "k": "B",
+    "t": "(1) Echinococcus; (2) Hymenolepis nana"
+   },
+   {
+    "k": "C",
+    "t": "(1) Hymenolepis diminuta; (2) Hymenolepis nana"
+   },
+   {
+    "k": "D",
+    "t": "(1) Dipylidium caninum; (2) Echinococcus"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "老師反覆強調：**H. nana 是感染人體（腸道成蟲）最小**的絛蟲；**Echinococcus 是絛蟲界最小**（成蟲在狗）。最大是 D. latum。",
+  "topics": [
+   "絛蟲大小"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "nf-16",
+  "source": "模擬新題",
+  "chapter": "cestodes-cyclo",
+  "type": "mcq",
+  "stem": "Which is the recommended management of intraocular cysticercosis?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Albendazole alone"
+   },
+   {
+    "k": "B",
+    "t": "Praziquantel plus corticosteroids"
+   },
+   {
+    "k": "C",
+    "t": "Surgical removal without anthelmintic therapy"
+   },
+   {
+    "k": "D",
+    "t": "Observation only; the cyst always calcifies harmlessly"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "眼內囊尾蚴症**不用化療**（蟲死後的發炎反應會傷眼），以**手術取出**。類固醇只考慮用於蜘蛛膜下腔囊腫。",
+  "topics": [
+   "囊尾蚴症",
+   "治療"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "nf-17",
+  "source": "模擬新題",
+  "chapter": "protozoa-lumen",
+  "type": "mcq",
+  "stem": "A trichrome-stained stool smear shows a spherical cyst containing eight nuclei. Which organism is it?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Entamoeba histolytica"
+   },
+   {
+    "k": "B",
+    "t": "Entamoeba coli"
+   },
+   {
+    "k": "C",
+    "t": "Iodamoeba bütschlii"
+   },
+   {
+    "k": "D",
+    "t": "Giardia lamblia"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "囊體核數：**E. coli 8**、E. histolytica 4、Endolimax nana 4（無周邊染色質）、Iodamoeba 1（大肝糖泡）、Giardia 囊體 4。E. coli 不致病。",
+  "topics": [
+   "阿米巴囊體核數"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "nf-18",
+  "source": "模擬新題",
+  "chapter": "protozoa-lumen",
+  "type": "mcq",
+  "stem": "A healthy 20-year-old develops severe headache, fever and coma 5 days after diving in a warm freshwater lake. Motile trophozoites are seen in the CSF. How did the organism reach the brain?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Through a skin abrasion and the bloodstream"
+   },
+   {
+    "k": "B",
+    "t": "Through the olfactory neuroepithelium and the cribriform plate"
+   },
+   {
+    "k": "C",
+    "t": "From a contaminated contact lens via the cornea"
+   },
+   {
+    "k": "D",
+    "t": "By ingestion of cysts and portal circulation"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "Naegleria fowleri → **原發性阿米巴腦膜腦炎（PAM）**：戲水嗆水，活動體經**嗅神經上皮、篩狀板**入腦，好發於**健康年輕人**，7–10 天內致死；用 amphotericin B。隱形眼鏡角膜炎是 Acanthamoeba。",
+  "topics": [
+   "自由生活阿米巴"
+  ],
+  "pattern": "臨床情境題"
+ },
+ {
+  "id": "nf-19",
+  "source": "模擬新題",
+  "chapter": "protozoa-lumen",
+  "type": "mcq",
+  "stem": "Which statement about Trichomonas vaginalis is TRUE?",
+  "options": [
+   {
+    "k": "A",
+    "t": "It is transmitted by cysts"
+   },
+   {
+    "k": "B",
+    "t": "Infection typically lowers vaginal pH below 4.5"
+   },
+   {
+    "k": "C",
+    "t": "Sexual partners should be treated at the same time with metronidazole"
+   },
+   {
+    "k": "D",
+    "t": "It has neither an undulating membrane nor flagella"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "陰道滴蟲**沒有囊體**，性接觸傳活動體；有 5 根鞭毛＋**波動膜**；感染使陰道 pH **升高到 > 5**；草莓狀子宮頸；治療 metronidazole，**伴侶要同時治療**。",
+  "topics": [
+   "陰道滴蟲"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "nf-20",
+  "source": "模擬新題",
+  "chapter": "protozoa-lumen",
+  "type": "mcq",
+  "stem": "A patient with amoebic colitis completes a course of metronidazole. What should be added to prevent relapse and transmission?",
+  "options": [
+   {
+    "k": "A",
+    "t": "A luminal amebicide such as paromomycin or iodoquinol"
+   },
+   {
+    "k": "B",
+    "t": "Praziquantel"
+   },
+   {
+    "k": "C",
+    "t": "Corticosteroids"
+   },
+   {
+    "k": "D",
+    "t": "No further therapy is needed"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "Metronidazole 殺組織中的**活動體**，對腸腔內的**囊體**效果差；要再加**腸腔劑**（paromomycin、iodoquinol、diloxanide）清除囊體。",
+  "topics": [
+   "痢疾阿米巴",
+   "治療"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "nf-21",
+  "source": "模擬新題",
+  "chapter": "protozoa-lumen",
+  "type": "mcq",
+  "stem": "Which statement about Giardia lamblia is FALSE?",
+  "options": [
+   {
+    "k": "A",
+    "t": "The trophozoite has two nuclei and a ventral sucking disc"
+   },
+   {
+    "k": "B",
+    "t": "It typically causes bloody dysentery with flask-shaped ulcers"
+   },
+   {
+    "k": "C",
+    "t": "Its cysts resist standard chlorination"
+   },
+   {
+    "k": "D",
+    "t": "Examining three stool specimens improves detection"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "Giardia 造成**無血**的脂肪瀉（steatorrhea，惡臭油便）；**燒瓶狀潰瘍**、血便是痢疾阿米巴。Giardia 活動體 2 核 8 鞭毛＋吸盤、囊體 4 核、耐氯、糞檢 3 次。",
+  "topics": [
+   "梨形鞭毛蟲"
+  ],
+  "pattern": "選錯誤／EXCEPT 題"
+ },
+ {
+  "id": "nf-22",
+  "source": "模擬新題",
+  "chapter": "protozoa-lumen",
+  "type": "mcq",
+  "stem": "Which statement about Balantidium coli is FALSE?",
+  "options": [
+   {
+    "k": "A",
+    "t": "It is the largest intestinal protozoan of humans"
+   },
+   {
+    "k": "B",
+    "t": "The trophozoite has a macronucleus and a micronucleus"
+   },
+   {
+    "k": "C",
+    "t": "Diagnosis relies mainly on commercial serological tests"
+   },
+   {
+    "k": "D",
+    "t": "It can be treated with tetracycline or metronidazole"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "大腸纖毛蟲病例少，**沒有商用血清學或分生檢驗**，診斷靠**糞便鏡檢**找活動體或囊體。它是人體最大的腸道原蟲、唯一致病的纖毛蟲，有大小核；治療 tetracycline 或 metronidazole。",
+  "topics": [
+   "大腸纖毛蟲"
+  ],
+  "pattern": "選錯誤／EXCEPT 題"
+ },
+ {
+  "id": "nf-23",
+  "source": "模擬新題",
+  "chapter": "protozoa-blood",
+  "type": "mcq",
+  "stem": "In Leishmania infection, which stage multiplies inside human macrophages, and which stage is injected by the sand fly?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Amastigote; promastigote"
+   },
+   {
+    "k": "B",
+    "t": "Promastigote; amastigote"
+   },
+   {
+    "k": "C",
+    "t": "Trypomastigote; epimastigote"
+   },
+   {
+    "k": "D",
+    "t": "Amastigote; trypomastigote"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "人體內是巨噬細胞中的 **amastigote**（LD body）；白蛉體內是 **promastigote**，也是叮咬時注入的感染期。T. cruzi 的感染期是（metacyclic）trypomastigote。",
+  "topics": [
+   "利什曼原蟲",
+   "形態"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "nf-24",
+  "source": "模擬新題",
+  "chapter": "protozoa-blood",
+  "type": "mcq",
+  "stem": "A traveller returns from India with fever twice a day, marked hepatosplenomegaly and pancytopenia. Which specimen is the gold standard for confirming the diagnosis?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Peripheral blood smear"
+   },
+   {
+    "k": "B",
+    "t": "Bone marrow or splenic aspirate"
+   },
+   {
+    "k": "C",
+    "t": "Stool examination"
+   },
+   {
+    "k": "D",
+    "t": "Urine sediment"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "黑熱病（visceral leishmaniasis, L. donovani）的金標準是在**骨髓、脾、肝**穿刺檢體中找到巨噬細胞內的 amastigote，不是血片。",
+  "topics": [
+   "利什曼原蟲",
+   "診斷"
+  ],
+  "pattern": "臨床情境題"
+ },
+ {
+  "id": "nf-25",
+  "source": "模擬新題",
+  "chapter": "protozoa-blood",
+  "type": "mcq",
+  "stem": "How is Trypanosoma cruzi usually transmitted to humans?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Saliva inoculated by the bite of a tsetse fly"
+   },
+   {
+    "k": "B",
+    "t": "Feces of a triatomine bug rubbed into the bite wound or conjunctiva"
+   },
+   {
+    "k": "C",
+    "t": "Bite of a sand fly"
+   },
+   {
+    "k": "D",
+    "t": "Bite of an Anopheles mosquito"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "美洲錐蟲是 **stercorarian（後位傳播）**：錐鼻蟲（triatomine bug）吸血時排糞，糞便中的 trypomastigote 經傷口或結膜進入（結膜入侵 → Romaña's sign）。采采蠅是非洲錐蟲（salivarian），白蛉是利什曼。",
+  "topics": [
+   "美洲錐蟲"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "nf-26",
+  "source": "模擬新題",
+  "chapter": "protozoa-blood",
+  "type": "mcq",
+  "stem": "Which drug is effective against Trypanosoma brucei gambiense but NOT against T. b. rhodesiense?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Eflornithine (DFMO)"
+   },
+   {
+    "k": "B",
+    "t": "Melarsoprol"
+   },
+   {
+    "k": "C",
+    "t": "Suramin"
+   },
+   {
+    "k": "D",
+    "t": "Pentamidine"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "**DFMO（eflornithine）對 rhodesiense 無效**，只用在 gambiense。Melarsoprol 各期都可用（含砷，副作用反應性腦病變）；suramin 用於 rhodesiense 早期；pentamidine 用於 gambiense 早期。",
+  "topics": [
+   "非洲錐蟲",
+   "治療"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "nf-27",
+  "source": "模擬新題",
+  "chapter": "protozoa-blood",
+  "type": "mcq",
+  "stem": "Destruction of Auerbach's (myenteric) plexus leading to megaesophagus and megacolon is a chronic complication of which infection?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Trypanosoma cruzi"
+   },
+   {
+    "k": "B",
+    "t": "Trypanosoma brucei gambiense"
+   },
+   {
+    "k": "C",
+    "t": "Leishmania donovani"
+   },
+   {
+    "k": "D",
+    "t": "Leishmania braziliensis"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "慢性 Chagas disease：心肌病變、**巨食道、巨結腸**（破壞 Auerbach's plexus）。",
+  "topics": [
+   "美洲錐蟲"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "nf-28",
+  "source": "模擬新題",
+  "chapter": "protozoa-blood",
+  "type": "mcq",
+  "stem": "Which statement about leishmaniasis is FALSE?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Old World sand flies belong to Phlebotomus, New World to Lutzomyia"
+   },
+   {
+    "k": "B",
+    "t": "Dogs and rodents can serve as reservoir hosts"
+   },
+   {
+    "k": "C",
+    "t": "Cutaneous lesions should be sampled from the active edge of the ulcer"
+   },
+   {
+    "k": "D",
+    "t": "There are no animal reservoir hosts; humans are the only source of infection"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "利什曼**有動物保蟲宿主**（狗、沙鼠、樹懶等）；印度的 VL 可以人傳人。皮膚病灶要從潰瘍**邊緣**採檢。",
+  "topics": [
+   "利什曼原蟲"
+  ],
+  "pattern": "選錯誤／EXCEPT 題"
+ },
+ {
+  "id": "nf-29",
+  "source": "模擬新題",
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "Which Plasmodium stage is infective to the mosquito?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Sporozoite"
+   },
+   {
+    "k": "B",
+    "t": "Merozoite"
+   },
+   {
+    "k": "C",
+    "t": "Gametocyte"
+   },
+   {
+    "k": "D",
+    "t": "Hypnozoite"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "**Gametocyte** 沒有病理意義，是**蚊子的感染期**；sporozoite 是人的感染期（蚊子唾腺注入）；merozoite 侵入紅血球；hypnozoite 是 vivax／ovale 的肝臟休眠期。",
+  "topics": [
+   "瘧原蟲生活史"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "nf-30",
+  "source": "模擬新題",
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "A thin blood smear shows enlarged red cells with Schüffner's dots and amoeboid trophozoites. In addition to a blood schizonticide, which drug should be given to prevent relapse, after checking G6PD status?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Primaquine"
+   },
+   {
+    "k": "B",
+    "t": "Quinine"
+   },
+   {
+    "k": "C",
+    "t": "Mefloquine"
+   },
+   {
+    "k": "D",
+    "t": "Doxycycline"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "變大的紅血球＋Schüffner's dots＋阿米巴狀活動體 → **P. vivax**，肝臟有 **hypnozoite** 會 relapse，要加 **primaquine**（8-aminoquinoline，殺 hypnozoite 與配子體）；**G6PD 缺乏會溶血**，所以要先驗。",
+  "topics": [
+   "瘧原蟲",
+   "治療"
+  ],
+  "pattern": "臨床情境題"
+ },
+ {
+  "id": "nf-31",
+  "source": "模擬新題",
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "Which stage of Toxoplasma gondii is produced only in the definitive host?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Oocyst"
+   },
+   {
+    "k": "B",
+    "t": "Tachyzoite"
+   },
+   {
+    "k": "C",
+    "t": "Tissue cyst containing bradyzoites"
+   },
+   {
+    "k": "D",
+    "t": "All stages occur equally in humans"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "貓是最終宿主，有性生殖在貓小腸上皮，**卵囊（oocyst）只在貓產生**；人是中間宿主，只有 tachyzoite（急性）與組織囊體內的 bradyzoite（慢性）。",
+  "topics": [
+   "弓蟲"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "nf-32",
+  "source": "模擬新題",
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "Which is the most useful routine laboratory method for detecting Cryptosporidium oocysts in stool?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Modified acid-fast staining"
+   },
+   {
+    "k": "B",
+    "t": "Giemsa-stained thick blood smear"
+   },
+   {
+    "k": "C",
+    "t": "Sabin-Feldman dye test"
+   },
+   {
+    "k": "D",
+    "t": "Cellophane (Scotch) tape test"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "隱孢子蟲卵囊用**改良抗酸染色**（modified acid-fast）呈紅色；一般糞便直接鏡檢最不敏感（約 30%），PCR、單株抗體抗原檢測敏感度高。Sabin-Feldman 是弓蟲血清學。",
+  "topics": [
+   "隱孢子蟲",
+   "診斷"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "nf-33",
+  "source": "模擬新題",
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "An asplenic patient develops fever and hemolytic anemia after a hiking trip. The blood smear shows small intra-erythrocytic ring forms and tetrads (Maltese cross) with no pigment and no gametocytes. What is the most likely organism?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Plasmodium falciparum"
+   },
+   {
+    "k": "B",
+    "t": "Babesia microti"
+   },
+   {
+    "k": "C",
+    "t": "Plasmodium malariae"
+   },
+   {
+    "k": "D",
+    "t": "Toxoplasma gondii"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "**巴貝氏蟲**：硬蜱（Ixodes）傳播、也可經輸血；血片有**四分體（Maltese cross）**，和惡性瘧環狀體的差別是**沒有瘧色素、沒有配子體**；無脾、免疫低下、老人會嚴重。治療 atovaquone＋azithromycin。",
+  "topics": [
+   "巴貝氏蟲"
+  ],
+  "pattern": "臨床情境題"
+ },
+ {
+  "id": "nf-34",
+  "source": "模擬新題",
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "Cerebral malaria caused by P. falciparum results mainly from:",
+  "options": [
+   {
+    "k": "A",
+    "t": "Binding of PfEMP-1 on infected erythrocytes to ICAM-1 on brain endothelium"
+   },
+   {
+    "k": "B",
+    "t": "Direct invasion of neurons by sporozoites"
+   },
+   {
+    "k": "C",
+    "t": "Hypnozoite reactivation in the brain"
+   },
+   {
+    "k": "D",
+    "t": "Immune complex deposition in the glomeruli"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "感染紅血球表面的 **PfEMP-1** 與血管內皮 **ICAM-1** 結合，使紅血球**隔離（sequestration）**在腦微血管；只有惡性瘧會造成。腎絲球的免疫複合體是瘧疾腎病（惡性瘧、三日瘧）。",
+  "topics": [
+   "瘧原蟲",
+   "致病機轉"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "nf-35",
+  "source": "模擬新題",
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "Scrub typhus is transmitted by:",
+  "options": [
+   {
+    "k": "A",
+    "t": "The larval stage of trombiculid mites (chiggers)"
+   },
+   {
+    "k": "B",
+    "t": "Adult trombiculid mites"
+   },
+   {
+    "k": "C",
+    "t": "Hard ticks (Ixodes)"
+   },
+   {
+    "k": "D",
+    "t": "The rat flea Xenopsylla cheopis"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "恙蟲病由**恙蟎幼蟲**叮咬傳播（成蟎不吸血），台灣病媒是地里恙蟎；焦痂（eschar）不會遊走。鼠蚤傳鼠疫與地方性斑疹傷寒。",
+  "topics": [
+   "恙蟲病",
+   "病媒"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "nf-36",
+  "source": "模擬新題",
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "The filarial worm develops in the mosquito without multiplying. This type of biological transmission is called:",
+  "options": [
+   {
+    "k": "A",
+    "t": "Mechanical"
+   },
+   {
+    "k": "B",
+    "t": "Propagative"
+   },
+   {
+    "k": "C",
+    "t": "Cyclopropagative"
+   },
+   {
+    "k": "D",
+    "t": "Cyclodevelopmental"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "絲蟲＝**發育型**（cyclodevelopmental，只發育不增殖）；登革熱＝繁殖型（propagative）；瘧疾＝發育繁殖型（cyclopropagative）；蒼蠅、蟑螂＝機械式。老師說「考試有可能會出」。",
+  "topics": [
+   "傳播方式"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "nf-37",
+  "source": "模擬新題",
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "Which disease is NOT transmitted by ticks?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Lyme disease"
+   },
+   {
+    "k": "B",
+    "t": "Babesiosis"
+   },
+   {
+    "k": "C",
+    "t": "Rocky Mountain spotted fever"
+   },
+   {
+    "k": "D",
+    "t": "Trench fever"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "**戰壕熱由體蝨傳播**。萊姆病、巴貝氏蟲症、洛磯山斑疹熱、蜱麻痺都和蜱有關。",
+  "topics": [
+   "蜱媒疾病"
+  ],
+  "pattern": "選錯誤／EXCEPT 題"
+ },
+ {
+  "id": "nf-38",
+  "source": "模擬新題",
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "Which mosquito is the principal vector of Japanese encephalitis in Taiwan?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Anopheles minimus"
+   },
+   {
+    "k": "B",
+    "t": "Culex tritaeniorhynchus"
+   },
+   {
+    "k": "C",
+    "t": "Aedes aegypti"
+   },
+   {
+    "k": "D",
+    "t": "Culex quinquefasciatus"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "日本腦炎 → **三斑家蚊**（Culex tritaeniorhynchus）；矮小瘧蚊 → 瘧疾；埃及斑蚊 → 登革熱；熱帶家蚊 → 金門班氏絲蟲病。",
+  "topics": [
+   "台灣病媒蚊"
+  ],
+  "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "nf-39",
+  "source": "模擬新題",
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "Which statement about Aedes aegypti in Taiwan is FALSE?",
+  "options": [
+   {
+    "k": "A",
+    "t": "It prefers to bite indoors"
+   },
+   {
+    "k": "B",
+    "t": "It is found mainly south of the Tropic of Cancer"
+   },
+   {
+    "k": "C",
+    "t": "It bites mainly at night"
+   },
+   {
+    "k": "D",
+    "t": "Its eggs are laid on container walls and resist drying"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "斑蚊**白天、晨昏**吸血，家蚊才在夜間；埃及斑蚊喜歡**室內**、多次叮咬，只在北回歸線以南；卵產在容器壁、耐旱，所以容器要「刷」。",
+  "topics": [
+   "埃及斑蚊"
+  ],
+  "pattern": "選錯誤／EXCEPT 題"
+ },
+ {
+  "id": "nm-A1",
+  "source": "模擬新題",
+  "chapter": "cestodes-cyclo",
+  "type": "mcq",
+  "stem": "（題組・配合 A）配合題 1／5：Match each cestode with its intermediate host.（每個選項最多用一次）\n\n1. Taenia saginata",
+  "options": [
+   {
+    "k": "A",
+    "t": "Pig"
+   },
+   {
+    "k": "B",
+    "t": "Cattle"
+   },
+   {
+    "k": "C",
+    "t": "Flea (larva ingests the eggs)"
+   },
+   {
+    "k": "D",
+    "t": "Flour beetles and other insects"
+   },
+   {
+    "k": "E",
+    "t": "Sheep and other herbivores"
+   },
+   {
+    "k": "F",
+    "t": "Copepod and freshwater fish"
+   },
+   {
+    "k": "G",
+    "t": "Frog and snake"
+   },
+   {
+    "k": "H",
+    "t": "No intermediate host is ever required"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "牛肉絛蟲 → 牛。 其餘選項：劍水蚤＋淡水魚是 D. latum；蛙、蛇是 S. mansoni；H. nana 可以不需中間宿主，但不是「一定不需要」，本組沒有對應題目。",
+  "topics": [
+   "配合題",
+   "絛蟲宿主"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-A2",
+  "source": "模擬新題",
+  "chapter": "cestodes-cyclo",
+  "type": "mcq",
+  "stem": "（題組・配合 A）配合題 2／5：Match each cestode with its intermediate host.（每個選項最多用一次）\n\n2. Dipylidium caninum",
+  "options": [
+   {
+    "k": "A",
+    "t": "Pig"
+   },
+   {
+    "k": "B",
+    "t": "Cattle"
+   },
+   {
+    "k": "C",
+    "t": "Flea (larva ingests the eggs)"
+   },
+   {
+    "k": "D",
+    "t": "Flour beetles and other insects"
+   },
+   {
+    "k": "E",
+    "t": "Sheep and other herbivores"
+   },
+   {
+    "k": "F",
+    "t": "Copepod and freshwater fish"
+   },
+   {
+    "k": "G",
+    "t": "Frog and snake"
+   },
+   {
+    "k": "H",
+    "t": "No intermediate host is ever required"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "犬複殖器絛蟲 → 跳蚤（幼蟲吃卵）。 其餘選項：劍水蚤＋淡水魚是 D. latum；蛙、蛇是 S. mansoni；H. nana 可以不需中間宿主，但不是「一定不需要」，本組沒有對應題目。",
+  "topics": [
+   "配合題",
+   "絛蟲宿主"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-A3",
+  "source": "模擬新題",
+  "chapter": "cestodes-cyclo",
+  "type": "mcq",
+  "stem": "（題組・配合 A）配合題 3／5：Match each cestode with its intermediate host.（每個選項最多用一次）\n\n3. Hymenolepis diminuta",
+  "options": [
+   {
+    "k": "A",
+    "t": "Pig"
+   },
+   {
+    "k": "B",
+    "t": "Cattle"
+   },
+   {
+    "k": "C",
+    "t": "Flea (larva ingests the eggs)"
+   },
+   {
+    "k": "D",
+    "t": "Flour beetles and other insects"
+   },
+   {
+    "k": "E",
+    "t": "Sheep and other herbivores"
+   },
+   {
+    "k": "F",
+    "t": "Copepod and freshwater fish"
+   },
+   {
+    "k": "G",
+    "t": "Frog and snake"
+   },
+   {
+    "k": "H",
+    "t": "No intermediate host is ever required"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "縮小包膜絛蟲一定要甲蟲等昆蟲。 其餘選項：劍水蚤＋淡水魚是 D. latum；蛙、蛇是 S. mansoni；H. nana 可以不需中間宿主，但不是「一定不需要」，本組沒有對應題目。",
+  "topics": [
+   "配合題",
+   "絛蟲宿主"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-A4",
+  "source": "模擬新題",
+  "chapter": "cestodes-cyclo",
+  "type": "mcq",
+  "stem": "（題組・配合 A）配合題 4／5：Match each cestode with its intermediate host.（每個選項最多用一次）\n\n4. Echinococcus granulosus",
+  "options": [
+   {
+    "k": "A",
+    "t": "Pig"
+   },
+   {
+    "k": "B",
+    "t": "Cattle"
+   },
+   {
+    "k": "C",
+    "t": "Flea (larva ingests the eggs)"
+   },
+   {
+    "k": "D",
+    "t": "Flour beetles and other insects"
+   },
+   {
+    "k": "E",
+    "t": "Sheep and other herbivores"
+   },
+   {
+    "k": "F",
+    "t": "Copepod and freshwater fish"
+   },
+   {
+    "k": "G",
+    "t": "Frog and snake"
+   },
+   {
+    "k": "H",
+    "t": "No intermediate host is ever required"
+   }
+  ],
+  "answer": [
+   "E"
+  ],
+  "explain": "單胞包生絛蟲 → 羊（人是意外中間宿主）。 其餘選項：劍水蚤＋淡水魚是 D. latum；蛙、蛇是 S. mansoni；H. nana 可以不需中間宿主，但不是「一定不需要」，本組沒有對應題目。",
+  "topics": [
+   "配合題",
+   "絛蟲宿主"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-A5",
+  "source": "模擬新題",
+  "chapter": "cestodes-cyclo",
+  "type": "mcq",
+  "stem": "（題組・配合 A）配合題 5／5：Match each cestode with its intermediate host.（每個選項最多用一次）\n\n5. Taenia solium",
+  "options": [
+   {
+    "k": "A",
+    "t": "Pig"
+   },
+   {
+    "k": "B",
+    "t": "Cattle"
+   },
+   {
+    "k": "C",
+    "t": "Flea (larva ingests the eggs)"
+   },
+   {
+    "k": "D",
+    "t": "Flour beetles and other insects"
+   },
+   {
+    "k": "E",
+    "t": "Sheep and other herbivores"
+   },
+   {
+    "k": "F",
+    "t": "Copepod and freshwater fish"
+   },
+   {
+    "k": "G",
+    "t": "Frog and snake"
+   },
+   {
+    "k": "H",
+    "t": "No intermediate host is ever required"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "豬肉絛蟲 → 豬（人也可當中間宿主）。 其餘選項：劍水蚤＋淡水魚是 D. latum；蛙、蛇是 S. mansoni；H. nana 可以不需中間宿主，但不是「一定不需要」，本組沒有對應題目。",
+  "topics": [
+   "配合題",
+   "絛蟲宿主"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-B1",
+  "source": "模擬新題",
+  "chapter": "cestodes-pseudo",
+  "type": "mcq",
+  "stem": "（題組・配合 B）配合題 1／5：請將下列絛蟲幼蟲描述配對到正確的幼蟲名稱。（每個選項最多用一次）\n\n1. 由有卵蓋的蟲卵在水中孵出、全身有纖毛、可自由游動的幼蟲",
+  "options": [
+   {
+    "k": "A",
+    "t": "Coracidium（纖毛蚴）"
+   },
+   {
+    "k": "B",
+    "t": "Procercoid（原尾蚴）"
+   },
+   {
+    "k": "C",
+    "t": "Plerocercoid / sparganum（長尾蚴、裂頭蚴）"
+   },
+   {
+    "k": "D",
+    "t": "Cysticercus（囊尾蚴）"
+   },
+   {
+    "k": "E",
+    "t": "Cysticercoid（擬囊尾蚴）"
+   },
+   {
+    "k": "F",
+    "t": "Hydatid cyst（包囊蚴）"
+   },
+   {
+    "k": "G",
+    "t": "Coenurus（多頭蚴）"
+   },
+   {
+    "k": "H",
+    "t": "Rhabditiform larva（桿狀幼蟲）"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "有纖毛的 coracidium（內含鉤球蚴）。 其餘選項：cysticercoid 是 Hymenolepis、Dipylidium 在昆蟲體內的幼蟲；coenurus 是單一囊腔長許多頭節（羊腦）；桿狀幼蟲是線蟲。",
+  "topics": [
+   "配合題",
+   "絛蟲幼蟲型態"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-B2",
+  "source": "模擬新題",
+  "chapter": "cestodes-pseudo",
+  "type": "mcq",
+  "stem": "（題組・配合 B）配合題 2／5：請將下列絛蟲幼蟲描述配對到正確的幼蟲名稱。（每個選項最多用一次）\n\n2. 在劍水蚤（第一中間宿主）體內發育的幼蟲",
+  "options": [
+   {
+    "k": "A",
+    "t": "Coracidium（纖毛蚴）"
+   },
+   {
+    "k": "B",
+    "t": "Procercoid（原尾蚴）"
+   },
+   {
+    "k": "C",
+    "t": "Plerocercoid / sparganum（長尾蚴、裂頭蚴）"
+   },
+   {
+    "k": "D",
+    "t": "Cysticercus（囊尾蚴）"
+   },
+   {
+    "k": "E",
+    "t": "Cysticercoid（擬囊尾蚴）"
+   },
+   {
+    "k": "F",
+    "t": "Hydatid cyst（包囊蚴）"
+   },
+   {
+    "k": "G",
+    "t": "Coenurus（多頭蚴）"
+   },
+   {
+    "k": "H",
+    "t": "Rhabditiform larva（桿狀幼蟲）"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "劍水蚤體內是 procercoid（L1）。 其餘選項：cysticercoid 是 Hymenolepis、Dipylidium 在昆蟲體內的幼蟲；coenurus 是單一囊腔長許多頭節（羊腦）；桿狀幼蟲是線蟲。",
+  "topics": [
+   "配合題",
+   "絛蟲幼蟲型態"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-B3",
+  "source": "模擬新題",
+  "chapter": "cestodes-pseudo",
+  "type": "mcq",
+  "stem": "（題組・配合 B）配合題 3／5：請將下列絛蟲幼蟲描述配對到正確的幼蟲名稱。（每個選項最多用一次）\n\n3. 在魚或蛙、蛇（第二中間宿主）體內、實心長條狀，是假葉目的感染期",
+  "options": [
+   {
+    "k": "A",
+    "t": "Coracidium（纖毛蚴）"
+   },
+   {
+    "k": "B",
+    "t": "Procercoid（原尾蚴）"
+   },
+   {
+    "k": "C",
+    "t": "Plerocercoid / sparganum（長尾蚴、裂頭蚴）"
+   },
+   {
+    "k": "D",
+    "t": "Cysticercus（囊尾蚴）"
+   },
+   {
+    "k": "E",
+    "t": "Cysticercoid（擬囊尾蚴）"
+   },
+   {
+    "k": "F",
+    "t": "Hydatid cyst（包囊蚴）"
+   },
+   {
+    "k": "G",
+    "t": "Coenurus（多頭蚴）"
+   },
+   {
+    "k": "H",
+    "t": "Rhabditiform larva（桿狀幼蟲）"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "第二中間宿主體內是 plerocercoid（L2），曼氏的叫 sparganum。 其餘選項：cysticercoid 是 Hymenolepis、Dipylidium 在昆蟲體內的幼蟲；coenurus 是單一囊腔長許多頭節（羊腦）；桿狀幼蟲是線蟲。",
+  "topics": [
+   "配合題",
+   "絛蟲幼蟲型態"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-B4",
+  "source": "模擬新題",
+  "chapter": "cestodes-pseudo",
+  "type": "mcq",
+  "stem": "（題組・配合 B）配合題 4／5：請將下列絛蟲幼蟲描述配對到正確的幼蟲名稱。（每個選項最多用一次）\n\n4. 像小黃豆的囊泡，內有一個內翻的頭節（4 吸盤），寄生在豬肌肉",
+  "options": [
+   {
+    "k": "A",
+    "t": "Coracidium（纖毛蚴）"
+   },
+   {
+    "k": "B",
+    "t": "Procercoid（原尾蚴）"
+   },
+   {
+    "k": "C",
+    "t": "Plerocercoid / sparganum（長尾蚴、裂頭蚴）"
+   },
+   {
+    "k": "D",
+    "t": "Cysticercus（囊尾蚴）"
+   },
+   {
+    "k": "E",
+    "t": "Cysticercoid（擬囊尾蚴）"
+   },
+   {
+    "k": "F",
+    "t": "Hydatid cyst（包囊蚴）"
+   },
+   {
+    "k": "G",
+    "t": "Coenurus（多頭蚴）"
+   },
+   {
+    "k": "H",
+    "t": "Rhabditiform larva（桿狀幼蟲）"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "Taenia 的 cysticercus。 其餘選項：cysticercoid 是 Hymenolepis、Dipylidium 在昆蟲體內的幼蟲；coenurus 是單一囊腔長許多頭節（羊腦）；桿狀幼蟲是線蟲。",
+  "topics": [
+   "配合題",
+   "絛蟲幼蟲型態"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-B5",
+  "source": "模擬新題",
+  "chapter": "cestodes-pseudo",
+  "type": "mcq",
+  "stem": "（題組・配合 B）配合題 5／5：請將下列絛蟲幼蟲描述配對到正確的幼蟲名稱。（每個選項最多用一次）\n\n5. 大型囊腫，生發層產生育囊與大量原頭節（hydatid sand），囊液高致敏",
+  "options": [
+   {
+    "k": "A",
+    "t": "Coracidium（纖毛蚴）"
+   },
+   {
+    "k": "B",
+    "t": "Procercoid（原尾蚴）"
+   },
+   {
+    "k": "C",
+    "t": "Plerocercoid / sparganum（長尾蚴、裂頭蚴）"
+   },
+   {
+    "k": "D",
+    "t": "Cysticercus（囊尾蚴）"
+   },
+   {
+    "k": "E",
+    "t": "Cysticercoid（擬囊尾蚴）"
+   },
+   {
+    "k": "F",
+    "t": "Hydatid cyst（包囊蚴）"
+   },
+   {
+    "k": "G",
+    "t": "Coenurus（多頭蚴）"
+   },
+   {
+    "k": "H",
+    "t": "Rhabditiform larva（桿狀幼蟲）"
+   }
+  ],
+  "answer": [
+   "F"
+  ],
+  "explain": "E. granulosus 的 hydatid cyst。 其餘選項：cysticercoid 是 Hymenolepis、Dipylidium 在昆蟲體內的幼蟲；coenurus 是單一囊腔長許多頭節（羊腦）；桿狀幼蟲是線蟲。",
+  "topics": [
+   "配合題",
+   "絛蟲幼蟲型態"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-C1",
+  "source": "模擬新題",
+  "chapter": "cestodes-cyclo",
+  "type": "mcq",
+  "stem": "（題組・配合 C）配合題 1／5：Match each egg or diagnostic finding with the parasite.（每個選項最多用一次）\n\n1. Egg packets: several eggs enclosed together in a membrane",
+  "options": [
+   {
+    "k": "A",
+    "t": "Diphyllobothrium latum"
+   },
+   {
+    "k": "B",
+    "t": "Hymenolepis nana"
+   },
+   {
+    "k": "C",
+    "t": "Hymenolepis diminuta"
+   },
+   {
+    "k": "D",
+    "t": "Dipylidium caninum"
+   },
+   {
+    "k": "E",
+    "t": "Taenia spp."
+   },
+   {
+    "k": "F",
+    "t": "Paragonimus westermani"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "卵袋 → D. caninum。 Paragonimus 卵也有卵蓋，但卵蓋邊緣有肩峰、較不對稱，是吸蟲。",
+  "topics": [
+   "配合題",
+   "絛蟲蟲卵"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-C2",
+  "source": "模擬新題",
+  "chapter": "cestodes-cyclo",
+  "type": "mcq",
+  "stem": "（題組・配合 C）配合題 2／5：Match each egg or diagnostic finding with the parasite.（每個選項最多用一次）\n\n2. Lemon-shaped egg; inner membrane with two polar thickenings bearing polar filaments",
+  "options": [
+   {
+    "k": "A",
+    "t": "Diphyllobothrium latum"
+   },
+   {
+    "k": "B",
+    "t": "Hymenolepis nana"
+   },
+   {
+    "k": "C",
+    "t": "Hymenolepis diminuta"
+   },
+   {
+    "k": "D",
+    "t": "Dipylidium caninum"
+   },
+   {
+    "k": "E",
+    "t": "Taenia spp."
+   },
+   {
+    "k": "F",
+    "t": "Paragonimus westermani"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "檸檬形、有極絲 → H. nana。 Paragonimus 卵也有卵蓋，但卵蓋邊緣有肩峰、較不對稱，是吸蟲。",
+  "topics": [
+   "配合題",
+   "絛蟲蟲卵"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-C3",
+  "source": "模擬新題",
+  "chapter": "cestodes-cyclo",
+  "type": "mcq",
+  "stem": "（題組・配合 C）配合題 3／5：Match each egg or diagnostic finding with the parasite.（每個選項最多用一次）\n\n3. Larger round egg with radial striations on the shell; no polar filaments",
+  "options": [
+   {
+    "k": "A",
+    "t": "Diphyllobothrium latum"
+   },
+   {
+    "k": "B",
+    "t": "Hymenolepis nana"
+   },
+   {
+    "k": "C",
+    "t": "Hymenolepis diminuta"
+   },
+   {
+    "k": "D",
+    "t": "Dipylidium caninum"
+   },
+   {
+    "k": "E",
+    "t": "Taenia spp."
+   },
+   {
+    "k": "F",
+    "t": "Paragonimus westermani"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "荷包蛋樣、卵殼放射紋、無極絲 → H. diminuta。 Paragonimus 卵也有卵蓋，但卵蓋邊緣有肩峰、較不對稱，是吸蟲。",
+  "topics": [
+   "配合題",
+   "絛蟲蟲卵"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-C4",
+  "source": "模擬新題",
+  "chapter": "cestodes-cyclo",
+  "type": "mcq",
+  "stem": "（題組・配合 C）配合題 4／5：Match each egg or diagnostic finding with the parasite.（每個選項最多用一次）\n\n4. Thick, radially striated embryophore enclosing a hexacanth oncosphere",
+  "options": [
+   {
+    "k": "A",
+    "t": "Diphyllobothrium latum"
+   },
+   {
+    "k": "B",
+    "t": "Hymenolepis nana"
+   },
+   {
+    "k": "C",
+    "t": "Hymenolepis diminuta"
+   },
+   {
+    "k": "D",
+    "t": "Dipylidium caninum"
+   },
+   {
+    "k": "E",
+    "t": "Taenia spp."
+   },
+   {
+    "k": "F",
+    "t": "Paragonimus westermani"
+   }
+  ],
+  "answer": [
+   "E"
+  ],
+  "explain": "放射紋在胚膜（embryophore）→ Taenia（寫 Taenia spp. 即可）。 Paragonimus 卵也有卵蓋，但卵蓋邊緣有肩峰、較不對稱，是吸蟲。",
+  "topics": [
+   "配合題",
+   "絛蟲蟲卵"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-C5",
+  "source": "模擬新題",
+  "chapter": "cestodes-cyclo",
+  "type": "mcq",
+  "stem": "（題組・配合 C）配合題 5／5：Match each egg or diagnostic finding with the parasite.（每個選項最多用一次）\n\n5. Operculated, symmetric egg with blunt ends and a small knob at the abopercular end",
+  "options": [
+   {
+    "k": "A",
+    "t": "Diphyllobothrium latum"
+   },
+   {
+    "k": "B",
+    "t": "Hymenolepis nana"
+   },
+   {
+    "k": "C",
+    "t": "Hymenolepis diminuta"
+   },
+   {
+    "k": "D",
+    "t": "Dipylidium caninum"
+   },
+   {
+    "k": "E",
+    "t": "Taenia spp."
+   },
+   {
+    "k": "F",
+    "t": "Paragonimus westermani"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "有卵蓋、對稱、頭尾鈍、末端小突起 → D. latum。 Paragonimus 卵也有卵蓋，但卵蓋邊緣有肩峰、較不對稱，是吸蟲。",
+  "topics": [
+   "配合題",
+   "絛蟲蟲卵"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-D1",
+  "source": "模擬新題",
+  "chapter": "protozoa-lumen",
+  "type": "mcq",
+  "stem": "（題組・配合 D）配合題 1／5：Match each finding with the protozoan.（每個選項最多用一次）\n\n1. Mature cyst with a single nucleus and a large glycogen vacuole",
+  "options": [
+   {
+    "k": "A",
+    "t": "Entamoeba histolytica"
+   },
+   {
+    "k": "B",
+    "t": "Entamoeba coli"
+   },
+   {
+    "k": "C",
+    "t": "Iodamoeba bütschlii"
+   },
+   {
+    "k": "D",
+    "t": "Giardia lamblia"
+   },
+   {
+    "k": "E",
+    "t": "Trichomonas vaginalis"
+   },
+   {
+    "k": "F",
+    "t": "Naegleria fowleri"
+   },
+   {
+    "k": "G",
+    "t": "Acanthamoeba spp."
+   },
+   {
+    "k": "H",
+    "t": "Balantidium coli"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "嗜碘阿米巴：1 核、大肝糖泡。 其餘選項：E. coli 囊體 8 核；N. fowleri 造成 PAM；B. coli 是最大的腸道原蟲、有纖毛與大小核。",
+  "topics": [
+   "配合題",
+   "腸腔道原蟲"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-D2",
+  "source": "模擬新題",
+  "chapter": "protozoa-lumen",
+  "type": "mcq",
+  "stem": "（題組・配合 D）配合題 2／5：Match each finding with the protozoan.（每個選項最多用一次）\n\n2. Flask-shaped colonic ulcers; trophozoites contain ingested red cells",
+  "options": [
+   {
+    "k": "A",
+    "t": "Entamoeba histolytica"
+   },
+   {
+    "k": "B",
+    "t": "Entamoeba coli"
+   },
+   {
+    "k": "C",
+    "t": "Iodamoeba bütschlii"
+   },
+   {
+    "k": "D",
+    "t": "Giardia lamblia"
+   },
+   {
+    "k": "E",
+    "t": "Trichomonas vaginalis"
+   },
+   {
+    "k": "F",
+    "t": "Naegleria fowleri"
+   },
+   {
+    "k": "G",
+    "t": "Acanthamoeba spp."
+   },
+   {
+    "k": "H",
+    "t": "Balantidium coli"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "痢疾阿米巴：燒瓶狀潰瘍、活動體吞紅血球。 其餘選項：E. coli 囊體 8 核；N. fowleri 造成 PAM；B. coli 是最大的腸道原蟲、有纖毛與大小核。",
+  "topics": [
+   "配合題",
+   "腸腔道原蟲"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-D3",
+  "source": "模擬新題",
+  "chapter": "protozoa-lumen",
+  "type": "mcq",
+  "stem": "（題組・配合 D）配合題 3／5：Match each finding with the protozoan.（每個選項最多用一次）\n\n3. No cyst stage; \"strawberry cervix\"",
+  "options": [
+   {
+    "k": "A",
+    "t": "Entamoeba histolytica"
+   },
+   {
+    "k": "B",
+    "t": "Entamoeba coli"
+   },
+   {
+    "k": "C",
+    "t": "Iodamoeba bütschlii"
+   },
+   {
+    "k": "D",
+    "t": "Giardia lamblia"
+   },
+   {
+    "k": "E",
+    "t": "Trichomonas vaginalis"
+   },
+   {
+    "k": "F",
+    "t": "Naegleria fowleri"
+   },
+   {
+    "k": "G",
+    "t": "Acanthamoeba spp."
+   },
+   {
+    "k": "H",
+    "t": "Balantidium coli"
+   }
+  ],
+  "answer": [
+   "E"
+  ],
+  "explain": "陰道滴蟲：無囊體、草莓狀子宮頸。 其餘選項：E. coli 囊體 8 核；N. fowleri 造成 PAM；B. coli 是最大的腸道原蟲、有纖毛與大小核。",
+  "topics": [
+   "配合題",
+   "腸腔道原蟲"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-D4",
+  "source": "模擬新題",
+  "chapter": "protozoa-lumen",
+  "type": "mcq",
+  "stem": "（題組・配合 D）配合題 4／5：Match each finding with the protozoan.（每個選項最多用一次）\n\n4. Keratitis in contact-lens wearers",
+  "options": [
+   {
+    "k": "A",
+    "t": "Entamoeba histolytica"
+   },
+   {
+    "k": "B",
+    "t": "Entamoeba coli"
+   },
+   {
+    "k": "C",
+    "t": "Iodamoeba bütschlii"
+   },
+   {
+    "k": "D",
+    "t": "Giardia lamblia"
+   },
+   {
+    "k": "E",
+    "t": "Trichomonas vaginalis"
+   },
+   {
+    "k": "F",
+    "t": "Naegleria fowleri"
+   },
+   {
+    "k": "G",
+    "t": "Acanthamoeba spp."
+   },
+   {
+    "k": "H",
+    "t": "Balantidium coli"
+   }
+  ],
+  "answer": [
+   "G"
+  ],
+  "explain": "棘阿米巴：隱形眼鏡角膜炎（也會造成免疫低下者的 GAE）。 其餘選項：E. coli 囊體 8 核；N. fowleri 造成 PAM；B. coli 是最大的腸道原蟲、有纖毛與大小核。",
+  "topics": [
+   "配合題",
+   "腸腔道原蟲"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-D5",
+  "source": "模擬新題",
+  "chapter": "protozoa-lumen",
+  "type": "mcq",
+  "stem": "（題組・配合 D）配合題 5／5：Match each finding with the protozoan.（每個選項最多用一次）\n\n5. Pear-shaped trophozoite with two nuclei and a ventral sucking disc; steatorrhea",
+  "options": [
+   {
+    "k": "A",
+    "t": "Entamoeba histolytica"
+   },
+   {
+    "k": "B",
+    "t": "Entamoeba coli"
+   },
+   {
+    "k": "C",
+    "t": "Iodamoeba bütschlii"
+   },
+   {
+    "k": "D",
+    "t": "Giardia lamblia"
+   },
+   {
+    "k": "E",
+    "t": "Trichomonas vaginalis"
+   },
+   {
+    "k": "F",
+    "t": "Naegleria fowleri"
+   },
+   {
+    "k": "G",
+    "t": "Acanthamoeba spp."
+   },
+   {
+    "k": "H",
+    "t": "Balantidium coli"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "梨形鞭毛蟲：2 核＋吸盤、脂肪瀉。 其餘選項：E. coli 囊體 8 核；N. fowleri 造成 PAM；B. coli 是最大的腸道原蟲、有纖毛與大小核。",
+  "topics": [
+   "配合題",
+   "腸腔道原蟲"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-E1",
+  "source": "模擬新題",
+  "chapter": "protozoa-blood",
+  "type": "mcq",
+  "stem": "（題組・配合 E）配合題 1／5：Match each clinical clue with the parasite.（每個選項最多用一次）\n\n1. Winterbottom's sign (posterior cervical lymphadenopathy); West Africa; chronic course",
+  "options": [
+   {
+    "k": "A",
+    "t": "Trypanosoma brucei gambiense"
+   },
+   {
+    "k": "B",
+    "t": "Trypanosoma brucei rhodesiense"
+   },
+   {
+    "k": "C",
+    "t": "Trypanosoma cruzi"
+   },
+   {
+    "k": "D",
+    "t": "Leishmania donovani"
+   },
+   {
+    "k": "E",
+    "t": "Leishmania braziliensis"
+   },
+   {
+    "k": "F",
+    "t": "Leishmania tropica"
+   },
+   {
+    "k": "G",
+    "t": "Plasmodium falciparum"
+   },
+   {
+    "k": "H",
+    "t": "Babesia microti"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "Winterbottom's sign＋西非、慢性 → gambiense。 其餘選項：L. tropica 是皮膚型（東方癤）；惡性瘧、巴貝氏蟲是孢子蟲。",
+  "topics": [
+   "配合題",
+   "血液鞭毛蟲"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-E2",
+  "source": "模擬新題",
+  "chapter": "protozoa-blood",
+  "type": "mcq",
+  "stem": "（題組・配合 E）配合題 2／5：Match each clinical clue with the parasite.（每個選項最多用一次）\n\n2. Romaña's sign (unilateral painless eyelid swelling)",
+  "options": [
+   {
+    "k": "A",
+    "t": "Trypanosoma brucei gambiense"
+   },
+   {
+    "k": "B",
+    "t": "Trypanosoma brucei rhodesiense"
+   },
+   {
+    "k": "C",
+    "t": "Trypanosoma cruzi"
+   },
+   {
+    "k": "D",
+    "t": "Leishmania donovani"
+   },
+   {
+    "k": "E",
+    "t": "Leishmania braziliensis"
+   },
+   {
+    "k": "F",
+    "t": "Leishmania tropica"
+   },
+   {
+    "k": "G",
+    "t": "Plasmodium falciparum"
+   },
+   {
+    "k": "H",
+    "t": "Babesia microti"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "Romaña's sign → 美洲錐蟲。 其餘選項：L. tropica 是皮膚型（東方癤）；惡性瘧、巴貝氏蟲是孢子蟲。",
+  "topics": [
+   "配合題",
+   "血液鞭毛蟲"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-E3",
+  "source": "模擬新題",
+  "chapter": "protozoa-blood",
+  "type": "mcq",
+  "stem": "（題組・配合 E）配合題 3／5：Match each clinical clue with the parasite.（每個選項最多用一次）\n\n3. Kala-azar followed by post-kala-azar dermal leishmaniasis (PKDL)",
+  "options": [
+   {
+    "k": "A",
+    "t": "Trypanosoma brucei gambiense"
+   },
+   {
+    "k": "B",
+    "t": "Trypanosoma brucei rhodesiense"
+   },
+   {
+    "k": "C",
+    "t": "Trypanosoma cruzi"
+   },
+   {
+    "k": "D",
+    "t": "Leishmania donovani"
+   },
+   {
+    "k": "E",
+    "t": "Leishmania braziliensis"
+   },
+   {
+    "k": "F",
+    "t": "Leishmania tropica"
+   },
+   {
+    "k": "G",
+    "t": "Plasmodium falciparum"
+   },
+   {
+    "k": "H",
+    "t": "Babesia microti"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "黑熱病、PKDL → L. donovani。 其餘選項：L. tropica 是皮膚型（東方癤）；惡性瘧、巴貝氏蟲是孢子蟲。",
+  "topics": [
+   "配合題",
+   "血液鞭毛蟲"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-E4",
+  "source": "模擬新題",
+  "chapter": "protozoa-blood",
+  "type": "mcq",
+  "stem": "（題組・配合 E）配合題 4／5：Match each clinical clue with the parasite.（每個選項最多用一次）\n\n4. Mucocutaneous lesions destroying the nasal septum; Amazon basin",
+  "options": [
+   {
+    "k": "A",
+    "t": "Trypanosoma brucei gambiense"
+   },
+   {
+    "k": "B",
+    "t": "Trypanosoma brucei rhodesiense"
+   },
+   {
+    "k": "C",
+    "t": "Trypanosoma cruzi"
+   },
+   {
+    "k": "D",
+    "t": "Leishmania donovani"
+   },
+   {
+    "k": "E",
+    "t": "Leishmania braziliensis"
+   },
+   {
+    "k": "F",
+    "t": "Leishmania tropica"
+   },
+   {
+    "k": "G",
+    "t": "Plasmodium falciparum"
+   },
+   {
+    "k": "H",
+    "t": "Babesia microti"
+   }
+  ],
+  "answer": [
+   "E"
+  ],
+  "explain": "黏膜皮膚型 → L. braziliensis（老師說可以記）。 其餘選項：L. tropica 是皮膚型（東方癤）；惡性瘧、巴貝氏蟲是孢子蟲。",
+  "topics": [
+   "配合題",
+   "血液鞭毛蟲"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-E5",
+  "source": "模擬新題",
+  "chapter": "protozoa-blood",
+  "type": "mcq",
+  "stem": "（題組・配合 E）配合題 5／5：Match each clinical clue with the parasite.（每個選項最多用一次）\n\n5. Rapidly progressive East African sleeping sickness; DFMO is ineffective",
+  "options": [
+   {
+    "k": "A",
+    "t": "Trypanosoma brucei gambiense"
+   },
+   {
+    "k": "B",
+    "t": "Trypanosoma brucei rhodesiense"
+   },
+   {
+    "k": "C",
+    "t": "Trypanosoma cruzi"
+   },
+   {
+    "k": "D",
+    "t": "Leishmania donovani"
+   },
+   {
+    "k": "E",
+    "t": "Leishmania braziliensis"
+   },
+   {
+    "k": "F",
+    "t": "Leishmania tropica"
+   },
+   {
+    "k": "G",
+    "t": "Plasmodium falciparum"
+   },
+   {
+    "k": "H",
+    "t": "Babesia microti"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "東非、進展快、DFMO 無效 → rhodesiense。 其餘選項：L. tropica 是皮膚型（東方癤）；惡性瘧、巴貝氏蟲是孢子蟲。",
+  "topics": [
+   "配合題",
+   "血液鞭毛蟲"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-F1",
+  "source": "模擬新題",
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "（題組・配合 F）配合題 1／5：Match each description with the stage.（每個選項最多用一次）\n\n1. Dormant liver stage of P. vivax and P. ovale that causes relapse",
+  "options": [
+   {
+    "k": "A",
+    "t": "Sporozoite"
+   },
+   {
+    "k": "B",
+    "t": "Hypnozoite"
+   },
+   {
+    "k": "C",
+    "t": "Merozoite"
+   },
+   {
+    "k": "D",
+    "t": "Gametocyte"
+   },
+   {
+    "k": "E",
+    "t": "Ookinete"
+   },
+   {
+    "k": "F",
+    "t": "Oocyst"
+   },
+   {
+    "k": "G",
+    "t": "Tachyzoite"
+   },
+   {
+    "k": "H",
+    "t": "Bradyzoite"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "肝臟休眠子 hypnozoite（只有間日瘧、卵圓瘧）。 其餘選項：merozoite 由裂殖體釋出、侵入紅血球；gametocyte 是蚊子的感染期；oocyst 在蚊子中腸壁（瘧原蟲）或貓糞（弓蟲）。老師：「各個階段叫什麼形態，相當重要」。",
+  "topics": [
+   "配合題",
+   "瘧原蟲生活史"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-F2",
+  "source": "模擬新題",
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "（題組・配合 F）配合題 2／5：Match each description with the stage.（每個選項最多用一次）\n\n2. Motile zygote that penetrates the mosquito midgut wall",
+  "options": [
+   {
+    "k": "A",
+    "t": "Sporozoite"
+   },
+   {
+    "k": "B",
+    "t": "Hypnozoite"
+   },
+   {
+    "k": "C",
+    "t": "Merozoite"
+   },
+   {
+    "k": "D",
+    "t": "Gametocyte"
+   },
+   {
+    "k": "E",
+    "t": "Ookinete"
+   },
+   {
+    "k": "F",
+    "t": "Oocyst"
+   },
+   {
+    "k": "G",
+    "t": "Tachyzoite"
+   },
+   {
+    "k": "H",
+    "t": "Bradyzoite"
+   }
+  ],
+  "answer": [
+   "E"
+  ],
+  "explain": "會動的合子 ookinete，穿過蚊子中腸上皮後成 oocyst。 其餘選項：merozoite 由裂殖體釋出、侵入紅血球；gametocyte 是蚊子的感染期；oocyst 在蚊子中腸壁（瘧原蟲）或貓糞（弓蟲）。老師：「各個階段叫什麼形態，相當重要」。",
+  "topics": [
+   "配合題",
+   "瘧原蟲生活史"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-F3",
+  "source": "模擬新題",
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "（題組・配合 F）配合題 3／5：Match each description with the stage.（每個選項最多用一次）\n\n3. Stage in the mosquito salivary gland that is injected into humans",
+  "options": [
+   {
+    "k": "A",
+    "t": "Sporozoite"
+   },
+   {
+    "k": "B",
+    "t": "Hypnozoite"
+   },
+   {
+    "k": "C",
+    "t": "Merozoite"
+   },
+   {
+    "k": "D",
+    "t": "Gametocyte"
+   },
+   {
+    "k": "E",
+    "t": "Ookinete"
+   },
+   {
+    "k": "F",
+    "t": "Oocyst"
+   },
+   {
+    "k": "G",
+    "t": "Tachyzoite"
+   },
+   {
+    "k": "H",
+    "t": "Bradyzoite"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "唾腺中的 sporozoite 是人的感染期。 其餘選項：merozoite 由裂殖體釋出、侵入紅血球；gametocyte 是蚊子的感染期；oocyst 在蚊子中腸壁（瘧原蟲）或貓糞（弓蟲）。老師：「各個階段叫什麼形態，相當重要」。",
+  "topics": [
+   "配合題",
+   "瘧原蟲生活史"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-F4",
+  "source": "模擬新題",
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "（題組・配合 F）配合題 4／5：Match each description with the stage.（每個選項最多用一次）\n\n4. Rapidly multiplying Toxoplasma stage of acute infection",
+  "options": [
+   {
+    "k": "A",
+    "t": "Sporozoite"
+   },
+   {
+    "k": "B",
+    "t": "Hypnozoite"
+   },
+   {
+    "k": "C",
+    "t": "Merozoite"
+   },
+   {
+    "k": "D",
+    "t": "Gametocyte"
+   },
+   {
+    "k": "E",
+    "t": "Ookinete"
+   },
+   {
+    "k": "F",
+    "t": "Oocyst"
+   },
+   {
+    "k": "G",
+    "t": "Tachyzoite"
+   },
+   {
+    "k": "H",
+    "t": "Bradyzoite"
+   }
+  ],
+  "answer": [
+   "G"
+  ],
+  "explain": "速殖子 tachyzoite。 其餘選項：merozoite 由裂殖體釋出、侵入紅血球；gametocyte 是蚊子的感染期；oocyst 在蚊子中腸壁（瘧原蟲）或貓糞（弓蟲）。老師：「各個階段叫什麼形態，相當重要」。",
+  "topics": [
+   "配合題",
+   "瘧原蟲生活史"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-F5",
+  "source": "模擬新題",
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "（題組・配合 F）配合題 5／5：Match each description with the stage.（每個選項最多用一次）\n\n5. Slowly multiplying Toxoplasma stage within tissue cysts",
+  "options": [
+   {
+    "k": "A",
+    "t": "Sporozoite"
+   },
+   {
+    "k": "B",
+    "t": "Hypnozoite"
+   },
+   {
+    "k": "C",
+    "t": "Merozoite"
+   },
+   {
+    "k": "D",
+    "t": "Gametocyte"
+   },
+   {
+    "k": "E",
+    "t": "Ookinete"
+   },
+   {
+    "k": "F",
+    "t": "Oocyst"
+   },
+   {
+    "k": "G",
+    "t": "Tachyzoite"
+   },
+   {
+    "k": "H",
+    "t": "Bradyzoite"
+   }
+  ],
+  "answer": [
+   "H"
+  ],
+  "explain": "緩殖子 bradyzoite，在組織囊體內。 其餘選項：merozoite 由裂殖體釋出、侵入紅血球；gametocyte 是蚊子的感染期；oocyst 在蚊子中腸壁（瘧原蟲）或貓糞（弓蟲）。老師：「各個階段叫什麼形態，相當重要」。",
+  "topics": [
+   "配合題",
+   "瘧原蟲生活史"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-G1",
+  "source": "模擬新題",
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "（題組・配合 G）配合題 1／5：Match each finding with the organism.（每個選項最多用一次）\n\n1. Band-form trophozoites, rosette schizonts, 72-hour fever cycle",
+  "options": [
+   {
+    "k": "A",
+    "t": "Plasmodium falciparum"
+   },
+   {
+    "k": "B",
+    "t": "Plasmodium vivax"
+   },
+   {
+    "k": "C",
+    "t": "Plasmodium malariae"
+   },
+   {
+    "k": "D",
+    "t": "Plasmodium ovale"
+   },
+   {
+    "k": "E",
+    "t": "Plasmodium knowlesi"
+   },
+   {
+    "k": "F",
+    "t": "Babesia microti"
+   },
+   {
+    "k": "G",
+    "t": "Toxoplasma gondii"
+   },
+   {
+    "k": "H",
+    "t": "Cryptosporidium parvum"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "帶狀體、菊花狀裂殖體、72 小時 → 三日瘧。 其餘選項：P. vivax 紅血球變大、阿米巴狀；P. knowlesi 是獼猴瘧原蟲（台灣有境外移入）；弓蟲的最終宿主是貓。",
+  "topics": [
+   "配合題",
+   "孢子蟲"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-G2",
+  "source": "模擬新題",
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "（題組・配合 G）配合題 2／5：Match each finding with the organism.（每個選項最多用一次）\n\n2. Crescent-shaped gametocytes, Maurer's clefts, cerebral malaria",
+  "options": [
+   {
+    "k": "A",
+    "t": "Plasmodium falciparum"
+   },
+   {
+    "k": "B",
+    "t": "Plasmodium vivax"
+   },
+   {
+    "k": "C",
+    "t": "Plasmodium malariae"
+   },
+   {
+    "k": "D",
+    "t": "Plasmodium ovale"
+   },
+   {
+    "k": "E",
+    "t": "Plasmodium knowlesi"
+   },
+   {
+    "k": "F",
+    "t": "Babesia microti"
+   },
+   {
+    "k": "G",
+    "t": "Toxoplasma gondii"
+   },
+   {
+    "k": "H",
+    "t": "Cryptosporidium parvum"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "新月形配子體、Maurer's clefts、腦性瘧 → 惡性瘧。 其餘選項：P. vivax 紅血球變大、阿米巴狀；P. knowlesi 是獼猴瘧原蟲（台灣有境外移入）；弓蟲的最終宿主是貓。",
+  "topics": [
+   "配合題",
+   "孢子蟲"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-G3",
+  "source": "模擬新題",
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "（題組・配合 G）配合題 3／5：Match each finding with the organism.（每個選項最多用一次）\n\n3. Oval, fimbriated infected red cells with Schüffner's dots",
+  "options": [
+   {
+    "k": "A",
+    "t": "Plasmodium falciparum"
+   },
+   {
+    "k": "B",
+    "t": "Plasmodium vivax"
+   },
+   {
+    "k": "C",
+    "t": "Plasmodium malariae"
+   },
+   {
+    "k": "D",
+    "t": "Plasmodium ovale"
+   },
+   {
+    "k": "E",
+    "t": "Plasmodium knowlesi"
+   },
+   {
+    "k": "F",
+    "t": "Babesia microti"
+   },
+   {
+    "k": "G",
+    "t": "Toxoplasma gondii"
+   },
+   {
+    "k": "H",
+    "t": "Cryptosporidium parvum"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "橢圓、邊緣鬚狀＋Schüffner's dots → 卵圓瘧（間日瘧是變大、不橢圓）。 其餘選項：P. vivax 紅血球變大、阿米巴狀；P. knowlesi 是獼猴瘧原蟲（台灣有境外移入）；弓蟲的最終宿主是貓。",
+  "topics": [
+   "配合題",
+   "孢子蟲"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-G4",
+  "source": "模擬新題",
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "（題組・配合 G）配合題 4／5：Match each finding with the organism.（每個選項最多用一次）\n\n4. Intra-erythrocytic tetrads (\"Maltese cross\") without pigment; transmitted by Ixodes ticks",
+  "options": [
+   {
+    "k": "A",
+    "t": "Plasmodium falciparum"
+   },
+   {
+    "k": "B",
+    "t": "Plasmodium vivax"
+   },
+   {
+    "k": "C",
+    "t": "Plasmodium malariae"
+   },
+   {
+    "k": "D",
+    "t": "Plasmodium ovale"
+   },
+   {
+    "k": "E",
+    "t": "Plasmodium knowlesi"
+   },
+   {
+    "k": "F",
+    "t": "Babesia microti"
+   },
+   {
+    "k": "G",
+    "t": "Toxoplasma gondii"
+   },
+   {
+    "k": "H",
+    "t": "Cryptosporidium parvum"
+   }
+  ],
+  "answer": [
+   "F"
+  ],
+  "explain": "四分體、無色素、硬蜱 → 巴貝氏蟲。 其餘選項：P. vivax 紅血球變大、阿米巴狀；P. knowlesi 是獼猴瘧原蟲（台灣有境外移入）；弓蟲的最終宿主是貓。",
+  "topics": [
+   "配合題",
+   "孢子蟲"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-G5",
+  "source": "模擬新題",
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "（題組・配合 G）配合題 5／5：Match each finding with the organism.（每個選項最多用一次）\n\n5. Chlorine-resistant oocysts detected by modified acid-fast stain; chronic diarrhea in AIDS",
+  "options": [
+   {
+    "k": "A",
+    "t": "Plasmodium falciparum"
+   },
+   {
+    "k": "B",
+    "t": "Plasmodium vivax"
+   },
+   {
+    "k": "C",
+    "t": "Plasmodium malariae"
+   },
+   {
+    "k": "D",
+    "t": "Plasmodium ovale"
+   },
+   {
+    "k": "E",
+    "t": "Plasmodium knowlesi"
+   },
+   {
+    "k": "F",
+    "t": "Babesia microti"
+   },
+   {
+    "k": "G",
+    "t": "Toxoplasma gondii"
+   },
+   {
+    "k": "H",
+    "t": "Cryptosporidium parvum"
+   }
+  ],
+  "answer": [
+   "H"
+  ],
+  "explain": "耐氯、改良抗酸染色、AIDS 慢性腹瀉 → 隱孢子蟲。 其餘選項：P. vivax 紅血球變大、阿米巴狀；P. knowlesi 是獼猴瘧原蟲（台灣有境外移入）；弓蟲的最終宿主是貓。",
+  "topics": [
+   "配合題",
+   "孢子蟲"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-H1",
+  "source": "模擬新題",
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "（題組・配合 H）配合題 1／5：Match each vector with the disease(s) it transmits.（每個選項最多用一次）\n\n1. Xenopsylla cheopis (oriental rat flea)",
+  "options": [
+   {
+    "k": "A",
+    "t": "Plague and endemic (murine) typhus"
+   },
+   {
+    "k": "B",
+    "t": "Epidemic typhus, trench fever and relapsing fever"
+   },
+   {
+    "k": "C",
+    "t": "Scrub typhus"
+   },
+   {
+    "k": "D",
+    "t": "Lyme disease and babesiosis"
+   },
+   {
+    "k": "E",
+    "t": "African trypanosomiasis"
+   },
+   {
+    "k": "F",
+    "t": "Leishmaniasis"
+   },
+   {
+    "k": "G",
+    "t": "Onchocerciasis"
+   },
+   {
+    "k": "H",
+    "t": "Chagas disease"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "鼠蚤 → 鼠疫、地方性斑疹傷寒。 其餘選項：硬蜱 → 萊姆病、巴貝氏蟲；蚋 → 蟠尾絲蟲；錐鼻蟲 → Chagas disease。",
+  "topics": [
+   "配合題",
+   "病媒對應"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-H2",
+  "source": "模擬新題",
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "（題組・配合 H）配合題 2／5：Match each vector with the disease(s) it transmits.（每個選項最多用一次）\n\n2. Pediculus humanus corporis (body louse)",
+  "options": [
+   {
+    "k": "A",
+    "t": "Plague and endemic (murine) typhus"
+   },
+   {
+    "k": "B",
+    "t": "Epidemic typhus, trench fever and relapsing fever"
+   },
+   {
+    "k": "C",
+    "t": "Scrub typhus"
+   },
+   {
+    "k": "D",
+    "t": "Lyme disease and babesiosis"
+   },
+   {
+    "k": "E",
+    "t": "African trypanosomiasis"
+   },
+   {
+    "k": "F",
+    "t": "Leishmaniasis"
+   },
+   {
+    "k": "G",
+    "t": "Onchocerciasis"
+   },
+   {
+    "k": "H",
+    "t": "Chagas disease"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "體蝨 → 流行性斑疹傷寒（最嚴重）、戰壕熱、回歸熱。 其餘選項：硬蜱 → 萊姆病、巴貝氏蟲；蚋 → 蟠尾絲蟲；錐鼻蟲 → Chagas disease。",
+  "topics": [
+   "配合題",
+   "病媒對應"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-H3",
+  "source": "模擬新題",
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "（題組・配合 H）配合題 3／5：Match each vector with the disease(s) it transmits.（每個選項最多用一次）\n\n3. Leptotrombidium (chigger larva)",
+  "options": [
+   {
+    "k": "A",
+    "t": "Plague and endemic (murine) typhus"
+   },
+   {
+    "k": "B",
+    "t": "Epidemic typhus, trench fever and relapsing fever"
+   },
+   {
+    "k": "C",
+    "t": "Scrub typhus"
+   },
+   {
+    "k": "D",
+    "t": "Lyme disease and babesiosis"
+   },
+   {
+    "k": "E",
+    "t": "African trypanosomiasis"
+   },
+   {
+    "k": "F",
+    "t": "Leishmaniasis"
+   },
+   {
+    "k": "G",
+    "t": "Onchocerciasis"
+   },
+   {
+    "k": "H",
+    "t": "Chagas disease"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "恙蟎幼蟲 → 恙蟲病（叢林型斑疹傷寒）。 其餘選項：硬蜱 → 萊姆病、巴貝氏蟲；蚋 → 蟠尾絲蟲；錐鼻蟲 → Chagas disease。",
+  "topics": [
+   "配合題",
+   "病媒對應"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-H4",
+  "source": "模擬新題",
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "（題組・配合 H）配合題 4／5：Match each vector with the disease(s) it transmits.（每個選項最多用一次）\n\n4. Glossina (tsetse fly)",
+  "options": [
+   {
+    "k": "A",
+    "t": "Plague and endemic (murine) typhus"
+   },
+   {
+    "k": "B",
+    "t": "Epidemic typhus, trench fever and relapsing fever"
+   },
+   {
+    "k": "C",
+    "t": "Scrub typhus"
+   },
+   {
+    "k": "D",
+    "t": "Lyme disease and babesiosis"
+   },
+   {
+    "k": "E",
+    "t": "African trypanosomiasis"
+   },
+   {
+    "k": "F",
+    "t": "Leishmaniasis"
+   },
+   {
+    "k": "G",
+    "t": "Onchocerciasis"
+   },
+   {
+    "k": "H",
+    "t": "Chagas disease"
+   }
+  ],
+  "answer": [
+   "E"
+  ],
+  "explain": "采采蠅 → 非洲錐蟲。 其餘選項：硬蜱 → 萊姆病、巴貝氏蟲；蚋 → 蟠尾絲蟲；錐鼻蟲 → Chagas disease。",
+  "topics": [
+   "配合題",
+   "病媒對應"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-H5",
+  "source": "模擬新題",
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "（題組・配合 H）配合題 5／5：Match each vector with the disease(s) it transmits.（每個選項最多用一次）\n\n5. Phlebotomus / Lutzomyia (sand fly)",
+  "options": [
+   {
+    "k": "A",
+    "t": "Plague and endemic (murine) typhus"
+   },
+   {
+    "k": "B",
+    "t": "Epidemic typhus, trench fever and relapsing fever"
+   },
+   {
+    "k": "C",
+    "t": "Scrub typhus"
+   },
+   {
+    "k": "D",
+    "t": "Lyme disease and babesiosis"
+   },
+   {
+    "k": "E",
+    "t": "African trypanosomiasis"
+   },
+   {
+    "k": "F",
+    "t": "Leishmaniasis"
+   },
+   {
+    "k": "G",
+    "t": "Onchocerciasis"
+   },
+   {
+    "k": "H",
+    "t": "Chagas disease"
+   }
+  ],
+  "answer": [
+   "F"
+  ],
+  "explain": "白蛉 → 利什曼。 其餘選項：硬蜱 → 萊姆病、巴貝氏蟲；蚋 → 蟠尾絲蟲；錐鼻蟲 → Chagas disease。",
+  "topics": [
+   "配合題",
+   "病媒對應"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-I1",
+  "source": "模擬新題",
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "（題組・配合 I）配合題 1／5：Match each vector in Taiwan with the disease or role.（每個選項最多用一次）\n\n1. Anopheles minimus",
+  "options": [
+   {
+    "k": "A",
+    "t": "Malaria (eradicated in Taiwan in 1965)"
+   },
+   {
+    "k": "B",
+    "t": "Japanese encephalitis"
+   },
+   {
+    "k": "C",
+    "t": "Dengue fever"
+   },
+   {
+    "k": "D",
+    "t": "Bancroftian filariasis (Kinmen)"
+   },
+   {
+    "k": "E",
+    "t": "Scrub typhus"
+   },
+   {
+    "k": "F",
+    "t": "Plague"
+   },
+   {
+    "k": "G",
+    "t": "Lyme disease"
+   },
+   {
+    "k": "H",
+    "t": "Mechanical transmission of enteric pathogens"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "矮小瘧蚊 → 瘧疾（台灣 1965 年根除）。 其餘選項：恙蟲病是恙蟎幼蟲；鼠疫是鼠蚤；萊姆病是硬蜱。",
+  "topics": [
+   "配合題",
+   "台灣病媒蚊"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-I2",
+  "source": "模擬新題",
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "（題組・配合 I）配合題 2／5：Match each vector in Taiwan with the disease or role.（每個選項最多用一次）\n\n2. Culex tritaeniorhynchus",
+  "options": [
+   {
+    "k": "A",
+    "t": "Malaria (eradicated in Taiwan in 1965)"
+   },
+   {
+    "k": "B",
+    "t": "Japanese encephalitis"
+   },
+   {
+    "k": "C",
+    "t": "Dengue fever"
+   },
+   {
+    "k": "D",
+    "t": "Bancroftian filariasis (Kinmen)"
+   },
+   {
+    "k": "E",
+    "t": "Scrub typhus"
+   },
+   {
+    "k": "F",
+    "t": "Plague"
+   },
+   {
+    "k": "G",
+    "t": "Lyme disease"
+   },
+   {
+    "k": "H",
+    "t": "Mechanical transmission of enteric pathogens"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "三斑家蚊 → 日本腦炎。 其餘選項：恙蟲病是恙蟎幼蟲；鼠疫是鼠蚤；萊姆病是硬蜱。",
+  "topics": [
+   "配合題",
+   "台灣病媒蚊"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-I3",
+  "source": "模擬新題",
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "（題組・配合 I）配合題 3／5：Match each vector in Taiwan with the disease or role.（每個選項最多用一次）\n\n3. Culex quinquefasciatus",
+  "options": [
+   {
+    "k": "A",
+    "t": "Malaria (eradicated in Taiwan in 1965)"
+   },
+   {
+    "k": "B",
+    "t": "Japanese encephalitis"
+   },
+   {
+    "k": "C",
+    "t": "Dengue fever"
+   },
+   {
+    "k": "D",
+    "t": "Bancroftian filariasis (Kinmen)"
+   },
+   {
+    "k": "E",
+    "t": "Scrub typhus"
+   },
+   {
+    "k": "F",
+    "t": "Plague"
+   },
+   {
+    "k": "G",
+    "t": "Lyme disease"
+   },
+   {
+    "k": "H",
+    "t": "Mechanical transmission of enteric pathogens"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "熱帶家蚊 → 金門班氏絲蟲病。 其餘選項：恙蟲病是恙蟎幼蟲；鼠疫是鼠蚤；萊姆病是硬蜱。",
+  "topics": [
+   "配合題",
+   "台灣病媒蚊"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-I4",
+  "source": "模擬新題",
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "（題組・配合 I）配合題 4／5：Match each vector in Taiwan with the disease or role.（每個選項最多用一次）\n\n4. Aedes aegypti",
+  "options": [
+   {
+    "k": "A",
+    "t": "Malaria (eradicated in Taiwan in 1965)"
+   },
+   {
+    "k": "B",
+    "t": "Japanese encephalitis"
+   },
+   {
+    "k": "C",
+    "t": "Dengue fever"
+   },
+   {
+    "k": "D",
+    "t": "Bancroftian filariasis (Kinmen)"
+   },
+   {
+    "k": "E",
+    "t": "Scrub typhus"
+   },
+   {
+    "k": "F",
+    "t": "Plague"
+   },
+   {
+    "k": "G",
+    "t": "Lyme disease"
+   },
+   {
+    "k": "H",
+    "t": "Mechanical transmission of enteric pathogens"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "埃及斑蚊 → 登革熱（北回歸線以南）。 其餘選項：恙蟲病是恙蟎幼蟲；鼠疫是鼠蚤；萊姆病是硬蜱。",
+  "topics": [
+   "配合題",
+   "台灣病媒蚊"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "nm-I5",
+  "source": "模擬新題",
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "（題組・配合 I）配合題 5／5：Match each vector in Taiwan with the disease or role.（每個選項最多用一次）\n\n5. Musca domestica (house fly)",
+  "options": [
+   {
+    "k": "A",
+    "t": "Malaria (eradicated in Taiwan in 1965)"
+   },
+   {
+    "k": "B",
+    "t": "Japanese encephalitis"
+   },
+   {
+    "k": "C",
+    "t": "Dengue fever"
+   },
+   {
+    "k": "D",
+    "t": "Bancroftian filariasis (Kinmen)"
+   },
+   {
+    "k": "E",
+    "t": "Scrub typhus"
+   },
+   {
+    "k": "F",
+    "t": "Plague"
+   },
+   {
+    "k": "G",
+    "t": "Lyme disease"
+   },
+   {
+    "k": "H",
+    "t": "Mechanical transmission of enteric pathogens"
+   }
+  ],
+  "answer": [
+   "H"
+  ],
+  "explain": "家蠅 → 機械式傳播。 其餘選項：恙蟲病是恙蟎幼蟲；鼠疫是鼠蚤；萊姆病是硬蜱。",
+  "topics": [
+   "配合題",
+   "台灣病媒蚊"
+  ],
+  "pattern": "配合題"
  }
 ]
