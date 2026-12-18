@@ -1064,7 +1064,7 @@
   "id": "k1151-11-20",
   "source": "1151 週考古",
   "num": 20,
-  "chapter": "cohort-cc",
+  "chapter": "bias",
   "type": "mcq",
   "stem": "In epidemiology study, the laboratory investigator who performed the assays usually is blinded to the hypothesis of the study. What is the bias that the investigator wants to eliminate?",
   "options": [
@@ -1092,7 +1092,7 @@
   "answer": [
    "D"
   ],
-  "explain": "做檢驗、判讀結果的人如果知道研究假說或受試者分組，可能不自覺地往預期方向判讀 → 觀察者偏差（observer bias）。讓他不知道假說（盲化）就是為了消除它。\n\n- (B) 訪談者偏差是問問題的人造成的。\n- (C) 監視偏差是某組被檢查得比較仔細。\n- (E) 回憶偏差來自受試者。",
+  "explain": "做檢驗、判讀結果的人如果知道研究假說或受試者分組，可能不自覺地往預期方向判讀 → 觀察者偏差（observer bias）。讓他不知道假說（盲化）就是為了消除它。\n\n- (B) 訪談者偏差是問問題的人造成的。\n- (C) 監視偏差是某組被檢查得比較仔細。\n- (E) 回憶偏差來自受試者。\n\n📍 偏差章〈資訊偏差的種類〉表格：observer bias（又稱診斷懷疑偏差）。",
   "topics": [
    "資訊偏差",
    "盲化"
