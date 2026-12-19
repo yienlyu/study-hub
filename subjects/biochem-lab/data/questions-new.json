@@ -1,1835 +1,1602 @@
 [
- {
-  "id": "new-01",
-  "source": "模擬新題",
-  "chapter": "restriction",
-  "type": "mcq",
-  "stem": "A circular plasmid has 3 sites for enzyme X. How many fragments are produced after complete digestion with X?",
-  "options": [
-   {
-    "k": "A",
-    "t": "2"
-   },
-   {
-    "k": "B",
-    "t": "3"
-   },
-   {
-    "k": "C",
-    "t": "4"
-   },
-   {
-    "k": "D",
-    "t": "1"
-   }
-  ],
-  "answer": [
-   "B"
-  ],
-  "explain": "環狀 DNA 有 n 個切位 → n 個片段；線狀 DNA 則是 n+1 個。",
-  "topics": [
-   "限制酶圖譜（physical map）"
-  ],
-  "pattern": "選正確／單一概念題"
- },
- {
-  "id": "new-02",
-  "source": "模擬新題",
-  "chapter": "restriction",
-  "type": "mcq",
-  "stem": "A 6 kb DNA digested with BamHI gives a single 6 kb band. The DNA is most likely:",
-  "options": [
-   {
-    "k": "A",
-    "t": "Linear, with one BamHI site"
-   },
-   {
-    "k": "B",
-    "t": "Circular, with one BamHI site"
-   },
-   {
-    "k": "C",
-    "t": "Linear, with no BamHI site"
-   },
-   {
-    "k": "D",
-    "t": "Circular, with two BamHI sites"
-   }
-  ],
-  "answer": [
-   "B"
-  ],
-  "explain": "單切只得一條等於全長的帶：環狀 DNA 被切開一次變成線狀。若是線狀而有一個切位會得到兩段；沒有切位則大小不變但不會「被切」（與未切的 SC／OC 帶型不同）。",
-  "topics": [
-   "限制酶圖譜（physical map）"
-  ],
-  "pattern": "選正確／單一概念題"
- },
- {
-  "id": "new-03",
-  "source": "模擬新題",
-  "chapter": "restriction",
-  "type": "mcq",
-  "stem": "Which restriction enzyme type recognizes short palindromic sequences and cuts within them, and is the type routinely used in molecular cloning?",
-  "options": [
-   {
-    "k": "A",
-    "t": "Type I"
-   },
-   {
-    "k": "B",
-    "t": "Type II"
-   },
-   {
-    "k": "C",
-    "t": "Type III"
-   },
-   {
-    "k": "D",
-    "t": "Type IV"
-   }
-  ],
-  "answer": [
-   "B"
-  ],
-  "explain": "Type II：限制與甲基化分開，辨識短回文序列並在序列內切，最常用（BamHI、XhoI、EcoRI）。Type I、III 兼具甲基化，切點不固定。",
-  "topics": [
-   "限制酶類型與辨識序列"
-  ],
-  "pattern": "選正確／單一概念題"
- },
- {
-  "id": "new-04",
-  "source": "模擬新題",
-  "chapter": "restriction",
-  "type": "mcq",
-  "stem": "Which of the following can stop a restriction enzyme digestion by removing its required cofactor?",
-  "options": [
-   {
-    "k": "A",
-    "t": "ATP"
-   },
-   {
-    "k": "B",
-    "t": "EDTA"
-   },
-   {
-    "k": "C",
-    "t": "Glycerol"
-   },
-   {
-    "k": "D",
-    "t": "SAM"
-   }
-  ],
-  "answer": [
-   "B"
-  ],
-  "explain": "大多數限制酶需要 Mg²⁺，EDTA 螯合 Mg²⁺ 即可停止反應。SAM 是 Type I 酵素的輔助分子。",
-  "topics": [
-   "限制酶類型與辨識序列"
-  ],
-  "pattern": "選正確／單一概念題"
- },
- {
-  "id": "new-05",
-  "source": "模擬新題",
-  "chapter": "restriction",
-  "type": "mcq",
-  "stem": "BamHI recognizes 5′-GGATCC-3′ and cuts G↓GATCC. What kind of end does it produce?",
-  "options": [
-   {
-    "k": "A",
-    "t": "Blunt end"
-   },
-   {
-    "k": "B",
-    "t": "3′-protruding sticky end"
-   },
-   {
-    "k": "C",
-    "t": "5′-protruding sticky end"
-   },
-   {
-    "k": "D",
-    "t": "Single-stranded gap"
-   }
-  ],
-  "answer": [
-   "C"
-  ],
-  "explain": "G↓GATCC 在兩股上交錯切，留下 5′-GATC 突出 → 5′ 突出黏端。PvuII（CAG↓CTG）才是平端；BglI 是 3′ 突出。",
-  "topics": [
-   "限制酶類型與辨識序列"
-  ],
-  "pattern": "選正確／單一概念題"
- },
- {
-  "id": "new-06",
-  "source": "模擬新題",
-  "chapter": "restriction",
-  "type": "mcq",
-  "stem": "The name \"EcoRI\" indicates:",
-  "options": [
-   {
-    "k": "A",
-    "t": "E. coli, strain R, the first enzyme identified from that strain"
-   },
-   {
-    "k": "B",
-    "t": "E. coli, restriction type I"
-   },
-   {
-    "k": "C",
-    "t": "Eco = endonuclease, R = recognition, I = type I"
-   },
-   {
-    "k": "D",
-    "t": "A Type I enzyme from E. coli"
-   }
-  ],
-  "answer": [
-   "A"
-  ],
-  "explain": "命名：屬第 1 字母＋種前 2 字母（Eco）＋品系（R，RY13）＋羅馬數字（發現順序）。I 不是 Type I。",
-  "topics": [
-   "限制酶類型與辨識序列"
-  ],
-  "pattern": "選正確／單一概念題"
- },
- {
-  "id": "new-07",
-  "source": "模擬新題",
-  "chapter": "restriction",
-  "type": "mcq",
-  "stem": "In a BamHI + XhoI double-digest lane, a band equal to the BamHI-only linear product is also seen. The most likely explanation is:",
-  "options": [
-   {
-    "k": "A",
-    "t": "Star activity"
-   },
-   {
-    "k": "B",
-    "t": "Incomplete digestion by XhoI"
-   },
-   {
-    "k": "C",
-    "t": "DNA was linear before digestion"
-   },
-   {
-    "k": "D",
-    "t": "Too much loading dye"
-   }
-  ],
-  "answer": [
-   "B"
-  ],
-  "explain": "雙切 lane 出現單切大小的帶，代表部分 DNA 只被 BamHI 切到、XhoI 沒切完全（114 手寫題 lane 4）。",
-  "topics": [
-   "限制酶圖譜（physical map）"
-  ],
-  "pattern": "選正確／單一概念題"
- },
- {
-  "id": "new-08",
-  "source": "模擬新題",
-  "chapter": "restriction",
-  "type": "mcq",
-  "stem": "One unit (U) of restriction enzyme is defined as the amount that completely digests:",
-  "options": [
-   {
-    "k": "A",
-    "t": "1 µg of plasmid DNA in 10 min at 25 °C"
-   },
-   {
-    "k": "B",
-    "t": "1 µg of λ DNA in 1 h at the optimal temperature in 50 µL"
-   },
-   {
-    "k": "C",
-    "t": "1 ng of λ DNA in 1 h at 37 °C in 20 µL"
-   },
-   {
-    "k": "D",
-    "t": "1 µg of λ DNA in 5 min at 65 °C"
-   }
-  ],
-  "answer": [
-   "B"
-  ],
-  "explain": "1 U = 在最適溫度（通常 37 °C）、50 µL 反應體積中，1 小時完全切割 1 µg λ DNA 的酵素量。",
-  "topics": [
-   "限制酶類型與辨識序列"
-  ],
-  "pattern": "選正確／單一概念題"
- },
- {
-  "id": "new-09",
-  "source": "模擬新題",
-  "chapter": "gel-filtration",
-  "type": "mcq",
-  "stem": "Two proteins of 150 kDa and 15 kDa are loaded onto a gel filtration column. Which statement is correct?",
-  "options": [
-   {
-    "k": "A",
-    "t": "The 15 kDa protein elutes first"
-   },
-   {
-    "k": "B",
-    "t": "The 150 kDa protein elutes first"
-   },
-   {
-    "k": "C",
-    "t": "They elute together because gel filtration separates by charge"
-   },
-   {
-    "k": "D",
-    "t": "Elution order depends on the pH of the buffer"
-   }
-  ],
-  "answer": [
-   "B"
-  ],
-  "explain": "大分子進不了膠珠孔洞、路徑短，先流出；小分子鑽進孔洞後流出。Gel filtration 依大小分離，幾乎不受 pH 影響。",
-  "topics": [
-   "原理：大分子先出來"
-  ],
-  "pattern": "選正確／單一概念題"
- },
- {
-  "id": "new-10",
-  "source": "模擬新題",
-  "chapter": "gel-filtration",
-  "type": "mcq",
-  "stem": "Which application is NOT a typical use of gel filtration?",
-  "options": [
-   {
-    "k": "A",
-    "t": "Desalting a protein sample"
-   },
-   {
-    "k": "B",
-    "t": "Estimating the molecular weight of a native protein"
-   },
-   {
-    "k": "C",
-    "t": "Separating proteins by isoelectric point"
-   },
-   {
-    "k": "D",
-    "t": "Separating a protein from a small dye"
-   }
-  ],
-  "answer": [
-   "C"
-  ],
-  "explain": "Gel filtration 用於去鹽、純化、估分子量（依大小）。依等電點分離是 ion exchange 或 isoelectric focusing。",
-  "topics": [
-   "樹脂與條件選擇"
-  ],
-  "pattern": "選錯誤／否定題"
- },
- {
-  "id": "new-11",
-  "source": "模擬新題",
-  "chapter": "plasmid",
-  "type": "mcq",
-  "stem": "In alkaline lysis miniprep, why must the tube be mixed gently after adding S2?",
-  "options": [
-   {
-    "k": "A",
-    "t": "To keep RNase A active"
-   },
-   {
-    "k": "B",
-    "t": "To avoid shearing chromosomal DNA, which would contaminate the plasmid prep"
-   },
-   {
-    "k": "C",
-    "t": "To prevent SDS from precipitating"
-   },
-   {
-    "k": "D",
-    "t": "To keep the pH below 7"
-   }
-  ],
-  "answer": [
-   "B"
-  ],
-  "explain": "S2（NaOH＋SDS）裂解細胞；劇烈搖晃會把長的染色體 DNA 剪成小段，無法在 S3 中和後隨蛋白一起沉澱，而污染質體。",
-  "topics": [
-   "鹼裂解法：S1／S2／S3"
-  ],
-  "pattern": "選正確／單一概念題"
- },
- {
-  "id": "new-12",
-  "source": "模擬新題",
-  "chapter": "plasmid",
-  "type": "mcq",
-  "stem": "Binding of DNA to a silica spin column is favored by which condition?",
-  "options": [
-   {
-    "k": "A",
-    "t": "High pH, low salt"
-   },
-   {
-    "k": "B",
-    "t": "Low pH, high salt with chaotropic salt"
-   },
-   {
-    "k": "C",
-    "t": "Neutral pH, no salt"
-   },
-   {
-    "k": "D",
-    "t": "High temperature, low salt"
-   }
-  ],
-  "answer": [
-   "B"
-  ],
-  "explain": "吸附：低 pH、高離子強度、chaotropic salt；沖提：高 pH（8.0–8.5）、低離子強度。",
-  "topics": [
-   "Elution 與 TE buffer"
-  ],
-  "pattern": "選正確／單一概念題"
- },
- {
-  "id": "new-13",
-  "source": "模擬新題",
-  "chapter": "sds-page",
-  "type": "mcq",
-  "stem": "A protein runs as one 100 kDa band in native PAGE but as one 50 kDa band in reducing SDS-PAGE. The protein is most likely:",
-  "options": [
-   {
-    "k": "A",
-    "t": "A monomer of 100 kDa"
-   },
-   {
-    "k": "B",
-    "t": "A homodimer of two 50 kDa subunits"
-   },
-   {
-    "k": "C",
-    "t": "A heterodimer of 70 and 30 kDa"
-   },
-   {
-    "k": "D",
-    "t": "Degraded during sample preparation"
-   }
-  ],
-  "answer": [
-   "B"
-  ],
-  "explain": "還原性 SDS-PAGE（含 SDS ＋ β-ME）會拆開次單元與雙硫鍵；只剩一條 50 kDa 帶 → 兩個相同的 50 kDa 次單元（同二聚體）。",
-  "topics": [
-   "染色與分子量估算"
-  ],
-  "pattern": "選正確／單一概念題"
- },
- {
-  "id": "new-14",
-  "source": "模擬新題",
-  "chapter": "protein-assay",
-  "type": "mcq",
-  "stem": "A protein sample contains 50 mM DTT. Which assay is the best choice for quantification?",
-  "options": [
-   {
-    "k": "A",
-    "t": "Lowry"
-   },
-   {
-    "k": "B",
-    "t": "BCA"
-   },
-   {
-    "k": "C",
-    "t": "Bradford"
-   },
-   {
-    "k": "D",
-    "t": "Biuret with EDTA"
-   }
-  ],
-  "answer": [
-   "C"
-  ],
-  "explain": "還原劑（DTT、β-ME）會干擾靠 Cu²⁺ 還原的 Lowry 與 BCA；Bradford 對緩衝液成分的干擾最少（怕的是鹼和界面活性劑）。",
-  "topics": [
-   "Bradford 與 CBB"
-  ],
-  "pattern": "選正確／單一概念題"
- },
- {
-  "id": "new-15",
-  "source": "模擬新題",
-  "chapter": "sds-page",
-  "type": "mcq",
-  "stem": "本學期 SDS-PAGE 實驗使用 5X sample buffer。若取 20 µL 蛋白質樣品，應加入多少 5X sample buffer？",
-  "options": [
-   {
-    "k": "A",
-    "t": "4 µL"
-   },
-   {
-    "k": "B",
-    "t": "5 µL"
-   },
-   {
-    "k": "C",
-    "t": "10 µL"
-   },
-   {
-    "k": "D",
-    "t": "20 µL"
-   }
-  ],
-  "answer": [
-   "B"
-  ],
-  "explain": "5X 就是 1 份 buffer ＋ 4 份樣品：20 ÷ 4 ＝ **5 µL**，總體積 25 µL。(A) 4 µL 是把 20 直接除以 5，稀釋後仍有約 0.83X，不到 1X；(C) 會變成約 1.67X、(D) 會變成 2.5X，都太濃。（W14 講義 p.13）",
-  "topics": [
-   "樣品配製計算"
-  ],
-  "pattern": "計算題"
- },
- {
-  "id": "new-16",
-  "source": "模擬新題",
-  "chapter": "sds-page",
-  "type": "mcq",
-  "stem": "關於 Coomassie Brilliant Blue G-250 與 R-250 的比較，下列何者正確？",
-  "options": [
-   {
-    "k": "A",
-    "t": "G-250 用水脫色，R-250 用 acetic acid 脫色"
-   },
-   {
-    "k": "B",
-    "t": "G-250 比 R-250 少兩個甲基"
-   },
-   {
-    "k": "C",
-    "t": "R-250 可溶於水，G-250 要溶於酸性溶液"
-   },
-   {
-    "k": "D",
-    "t": "兩者主要都結合酸性胺基酸（Asp、Glu）"
-   }
-  ],
-  "answer": [
-   "A"
-  ],
-  "explain": "G-250：溶於水、**用水脫色**；R-250：溶於酸性溶液、**用 acetic acid 脫色**，所以 (A) 對、(C) 顛倒。(B) 是 G-250 **多**兩個甲基。(D) CBB 在酸性下結合**鹼性**胺基酸 Arg、Lys、His。（W14 講義 p.6–7）",
-  "topics": [
-   "CBB 染色",
-   "染色與分子量估算"
-  ],
-  "pattern": "選正確／單一概念題"
- },
- {
-  "id": "new-17",
-  "source": "模擬新題",
-  "chapter": "sds-page",
-  "type": "mcq",
-  "stem": "SDS-PAGE 電泳結束後，下列步驟順序何者正確？",
-  "options": [
-   {
-    "k": "A",
-    "t": "去除上層膠 → 清水洗膠 → CBB G-250 染色 → 清水清洗 → 拍照"
-   },
-   {
-    "k": "B",
-    "t": "CBB G-250 染色 → 去除上層膠 → 清水洗膠 → 拍照"
-   },
-   {
-    "k": "C",
-    "t": "清水洗膠 → 去除下層膠 → CBB G-250 染色 → 拍照"
-   },
-   {
-    "k": "D",
-    "t": "去除上層膠 → CBB G-250 染色 → acetic acid 脫色 → 拍照"
-   }
-  ],
-  "answer": [
-   "A"
-  ],
-  "explain": "先拆膠去掉**上層膠**，再用清水**洗掉 SDS**（SDS 和 CBB 都帶負電會互斥），接著染色、清水洗、拍照。(B) 沒先洗掉 SDS 就染色；(C) 下層膠才有分開的蛋白質，不能丟；(D) 少了洗 SDS，而且 acetic acid 脫色是 R-250 用的。（W14 講義 p.14）",
-  "topics": [
-   "電泳操作",
-   "染色與分子量估算"
-  ],
-  "pattern": "選正確／單一概念題"
- },
- {
-  "id": "new-18",
-  "source": "模擬新題",
-  "chapter": "sds-page",
-  "type": "mcq",
-  "stem": "SDS-PAGE 標準曲線為 log(MW) = −1.2 × Rf + 2.4（MW 單位 kDa）。某蛋白質移動 4 cm，dye front 移動 8 cm，該蛋白質的分子量約為多少？（log 63 ≈ 1.8）",
-  "options": [
-   {
-    "k": "A",
-    "t": "18 kDa"
-   },
-   {
-    "k": "B",
-    "t": "35 kDa"
-   },
-   {
-    "k": "C",
-    "t": "63 kDa"
-   },
-   {
-    "k": "D",
-    "t": "180 kDa"
-   }
-  ],
-  "answer": [
-   "C"
-  ],
-  "explain": "Rf ＝ 4 ÷ 8 ＝ 0.5；log MW ＝ −1.2 × 0.5 ＋ 2.4 ＝ 1.8 → MW ≈ **63 kDa**。(A) 18 是把 1.8 當成分子量再乘 10；(B) 35 kDa 的 log 約 1.54，對應 Rf 約 0.72；(D) 180 kDa 的 log 約 2.26，對應 Rf 約 0.12。",
-  "topics": [
-   "估算分子量",
-   "染色與分子量估算"
-  ],
-  "pattern": "計算題"
- },
- {
-  "id": "new-19",
-  "source": "模擬新題",
-  "chapter": "restriction",
-  "type": "mcq",
-  "stem": "pGEM-T TMU 質體全長 4164 bp、為環狀，EcoRI 切位在 53 與 1220。以 EcoRI 完全切割後，電泳可見哪些片段？",
-  "options": [
-   {
-    "k": "A",
-    "t": "只有 4164 bp 一條"
-   },
-   {
-    "k": "B",
-    "t": "1167 與 2997 bp"
-   },
-   {
-    "k": "C",
-    "t": "53、1167 與 2944 bp"
-   },
-   {
-    "k": "D",
-    "t": "1220 與 2944 bp"
-   }
-  ],
-  "answer": [
-   "B"
-  ],
-  "explain": "環狀 DNA 有 2 個切位 → 2 段：1220 − 53 ＝ **1167**，4164 − 1167 ＝ **2997**。(A) 是單一切位（BamHI 或 XhoI）的結果；(C) 是把它當**線狀** DNA 才會有的三段；(D) 直接拿座標 1220 當片段長度，忘了扣掉 53。",
-  "topics": [
-   "限制酶圖譜與片段判讀"
-  ],
-  "pattern": "計算題"
- },
- {
-  "id": "new-20",
-  "source": "模擬新題",
-  "chapter": "restriction",
-  "type": "mcq",
-  "stem": "pTMU 以 BamHI＋XhoI 雙切與以 EcoRI 單切，洋菜膠上的帶型幾乎相同（約 3 kb 與 1.1–1.2 kb）。最合理的解釋為何？",
-  "options": [
-   {
-    "k": "A",
-    "t": "兩組反應都切不完全"
-   },
-   {
-    "k": "B",
-    "t": "BamHI 與 EcoRI 的辨識序列相同"
-   },
-   {
-    "k": "C",
-    "t": "兩組切位都位在插入片段兩端，切出的片段大小只差幾十 bp"
-   },
-   {
-    "k": "D",
-    "t": "質體是線狀，所以任何酵素都切出兩段"
-   }
-  ],
-  "answer": [
-   "C"
-  ],
-  "explain": "BamHI、XhoI 各在 TMU insert 的一端，EcoRI 的兩個切位也在兩端，切出的片段只差約 27 bp，膠上分不開。(A) 切不完全會多出約 4.2 kb 的線狀帶；(B) BamHI 是 GGATCC、EcoRI 是 GAATTC；(D) pTMU 是環狀，BamHI 單切只有一條帶就是證據。",
-  "topics": [
-   "限制酶圖譜與片段判讀"
-  ],
-  "pattern": "選正確／單一概念題"
- },
- {
-  "id": "new-21",
-  "source": "模擬新題",
-  "chapter": "restriction",
-  "type": "mcq",
-  "stem": "下列何者**不是**講義列出會讓 BamHI 出現 star activity 的條件？",
-  "options": [
-   {
-    "k": "A",
-    "t": "Glycerol 濃度 > 12%"
-   },
-   {
-    "k": "B",
-    "t": "酵素與 DNA 的比例 > 25 U/µg"
-   },
-   {
-    "k": "C",
-    "t": "以 Mn²⁺ 存在的條件反應"
-   },
-   {
-    "k": "D",
-    "t": "反應液的鹽濃度偏高"
-   }
-  ],
-  "answer": [
-   "D"
-  ],
-  "explain": "講義 p.10 列的是 glycerol > 12%、酵素過量（> 25 U/µg）、**低鹽**（low-salt）與 Mn²⁺，所以「鹽濃度偏高」不是。(A)(B)(C) 都是講義明列的條件。",
-  "topics": [
-   "限制酶特性與命名"
-  ],
-  "pattern": "選錯誤／例外題"
- },
- {
-  "id": "new-22",
-  "source": "模擬新題",
-  "chapter": "plasmid",
-  "type": "mcq",
-  "stem": "以傳統鹼萃取法與管柱純化法（S1 含 RNase A）萃取同一質體，洋菜膠電泳結果最主要的差異為何？",
-  "options": [
-   {
-    "k": "A",
-    "t": "只有管柱法看得到 supercoiled DNA"
-   },
-   {
-    "k": "B",
-    "t": "傳統鹼萃取法可見 RNA 條帶，管柱法則無"
-   },
-   {
-    "k": "C",
-    "t": "管柱法的質體分子量較小"
-   },
-   {
-    "k": "D",
-    "t": "傳統鹼萃取法的 DNA 會往負極移動"
-   }
-  ],
-  "answer": [
-   "B"
-  ],
-  "explain": "差別在 **RNA 條帶**：傳統鹼萃取法沒加 RNase A，膠的下方會看到 RNA。(A) 兩種方法都看得到 SC；(C) 同一個質體，長度相同；(D) 核酸都帶負電，一律往正極跑。（學習單 Q8）",
-  "topics": [
-   "洋菜膠電泳判讀",
-   "鹼萃取法"
-  ],
-  "pattern": "選正確／單一概念題"
- },
- {
-  "id": "new-23",
-  "source": "模擬新題",
-  "chapter": "restriction",
-  "type": "short",
-  "stem": "講義 p.24：某 DNA 以下列限制酶切割，片段大小（kb）如表。\n(1) 此 DNA 為線狀或環狀？全長多少？\n(2) 畫出限制酶圖譜。\n\n| 酵素 | 片段（kb） |\n|---|---|\n| BamHI | 5 |\n| NcoI | 5 |\n| XhoI | 5 |\n| EcoRI | 3.1、1.9 |\n| BamHI＋NcoI | 4.4、0.6 |\n| BamHI＋XhoI | 4、1 |\n| NcoI＋XhoI | 4.6、0.4 |\n| BamHI＋EcoRI | 3.1、1.3、0.6 |\n| XhoI＋EcoRI | 3.1、1.6、0.3 |\n| EcoRI＋NcoI | 3.1、1.2、0.7 |",
-  "options": [],
-  "answer": [],
-  "answerText": "(1) **環狀，5 kb**\n\n(2) EcoRI 0 → BamHI 0.6 → NcoI 1.2 → XhoI 1.6 → EcoRI 1.9 → 繞回 0（剩下的 3.1 kb 沒有其他切位）。左右鏡像也對。",
-  "explain": "**環狀**：BamHI、NcoI、XhoI 單切都只有一條 5 kb，但兩兩雙切會變兩條，表示各切了一刀。\n\n**定位**：EcoRI 的 3.1 在三組雙切裡都沒變 → B、N、X 都在 1.9 kb 那段裡。以 EcoRI ＝ 0 和 1.9 為兩端，B 是 0.6 或 1.3、X 是 0.3 或 1.6、N 是 0.7 或 1.2。B–X 相差 1 → B 0.6、X 1.6；N–B 相差 0.6、N–X 相差 0.4 → N 1.2。\n\n答案由網站依講義數據推算，並驗算過每一組雙切。",
-  "topics": [
-   "限制酶圖譜（physical map）"
-  ],
-  "pattern": "簡答題"
- },
- {
-  "id": "new-24",
-  "source": "I'm@TMU 練習題",
-  "chapter": "restriction",
-  "type": "short",
-  "stem": "2026/10/15 RE map test：某 10,000 bp DNA 以六種限制酶單切、雙切，片段大小（bp）如表。畫出限制酶圖譜，並標出每個切位的位置。\n\n| 酵素 | 片段（bp） |\n|---|---|\n| ApaI | 10000 |\n| BamHI | 8100、1900 |\n| ClaI | 10000 |\n| EcoRI | 4900、3100、2000 |\n| EcoRV | 5900、4100 |\n| XhoI | 6000、2300、1700 |\n| ApaI＋BamHI | 8100、1400、500 |\n| ApaI＋ClaI | 7000、3000 |\n| ApaI＋EcoRI | 3100、2500、2400、2000 |\n| ApaI＋EcoRV | 5900、3500、600 |\n| ApaI＋XhoI | 3200、2800、2300、1700 |\n| BamHI＋ClaI | 6500、1900、1600 |\n| BamHI＋EcoRI | 3100、2000、2000、1900、1000 |\n| BamHI＋EcoRV | 5100、3000、1100、800 |\n| BamHI＋XhoI | 2700、2300、1900、1700、1400 |\n| ClaI＋EcoRI | 4900、2500、2000、600 |\n| ClaI＋XhoI | 6000、2300、1500、200 |",
-  "options": [],
-  "answer": [],
-  "answerText": "**環狀，10,000 bp，共 12 個切位**（以 ApaI 為 0）：\n\n| 酵素 | 位置 |\n|---|---|\n| ApaI | 0 |\n| ClaI | 3000 |\n| BamHI | 1400、9500 |\n| EcoRV | 600、6500 |\n| EcoRI | 2400、5500、7500 |\n| XhoI | 2800、4500、6800 |\n\n左右鏡像也對。",
-  "explain": "順序：ApaI ＝ 0 → ClaI 3000 → BamHI（用 BamHI＋ClaI 的 1600 淘汰另一組）→ EcoRV（用 BamHI＋EcoRV 的 800 淘汰另一組）→ EcoRI → XhoI。\n\n**驗算**：BamHI＋XhoI 的切位 1400、2800、4500、6800、9500，間距是 1400、1700、2300、2700、1900，和膠圖相符。\n\n逐步推導和圖譜見 restriction 章「內容整理」第 7 節。答案由網站推算，11 組雙切都驗算過，除了鏡像沒有其他解；不是老師公布的答案。",
-  "topics": [
-   "限制酶圖譜（physical map）"
-  ],
-  "pattern": "簡答題"
- },
- {
-  "id": "new-25",
-  "source": "模擬新題",
-  "chapter": "protein-assay",
-  "type": "mcq",
-  "stem": "Johnny uses a P-20 micropipette. From top to bottom, the dial reads 1-2-5. What is the volume that Johnny wants to get?",
-  "options": [
-   {
-    "k": "A",
-    "t": "1.25 µl"
-   },
-   {
-    "k": "B",
-    "t": "12.5 µl"
-   },
-   {
-    "k": "C",
-    "t": "125 µl"
-   },
-   {
-    "k": "D",
-    "t": "1250 µl"
-   }
-  ],
-  "answer": [
-   "B"
-  ],
-  "explain": "**P-20 最下面一格是小數點後一位** → 1-2-5 ＝ **12.5 µL**，也落在 P-20 的 2–20 µL 範圍內。\n(C) 125 µL 是 P-200 讀 1-2-5；(D) 1250 µL 是把同樣的數字套到 P-1000，已經超過它的上限。先看型號再讀數。\n\n📍 protein-assay 章 第 1 節。",
-  "topics": [
-   "Pipetman 操作"
-  ],
-  "pattern": "選正確／單一概念題"
- },
- {
-  "id": "new-26",
-  "source": "模擬新題",
-  "chapter": "protein-assay",
-  "type": "mcq",
-  "stem": "Continued. Johnny now wants to transfer 250 µl of buffer in one step. Which micropipette should he choose?",
-  "options": [
-   {
-    "k": "A",
-    "t": "P-20"
-   },
-   {
-    "k": "B",
-    "t": "P-100"
-   },
-   {
-    "k": "C",
-    "t": "P-200"
-   },
-   {
-    "k": "D",
-    "t": "P-1000"
-   }
-  ],
-  "answer": [
-   "D"
-  ],
-  "explain": "P-1000 的範圍是 **100–1000 µL**，250 µL 只有它一次吸得到。P-200 上限是 200 µL，轉超過上限會弄壞 pipetman。\n\n📍 protein-assay 章 第 1 節。",
-  "topics": [
-   "Pipetman 操作"
-  ],
-  "pattern": "選正確／單一概念題"
- },
- {
-  "id": "new-27",
-  "source": "模擬新題",
-  "chapter": "protein-assay",
-  "type": "mcq",
-  "stem": "In the Bradford assay, we used the BSA amount (µg) as X-axis and the absorbance value as Y-axis. The standard curve formula was Y = 0.04X + 0.02. We added 5 µl of unknown protein to the reaction and the absorbance value was 0.42. The concentration of unknown protein could be?",
-  "options": [
-   {
-    "k": "A",
-    "t": "10 µg/µl"
-   },
-   {
-    "k": "B",
-    "t": "0.5 µg/µl"
-   },
-   {
-    "k": "C",
-    "t": "2 µg/µl"
-   },
-   {
-    "k": "D",
-    "t": "50 µg/µl"
-   }
-  ],
-  "answer": [
-   "C"
-  ],
-  "explain": "X ＝（0.42 − 0.02）÷ 0.04 ＝ **10 µg**。這是 5 µL 樣品裡的蛋白質**總量**，還要 ÷ 5 µL → **2 µg/µL**。\n(A) 忘了除以體積；(B) 除反了；(D) 是用乘的。**先看 X 軸單位是 µg 還是 µg/µL**，是 µg 才要再除體積。\n\n📍 protein-assay 章 第 4 節。",
-  "topics": [
-   "標準曲線與吸光值"
-  ],
-  "pattern": "計算題"
- },
- {
-  "id": "new-28",
-  "source": "模擬新題",
-  "chapter": "protein-assay",
-  "type": "mcq",
-  "stem": "Continued. If the unknown protein had been diluted 10-fold before the assay, the concentration of the original protein solution could be?",
-  "options": [
-   {
-    "k": "A",
-    "t": "0.2 µg/µl"
-   },
-   {
-    "k": "B",
-    "t": "2 µg/µl"
-   },
-   {
-    "k": "C",
-    "t": "12 µg/µl"
-   },
-   {
-    "k": "D",
-    "t": "20 µg/µl"
-   }
-  ],
-  "answer": [
-   "D"
-  ],
-  "explain": "上題算出的 2 µg/µL 是**稀釋後**的濃度，原液 ＝ 2 × 10 ＝ **20 µg/µL**。(A) 把稀釋倍數除反了。\n\n📍 protein-assay 章 第 4 節。",
-  "topics": [
-   "標準曲線與吸光值"
-  ],
-  "pattern": "計算題"
- },
- {
-  "id": "new-29",
-  "source": "模擬新題",
-  "chapter": "protein-assay",
-  "type": "mcq",
-  "stem": "Which of the following pairs of protein quantification assay and detection wavelength is INCORRECT?",
-  "options": [
-   {
-    "k": "A",
-    "t": "Biuret reaction – 540 nm"
-   },
-   {
-    "k": "B",
-    "t": "Lowry assay – 750 nm"
-   },
-   {
-    "k": "C",
-    "t": "BCA assay – 562 nm"
-   },
-   {
-    "k": "D",
-    "t": "Bradford assay – 465 nm"
-   }
-  ],
-  "answer": [
-   "D"
-  ],
-  "explain": "Bradford 讀的是 CBB G-250 **結合蛋白質後**的藍色型 **595 nm**；465 nm 是**游離**染劑的吸收峰。\n其他三個都對：Biuret 540、Lowry 750、BCA 562 nm。\n\n📍 protein-assay 章 第 3 節。",
-  "topics": [
-   "標準曲線與吸光值"
-  ],
-  "pattern": "選錯誤／否定題"
- },
- {
-  "id": "new-30",
-  "source": "模擬新題",
-  "chapter": "protein-assay",
-  "type": "mcq",
-  "stem": "Johnny's protein contains no tyrosine and no tryptophan. Which of the following assays is the best choice, because its color depends on the number of peptide bonds and not on amino acid composition?",
-  "options": [
-   {
-    "k": "A",
-    "t": "Biuret reaction"
-   },
-   {
-    "k": "B",
-    "t": "UV spectroscopy at 280 nm"
-   },
-   {
-    "k": "C",
-    "t": "Lowry assay"
-   },
-   {
-    "k": "D",
-    "t": "Bradford assay"
-   }
-  ],
-  "answer": [
-   "A"
-  ],
-  "explain": "**Biuret** 是鹼性下 Cu²⁺ 和**肽鍵**形成紫色錯合物，不受胺基酸組成影響。\n(B) A280 靠 Trp、Tyr；(C) Lowry 的 Folin reagent 靠 Tyr、Trp 還原；(D) Bradford 偏好 Arg、Lys 等鹼性胺基酸，也受組成影響。\n\n📍 protein-assay 章 第 3 節。",
-  "topics": [
-   "化學呈色法：Biuret／Lowry／BCA"
-  ],
-  "pattern": "選正確／單一概念題"
- },
- {
-  "id": "new-31",
-  "source": "模擬新題",
-  "chapter": "gel-filtration",
-  "type": "mcq",
-  "stem": "The figure shows the data after Johnny conducted the gel filtration experiment of BSA and methyl orange. Which tube should he choose to get the purest and most concentrated BSA?",
-  "options": [
-   {
-    "k": "A",
-    "t": "Tube 1"
-   },
-   {
-    "k": "B",
-    "t": "Tube 3"
-   },
-   {
-    "k": "C",
-    "t": "Tube 5"
-   },
-   {
-    "k": "D",
-    "t": "Tube 7"
-   }
-  ],
-  "answer": [
-   "B"
-  ],
-  "explain": "BSA 用 Bradford 看 **OD 595**，峰在 **tube 3**，而且這管的 OD 450（methyl orange）幾乎是 0。\nTube 7 是 methyl orange 的峰；tube 5 兩條線都低，是兩峰之間；tube 1 還沒有東西流出來。\n\n📍 gel-filtration 章 第 5 節。",
-  "img": [
-   "figures/questions/new-gf-peaks.svg"
-  ],
-  "topics": [
-   "Methyl orange 與 BSA 偵測"
-  ],
-  "pattern": "選正確／單一概念題"
- },
- {
-  "id": "new-32",
-  "source": "模擬新題",
-  "chapter": "gel-filtration",
-  "type": "mcq",
-  "stem": "Continued. In another group, the peaks of BSA and methyl orange overlapped. All groups used the same batch of Sephadex G-50. Which of the following is the LEAST likely reason?",
-  "options": [
-   {
-    "k": "A",
-    "t": "The flow rate was too fast"
-   },
-   {
-    "k": "B",
-    "t": "The gel bed was too short"
-   },
-   {
-    "k": "C",
-    "t": "The pore size of the beads"
-   },
-   {
-    "k": "D",
-    "t": "The sample volume was too large"
-   }
-  ],
-  "answer": [
-   "C"
-  ],
-  "explain": "全班用**同一批珠珠**，孔洞大小都一樣，不能解釋為什麼只有這組失敗（老師錄影 [15:03] 講影響因素時特別說的）。\n流速太快、bed 太短、樣品體積太大、太黏稠、填充不均勻，都會讓兩個峰分不開。\n\n📍 gel-filtration 章 第 4 節、上課重點。",
-  "topics": [
-   "樹脂與條件選擇"
-  ],
-  "pattern": "選錯誤／否定題"
- },
- {
-  "id": "new-33",
-  "source": "模擬新題",
-  "chapter": "gel-filtration",
-  "type": "mcq",
-  "stem": "Sephadex G-50 separates globular proteins from 1,500 to 30,000 Da. Which of the following pairs can NOT be separated by this resin?",
-  "options": [
-   {
-    "k": "A",
-    "t": "BSA (67 kDa) and methyl orange"
-   },
-   {
-    "k": "B",
-    "t": "BSA (67 kDa) and IgG (150 kDa)"
-   },
-   {
-    "k": "C",
-    "t": "Cytochrome c (12 kDa) and BSA (67 kDa)"
-   },
-   {
-    "k": "D",
-    "t": "Cytochrome c (12 kDa) and NaCl"
-   }
-  ],
-  "answer": [
-   "B"
-  ],
-  "explain": "BSA 和 IgG **都大於 30 kDa**，兩個都進不去孔洞，會一起最先流出來。這就是老師說「兩個都在範圍外最糟」的情況。\n其他三組至少有一個能進孔洞，流出時間不同，可以分開。\n\n📍 gel-filtration 章 第 3 節。",
-  "topics": [
-   "樹脂與條件選擇"
-  ],
-  "pattern": "選錯誤／否定題"
- },
- {
-  "id": "new-34",
-  "source": "模擬新題",
-  "chapter": "gel-filtration",
-  "type": "mcq",
-  "stem": "Which of the following resins is made of allyl dextran and N,N′-methylene bisacrylamide, and is also called a high resolution (HR) resin?",
-  "options": [
-   {
-    "k": "A",
-    "t": "Sephadex"
-   },
-   {
-    "k": "B",
-    "t": "Sepharose"
-   },
-   {
-    "k": "C",
-    "t": "Sephacryl"
-   },
-   {
-    "k": "D",
-    "t": "Agarose"
-   }
-  ],
-  "answer": [
-   "C"
-  ],
-  "explain": "看字尾記材料：Seph**acryl** ← bis-**acryl**amide（HR，高解析度）；Sepha**dex** ← **dex**tran；Seph**arose** ← ag**arose**。\n\n📍 gel-filtration 章 第 3 節。",
-  "topics": [
-   "樹脂與條件選擇"
-  ],
-  "pattern": "選正確／單一概念題"
- },
- {
-  "id": "new-35",
-  "source": "模擬新題",
-  "chapter": "gel-filtration",
-  "type": "short",
-  "stem": "膠體過濾實驗收集了 10 管沖提液。請寫出：\n(A) 如何測出哪幾管含有 methyl orange？\n(B) 如何測出哪幾管含有 BSA？\n(C) 哪一個先流出？為什麼？",
-  "options": [],
-  "answer": [],
-  "answerText": "(A) 每管取 100 µL 到 96-well plate，用 ELISA reader 直接讀 **OD 450 nm**。\n(B) 每管取 50 µL ＋ 200 µL **Bradford reagent**，室溫 5 分鐘，讀 **OD 595 nm**。\n(C) **BSA 先流出**。BSA（約 67 kDa）太大，進不了 Sephadex G-50 的孔洞，只走珠珠外側，路徑短；methyl orange 很小，會進入孔洞，路徑長，所以後流出。",
-  "explain": "(A) methyl orange 本身就有顏色，所以不用加試劑；(B) BSA 沒有顏色，要靠 Bradford 呈色。\n今年資料的 Bradford 波長有兩種寫法：protocol 步驟頁寫 595 nm，總覽頁和錄影寫 ELISA reader 讀 630 nm；595 nm 是吸收峰。\n\n📍 gel-filtration 章 第 5 節。",
-  "topics": [
-   "Methyl orange 與 BSA 偵測"
-  ],
-  "pattern": "簡答題"
- },
- {
-  "id": "new-36",
-  "source": "模擬新題",
-  "chapter": "plasmid",
-  "type": "mcq",
-  "stem": "質體 DNA 萃取時，依序加入 S1、S2、S3 buffer，溶液外觀的變化為何？",
-  "options": [
-   {
-    "k": "A",
-    "t": "混濁 → 澄清 → 出現白色沉澱"
-   },
-   {
-    "k": "B",
-    "t": "澄清 → 混濁 → 出現白色沉澱"
-   },
-   {
-    "k": "C",
-    "t": "混濁 → 出現白色沉澱 → 澄清"
-   },
-   {
-    "k": "D",
-    "t": "出現白色沉澱 → 澄清 → 混濁"
-   }
-  ],
-  "answer": [
-   "A"
-  ],
-  "explain": "**S1** 懸浮菌體 → 混濁；**S2** 裂解細胞 → 澄清、變黏稠；**S3** 中和 → SDS 與蛋白質、染色體 DNA 形成白色沉澱。\n\n📍 plasmid 章 第 2 節。",
-  "topics": [
-   "鹼裂解法：S1／S2／S3"
-  ],
-  "pattern": "選正確／單一概念題"
- },
- {
-  "id": "new-37",
-  "source": "模擬新題",
-  "chapter": "plasmid",
-  "type": "mcq",
-  "stem": "下列哪些是本學期 DNA 電泳實驗所使用的？（複選）",
-  "options": [
-   {
-    "k": "A",
-    "t": "TAE buffer"
-   },
-   {
-    "k": "B",
-    "t": "Gel Green"
-   },
-   {
-    "k": "C",
-    "t": "藍光 LED 燈箱"
-   },
-   {
-    "k": "D",
-    "t": "垂直板電泳槽"
-   }
-  ],
-  "answer": [
-   "A",
-   "B",
-   "C"
-  ],
-  "explain": "本學期：**agarose ＋ TAE buffer ＋ Gel Green ＋ 藍光 LED ＋ 水平式平板電泳槽**。垂直板電泳槽是 **SDS-PAGE** 用的。\n\n📍 plasmid 章 第 6 節。",
-  "topics": [
-   "Agarose 電泳條件"
-  ],
-  "pattern": "多選題",
-  "multi": true
- },
- {
-  "id": "new-38",
-  "source": "模擬新題",
-  "chapter": "plasmid",
-  "type": "mcq",
-  "stem": "DNA 電泳結束後照膠，loading dye 有正常往下跑，但整片膠連 1 kb DNA ladder 都看不到條帶。最可能的原因為何？",
-  "options": [
-   {
-    "k": "A",
-    "t": "質體 DNA 萃取失敗"
-   },
-   {
-    "k": "B",
-    "t": "忘了加 Gel Green"
-   },
-   {
-    "k": "C",
-    "t": "限制酶沒有作用"
-   },
-   {
-    "k": "D",
-    "t": "S1 buffer 沒有加 RNase A"
-   }
-  ],
-  "answer": [
-   "B"
-  ],
-  "explain": "連 **ladder** 都看不到，代表問題出在全部泳道共用的步驟，不是樣品。Loading dye 只負責追蹤進度，讓 DNA 顯色的是 **Gel Green**。\n(A)(C) 只會影響樣品泳道；(D) 會讓膠下方多一團 RNA。\n\n📍 plasmid 章 第 6 節。",
-  "topics": [
-   "染劑、loading dye 與照膠"
-  ],
-  "pattern": "選正確／單一概念題"
- },
- {
-  "id": "new-39",
-  "source": "模擬新題",
-  "chapter": "plasmid",
-  "type": "mcq",
-  "stem": "DNA 電泳開始幾分鐘後，發現 loading dye 往上樣孔的後方（膠的上緣）跑。最可能的原因為何？",
-  "options": [
-   {
-    "k": "A",
-    "t": "洋菜膠濃度太高"
-   },
-   {
-    "k": "B",
-    "t": "電壓太低"
-   },
-   {
-    "k": "C",
-    "t": "電極接反"
-   },
-   {
-    "k": "D",
-    "t": "DNA 分子太大"
-   }
-  ],
-  "answer": [
-   "C"
-  ],
-  "explain": "DNA 和 loading dye 裡的追蹤染料都帶**負電**，應該往**正極**跑。往反方向跑就是**電極接反**：上樣孔要放在負極端。\n膠濃度、電壓和分子大小只影響快慢，不會改變方向。\n\n📍 plasmid 章 第 8 節。",
-  "topics": [
-   "Agarose 電泳條件"
-  ],
-  "pattern": "選正確／單一概念題"
- },
- {
-  "id": "new-40",
-  "source": "模擬新題",
-  "chapter": "plasmid",
-  "type": "mcq",
-  "stem": "未切割的 pTMU 質體跑洋菜膠，出現下方較亮、上方較淡的兩條帶。上方那條帶是什麼？",
-  "options": [
-   {
-    "k": "A",
-    "t": "Supercoiled DNA"
-   },
-   {
-    "k": "B",
-    "t": "殘留的 RNA"
-   },
-   {
-    "k": "C",
-    "t": "Linear DNA"
-   },
-   {
-    "k": "D",
-    "t": "Open circular（nicked）DNA"
-   }
-  ],
-  "answer": [
-   "D"
-  ],
-  "explain": "跑速 **SC > L > OC**。下方亮的是 **supercoiled**；上方淡的是有單股切口的 **open circular（nicked）**。大部分是 SC、只有少量 OC，代表質體品質好。\nRNA 很小，會在膠的最下方。\n\n📍 plasmid 章 第 7 節、restriction 章 第 8 節。",
-  "topics": [
-   "DNA 型態與移動速度"
-  ],
-  "pattern": "選正確／單一概念題"
- },
- {
-  "id": "new-41",
-  "source": "模擬新題",
-  "chapter": "restriction",
-  "type": "mcq",
-  "stem": "某 DNA 以限制酶切割，片段大小如下表。此 DNA 的形狀和全長為何？\n\n| 酵素 | 片段（kb） |\n|---|---|\n| 酵素 A | 6、2 |\n| 酵素 B | 5、3 |\n| A＋B | 5、2、1 |",
-  "options": [
-   {
-    "k": "A",
-    "t": "線狀，8 kb"
-   },
-   {
-    "k": "B",
-    "t": "環狀，8 kb"
-   },
-   {
-    "k": "C",
-    "t": "線狀，16 kb"
-   },
-   {
-    "k": "D",
-    "t": "環狀，16 kb"
-   }
-  ],
-  "answer": [
-   "A"
-  ],
-  "explain": "每組加總都是 **8 kb** ＝ 全長。\n假設是**環狀**：A 單切 2 段 → 2 個切位，B 也是 2 個 → 雙切應該有 **4 段**，但只有 3 段（加起來剛好 8，也沒有重疊的帶）。\n假設是**線狀**：A、B 各 1 個切位 → 雙切 2 ＋ 1 ＝ **3 段** ✓\n\n📍 restriction 章 第 6 節。",
-  "topics": [
-   "限制酶圖譜（physical map）"
-  ],
-  "pattern": "選正確／單一概念題"
- },
- {
-  "id": "new-42",
-  "source": "模擬新題",
-  "chapter": "restriction",
-  "type": "mcq",
-  "stem": "下列哪一段序列是限制酶會辨識的回文序列（palindromic sequence）？",
-  "options": [
-   {
-    "k": "A",
-    "t": "5′-GGATTC-3′"
-   },
-   {
-    "k": "B",
-    "t": "5′-CAGCAG-3′"
-   },
-   {
-    "k": "C",
-    "t": "5′-CTCGAG-3′"
-   },
-   {
-    "k": "D",
-    "t": "5′-GAATTG-3′"
-   }
-  ],
-  "answer": [
-   "C"
-  ],
-  "explain": "回文序列：兩股都從 5′→3′ 讀，序列相同。CTCGAG 的互補股 5′→3′ 也是 CTCGAG，是 **XhoI** 的辨識序列。\n(A) 是 BamHI（GGATCC）改過的；(D) 是 EcoRI（GAATTC）改過一個鹼基。\n\n📍 restriction 章 第 4 節。",
-  "topics": [
-   "限制酶類型與辨識序列"
-  ],
-  "pattern": "選正確／單一概念題"
- },
- {
-  "id": "new-43",
-  "source": "模擬新題",
-  "chapter": "restriction",
-  "type": "mcq",
-  "stem": "本學期限制酶反應的總體積為 20 µL。反應結束後要加入多少 10× DNA loading dye？",
-  "options": [
-   {
-    "k": "A",
-    "t": "1 µL"
-   },
-   {
-    "k": "B",
-    "t": "2 µL"
-   },
-   {
-    "k": "C",
-    "t": "10 µL"
-   },
-   {
-    "k": "D",
-    "t": "20 µL"
-   }
-  ],
-  "answer": [
-   "B"
-  ],
-  "explain": "講義：每管 20 µL 加 **2 µL 10× loading dye**，再混勻上樣。10× 約加反應體積的 1/10。\n(D) 加等體積是 **2×** loading dye 的用法（質體萃取那次：3 µL DNA ＋ 3 µL 2× dye）。\n\n📍 restriction 章 第 5 節、plasmid 章 第 4 節。",
-  "topics": [
-   "限制酶特性與命名"
-  ],
-  "pattern": "計算題"
- },
- {
-  "id": "new-44",
-  "source": "模擬新題",
-  "chapter": "restriction",
-  "type": "mcq",
-  "stem": "以 BamHI 和 XhoI 同時切割 pTMU 時，選擇 buffer 的原則為何？",
-  "options": [
-   {
-    "k": "A",
-    "t": "選 BamHI 活性最高的 buffer 即可"
-   },
-   {
-    "k": "B",
-    "t": "選不含 Mg²⁺ 的 buffer"
-   },
-   {
-    "k": "C",
-    "t": "選含 EDTA 的 buffer"
-   },
-   {
-    "k": "D",
-    "t": "選兩種酵素都有活性的 buffer"
-   }
-  ],
-  "answer": [
-   "D"
-  ],
-  "explain": "雙切要選**兩種酵素都有活性**的 buffer（講義 p.11 的 4-CORE 表），否則其中一種會切不完全。\n(B)(C) 限制酶需要 **Mg²⁺**，EDTA 會螯合 Mg²⁺ 讓反應停止。\n\n📍 restriction 章 第 1 節。",
-  "topics": [
-   "限制酶特性與命名"
-  ],
-  "pattern": "選正確／單一概念題"
- },
- {
-  "id": "new-45",
-  "source": "模擬新題",
-  "chapter": "restriction",
-  "type": "short",
-  "stem": "某組做完 pTMU 限制酶反應後，管子上的標籤全部脫落，只好直接跑膠，結果如圖（M：1 kb DNA ladder）。已知四管分別是 undigested、一管單一切位的酵素單切、BamHI＋XhoI，以及 EcoRI。\n(A) 哪一個 lane 是 undigested？\n(B) Lane 2 可能是用哪一種酵素切的？由此如何知道 pTMU 是線狀或環狀？\n(C) 已知 lane 4 是 EcoRI，為什麼有三條帶？\n(D) Lane 3 和 EcoRI 完全切割的結果能不能分辨？為什麼？",
-  "options": [],
-  "answer": [],
-  "answerText": "(A) **Lane 1**。兩條帶是 supercoiled（下、亮）和 nicked／open circular（上、淡）。\n(B) **BamHI 或 XhoI**，兩者都只有一個切位，膠上分不出來。單切只有一條約 4.2 kb（等於全長）的帶 → **環狀（circular）**；線狀 DNA 切一刀會變兩段。\n(C) **切不完全（incomplete digestion）**：部分質體只被 EcoRI 切一刀，變成 4.2 kb 線狀 DNA；切兩刀的才是約 3.0 和 1.2 kb。\n(D) **不能**。BamHI、XhoI 和 EcoRI 的切位都在 insert 兩端，片段大小只差約 27 bp，洋菜膠上分不開。",
-  "explain": "pTMU 全長 4164 bp：BamHI、XhoI 各 1 個切位，EcoRI 2 個切位（53、1220）→ 1167＋2997 bp；BamHI＋XhoI → 約 1140＋3024 bp。\n\n判讀順序：先找兩條帶都對不上預期大小的 undigested，再找只有一條帶的單切，最後看雙切和 EcoRI。\n\n答案由網站依講義圖譜推算。📍 restriction 章 第 5 節、第 8 節。",
-  "img": [
-   "figures/questions/new-re-gel.svg"
-  ],
-  "topics": [
-   "限制酶圖譜與片段判讀"
-  ],
-  "pattern": "簡答題"
- },
- {
-  "id": "new-46",
-  "source": "模擬新題",
-  "chapter": "restriction",
-  "type": "short",
-  "stem": "某 DNA 以下列限制酶切割，片段大小（kb）如表。\n(1) 此 DNA 為線狀或環狀？全長多少？\n(2) 畫出限制酶圖譜。\n\n| 酵素 | 片段（kb） |\n|---|---|\n| BamHI | 7、2 |\n| XhoI | 5、4 |\n| EcoRI | 4.5、3.5、1 |\n| BamHI＋XhoI | 4、3、2 |\n| BamHI＋EcoRI | 4.5、2、1.5、1 |\n| XhoI＋EcoRI | 3.5、3、1.5、1 |",
-  "options": [],
-  "answer": [],
-  "answerText": "(1) **線狀，9 kb**\n\n(2) 左端 0 → BamHI 2 → EcoRI 3.5 → XhoI 5 → EcoRI 8 → 右端 9 kb。左右鏡像也對。",
-  "explain": "**線狀**：BamHI、XhoI 單切各 2 段，雙切只有 3 段。如果是環狀，兩種酵素各有 2 個切位，雙切要有 4 段。所以是線狀，BamHI、XhoI 各 1 刀，EcoRI 2 刀。\n\n**定位**：\n1. 設 BamHI ＝ 2（另一個選擇 7 是鏡像）。BamHI＋XhoI 有 3 → XhoI ＝ 2 ＋ 3 ＝ **5**。\n2. BamHI＋EcoRI：3.5 被切成 2 ＋ 1.5 → 3.5 在**左端**，EcoRI 第一刀在 **3.5**。\n3. EcoRI＋XhoI：4.5 被切成 1.5 ＋ 3 → 4.5 在中間（3.5 到 **8**），1 在右端。\n\n記得在左上角寫 **DNA 全長 9 kb**。答案由網站推算，已用程式確認除了鏡像沒有其他解。\n\n📍 restriction 章 第 7 節。",
-  "topics": [
-   "限制酶圖譜（physical map）"
-  ],
-  "pattern": "簡答題"
- },
- {
-  "id": "new-47",
-  "source": "模擬新題",
-  "chapter": "restriction",
-  "type": "short",
-  "stem": "某質體以四種限制酶單切、雙切，片段大小（bp）如表。判斷 DNA 的形狀和全長，並畫出限制酶圖譜。\n\n| 酵素 | 片段（bp） |\n|---|---|\n| HindIII | 6000 |\n| PstI | 6000 |\n| EcoRI | 3400、2600 |\n| BamHI | 3300、2700 |\n| HindIII＋PstI | 4500、1500 |\n| HindIII＋EcoRI | 2800、2600、600 |\n| HindIII＋BamHI | 2700、2300、1000 |\n| PstI＋EcoRI | 3400、1700、900 |\n| PstI＋BamHI | 2700、2500、800 |\n| EcoRI＋BamHI | 1800、1700、1600、900 |",
-  "options": [],
-  "answer": [],
-  "answerText": "**環狀，6000 bp，共 6 個切位**（以 HindIII 為 0）：\n\n| 酵素 | 位置 |\n|---|---|\n| HindIII | 0 |\n| PstI | 1500 |\n| EcoRI | 600、3200 |\n| BamHI | 2300、5000 |\n\n左右鏡像也對。",
-  "explain": "1. **形狀**：HindIII、PstI 單切都只有一條 6000，一起切變兩條 → 各一刀，**環狀**。\n2. **HindIII ＝ 0、PstI ＝ 1500**（選 4500 就是鏡像）。\n3. **EcoRI**：HindIII 把 3400 切成 2800 ＋ 600 → 候選（600, 3200）或（2800, 5400）。PstI 把 2600 切成 1700 ＋ 900 → PstI 1500 要落在 2600 那段裡 → 選（**600, 3200**）。\n4. **BamHI**：HindIII 把 3300 切成 2300 ＋ 1000 → 候選（2300, 5000）或（1000, 3700）。PstI 把 3300（不是 2700）切開 → PstI 不在 2700 那段裡 → 選（**2300, 5000**）。\n5. **驗算** EcoRI＋BamHI：600、2300、3200、5000 的間距 ＝ 1700、900、1800、1600 ✓\n\n答案由網站推算，已用程式確認除了鏡像沒有其他解。\n\n📍 restriction 章 第 7 節。",
-  "topics": [
-   "限制酶圖譜（physical map）"
-  ],
-  "pattern": "簡答題"
- },
- {
-  "id": "new-60",
-  "source": "模擬新題",
-  "chapter": "restriction",
-  "type": "short",
-  "stem": "RE map practice：某 12,000 bp DNA 以六種限制酶單切、雙切，片段大小（bp）如表。判斷 DNA 的形狀，畫出限制酶圖譜，並標出每個切位的位置。\n\n| 酵素 | 片段（bp） |\n|---|---|\n| ScaI | 12000 |\n| NdeI | 12000 |\n| PstI | 6800、5200 |\n| HindIII | 6300、5700 |\n| EcoRI | 9100、2500、400 |\n| BamHI | 5100、5000、1900 |\n| ScaI＋NdeI | 9200、2800 |\n| ScaI＋PstI | 6800、3400、1800 |\n| ScaI＋HindIII | 6300、4400、1300 |\n| ScaI＋EcoRI | 5000、4100、2500、400 |\n| ScaI＋BamHI | 5000、4600、1900、500 |\n| NdeI＋PstI | 5800、5200、1000 |\n| NdeI＋HindIII | 6300、4100、1600 |\n| NdeI＋EcoRI | 6900、2500、2200、400 |\n| NdeI＋BamHI | 5100、4600、1900、400 |\n| PstI＋HindIII | 4200、3100、2600、2100 |\n| EcoRI＋BamHI | 4600、2600、2000、1900、500、400 |",
-  "options": [],
-  "answer": [],
-  "answerText": "**環狀，12,000 bp，共 12 個切位**（以 ScaI 為 0）：\n\n| 酵素 | 位置 |\n|---|---|\n| ScaI | 0 |\n| NdeI | 2800 |\n| PstI | 1800、8600 |\n| HindIII | 4400、10700 |\n| EcoRI | 5000、5400、7900 |\n| BamHI | 500、2400、7400 |\n\n左右鏡像也對。",
-  "explain": "1. **形狀**：ScaI、NdeI 單切都只有一條 12,000，一起切變兩條 → 各一刀，**環狀**。\n2. **ScaI ＝ 0**（和其他 5 種酵素都有雙切，當基準）、**NdeI ＝ 2800**（選 9200 就是鏡像）。\n3. **PstI ＝ 1800、8600**：ScaI 把 5200 切成 3400 ＋ 1800 → 候選（1800, 8600）或（3400, 10200）。NdeI 把 6800 切成 5800 ＋ 1000，2800 − 1800 ＝ 1000 → 選前者。\n4. **HindIII ＝ 4400、10700**：ScaI 把 5700 切成 4400 ＋ 1300 → 候選（4400, 10700）或（1300, 7600）。NdeI 把 5700 切成 4100 ＋ 1600，4400 − 2800 ＝ 1600 → 選前者。\n5. **BamHI ＝ 500、2400、7400**：ScaI 把 5100 切成 4600 ＋ 500。NdeI 沒有切到 5100 → 這一段是 7400 繞過 0 到 500。NdeI 把 5000 切成 4600 ＋ 400，2800 − 2400 ＝ 400 → 中間那刀在 2400。\n6. **EcoRI ＝ 5000、5400、7900**：ScaI 把 9100 切成 5000 ＋ 4100，NdeI 把它切成 6900 ＋ 2200，5000 − 2800 ＝ 2200 → 9100 是 7900 繞過 0 到 5000。中間那刀是 5400 或 7500，用 EcoRI＋BamHI 的 **2000** ＝ 7400 − 5400 → 選 5400。\n7. **驗算**（沒用過的 PstI＋HindIII）：1800、4400、8600、10700 的間距 ＝ 2600、4200、2100、3100 ✓\n\n題型仿 10/15 RE map test。答案由網站推算，已用程式確認除了鏡像沒有其他解。\n\n📍 restriction 章 第 7 節。",
-  "topics": [
-   "限制酶圖譜（physical map）"
-  ],
-  "pattern": "簡答題"
- },
- {
-  "id": "new-48",
-  "source": "模擬新題",
-  "chapter": "sds-page",
-  "type": "mcq",
-  "stem": "Which of the following is not the component of protein sample buffer?",
-  "options": [
-   {
-    "k": "A",
-    "t": "Glycerol"
-   },
-   {
-    "k": "B",
-    "t": "TEMED"
-   },
-   {
-    "k": "C",
-    "t": "Bromophenol blue"
-   },
-   {
-    "k": "D",
-    "t": "β-mercaptoethanol"
-   }
-  ],
-  "answer": [
-   "B"
-  ],
-  "explain": "**TEMED** 是鑄膠用的，幫忙傳遞電子、催化聚合。\nSample buffer 五個成分：**Tris-HCl（pH 6.8）、SDS、glycerol、β-mercaptoethanol、bromophenol blue**。\n\n📍 sds-page 章 第 4 節。",
-  "topics": [
-   "Sample buffer 成分"
-  ],
-  "pattern": "選錯誤／否定題"
- },
- {
-  "id": "new-49",
-  "source": "模擬新題",
-  "chapter": "sds-page",
-  "type": "mcq",
-  "stem": "A student prepared the lower gel, but it was still liquid after one hour. Which of the following did the student most likely forget to add?",
-  "options": [
-   {
-    "k": "A",
-    "t": "Coomassie brilliant blue"
-   },
-   {
-    "k": "B",
-    "t": "Glycerol"
-   },
-   {
-    "k": "C",
-    "t": "β-mercaptoethanol"
-   },
-   {
-    "k": "D",
-    "t": "APS"
-   }
-  ],
-  "answer": [
-   "D"
-  ],
-  "explain": "膠不凝固 ＝ 聚合沒有開始。**APS 產生 free radicals** 啟動聚合，沒有它 acrylamide 不會連起來。\n(A) 是染色用的；(B)(C) 是 sample buffer 的成分。\n\n📍 sds-page 章 第 2 節。",
-  "topics": [
-   "鑄膠：acrylamide、bis、APS、TEMED"
-  ],
-  "pattern": "選正確／單一概念題"
- },
- {
-  "id": "new-50",
-  "source": "模擬新題",
-  "chapter": "sds-page",
-  "type": "mcq",
-  "stem": "If we want to prepare 40 μL of protein sample in total using 4X sample buffer (SB) and protein sample (P), which of following is correct?",
-  "options": [
-   {
-    "k": "A",
-    "t": "SB: 4 μL, P: 36 μL"
-   },
-   {
-    "k": "B",
-    "t": "SB: 10 μL, P: 40 μL"
-   },
-   {
-    "k": "C",
-    "t": "SB: 10 μL, P: 30 μL"
-   },
-   {
-    "k": "D",
-    "t": "SB: 30 μL, P: 10 μL"
-   }
-  ],
-  "answer": [
-   "C"
-  ],
-  "explain": "4X ＝ 1 份 buffer ＋ 3 份樣品。總量 40 µL → SB ＝ 40 ÷ 4 ＝ **10 µL**，P ＝ **30 µL**。\n(B) 加起來是 50 µL，buffer 只剩 0.8X；(D) 比例相反。\n\n📍 sds-page 章 第 4 節。",
-  "topics": [
-   "樣品配製計算"
-  ],
-  "pattern": "計算題"
- },
- {
-  "id": "new-51",
-  "source": "模擬新題",
-  "chapter": "sds-page",
-  "type": "mcq",
-  "stem": "The maximum loading volume of each well in SDS-Gel is 30 μl. We have a 6-fold sample buffer. If we want to load 50 µg of protein to each well, which of following concentration of protein sample is not enough to prepare?",
-  "options": [
-   {
-    "k": "A",
-    "t": "1.8 µg/µl"
-   },
-   {
-    "k": "B",
-    "t": "2.0 µg/µl"
-   },
-   {
-    "k": "C",
-    "t": "2.5 µg/µl"
-   },
-   {
-    "k": "D",
-    "t": "4.0 µg/µl"
-   }
-  ],
-  "answer": [
-   "A"
-  ],
-  "explain": "6X → sample buffer 占 30 ÷ 6 ＝ 5 µL，樣品最多 **25 µL**。50 µg ÷ 25 µL ＝ 最低要 **2 µg/µL**。\n1.8 × 25 ＝ 45 µg，不夠；2.0 剛好 50 µg，可以。\n\n📍 sds-page 章 第 4 節。",
-  "topics": [
-   "樣品配製計算"
-  ],
-  "pattern": "計算題"
- },
- {
-  "id": "new-52",
-  "source": "模擬新題",
-  "chapter": "sds-page",
-  "type": "mcq",
-  "stem": "在蛋白質電泳中，running buffer（Tris-glycine buffer）的 pH 值？",
-  "options": [
-   {
-    "k": "A",
-    "t": "6.8"
-   },
-   {
-    "k": "B",
-    "t": "7.4"
-   },
-   {
-    "k": "C",
-    "t": "8.3"
-   },
-   {
-    "k": "D",
-    "t": "8.8"
-   }
-  ],
-  "answer": [
-   "C"
-  ],
-  "explain": "三個 pH 一起記：**上膠 6.8、running buffer 8.3、下膠 8.8**。\n\n📍 sds-page 章 第 6 節。",
-  "topics": [
-   "Stacking 與 pH（6.8／8.8／8.3）"
-  ],
-  "pattern": "選正確／單一概念題"
- },
- {
-  "id": "new-53",
-  "source": "模擬新題",
-  "chapter": "sds-page",
-  "type": "mcq",
-  "stem": "Why does glycine migrate slower than proteins in the stacking gel?",
-  "options": [
-   {
-    "k": "A",
-    "t": "Glycine binds to SDS"
-   },
-   {
-    "k": "B",
-    "t": "Glycine has almost no net charge at pH 6.8"
-   },
-   {
-    "k": "C",
-    "t": "Glycine is larger than proteins"
-   },
-   {
-    "k": "D",
-    "t": "Glycine carries a strong positive charge at pH 6.8"
-   }
-  ],
-  "answer": [
-   "B"
-  ],
-  "explain": "上膠 **pH 6.8** 接近 glycine 的 pI（約 6.0），淨電荷幾乎是 0，所以跑得慢、落在蛋白質後面；Cl⁻ 在最前面。蛋白質夾在中間被壓成一條細帶。\n進入下膠 **pH 8.8** 後 glycine 帶負電變快，超過蛋白質，這時才開始依大小分離。\n\n📍 sds-page 章 百十四共筆補充（原理）。",
-  "topics": [
-   "Stacking 與 pH（6.8／8.8／8.3）"
-  ],
-  "pattern": "選正確／單一概念題"
- },
- {
-  "id": "new-54",
-  "source": "模擬新題",
-  "chapter": "sds-page",
-  "type": "mcq",
-  "stem": "Which of the following proteins is the most difficult to be stained by coomassie brilliant blue?",
-  "options": [
-   {
-    "k": "A",
-    "t": "A protein rich in lysine"
-   },
-   {
-    "k": "B",
-    "t": "A protein rich in arginine"
-   },
-   {
-    "k": "C",
-    "t": "A protein rich in histidine and lysine"
-   },
-   {
-    "k": "D",
-    "t": "A protein with very few basic amino acids"
-   }
-  ],
-  "answer": [
-   "D"
-  ],
-  "explain": "CBB 帶負電，在酸性下主要結合帶正電的**鹼性胺基酸 Arg、Lys、His**。鹼性胺基酸越少，結合的染劑越少，條帶越淡。\n\n📍 sds-page 章 第 6 節（CBB G-250 vs R-250）。",
-  "topics": [
-   "染色與分子量估算"
-  ],
-  "pattern": "選正確／單一概念題"
- },
- {
-  "id": "new-55",
-  "source": "模擬新題",
-  "chapter": "sds-page",
-  "type": "mcq",
-  "stem": "After SDS-PAGE, the Rf value of protein A is 0.3 and the Rf value of protein B is 0.7. Which of following is correct?",
-  "options": [
-   {
-    "k": "A",
-    "t": "Protein A is larger than protein B"
-   },
-   {
-    "k": "B",
-    "t": "Protein B is larger than protein A"
-   },
-   {
-    "k": "C",
-    "t": "Protein A migrates faster than protein B"
-   },
-   {
-    "k": "D",
-    "t": "Protein A is closer to the dye front than protein B"
-   }
-  ],
-  "answer": [
-   "A"
-  ],
-  "explain": "Rf ＝ 蛋白質移動距離 ÷ dye front 移動距離。**Rf 小 ＝ 跑得近 ＝ 分子量大** → A 比 B 大。\nB 的 Rf 大，跑得快、比較靠近 dye front。\n\n📍 sds-page 章 第 7 節。",
-  "topics": [
-   "染色與分子量估算"
-  ],
-  "pattern": "選正確／單一概念題"
- },
- {
-  "id": "new-56",
-  "source": "模擬新題",
-  "chapter": "sds-page",
-  "type": "mcq",
-  "stem": "We want to separate two small proteins, 12 kDa and 16 kDa. Which of following gel is the best choice?",
-  "options": [
-   {
-    "k": "A",
-    "t": "4% stacking gel only"
-   },
-   {
-    "k": "B",
-    "t": "6% running gel"
-   },
-   {
-    "k": "C",
-    "t": "8% running gel"
-   },
-   {
-    "k": "D",
-    "t": "15% running gel"
-   }
-  ],
-  "answer": [
-   "D"
-  ],
-  "explain": "**膠濃度越高、孔越小**，適合分離**小**蛋白質，所以選 15%。低濃度的膠孔太大，兩個小蛋白都會很快跑到 dye front 附近，分不開。\n上膠 4% 只用來濃縮蛋白質，不負責分離。\n\n📍 sds-page 章 第 1 節。",
-  "topics": [
-   "鑄膠：acrylamide、bis、APS、TEMED"
-  ],
-  "pattern": "選正確／單一概念題"
- },
- {
-  "id": "new-57",
-  "source": "模擬新題",
-  "chapter": "sds-page",
-  "type": "mcq",
-  "stem": "Dr. Cheng 純化的蛋白質是 35 kDa，但 SDS-PAGE 染色後在約 70 kDa 的位置也看到一條帶。可能的原因為何？（複選）",
-  "options": [
-   {
-    "k": "A",
-    "t": "忘了加 β-mercaptoethanol"
-   },
-   {
-    "k": "B",
-    "t": "樣本沒有煮沸"
-   },
-   {
-    "k": "C",
-    "t": "染色時間太長"
-   },
-   {
-    "k": "D",
-    "t": "Bromophenol blue 加太多"
-   }
-  ],
-  "answer": [
-   "A",
-   "B"
-  ],
-  "explain": "70 kDa 剛好是 35 的兩倍 → 有**雙體（dimer）沒有被拆開**。\n(A) 沒有 β-ME，**雙硫鍵**不會斷；(B) 沒有煮沸，蛋白質變性不完全，次單元可能還黏在一起。\n(C) 染色時間影響條帶深淺，(D) 只是追蹤染料，都不會改變條帶的位置。\n\n📍 sds-page 章 第 4 節。",
-  "topics": [
-   "Sample buffer 成分"
-  ],
-  "pattern": "多選題",
-  "multi": true
- },
- {
-  "id": "new-58",
-  "source": "模擬新題",
-  "chapter": "sds-page",
-  "type": "short",
-  "stem": "請寫出 protein sample buffer 的五個成分（英文），並說明各成分的作用。",
-  "options": [],
-  "answer": [],
-  "answerText": "| 成分 | 作用 |\n|---|---|\n| **Tris-HCl（pH 6.8）** | 緩衝，維持 pH |\n| **SDS** | 讓蛋白質變性，並帶均勻的負電 |\n| **Glycerol** | 增加樣品密度，讓樣品沉入 well |\n| **β-mercaptoethanol**（或 DTT） | 還原劑，打斷雙硫鍵 |\n| **Bromophenol blue** | 追蹤染料（dye front），看電泳進度 |",
-  "explain": "W14 講義 p.2 標明成分與作用**會考**；期末考須知規定藥劑名要寫**英文**。\n\n容易混淆：**glycerol** 讓樣品沉下去，**bromophenol blue** 讓你看到電泳跑到哪裡；**SDS** 不能打斷雙硫鍵，要靠 **β-mercaptoethanol**。\n\n📍 sds-page 章 第 4 節。",
-  "topics": [
-   "Sample buffer 成分"
-  ],
-  "pattern": "簡答題"
- },
- {
-  "id": "new-59",
-  "source": "模擬新題",
-  "chapter": "sds-page",
-  "type": "short",
-  "stem": "Dr. Cheng 認為蛋白 C 是由兩個 40 kDa 的相同次單元，以雙硫鍵（disulfide bond）連接而成。請用以下材料設計 SDS-PAGE 實驗證明，並畫圖說明結果：\nTris-Glycine SDS-PAGE、Sample buffer（with β-mercaptoethanol）、Sample buffer（without β-mercaptoethanol）、Electrophoresis system、Coomassie Blue G-250、Water bath、Water、Protein marker、Glycine buffer。",
-  "options": [],
-  "answer": [],
-  "answerText": "1. 蛋白 C 分成兩管：一管加 sample buffer **with β-mercaptoethanol**，一管加 **without β-mercaptoethanol**。\n2. 兩管都放 **water bath** 煮沸變性。\n3. 和 **protein marker** 一起 loading 到 Tris-Glycine SDS-PAGE，用 **glycine buffer** 在 electrophoresis system 跑電泳。\n4. 去掉 stacking gel，用 **water** 洗掉 SDS，再用 **Coomassie Blue G-250** 染色。\n\n**結果**：\n\n| Lane | 條帶 |\n|---|---|\n| Marker | 已知分子量的條帶 |\n| − β-ME | 一條 **80 kDa**（雙硫鍵還在，靠近 well） |\n| ＋ β-ME | 一條 **40 kDa**（雙硫鍵打斷，跑得較遠） |\n\n符合這個結果，就證明蛋白 C 是以雙硫鍵連接的 homodimer。",
-  "explain": "這題只改變一個條件：**有沒有 β-ME**。兩管都有 SDS、都煮沸，所以非共價的作用力都會被破壞，剩下的差別只有雙硫鍵。\n\n**畫圖**：畫 marker、− β-ME、＋ β-ME 三道；上方標負極 (−)、下方標正極 (+)；80 kDa 的帶要比 40 kDa 靠近 well。\n\n染色前要用 water 洗膠，因為 SDS 和 CBB 都帶負電會互斥。\n\n📍 sds-page 章 第 4 節、第 6 節。",
-  "topics": [
-   "Sample buffer 成分"
-  ],
-  "pattern": "簡答題"
- }
+  {
+    "id": "new-01",
+    "source": "模擬新題",
+    "chapter": "restriction",
+    "type": "mcq",
+    "stem": "A circular plasmid has 3 sites for enzyme X. How many fragments are produced after complete digestion with X?",
+    "options": [
+      {
+        "k": "A",
+        "t": "2"
+      },
+      {
+        "k": "B",
+        "t": "3"
+      },
+      {
+        "k": "C",
+        "t": "4"
+      },
+      {
+        "k": "D",
+        "t": "1"
+      }
+    ],
+    "answer": ["B"],
+    "explain": "環狀 DNA 有 n 個切位 → n 個片段；線狀 DNA 則是 n+1 個。",
+    "topics": ["限制酶圖譜（physical map）"],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "new-02",
+    "source": "模擬新題",
+    "chapter": "restriction",
+    "type": "mcq",
+    "stem": "A 6 kb DNA digested with BamHI gives a single 6 kb band. The DNA is most likely:",
+    "options": [
+      {
+        "k": "A",
+        "t": "Linear, with one BamHI site"
+      },
+      {
+        "k": "B",
+        "t": "Circular, with one BamHI site"
+      },
+      {
+        "k": "C",
+        "t": "Linear, with no BamHI site"
+      },
+      {
+        "k": "D",
+        "t": "Circular, with two BamHI sites"
+      }
+    ],
+    "answer": ["B"],
+    "explain": "單切只得一條等於全長的帶：環狀 DNA 被切開一次變成線狀。若是線狀而有一個切位會得到兩段；沒有切位則大小不變但不會「被切」（與未切的 SC／OC 帶型不同）。",
+    "topics": ["限制酶圖譜（physical map）"],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "new-03",
+    "source": "模擬新題",
+    "chapter": "restriction",
+    "type": "mcq",
+    "stem": "Which restriction enzyme type recognizes short palindromic sequences and cuts within them, and is the type routinely used in molecular cloning?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Type I"
+      },
+      {
+        "k": "B",
+        "t": "Type II"
+      },
+      {
+        "k": "C",
+        "t": "Type III"
+      },
+      {
+        "k": "D",
+        "t": "Type IV"
+      }
+    ],
+    "answer": ["B"],
+    "explain": "Type II：限制與甲基化分開，辨識短回文序列並在序列內切，最常用（BamHI、XhoI、EcoRI）。Type I、III 兼具甲基化，切點不固定。",
+    "topics": ["限制酶類型與辨識序列"],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "new-04",
+    "source": "模擬新題",
+    "chapter": "restriction",
+    "type": "mcq",
+    "stem": "Which of the following can stop a restriction enzyme digestion by removing its required cofactor?",
+    "options": [
+      {
+        "k": "A",
+        "t": "ATP"
+      },
+      {
+        "k": "B",
+        "t": "EDTA"
+      },
+      {
+        "k": "C",
+        "t": "Glycerol"
+      },
+      {
+        "k": "D",
+        "t": "SAM"
+      }
+    ],
+    "answer": ["B"],
+    "explain": "大多數限制酶需要 Mg²⁺，EDTA 螯合 Mg²⁺ 即可停止反應。SAM 是 Type I 酵素的輔助分子。",
+    "topics": ["限制酶類型與辨識序列"],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "new-05",
+    "source": "模擬新題",
+    "chapter": "restriction",
+    "type": "mcq",
+    "stem": "BamHI recognizes 5′-GGATCC-3′ and cuts G↓GATCC. What kind of end does it produce?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Blunt end"
+      },
+      {
+        "k": "B",
+        "t": "3′-protruding sticky end"
+      },
+      {
+        "k": "C",
+        "t": "5′-protruding sticky end"
+      },
+      {
+        "k": "D",
+        "t": "Single-stranded gap"
+      }
+    ],
+    "answer": ["C"],
+    "explain": "G↓GATCC 在兩股上交錯切，留下 5′-GATC 突出 → 5′ 突出黏端。PvuII（CAG↓CTG）才是平端；BglI 是 3′ 突出。",
+    "topics": ["限制酶類型與辨識序列"],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "new-06",
+    "source": "模擬新題",
+    "chapter": "restriction",
+    "type": "mcq",
+    "stem": "The name \"EcoRI\" indicates:",
+    "options": [
+      {
+        "k": "A",
+        "t": "E. coli, strain R, the first enzyme identified from that strain"
+      },
+      {
+        "k": "B",
+        "t": "E. coli, restriction type I"
+      },
+      {
+        "k": "C",
+        "t": "Eco = endonuclease, R = recognition, I = type I"
+      },
+      {
+        "k": "D",
+        "t": "A Type I enzyme from E. coli"
+      }
+    ],
+    "answer": ["A"],
+    "explain": "命名：屬第 1 字母＋種前 2 字母（Eco）＋品系（R，RY13）＋羅馬數字（發現順序）。I 不是 Type I。",
+    "topics": ["限制酶類型與辨識序列"],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "new-07",
+    "source": "模擬新題",
+    "chapter": "restriction",
+    "type": "mcq",
+    "stem": "In a BamHI + XhoI double-digest lane, a band equal to the BamHI-only linear product is also seen. The most likely explanation is:",
+    "options": [
+      {
+        "k": "A",
+        "t": "Star activity"
+      },
+      {
+        "k": "B",
+        "t": "Incomplete digestion by XhoI"
+      },
+      {
+        "k": "C",
+        "t": "DNA was linear before digestion"
+      },
+      {
+        "k": "D",
+        "t": "Too much loading dye"
+      }
+    ],
+    "answer": ["B"],
+    "explain": "雙切 lane 出現單切大小的帶，代表部分 DNA 只被 BamHI 切到、XhoI 沒切完全（114 手寫題 lane 4）。",
+    "topics": ["限制酶圖譜（physical map）"],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "new-08",
+    "source": "模擬新題",
+    "chapter": "restriction",
+    "type": "mcq",
+    "stem": "One unit (U) of restriction enzyme is defined as the amount that completely digests:",
+    "options": [
+      {
+        "k": "A",
+        "t": "1 µg of plasmid DNA in 10 min at 25 °C"
+      },
+      {
+        "k": "B",
+        "t": "1 µg of λ DNA in 1 h at the optimal temperature in 50 µL"
+      },
+      {
+        "k": "C",
+        "t": "1 ng of λ DNA in 1 h at 37 °C in 20 µL"
+      },
+      {
+        "k": "D",
+        "t": "1 µg of λ DNA in 5 min at 65 °C"
+      }
+    ],
+    "answer": ["B"],
+    "explain": "1 U = 在最適溫度（通常 37 °C）、50 µL 反應體積中，1 小時完全切割 1 µg λ DNA 的酵素量。",
+    "topics": ["限制酶類型與辨識序列"],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "new-09",
+    "source": "模擬新題",
+    "chapter": "gel-filtration",
+    "type": "mcq",
+    "stem": "Two proteins of 150 kDa and 15 kDa are loaded onto a gel filtration column. Which statement is correct?",
+    "options": [
+      {
+        "k": "A",
+        "t": "The 15 kDa protein elutes first"
+      },
+      {
+        "k": "B",
+        "t": "The 150 kDa protein elutes first"
+      },
+      {
+        "k": "C",
+        "t": "They elute together because gel filtration separates by charge"
+      },
+      {
+        "k": "D",
+        "t": "Elution order depends on the pH of the buffer"
+      }
+    ],
+    "answer": ["B"],
+    "explain": "大分子進不了膠珠孔洞、路徑短，先流出；小分子鑽進孔洞後流出。Gel filtration 依大小分離，幾乎不受 pH 影響。",
+    "topics": ["原理：大分子先出來"],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "new-10",
+    "source": "模擬新題",
+    "chapter": "gel-filtration",
+    "type": "mcq",
+    "stem": "Which application is NOT a typical use of gel filtration?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Desalting a protein sample"
+      },
+      {
+        "k": "B",
+        "t": "Estimating the molecular weight of a native protein"
+      },
+      {
+        "k": "C",
+        "t": "Separating proteins by isoelectric point"
+      },
+      {
+        "k": "D",
+        "t": "Separating a protein from a small dye"
+      }
+    ],
+    "answer": ["C"],
+    "explain": "Gel filtration 用於去鹽、純化、估分子量（依大小）。依等電點分離是 ion exchange 或 isoelectric focusing。",
+    "topics": ["樹脂與條件選擇"],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "new-11",
+    "source": "模擬新題",
+    "chapter": "plasmid",
+    "type": "mcq",
+    "stem": "In alkaline lysis miniprep, why must the tube be mixed gently after adding S2?",
+    "options": [
+      {
+        "k": "A",
+        "t": "To keep RNase A active"
+      },
+      {
+        "k": "B",
+        "t": "To avoid shearing chromosomal DNA, which would contaminate the plasmid prep"
+      },
+      {
+        "k": "C",
+        "t": "To prevent SDS from precipitating"
+      },
+      {
+        "k": "D",
+        "t": "To keep the pH below 7"
+      }
+    ],
+    "answer": ["B"],
+    "explain": "S2（NaOH＋SDS）裂解細胞；劇烈搖晃會把長的染色體 DNA 剪成小段，無法在 S3 中和後隨蛋白一起沉澱，而污染質體。",
+    "topics": ["鹼裂解法：S1／S2／S3"],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "new-12",
+    "source": "模擬新題",
+    "chapter": "plasmid",
+    "type": "mcq",
+    "stem": "Binding of DNA to a silica spin column is favored by which condition?",
+    "options": [
+      {
+        "k": "A",
+        "t": "High pH, low salt"
+      },
+      {
+        "k": "B",
+        "t": "Low pH, high salt with chaotropic salt"
+      },
+      {
+        "k": "C",
+        "t": "Neutral pH, no salt"
+      },
+      {
+        "k": "D",
+        "t": "High temperature, low salt"
+      }
+    ],
+    "answer": ["B"],
+    "explain": "吸附：低 pH、高離子強度、chaotropic salt；沖提：高 pH（8.0–8.5）、低離子強度。",
+    "topics": ["Elution 與 TE buffer"],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "new-13",
+    "source": "模擬新題",
+    "chapter": "sds-page",
+    "type": "mcq",
+    "stem": "A protein runs as one 100 kDa band in native PAGE but as one 50 kDa band in reducing SDS-PAGE. The protein is most likely:",
+    "options": [
+      {
+        "k": "A",
+        "t": "A monomer of 100 kDa"
+      },
+      {
+        "k": "B",
+        "t": "A homodimer of two 50 kDa subunits"
+      },
+      {
+        "k": "C",
+        "t": "A heterodimer of 70 and 30 kDa"
+      },
+      {
+        "k": "D",
+        "t": "Degraded during sample preparation"
+      }
+    ],
+    "answer": ["B"],
+    "explain": "還原性 SDS-PAGE（含 SDS ＋ β-ME）會拆開次單元與雙硫鍵；只剩一條 50 kDa 帶 → 兩個相同的 50 kDa 次單元（同二聚體）。",
+    "topics": ["染色與分子量估算"],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "new-14",
+    "source": "模擬新題",
+    "chapter": "protein-assay",
+    "type": "mcq",
+    "stem": "A protein sample contains 50 mM DTT. Which assay is the best choice for quantification?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Lowry"
+      },
+      {
+        "k": "B",
+        "t": "BCA"
+      },
+      {
+        "k": "C",
+        "t": "Bradford"
+      },
+      {
+        "k": "D",
+        "t": "Biuret with EDTA"
+      }
+    ],
+    "answer": ["C"],
+    "explain": "還原劑（DTT、β-ME）會干擾靠 Cu²⁺ 還原的 Lowry 與 BCA；Bradford 對緩衝液成分的干擾最少（怕的是鹼和界面活性劑）。",
+    "topics": ["Bradford 與 CBB"],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "new-15",
+    "source": "模擬新題",
+    "chapter": "sds-page",
+    "type": "mcq",
+    "stem": "本學期 SDS-PAGE 實驗使用 5X sample buffer。若取 20 µL 蛋白質樣品，應加入多少 5X sample buffer？",
+    "options": [
+      {
+        "k": "A",
+        "t": "4 µL"
+      },
+      {
+        "k": "B",
+        "t": "5 µL"
+      },
+      {
+        "k": "C",
+        "t": "10 µL"
+      },
+      {
+        "k": "D",
+        "t": "20 µL"
+      }
+    ],
+    "answer": ["B"],
+    "explain": "5X 就是 1 份 buffer ＋ 4 份樣品：20 ÷ 4 ＝ **5 µL**，總體積 25 µL。(A) 4 µL 是把 20 直接除以 5，稀釋後仍有約 0.83X，不到 1X；(C) 會變成約 1.67X、(D) 會變成 2.5X，都太濃。（W14 講義 p.13）",
+    "topics": ["樣品配製計算"],
+    "pattern": "計算題"
+  },
+  {
+    "id": "new-16",
+    "source": "模擬新題",
+    "chapter": "sds-page",
+    "type": "mcq",
+    "stem": "關於 Coomassie Brilliant Blue G-250 與 R-250 的比較，下列何者正確？",
+    "options": [
+      {
+        "k": "A",
+        "t": "G-250 用水脫色，R-250 用 acetic acid 脫色"
+      },
+      {
+        "k": "B",
+        "t": "G-250 比 R-250 少兩個甲基"
+      },
+      {
+        "k": "C",
+        "t": "R-250 可溶於水，G-250 要溶於酸性溶液"
+      },
+      {
+        "k": "D",
+        "t": "兩者主要都結合酸性胺基酸（Asp、Glu）"
+      }
+    ],
+    "answer": ["A"],
+    "explain": "G-250：溶於水、**用水脫色**；R-250：溶於酸性溶液、**用 acetic acid 脫色**，所以 (A) 對、(C) 顛倒。(B) 是 G-250 **多**兩個甲基。(D) CBB 在酸性下結合**鹼性**胺基酸 Arg、Lys、His。",
+    "topics": ["CBB 染色", "染色與分子量估算"],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "new-17",
+    "source": "模擬新題",
+    "chapter": "sds-page",
+    "type": "mcq",
+    "stem": "SDS-PAGE 電泳結束後，下列步驟順序何者正確？",
+    "options": [
+      {
+        "k": "A",
+        "t": "去除上層膠 → 清水洗膠 → CBB G-250 染色 → 清水清洗 → 拍照"
+      },
+      {
+        "k": "B",
+        "t": "CBB G-250 染色 → 去除上層膠 → 清水洗膠 → 拍照"
+      },
+      {
+        "k": "C",
+        "t": "清水洗膠 → 去除下層膠 → CBB G-250 染色 → 拍照"
+      },
+      {
+        "k": "D",
+        "t": "去除上層膠 → CBB G-250 染色 → acetic acid 脫色 → 拍照"
+      }
+    ],
+    "answer": ["A"],
+    "explain": "先拆膠去掉**上層膠**，再用清水**洗掉 SDS**（SDS 和 CBB 都帶負電會互斥），接著染色、清水洗、拍照。(B) 沒先洗掉 SDS 就染色；(C) 下層膠才有分開的蛋白質，不能丟；(D) 少了洗 SDS，而且 acetic acid 脫色是 R-250 用的。（W14 講義 p.14）",
+    "topics": ["電泳操作", "染色與分子量估算"],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "new-18",
+    "source": "模擬新題",
+    "chapter": "sds-page",
+    "type": "mcq",
+    "stem": "SDS-PAGE 標準曲線為 log(MW) = −1.2 × Rf + 2.4（MW 單位 kDa）。某蛋白質移動 4 cm，dye front 移動 8 cm，該蛋白質的分子量約為多少？（log 63 ≈ 1.8）",
+    "options": [
+      {
+        "k": "A",
+        "t": "18 kDa"
+      },
+      {
+        "k": "B",
+        "t": "35 kDa"
+      },
+      {
+        "k": "C",
+        "t": "63 kDa"
+      },
+      {
+        "k": "D",
+        "t": "180 kDa"
+      }
+    ],
+    "answer": ["C"],
+    "explain": "Rf ＝ 4 ÷ 8 ＝ 0.5；log MW ＝ −1.2 × 0.5 ＋ 2.4 ＝ 1.8 → MW ≈ **63 kDa**。(A) 18 是把 1.8 當成分子量再乘 10；(B) 35 kDa 的 log 約 1.54，對應 Rf 約 0.72；(D) 180 kDa 的 log 約 2.26，對應 Rf 約 0.12。",
+    "topics": ["估算分子量", "染色與分子量估算"],
+    "pattern": "計算題"
+  },
+  {
+    "id": "new-19",
+    "source": "模擬新題",
+    "chapter": "restriction",
+    "type": "mcq",
+    "stem": "pGEM-T TMU 質體全長 4164 bp、為環狀，EcoRI 切位在 53 與 1220。以 EcoRI 完全切割後，電泳可見哪些片段？",
+    "options": [
+      {
+        "k": "A",
+        "t": "只有 4164 bp 一條"
+      },
+      {
+        "k": "B",
+        "t": "1167 與 2997 bp"
+      },
+      {
+        "k": "C",
+        "t": "53、1167 與 2944 bp"
+      },
+      {
+        "k": "D",
+        "t": "1220 與 2944 bp"
+      }
+    ],
+    "answer": ["B"],
+    "explain": "環狀 DNA 有 2 個切位 → 2 段：1220 − 53 ＝ **1167**，4164 − 1167 ＝ **2997**。(A) 是單一切位（BamHI 或 XhoI）的結果；(C) 是把它當**線狀** DNA 才會有的三段；(D) 直接拿座標 1220 當片段長度，忘了扣掉 53。",
+    "topics": ["限制酶圖譜與片段判讀"],
+    "pattern": "計算題"
+  },
+  {
+    "id": "new-20",
+    "source": "模擬新題",
+    "chapter": "restriction",
+    "type": "mcq",
+    "stem": "pTMU 以 BamHI＋XhoI 雙切與以 EcoRI 單切，洋菜膠上的帶型幾乎相同（約 3 kb 與 1.1–1.2 kb）。最合理的解釋為何？",
+    "options": [
+      {
+        "k": "A",
+        "t": "兩組反應都切不完全"
+      },
+      {
+        "k": "B",
+        "t": "BamHI 與 EcoRI 的辨識序列相同"
+      },
+      {
+        "k": "C",
+        "t": "兩組切位都位在插入片段兩端，切出的片段大小只差幾十 bp"
+      },
+      {
+        "k": "D",
+        "t": "質體是線狀，所以任何酵素都切出兩段"
+      }
+    ],
+    "answer": ["C"],
+    "explain": "BamHI、XhoI 各在 TMU insert 的一端，EcoRI 的兩個切位也在兩端，切出的片段只差約 27 bp，膠上分不開。(A) 切不完全會多出約 4.2 kb 的線狀帶；(B) BamHI 是 GGATCC、EcoRI 是 GAATTC；(D) pTMU 是環狀，BamHI 單切只有一條帶就是證據。",
+    "topics": ["限制酶圖譜與片段判讀"],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "new-21",
+    "source": "模擬新題",
+    "chapter": "restriction",
+    "type": "mcq",
+    "stem": "下列何者**不是**講義列出會讓 BamHI 出現 star activity 的條件？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Glycerol 濃度 > 12%"
+      },
+      {
+        "k": "B",
+        "t": "酵素與 DNA 的比例 > 25 U/µg"
+      },
+      {
+        "k": "C",
+        "t": "以 Mn²⁺ 存在的條件反應"
+      },
+      {
+        "k": "D",
+        "t": "反應液的鹽濃度偏高"
+      }
+    ],
+    "answer": ["D"],
+    "explain": "講義 p.10 列的是 glycerol > 12%、酵素過量（> 25 U/µg）、**低鹽**（low-salt）與 Mn²⁺，所以「鹽濃度偏高」不是。(A)(B)(C) 都是講義明列的條件。",
+    "topics": ["限制酶特性與命名"],
+    "pattern": "選錯誤／例外題"
+  },
+  {
+    "id": "new-22",
+    "source": "模擬新題",
+    "chapter": "plasmid",
+    "type": "mcq",
+    "stem": "以傳統鹼萃取法與管柱純化法（S1 含 RNase A）萃取同一質體，洋菜膠電泳結果最主要的差異為何？",
+    "options": [
+      {
+        "k": "A",
+        "t": "只有管柱法看得到 supercoiled DNA"
+      },
+      {
+        "k": "B",
+        "t": "傳統鹼萃取法可見 RNA 條帶，管柱法則無"
+      },
+      {
+        "k": "C",
+        "t": "管柱法的質體分子量較小"
+      },
+      {
+        "k": "D",
+        "t": "傳統鹼萃取法的 DNA 會往負極移動"
+      }
+    ],
+    "answer": ["B"],
+    "explain": "差別在 **RNA 條帶**：傳統鹼萃取法沒加 RNase A，膠的下方會看到 RNA。(A) 兩種方法都看得到 SC；(C) 同一個質體，長度相同；(D) 核酸都帶負電，一律往正極跑。（學習單 Q8）",
+    "topics": ["洋菜膠電泳判讀", "鹼萃取法"],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "new-23",
+    "source": "模擬新題",
+    "chapter": "restriction",
+    "type": "short",
+    "stem": "講義 p.24：某 DNA 以下列限制酶切割，片段大小（kb）如表。\n(1) 此 DNA 為線狀或環狀？全長多少？\n(2) 畫出限制酶圖譜。\n\n| 酵素 | 片段（kb） |\n|---|---|\n| BamHI | 5 |\n| NcoI | 5 |\n| XhoI | 5 |\n| EcoRI | 3.1、1.9 |\n| BamHI＋NcoI | 4.4、0.6 |\n| BamHI＋XhoI | 4、1 |\n| NcoI＋XhoI | 4.6、0.4 |\n| BamHI＋EcoRI | 3.1、1.3、0.6 |\n| XhoI＋EcoRI | 3.1、1.6、0.3 |\n| EcoRI＋NcoI | 3.1、1.2、0.7 |",
+    "options": [],
+    "answer": [],
+    "answerText": "(1) **環狀，5 kb**\n\n(2) EcoRI 0 → BamHI 0.6 → NcoI 1.2 → XhoI 1.6 → EcoRI 1.9 → 繞回 0（剩下的 3.1 kb 沒有其他切位）。左右鏡像也對。",
+    "explain": "**環狀**：BamHI、NcoI、XhoI 單切都只有一條 5 kb，但兩兩雙切會變兩條，表示各切了一刀。\n\n**定位**：EcoRI 的 3.1 在三組雙切裡都沒變 → B、N、X 都在 1.9 kb 那段裡。以 EcoRI ＝ 0 和 1.9 為兩端，B 是 0.6 或 1.3、X 是 0.3 或 1.6、N 是 0.7 或 1.2。B–X 相差 1 → B 0.6、X 1.6；N–B 相差 0.6、N–X 相差 0.4 → N 1.2。\n\n答案由網站依講義數據推算，並驗算過每一組雙切。",
+    "topics": ["限制酶圖譜（physical map）"],
+    "pattern": "簡答題"
+  },
+  {
+    "id": "new-24",
+    "source": "I'm@TMU 練習題",
+    "chapter": "restriction",
+    "type": "short",
+    "stem": "2026/10/15 RE map test：某 10,000 bp DNA 以六種限制酶單切、雙切，片段大小（bp）如表。畫出限制酶圖譜，並標出每個切位的位置。\n\n| 酵素 | 片段（bp） |\n|---|---|\n| ApaI | 10000 |\n| BamHI | 8100、1900 |\n| ClaI | 10000 |\n| EcoRI | 4900、3100、2000 |\n| EcoRV | 5900、4100 |\n| XhoI | 6000、2300、1700 |\n| ApaI＋BamHI | 8100、1400、500 |\n| ApaI＋ClaI | 7000、3000 |\n| ApaI＋EcoRI | 3100、2500、2400、2000 |\n| ApaI＋EcoRV | 5900、3500、600 |\n| ApaI＋XhoI | 3200、2800、2300、1700 |\n| BamHI＋ClaI | 6500、1900、1600 |\n| BamHI＋EcoRI | 3100、2000、2000、1900、1000 |\n| BamHI＋EcoRV | 5100、3000、1100、800 |\n| BamHI＋XhoI | 2700、2300、1900、1700、1400 |\n| ClaI＋EcoRI | 4900、2500、2000、600 |\n| ClaI＋XhoI | 6000、2300、1500、200 |",
+    "options": [],
+    "answer": [],
+    "answerText": "**環狀，10,000 bp，共 12 個切位**（以 ApaI 為 0）：\n\n| 酵素 | 位置 |\n|---|---|\n| ApaI | 0 |\n| ClaI | 3000 |\n| BamHI | 1400、9500 |\n| EcoRV | 600、6500 |\n| EcoRI | 2400、5500、7500 |\n| XhoI | 2800、4500、6800 |\n\n左右鏡像也對。",
+    "explain": "順序：ApaI ＝ 0 → ClaI 3000 → BamHI（用 BamHI＋ClaI 的 1600 淘汰另一組）→ EcoRV（用 BamHI＋EcoRV 的 800 淘汰另一組）→ EcoRI → XhoI。\n\n**驗算**：BamHI＋XhoI 的切位 1400、2800、4500、6800、9500，間距是 1400、1700、2300、2700、1900，和膠圖相符。\n\n逐步推導和圖譜見 restriction 章「內容整理」第 7 節。答案由網站推算，11 組雙切都驗算過，除了鏡像沒有其他解；不是老師公布的答案。",
+    "topics": ["限制酶圖譜（physical map）"],
+    "pattern": "簡答題"
+  },
+  {
+    "id": "new-25",
+    "source": "模擬新題",
+    "chapter": "protein-assay",
+    "type": "mcq",
+    "stem": "Johnny uses a P-20 micropipette. From top to bottom, the dial reads 1-2-5. What is the volume that Johnny wants to get?",
+    "options": [
+      {
+        "k": "A",
+        "t": "1.25 µl"
+      },
+      {
+        "k": "B",
+        "t": "12.5 µl"
+      },
+      {
+        "k": "C",
+        "t": "125 µl"
+      },
+      {
+        "k": "D",
+        "t": "1250 µl"
+      }
+    ],
+    "answer": ["B"],
+    "explain": "**P-20 最下面一格是小數點後一位** → 1-2-5 ＝ **12.5 µL**，也落在 P-20 的 2–20 µL 範圍內。\n(C) 125 µL 是 P-200 讀 1-2-5；(D) 1250 µL 是把同樣的數字套到 P-1000，已經超過它的上限。先看型號再讀數。\n\n📍 protein-assay 章 第 1 節。",
+    "topics": ["Pipetman 操作"],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "new-26",
+    "source": "模擬新題",
+    "chapter": "protein-assay",
+    "type": "mcq",
+    "stem": "Continued. Johnny now wants to transfer 250 µl of buffer in one step. Which micropipette should he choose?",
+    "options": [
+      {
+        "k": "A",
+        "t": "P-20"
+      },
+      {
+        "k": "B",
+        "t": "P-100"
+      },
+      {
+        "k": "C",
+        "t": "P-200"
+      },
+      {
+        "k": "D",
+        "t": "P-1000"
+      }
+    ],
+    "answer": ["D"],
+    "explain": "P-1000 的範圍是 **100–1000 µL**，250 µL 只有它一次吸得到。P-200 上限是 200 µL，轉超過上限會弄壞 pipetman。\n\n📍 protein-assay 章 第 1 節。",
+    "topics": ["Pipetman 操作"],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "new-27",
+    "source": "模擬新題",
+    "chapter": "protein-assay",
+    "type": "mcq",
+    "stem": "In the Bradford assay, we used the BSA amount (µg) as X-axis and the absorbance value as Y-axis. The standard curve formula was Y = 0.04X + 0.02. We added 5 µl of unknown protein to the reaction and the absorbance value was 0.42. The concentration of unknown protein could be?",
+    "options": [
+      {
+        "k": "A",
+        "t": "10 µg/µl"
+      },
+      {
+        "k": "B",
+        "t": "0.5 µg/µl"
+      },
+      {
+        "k": "C",
+        "t": "2 µg/µl"
+      },
+      {
+        "k": "D",
+        "t": "50 µg/µl"
+      }
+    ],
+    "answer": ["C"],
+    "explain": "X ＝（0.42 − 0.02）÷ 0.04 ＝ **10 µg**。這是 5 µL 樣品裡的蛋白質**總量**，還要 ÷ 5 µL → **2 µg/µL**。\n(A) 忘了除以體積；(B) 除反了；(D) 是用乘的。**先看 X 軸單位是 µg 還是 µg/µL**，是 µg 才要再除體積。\n\n📍 protein-assay 章 第 4 節。",
+    "topics": ["標準曲線與吸光值"],
+    "pattern": "計算題"
+  },
+  {
+    "id": "new-28",
+    "source": "模擬新題",
+    "chapter": "protein-assay",
+    "type": "mcq",
+    "stem": "Continued. If the unknown protein had been diluted 10-fold before the assay, the concentration of the original protein solution could be?",
+    "options": [
+      {
+        "k": "A",
+        "t": "0.2 µg/µl"
+      },
+      {
+        "k": "B",
+        "t": "2 µg/µl"
+      },
+      {
+        "k": "C",
+        "t": "12 µg/µl"
+      },
+      {
+        "k": "D",
+        "t": "20 µg/µl"
+      }
+    ],
+    "answer": ["D"],
+    "explain": "上題算出的 2 µg/µL 是**稀釋後**的濃度，原液 ＝ 2 × 10 ＝ **20 µg/µL**。(A) 把稀釋倍數除反了。\n\n📍 protein-assay 章 第 4 節。",
+    "topics": ["標準曲線與吸光值"],
+    "pattern": "計算題"
+  },
+  {
+    "id": "new-29",
+    "source": "模擬新題",
+    "chapter": "protein-assay",
+    "type": "mcq",
+    "stem": "Which of the following pairs of protein quantification assay and detection wavelength is INCORRECT?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Biuret reaction – 540 nm"
+      },
+      {
+        "k": "B",
+        "t": "Lowry assay – 750 nm"
+      },
+      {
+        "k": "C",
+        "t": "BCA assay – 562 nm"
+      },
+      {
+        "k": "D",
+        "t": "Bradford assay – 465 nm"
+      }
+    ],
+    "answer": ["D"],
+    "explain": "Bradford 讀的是 CBB G-250 **結合蛋白質後**的藍色型 **595 nm**；465 nm 是**游離**染劑的吸收峰。\n其他三個都對：Biuret 540、Lowry 750、BCA 562 nm。\n\n📍 protein-assay 章 第 3 節。",
+    "topics": ["標準曲線與吸光值"],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "new-30",
+    "source": "模擬新題",
+    "chapter": "protein-assay",
+    "type": "mcq",
+    "stem": "Johnny's protein contains no tyrosine and no tryptophan. Which of the following assays is the best choice, because its color depends on the number of peptide bonds and not on amino acid composition?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Biuret reaction"
+      },
+      {
+        "k": "B",
+        "t": "UV spectroscopy at 280 nm"
+      },
+      {
+        "k": "C",
+        "t": "Lowry assay"
+      },
+      {
+        "k": "D",
+        "t": "Bradford assay"
+      }
+    ],
+    "answer": ["A"],
+    "explain": "**Biuret** 是鹼性下 Cu²⁺ 和**肽鍵**形成紫色錯合物，不受胺基酸組成影響。\n(B) A280 靠 Trp、Tyr；(C) Lowry 的 Folin reagent 靠 Tyr、Trp 還原；(D) Bradford 偏好 Arg、Lys 等鹼性胺基酸，也受組成影響。\n\n📍 protein-assay 章 第 3 節。",
+    "topics": ["化學呈色法：Biuret／Lowry／BCA"],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "new-31",
+    "source": "模擬新題",
+    "chapter": "gel-filtration",
+    "type": "mcq",
+    "stem": "The figure shows the data after Johnny conducted the gel filtration experiment of BSA and methyl orange. Which tube should he choose to get the purest and most concentrated BSA?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Tube 1"
+      },
+      {
+        "k": "B",
+        "t": "Tube 3"
+      },
+      {
+        "k": "C",
+        "t": "Tube 5"
+      },
+      {
+        "k": "D",
+        "t": "Tube 7"
+      }
+    ],
+    "answer": ["B"],
+    "explain": "BSA 用 Bradford 看 **OD 595**，峰在 **tube 3**，而且這管的 OD 450（methyl orange）幾乎是 0。\nTube 7 是 methyl orange 的峰；tube 5 兩條線都低，是兩峰之間；tube 1 還沒有東西流出來。\n\n📍 gel-filtration 章 第 5 節。",
+    "img": ["figures/questions/new-gf-peaks.svg"],
+    "topics": ["Methyl orange 與 BSA 偵測"],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "new-32",
+    "source": "模擬新題",
+    "chapter": "gel-filtration",
+    "type": "mcq",
+    "stem": "Continued. In another group, the peaks of BSA and methyl orange overlapped. All groups used the same batch of Sephadex G-50. Which of the following is the LEAST likely reason?",
+    "options": [
+      {
+        "k": "A",
+        "t": "The flow rate was too fast"
+      },
+      {
+        "k": "B",
+        "t": "The gel bed was too short"
+      },
+      {
+        "k": "C",
+        "t": "The pore size of the beads"
+      },
+      {
+        "k": "D",
+        "t": "The sample volume was too large"
+      }
+    ],
+    "answer": ["C"],
+    "explain": "全班用**同一批珠珠**，孔洞大小都一樣，不能解釋為什麼只有這組失敗（老師錄影 [15:03] 講影響因素時特別說的）。\n流速太快、bed 太短、樣品體積太大、太黏稠、填充不均勻，都會讓兩個峰分不開。\n\n📍 gel-filtration 章 第 4 節、上課重點。",
+    "topics": ["樹脂與條件選擇"],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "new-33",
+    "source": "模擬新題",
+    "chapter": "gel-filtration",
+    "type": "mcq",
+    "stem": "Sephadex G-50 separates globular proteins from 1,500 to 30,000 Da. Which of the following pairs can NOT be separated by this resin?",
+    "options": [
+      {
+        "k": "A",
+        "t": "BSA (67 kDa) and methyl orange"
+      },
+      {
+        "k": "B",
+        "t": "BSA (67 kDa) and IgG (150 kDa)"
+      },
+      {
+        "k": "C",
+        "t": "Cytochrome c (12 kDa) and BSA (67 kDa)"
+      },
+      {
+        "k": "D",
+        "t": "Cytochrome c (12 kDa) and NaCl"
+      }
+    ],
+    "answer": ["B"],
+    "explain": "BSA 和 IgG **都大於 30 kDa**，兩個都進不去孔洞，會一起最先流出來。這就是老師說「兩個都在範圍外最糟」的情況。\n其他三組至少有一個能進孔洞，流出時間不同，可以分開。\n\n📍 gel-filtration 章 第 3 節。",
+    "topics": ["樹脂與條件選擇"],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "new-34",
+    "source": "模擬新題",
+    "chapter": "gel-filtration",
+    "type": "mcq",
+    "stem": "Which of the following resins is made of allyl dextran and N,N′-methylene bisacrylamide, and is also called a high resolution (HR) resin?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Sephadex"
+      },
+      {
+        "k": "B",
+        "t": "Sepharose"
+      },
+      {
+        "k": "C",
+        "t": "Sephacryl"
+      },
+      {
+        "k": "D",
+        "t": "Agarose"
+      }
+    ],
+    "answer": ["C"],
+    "explain": "看字尾記材料：Seph**acryl** ← bis-**acryl**amide（HR，高解析度）；Sepha**dex** ← **dex**tran；Seph**arose** ← ag**arose**。\n\n📍 gel-filtration 章 第 3 節。",
+    "topics": ["樹脂與條件選擇"],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "new-35",
+    "source": "模擬新題",
+    "chapter": "gel-filtration",
+    "type": "short",
+    "stem": "膠體過濾實驗收集了 10 管沖提液。請寫出：\n(A) 如何測出哪幾管含有 methyl orange？\n(B) 如何測出哪幾管含有 BSA？\n(C) 哪一個先流出？為什麼？",
+    "options": [],
+    "answer": [],
+    "answerText": "(A) 每管取 100 µL 到 96-well plate，用 ELISA reader 直接讀 **OD 450 nm**。\n(B) 每管取 50 µL ＋ 200 µL **Bradford reagent**，室溫 5 分鐘，讀 **OD 595 nm**。\n(C) **BSA 先流出**。BSA（約 67 kDa）太大，進不了 Sephadex G-50 的孔洞，只走珠珠外側，路徑短；methyl orange 很小，會進入孔洞，路徑長，所以後流出。",
+    "explain": "(A) methyl orange 本身就有顏色，所以不用加試劑；(B) BSA 沒有顏色，要靠 Bradford 呈色。\n今年資料的 Bradford 波長有兩種寫法：protocol 步驟頁寫 595 nm，總覽頁和錄影寫 ELISA reader 讀 630 nm；595 nm 是吸收峰。\n\n📍 gel-filtration 章 第 5 節。",
+    "topics": ["Methyl orange 與 BSA 偵測"],
+    "pattern": "簡答題"
+  },
+  {
+    "id": "new-36",
+    "source": "模擬新題",
+    "chapter": "plasmid",
+    "type": "mcq",
+    "stem": "質體 DNA 萃取時，依序加入 S1、S2、S3 buffer，溶液外觀的變化為何？",
+    "options": [
+      {
+        "k": "A",
+        "t": "混濁 → 澄清 → 出現白色沉澱"
+      },
+      {
+        "k": "B",
+        "t": "澄清 → 混濁 → 出現白色沉澱"
+      },
+      {
+        "k": "C",
+        "t": "混濁 → 出現白色沉澱 → 澄清"
+      },
+      {
+        "k": "D",
+        "t": "出現白色沉澱 → 澄清 → 混濁"
+      }
+    ],
+    "answer": ["A"],
+    "explain": "**S1** 懸浮菌體 → 混濁；**S2** 裂解細胞 → 澄清、變黏稠；**S3** 中和 → SDS 與蛋白質、染色體 DNA 形成白色沉澱。\n\n📍 plasmid 章 第 2 節。",
+    "topics": ["鹼裂解法：S1／S2／S3"],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "new-37",
+    "source": "模擬新題",
+    "chapter": "plasmid",
+    "type": "mcq",
+    "stem": "下列哪些是本學期 DNA 電泳實驗所使用的？（複選）",
+    "options": [
+      {
+        "k": "A",
+        "t": "TAE buffer"
+      },
+      {
+        "k": "B",
+        "t": "Gel Green"
+      },
+      {
+        "k": "C",
+        "t": "藍光 LED 燈箱"
+      },
+      {
+        "k": "D",
+        "t": "垂直板電泳槽"
+      }
+    ],
+    "answer": ["A", "B", "C"],
+    "explain": "本學期：**agarose ＋ TAE buffer ＋ Gel Green ＋ 藍光 LED ＋ 水平式平板電泳槽**。垂直板電泳槽是 **SDS-PAGE** 用的。\n\n📍 plasmid 章 第 6 節。",
+    "topics": ["Agarose 電泳條件"],
+    "pattern": "多選題",
+    "multi": true
+  },
+  {
+    "id": "new-38",
+    "source": "模擬新題",
+    "chapter": "plasmid",
+    "type": "mcq",
+    "stem": "DNA 電泳結束後照膠，loading dye 有正常往下跑，但整片膠連 1 kb DNA ladder 都看不到條帶。最可能的原因為何？",
+    "options": [
+      {
+        "k": "A",
+        "t": "質體 DNA 萃取失敗"
+      },
+      {
+        "k": "B",
+        "t": "忘了加 Gel Green"
+      },
+      {
+        "k": "C",
+        "t": "限制酶沒有作用"
+      },
+      {
+        "k": "D",
+        "t": "S1 buffer 沒有加 RNase A"
+      }
+    ],
+    "answer": ["B"],
+    "explain": "連 **ladder** 都看不到，代表問題出在全部泳道共用的步驟，不是樣品。Loading dye 只負責追蹤進度，讓 DNA 顯色的是 **Gel Green**。\n(A)(C) 只會影響樣品泳道；(D) 會讓膠下方多一團 RNA。\n\n📍 plasmid 章 第 6 節。",
+    "topics": ["染劑、loading dye 與照膠"],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "new-39",
+    "source": "模擬新題",
+    "chapter": "plasmid",
+    "type": "mcq",
+    "stem": "DNA 電泳開始幾分鐘後，發現 loading dye 往上樣孔的後方（膠的上緣）跑。最可能的原因為何？",
+    "options": [
+      {
+        "k": "A",
+        "t": "洋菜膠濃度太高"
+      },
+      {
+        "k": "B",
+        "t": "電壓太低"
+      },
+      {
+        "k": "C",
+        "t": "電極接反"
+      },
+      {
+        "k": "D",
+        "t": "DNA 分子太大"
+      }
+    ],
+    "answer": ["C"],
+    "explain": "DNA 和 loading dye 裡的追蹤染料都帶**負電**，應該往**正極**跑。往反方向跑就是**電極接反**：上樣孔要放在負極端。\n膠濃度、電壓和分子大小只影響快慢，不會改變方向。\n\n📍 plasmid 章 第 8 節。",
+    "topics": ["Agarose 電泳條件"],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "new-40",
+    "source": "模擬新題",
+    "chapter": "plasmid",
+    "type": "mcq",
+    "stem": "未切割的 pTMU 質體跑洋菜膠，出現下方較亮、上方較淡的兩條帶。上方那條帶是什麼？",
+    "options": [
+      {
+        "k": "A",
+        "t": "Supercoiled DNA"
+      },
+      {
+        "k": "B",
+        "t": "殘留的 RNA"
+      },
+      {
+        "k": "C",
+        "t": "Linear DNA"
+      },
+      {
+        "k": "D",
+        "t": "Open circular（nicked）DNA"
+      }
+    ],
+    "answer": ["D"],
+    "explain": "跑速 **SC > L > OC**。下方亮的是 **supercoiled**；上方淡的是有單股切口的 **open circular（nicked）**。大部分是 SC、只有少量 OC，代表質體品質好。\nRNA 很小，會在膠的最下方。\n\n📍 plasmid 章 第 7 節、restriction 章 第 8 節。",
+    "topics": ["DNA 型態與移動速度"],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "new-41",
+    "source": "模擬新題",
+    "chapter": "restriction",
+    "type": "mcq",
+    "stem": "某 DNA 以限制酶切割，片段大小如下表。此 DNA 的形狀和全長為何？\n\n| 酵素 | 片段（kb） |\n|---|---|\n| 酵素 A | 6、2 |\n| 酵素 B | 5、3 |\n| A＋B | 5、2、1 |",
+    "options": [
+      {
+        "k": "A",
+        "t": "線狀，8 kb"
+      },
+      {
+        "k": "B",
+        "t": "環狀，8 kb"
+      },
+      {
+        "k": "C",
+        "t": "線狀，16 kb"
+      },
+      {
+        "k": "D",
+        "t": "環狀，16 kb"
+      }
+    ],
+    "answer": ["A"],
+    "explain": "每組加總都是 **8 kb** ＝ 全長。\n假設是**環狀**：A 單切 2 段 → 2 個切位，B 也是 2 個 → 雙切應該有 **4 段**，但只有 3 段（加起來剛好 8，也沒有重疊的帶）。\n假設是**線狀**：A、B 各 1 個切位 → 雙切 2 ＋ 1 ＝ **3 段** ✓\n\n📍 restriction 章 第 6 節。",
+    "topics": ["限制酶圖譜（physical map）"],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "new-42",
+    "source": "模擬新題",
+    "chapter": "restriction",
+    "type": "mcq",
+    "stem": "下列哪一段序列是限制酶會辨識的回文序列（palindromic sequence）？",
+    "options": [
+      {
+        "k": "A",
+        "t": "5′-GGATTC-3′"
+      },
+      {
+        "k": "B",
+        "t": "5′-CAGCAG-3′"
+      },
+      {
+        "k": "C",
+        "t": "5′-CTCGAG-3′"
+      },
+      {
+        "k": "D",
+        "t": "5′-GAATTG-3′"
+      }
+    ],
+    "answer": ["C"],
+    "explain": "回文序列：兩股都從 5′→3′ 讀，序列相同。CTCGAG 的互補股 5′→3′ 也是 CTCGAG，是 **XhoI** 的辨識序列。\n(A) 是 BamHI（GGATCC）改過的；(D) 是 EcoRI（GAATTC）改過一個鹼基。\n\n📍 restriction 章 第 4 節。",
+    "topics": ["限制酶類型與辨識序列"],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "new-43",
+    "source": "模擬新題",
+    "chapter": "restriction",
+    "type": "mcq",
+    "stem": "本學期限制酶反應的總體積為 20 µL。反應結束後要加入多少 10× DNA loading dye？",
+    "options": [
+      {
+        "k": "A",
+        "t": "1 µL"
+      },
+      {
+        "k": "B",
+        "t": "2 µL"
+      },
+      {
+        "k": "C",
+        "t": "10 µL"
+      },
+      {
+        "k": "D",
+        "t": "20 µL"
+      }
+    ],
+    "answer": ["B"],
+    "explain": "講義：每管 20 µL 加 **2 µL 10× loading dye**，再混勻上樣。10× 約加反應體積的 1/10。\n(D) 加等體積是 **2×** loading dye 的用法（質體萃取那次：3 µL DNA ＋ 3 µL 2× dye）。\n\n📍 restriction 章 第 5 節、plasmid 章 第 4 節。",
+    "topics": ["限制酶特性與命名"],
+    "pattern": "計算題"
+  },
+  {
+    "id": "new-44",
+    "source": "模擬新題",
+    "chapter": "restriction",
+    "type": "mcq",
+    "stem": "以 BamHI 和 XhoI 同時切割 pTMU 時，選擇 buffer 的原則為何？",
+    "options": [
+      {
+        "k": "A",
+        "t": "選 BamHI 活性最高的 buffer 即可"
+      },
+      {
+        "k": "B",
+        "t": "選不含 Mg²⁺ 的 buffer"
+      },
+      {
+        "k": "C",
+        "t": "選含 EDTA 的 buffer"
+      },
+      {
+        "k": "D",
+        "t": "選兩種酵素都有活性的 buffer"
+      }
+    ],
+    "answer": ["D"],
+    "explain": "雙切要選**兩種酵素都有活性**的 buffer（講義 p.11 的 4-CORE 表），否則其中一種會切不完全。\n(B)(C) 限制酶需要 **Mg²⁺**，EDTA 會螯合 Mg²⁺ 讓反應停止。\n\n📍 restriction 章 第 1 節。",
+    "topics": ["限制酶特性與命名"],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "new-45",
+    "source": "模擬新題",
+    "chapter": "restriction",
+    "type": "short",
+    "stem": "某組做完 pTMU 限制酶反應後，管子上的標籤全部脫落，只好直接跑膠，結果如圖（M：1 kb DNA ladder）。已知四管分別是 undigested、一管單一切位的酵素單切、BamHI＋XhoI，以及 EcoRI。\n(A) 哪一個 lane 是 undigested？\n(B) Lane 2 可能是用哪一種酵素切的？由此如何知道 pTMU 是線狀或環狀？\n(C) 已知 lane 4 是 EcoRI，為什麼有三條帶？\n(D) Lane 3 和 EcoRI 完全切割的結果能不能分辨？為什麼？",
+    "options": [],
+    "answer": [],
+    "answerText": "(A) **Lane 1**。兩條帶是 supercoiled（下、亮）和 nicked／open circular（上、淡）。\n(B) **BamHI 或 XhoI**，兩者都只有一個切位，膠上分不出來。單切只有一條約 4.2 kb（等於全長）的帶 → **環狀（circular）**；線狀 DNA 切一刀會變兩段。\n(C) **切不完全（incomplete digestion）**：部分質體只被 EcoRI 切一刀，變成 4.2 kb 線狀 DNA；切兩刀的才是約 3.0 和 1.2 kb。\n(D) **不能**。BamHI、XhoI 和 EcoRI 的切位都在 insert 兩端，片段大小只差約 27 bp，洋菜膠上分不開。",
+    "explain": "pTMU 全長 4164 bp：BamHI、XhoI 各 1 個切位，EcoRI 2 個切位（53、1220）→ 1167＋2997 bp；BamHI＋XhoI → 約 1140＋3024 bp。\n\n判讀順序：先找兩條帶都對不上預期大小的 undigested，再找只有一條帶的單切，最後看雙切和 EcoRI。\n\n答案由網站依講義圖譜推算。📍 restriction 章 第 5 節、第 8 節。",
+    "img": ["figures/questions/new-re-gel.svg"],
+    "topics": ["限制酶圖譜與片段判讀"],
+    "pattern": "簡答題"
+  },
+  {
+    "id": "new-46",
+    "source": "模擬新題",
+    "chapter": "restriction",
+    "type": "short",
+    "stem": "某 DNA 以下列限制酶切割，片段大小（kb）如表。\n(1) 此 DNA 為線狀或環狀？全長多少？\n(2) 畫出限制酶圖譜。\n\n| 酵素 | 片段（kb） |\n|---|---|\n| BamHI | 7、2 |\n| XhoI | 5、4 |\n| EcoRI | 4.5、3.5、1 |\n| BamHI＋XhoI | 4、3、2 |\n| BamHI＋EcoRI | 4.5、2、1.5、1 |\n| XhoI＋EcoRI | 3.5、3、1.5、1 |",
+    "options": [],
+    "answer": [],
+    "answerText": "(1) **線狀，9 kb**\n\n(2) 左端 0 → BamHI 2 → EcoRI 3.5 → XhoI 5 → EcoRI 8 → 右端 9 kb。左右鏡像也對。",
+    "explain": "**線狀**：BamHI、XhoI 單切各 2 段，雙切只有 3 段。如果是環狀，兩種酵素各有 2 個切位，雙切要有 4 段。所以是線狀，BamHI、XhoI 各 1 刀，EcoRI 2 刀。\n\n**定位**：\n1. 設 BamHI ＝ 2（另一個選擇 7 是鏡像）。BamHI＋XhoI 有 3 → XhoI ＝ 2 ＋ 3 ＝ **5**。\n2. BamHI＋EcoRI：3.5 被切成 2 ＋ 1.5 → 3.5 在**左端**，EcoRI 第一刀在 **3.5**。\n3. EcoRI＋XhoI：4.5 被切成 1.5 ＋ 3 → 4.5 在中間（3.5 到 **8**），1 在右端。\n\n記得在左上角寫 **DNA 全長 9 kb**。答案由網站推算，已用程式確認除了鏡像沒有其他解。\n\n📍 restriction 章 第 7 節。",
+    "topics": ["限制酶圖譜（physical map）"],
+    "pattern": "簡答題"
+  },
+  {
+    "id": "new-47",
+    "source": "模擬新題",
+    "chapter": "restriction",
+    "type": "short",
+    "stem": "某質體以四種限制酶單切、雙切，片段大小（bp）如表。判斷 DNA 的形狀和全長，並畫出限制酶圖譜。\n\n| 酵素 | 片段（bp） |\n|---|---|\n| HindIII | 6000 |\n| PstI | 6000 |\n| EcoRI | 3400、2600 |\n| BamHI | 3300、2700 |\n| HindIII＋PstI | 4500、1500 |\n| HindIII＋EcoRI | 2800、2600、600 |\n| HindIII＋BamHI | 2700、2300、1000 |\n| PstI＋EcoRI | 3400、1700、900 |\n| PstI＋BamHI | 2700、2500、800 |\n| EcoRI＋BamHI | 1800、1700、1600、900 |",
+    "options": [],
+    "answer": [],
+    "answerText": "**環狀，6000 bp，共 6 個切位**（以 HindIII 為 0）：\n\n| 酵素 | 位置 |\n|---|---|\n| HindIII | 0 |\n| PstI | 1500 |\n| EcoRI | 600、3200 |\n| BamHI | 2300、5000 |\n\n左右鏡像也對。",
+    "explain": "1. **形狀**：HindIII、PstI 單切都只有一條 6000，一起切變兩條 → 各一刀，**環狀**。\n2. **HindIII ＝ 0、PstI ＝ 1500**（選 4500 就是鏡像）。\n3. **EcoRI**：HindIII 把 3400 切成 2800 ＋ 600 → 候選（600, 3200）或（2800, 5400）。PstI 把 2600 切成 1700 ＋ 900 → PstI 1500 要落在 2600 那段裡 → 選（**600, 3200**）。\n4. **BamHI**：HindIII 把 3300 切成 2300 ＋ 1000 → 候選（2300, 5000）或（1000, 3700）。PstI 把 3300（不是 2700）切開 → PstI 不在 2700 那段裡 → 選（**2300, 5000**）。\n5. **驗算** EcoRI＋BamHI：600、2300、3200、5000 的間距 ＝ 1700、900、1800、1600 ✓\n\n答案由網站推算，已用程式確認除了鏡像沒有其他解。\n\n📍 restriction 章 第 7 節。",
+    "topics": ["限制酶圖譜（physical map）"],
+    "pattern": "簡答題"
+  },
+  {
+    "id": "new-60",
+    "source": "模擬新題",
+    "chapter": "restriction",
+    "type": "short",
+    "stem": "RE map practice：某 12,000 bp DNA 以六種限制酶單切、雙切，片段大小（bp）如表。判斷 DNA 的形狀，畫出限制酶圖譜，並標出每個切位的位置。\n\n| 酵素 | 片段（bp） |\n|---|---|\n| ScaI | 12000 |\n| NdeI | 12000 |\n| PstI | 6800、5200 |\n| HindIII | 6300、5700 |\n| EcoRI | 9100、2500、400 |\n| BamHI | 5100、5000、1900 |\n| ScaI＋NdeI | 9200、2800 |\n| ScaI＋PstI | 6800、3400、1800 |\n| ScaI＋HindIII | 6300、4400、1300 |\n| ScaI＋EcoRI | 5000、4100、2500、400 |\n| ScaI＋BamHI | 5000、4600、1900、500 |\n| NdeI＋PstI | 5800、5200、1000 |\n| NdeI＋HindIII | 6300、4100、1600 |\n| NdeI＋EcoRI | 6900、2500、2200、400 |\n| NdeI＋BamHI | 5100、4600、1900、400 |\n| PstI＋HindIII | 4200、3100、2600、2100 |\n| EcoRI＋BamHI | 4600、2600、2000、1900、500、400 |",
+    "options": [],
+    "answer": [],
+    "answerText": "**環狀，12,000 bp，共 12 個切位**（以 ScaI 為 0）：\n\n| 酵素 | 位置 |\n|---|---|\n| ScaI | 0 |\n| NdeI | 2800 |\n| PstI | 1800、8600 |\n| HindIII | 4400、10700 |\n| EcoRI | 5000、5400、7900 |\n| BamHI | 500、2400、7400 |\n\n左右鏡像也對。",
+    "explain": "1. **形狀**：ScaI、NdeI 單切都只有一條 12,000，一起切變兩條 → 各一刀，**環狀**。\n2. **ScaI ＝ 0**（和其他 5 種酵素都有雙切，當基準）、**NdeI ＝ 2800**（選 9200 就是鏡像）。\n3. **PstI ＝ 1800、8600**：ScaI 把 5200 切成 3400 ＋ 1800 → 候選（1800, 8600）或（3400, 10200）。NdeI 把 6800 切成 5800 ＋ 1000，2800 − 1800 ＝ 1000 → 選前者。\n4. **HindIII ＝ 4400、10700**：ScaI 把 5700 切成 4400 ＋ 1300 → 候選（4400, 10700）或（1300, 7600）。NdeI 把 5700 切成 4100 ＋ 1600，4400 − 2800 ＝ 1600 → 選前者。\n5. **BamHI ＝ 500、2400、7400**：ScaI 把 5100 切成 4600 ＋ 500。NdeI 沒有切到 5100 → 這一段是 7400 繞過 0 到 500。NdeI 把 5000 切成 4600 ＋ 400，2800 − 2400 ＝ 400 → 中間那刀在 2400。\n6. **EcoRI ＝ 5000、5400、7900**：ScaI 把 9100 切成 5000 ＋ 4100，NdeI 把它切成 6900 ＋ 2200，5000 − 2800 ＝ 2200 → 9100 是 7900 繞過 0 到 5000。中間那刀是 5400 或 7500，用 EcoRI＋BamHI 的 **2000** ＝ 7400 − 5400 → 選 5400。\n7. **驗算**（沒用過的 PstI＋HindIII）：1800、4400、8600、10700 的間距 ＝ 2600、4200、2100、3100 ✓\n\n題型仿 10/15 RE map test。答案由網站推算，已用程式確認除了鏡像沒有其他解。\n\n📍 restriction 章 第 7 節。",
+    "topics": ["限制酶圖譜（physical map）"],
+    "pattern": "簡答題"
+  },
+  {
+    "id": "new-48",
+    "source": "模擬新題",
+    "chapter": "sds-page",
+    "type": "mcq",
+    "stem": "Which of the following is not the component of protein sample buffer?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Glycerol"
+      },
+      {
+        "k": "B",
+        "t": "TEMED"
+      },
+      {
+        "k": "C",
+        "t": "Bromophenol blue"
+      },
+      {
+        "k": "D",
+        "t": "β-mercaptoethanol"
+      }
+    ],
+    "answer": ["B"],
+    "explain": "**TEMED** 是鑄膠用的，幫忙傳遞電子、催化聚合。\nSample buffer 五個成分：**Tris-HCl（pH 6.8）、SDS、glycerol、β-mercaptoethanol、bromophenol blue**。\n\n📍 sds-page 章 第 4 節。",
+    "topics": ["Sample buffer 成分"],
+    "pattern": "選錯誤／否定題"
+  },
+  {
+    "id": "new-49",
+    "source": "模擬新題",
+    "chapter": "sds-page",
+    "type": "mcq",
+    "stem": "A student prepared the lower gel, but it was still liquid after one hour. Which of the following did the student most likely forget to add?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Coomassie brilliant blue"
+      },
+      {
+        "k": "B",
+        "t": "Glycerol"
+      },
+      {
+        "k": "C",
+        "t": "β-mercaptoethanol"
+      },
+      {
+        "k": "D",
+        "t": "APS"
+      }
+    ],
+    "answer": ["D"],
+    "explain": "膠不凝固 ＝ 聚合沒有開始。**APS 產生 free radicals** 啟動聚合，沒有它 acrylamide 不會連起來。\n(A) 是染色用的；(B)(C) 是 sample buffer 的成分。\n\n📍 sds-page 章 第 2 節。",
+    "topics": ["鑄膠：acrylamide、bis、APS、TEMED"],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "new-50",
+    "source": "模擬新題",
+    "chapter": "sds-page",
+    "type": "mcq",
+    "stem": "If we want to prepare 40 μL of protein sample in total using 4X sample buffer (SB) and protein sample (P), which of following is correct?",
+    "options": [
+      {
+        "k": "A",
+        "t": "SB: 4 μL, P: 36 μL"
+      },
+      {
+        "k": "B",
+        "t": "SB: 10 μL, P: 40 μL"
+      },
+      {
+        "k": "C",
+        "t": "SB: 10 μL, P: 30 μL"
+      },
+      {
+        "k": "D",
+        "t": "SB: 30 μL, P: 10 μL"
+      }
+    ],
+    "answer": ["C"],
+    "explain": "4X ＝ 1 份 buffer ＋ 3 份樣品。總量 40 µL → SB ＝ 40 ÷ 4 ＝ **10 µL**，P ＝ **30 µL**。\n(B) 加起來是 50 µL，buffer 只剩 0.8X；(D) 比例相反。\n\n📍 sds-page 章 第 4 節。",
+    "topics": ["樣品配製計算"],
+    "pattern": "計算題"
+  },
+  {
+    "id": "new-51",
+    "source": "模擬新題",
+    "chapter": "sds-page",
+    "type": "mcq",
+    "stem": "The maximum loading volume of each well in SDS-Gel is 30 μl. We have a 6-fold sample buffer. If we want to load 50 µg of protein to each well, which of following concentration of protein sample is not enough to prepare?",
+    "options": [
+      {
+        "k": "A",
+        "t": "1.8 µg/µl"
+      },
+      {
+        "k": "B",
+        "t": "2.0 µg/µl"
+      },
+      {
+        "k": "C",
+        "t": "2.5 µg/µl"
+      },
+      {
+        "k": "D",
+        "t": "4.0 µg/µl"
+      }
+    ],
+    "answer": ["A"],
+    "explain": "6X → sample buffer 占 30 ÷ 6 ＝ 5 µL，樣品最多 **25 µL**。50 µg ÷ 25 µL ＝ 最低要 **2 µg/µL**。\n1.8 × 25 ＝ 45 µg，不夠；2.0 剛好 50 µg，可以。\n\n📍 sds-page 章 第 4 節。",
+    "topics": ["樣品配製計算"],
+    "pattern": "計算題"
+  },
+  {
+    "id": "new-52",
+    "source": "模擬新題",
+    "chapter": "sds-page",
+    "type": "mcq",
+    "stem": "在蛋白質電泳中，running buffer（Tris-glycine buffer）的 pH 值？",
+    "options": [
+      {
+        "k": "A",
+        "t": "6.8"
+      },
+      {
+        "k": "B",
+        "t": "7.4"
+      },
+      {
+        "k": "C",
+        "t": "8.3"
+      },
+      {
+        "k": "D",
+        "t": "8.8"
+      }
+    ],
+    "answer": ["C"],
+    "explain": "三個 pH 一起記：**上膠 6.8、running buffer 8.3、下膠 8.8**。\n\n📍 sds-page 章 第 6 節。",
+    "topics": ["Stacking 與 pH（6.8／8.8／8.3）"],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "new-53",
+    "source": "模擬新題",
+    "chapter": "sds-page",
+    "type": "mcq",
+    "stem": "Why does glycine migrate slower than proteins in the stacking gel?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Glycine binds to SDS"
+      },
+      {
+        "k": "B",
+        "t": "Glycine has almost no net charge at pH 6.8"
+      },
+      {
+        "k": "C",
+        "t": "Glycine is larger than proteins"
+      },
+      {
+        "k": "D",
+        "t": "Glycine carries a strong positive charge at pH 6.8"
+      }
+    ],
+    "answer": ["B"],
+    "explain": "上膠 **pH 6.8** 接近 glycine 的 pI（約 6.0），淨電荷幾乎是 0，所以跑得慢、落在蛋白質後面；Cl⁻ 在最前面。蛋白質夾在中間被壓成一條細帶。\n進入下膠 **pH 8.8** 後 glycine 帶負電變快，超過蛋白質，這時才開始依大小分離。\n\n📍 sds-page 章 百十四共筆補充（原理）。",
+    "topics": ["Stacking 與 pH（6.8／8.8／8.3）"],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "new-54",
+    "source": "模擬新題",
+    "chapter": "sds-page",
+    "type": "mcq",
+    "stem": "Which of the following proteins is the most difficult to be stained by coomassie brilliant blue?",
+    "options": [
+      {
+        "k": "A",
+        "t": "A protein rich in lysine"
+      },
+      {
+        "k": "B",
+        "t": "A protein rich in arginine"
+      },
+      {
+        "k": "C",
+        "t": "A protein rich in histidine and lysine"
+      },
+      {
+        "k": "D",
+        "t": "A protein with very few basic amino acids"
+      }
+    ],
+    "answer": ["D"],
+    "explain": "CBB 帶負電，在酸性下主要結合帶正電的**鹼性胺基酸 Arg、Lys、His**。鹼性胺基酸越少，結合的染劑越少，條帶越淡。\n\n📍 sds-page 章 第 6 節（CBB G-250 vs R-250）。",
+    "topics": ["染色與分子量估算"],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "new-55",
+    "source": "模擬新題",
+    "chapter": "sds-page",
+    "type": "mcq",
+    "stem": "After SDS-PAGE, the Rf value of protein A is 0.3 and the Rf value of protein B is 0.7. Which of following is correct?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Protein A is larger than protein B"
+      },
+      {
+        "k": "B",
+        "t": "Protein B is larger than protein A"
+      },
+      {
+        "k": "C",
+        "t": "Protein A migrates faster than protein B"
+      },
+      {
+        "k": "D",
+        "t": "Protein A is closer to the dye front than protein B"
+      }
+    ],
+    "answer": ["A"],
+    "explain": "Rf ＝ 蛋白質移動距離 ÷ dye front 移動距離。**Rf 小 ＝ 跑得近 ＝ 分子量大** → A 比 B 大。\nB 的 Rf 大，跑得快、比較靠近 dye front。\n\n📍 sds-page 章 第 7 節。",
+    "topics": ["染色與分子量估算"],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "new-56",
+    "source": "模擬新題",
+    "chapter": "sds-page",
+    "type": "mcq",
+    "stem": "We want to separate two small proteins, 12 kDa and 16 kDa. Which of following gel is the best choice?",
+    "options": [
+      {
+        "k": "A",
+        "t": "4% stacking gel only"
+      },
+      {
+        "k": "B",
+        "t": "6% running gel"
+      },
+      {
+        "k": "C",
+        "t": "8% running gel"
+      },
+      {
+        "k": "D",
+        "t": "15% running gel"
+      }
+    ],
+    "answer": ["D"],
+    "explain": "**膠濃度越高、孔越小**，適合分離**小**蛋白質，所以選 15%。低濃度的膠孔太大，兩個小蛋白都會很快跑到 dye front 附近，分不開。\n上膠 4% 只用來濃縮蛋白質，不負責分離。\n\n📍 sds-page 章 第 1 節。",
+    "topics": ["鑄膠：acrylamide、bis、APS、TEMED"],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "new-57",
+    "source": "模擬新題",
+    "chapter": "sds-page",
+    "type": "mcq",
+    "stem": "Dr. Cheng 純化的蛋白質是 35 kDa，但 SDS-PAGE 染色後在約 70 kDa 的位置也看到一條帶。可能的原因為何？（複選）",
+    "options": [
+      {
+        "k": "A",
+        "t": "忘了加 β-mercaptoethanol"
+      },
+      {
+        "k": "B",
+        "t": "樣本沒有煮沸"
+      },
+      {
+        "k": "C",
+        "t": "染色時間太長"
+      },
+      {
+        "k": "D",
+        "t": "Bromophenol blue 加太多"
+      }
+    ],
+    "answer": ["A", "B"],
+    "explain": "70 kDa 剛好是 35 的兩倍 → 有**雙體（dimer）沒有被拆開**。\n(A) 沒有 β-ME，**雙硫鍵**不會斷；(B) 沒有煮沸，蛋白質變性不完全，次單元可能還黏在一起。\n(C) 染色時間影響條帶深淺，(D) 只是追蹤染料，都不會改變條帶的位置。\n\n📍 sds-page 章 第 4 節。",
+    "topics": ["Sample buffer 成分"],
+    "pattern": "多選題",
+    "multi": true
+  },
+  {
+    "id": "new-58",
+    "source": "模擬新題",
+    "chapter": "sds-page",
+    "type": "short",
+    "stem": "請寫出 protein sample buffer 的五個成分（英文），並說明各成分的作用。",
+    "options": [],
+    "answer": [],
+    "answerText": "| 成分 | 作用 |\n|---|---|\n| **Tris-HCl（pH 6.8）** | 緩衝，維持 pH |\n| **SDS** | 讓蛋白質變性，並帶均勻的負電 |\n| **Glycerol** | 增加樣品密度，讓樣品沉入 well |\n| **β-mercaptoethanol**（或 DTT） | 還原劑，打斷雙硫鍵 |\n| **Bromophenol blue** | 追蹤染料（dye front），看電泳進度 |",
+    "explain": "W14 講義 p.2 標明成分與作用**會考**；期末考須知規定藥劑名要寫**英文**。\n\n容易混淆：**glycerol** 讓樣品沉下去，**bromophenol blue** 讓你看到電泳跑到哪裡；**SDS** 不能打斷雙硫鍵，要靠 **β-mercaptoethanol**。\n\n📍 sds-page 章 第 4 節。",
+    "topics": ["Sample buffer 成分"],
+    "pattern": "簡答題"
+  },
+  {
+    "id": "new-59",
+    "source": "模擬新題",
+    "chapter": "sds-page",
+    "type": "short",
+    "stem": "Dr. Cheng 認為蛋白 C 是由兩個 40 kDa 的相同次單元，以雙硫鍵（disulfide bond）連接而成。請用以下材料設計 SDS-PAGE 實驗證明，並畫圖說明結果：\nTris-Glycine SDS-PAGE、Sample buffer（with β-mercaptoethanol）、Sample buffer（without β-mercaptoethanol）、Electrophoresis system、Coomassie Blue G-250、Water bath、Water、Protein marker、Glycine buffer。",
+    "options": [],
+    "answer": [],
+    "answerText": "1. 蛋白 C 分成兩管：一管加 sample buffer **with β-mercaptoethanol**，一管加 **without β-mercaptoethanol**。\n2. 兩管都放 **water bath** 煮沸變性。\n3. 和 **protein marker** 一起 loading 到 Tris-Glycine SDS-PAGE，用 **glycine buffer** 在 electrophoresis system 跑電泳。\n4. 去掉 stacking gel，用 **water** 洗掉 SDS，再用 **Coomassie Blue G-250** 染色。\n\n**結果**：\n\n| Lane | 條帶 |\n|---|---|\n| Marker | 已知分子量的條帶 |\n| − β-ME | 一條 **80 kDa**（雙硫鍵還在，靠近 well） |\n| ＋ β-ME | 一條 **40 kDa**（雙硫鍵打斷，跑得較遠） |\n\n符合這個結果，就證明蛋白 C 是以雙硫鍵連接的 homodimer。",
+    "explain": "這題只改變一個條件：**有沒有 β-ME**。兩管都有 SDS、都煮沸，所以非共價的作用力都會被破壞，剩下的差別只有雙硫鍵。\n\n**畫圖**：畫 marker、− β-ME、＋ β-ME 三道；上方標負極 (−)、下方標正極 (+)；80 kDa 的帶要比 40 kDa 靠近 well。\n\n染色前要用 water 洗膠，因為 SDS 和 CBB 都帶負電會互斥。\n\n📍 sds-page 章 第 4 節、第 6 節。",
+    "topics": ["Sample buffer 成分"],
+    "pattern": "簡答題"
+  }
 ]
