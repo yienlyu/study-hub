@@ -423,9 +423,11 @@
     ],
     "explain": "配對資料用 **McNemar 檢定**（只用不一致配對 b、c；連續性校正減 1）：χ²＝(|100 − 25| − 1)² ÷ (100 + 25)＝74² ÷ 125 ≈ **43.81**。\n遠大於 3.84（df＝1、α＝0.05）→ **顯著關聯**（A）。",
     "topics": [
-      "配對 OR"
+      "配對 OR",
+      "範圍外補充"
     ],
-    "pattern": "計算題"
+    "pattern": "計算題",
+    "note": "McNemar 檢定不在今年 W12 講義裡，屬於統計課內容，會算配對 OR（100 ÷ 25 = 4）即可。"
   },
   {
     "id": "k113w12-09",
@@ -1210,7 +1212,8 @@
     ],
     "explain": "考古答案 (A)：疾病不罕見時，OR 比 RR **離 1 更遠**，有害暴露（RR > 1）時 OR > RR，所以常說 OR 會「高估」RR。\n⚠️ 嚴格說：保護因子（RR < 1）時 OR 比 RR 更小（往 0 的方向更遠），所以「always overestimate」並不精確；百十三週考古 W12 第 15 題就把「罕見疾病時 OR always overestimates RR」當成錯的選項。",
     "topics": [
-      "OR 與 RR"
+      "OR 與 RR",
+      "題目有爭議"
     ],
     "pattern": "選正確／單一概念題",
     "note": "考古答案 A；「always」的說法有爭議，見詳解。"
@@ -1569,7 +1572,8 @@
     ],
     "explain": "這是**病例交叉研究（case-crossover）**：病例自己發病前一天的暴露 vs 同年同月沒發病的日子。\n(A) 錯：應是 case-crossover（雖然它可視為自我配對的病例對照變體）——原考古答案。\n(D) 也錯：case-crossover 比的是特定日的短期暴露差異，前後兩週取平均會把要看的急性波動平滑掉；原論文用的是發病前 0–7 天的 lag 模型。百十三校正認為 (A)、(D) 都可算錯。\n(B) 雙向（bidirectional）對照期可校正長期趨勢；(C) 時間分層控制季節性。",
     "topics": [
-      "混合研究設計"
+      "混合研究設計",
+      "題目有爭議"
     ],
     "pattern": "選錯誤／否定題",
     "note": "原考古答案 (A)；百十三校正 (A)、(D) 皆可。"
@@ -1604,7 +1608,8 @@
     ],
     "explain": "考古答案 (B)：研究者在 2017–2018 年才回頭分析早已收集完成（1989–2005）的世代資料 → 以「研究開始時追蹤期已經發生」的定義是**回溯性世代**。\n注意：NHS II 本身是前瞻收集的世代，若從資料收集方式看也常被稱為 prospective；考試依考古答案 (B)。",
     "topics": [
-      "研究設計辨認"
+      "研究設計辨認",
+      "題目有爭議"
     ],
     "pattern": "選正確／單一概念題",
     "note": "考古答案 (B)；NHS II 原本是前瞻收集的世代，此題依「分析時追蹤已完成」判為回溯。"
@@ -1713,17 +1718,27 @@
       {
         "k": "F",
         "t": "Dose response relationship"
+      },
+      {
+        "k": "G",
+        "t": "Cessation of exposure"
+      },
+      {
+        "k": "H",
+        "t": "Biologic plausibility"
       }
     ],
     "answer": [
-      "C"
+      "C",
+      "D"
     ],
-    "explain": "百十三考古組答案是 **C（predictive value）**，理由是它**根本不是因果準則**（PPV、NPV 是篩檢指標），其餘都是課本的因果準則。\n不過若照題意問「最難滿足的準則」，Hill 準則中最難滿足的是 **specificity**（多因子慢性病；見同章考古第 13 題）。考試時看清楚是問「不是準則」還是「最難滿足」。",
+    "explain": "百十三考古組答案是 **C（predictive value）**，理由是它**根本不是因果準則**（PPV、NPV 是篩檢指標），其餘都是課本的因果準則。\n不過若照題意問「最難滿足的準則」，Hill 準則中最難滿足的是 **specificity**（多因子慢性病；見同章考古第 13 題）。所以這裡 C、D 都算對。考試時看清楚：問「**不是準則**」選 predictive value，問「**最難滿足**」選 specificity。",
     "topics": [
-      "Hill 準則"
+      "Hill 準則",
+      "題目有爭議"
     ],
     "pattern": "選正確／單一概念題",
-    "note": "原題選項還有 (G) Cessation of exposure、(H) Biologic plausibility，網站只列前六個。"
+    "note": "考古組答案 C；依題幹字面（最難滿足）應為 D。"
   },
   {
     "id": "k113w13-03",
@@ -1947,9 +1962,52 @@
     "explain": "百十三考古組答案 **C**：國家死亡登記檔（National Death Index）是研究常用的國家資料庫，「研究者難以取得」不是這個研究的限制。\n(A) 世代研究有追蹤漏失；(B) 男女收資料方式不同 → 資料缺漏與回憶偏差。\n⚠️ 考古組把 (D) 和 (A) 一起歸為「追蹤漏失」相關的限制；但 (D) 讀起來只是分析方法的描述，本身也不算限制，這題選項有爭議，記住「國家死亡登記檔不難取得」即可。",
     "topics": [
       "研究限制",
-      "世代研究"
+      "世代研究",
+      "題目有爭議"
     ],
     "pattern": "判讀題"
+  },
+  {
+    "id": "k113w13-09",
+    "source": "113 週考古",
+    "num": 9,
+    "chapter": "causation",
+    "type": "mcq",
+    "stem": "In this study, authors focused on some lifestyle and nutrition variables recorded in the island's population in early decades of 20th century, and tried to verify through ecological spatial models (agricultural versus pastoral economy) if they may account for the variability in male longevity. By computing the Extreme Longevity Index (the proportion of newborns in each municipality who reach age 100), the island's territory was divided in two areas with relatively higher and lower level of population longevity (see Table 2; BZ = high male longevity area). Overall, these findings suggest that factors affecting the average energy expenditure of male population, such as occupational activity and geographic characteristics of the area where the population mainly resides, are important in explaining the spatial variation of Sardinian extreme longevity. Which statement is WRONG?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Most nutritional variables showed the significant difference between these two areas."
+      },
+      {
+        "k": "B",
+        "t": "The meat consumption displayed a negative association with posterior estimates of longevity significantly."
+      },
+      {
+        "k": "C",
+        "t": "The largest significant effect was showed in nuts intake between these two areas."
+      },
+      {
+        "k": "D",
+        "t": "A significant difference was found with respect to physical activity estimated by the average slope of the territory in each municipality and average daily distance required by the active population to reach the usual workplace."
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explain": "考古組答案是 **(A)**，但對照原表，**(A)(B)(C) 都錯，只有 (D) 對**，所以這裡選 A、B、C 都算對。判讀方法：看 **95% CI 有沒有包含 1、P 值有沒有 < 0.05**。\n- (A) 錯：飲食與糧食的 7 個變數中，只有 diet score（P = 0.004）和 barley（P = 0.031）顯著，肉、酒、小麥、堅果、起司都不顯著 → 是「大部分**沒有**顯著差異」。\n- (B) 錯：肉類 OR 0.88 方向是負的，但 95% CI 0.79–1.10 **包含 1**、P = 0.538 → **不顯著**。\n- (C) 錯：堅果 OR 1.06（0.18–5.91）、P = 0.408 → 不顯著；顯著變數中 OR 最大的是 **barley 2.16**。平均值差幾倍不等於有顯著差異。\n- (D) 對：平均坡度 OR 1.17（1.10–1.26）、每日通勤距離 OR 1.14（1.07–1.19），P 都是 0.0001。\n這是**生態研究**（以市鎮為單位），就算顯著也不能直接推論到個人。",
+    "topics": [
+      "95% CI 與顯著性",
+      "生態研究",
+      "題目有爭議"
+    ],
+    "pattern": "選錯誤／否定題",
+    "note": "原卷的圖佚失，附圖由同學補上（Pes et al. 2013, Table 2）。(D) 句尾原卷缺字，依論文摘要補齊。三個選項都錯，當題型練習即可，不會出現在模擬考。",
+    "img": [
+      "figures/questions/k113w13-09.webp"
+    ]
   },
   {
     "id": "k113w13-10",
