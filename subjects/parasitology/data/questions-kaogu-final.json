@@ -3441,12 +3441,14 @@
   "answer": [
    "D"
   ],
-  "explain": "題幹對小孩病症的描述是先天性弓蟲症（Congenital Toxoplasmosis）的典型症狀，此病發生於母親在懷孕時第一次感染弓蟲，因 IgM 無法通過胎盤，所以會對嬰兒造成傷害。人類感染弓蟲的常見途徑為食入含有囊體的生肉。填空題 1. 弓蟲感染，包含以下兩個時期：急性期：速殖子 Tachyzoite （Trophozoite）慢性期：緩殖子 Bradyzoite （Cyst） 2. 巨噬細胞（Macrophage） 3. 如下： Parasites Infective stage to humans Diagnostic stage from infected patients Does it have autoinfection cycle? Isopora belli Matured oocyst Oocyst No Cryptosporidim parvum Thick-walled Oocyst Thick-walled Oocyst Yes Toxoplasma gondii Sporulated oocysts Tissue cysts Tissue cysts No Plasmodium vivax Sporozoites Immature trophozoite Mature trophozoite Schizont Gametocyte No Babesia microti Sporozoites Trophozoite Merozoite No Leishmania donovani Promastigotes Amastigotes （in macrophage） No Trypanosoma gambiense Metacyclic trypomastigotes Trypomastigotes （in blood） No Trypanosoma cruzi Metacyclic trypomastigotes Trypomastigotes （in blood） No",
+  "explain": "題幹對小孩病症的描述是先天性弓蟲症（Congenital Toxoplasmosis）的典型症狀，此病發生於母親在懷孕時第一次感染弓蟲，因 IgM 無法通過胎盤，所以會對嬰兒造成傷害。人類感染弓蟲的常見途徑為食入含有囊體的生肉。",
   "topics": [
    "孢子蟲"
   ],
   "pattern": "選正確／單一概念題",
-  "note": "原考古檔沒有附 MRI 圖；影像重點題幹已用文字寫出，不影響作答。"
+  "img": [
+   "figures/questions/k113-pz-53.webp"
+  ]
  },
  {
   "id": "k113-arth-01",
