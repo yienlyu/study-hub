@@ -265,7 +265,7 @@
   "answer": [
    "C"
   ],
-  "explain": "(C) 缺鐵性貧血是鉤蟲較可能導致的症狀；D. latum 則因為寄生於空腸（jejunum）造成維生素B12 吸收不良，導致的是惡性貧血（Pernicious anemia）缺鐵性貧血（Iron deficiency anemia）惡性貧血（Pernicious anemia）致病原因腸胃道出血導致鐵質流失維生素B12 吸收不良致病寄生蟲鉤蟲、鞭蟲、血吸蟲廣節裂頭絛蟲\n(D) 第一中間宿主為水蚤或劍水蚤，第二中間宿主為鮭科魚類（淡水小魚為主）",
+  "explain": "(C) 錯：*D. latum* 造成的是**惡性貧血（pernicious anemia）**，因為成蟲寄生在空腸、搶走維生素 B12。缺鐵性貧血（iron deficiency anemia）是腸胃道出血、鐵質流失造成的，常見於鉤蟲、鞭蟲、血吸蟲。\n(D) 對：第一中間宿主是水蚤或劍水蚤，第二中間宿主是鮭科等淡水魚。",
   "topics": [
    "假葉目絛蟲"
   ],
@@ -337,7 +337,7 @@
   "answer": [
    "E"
   ],
-  "explain": "同第8 題",
+  "explain": "***D. latum***（廣節裂頭絛蟲）寄生在空腸、搶走維生素 B12 → **惡性貧血（pernicious anemia）**。\n(B) 鉤蟲吸血，造成的是**缺鐵性貧血**。\n(A)(C)(D) 這幾種絛蟲都不以貧血為特徵。",
   "topics": [
    "假葉目絛蟲"
   ],
@@ -451,7 +451,7 @@
   "answer": [
    "D"
   ],
-  "explain": "絛蟲講義中，有Autoinfection 特性的絛蟲有T. solium 和H. nana，因而兩種蟲的用藥皆不使用會造成體節破裂的Praziquantel（T. solium 用Albendazole，H. nana 用Atabrine）會Autoinfection 的寄生蟲有六隻：  線蟲：蟯蟲（Enterobius vermicularis）、糞小桿線蟲（Strongyloides stercoralis）、菲律賓毛細線蟲（Capillaria philippinensis）  絛蟲：豬肉絛蟲（Taenia solium）、短小包膜絛蟲（Hymenolepis nana）  原蟲：隱孢子蟲（Cryptosporidium parvum）",
+  "explain": "**會自體感染的絛蟲**：*T. solium* 和 *H. nana*，選項只有 (D) *H. nana*。卵在腸道內孵化、鑽入絨毛發育，再回到腸腔長成成蟲，所以蟲數會越來越多。\n\n會自體感染的寄生蟲有六隻：\n- 線蟲：蟯蟲（*Enterobius vermicularis*）、糞小桿線蟲（*Strongyloides stercoralis*）、菲律賓毛線蟲（*Capillaria philippinensis*）\n- 絛蟲：豬肉絛蟲（*Taenia solium*）、短小包膜絛蟲（*Hymenolepis nana*）\n- 原蟲：隱孢子蟲（*Cryptosporidium parvum*）\n\n⚠️ 舊考古詳解說 *H. nana* 用 Atabrine、不用 praziquantel；今年 slides 與百十四共筆都是 **praziquantel**。",
   "topics": [
    "圓葉目絛蟲"
   ],
@@ -527,7 +527,7 @@
   "answer": [
    "A"
   ],
-  "explain": "同第8 題",
+  "explain": "***D. latum***（廣節裂頭絛蟲）寄生在空腸、搶走維生素 B12 → **惡性貧血（pernicious anemia）**。其他選項的絛蟲都沒有這個特徵。",
   "topics": [
    "假葉目絛蟲"
   ],
@@ -675,7 +675,7 @@
   "answer": [
    "B"
   ],
-  "explain": "同第13 題",
+  "explain": "會自體感染的絛蟲只有 ***T. solium*（有鉤絛蟲）**與 ***H. nana*（短小包膜絛蟲）** → (1)(3)。\n(2) *D. latum* 要吃到含裂頭蚴的生魚才感染。\n(4) *E. granulosus* 的成蟲在犬科動物，人是意外的中間宿主，不會自體感染。",
   "topics": [
    "圓葉目絛蟲"
   ],
@@ -743,7 +743,7 @@
   "answer": [
    "D"
   ],
-  "explain": "(1)人類是保幼宿主 (2)胞囊一般在肝、肺，也有可能在脾、腎、心臟、骨頭、腦、眼睛等 (3)感染來源為吃到含卵的糞便汙染的食物 (4)胞囊一般需要幾年才會成熟，出現病症以上選項皆錯誤",
+  "explain": "四項都錯 → (D)。\n(1) 最終宿主是**狗**等犬科動物；人是**意外的中間宿主**，包囊在人體內通常到此為止。\n(2) 包囊最常在**肝**，其次是肺；也可能在脾、腎、心臟、骨頭、腦、眼睛等。\n(3) 感染來源是吃到被狗糞中**蟲卵**污染的食物或水。\n(4) 包囊長得很慢，通常要**好幾年**才出現症狀。",
   "topics": [
    "圓葉目絛蟲"
   ],
@@ -777,7 +777,7 @@
   "answer": [
    "B"
   ],
-  "explain": "不要懷疑，答案就是沒有教過的麥地那線蟲ㄎㄎ，前年全世界甚至只有54 起案例，少到不行還要考，阿我來補充一下這隻蟲蟲——這隻蟲的感染和帶有橈足類的水有關，人類藉由生飲不潔淨的水攝入帶有幼蟲的橈足類後，幼蟲會在體內發育為成蟲。透過為居民建造輸水管道來提供潔淨食水，加上教育配合，可有效減低病發率，例如聯合國於1981～1990 年間推行改善印度和尼加拉瓜的飲水系統，獲得成效\n(B) 旋毛蟲幼蟲寄生於動物肌肉內，透過生肉感染\n(C) 預防廣節裂頭絛蟲應避免生吃魚肉，尤其是鮭魚\n(D) 預防廣東住血線蟲可藉由撲滅鼠類和不食用未完全煮熟的蝸牛、蛞蝓、生菜等",
+  "explain": "不要懷疑，答案就是沒有教過的麥地那線蟲ㄎㄎ，前年全世界甚至只有54 起案例，少到不行還要考，阿我來補充一下這隻蟲蟲——這隻蟲的感染和帶有橈足類的水有關，人類藉由生飲不潔淨的水攝入帶有幼蟲的橈足類後，幼蟲會在體內發育為成蟲。透過為居民建造輸水管道來提供潔淨食水，加上教育配合，可有效減低病發率，例如聯合國於1981～1990 年間推行改善印度和尼加拉瓜的飲水系統，獲得成效\n(A) 旋毛蟲幼蟲寄生於動物肌肉內，透過生肉感染\n(C) 預防廣節裂頭絛蟲應避免生吃魚肉，尤其是鮭魚\n(D) 預防廣東住血線蟲可藉由撲滅鼠類和不食用未完全煮熟的蝸牛、蛞蝓、生菜等",
   "topics": [
    "假葉目絛蟲"
   ],
@@ -879,7 +879,7 @@
   "answer": [
    "A"
   ],
-  "explain": "成蟲體長如下 E. multicularis：2～4 mm H. nana：25～40 cm H. diminuta：20～60 cm D. caninum：10～70 cm 多胞絛蟲是最小的絛蟲；H. nana 為寄生在人體內最小的絛蟲成蟲。可以參考第18 題的排序",
+  "explain": "成蟲體長：\n- *E. multilocularis*：2～4 **mm**（絛蟲界最小，成蟲在狐狸、狗）\n- *H. nana*：15～40 **mm**（寄生人體最小的絛蟲成蟲）\n- *H. diminuta*：20～60 cm\n- *D. caninum*：10～70 cm\n\n題目問「成蟲體型最小」→ 選 (A)。如果問「**寄生人體**最小的絛蟲」才是 *H. nana*。",
   "topics": [
    "圓葉目絛蟲"
   ],
@@ -1125,7 +1125,7 @@
   "answer": [
    "B"
   ],
-  "explain": "Hymenolepis diminuta 以昆蟲作中間宿主，最終感染人類",
+  "explain": "*Hymenolepis diminuta* 的最終宿主是**鼠類**（人是偶然感染），中間宿主是甲蟲、蟑螂等昆蟲，不包含狗 → 選 (B)。\n其他四種的最終宿主都可以是狗：*D. mansoni*（狗、貓）、*E. granulosus*（狗）、*D. caninum*（狗、貓）、*E. multilocularis*（以狐狸為主，狗也可以）。",
   "topics": [
    "圓葉目絛蟲"
   ],
@@ -1153,11 +1153,7 @@
    },
    {
     "k": "D",
-    "t": "Its egg"
-   },
-   {
-    "k": "E",
-    "t": "is bilateral symmetry with operculum."
+    "t": "Its egg is bilateral symmetry with operculum."
    }
   ],
   "answer": [
@@ -1405,7 +1401,7 @@
   "answer": [
    "C"
   ],
-  "explain": "Diphyllobothrium latum、Diphyllobothrium mansoni：劍水蚤 Echinococcus granulosus：人、偶蹄類 Taenia saginata asiatica：山豬 Dipylidium caninum：(A)跳蚤、蝨子",
+  "explain": "**劍水蚤**：*Diphyllobothrium latum*、*D. mansoni*（第一中間宿主）→ 選 (C)。\n(A) *Echinococcus granulosus*：羊、牛、豬等有蹄類（人是意外中間宿主）。\n(B) *Taenia saginata asiatica*：豬、山豬。\n(D) *Dipylidium caninum*：跳蚤、蝨子。",
   "topics": [
    "假葉目絛蟲"
   ],
@@ -1638,13 +1634,13 @@
    },
    {
     "k": "D",
-    "t": "Plasmodium falciparumCarrier"
+    "t": "Plasmodium falciparum"
    }
   ],
   "answer": [
    "D"
   ],
-  "explain": "判斷依據：Western Africa, fatigue and subjective fevers, headaches but not chills, rigors, or chest pain\n(A) Trypanosoma cruzi 屬於美洲錐蟲，發燒和疲倦符合急性期的症狀，但主要感染區域在中南美洲，和題目所述的西非差的有點遠\n(B) Babesia cani 常出現於美國北部及歐洲，患者多無症狀或產生類流感症狀，在沒有脾臟、免疫不全和老人身上才會出現嚴重症狀；血液抹片中可看到 RBC 內有 tetrad form（四分體，如右圖）\n(C) Toxoplasma gondii 後天感染多無症狀或為類流感症狀，且人為偶然感染，因此感染蟲體數目少，蟲體寄生在小腸細胞而非紅血球，故血液抹片切檢查難直接看到蟲體（補充：主要透過血清學檢查確診）\n(D) Plasmodium falciparum 盛行於非洲中部，會造成惡性瘧，症狀有 Shaking chills（10‐ 15min）→ Fever（2‐6hr）→ Sweat。雖然此病患自述其症狀沒有 chills，但題目提及病患曾到西非，時間也符合，因此推測為惡性瘧感染＊百十一詳解中提到：惡性瘧血液抹片在 ring-form trophozoite 的階段可看到 RBC 內有多於一隻惡性瘧寄生，且在 RBC 外會有依附體，其戒指形狀常見兩個細小點。（右圖僅供參考，但題目看起來是沒辦法用這個判斷）",
+  "explain": "判斷依據：Western Africa, fatigue and subjective fevers, headaches but not chills, rigors, or chest pain\n(A) Trypanosoma cruzi 屬於美洲錐蟲，發燒和疲倦符合急性期的症狀，但主要感染區域在中南美洲，和題目所述的西非差的有點遠\n(B) Babesia cani 常出現於美國北部及歐洲，患者多無症狀或產生類流感症狀，在沒有脾臟、免疫不全和老人身上才會出現嚴重症狀；血液抹片中可看到 RBC 內有 tetrad form（四分體，如右圖）\n(C) Toxoplasma gondii 後天感染多無症狀或為類流感症狀，且人為偶然感染，因此感染蟲體數目少，蟲體寄生在有核細胞而非紅血球，故血液抹片切檢查難直接看到蟲體（補充：主要透過血清學檢查確診）\n(D) Plasmodium falciparum 盛行於非洲中部，會造成惡性瘧，症狀有 Shaking chills（10‐ 15min）→ Fever（2‐6hr）→ Sweat。雖然此病患自述其症狀沒有 chills，但題目提及病患曾到西非，時間也符合，因此推測為惡性瘧感染＊百十一詳解中提到：惡性瘧血液抹片在 ring-form trophozoite 的階段可看到 RBC 內有多於一隻惡性瘧寄生，且在 RBC 外會有依附體，其戒指形狀常見兩個細小點。（右圖僅供參考，但題目看起來是沒辦法用這個判斷）",
   "topics": [
    "孢子蟲"
   ],
@@ -1783,7 +1779,7 @@
   "answer": [
    "A"
   ],
-  "explain": "(A) 正確\n(B) 懷孕越早期感染弓蟲越不容易傳給小孩，但一旦傳染便較嚴重，故 first trimester 最嚴重\n(C) 最終宿主是貓\n(D) 主要寄生在小腸細胞",
+  "explain": "(A) 正確：免疫正常者感染多半沒有症狀，或只有類流感症狀。\n(B) 懷孕越早期感染，越不容易傳給胎兒，但一旦傳染便越嚴重，所以 **first trimester** 最嚴重。\n(C) 最終宿主是**貓科**動物。\n(D) 弓蟲可以侵入幾乎所有**有核細胞**（巨噬細胞、肌肉、腦等），人的成熟紅血球沒有細胞核，不是它增殖的地方。有性生殖只在貓的小腸上皮細胞進行。",
   "topics": [
    "孢子蟲"
   ],
@@ -2429,7 +2425,7 @@
   "answer": [
    "D"
   ],
-  "explain": "(A) 常發生在右葉\n(B) 通常會檢出囊體（Cyst），活動體（trophozoite）則很少見\n(C) Metronidazole",
+  "explain": "(A) 常發生在**右葉**（經門靜脈到肝）。\n(B) 膿瘍**中央**是壞死液化的組織，通常找不到蟲；活動體（trophozoite）在膿瘍的**邊緣**。組織裡也不會形成囊體。\n(C) 第一線用藥是 **metronidazole**（再加腸腔劑）；mebendazole 是驅線蟲藥。\n(D) 正確：ameboma 是結腸壁的肉芽腫性腫塊，影像上常被誤認為大腸癌。",
   "topics": [
    "阿米巴與腸腔道原蟲"
   ],
@@ -3135,7 +3131,7 @@
   "answer": [
    "D"
   ],
-  "explain": "看到急性症狀為下疳，接著發燒、後頸淋巴結腫大（Winterbottom’s sign）就知道應為非洲錐蟲病。又因為老李的旅遊史是到東非，所以可推測他最可能感染到的是 T. b. rhodesiense，但很不幸地沒有這個選項，因此選會造成非洲錐蟲病且也有少許分布於東非的岡比亞錐蟲。",
+  "explain": "急性期的下疳（chancre），接著發燒、後頸淋巴結腫大（Winterbottom’s sign）→ 非洲錐蟲病。\n東非、血中蟲數高 → 最可能是 **T. b. rhodesiense**。選項只寫到種名 *Trypanosoma brucei*，這個種包含 *gambiense* 與 *rhodesiense* 兩個亞種，所以選 **(D)**。\n(A) 惡性瘧由瘧蚊傳播，沒有下疳；(B) *T. cruzi* 在中南美洲，由錐鼻蟲傳播；(C) *L. infantum* 由白蛉傳播。",
   "topics": [
    "血液鞭毛蟲"
   ],
@@ -4014,7 +4010,7 @@
   "answer": [
    "C"
   ],
-  "explain": "巴氏阿米巴（Balamuthia mandrillaris）是自由生活型的阿米巴，可由呼吸系統或皮膚潰瘍侵入人體，其生活史如下及右下圖所示：\n(A) 會造成角膜炎的是棘阿米巴（Acanthamoeba spp.）\n(B) 棘阿米巴會造成CNS 局部病變，即肉芽腫阿米巴腦膜炎（GAE）\n(C) 錯誤\n(D) 洗鼻壺（Neti pot）是一種拿水沖洗鼻子來緩解鼻塞的神奇工具。正確的使用方式為用冷卻開水沖洗，但在美國卻有人用自來水沖鼻子，導致水中的自由生活型阿米巴透過鼻竇跑進大腦，造成嚴重的腦膜炎。由此可知，用洗鼻壺時使用自來水一點都不安全\n(E) 自由生活型阿米巴的主要感染型是trophozoite",
+  "explain": "巴氏阿米巴（Balamuthia mandrillaris）是自由生活型的阿米巴，可由呼吸系統或皮膚潰瘍侵入人體。\n(A) 會造成角膜炎的是棘阿米巴（Acanthamoeba spp.）\n(B) 棘阿米巴會造成CNS 局部病變，即肉芽腫阿米巴腦膜炎（GAE）\n(C) 正確：Balamuthia 可經肺或皮膚潰瘍侵入，再隨血液到腦，造成 GAE\n(D) 洗鼻壺（Neti pot）是一種拿水沖洗鼻子來緩解鼻塞的神奇工具。正確的使用方式為用冷卻開水沖洗，但在美國卻有人用自來水沖鼻子，導致水中的自由生活型阿米巴透過鼻竇跑進大腦，造成嚴重的腦膜炎。由此可知，用洗鼻壺時使用自來水一點都不安全\n(E) 自由生活型阿米巴的主要感染型是trophozoite",
   "topics": [
    "阿米巴與腸腔道原蟲"
   ],

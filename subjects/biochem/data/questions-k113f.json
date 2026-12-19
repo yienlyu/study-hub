@@ -844,7 +844,7 @@
   "answer": [
    "D"
   ],
-  "explain": "見第 6 題",
+  "explain": "痛風是**尿酸（uric acid）**過高，尿酸鈉結晶沉積在關節與腎小管造成發炎。尿酸是 purine 分解的終產物。\n(B) 肌酸酐上升反映腎功能變差。\n(C) 尿素是胺基酸的氮代謝產物，水溶性好，不會結晶在關節。",
   "topics": [
    "Purine 合成與調控",
    "核苷酸分解與痛風"
@@ -880,7 +880,7 @@
   "answer": [
    "A"
   ],
-  "explain": "見第 7 題",
+  "explain": "Purine 先分解成 hypoxanthine，再由 **xanthine oxidase** 連續**氧化**兩次：hypoxanthine → xanthine → 尿酸。\n(C)(D) Pyrimidine 的分解產物是 β-alanine、β-aminoisobutyrate 與 NH₄⁺，不會產生尿酸。",
   "topics": [
    "Purine 合成與調控",
    "Pyrimidine 合成"
@@ -952,7 +952,7 @@
   "answer": [
    "C"
   ],
-  "explain": "(C) Xanthine 的命運只能被氧化形成尿酸，無法再逆轉回核苷酸 Salvage pathway：\n(1)Adenine＋PRPP → AMP＋PPi，酵素：Adenosine phosphoribosyltransferase（APRT）\n(2)Guanine＋PRPP → GMP＋PPi，酵素：Hypoxanthine-guanine phosphoribosyltransferase（HGPRT）\n(3)Hypoxanthine（次黃嘌呤）＋PRPP → IMP（次黃苷酸）＋PPi，酵素：HGPRT",
+  "explain": "(C) Xanthine 只能被 xanthine oxidase 氧化成尿酸，人體的 salvage 酵素幾乎不回收它。\n\nSalvage pathway：\n(1) Adenine＋PRPP → AMP＋PPi，酵素：adenine phosphoribosyltransferase（APRT）\n(2) Guanine＋PRPP → GMP＋PPi，酵素：hypoxanthine-guanine phosphoribosyltransferase（HGPRT）\n(3) Hypoxanthine（次黃嘌呤）＋PRPP → IMP＋PPi，酵素：HGPRT",
   "topics": [
    "Purine 合成與調控",
    "核苷酸分解與痛風"
@@ -1024,7 +1024,7 @@
   "answer": [
    "C"
   ],
-  "explain": "見第 13 題",
+  "explain": "Lesch-Nyhan syndrome 是 **HGPRT** 先天缺乏（X-linked）：hypoxanthine、guanine 無法回收 → PRPP 堆積、de novo 合成增加 → 尿酸過多，並有自殘行為與智能障礙。\n(A)(B)(D) 維生素或葉酸缺乏都不是病因。",
   "topics": [
    "核苷酸分解與痛風",
    "Salvage、Lesch-Nyhan 與 SCID"
@@ -1096,7 +1096,7 @@
   "answer": [
    "D"
   ],
-  "explain": "見第 15 題",
+  "explain": "ADA 缺乏 → deoxyadenosine 堆積 → **dATP 上升** → 抑制 ribonucleotide reductase → dNTP 不足、淋巴球無法複製 → **嚴重複合型免疫缺乏（SCID）**。\n(A) 是 dATP 過多，不是不足。\n(B) Allopurinol 抑制 xanthine oxidase，用來治療痛風。\n(C) 受抑制的是 ribonucleotide reductase，不是核糖體。",
   "topics": [
    "Salvage、Lesch-Nyhan 與 SCID"
   ],
@@ -1131,7 +1131,7 @@
   "answer": [
    "A"
   ],
-  "explain": "見第 15 題",
+  "explain": "**Adenosine deaminase（ADA）**把 adenosine 去胺成 inosine。缺乏時 dATP 堆積，抑制 ribonucleotide reductase，T、B 淋巴球無法複製 → SCID。\n(D) Xanthine oxidoreductase 缺乏會造成 xanthine 堆積、尿酸偏低，不是免疫缺陷。",
   "topics": [
    "Purine 合成與調控",
    "核苷酸分解與痛風"
@@ -1309,7 +1309,7 @@
   "answer": [
    "D"
   ],
-  "explain": "見第 21 題",
+  "explain": "Thymine 分解：thymine → → **β-aminoisobutyrate** → → succinyl-CoA。\n(A) 尿酸來自 purine。\n(B) β-alanine 來自 cytosine、uracil，最後變成 acetyl-CoA。\n(C) Carbamoyl phosphate 是 pyrimidine **合成**的中間產物。",
   "topics": [
    "Pyrimidine 合成",
    "核苷酸分解與痛風"
@@ -1415,7 +1415,7 @@
   "answer": [
    "C"
   ],
-  "explain": "見第 23 題",
+  "explain": "Ribonucleotide reductase 的受質是**二磷酸核苷（NDP）**：ADP、GDP、CDP、**UDP**。\n(A) TDP 不是受質；dTMP 由 dUMP 經 thymidylate synthase 產生。\n(B) ATP 是三磷酸，只當調控分子（活化）。\n(D) GMP 是單磷酸。",
   "topics": [
    "Ribonucleotide reductase 與 dTMP"
   ],
@@ -1558,7 +1558,7 @@
   "answer": [
    "B"
   ],
-  "explain": "見第 28 題",
+  "explain": "**5-FU** 在細胞內轉成 **FdUMP**，卡住 **thymidylate synthase** → dTMP 不足 → DNA 合成停止。\n(A) Methotrexate 抑制 dihydrofolate reductase（DHFR）。\n(C) Cyclophosphamide 是烷化劑，使 DNA 交聯。\n(D) Vincristine 抑制微管聚合，擋住有絲分裂。",
   "topics": [
    "Ribonucleotide reductase 與 dTMP",
    "抗代謝藥物"
@@ -1629,7 +1629,7 @@
   "answer": [
    "A"
   ],
-  "explain": "見第 27 題",
+  "explain": "**Methotrexate** 是葉酸類似物，競爭性抑制 **DHFR** → THF 無法再生 → dTMP 合成停擺。\n(B) 5-FU 抑制 thymidylate synthase。\n(C) Cyclophosphamide 是烷化劑。\n(D) Cisplatin 使 DNA 交聯。",
   "topics": [
    "抗代謝藥物"
   ],
@@ -1664,7 +1664,7 @@
   "answer": [
    "B"
   ],
-  "explain": "見第 27 題",
+  "explain": "Methotrexate 是葉酸類似物，**抑制 dihydrofolate reductase（DHFR）** → DHF 無法還原成 THF → 缺甲基供體，dTMP 與 DNA 合成受阻。\n(A) 它模仿的是葉酸，不是 PLP。\n(C) 抑制 EPSP synthase 的是除草劑 glyphosate（嘉磷塞）。\n(D) 它不直接作用在糖解。",
   "topics": [
    "抗代謝藥物"
   ],
@@ -1699,7 +1699,7 @@
   "answer": [
    "D"
   ],
-  "explain": "見第 28 題",
+  "explain": "5-FU 的衍生物 **FdUMP** 在 C5 多一個 F，和 **thymidylate synthase** 形成無法解離的複合體（自殺性抑制）→ dUMP 無法變成 dTMP。\n(A) DHFR 是 methotrexate 的標的。\n(B) Ribonucleotide reductase 負責 NDP → dNDP。\n(C) Thymidine kinase 屬於 salvage。",
   "topics": [
    "Ribonucleotide reductase 與 dTMP",
    "抗代謝藥物"
@@ -1841,7 +1841,7 @@
   "answer": [
    "D"
   ],
-  "explain": "(D) 錯：人類 DNA polymerase 對 AZT-TP 的親和力低，AZT 的選擇性正是來自 HIV 反轉錄酶的高親和力。其餘敘述見第 36 題。",
+  "explain": "(D) 錯：人類 DNA polymerase 對 AZT-TP 的親和力**低**，AZT 的選擇性正是來自 HIV 反轉錄酶的高親和力。\n(A) 對：AZT 是 prodrug，要在 T 細胞內磷酸化成 AZT-TP。\n(B) 對：HIV 反轉錄酶對 AZT-TP 親和力高。\n(C) 對：AZT 沒有 3′-OH，接上後鏈無法再延長。",
   "topics": [
    "抗代謝藥物"
   ],
@@ -1946,7 +1946,7 @@
   "answer": [
    "C"
   ],
-  "explain": "見第 39 題",
+  "explain": "AZT 的 3′-OH 換成 azido（–N₃），被 **HIV 反轉錄酶**接上 DNA 後沒有 3′-OH 可以再延長 → **鏈終止（chain terminator）**。\n(A) Protease inhibitor 是另一類藥。\n(B) 它主要作用在反轉錄酶，對人類 DNA polymerase 親和力低。\n(D) 它不抑制 RNase H。",
   "topics": [
    "抗代謝藥物"
   ],
@@ -4331,7 +4331,7 @@
   "num": 21,
   "chapter": "ch26",
   "type": "mcq",
-  "stem": "The E.coli promoter region contains a ~10 consensus sequence of __________ on the sense strand.",
+  "stem": "The E. coli promoter region contains a −10 consensus sequence of __________ on the sense strand.",
   "options": [
    {
     "k": "A",

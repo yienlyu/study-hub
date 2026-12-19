@@ -1,0 +1,3009 @@
+[
+ {
+  "id": "k113-pm-P1",
+  "source": "113 考古",
+  "num": 1,
+  "chapter": "cestodes-cyclo",
+  "type": "mcq",
+  "stem": "（題組・配合 P）考古配合題 1／3（可複選，全部選對才算對）\n\nIf you eat raw pork, which parasites can you be infected with?（六個）",
+  "options": [
+   {
+    "k": "A",
+    "t": "D. latum"
+   },
+   {
+    "k": "B",
+    "t": "D. mansoni"
+   },
+   {
+    "k": "C",
+    "t": "T. saginata"
+   },
+   {
+    "k": "D",
+    "t": "T. asiatica"
+   },
+   {
+    "k": "E",
+    "t": "T. solium"
+   },
+   {
+    "k": "F",
+    "t": "H. diminuta"
+   },
+   {
+    "k": "G",
+    "t": "H. nana"
+   },
+   {
+    "k": "H",
+    "t": "E. granulosus"
+   },
+   {
+    "k": "I",
+    "t": "E. multilocularis"
+   },
+   {
+    "k": "J",
+    "t": "D. caninum"
+   },
+   {
+    "k": "K",
+    "t": "T. gondii"
+   },
+   {
+    "k": "L",
+    "t": "T. canis"
+   },
+   {
+    "k": "M",
+    "t": "T. spiralis"
+   },
+   {
+    "k": "N",
+    "t": "A. cantonensis"
+   },
+   {
+    "k": "O",
+    "t": "P. westermani"
+   },
+   {
+    "k": "P",
+    "t": "T. cruzi"
+   },
+   {
+    "k": "Q",
+    "t": "P. falciparum"
+   },
+   {
+    "k": "R",
+    "t": "S. japonicum"
+   },
+   {
+    "k": "S",
+    "t": "A. lumbricoides"
+   },
+   {
+    "k": "T",
+    "t": "A. caninum"
+   },
+   {
+    "k": "U",
+    "t": "S. stercoralis"
+   },
+   {
+    "k": "V",
+    "t": "E. vermicularis"
+   },
+   {
+    "k": "W",
+    "t": "C. philippinensis"
+   },
+   {
+    "k": "X",
+    "t": "S. suihominis"
+   },
+   {
+    "k": "Y",
+    "t": "T. trichiura"
+   },
+   {
+    "k": "Z",
+    "t": "C. hominis"
+   }
+  ],
+  "answer": [
+   "D",
+   "E",
+   "K",
+   "L",
+   "M",
+   "X"
+  ],
+  "explain": "生食豬肉、豬內臟可能感染：\n- **T. asiatica**（豬肝，cysticercus）、**T. solium**（豬肉，cysticercus）\n- **T. gondii**（組織囊體）、**S. suihominis**（豬肉孢子蟲，肌肉內的 sarcocyst）\n- **T. canis**（保幼宿主體內的幼蟲）、**T. spiralis**（肌肉內的被囊幼蟲）\n\n容易選錯：**T. saginata** 是牛肉。",
+  "topics": [
+   "配合題",
+   "圓葉目絛蟲"
+  ],
+  "pattern": "配合題",
+  "multi": true,
+  "note": "109 期末、109 醫技期末都考過同一題（選項代號不同）。包含期中範圍的線蟲、吸蟲。"
+ },
+ {
+  "id": "k113-pm-P2",
+  "source": "113 考古",
+  "num": 2,
+  "chapter": "cestodes-cyclo",
+  "type": "mcq",
+  "stem": "（題組・配合 P）考古配合題 2／3（可複選，全部選對才算對）\n\nPlease indicate the parasites that can migrate to the human brain.（十二個）",
+  "options": [
+   {
+    "k": "A",
+    "t": "D. latum"
+   },
+   {
+    "k": "B",
+    "t": "D. mansoni"
+   },
+   {
+    "k": "C",
+    "t": "T. saginata"
+   },
+   {
+    "k": "D",
+    "t": "T. asiatica"
+   },
+   {
+    "k": "E",
+    "t": "T. solium"
+   },
+   {
+    "k": "F",
+    "t": "H. diminuta"
+   },
+   {
+    "k": "G",
+    "t": "H. nana"
+   },
+   {
+    "k": "H",
+    "t": "E. granulosus"
+   },
+   {
+    "k": "I",
+    "t": "E. multilocularis"
+   },
+   {
+    "k": "J",
+    "t": "D. caninum"
+   },
+   {
+    "k": "K",
+    "t": "T. gondii"
+   },
+   {
+    "k": "L",
+    "t": "T. canis"
+   },
+   {
+    "k": "M",
+    "t": "T. spiralis"
+   },
+   {
+    "k": "N",
+    "t": "A. cantonensis"
+   },
+   {
+    "k": "O",
+    "t": "P. westermani"
+   },
+   {
+    "k": "P",
+    "t": "T. cruzi"
+   },
+   {
+    "k": "Q",
+    "t": "P. falciparum"
+   },
+   {
+    "k": "R",
+    "t": "S. japonicum"
+   },
+   {
+    "k": "S",
+    "t": "A. lumbricoides"
+   },
+   {
+    "k": "T",
+    "t": "A. caninum"
+   },
+   {
+    "k": "U",
+    "t": "S. stercoralis"
+   },
+   {
+    "k": "V",
+    "t": "E. vermicularis"
+   },
+   {
+    "k": "W",
+    "t": "C. philippinensis"
+   },
+   {
+    "k": "X",
+    "t": "S. suihominis"
+   },
+   {
+    "k": "Y",
+    "t": "T. trichiura"
+   },
+   {
+    "k": "Z",
+    "t": "C. hominis"
+   }
+  ],
+  "answer": [
+   "B",
+   "E",
+   "H",
+   "I",
+   "K",
+   "L",
+   "M",
+   "N",
+   "O",
+   "P",
+   "Q",
+   "R"
+  ],
+  "explain": "依類別記：\n- **絛蟲**：D. mansoni（腦裂頭蚴症）、T. solium（NCC）、E. granulosus、E. multilocularis\n- **原蟲**：T. gondii、T. cruzi、P. falciparum（腦性瘧）\n- **線蟲**：T. canis、T. spiralis、A. cantonensis（嗜酸性球腦膜炎）\n- **吸蟲**：P. westermani、S. japonicum\n\n表上沒列、但也會進腦的原蟲：非洲錐蟲、痢疾阿米巴、*Naegleria*、*Acanthamoeba*、*Balamuthia*。S. stercoralis 在免疫低下者的瀰漫性感染也可能進腦，但考古答案沒有列。",
+  "topics": [
+   "配合題",
+   "圓葉目絛蟲"
+  ],
+  "pattern": "配合題",
+  "multi": true,
+  "note": "109 期末、109 醫技期末都考過同一題（選項代號不同）。包含期中範圍的線蟲、吸蟲。"
+ },
+ {
+  "id": "k113-pm-P3",
+  "source": "113 考古",
+  "num": 3,
+  "chapter": "cestodes-cyclo",
+  "type": "mcq",
+  "stem": "（題組・配合 P）考古配合題 3／3（可複選，全部選對才算對）\n\nPlease indicate the parasites that can cause autoinfection.（六個）",
+  "options": [
+   {
+    "k": "A",
+    "t": "D. latum"
+   },
+   {
+    "k": "B",
+    "t": "D. mansoni"
+   },
+   {
+    "k": "C",
+    "t": "T. saginata"
+   },
+   {
+    "k": "D",
+    "t": "T. asiatica"
+   },
+   {
+    "k": "E",
+    "t": "T. solium"
+   },
+   {
+    "k": "F",
+    "t": "H. diminuta"
+   },
+   {
+    "k": "G",
+    "t": "H. nana"
+   },
+   {
+    "k": "H",
+    "t": "E. granulosus"
+   },
+   {
+    "k": "I",
+    "t": "E. multilocularis"
+   },
+   {
+    "k": "J",
+    "t": "D. caninum"
+   },
+   {
+    "k": "K",
+    "t": "T. gondii"
+   },
+   {
+    "k": "L",
+    "t": "T. canis"
+   },
+   {
+    "k": "M",
+    "t": "T. spiralis"
+   },
+   {
+    "k": "N",
+    "t": "A. cantonensis"
+   },
+   {
+    "k": "O",
+    "t": "P. westermani"
+   },
+   {
+    "k": "P",
+    "t": "T. cruzi"
+   },
+   {
+    "k": "Q",
+    "t": "P. falciparum"
+   },
+   {
+    "k": "R",
+    "t": "S. japonicum"
+   },
+   {
+    "k": "S",
+    "t": "A. lumbricoides"
+   },
+   {
+    "k": "T",
+    "t": "A. caninum"
+   },
+   {
+    "k": "U",
+    "t": "S. stercoralis"
+   },
+   {
+    "k": "V",
+    "t": "E. vermicularis"
+   },
+   {
+    "k": "W",
+    "t": "C. philippinensis"
+   },
+   {
+    "k": "X",
+    "t": "S. suihominis"
+   },
+   {
+    "k": "Y",
+    "t": "T. trichiura"
+   },
+   {
+    "k": "Z",
+    "t": "C. hominis"
+   }
+  ],
+  "answer": [
+   "E",
+   "G",
+   "U",
+   "V",
+   "W",
+   "Z"
+  ],
+  "explain": "口訣「菲短桿蟯，有隱」：\n- **菲**律賓毛線蟲 C. philippinensis\n- **短**小包膜絛蟲 H. nana\n- 糞小**桿**線蟲 S. stercoralis\n- **蟯**蟲 E. vermicularis\n- **有**鉤絛蟲 T. solium\n- **隱**孢子蟲 C. hominis（*Cryptosporidium*）",
+  "topics": [
+   "配合題",
+   "圓葉目絛蟲"
+  ],
+  "pattern": "配合題",
+  "multi": true,
+  "note": "109 期末、109 醫技期末都考過同一題（選項代號不同）。包含期中範圍的線蟲、吸蟲。"
+ },
+ {
+  "id": "k110f-Q1",
+  "source": "110 期末考古",
+  "num": 1,
+  "chapter": "cestodes-cyclo",
+  "type": "mcq",
+  "stem": "（題組・配合 Q）考古配合題 1／7（可複選，全部選對才算對）\n\n攝入蟲卵而感染的絛蟲（應選三項）",
+  "options": [
+   {
+    "k": "A",
+    "t": "H. nana"
+   },
+   {
+    "k": "B",
+    "t": "H. diminuta"
+   },
+   {
+    "k": "C",
+    "t": "T. saginata"
+   },
+   {
+    "k": "D",
+    "t": "T. cruzi"
+   },
+   {
+    "k": "E",
+    "t": "T. solium"
+   },
+   {
+    "k": "F",
+    "t": "T. gondii"
+   },
+   {
+    "k": "G",
+    "t": "T. canis"
+   },
+   {
+    "k": "H",
+    "t": "T. spiralis"
+   },
+   {
+    "k": "I",
+    "t": "T. asiatica"
+   },
+   {
+    "k": "J",
+    "t": "D. caninum"
+   },
+   {
+    "k": "K",
+    "t": "D. mansoni"
+   },
+   {
+    "k": "L",
+    "t": "D. latum"
+   },
+   {
+    "k": "M",
+    "t": "E. granulosus"
+   },
+   {
+    "k": "N",
+    "t": "E. multilocularis"
+   }
+  ],
+  "answer": [
+   "A",
+   "E",
+   "M"
+  ],
+  "explain": "**H. nana**、**T. solium**（囊尾蚴症）、**E. granulosus** 的蟲卵都能直接感染人。\n⚠️ **E. multilocularis** 其實也是吃到蟲卵感染，嚴格算有四種；原題只要三項，考古答案沒有列它。",
+  "topics": [
+   "配合題",
+   "圓葉目絛蟲"
+  ],
+  "pattern": "配合題",
+  "multi": true,
+  "note": "考古答案 A、E、M；E. multilocularis 依課本也算。"
+ },
+ {
+  "id": "k110f-Q2",
+  "source": "110 期末考古",
+  "num": 2,
+  "chapter": "cestodes-cyclo",
+  "type": "mcq",
+  "stem": "（題組・配合 Q）考古配合題 2／7（可複選，全部選對才算對）\n\n感染期是 cysticercoid 的絛蟲（應選三項）",
+  "options": [
+   {
+    "k": "A",
+    "t": "H. nana"
+   },
+   {
+    "k": "B",
+    "t": "H. diminuta"
+   },
+   {
+    "k": "C",
+    "t": "T. saginata"
+   },
+   {
+    "k": "D",
+    "t": "T. cruzi"
+   },
+   {
+    "k": "E",
+    "t": "T. solium"
+   },
+   {
+    "k": "F",
+    "t": "T. gondii"
+   },
+   {
+    "k": "G",
+    "t": "T. canis"
+   },
+   {
+    "k": "H",
+    "t": "T. spiralis"
+   },
+   {
+    "k": "I",
+    "t": "T. asiatica"
+   },
+   {
+    "k": "J",
+    "t": "D. caninum"
+   },
+   {
+    "k": "K",
+    "t": "D. mansoni"
+   },
+   {
+    "k": "L",
+    "t": "D. latum"
+   },
+   {
+    "k": "M",
+    "t": "E. granulosus"
+   },
+   {
+    "k": "N",
+    "t": "E. multilocularis"
+   }
+  ],
+  "answer": [
+   "A",
+   "B",
+   "J"
+  ],
+  "explain": "**H. nana、H. diminuta、D. caninum**：幼蟲都在昆蟲體內長成 cysticercoid。\nTaenia 是 cysticercus；裂頭絛蟲是 procercoid／plerocercoid；*Echinococcus* 是蟲卵。",
+  "topics": [
+   "配合題",
+   "圓葉目絛蟲"
+  ],
+  "pattern": "配合題",
+  "multi": true
+ },
+ {
+  "id": "k110f-Q3",
+  "source": "110 期末考古",
+  "num": 3,
+  "chapter": "cestodes-cyclo",
+  "type": "mcq",
+  "stem": "（題組・配合 Q）考古配合題 3／7（可複選，全部選對才算對）\n\n哪些絛蟲感染人不用中間宿主？（應選二項）",
+  "options": [
+   {
+    "k": "A",
+    "t": "H. nana"
+   },
+   {
+    "k": "B",
+    "t": "H. diminuta"
+   },
+   {
+    "k": "C",
+    "t": "T. saginata"
+   },
+   {
+    "k": "D",
+    "t": "T. cruzi"
+   },
+   {
+    "k": "E",
+    "t": "T. solium"
+   },
+   {
+    "k": "F",
+    "t": "T. gondii"
+   },
+   {
+    "k": "G",
+    "t": "T. canis"
+   },
+   {
+    "k": "H",
+    "t": "T. spiralis"
+   },
+   {
+    "k": "I",
+    "t": "T. asiatica"
+   },
+   {
+    "k": "J",
+    "t": "D. caninum"
+   },
+   {
+    "k": "K",
+    "t": "D. mansoni"
+   },
+   {
+    "k": "L",
+    "t": "D. latum"
+   },
+   {
+    "k": "M",
+    "t": "E. granulosus"
+   },
+   {
+    "k": "N",
+    "t": "E. multilocularis"
+   }
+  ],
+  "answer": [
+   "A",
+   "E"
+  ],
+  "explain": "**H. nana**：吃到蟲卵就能在腸絨毛內發育再長成成蟲。\n**T. solium**：吃到蟲卵 → 人自己當中間宿主（囊尾蚴症）。",
+  "topics": [
+   "配合題",
+   "圓葉目絛蟲"
+  ],
+  "pattern": "配合題",
+  "multi": true
+ },
+ {
+  "id": "k110f-Q4",
+  "source": "110 期末考古",
+  "num": 4,
+  "chapter": "cestodes-cyclo",
+  "type": "mcq",
+  "stem": "（題組・配合 Q）考古配合題 4／7（可複選，全部選對才算對）\n\n哪些絛蟲需要兩個中間宿主？（應選二項）",
+  "options": [
+   {
+    "k": "A",
+    "t": "H. nana"
+   },
+   {
+    "k": "B",
+    "t": "H. diminuta"
+   },
+   {
+    "k": "C",
+    "t": "T. saginata"
+   },
+   {
+    "k": "D",
+    "t": "T. cruzi"
+   },
+   {
+    "k": "E",
+    "t": "T. solium"
+   },
+   {
+    "k": "F",
+    "t": "T. gondii"
+   },
+   {
+    "k": "G",
+    "t": "T. canis"
+   },
+   {
+    "k": "H",
+    "t": "T. spiralis"
+   },
+   {
+    "k": "I",
+    "t": "T. asiatica"
+   },
+   {
+    "k": "J",
+    "t": "D. caninum"
+   },
+   {
+    "k": "K",
+    "t": "D. mansoni"
+   },
+   {
+    "k": "L",
+    "t": "D. latum"
+   },
+   {
+    "k": "M",
+    "t": "E. granulosus"
+   },
+   {
+    "k": "N",
+    "t": "E. multilocularis"
+   }
+  ],
+  "answer": [
+   "K",
+   "L"
+  ],
+  "explain": "**假葉目**才需要兩個中間宿主：第一個是劍水蚤；第二個 D. latum 是淡水魚、D. mansoni 是蛙、蛇。",
+  "topics": [
+   "配合題",
+   "圓葉目絛蟲"
+  ],
+  "pattern": "配合題",
+  "multi": true
+ },
+ {
+  "id": "k110f-Q5",
+  "source": "110 期末考古",
+  "num": 5,
+  "chapter": "cestodes-cyclo",
+  "type": "mcq",
+  "stem": "（題組・配合 Q）考古配合題 5／7（可複選，全部選對才算對）\n\n人類可以當中間宿主的絛蟲（考古答案只有一個，依「最終宿主和中間宿主都可以是人」作答）",
+  "options": [
+   {
+    "k": "A",
+    "t": "H. nana"
+   },
+   {
+    "k": "B",
+    "t": "H. diminuta"
+   },
+   {
+    "k": "C",
+    "t": "T. saginata"
+   },
+   {
+    "k": "D",
+    "t": "T. cruzi"
+   },
+   {
+    "k": "E",
+    "t": "T. solium"
+   },
+   {
+    "k": "F",
+    "t": "T. gondii"
+   },
+   {
+    "k": "G",
+    "t": "T. canis"
+   },
+   {
+    "k": "H",
+    "t": "T. spiralis"
+   },
+   {
+    "k": "I",
+    "t": "T. asiatica"
+   },
+   {
+    "k": "J",
+    "t": "D. caninum"
+   },
+   {
+    "k": "K",
+    "t": "D. mansoni"
+   },
+   {
+    "k": "L",
+    "t": "D. latum"
+   },
+   {
+    "k": "M",
+    "t": "E. granulosus"
+   },
+   {
+    "k": "N",
+    "t": "E. multilocularis"
+   }
+  ],
+  "answer": [
+   "E"
+  ],
+  "explain": "考古答案是 **T. solium**：人吃到囊尾蚴的豬肉是最終宿主，吃到蟲卵是中間宿主。\n⚠️ 原題沒有寫應選幾項。*E. granulosus*、*E. multilocularis* 的人體感染也是（意外的）中間宿主，*D. mansoni* 的人是第二中間宿主；題目沒限定時要留意。",
+  "topics": [
+   "配合題",
+   "圓葉目絛蟲"
+  ],
+  "pattern": "配合題",
+  "multi": true,
+  "note": "原題沒寫應選幾項，考古答案只有 (E)。"
+ },
+ {
+  "id": "k110f-Q6",
+  "source": "110 期末考古",
+  "num": 6,
+  "chapter": "cestodes-cyclo",
+  "type": "mcq",
+  "stem": "（題組・配合 Q）考古配合題 6／7（可複選，全部選對才算對）\n\n節肢動物是中間宿主的絛蟲（應選五項）",
+  "options": [
+   {
+    "k": "A",
+    "t": "H. nana"
+   },
+   {
+    "k": "B",
+    "t": "H. diminuta"
+   },
+   {
+    "k": "C",
+    "t": "T. saginata"
+   },
+   {
+    "k": "D",
+    "t": "T. cruzi"
+   },
+   {
+    "k": "E",
+    "t": "T. solium"
+   },
+   {
+    "k": "F",
+    "t": "T. gondii"
+   },
+   {
+    "k": "G",
+    "t": "T. canis"
+   },
+   {
+    "k": "H",
+    "t": "T. spiralis"
+   },
+   {
+    "k": "I",
+    "t": "T. asiatica"
+   },
+   {
+    "k": "J",
+    "t": "D. caninum"
+   },
+   {
+    "k": "K",
+    "t": "D. mansoni"
+   },
+   {
+    "k": "L",
+    "t": "D. latum"
+   },
+   {
+    "k": "M",
+    "t": "E. granulosus"
+   },
+   {
+    "k": "N",
+    "t": "E. multilocularis"
+   }
+  ],
+  "answer": [
+   "A",
+   "B",
+   "J",
+   "K",
+   "L"
+  ],
+  "explain": "- 昆蟲：**H. nana**（甲蟲，非必要）、**H. diminuta**（甲蟲、蟑螂）、**D. caninum**（跳蚤、蝨子）\n- 劍水蚤：**D. mansoni、D. latum**\n\n劍水蚤是甲殼類，也是節肢動物。",
+  "topics": [
+   "配合題",
+   "圓葉目絛蟲"
+  ],
+  "pattern": "配合題",
+  "multi": true
+ },
+ {
+  "id": "k110f-Q7",
+  "source": "110 期末考古",
+  "num": 7,
+  "chapter": "cestodes-cyclo",
+  "type": "mcq",
+  "stem": "（題組・配合 Q）考古配合題 7／7（可複選，全部選對才算對）\n\n在養狗狗的情況下容易造成感染的寄生蟲（考古答案四項）",
+  "options": [
+   {
+    "k": "A",
+    "t": "H. nana"
+   },
+   {
+    "k": "B",
+    "t": "H. diminuta"
+   },
+   {
+    "k": "C",
+    "t": "T. saginata"
+   },
+   {
+    "k": "D",
+    "t": "T. cruzi"
+   },
+   {
+    "k": "E",
+    "t": "T. solium"
+   },
+   {
+    "k": "F",
+    "t": "T. gondii"
+   },
+   {
+    "k": "G",
+    "t": "T. canis"
+   },
+   {
+    "k": "H",
+    "t": "T. spiralis"
+   },
+   {
+    "k": "I",
+    "t": "T. asiatica"
+   },
+   {
+    "k": "J",
+    "t": "D. caninum"
+   },
+   {
+    "k": "K",
+    "t": "D. mansoni"
+   },
+   {
+    "k": "L",
+    "t": "D. latum"
+   },
+   {
+    "k": "M",
+    "t": "E. granulosus"
+   },
+   {
+    "k": "N",
+    "t": "E. multilocularis"
+   }
+  ],
+  "answer": [
+   "G",
+   "J",
+   "M",
+   "N"
+  ],
+  "explain": "- **T. canis**：吃到狗糞中的蟲卵\n- **D. caninum**：誤食帶 cysticercoid 的跳蚤\n- **E. granulosus、E. multilocularis**：吃到狗糞中的蟲卵\n\nD. mansoni 的最終宿主雖然是狗，但人是喝生水、吃或敷蛙蛇肉感染，不是從狗得到。109 期末也問過同樣的題目，答案另外列了犬鉤蟲 *A. caninum*。",
+  "topics": [
+   "配合題",
+   "圓葉目絛蟲"
+  ],
+  "pattern": "配合題",
+  "multi": true,
+  "note": "原題寫應選五項，但考古答案只有四項。"
+ },
+ {
+  "id": "k110f-R1",
+  "source": "110 期末考古",
+  "num": 1,
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "（題組・配合 R）考古配合題 1／5：從選項中選出最適合填入空格的答案。\n\n____ of T. gondii causes chronic infection.",
+  "options": [
+   {
+    "k": "A",
+    "t": "Epimastigotes"
+   },
+   {
+    "k": "B",
+    "t": "Tachyzoites"
+   },
+   {
+    "k": "C",
+    "t": "Bradyzoites"
+   },
+   {
+    "k": "D",
+    "t": "NO"
+   },
+   {
+    "k": "E",
+    "t": "Steatorrhea"
+   },
+   {
+    "k": "F",
+    "t": "Trypomastigote"
+   },
+   {
+    "k": "G",
+    "t": "Promastigote"
+   },
+   {
+    "k": "H",
+    "t": "Band form"
+   },
+   {
+    "k": "I",
+    "t": "Amoeboid form"
+   },
+   {
+    "k": "J",
+    "t": "Thick-walled oocyst"
+   },
+   {
+    "k": "K",
+    "t": "Thin-walled oocyst"
+   },
+   {
+    "k": "L",
+    "t": "Polyamines"
+   },
+   {
+    "k": "M",
+    "t": "Spiramycin"
+   },
+   {
+    "k": "N",
+    "t": "Pyrimethamine + Trisulfapyrimidines"
+   },
+   {
+    "k": "O",
+    "t": "Chloroquine"
+   },
+   {
+    "k": "P",
+    "t": "Ixodes spp."
+   },
+   {
+    "k": "Q",
+    "t": "Merozoite"
+   },
+   {
+    "k": "R",
+    "t": "Gametocyte"
+   },
+   {
+    "k": "S",
+    "t": "Th-1"
+   },
+   {
+    "k": "T",
+    "t": "Th-2"
+   },
+   {
+    "k": "U",
+    "t": "Mouse"
+   },
+   {
+    "k": "V",
+    "t": "Sporozoite"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "慢性期是組織囊體裡慢慢分裂的 **bradyzoite**；急性期是 tachyzoite。",
+  "topics": [
+   "配合題",
+   "孢子蟲"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "k110f-R2",
+  "source": "110 期末考古",
+  "num": 2,
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "（題組・配合 R）考古配合題 2／5：從選項中選出最適合填入空格的答案。\n\nGiardia lamblia causes ____, malabsorption of fat.",
+  "options": [
+   {
+    "k": "A",
+    "t": "Epimastigotes"
+   },
+   {
+    "k": "B",
+    "t": "Tachyzoites"
+   },
+   {
+    "k": "C",
+    "t": "Bradyzoites"
+   },
+   {
+    "k": "D",
+    "t": "NO"
+   },
+   {
+    "k": "E",
+    "t": "Steatorrhea"
+   },
+   {
+    "k": "F",
+    "t": "Trypomastigote"
+   },
+   {
+    "k": "G",
+    "t": "Promastigote"
+   },
+   {
+    "k": "H",
+    "t": "Band form"
+   },
+   {
+    "k": "I",
+    "t": "Amoeboid form"
+   },
+   {
+    "k": "J",
+    "t": "Thick-walled oocyst"
+   },
+   {
+    "k": "K",
+    "t": "Thin-walled oocyst"
+   },
+   {
+    "k": "L",
+    "t": "Polyamines"
+   },
+   {
+    "k": "M",
+    "t": "Spiramycin"
+   },
+   {
+    "k": "N",
+    "t": "Pyrimethamine + Trisulfapyrimidines"
+   },
+   {
+    "k": "O",
+    "t": "Chloroquine"
+   },
+   {
+    "k": "P",
+    "t": "Ixodes spp."
+   },
+   {
+    "k": "Q",
+    "t": "Merozoite"
+   },
+   {
+    "k": "R",
+    "t": "Gametocyte"
+   },
+   {
+    "k": "S",
+    "t": "Th-1"
+   },
+   {
+    "k": "T",
+    "t": "Th-2"
+   },
+   {
+    "k": "U",
+    "t": "Mouse"
+   },
+   {
+    "k": "V",
+    "t": "Sporozoite"
+   }
+  ],
+  "answer": [
+   "E"
+  ],
+  "explain": "活動體附在小腸上皮，妨礙脂肪吸收 → **steatorrhea（脂肪瀉）**。",
+  "topics": [
+   "配合題",
+   "孢子蟲"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "k110f-R3",
+  "source": "110 期末考古",
+  "num": 3,
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "（題組・配合 R）考古配合題 3／5：從選項中選出最適合填入空格的答案。\n\nThe autoinfection of C. parvum is initiated by ____.",
+  "options": [
+   {
+    "k": "A",
+    "t": "Epimastigotes"
+   },
+   {
+    "k": "B",
+    "t": "Tachyzoites"
+   },
+   {
+    "k": "C",
+    "t": "Bradyzoites"
+   },
+   {
+    "k": "D",
+    "t": "NO"
+   },
+   {
+    "k": "E",
+    "t": "Steatorrhea"
+   },
+   {
+    "k": "F",
+    "t": "Trypomastigote"
+   },
+   {
+    "k": "G",
+    "t": "Promastigote"
+   },
+   {
+    "k": "H",
+    "t": "Band form"
+   },
+   {
+    "k": "I",
+    "t": "Amoeboid form"
+   },
+   {
+    "k": "J",
+    "t": "Thick-walled oocyst"
+   },
+   {
+    "k": "K",
+    "t": "Thin-walled oocyst"
+   },
+   {
+    "k": "L",
+    "t": "Polyamines"
+   },
+   {
+    "k": "M",
+    "t": "Spiramycin"
+   },
+   {
+    "k": "N",
+    "t": "Pyrimethamine + Trisulfapyrimidines"
+   },
+   {
+    "k": "O",
+    "t": "Chloroquine"
+   },
+   {
+    "k": "P",
+    "t": "Ixodes spp."
+   },
+   {
+    "k": "Q",
+    "t": "Merozoite"
+   },
+   {
+    "k": "R",
+    "t": "Gametocyte"
+   },
+   {
+    "k": "S",
+    "t": "Th-1"
+   },
+   {
+    "k": "T",
+    "t": "Th-2"
+   },
+   {
+    "k": "U",
+    "t": "Mouse"
+   },
+   {
+    "k": "V",
+    "t": "Sporozoite"
+   }
+  ],
+  "answer": [
+   "K"
+  ],
+  "explain": "**薄壁卵囊**在原宿主腸道內破裂，造成自體感染；厚壁卵囊隨糞便排出，感染別人。",
+  "topics": [
+   "配合題",
+   "孢子蟲"
+  ],
+  "pattern": "配合題",
+  "note": "113 期末也考過同一題。"
+ },
+ {
+  "id": "k110f-R4",
+  "source": "110 期末考古",
+  "num": 4,
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "（題組・配合 R）考古配合題 4／5：從選項中選出最適合填入空格的答案。\n\nFor T. gondii, ____ can be used to kill trophozoites of the parasite.",
+  "options": [
+   {
+    "k": "A",
+    "t": "Epimastigotes"
+   },
+   {
+    "k": "B",
+    "t": "Tachyzoites"
+   },
+   {
+    "k": "C",
+    "t": "Bradyzoites"
+   },
+   {
+    "k": "D",
+    "t": "NO"
+   },
+   {
+    "k": "E",
+    "t": "Steatorrhea"
+   },
+   {
+    "k": "F",
+    "t": "Trypomastigote"
+   },
+   {
+    "k": "G",
+    "t": "Promastigote"
+   },
+   {
+    "k": "H",
+    "t": "Band form"
+   },
+   {
+    "k": "I",
+    "t": "Amoeboid form"
+   },
+   {
+    "k": "J",
+    "t": "Thick-walled oocyst"
+   },
+   {
+    "k": "K",
+    "t": "Thin-walled oocyst"
+   },
+   {
+    "k": "L",
+    "t": "Polyamines"
+   },
+   {
+    "k": "M",
+    "t": "Spiramycin"
+   },
+   {
+    "k": "N",
+    "t": "Pyrimethamine + Trisulfapyrimidines"
+   },
+   {
+    "k": "O",
+    "t": "Chloroquine"
+   },
+   {
+    "k": "P",
+    "t": "Ixodes spp."
+   },
+   {
+    "k": "Q",
+    "t": "Merozoite"
+   },
+   {
+    "k": "R",
+    "t": "Gametocyte"
+   },
+   {
+    "k": "S",
+    "t": "Th-1"
+   },
+   {
+    "k": "T",
+    "t": "Th-2"
+   },
+   {
+    "k": "U",
+    "t": "Mouse"
+   },
+   {
+    "k": "V",
+    "t": "Sporozoite"
+   }
+  ],
+  "answer": [
+   "N"
+  ],
+  "explain": "**Pyrimethamine ＋ trisulfapyrimidines** 抑制葉酸代謝，殺 tachyzoite；殺不死組織囊體。",
+  "topics": [
+   "配合題",
+   "孢子蟲"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "k110f-R5",
+  "source": "110 期末考古",
+  "num": 5,
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "（題組・配合 R）考古配合題 5／5：從選項中選出最適合填入空格的答案。\n\nFor T. gondii, ____ can be used for prophylaxis of pregnant women.",
+  "options": [
+   {
+    "k": "A",
+    "t": "Epimastigotes"
+   },
+   {
+    "k": "B",
+    "t": "Tachyzoites"
+   },
+   {
+    "k": "C",
+    "t": "Bradyzoites"
+   },
+   {
+    "k": "D",
+    "t": "NO"
+   },
+   {
+    "k": "E",
+    "t": "Steatorrhea"
+   },
+   {
+    "k": "F",
+    "t": "Trypomastigote"
+   },
+   {
+    "k": "G",
+    "t": "Promastigote"
+   },
+   {
+    "k": "H",
+    "t": "Band form"
+   },
+   {
+    "k": "I",
+    "t": "Amoeboid form"
+   },
+   {
+    "k": "J",
+    "t": "Thick-walled oocyst"
+   },
+   {
+    "k": "K",
+    "t": "Thin-walled oocyst"
+   },
+   {
+    "k": "L",
+    "t": "Polyamines"
+   },
+   {
+    "k": "M",
+    "t": "Spiramycin"
+   },
+   {
+    "k": "N",
+    "t": "Pyrimethamine + Trisulfapyrimidines"
+   },
+   {
+    "k": "O",
+    "t": "Chloroquine"
+   },
+   {
+    "k": "P",
+    "t": "Ixodes spp."
+   },
+   {
+    "k": "Q",
+    "t": "Merozoite"
+   },
+   {
+    "k": "R",
+    "t": "Gametocyte"
+   },
+   {
+    "k": "S",
+    "t": "Th-1"
+   },
+   {
+    "k": "T",
+    "t": "Th-2"
+   },
+   {
+    "k": "U",
+    "t": "Mouse"
+   },
+   {
+    "k": "V",
+    "t": "Sporozoite"
+   }
+  ],
+  "answer": [
+   "M"
+  ],
+  "explain": "孕婦用 **spiramycin**，減少經胎盤傳給胎兒。",
+  "topics": [
+   "配合題",
+   "孢子蟲"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "k110f-S1",
+  "source": "110 期末考古",
+  "num": 1,
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "（題組・配合 S）考古配合題 1／5：從選項中選出最適合填入空格的答案。\n\n____ can be seen in the older trophozoites of P. vivax.",
+  "options": [
+   {
+    "k": "A",
+    "t": "Epimastigotes"
+   },
+   {
+    "k": "B",
+    "t": "Tachyzoites"
+   },
+   {
+    "k": "C",
+    "t": "Bradyzoites"
+   },
+   {
+    "k": "D",
+    "t": "NO"
+   },
+   {
+    "k": "E",
+    "t": "Steatorrhea"
+   },
+   {
+    "k": "F",
+    "t": "Trypomastigote"
+   },
+   {
+    "k": "G",
+    "t": "Promastigote"
+   },
+   {
+    "k": "H",
+    "t": "Band form"
+   },
+   {
+    "k": "I",
+    "t": "Amoeboid form"
+   },
+   {
+    "k": "J",
+    "t": "Thick-walled oocyst"
+   },
+   {
+    "k": "K",
+    "t": "Thin-walled oocyst"
+   },
+   {
+    "k": "L",
+    "t": "Polyamines"
+   },
+   {
+    "k": "M",
+    "t": "Spiramycin"
+   },
+   {
+    "k": "N",
+    "t": "Pyrimethamine + Trisulfapyrimidines"
+   },
+   {
+    "k": "O",
+    "t": "Chloroquine"
+   },
+   {
+    "k": "P",
+    "t": "Ixodes spp."
+   },
+   {
+    "k": "Q",
+    "t": "Merozoite"
+   },
+   {
+    "k": "R",
+    "t": "Gametocyte"
+   },
+   {
+    "k": "S",
+    "t": "Th-1"
+   },
+   {
+    "k": "T",
+    "t": "Th-2"
+   },
+   {
+    "k": "U",
+    "t": "Mouse"
+   },
+   {
+    "k": "V",
+    "t": "Sporozoite"
+   }
+  ],
+  "answer": [
+   "I"
+  ],
+  "explain": "間日瘧的成熟活動體是**阿米巴狀**；帶狀（band form）是三日瘧。",
+  "topics": [
+   "配合題",
+   "孢子蟲"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "k110f-S2",
+  "source": "110 期末考古",
+  "num": 2,
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "（題組・配合 S）考古配合題 2／5：從選項中選出最適合填入空格的答案。\n\nA tetrad form of a parasite is seen in a patient's RBC and is further diagnosed with babesiosis. The definitive host of the parasite is ____.",
+  "options": [
+   {
+    "k": "A",
+    "t": "Epimastigotes"
+   },
+   {
+    "k": "B",
+    "t": "Tachyzoites"
+   },
+   {
+    "k": "C",
+    "t": "Bradyzoites"
+   },
+   {
+    "k": "D",
+    "t": "NO"
+   },
+   {
+    "k": "E",
+    "t": "Steatorrhea"
+   },
+   {
+    "k": "F",
+    "t": "Trypomastigote"
+   },
+   {
+    "k": "G",
+    "t": "Promastigote"
+   },
+   {
+    "k": "H",
+    "t": "Band form"
+   },
+   {
+    "k": "I",
+    "t": "Amoeboid form"
+   },
+   {
+    "k": "J",
+    "t": "Thick-walled oocyst"
+   },
+   {
+    "k": "K",
+    "t": "Thin-walled oocyst"
+   },
+   {
+    "k": "L",
+    "t": "Polyamines"
+   },
+   {
+    "k": "M",
+    "t": "Spiramycin"
+   },
+   {
+    "k": "N",
+    "t": "Pyrimethamine + Trisulfapyrimidines"
+   },
+   {
+    "k": "O",
+    "t": "Chloroquine"
+   },
+   {
+    "k": "P",
+    "t": "Ixodes spp."
+   },
+   {
+    "k": "Q",
+    "t": "Merozoite"
+   },
+   {
+    "k": "R",
+    "t": "Gametocyte"
+   },
+   {
+    "k": "S",
+    "t": "Th-1"
+   },
+   {
+    "k": "T",
+    "t": "Th-2"
+   },
+   {
+    "k": "U",
+    "t": "Mouse"
+   },
+   {
+    "k": "V",
+    "t": "Sporozoite"
+   }
+  ],
+  "answer": [
+   "P"
+  ],
+  "explain": "有性生殖在**硬蜱 Ixodes** 體內進行，所以硬蜱是最終宿主；鼠類是保蟲宿主。",
+  "topics": [
+   "配合題",
+   "孢子蟲"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "k110f-S3",
+  "source": "110 期末考古",
+  "num": 3,
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "（題組・配合 S）考古配合題 3／5：從選項中選出最適合填入空格的答案。\n\nAbout the malaria life cycle, ____ is released from schizonts.",
+  "options": [
+   {
+    "k": "A",
+    "t": "Epimastigotes"
+   },
+   {
+    "k": "B",
+    "t": "Tachyzoites"
+   },
+   {
+    "k": "C",
+    "t": "Bradyzoites"
+   },
+   {
+    "k": "D",
+    "t": "NO"
+   },
+   {
+    "k": "E",
+    "t": "Steatorrhea"
+   },
+   {
+    "k": "F",
+    "t": "Trypomastigote"
+   },
+   {
+    "k": "G",
+    "t": "Promastigote"
+   },
+   {
+    "k": "H",
+    "t": "Band form"
+   },
+   {
+    "k": "I",
+    "t": "Amoeboid form"
+   },
+   {
+    "k": "J",
+    "t": "Thick-walled oocyst"
+   },
+   {
+    "k": "K",
+    "t": "Thin-walled oocyst"
+   },
+   {
+    "k": "L",
+    "t": "Polyamines"
+   },
+   {
+    "k": "M",
+    "t": "Spiramycin"
+   },
+   {
+    "k": "N",
+    "t": "Pyrimethamine + Trisulfapyrimidines"
+   },
+   {
+    "k": "O",
+    "t": "Chloroquine"
+   },
+   {
+    "k": "P",
+    "t": "Ixodes spp."
+   },
+   {
+    "k": "Q",
+    "t": "Merozoite"
+   },
+   {
+    "k": "R",
+    "t": "Gametocyte"
+   },
+   {
+    "k": "S",
+    "t": "Th-1"
+   },
+   {
+    "k": "T",
+    "t": "Th-2"
+   },
+   {
+    "k": "U",
+    "t": "Mouse"
+   },
+   {
+    "k": "V",
+    "t": "Sporozoite"
+   }
+  ],
+  "answer": [
+   "Q"
+  ],
+  "explain": "裂殖體成熟破裂，釋出 **merozoite**，再侵入其他紅血球。",
+  "topics": [
+   "配合題",
+   "孢子蟲"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "k110f-S4",
+  "source": "110 期末考古",
+  "num": 4,
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "（題組・配合 S）考古配合題 4／5：從選項中選出最適合填入空格的答案。\n\nAbout the malaria life cycle, ____ is the infective stage for mosquitoes.",
+  "options": [
+   {
+    "k": "A",
+    "t": "Epimastigotes"
+   },
+   {
+    "k": "B",
+    "t": "Tachyzoites"
+   },
+   {
+    "k": "C",
+    "t": "Bradyzoites"
+   },
+   {
+    "k": "D",
+    "t": "NO"
+   },
+   {
+    "k": "E",
+    "t": "Steatorrhea"
+   },
+   {
+    "k": "F",
+    "t": "Trypomastigote"
+   },
+   {
+    "k": "G",
+    "t": "Promastigote"
+   },
+   {
+    "k": "H",
+    "t": "Band form"
+   },
+   {
+    "k": "I",
+    "t": "Amoeboid form"
+   },
+   {
+    "k": "J",
+    "t": "Thick-walled oocyst"
+   },
+   {
+    "k": "K",
+    "t": "Thin-walled oocyst"
+   },
+   {
+    "k": "L",
+    "t": "Polyamines"
+   },
+   {
+    "k": "M",
+    "t": "Spiramycin"
+   },
+   {
+    "k": "N",
+    "t": "Pyrimethamine + Trisulfapyrimidines"
+   },
+   {
+    "k": "O",
+    "t": "Chloroquine"
+   },
+   {
+    "k": "P",
+    "t": "Ixodes spp."
+   },
+   {
+    "k": "Q",
+    "t": "Merozoite"
+   },
+   {
+    "k": "R",
+    "t": "Gametocyte"
+   },
+   {
+    "k": "S",
+    "t": "Th-1"
+   },
+   {
+    "k": "T",
+    "t": "Th-2"
+   },
+   {
+    "k": "U",
+    "t": "Mouse"
+   },
+   {
+    "k": "V",
+    "t": "Sporozoite"
+   }
+  ],
+  "answer": [
+   "R"
+  ],
+  "explain": "蚊子吸血吸到 **gametocyte** 才會被感染。",
+  "topics": [
+   "配合題",
+   "孢子蟲"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "k110f-S5",
+  "source": "110 期末考古",
+  "num": 5,
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "（題組・配合 S）考古配合題 5／5：從選項中選出最適合填入空格的答案。\n\nAbout the malaria life cycle, ____ can be found in the salivary gland of Anopheles spp.",
+  "options": [
+   {
+    "k": "A",
+    "t": "Epimastigotes"
+   },
+   {
+    "k": "B",
+    "t": "Tachyzoites"
+   },
+   {
+    "k": "C",
+    "t": "Bradyzoites"
+   },
+   {
+    "k": "D",
+    "t": "NO"
+   },
+   {
+    "k": "E",
+    "t": "Steatorrhea"
+   },
+   {
+    "k": "F",
+    "t": "Trypomastigote"
+   },
+   {
+    "k": "G",
+    "t": "Promastigote"
+   },
+   {
+    "k": "H",
+    "t": "Band form"
+   },
+   {
+    "k": "I",
+    "t": "Amoeboid form"
+   },
+   {
+    "k": "J",
+    "t": "Thick-walled oocyst"
+   },
+   {
+    "k": "K",
+    "t": "Thin-walled oocyst"
+   },
+   {
+    "k": "L",
+    "t": "Polyamines"
+   },
+   {
+    "k": "M",
+    "t": "Spiramycin"
+   },
+   {
+    "k": "N",
+    "t": "Pyrimethamine + Trisulfapyrimidines"
+   },
+   {
+    "k": "O",
+    "t": "Chloroquine"
+   },
+   {
+    "k": "P",
+    "t": "Ixodes spp."
+   },
+   {
+    "k": "Q",
+    "t": "Merozoite"
+   },
+   {
+    "k": "R",
+    "t": "Gametocyte"
+   },
+   {
+    "k": "S",
+    "t": "Th-1"
+   },
+   {
+    "k": "T",
+    "t": "Th-2"
+   },
+   {
+    "k": "U",
+    "t": "Mouse"
+   },
+   {
+    "k": "V",
+    "t": "Sporozoite"
+   }
+  ],
+  "answer": [
+   "V"
+  ],
+  "explain": "**Sporozoite** 在瘧蚊唾腺，叮咬時注入人體，是人的感染期。",
+  "topics": [
+   "配合題",
+   "孢子蟲"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "k110f-T1",
+  "source": "110 期末考古",
+  "num": 1,
+  "chapter": "protozoa-blood",
+  "type": "mcq",
+  "stem": "（題組・配合 T）考古配合題 1／5：從選項中選出最適合填入空格的答案。\n\nWhich morphologic stage of Kinetoplastida parasites can only be seen in the midgut of the vector?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Epimastigotes"
+   },
+   {
+    "k": "B",
+    "t": "Tachyzoites"
+   },
+   {
+    "k": "C",
+    "t": "Bradyzoites"
+   },
+   {
+    "k": "D",
+    "t": "NO"
+   },
+   {
+    "k": "E",
+    "t": "Steatorrhea"
+   },
+   {
+    "k": "F",
+    "t": "Trypomastigote"
+   },
+   {
+    "k": "G",
+    "t": "Promastigote"
+   },
+   {
+    "k": "H",
+    "t": "Band form"
+   },
+   {
+    "k": "I",
+    "t": "Amoeboid form"
+   },
+   {
+    "k": "J",
+    "t": "Thick-walled oocyst"
+   },
+   {
+    "k": "K",
+    "t": "Thin-walled oocyst"
+   },
+   {
+    "k": "L",
+    "t": "Polyamines"
+   },
+   {
+    "k": "M",
+    "t": "Spiramycin"
+   },
+   {
+    "k": "N",
+    "t": "Pyrimethamine + Trisulfapyrimidines"
+   },
+   {
+    "k": "O",
+    "t": "Chloroquine"
+   },
+   {
+    "k": "P",
+    "t": "Ixodes spp."
+   },
+   {
+    "k": "Q",
+    "t": "Merozoite"
+   },
+   {
+    "k": "R",
+    "t": "Gametocyte"
+   },
+   {
+    "k": "S",
+    "t": "Th-1"
+   },
+   {
+    "k": "T",
+    "t": "Th-2"
+   },
+   {
+    "k": "U",
+    "t": "Mouse"
+   },
+   {
+    "k": "V",
+    "t": "Sporozoite"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "考古答案是 **epimastigote**，只在病媒體內出現。⚠️ 非洲錐蟲的 epimastigote 也會在采采蠅唾腺增殖，「只在中腸」並不精確。",
+  "topics": [
+   "配合題",
+   "血液鞭毛蟲"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "k110f-T2",
+  "source": "110 期末考古",
+  "num": 2,
+  "chapter": "protozoa-blood",
+  "type": "mcq",
+  "stem": "（題組・配合 T）考古配合題 2／5：從選項中選出最適合填入空格的答案。\n\nLeishmania likes to infect macrophages. If ____ pathway is activated, NO will be produced to kill the parasite.",
+  "options": [
+   {
+    "k": "A",
+    "t": "Epimastigotes"
+   },
+   {
+    "k": "B",
+    "t": "Tachyzoites"
+   },
+   {
+    "k": "C",
+    "t": "Bradyzoites"
+   },
+   {
+    "k": "D",
+    "t": "NO"
+   },
+   {
+    "k": "E",
+    "t": "Steatorrhea"
+   },
+   {
+    "k": "F",
+    "t": "Trypomastigote"
+   },
+   {
+    "k": "G",
+    "t": "Promastigote"
+   },
+   {
+    "k": "H",
+    "t": "Band form"
+   },
+   {
+    "k": "I",
+    "t": "Amoeboid form"
+   },
+   {
+    "k": "J",
+    "t": "Thick-walled oocyst"
+   },
+   {
+    "k": "K",
+    "t": "Thin-walled oocyst"
+   },
+   {
+    "k": "L",
+    "t": "Polyamines"
+   },
+   {
+    "k": "M",
+    "t": "Spiramycin"
+   },
+   {
+    "k": "N",
+    "t": "Pyrimethamine + Trisulfapyrimidines"
+   },
+   {
+    "k": "O",
+    "t": "Chloroquine"
+   },
+   {
+    "k": "P",
+    "t": "Ixodes spp."
+   },
+   {
+    "k": "Q",
+    "t": "Merozoite"
+   },
+   {
+    "k": "R",
+    "t": "Gametocyte"
+   },
+   {
+    "k": "S",
+    "t": "Th-1"
+   },
+   {
+    "k": "T",
+    "t": "Th-2"
+   },
+   {
+    "k": "U",
+    "t": "Mouse"
+   },
+   {
+    "k": "V",
+    "t": "Sporozoite"
+   }
+  ],
+  "answer": [
+   "S"
+  ],
+  "explain": "**Th-1** 分泌 IFN-γ，讓巨噬細胞產生 NO，殺死原蟲。",
+  "topics": [
+   "配合題",
+   "血液鞭毛蟲"
+  ],
+  "pattern": "配合題",
+  "note": "113 期末也考過同一題。"
+ },
+ {
+  "id": "k110f-T3",
+  "source": "110 期末考古",
+  "num": 3,
+  "chapter": "protozoa-blood",
+  "type": "mcq",
+  "stem": "（題組・配合 T）考古配合題 3／5：從選項中選出最適合填入空格的答案。\n\nLeishmania likes to infect macrophages. If the Th-1 pathway is activated, ____ will be produced to kill the parasite.",
+  "options": [
+   {
+    "k": "A",
+    "t": "Epimastigotes"
+   },
+   {
+    "k": "B",
+    "t": "Tachyzoites"
+   },
+   {
+    "k": "C",
+    "t": "Bradyzoites"
+   },
+   {
+    "k": "D",
+    "t": "NO"
+   },
+   {
+    "k": "E",
+    "t": "Steatorrhea"
+   },
+   {
+    "k": "F",
+    "t": "Trypomastigote"
+   },
+   {
+    "k": "G",
+    "t": "Promastigote"
+   },
+   {
+    "k": "H",
+    "t": "Band form"
+   },
+   {
+    "k": "I",
+    "t": "Amoeboid form"
+   },
+   {
+    "k": "J",
+    "t": "Thick-walled oocyst"
+   },
+   {
+    "k": "K",
+    "t": "Thin-walled oocyst"
+   },
+   {
+    "k": "L",
+    "t": "Polyamines"
+   },
+   {
+    "k": "M",
+    "t": "Spiramycin"
+   },
+   {
+    "k": "N",
+    "t": "Pyrimethamine + Trisulfapyrimidines"
+   },
+   {
+    "k": "O",
+    "t": "Chloroquine"
+   },
+   {
+    "k": "P",
+    "t": "Ixodes spp."
+   },
+   {
+    "k": "Q",
+    "t": "Merozoite"
+   },
+   {
+    "k": "R",
+    "t": "Gametocyte"
+   },
+   {
+    "k": "S",
+    "t": "Th-1"
+   },
+   {
+    "k": "T",
+    "t": "Th-2"
+   },
+   {
+    "k": "U",
+    "t": "Mouse"
+   },
+   {
+    "k": "V",
+    "t": "Sporozoite"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "活化的巨噬細胞用 iNOS 產生 **NO**。",
+  "topics": [
+   "配合題",
+   "血液鞭毛蟲"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "k110f-T4",
+  "source": "110 期末考古",
+  "num": 4,
+  "chapter": "protozoa-blood",
+  "type": "mcq",
+  "stem": "（題組・配合 T）考古配合題 4／5：從選項中選出最適合填入空格的答案。\n\nLeishmania likes to infect macrophages. If ____ pathway is activated, polyamines in the macrophage will keep the parasites alive.",
+  "options": [
+   {
+    "k": "A",
+    "t": "Epimastigotes"
+   },
+   {
+    "k": "B",
+    "t": "Tachyzoites"
+   },
+   {
+    "k": "C",
+    "t": "Bradyzoites"
+   },
+   {
+    "k": "D",
+    "t": "NO"
+   },
+   {
+    "k": "E",
+    "t": "Steatorrhea"
+   },
+   {
+    "k": "F",
+    "t": "Trypomastigote"
+   },
+   {
+    "k": "G",
+    "t": "Promastigote"
+   },
+   {
+    "k": "H",
+    "t": "Band form"
+   },
+   {
+    "k": "I",
+    "t": "Amoeboid form"
+   },
+   {
+    "k": "J",
+    "t": "Thick-walled oocyst"
+   },
+   {
+    "k": "K",
+    "t": "Thin-walled oocyst"
+   },
+   {
+    "k": "L",
+    "t": "Polyamines"
+   },
+   {
+    "k": "M",
+    "t": "Spiramycin"
+   },
+   {
+    "k": "N",
+    "t": "Pyrimethamine + Trisulfapyrimidines"
+   },
+   {
+    "k": "O",
+    "t": "Chloroquine"
+   },
+   {
+    "k": "P",
+    "t": "Ixodes spp."
+   },
+   {
+    "k": "Q",
+    "t": "Merozoite"
+   },
+   {
+    "k": "R",
+    "t": "Gametocyte"
+   },
+   {
+    "k": "S",
+    "t": "Th-1"
+   },
+   {
+    "k": "T",
+    "t": "Th-2"
+   },
+   {
+    "k": "U",
+    "t": "Mouse"
+   },
+   {
+    "k": "V",
+    "t": "Sporozoite"
+   }
+  ],
+  "answer": [
+   "T"
+  ],
+  "explain": "**Th-2** 分泌 IL-4 等，讓巨噬細胞走 arginase，原蟲存活。",
+  "topics": [
+   "配合題",
+   "血液鞭毛蟲"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "k110f-T5",
+  "source": "110 期末考古",
+  "num": 5,
+  "chapter": "protozoa-blood",
+  "type": "mcq",
+  "stem": "（題組・配合 T）考古配合題 5／5：從選項中選出最適合填入空格的答案。\n\nLeishmania likes to infect macrophages. If the Th-2 pathway is activated, ____ in the macrophage will keep the parasites alive.",
+  "options": [
+   {
+    "k": "A",
+    "t": "Epimastigotes"
+   },
+   {
+    "k": "B",
+    "t": "Tachyzoites"
+   },
+   {
+    "k": "C",
+    "t": "Bradyzoites"
+   },
+   {
+    "k": "D",
+    "t": "NO"
+   },
+   {
+    "k": "E",
+    "t": "Steatorrhea"
+   },
+   {
+    "k": "F",
+    "t": "Trypomastigote"
+   },
+   {
+    "k": "G",
+    "t": "Promastigote"
+   },
+   {
+    "k": "H",
+    "t": "Band form"
+   },
+   {
+    "k": "I",
+    "t": "Amoeboid form"
+   },
+   {
+    "k": "J",
+    "t": "Thick-walled oocyst"
+   },
+   {
+    "k": "K",
+    "t": "Thin-walled oocyst"
+   },
+   {
+    "k": "L",
+    "t": "Polyamines"
+   },
+   {
+    "k": "M",
+    "t": "Spiramycin"
+   },
+   {
+    "k": "N",
+    "t": "Pyrimethamine + Trisulfapyrimidines"
+   },
+   {
+    "k": "O",
+    "t": "Chloroquine"
+   },
+   {
+    "k": "P",
+    "t": "Ixodes spp."
+   },
+   {
+    "k": "Q",
+    "t": "Merozoite"
+   },
+   {
+    "k": "R",
+    "t": "Gametocyte"
+   },
+   {
+    "k": "S",
+    "t": "Th-1"
+   },
+   {
+    "k": "T",
+    "t": "Th-2"
+   },
+   {
+    "k": "U",
+    "t": "Mouse"
+   },
+   {
+    "k": "V",
+    "t": "Sporozoite"
+   }
+  ],
+  "answer": [
+   "L"
+  ],
+  "explain": "Arginase 產生的 **polyamines** 供原蟲生長。",
+  "topics": [
+   "配合題",
+   "血液鞭毛蟲"
+  ],
+  "pattern": "配合題"
+ },
+ {
+  "id": "k113-am-U1",
+  "source": "113 考古",
+  "num": 1,
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "（題組・配合 U）考古配合題 1／5：請將節肢動物配對到疾病、寄生蟲或用途。\n\n蚤（Flea）",
+  "options": [
+   {
+    "k": "A",
+    "t": "地方性斑疹傷寒（Endemic typhus）"
+   },
+   {
+    "k": "B",
+    "t": "流行性斑疹傷寒（Epidemic typhus）"
+   },
+   {
+    "k": "C",
+    "t": "叢林型斑疹傷寒（Scrub typhus）"
+   },
+   {
+    "k": "D",
+    "t": "蛆蟲療法（Maggot therapy）"
+   },
+   {
+    "k": "E",
+    "t": "P. westermani"
+   },
+   {
+    "k": "F",
+    "t": "登革熱（Dengue fever）"
+   },
+   {
+    "k": "G",
+    "t": "日本腦炎（Japanese encephalitis）"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "鼠蚤傳**地方性**斑疹傷寒，也傳鼠疫。\n\n三種斑疹傷寒：**蚤＝地方性、蝨＝流行性、蟎＝叢林型**。登革熱是斑蚊、日本腦炎是三斑家蚊。",
+  "topics": [
+   "配合題",
+   "醫學節肢動物"
+  ],
+  "pattern": "配合題",
+  "note": "109、109 醫技期末也考過；多的選項取自 109 年版。"
+ },
+ {
+  "id": "k113-am-U2",
+  "source": "113 考古",
+  "num": 2,
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "（題組・配合 U）考古配合題 2／5：請將節肢動物配對到疾病、寄生蟲或用途。\n\n蝨（Lice）",
+  "options": [
+   {
+    "k": "A",
+    "t": "地方性斑疹傷寒（Endemic typhus）"
+   },
+   {
+    "k": "B",
+    "t": "流行性斑疹傷寒（Epidemic typhus）"
+   },
+   {
+    "k": "C",
+    "t": "叢林型斑疹傷寒（Scrub typhus）"
+   },
+   {
+    "k": "D",
+    "t": "蛆蟲療法（Maggot therapy）"
+   },
+   {
+    "k": "E",
+    "t": "P. westermani"
+   },
+   {
+    "k": "F",
+    "t": "登革熱（Dengue fever）"
+   },
+   {
+    "k": "G",
+    "t": "日本腦炎（Japanese encephalitis）"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "體蝨傳**流行性**斑疹傷寒、戰壕熱、回歸熱。\n\n三種斑疹傷寒：**蚤＝地方性、蝨＝流行性、蟎＝叢林型**。登革熱是斑蚊、日本腦炎是三斑家蚊。",
+  "topics": [
+   "配合題",
+   "醫學節肢動物"
+  ],
+  "pattern": "配合題",
+  "note": "109、109 醫技期末也考過；多的選項取自 109 年版。"
+ },
+ {
+  "id": "k113-am-U3",
+  "source": "113 考古",
+  "num": 3,
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "（題組・配合 U）考古配合題 3／5：請將節肢動物配對到疾病、寄生蟲或用途。\n\n蟎（Mite）",
+  "options": [
+   {
+    "k": "A",
+    "t": "地方性斑疹傷寒（Endemic typhus）"
+   },
+   {
+    "k": "B",
+    "t": "流行性斑疹傷寒（Epidemic typhus）"
+   },
+   {
+    "k": "C",
+    "t": "叢林型斑疹傷寒（Scrub typhus）"
+   },
+   {
+    "k": "D",
+    "t": "蛆蟲療法（Maggot therapy）"
+   },
+   {
+    "k": "E",
+    "t": "P. westermani"
+   },
+   {
+    "k": "F",
+    "t": "登革熱（Dengue fever）"
+   },
+   {
+    "k": "G",
+    "t": "日本腦炎（Japanese encephalitis）"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "恙蟎**幼蟲**傳恙蟲病（叢林型斑疹傷寒）。\n\n三種斑疹傷寒：**蚤＝地方性、蝨＝流行性、蟎＝叢林型**。登革熱是斑蚊、日本腦炎是三斑家蚊。",
+  "topics": [
+   "配合題",
+   "醫學節肢動物"
+  ],
+  "pattern": "配合題",
+  "note": "109、109 醫技期末也考過；多的選項取自 109 年版。"
+ },
+ {
+  "id": "k113-am-U4",
+  "source": "113 考古",
+  "num": 4,
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "（題組・配合 U）考古配合題 4／5：請將節肢動物配對到疾病、寄生蟲或用途。\n\n蠅（Blow fly）",
+  "options": [
+   {
+    "k": "A",
+    "t": "地方性斑疹傷寒（Endemic typhus）"
+   },
+   {
+    "k": "B",
+    "t": "流行性斑疹傷寒（Epidemic typhus）"
+   },
+   {
+    "k": "C",
+    "t": "叢林型斑疹傷寒（Scrub typhus）"
+   },
+   {
+    "k": "D",
+    "t": "蛆蟲療法（Maggot therapy）"
+   },
+   {
+    "k": "E",
+    "t": "P. westermani"
+   },
+   {
+    "k": "F",
+    "t": "登革熱（Dengue fever）"
+   },
+   {
+    "k": "G",
+    "t": "日本腦炎（Japanese encephalitis）"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "用無菌綠頭蒼蠅的蛆清創，只吃壞死組織。\n\n三種斑疹傷寒：**蚤＝地方性、蝨＝流行性、蟎＝叢林型**。登革熱是斑蚊、日本腦炎是三斑家蚊。",
+  "topics": [
+   "配合題",
+   "醫學節肢動物"
+  ],
+  "pattern": "配合題",
+  "note": "109、109 醫技期末也考過；多的選項取自 109 年版。"
+ },
+ {
+  "id": "k113-am-U5",
+  "source": "113 考古",
+  "num": 5,
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "（題組・配合 U）考古配合題 5／5：請將節肢動物配對到疾病、寄生蟲或用途。\n\n蟹（Crab）",
+  "options": [
+   {
+    "k": "A",
+    "t": "地方性斑疹傷寒（Endemic typhus）"
+   },
+   {
+    "k": "B",
+    "t": "流行性斑疹傷寒（Epidemic typhus）"
+   },
+   {
+    "k": "C",
+    "t": "叢林型斑疹傷寒（Scrub typhus）"
+   },
+   {
+    "k": "D",
+    "t": "蛆蟲療法（Maggot therapy）"
+   },
+   {
+    "k": "E",
+    "t": "P. westermani"
+   },
+   {
+    "k": "F",
+    "t": "登革熱（Dengue fever）"
+   },
+   {
+    "k": "G",
+    "t": "日本腦炎（Japanese encephalitis）"
+   }
+  ],
+  "answer": [
+   "E"
+  ],
+  "explain": "蟹、蝲蛄是衛氏肺吸蟲的第二中間宿主。\n\n三種斑疹傷寒：**蚤＝地方性、蝨＝流行性、蟎＝叢林型**。登革熱是斑蚊、日本腦炎是三斑家蚊。",
+  "topics": [
+   "配合題",
+   "醫學節肢動物"
+  ],
+  "pattern": "配合題",
+  "note": "109、109 醫技期末也考過；多的選項取自 109 年版。"
+ },
+ {
+  "id": "k113-ces-f1",
+  "source": "113 考古",
+  "num": 1,
+  "chapter": "cestodes-cyclo",
+  "type": "short",
+  "stem": "（填充題，考古註明「必考」的趣味題）\n\n1. 曾經有一個適合的宿主經過我面前，我沒有寄生……我會對那個宿主說一個字：＿＿＿\n2. Which building is like a tapeworm? ＿＿＿\n3. 有情人終成＿＿＿",
+  "options": [],
+  "answer": [],
+  "answerText": "1. iParasite\n2. 臺北 101（Taipei 101）\n3. 宿主",
+  "explain": "101 一節一節像絛蟲的節片（proglottid）。這幾題 109 年出現時並不是莊老師命題，看過就好。",
+  "topics": [
+   "圓葉目絛蟲"
+  ],
+  "pattern": "簡答題",
+  "note": "109 期末、109 醫技期末也考過。"
+ },
+ {
+  "id": "k113-ces-f4",
+  "source": "113 考古",
+  "num": 4,
+  "chapter": "cestodes-cyclo",
+  "type": "short",
+  "stem": "（填充題）請填入各絛蟲的 infective stage 與 diagnostic stage。\n\n| Parasite | Infective stage | Diagnostic stage |\n|---|---|---|\n| *E. granulosus* | ？ | ？ |\n| *D. caninum* | ？ | － |\n| *T. saginata* | ？ | ？ |\n| *H. diminuta* | ？ | － |\n| *D. latum* | ？ | ？ |\n| *D. mansoni* | ？ | － |\n| *T. solium* | ？ | ？ |\n| *H. nana* | ？ | － |",
+  "options": [],
+  "answer": [],
+  "answerText": "| Parasite | Infective stage | Diagnostic stage |\n|---|---|---|\n| *E. granulosus* | Egg | Hydatid cyst（影像、血清學） |\n| *D. caninum* | Cysticercoid | Egg、GP |\n| *T. saginata* | Cysticercus bovis | Egg、GP |\n| *H. diminuta* | Cysticercoid | Egg、GP |\n| *D. latum* | Plerocercoid | Egg、GP |\n| *D. mansoni* | Procercoid、plerocercoid | 病灶切片找幼蟲 |\n| *T. solium* | Cysticercus cellulosae、egg | Egg、GP；囊尾蚴症看影像找 cysticercus |\n| *H. nana* | Egg、cysticercoid | Egg、GP |",
+  "explain": "有**兩種感染期**的要特別記：\n- *T. solium*：吃囊尾蚴 → 腸道絛蟲症；吃蟲卵 → 囊尾蚴症。\n- *H. nana*：蟲卵或 cysticercoid。\n- *D. mansoni*：procercoid（喝生水）或 plerocercoid（蛙、蛇肉）。",
+  "topics": [
+   "圓葉目絛蟲"
+  ],
+  "pattern": "簡答題",
+  "note": "109 期末考過同樣的表。"
+ },
+ {
+  "id": "k113-ces-f16",
+  "source": "113 考古",
+  "num": 16,
+  "chapter": "cestodes-cyclo",
+  "type": "short",
+  "stem": "（填充題）比較兩種包蟲症的 organ localization：\n\n- Cystic echinococcosis（*E. granulosus*）：＿＿＿\n- Alveolar echinococcosis（*E. multilocularis*）：＿＿＿",
+  "options": [],
+  "answer": [],
+  "answerText": "Cystic：主要在**肝**（約 70%），其次是**肺**（約 20%）\nAlveolar：幾乎都在**肝**（約 98%）",
+  "explain": "原卷答案寫「見老師 PPT 紅框」，沒有附文字，這裡依本站「圓葉目絛蟲」章整理。\n中間宿主也不同：cystic 是羊、牛等有蹄類；alveolar 是齧齒類。",
+  "topics": [
+   "圓葉目絛蟲"
+  ],
+  "pattern": "簡答題",
+  "note": "考古沒有附文字答案，依講義整理。"
+ },
+ {
+  "id": "k109t-f3",
+  "source": "109 醫技期末考古",
+  "num": 3,
+  "chapter": "arthropods",
+  "type": "short",
+  "stem": "（填空題）Please indicate the principal vector of malaria in Taiwan. ＿＿＿",
+  "options": [],
+  "answer": [],
+  "answerText": "**Anopheles minimus**（矮小瘧蚊）",
+  "explain": "台灣的瘧疾在 1965 年根除，當時的主要病媒是矮小瘧蚊。",
+  "topics": [
+   "醫學節肢動物"
+  ],
+  "pattern": "簡答題",
+  "note": "113 Arthropods 考古也有這題。"
+ },
+ {
+  "id": "k109t-f4",
+  "source": "109 醫技期末考古",
+  "num": 4,
+  "chapter": "protozoa-lumen",
+  "type": "short",
+  "stem": "（填空題）The extra-intestinal amebiasis usually occurs in ＿＿＿／＿＿＿ (please indicate two organs).",
+  "options": [],
+  "answer": [],
+  "answerText": "**Liver／lung**（肝／肺）",
+  "explain": "最常見的是**肝膿瘍**（右葉），經門靜脈到肝；也可能穿過橫膈到右下肺。偶爾侵犯腦、皮膚。",
+  "topics": [
+   "阿米巴與腸腔道原蟲"
+  ],
+  "pattern": "簡答題",
+  "note": "113 Arthropods 考古也有這題。"
+ },
+ {
+  "id": "k109t-f8",
+  "source": "109 醫技期末考古",
+  "num": 8,
+  "chapter": "arthropods",
+  "type": "short",
+  "stem": "（填空題）請填完病原體與病媒的對應表。\n\n| Parasites／pathogen | Vectors |\n|---|---|\n| *T. rhodesiense* | ？ |\n| ？ | *Aedes aegypti* |\n| ？ | Kissing bug |\n| ？ | *Culicoides* spp.（庫蠓） |\n| *Plasmodium* spp. | ？ |\n| *Babesia* spp. | ？ |\n| ？ | *Simulium* spp.（black fly） |\n| ？ | Copepod（劍水蚤） |\n| *Leishmania* spp. | ？ |",
+  "options": [],
+  "answer": [],
+  "answerText": "| Parasites／pathogen | Vectors |\n|---|---|\n| *T. rhodesiense* | **Tsetse fly** |\n| **Dengue virus** | *Aedes aegypti* |\n| ***Trypanosoma cruzi*** | Kissing bug |\n| ***Mansonella* spp.** | *Culicoides* spp. |\n| *Plasmodium* spp. | ***Anopheles* spp.** |\n| *Babesia* spp. | **Tick（*Ixodes*）** |\n| ***Onchocerca volvulus*** | *Simulium* spp. |\n| ***D. latum*、*D. mansoni*、*Gnathostoma spinigerum*、*Dracunculus medinensis*** | Copepod |\n| *Leishmania* spp. | **Sand fly** |",
+  "explain": "前五列是 109 醫技期末，後四列是 113 Arthropods 考古的同型題。\n劍水蚤是**中間宿主**，不是叮咬傳播的病媒。",
+  "topics": [
+   "醫學節肢動物"
+  ],
+  "pattern": "簡答題"
+ },
+ {
+  "id": "k109f-f4",
+  "source": "109 期末考古",
+  "num": 4,
+  "chapter": "cestodes-cyclo",
+  "type": "short",
+  "stem": "（填充題）跟狗太親近，容易感染哪些寄生蟲？",
+  "options": [],
+  "answer": [],
+  "answerText": "*Ancylostoma caninum*、*Toxocara canis*、*Echinococcus granulosus*、*Echinococcus multilocularis*、*Dipylidium caninum*",
+  "explain": "- 蟲卵（狗糞）：*T. canis*、兩種 *Echinococcus*\n- 誤食跳蚤：*D. caninum*\n- 幼蟲鑽皮膚：*A. caninum*\n\n考古另外列了狗蚤、蜱等體外寄生蟲。",
+  "topics": [
+   "圓葉目絛蟲"
+  ],
+  "pattern": "簡答題"
+ },
+ {
+  "id": "k113-pz-q1",
+  "source": "113 考古",
+  "num": 1,
+  "chapter": "protozoa-blood",
+  "type": "short",
+  "stem": "（問答題）Please write down the life cycle of Chagas disease (the different forms of the parasite should be clearly specified in your answer).",
+  "options": [],
+  "answer": [],
+  "answerText": "**人體內**：錐鼻蟲吸血時排糞，糞便中的 **metacyclic trypomastigote** 從傷口或黏膜進入 → 在細胞內變成 **amastigote**，二分裂增殖 → 變成 **trypomastigote**，破出細胞進入血流，再感染其他細胞。\n\n**錐鼻蟲內**：吸血攝入 **trypomastigote** → 中腸變成 **epimastigote** 增殖 → 後腸變成 **metacyclic trypomastigote** → 隨糞便排出。",
+  "explain": "關鍵：\n- 美洲錐蟲是**後位傳播**（糞便），不是由口器注入。\n- 在人體內**增殖的是細胞內的 amastigote**，血中的 trypomastigote 不分裂；非洲錐蟲則是在血液中以 trypomastigote 分裂。",
+  "topics": [
+   "血液鞭毛蟲"
+  ],
+  "pattern": "簡答題",
+  "note": "113 Arthropods、109 醫技期末也考過。"
+ },
+ {
+  "id": "k113-pz-q2",
+  "source": "113 考古",
+  "num": 2,
+  "chapter": "protozoa-lumen",
+  "type": "short",
+  "stem": "（問答題）Please compare the morphological differences of Giardia lamblia cyst and trophozoite.",
+  "options": [],
+  "answer": [],
+  "answerText": "| | Cyst | Trophozoite |\n|---|---|---|\n| 大小 | 8–14 μm | 9–21 μm |\n| 核數 | 4（未成熟 2） | 2 |\n| 鞭毛 | 沒有游離鞭毛 | 4 對（8 根） |\n| 形狀 | 橢圓形 | 梨形，腹面有吸盤 |",
+  "explain": "**囊體**是感染期，耐氯；**活動體**附著在小腸上皮，呈落葉般運動。",
+  "topics": [
+   "阿米巴與腸腔道原蟲"
+  ],
+  "pattern": "簡答題"
+ },
+ {
+  "id": "k113-pz-q3",
+  "source": "113 考古",
+  "num": 3,
+  "chapter": "protozoa-spor",
+  "type": "short",
+  "stem": "（問答題）Please write down the sporogonic cycle of Plasmodium falciparum in the vector.",
+  "options": [],
+  "answer": [],
+  "answerText": "雌瘧蚊吸血攝入 **gametocyte** → microgametocyte 出絲（exflagellation）形成 **microgamete**，macrogametocyte 成熟為 **macrogamete** → 受精成 **zygote** → 會動的 **ookinete** 穿過中腸上皮 → 在中腸外壁形成 **oocyst** → 破裂釋出 **sporozoite** → 移到**唾腺**，下次叮咬時注入人體。",
+  "explain": "有性生殖在蚊子體內完成，所以**瘧蚊是最終宿主**，人是中間宿主。",
+  "topics": [
+   "孢子蟲"
+  ],
+  "pattern": "簡答題",
+  "note": "109 期末也考過。"
+ },
+ {
+  "id": "k113-pz-q4",
+  "source": "113 考古",
+  "num": 4,
+  "chapter": "protozoa-blood",
+  "type": "short",
+  "stem": "（問答題）Please write out the life cycle of Trypanosoma gambiense. Please indicate: (A) infective stage for humans and arthropods, respectively; (B) invading stages in the human body; (C) developing stages in the arthropods.",
+  "options": [],
+  "answer": [],
+  "answerText": "(A) 對人：**metacyclic trypomastigote**；對采采蠅：血中的 **trypomastigote**\n(B) **Trypomastigote**，在血液、淋巴液、腦脊髓液中二分裂\n(C) Trypomastigote → **procyclic trypomastigote**（中腸）→ **epimastigote** → **metacyclic trypomastigote**（唾腺）",
+  "explain": "非洲錐蟲是**前位傳播**（唾液），全程都在細胞外，**沒有 amastigote 期**。這兩點和 *T. cruzi* 相反。",
+  "topics": [
+   "血液鞭毛蟲"
+  ],
+  "pattern": "簡答題"
+ },
+ {
+  "id": "k113-arth-q2",
+  "source": "113 考古",
+  "num": 2,
+  "chapter": "protozoa-spor",
+  "type": "short",
+  "stem": "（簡答題）a. Please list three transmission routes of Toxoplasma gondii infection.\nb. Please indicate the different characteristics of retinochoroiditis between congenital toxoplasmosis and toxoplasmosis in healthy non-pregnant people.",
+  "options": [],
+  "answer": [],
+  "answerText": "a. 任三項：①吃到被貓糞污染食物或水中的 **oocyst** ②吃到未煮熟肉裡的 **tissue cyst** ③**母子垂直感染** ④輸血、器官移植\n\nb.\n\n| | Healthy non-pregnant | Congenital |\n|---|---|---|\n| 發病年齡 | 40–60 歲 | 20–30 歲 |\n| 發炎部位 | 單側 | 雙側 |\n| Retinal scar | 無 | 有 |",
+  "explain": "先天性感染出生時可能沒有症狀，到青少年、成年才出現眼部病灶。",
+  "topics": [
+   "孢子蟲"
+  ],
+  "pattern": "簡答題",
+  "note": "109 醫技期末也考過。"
+ },
+ {
+  "id": "k109f-q2",
+  "source": "109 期末考古",
+  "num": 2,
+  "chapter": "protozoa-blood",
+  "type": "short",
+  "stem": "（簡答題）請敘述 Chronic Chagas Disease 嚴重致死的各個流程。",
+  "options": [],
+  "answer": [],
+  "answerText": "感染後約 10 週至數十年進入慢性期，多數沒有症狀，約 20–30% 出現器官病變：\n\n- **心臟**：amastigote 在心肌細胞內形成假囊 → 心肌受損、發炎、間質纖維化 → 心臟肥大、**心律不整、心臟衰竭**（主要死因）\n- **消化道**：破壞腸道肌間神經叢（**Auerbach's／myenteric plexus**）→ 蠕動喪失 → **巨食道症**（無法吞嚥）、**巨結腸症**（無法排便）",
+  "explain": "慢性期血中很難找到蟲，診斷靠**血清學**。",
+  "topics": [
+   "血液鞭毛蟲"
+  ],
+  "pattern": "簡答題"
+ }
+]

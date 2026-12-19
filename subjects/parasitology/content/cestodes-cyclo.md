@@ -176,7 +176,7 @@
 
 ### 單胞絛蟲 _E. granulosus_（cystic echinococcosis，囊型胞蟲症）
 
-- **2–7 mm，所有絛蟲中最小的種類**（比 _H. nana_ 小，但人不是最終宿主）；只有約 **4 節**（頭節、IP、MP、GP；百十四共筆寫四或五個）。頭節 4 吸盤、鉤、額突。
+- **2–7 mm**；**_Echinococcus_ 這一屬是絛蟲界最小**（比 _H. nana_ 小，但人不是最終宿主；多胞絛蟲 1–4 mm 又更小）；只有約 **4 節**（頭節、IP、MP、GP；百十四共筆寫四或五個）。頭節 4 吸盤、鉤、額突。
 - 感染期：**蟲卵**（egg / ova）；寄生在最終宿主**小腸**（small intestine）。
 - 最終宿主：**犬科**（canids）（狗、狐狸等食肉動物）；中間宿主：**偶蹄目**（牛、羊、豬、駱駝）**和人**。老師：馬等奇蹄目也會感染，所以有些表寫「有蹄目」，但人會感染的是**狗–綿羊**這個畜牧循環（牧羊犬吃死羊的包囊）。
 - 生活史：羊吃到蟲卵 → 臟器形成包囊蚴、產生原頭節 → 狗吃含包囊的內臟 → 原頭節在狗小腸翻出、附著 → 成蟲。人吃到蟲卵 → 器官形成包囊蚴（胞蟲症）。**人是偶然中間宿主時危害最大**，而且糞檢驗不出來。
@@ -365,6 +365,25 @@
 | 32             | 最終宿主不包括狗                 | _H. diminuta_                                                  |
 | 34             | 人同時是中間與最終宿主           | _T. solium_                                                    |
 | 36             | _Taenia_ 卵放射紋位置            | 在**胚膜（胎蟲被殼）**（embryophore），不是卵殼                |
+
+## 🧩 配合題必背清單（百十三、109、109 醫技期末都考過同樣三題，範圍是整學期）
+
+| 題目 | 考古答案 | 記法 |
+| --- | --- | --- |
+| **生食豬肉會感染**（6 個） | _T. asiatica_、_T. solium_、_T. gondii_、_S. suihominis_（豬肉孢子蟲）、_T. canis_、_T. spiralis_ | _T. saginata_ 是牛肉，不選 |
+| **會移行到腦**（12 個） | 絛蟲：_D. mansoni_、_T. solium_、_E. granulosus_、_E. multilocularis_；原蟲：_T. gondii_、_T. cruzi_、_P. falciparum_；線蟲：_T. canis_、_T. spiralis_、_A. cantonensis_；吸蟲：_P. westermani_、_S. japonicum_ | 選項沒列但也會：非洲錐蟲、痢疾阿米巴、自由生活阿米巴 |
+| **會自體感染**（6 個） | _C. philippinensis_、_H. nana_、_S. stercoralis_、_E. vermicularis_、_T. solium_、_Cryptosporidium_ | 菲短桿蟯，有隱 |
+
+110 期末的絛蟲配合題：
+
+| 題目 | 答案 |
+| --- | --- |
+| 吃到蟲卵而感染 | _H. nana_、_T. solium_、_E. granulosus_（_E. multilocularis_ 其實也是，當年答案沒列） |
+| 感染期是 cysticercoid | _H. nana_、_H. diminuta_、_D. caninum_ |
+| 感染人不需要中間宿主 | _H. nana_、_T. solium_ |
+| 需要兩個中間宿主 | _D. latum_、_D. mansoni_ |
+| 節肢動物是中間宿主 | _H. nana_、_H. diminuta_、_D. caninum_、_D. latum_、_D. mansoni_ |
+| 養狗容易感染 | _T. canis_、_D. caninum_、_E. granulosus_、_E. multilocularis_（109 年另列 _A. caninum_） |
 
 ## ⚠️ 陷阱整理
 
