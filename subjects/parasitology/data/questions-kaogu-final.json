@@ -4949,5 +4949,54 @@
    "孢子蟲"
   ],
   "pattern": "選正確／單一概念題"
+ },
+ {
+  "id": "k113-pz-f1",
+  "source": "113 考古",
+  "num": 1,
+  "chapter": "protozoa-spor",
+  "type": "short",
+  "stem": "（填充題）Please indicate the two different forms of *Toxoplasma gondii* during acute and chronic infection stages (please indicate the specific name). ＿＿＿／＿＿＿",
+  "options": [],
+  "answer": [],
+  "answerText": "急性期：**Tachyzoite**（速殖子，trophozoite）\n慢性期：**Bradyzoite**（緩殖子，在組織囊體 tissue cyst 裡）",
+  "explain": "記法：tachy- ＝快，急性期在細胞內快速分裂、擴散；brady- ＝慢，慢性期躲在組織囊體裡慢慢分裂，免疫力下降時可再活化。",
+  "topics": [
+   "孢子蟲"
+  ],
+  "pattern": "簡答題"
+ },
+ {
+  "id": "k113-pz-f2",
+  "source": "113 考古",
+  "num": 2,
+  "chapter": "protozoa-blood",
+  "type": "short",
+  "stem": "（填充題）*Leishmania* parasite prefers to infect what kind of cells in human? ＿＿＿",
+  "options": [],
+  "answer": [],
+  "answerText": "**Macrophage**（巨噬細胞）",
+  "explain": "白蛉叮咬時注入 promastigote（前鞭毛體），被巨噬細胞吞噬後轉成 **amastigote**（無鞭毛體），在細胞內繁殖。所以診斷時要在巨噬細胞裡找 amastigote。",
+  "topics": [
+   "血液鞭毛蟲"
+  ],
+  "pattern": "簡答題"
+ },
+ {
+  "id": "k113-pz-f3",
+  "source": "113 考古",
+  "num": 3,
+  "chapter": "protozoa-spor",
+  "type": "short",
+  "stem": "（填充題）請填完下表（第一列為範例）。\n\n| Parasites | Infective stage to humans | Diagnostic stage from infected patients | Does it have autoinfection cycle? |\n|---|---|---|---|\n| *Isospora belli*（範例） | Matured oocyst | Oocyst | No |\n| *Cryptosporidium parvum* | ？ | ？ | ？ |\n| *Toxoplasma gondii* | ？ | ？ | ？ |\n| *Plasmodium vivax* | ？ | ？ | ？ |\n| *Babesia microti* | ？ | ？ | ？ |\n| *Leishmania donovani* | ？ | ？ | ？ |\n| *Trypanosoma gambiense* | ？ | ？ | ？ |\n| *Trypanosoma cruzi* | ？ | ？ | ？ |",
+  "options": [],
+  "answer": [],
+  "answerText": "| Parasites | Infective stage | Diagnostic stage | Autoinfection |\n|---|---|---|---|\n| *Cryptosporidium parvum* | Thick-walled oocyst | Thick-walled oocyst | **Yes** |\n| *Toxoplasma gondii* | Sporulated oocyst、tissue cyst | Tissue cyst | No |\n| *Plasmodium vivax* | Sporozoite | Immature／mature trophozoite、schizont、gametocyte | No |\n| *Babesia microti* | Sporozoite | Trophozoite、merozoite | No |\n| *Leishmania donovani* | Promastigote | Amastigote（in macrophage） | No |\n| *Trypanosoma gambiense* | Metacyclic trypomastigote | Trypomastigote（in blood） | No |\n| *Trypanosoma cruzi* | Metacyclic trypomastigote | Trypomastigote（in blood） | No |",
+  "explain": "- 表中只有**隱孢子蟲**會自體感染：靠的是**薄壁卵囊**（thin-walled oocyst）在腸道內破裂；隨糞便排出、感染別人的是**厚壁卵囊**。\n- 瘧原蟲、巴貝氏蟲都由病媒注入 **sporozoite**，診斷看血片紅血球內的型態。\n- 兩種錐蟲的感染期都是 **metacyclic trypomastigote**；*T. cruzi* 血片找蟲適用急性期，慢性期靠血清學。\n- 弓蟲的表格答案是 tissue cyst，實際上診斷多靠**血清學**（IgM／IgG）。",
+  "topics": [
+   "孢子蟲",
+   "血液鞭毛蟲"
+  ],
+  "pattern": "簡答題"
  }
 ]
