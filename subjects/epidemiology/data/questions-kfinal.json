@@ -10,9 +10,7 @@
     "answer": [],
     "answerText": "RR ≈ 15.25",
     "explain": "世代研究：RR＝暴露組風險 ÷ 未暴露組風險＝(52/2,872) ÷ (6/5,055)＝0.01811 ÷ 0.00119 ≈ **15.25**。\n甲狀腺癌那組的數字（24 例 vs 0 例）是干擾資訊。",
-    "topics": [
-      "RR／IRR"
-    ],
+    "topics": ["RR／IRR"],
     "pattern": "計算題"
   },
   {
@@ -26,9 +24,7 @@
     "answer": [],
     "answerText": "Matched OR = 36 / 8 = 4.5",
     "explain": "配對資料只看**不一致配對**：病例吸菸、對照不吸菸 36 對；病例不吸菸、對照吸菸 8 對 → matched OR＝36 ÷ 8＝**4.5**。\n兩者都吸菸（2 對）、都不吸菸（34 對）的配對不提供資訊。",
-    "topics": [
-      "配對 OR"
-    ],
+    "topics": ["配對 OR"],
     "pattern": "計算題"
   },
   {
@@ -42,9 +38,7 @@
     "answer": [],
     "answerText": "Unmatched OR = (38/42) ÷ (10/70) ≈ 6.333",
     "explain": "把配對拆開：病例 80 人中吸菸 38、不吸菸 42；對照 80 人中吸菸 10、不吸菸 70。\nUnmatched OR＝(38/42) ÷ (10/70)＝0.905 ÷ 0.143 ≈ **6.333**（即 ad/bc＝38×70 ÷ 42×10）。",
-    "topics": [
-      "配對 OR"
-    ],
+    "topics": ["配對 OR"],
     "pattern": "計算題"
   },
   {
@@ -58,9 +52,7 @@
     "answer": [],
     "answerText": "10 / 70 ≈ 0.143",
     "explain": "對照的暴露勝算＝對照中「有暴露 : 沒暴露」＝10 ÷ 70＝**0.143**（考古詳解內文誤打成 0.134）。病例的暴露勝算是 38 ÷ 42＝0.905，兩者相除就是第 3 題的 6.333。",
-    "topics": [
-      "勝算比（OR）"
-    ],
+    "topics": ["勝算比（OR）"],
     "pattern": "填充題"
   },
   {
@@ -74,9 +66,7 @@
     "answer": [],
     "answerText": "PAR = 4.6/1,000 − 1/1,000 = 3.6/1,000",
     "explain": "族群發生率 Risk_pop＝0.45 × 9/1,000 ＋ 0.55 × 1/1,000＝4.6/1,000。\nPAR＝Risk_pop − Risk_Ē＝4.6/1,000 − 1/1,000＝**3.6/1,000**。",
-    "topics": [
-      "AR／PAR"
-    ],
+    "topics": ["AR／PAR"],
     "pattern": "計算題"
   },
   {
@@ -90,9 +80,7 @@
     "answer": [],
     "answerText": "PAR% = 3.6 / 4.6 ≈ 0.783（78.3%）",
     "explain": "PAR%＝(Risk_pop − Risk_Ē) ÷ Risk_pop＝3.6/1,000 ÷ 4.6/1,000 ≈ **0.783**。分母是**族群**發生率，不是吸菸者的發生率。",
-    "topics": [
-      "AR／PAR"
-    ],
+    "topics": ["AR／PAR"],
     "pattern": "計算題"
   },
   {
@@ -106,9 +94,7 @@
     "answer": [],
     "answerText": "AR = 65/2,000 − 20/4,000 = 0.0275",
     "explain": "AR＝Risk_E − Risk_Ē＝0.0325 − 0.005＝**0.0275**（每 1,000 名吸菸者 27.5 例）。",
-    "topics": [
-      "AR／PAR"
-    ],
+    "topics": ["AR／PAR"],
     "pattern": "計算題"
   },
   {
@@ -122,9 +108,7 @@
     "answer": [],
     "answerText": "AR% = 0.0275 / 0.0325 ≈ 84.6%",
     "explain": "AR%＝(Risk_E − Risk_Ē) ÷ Risk_E＝0.0275 ÷ 0.0325 ≈ **84.6%**。\n若問的是族群的 PAR%（吸菸比例 1/3）：Risk_pop＝1/3 × 0.0325 ＋ 2/3 × 0.005＝0.01417 → PAR%＝(0.01417 − 0.005) ÷ 0.01417 ≈ 64.7%。",
-    "topics": [
-      "AR／PAR"
-    ],
+    "topics": ["AR／PAR"],
     "pattern": "計算題"
   },
   {
@@ -156,13 +140,9 @@
         "t": "A proportionate mortality ratio"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "「85% 的病例是吸菸造成的」＝病例中可歸因於暴露的比例 → **attributable risk（%）**（B），回答「去除暴露可以預防多少」。\nRelative risk 是比值（幾倍），不是比例；PMR 是某死因占總死亡的比例。",
-    "topics": [
-      "AR／PAR"
-    ],
+    "topics": ["AR／PAR"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -194,13 +174,9 @@
         "t": "4.20"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "配對表：病例用、對照不用＝6 對（1、5、7、8、11、12）；病例不用、對照用＝2 對（9、10）；兩者都用 2 對、都不用 2 對。\nMatched OR＝6 ÷ 2＝**3.00**（D），在罕見疾病下用來估計 RR。",
-    "topics": [
-      "配對 OR"
-    ],
+    "topics": ["配對 OR"],
     "pattern": "計算題"
   },
   {
@@ -232,13 +208,9 @@
         "t": "4.00"
       }
     ],
-    "answer": [
-      "E"
-    ],
+    "answer": ["E"],
     "explain": "拆開配對：病例 12 人中用 estrogen 8 人、不用 4 人；對照 12 人中用 4 人、不用 8 人。\nUnmatched OR＝(8/4) ÷ (4/8)＝**4.00**（E）。",
-    "topics": [
-      "配對 OR"
-    ],
+    "topics": ["配對 OR"],
     "pattern": "計算題"
   },
   {
@@ -270,13 +242,9 @@
         "t": "There is either no association or a negative association between the factor and the disease"
       }
     ],
-    "answer": [
-      "E"
-    ],
+    "answer": ["E"],
     "explain": "RR＝1：無關聯；RR < 1：負相關（保護）。題目說「≤ 1」，兩種情況都包含 → (E)。\n(A) 只說對 = 1 的情況；(B) 只說對 < 1 的情況。",
-    "topics": [
-      "RR／IRR"
-    ],
+    "topics": ["RR／IRR"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -308,13 +276,9 @@
         "t": "Lowest in the oldest age group"
       }
     ],
-    "answer": [
-      "E"
-    ],
+    "answer": ["E"],
     "explain": "「進入研究**之後**發生」→ 用追蹤的**發生率**算 RR（初次檢查是盛行率，已經生病的人沒有風險）。\n男 ÷ 女：29–34 歲 19.4/0＝∞；35–44 歲 40.0/2.1 ≈ 19.0；45–54 歲 106.5/29.4 ≈ 3.6；55–62 歲 209.1/117.8 ≈ 1.8 → 隨年齡下降，**最老那組最低**（E）。",
-    "topics": [
-      "RR／IRR"
-    ],
+    "topics": ["RR／IRR"],
     "pattern": "判讀題"
   },
   {
@@ -346,13 +310,9 @@
         "t": "The initial examination measures the prevalence of ASHD, whereas the subsequent examinations primarily measure the incidence of ASHD"
       }
     ],
-    "answer": [
-      "E"
-    ],
+    "answer": ["E"],
     "explain": "初次檢查找到的是**本來就有病**的人（盛行率，累積多年），之後每年追蹤找到的才是**新病例**（發生率），所以初次檢查的數字大很多（E）。\n其他選項或許是事實，但解釋不了「初次 vs 追蹤」的差異。",
-    "topics": [
-      "研究設計辨認"
-    ],
+    "topics": ["研究設計辨認"],
     "pattern": "判讀題"
   },
   {
@@ -384,13 +344,9 @@
         "t": "4.85"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "剩下的不一致配對（病例不吸菸、對照吸菸）＝200 − 40 − 35 − 100＝25 對。\nMatched OR＝100 ÷ 25＝**4.00**（D）。",
-    "topics": [
-      "配對 OR"
-    ],
+    "topics": ["配對 OR"],
     "pattern": "計算題"
   },
   {
@@ -418,14 +374,9 @@
         "t": "χ² = 56.29, no association"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "配對資料用 **McNemar 檢定**（只用不一致配對 b、c；連續性校正減 1）：χ²＝(|100 − 25| − 1)² ÷ (100 + 25)＝74² ÷ 125 ≈ **43.81**。\n遠大於 3.84（df＝1、α＝0.05）→ **顯著關聯**（A）。",
-    "topics": [
-      "配對 OR",
-      "範圍外補充"
-    ],
+    "topics": ["配對 OR", "範圍外補充"],
     "pattern": "計算題",
     "note": "McNemar 檢定不在今年 W12 講義裡，屬於統計課內容，會算配對 OR（100 ÷ 25 = 4）即可。"
   },
@@ -458,13 +409,9 @@
         "t": "4.85"
       }
     ],
-    "answer": [
-      "E"
-    ],
+    "answer": ["E"],
     "explain": "拆開配對：病例吸菸 40 ＋ 100＝140、不吸菸 60；對照吸菸 40 ＋ 25＝65、不吸菸 135。\nUnmatched OR＝(140/60) ÷ (65/135)＝(140 × 135) ÷ (60 × 65) ≈ **4.85**（E）。",
-    "topics": [
-      "配對 OR"
-    ],
+    "topics": ["配對 OR"],
     "pattern": "計算題"
   },
   {
@@ -492,13 +439,9 @@
         "t": "Cannot be determined"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "95% CI（0.11–3.01）**包含 1** → p ≥ 0.05，無法拒絕虛無假設 → 沒有顯著關聯（B）。(A)、(C) 都相反。",
-    "topics": [
-      "信賴區間"
-    ],
+    "topics": ["信賴區間"],
     "pattern": "判讀題"
   },
   {
@@ -526,13 +469,9 @@
         "t": "There is no significant dose-response relationship observed between insulin exposure and cardiovascular events."
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "各模型 **P for trend < 0.001**，而且劑量越高 OR 越大（1 → 2 → 3）→ **有顯著的劑量反應關係**，(D) 錯。\n(A) 校正的變項就是研究者認為的干擾因子；(B) 性別是心血管事件的危險因子；(C) 多模型校正＝考慮其他解釋。",
-    "topics": [
-      "信賴區間"
-    ],
+    "topics": ["信賴區間"],
     "pattern": "判讀題"
   },
   {
@@ -560,13 +499,9 @@
         "t": "These trends of average wearing hours per day to the IDC risk were not statistically significant."
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "ILC 10.1–11.5 小時組 OR 0.7（**0.5–1.0**）→ 95% CI **碰到 1**，不算顯著 → (C) 錯。\n(A) 從病例和對照出發＝病例對照；(B) 回頭訪談過去習慣 → 回憶偏差；(D) P for trend 0.801 → 不顯著。",
-    "topics": [
-      "信賴區間"
-    ],
+    "topics": ["信賴區間"],
     "pattern": "判讀題"
   },
   {
@@ -594,13 +529,9 @@
         "t": "Chocolate consumers tended to have significant and evidenced lower risk for these events."
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "(C) 對：每週最多一次組中風 HR 0.54（0.30–0.96）、心衰竭 HR 0.68（0.47–0.97），**95% CI 都不含 1** → 顯著較低。\n(A) 表上是 **HR**（Cox 比例風險模型、存活分析），不是 logistic 的 OR；(B) 所有 P trend（0.38、0.78、0.65、0.30）都 > 0.05 → 沒有顯著趨勢；(D) 其他組的 CI 大多含 1，不能說都顯著。",
-    "topics": [
-      "信賴區間"
-    ],
+    "topics": ["信賴區間"],
     "pattern": "判讀題"
   },
   {
@@ -636,13 +567,9 @@
         "t": "Randomized clinical trial"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "2002 年先做基線檢查與訪談（測暴露），往後追蹤到 2006 年找**新病例**，再和基線因子做關聯 → **前瞻性世代研究**（D）。沒有介入、不是隨機分派。",
-    "topics": [
-      "研究設計辨認"
-    ],
+    "topics": ["研究設計辨認"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -670,13 +597,9 @@
         "t": "For a disease with low prevalence, the OR always overestimates the RR."
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "**罕見疾病假設**：疾病少見時 a + b ≈ b、c + d ≈ d → OR ≈ RR（B）。\n疾病常見時 OR 比 RR **離 1 更遠**（RR > 1 時 OR 更大、RR < 1 時 OR 更小），不是「always underestimate」；罕見時兩者接近，也不能說 always overestimate。",
-    "topics": [
-      "OR 與 RR"
-    ],
+    "topics": ["OR 與 RR"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -704,13 +627,9 @@
         "t": "This measure is an example of attributable risk, which targets prevention."
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "85% 的病例可歸因於吸菸 → **attributable risk（%）**；它回答「去除暴露可以預防多少」→ 目的是**預防**（D）。看因果強度用的是 RR。",
-    "topics": [
-      "AR／PAR"
-    ],
+    "topics": ["AR／PAR"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -746,13 +665,9 @@
         "t": "4.00"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "不一致配對：病例用、對照不用＝6 對（1、5、7、8、11、12）；病例不用、對照用＝3 對（9、10、13）。\nMatched OR＝6 ÷ 3＝**2.00**（C）。",
-    "topics": [
-      "配對 OR"
-    ],
+    "topics": ["配對 OR"],
     "pattern": "計算題"
   },
   {
@@ -780,14 +695,9 @@
         "t": "Case-crossover"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "在一個**已知世代**裡找出追蹤中發生的病例，再**依 index date（時間）配對**抽對照 → **巢式病例對照**（B）。\nCase-cohort 的對照是基線隨機抽的子世代，不依時間配對；case-crossover 是病例自己當對照。",
-    "topics": [
-      "研究設計辨認",
-      "混合研究設計"
-    ],
+    "topics": ["研究設計辨認", "混合研究設計"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -815,14 +725,9 @@
         "t": "A randomized clinical trial"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "從長期追蹤的**族群資料庫（世代）**中找出病例，再從同一資料庫依年齡、性別、**日曆年**配對抽對照，用 logistic regression 算 OR 估 RR → **population-based 巢式病例對照**（B）。",
-    "topics": [
-      "研究設計辨認",
-      "混合研究設計"
-    ],
+    "topics": ["研究設計辨認", "混合研究設計"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -836,9 +741,7 @@
     "answer": [],
     "answerText": "任三項：① 病例與對照來自同一世代，可比較性高；② 暴露在診斷前就記錄，時序確定；③ 避免回憶偏差（檢體／資料不受診斷後變化影響）；④ 只分析被選出的病例與對照，比整個世代都分析省錢、省實驗室成本；⑤ OR 可以解讀成 RR",
     "explain": "講義 p.6「Advantages of embedding a case-control study in a defined cohort」：暴露資訊在診斷前取得、減少回憶偏差、較經濟（大幅減少實驗室負擔）、病例與對照來自同一原始世代所以可比較性較高、OR 可解讀為 RR。",
-    "topics": [
-      "混合研究設計"
-    ],
+    "topics": ["混合研究設計"],
     "pattern": "簡答題"
   },
   {
@@ -870,14 +773,9 @@
         "t": "Cross-sectional study"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "**每個病例當自己的對照**，比較發病前的時段與更早的對照時段（1–3 週前）→ **病例交叉研究**（B）；適合短期暴露（氣溫）與急性結果。",
-    "topics": [
-      "研究設計辨認",
-      "混合研究設計"
-    ],
+    "topics": ["研究設計辨認", "混合研究設計"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -909,13 +807,9 @@
         "t": "1.00 (0.98, 1.02)"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "**正相關**→ OR > 1；**顯著**→ 95% CI 不含 1 → 只有 (A)。\n(B) 含 1；(C) 顯著但是負相關（保護）；(D)、(E) 含 1。",
-    "topics": [
-      "信賴區間"
-    ],
+    "topics": ["信賴區間"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -924,7 +818,7 @@
     "num": 26,
     "chapter": "measure-assoc",
     "type": "mcq",
-    "stem": "A case-control study was conducted to evaluate the effect of passive smoking on lower respiratory tract infections (LRTIs) in children 2–12 years. A total of 150 children with LRTIs and 150 healthy children (matched with cases according to age and sex) were included. There were 70 pairs with both cases and controls without exposure to passive smoking; however, 32 pairs with the cases were exposed to passive smoking, but the controls were not exposed. Calculate the matched odds ratio in this case-control study.",
+    "stem": "A case-control study was conducted to evaluate the effect of passive smoking on lower respiratory tract infections (LRTIs) in children 2–12 years. A total of 150 children with LRTIs and 150 healthy children (matched with cases according to age and sex) were included. There were 70 pairs with both cases and controls without exposure to passive smoking; however, 32 pairs with the cases were exposed to passive smoking, but the controls were not exposed; and 18 pairs with the controls were exposed to passive smoking, but the cases were not exposed. Calculate the matched odds ratio in this case-control study.",
     "options": [
       {
         "k": "A",
@@ -947,15 +841,11 @@
         "t": "3.65"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "Matched OR＝病例暴露、對照未暴露的對數 ÷ 病例未暴露、對照暴露的對數＝32 ÷ 18 ≈ **1.78**（D）。\n題目（百十三還原版）漏了「病例未暴露、對照暴露」的對數；由答案回推是 **18 對**（另 30 對兩者都暴露，70 ＋ 32 ＋ 18 ＋ 30＝150）。",
-    "topics": [
-      "配對 OR"
-    ],
+    "topics": ["配對 OR"],
     "pattern": "計算題",
-    "note": "百十三還原的題目少了一個配對數；依答案 (D)，病例未暴露、對照暴露的配對是 18 對。"
+    "note": "百十三還原的題目少了一個配對數；依答案 (D)，病例未暴露、對照暴露的配對是 18 對，為方便練習故補上。"
   },
   {
     "id": "k114f-39",
@@ -968,9 +858,7 @@
     "answer": [],
     "answerText": "AR% = (120/920 − 100/2000) ÷ (120/920) = (0.130 − 0.050) ÷ 0.130 ≈ 61.667%：吸菸者的冠心病風險中，約 61.7% 可歸因於吸菸。",
     "explain": "Risk_E＝120/920＝0.1304；Risk_Ē＝100/2,000＝0.05。\nAR%＝(0.1304 − 0.05) ÷ 0.1304 ≈ **0.617**。考卷要寫計算過程和中文結論，四捨五入到小數第三位。",
-    "topics": [
-      "AR／PAR"
-    ],
+    "topics": ["AR／PAR"],
     "pattern": "計算題"
   },
   {
@@ -984,9 +872,7 @@
     "answer": [],
     "answerText": "Risk_pop = 220/2920 = 0.075；PAR% = (0.075 − 0.050) ÷ 0.075 ≈ 33.636%：族群中約 33.6% 的冠心病風險可歸因於吸菸。",
     "explain": "族群風險＝(120 ＋ 100) ÷ (920 ＋ 2,000)＝0.0753（也可用 0.1304 × 920/2920 ＋ 0.05 × 2000/2920）。\nPAR%＝(0.0753 − 0.05) ÷ 0.0753 ≈ **0.336**。",
-    "topics": [
-      "AR／PAR"
-    ],
+    "topics": ["AR／PAR"],
     "pattern": "計算題"
   },
   {
@@ -1014,13 +900,9 @@
         "t": "We can only determine a temporal relationship in randomized trials."
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "世代研究**沒有隨機分派**，暴露組與非暴露組可能在其他因子上不同（干擾）→ 結果有不確定性（B）。\n(C) 追蹤長短看疾病潛伏期，不是兩者的差別；(D) 兩者都是從暴露追到結果，**都能**建立時序。",
-    "topics": [
-      "世代研究特性"
-    ],
+    "topics": ["世代研究特性"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -1048,13 +930,9 @@
         "t": "It is relatively inexpensive compared with most other epidemiologic study designs."
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "病例和對照的人數是研究者**自己決定**的，不代表族群 → **不能算發生率或盛行率**（B）；只能算 OR。",
-    "topics": [
-      "病例對照研究特性"
-    ],
+    "topics": ["病例對照研究特性"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -1082,13 +960,9 @@
         "t": "Case-based case-control study"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "每個人只在**同一個時間點**同時測暴露（膽固醇）與疾病（ECG），沒有追蹤 → **橫斷研究**（B）。花一年收案不代表有追蹤。",
-    "topics": [
-      "研究設計辨認"
-    ],
+    "topics": ["研究設計辨認"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -1116,13 +990,9 @@
         "t": "Cross-sectional study"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "分析單位是**國家（群體）**，用的是各國的平均脂肪攝取與乳癌發生率 → **生態研究**（C）。",
-    "topics": [
-      "研究設計辨認"
-    ],
+    "topics": ["研究設計辨認"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -1150,13 +1020,9 @@
         "t": "Selection bias"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "群體層級的關聯不一定在個人層級成立（不知道吃高脂的人是不是得乳癌的人）→ **生態謬誤**（C）。",
-    "topics": [
-      "生態謬誤"
-    ],
+    "topics": ["生態謬誤"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -1180,13 +1046,9 @@
         "t": "Cannot be judged"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "罕見疾病假設：a ≪ b、c ≪ d → RR＝[a/(a+b)] ÷ [c/(c+d)] ≈ (a/b) ÷ (c/d)＝ad/bc＝OR → 正確（A）。",
-    "topics": [
-      "OR 與 RR"
-    ],
+    "topics": ["OR 與 RR"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -1210,14 +1072,9 @@
         "t": "Cannot be judged"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "考古答案 (A)：疾病不罕見時，OR 比 RR **離 1 更遠**，有害暴露（RR > 1）時 OR > RR，所以常說 OR 會「高估」RR。\n⚠️ 嚴格說：保護因子（RR < 1）時 OR 比 RR 更小（往 0 的方向更遠），所以「always overestimate」並不精確；百十三週考古 W12 第 15 題就把「罕見疾病時 OR always overestimates RR」當成錯的選項。",
-    "topics": [
-      "OR 與 RR",
-      "題目有爭議"
-    ],
+    "topics": ["OR 與 RR", "題目有爭議"],
     "pattern": "選正確／單一概念題",
     "note": "考古答案 A；「always」的說法有爭議，見詳解。"
   },
@@ -1246,13 +1103,9 @@
         "t": "PAR (AR for total population)"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "「**族群**中可預防的病例比例」→ **population attributable risk（%）**（D）。RR、OR、HR 都是看關聯強度的比值。",
-    "topics": [
-      "AR／PAR"
-    ],
+    "topics": ["AR／PAR"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -1280,13 +1133,9 @@
         "t": "Cohort study"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "追蹤 15 年，從飲食（暴露）看之後的記憶力衰退（結果）→ **世代研究**（D）。",
-    "topics": [
-      "研究設計辨認"
-    ],
+    "topics": ["研究設計辨認"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -1314,13 +1163,9 @@
         "t": "Ecological study"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "Kaplan-Meier 存活分析＝依暴露（H. pylori 陽性／陰性）分組、**追蹤**到事件發生 → **世代研究**（A）。",
-    "topics": [
-      "研究設計辨認"
-    ],
+    "topics": ["研究設計辨認"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -1348,17 +1193,11 @@
         "t": "病例交叉研究（Case crossover study）"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "表中有 **Events／Person-Years**（事件數／追蹤人年）和 **hazard ratio**，標題寫 **incidence**（新發生），期間是 1987–1998 → 依 BMI（暴露）分組、追蹤到事件發生 → **世代研究**（C）。\n- (A) 病例對照從病例與對照出發回推暴露，算的是 OR，通常沒有追蹤人年。\n- (B) 橫斷研究只有單一時間點，得到的是盛行率，沒有人年。\n- (D) 病例交叉研究只收病例，拿同一個人的不同時段自己比自己。",
-    "topics": [
-      "研究設計辨認"
-    ],
+    "topics": ["研究設計辨認"],
     "pattern": "判讀題",
-    "img": [
-      "figures/questions/k108f-14.webp"
-    ]
+    "img": ["figures/questions/k108f-14.webp"]
   },
   {
     "id": "k108f-15",
@@ -1385,13 +1224,9 @@
         "t": "病例交叉研究（Case crossover study）"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "**同一次掃描**同時得到暴露（骨密度）與結果（冠狀動脈鈣化），沒有追蹤 → **橫斷研究**（B）。",
-    "topics": [
-      "研究設計辨認"
-    ],
+    "topics": ["研究設計辨認"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -1419,13 +1254,9 @@
         "t": "以上皆非"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "橫斷研究暴露和結果同時測量 → **無法建立時序**（C）。\n(A) 成本最高的是世代研究；(B) 用影像測量，不靠回憶。",
-    "topics": [
-      "橫斷研究特徵"
-    ],
+    "topics": ["橫斷研究特徵"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -1457,13 +1288,9 @@
         "t": "時序性（temporal sequence）較清楚"
       }
     ],
-    "answer": [
-      "E"
-    ],
+    "answer": ["E"],
     "explain": "這是巢式病例對照／病例世代的做法。基線檢體在發病前採集 → **時序清楚**是**優點**，不是疑慮（E）。\n其他都是缺點：只測一次、冷凍保存與降解影響測值、因而可能錯誤分組。",
-    "topics": [
-      "混合研究設計"
-    ],
+    "topics": ["混合研究設計"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -1495,14 +1322,9 @@
         "t": "Case-control study"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "從健保**長期追蹤資料庫（世代）**中找病例、從同一資料庫配對抽對照、以 index date 前的處方定義暴露 → **巢式病例對照**（C）；原論文方法就寫 nested case-control。\n原考古答案給 (E)，百十三依原文獻校正為 (C)；廣義來說巢式也是病例對照的一種。",
-    "topics": [
-      "研究設計辨認",
-      "混合研究設計"
-    ],
+    "topics": ["研究設計辨認", "混合研究設計"],
     "pattern": "選正確／單一概念題",
     "note": "原考古答案 (E)，百十三依原論文校正為 (C)。"
   },
@@ -1535,13 +1357,9 @@
         "t": "沒有特別限制，只要是該種疾病個案皆可以"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "選**新發病例（incident cases）**：確保暴露在疾病之前、減少病程影響回憶、避免存活偏差（盛行病例是活得比較久的人）、避免得病後改變行為影響暴露評估（A）。\n原考古答案給 (E)，百十三校正為 (A)。",
-    "topics": [
-      "病例的選擇"
-    ],
+    "topics": ["病例的選擇"],
     "pattern": "選正確／單一概念題",
     "note": "原考古答案 (E)，百十三校正為 (A)。"
   },
@@ -1570,13 +1388,9 @@
         "t": "分析時進行干擾校正（modeling or adjusted）"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "RCT 靠**隨機分派**讓已知與未知干擾因子在兩組平均分布，不一定要做統計校正，題幹也沒提到 adjusted analysis（D）。",
-    "topics": [
-      "RCT 設計"
-    ],
+    "topics": ["RCT 設計"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -1604,15 +1418,9 @@
         "t": "研究者將兩週（前後一週）的污染暴露量取平均，作為每日平均暴露量"
       }
     ],
-    "answer": [
-      "A",
-      "D"
-    ],
+    "answer": ["A", "D"],
     "explain": "這是**病例交叉研究（case-crossover）**：病例自己發病前一天的暴露 vs 同年同月沒發病的日子。\n(A) 錯：應是 case-crossover（雖然它可視為自我配對的病例對照變體）——原考古答案。\n(D) 也錯：case-crossover 比的是特定日的短期暴露差異，前後兩週取平均會把要看的急性波動平滑掉；原論文用的是發病前 0–7 天的 lag 模型。百十三校正認為 (A)、(D) 都可算錯。\n(B) 雙向（bidirectional）對照期可校正長期趨勢；(C) 時間分層控制季節性。",
-    "topics": [
-      "混合研究設計",
-      "題目有爭議"
-    ],
+    "topics": ["混合研究設計", "題目有爭議"],
     "pattern": "選錯誤／否定題",
     "note": "原考古答案 (A)；百十三校正 (A)、(D) 皆可。"
   },
@@ -1641,14 +1449,9 @@
         "t": "Case-based case-control study"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "考古答案 (B)：研究者在 2017–2018 年才回頭分析早已收集完成（1989–2005）的世代資料 → 以「研究開始時追蹤期已經發生」的定義是**回溯性世代**。\n注意：NHS II 本身是前瞻收集的世代，若從資料收集方式看也常被稱為 prospective；考試依考古答案 (B)。",
-    "topics": [
-      "研究設計辨認",
-      "題目有爭議"
-    ],
+    "topics": ["研究設計辨認", "題目有爭議"],
     "pattern": "選正確／單一概念題",
     "note": "考古答案 (B)；NHS II 原本是前瞻收集的世代，此題依「分析時追蹤已完成」判為回溯。"
   },
@@ -1677,14 +1480,9 @@
         "t": "Cross-sectional study"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "從同一世代**隨機抽子世代（random sub-cohort）**當比較組，和追蹤中發生的死亡病例比 → **病例世代研究**（C）。同一個子世代可同時對照全死因與癌症死亡兩種病例。",
-    "topics": [
-      "研究設計辨認",
-      "混合研究設計"
-    ],
+    "topics": ["研究設計辨認", "混合研究設計"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -1716,14 +1514,9 @@
         "t": "Both b and c"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "要推論因果，暴露組與非暴露組除了暴露以外，其他**可能的干擾因子要盡量相似**，否則觀察到的關聯可能是干擾造成的 → D。\n(A) 人數不必相同；(B) 世代研究是依**暴露**分組，不是依有無疾病；(C) 世代研究的族群不一定要代表全體人口。",
-    "topics": [
-      "干擾因子",
-      "世代研究"
-    ],
+    "topics": ["干擾因子", "世代研究"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -1767,15 +1560,9 @@
         "t": "Biologic plausibility"
       }
     ],
-    "answer": [
-      "C",
-      "D"
-    ],
+    "answer": ["C", "D"],
     "explain": "百十三考古組答案是 **C（predictive value）**，理由是它**根本不是因果準則**（PPV、NPV 是篩檢指標），其餘都是課本的因果準則。\n不過若照題意問「最難滿足的準則」，Hill 準則中最難滿足的是 **specificity**（多因子慢性病；見同章考古第 13 題）。所以這裡 C、D 都算對。考試時看清楚：問「**不是準則**」選 predictive value，問「**最難滿足**」選 specificity。",
-    "topics": [
-      "Hill 準則",
-      "題目有爭議"
-    ],
+    "topics": ["Hill 準則", "題目有爭議"],
     "pattern": "選正確／單一概念題",
     "note": "考古組答案 C；依題幹字面（最難滿足）應為 D。"
   },
@@ -1808,13 +1595,9 @@
         "t": "None of the above"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "**A 不充分**：A 單獨不會致病，一定要接著暴露 X。\n**A 不必要**：B＋X 或 C＋X 不需要 A 也能致病。\n→ **既非必要也非充分**（D）。",
-    "topics": [
-      "必要與充分因子"
-    ],
+    "topics": ["必要與充分因子"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -1846,13 +1629,9 @@
         "t": "None of the above"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "「沒有 X 就不會發病」→ **必要**；「只暴露 X 不會發病」，要搭配 A、B 或 C → **不充分**。→ **必要但不充分**（B），和 HIV 之於 AIDS 一樣。",
-    "topics": [
-      "必要與充分因子"
-    ],
+    "topics": ["必要與充分因子"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -1888,13 +1667,9 @@
         "t": "Dose response relationship"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "**Predictive value（預測值）**是篩檢試驗的指標（PPV、NPV），**不是因果準則** → C。時序、一致性、特異性、強度、劑量反應都是準則。",
-    "topics": [
-      "Hill 準則"
-    ],
+    "topics": ["Hill 準則"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -1926,14 +1701,9 @@
         "t": "More information is needed on the strength of association between artificial sweetener use and bladder cancer before any judgment can be made"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "對照組是肥胖相關疾病的病人，他們**比一般人更常用代糖** → 對照組的暴露比例被拉高 → 病例與對照的暴露差距變小 → OR **低估**真正的關聯（B）。這是對照組選擇造成的選樣偏差。",
-    "topics": [
-      "選樣偏差",
-      "病例對照研究"
-    ],
+    "topics": ["選樣偏差", "病例對照研究"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -1961,13 +1731,9 @@
         "t": "Specificity of the association"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "結果和**另一個族群（芬蘭年輕病人）的研究相似** → 不同研究、不同人群得到相同結果 = **replication of the finding**（課本用語，對應 Hill 的 **consistency**）→ C。\nConsistency with other knowledge 是和其他種類的知識（實驗、臨床）相符，對應 coherence。",
-    "topics": [
-      "Hill 準則"
-    ],
+    "topics": ["Hill 準則"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -1995,15 +1761,9 @@
         "t": "Kaplan Meier survival curves and log-rank tests were used to compare groups defined by amount smoked or time since quitting."
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "百十三考古組答案 **C**：國家死亡登記檔（National Death Index）是研究常用的國家資料庫，「研究者難以取得」不是這個研究的限制。\n(A) 世代研究有追蹤漏失；(B) 男女收資料方式不同 → 資料缺漏與回憶偏差。\n⚠️ 考古組把 (D) 和 (A) 一起歸為「追蹤漏失」相關的限制；但 (D) 讀起來只是分析方法的描述，本身也不算限制，這題選項有爭議，記住「國家死亡登記檔不難取得」即可。",
-    "topics": [
-      "研究限制",
-      "世代研究",
-      "題目有爭議"
-    ],
+    "topics": ["研究限制", "世代研究", "題目有爭議"],
     "pattern": "判讀題"
   },
   {
@@ -2031,22 +1791,12 @@
         "t": "A significant difference was found with respect to physical activity estimated by the average slope of the territory in each municipality and average daily distance required by the active population to reach the usual workplace."
       }
     ],
-    "answer": [
-      "A",
-      "B",
-      "C"
-    ],
+    "answer": ["A", "B", "C"],
     "explain": "考古組答案是 **(A)**，但對照原表，**(A)(B)(C) 都錯，只有 (D) 對**，所以這裡選 A、B、C 都算對。判讀方法：看 **95% CI 有沒有包含 1、P 值有沒有 < 0.05**。\n- (A) 錯：飲食與糧食的 7 個變數中，只有 diet score（P = 0.004）和 barley（P = 0.031）顯著，肉、酒、小麥、堅果、起司都不顯著 → 是「大部分**沒有**顯著差異」。\n- (B) 錯：肉類 OR 0.88 方向是負的，但 95% CI 0.79–1.10 **包含 1**、P = 0.538 → **不顯著**。\n- (C) 錯：堅果 OR 1.06（0.18–5.91）、P = 0.408 → 不顯著；顯著變數中 OR 最大的是 **barley 2.16**。平均值差幾倍不等於有顯著差異。\n- (D) 對：平均坡度 OR 1.17（1.10–1.26）、每日通勤距離 OR 1.14（1.07–1.19），P 都是 0.0001。\n這是**生態研究**（以市鎮為單位），就算顯著也不能直接推論到個人。",
-    "topics": [
-      "95% CI 與顯著性",
-      "生態研究",
-      "題目有爭議"
-    ],
+    "topics": ["95% CI 與顯著性", "生態研究", "題目有爭議"],
     "pattern": "選錯誤／否定題",
     "note": "原卷的圖佚失，附圖由同學補上（Pes et al. 2013, Table 2）。(D) 句尾原卷缺字，依論文摘要補齊。三個選項都錯，當題型練習即可，不會出現在模擬考。",
-    "img": [
-      "figures/questions/k113w13-09.webp"
-    ]
+    "img": ["figures/questions/k113w13-09.webp"]
   },
   {
     "id": "k113w13-10",
@@ -2077,13 +1827,9 @@
         "t": "May be incorrect because of more complete ascertainment of pancreatic cancer in non-diabetic persons"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "糖尿病是在**診斷胰臟癌的同時**才檢查的 → 不知道糖尿病是在癌症之前還是之後（胰臟癌本身也可能造成糖尿病）→ **無法建立時序性**（C）。有對照組（B 錯）。",
-    "topics": [
-      "時序性"
-    ],
+    "topics": ["時序性"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -2115,13 +1861,9 @@
         "t": "Both B and C"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "兩組母親除了有無性行為，**其他重要特徵可能不同**（沒有配對或調整）→ 可能是**干擾**（A）。有比較組（存活胎兒的母親），B 錯。",
-    "topics": [
-      "干擾因子"
-    ],
+    "topics": ["干擾因子"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -2153,13 +1895,9 @@
         "t": "Predictive value"
       }
     ],
-    "answer": [
-      "E"
-    ],
+    "answer": ["E"],
     "explain": "**Predictive value 不是因果準則**（篩檢指標）→ E。其他都是課本的因果判斷準則。",
-    "topics": [
-      "Hill 準則"
-    ],
+    "topics": ["Hill 準則"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -2187,13 +1925,9 @@
         "t": "Consistency upon repetition"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "**Specificity**：一個暴露只對應一個疾病。慢性病多因子、多路徑（同一暴露造成多種疾病、同一疾病由多種暴露造成），所以**最難滿足**，也是**最弱的準則**（C）。",
-    "topics": [
-      "Hill 準則"
-    ],
+    "topics": ["Hill 準則"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -2221,13 +1955,9 @@
         "t": "Neither necessary nor sufficient"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "同第 3 題（選項順序不同）：A 要接著 X 才致病 → 不充分；B 或 C 也能致病 → 不必要 → **兩者皆非**（D）。",
-    "topics": [
-      "必要與充分因子"
-    ],
+    "topics": ["必要與充分因子"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -2255,13 +1985,9 @@
         "t": "Neither necessary nor sufficient"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "沒有 X 就不發病 → **必要**；X 單獨不會發病 → **不充分** → C。",
-    "topics": [
-      "必要與充分因子"
-    ],
+    "topics": ["必要與充分因子"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -2289,13 +2015,9 @@
         "t": "Opioid use and congenital disability"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "X 是**必要但不充分** → **HIV 與 AIDS**（AIDS 一定有 HIV；HIV 感染不一定發展成 AIDS）→ A。\n抽菸與肺癌：兩者皆非；致命攻擊與死亡：充分但不必要；鴉片類藥物與先天缺陷：不必要。",
-    "topics": [
-      "必要與充分因子"
-    ],
+    "topics": ["必要與充分因子"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -2327,13 +2049,9 @@
         "t": "None of the above"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "**HIV 是 AIDS 的必要但非充分因子**（C）：AIDS 病人一定感染 HIV；但 HIV 感染不一定發展成 AIDS，還要看宿主狀況、治療等。老師說這是「最常見的題目」。",
-    "topics": [
-      "必要與充分因子"
-    ],
+    "topics": ["必要與充分因子"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -2365,13 +2083,9 @@
         "t": "Biologic plausibility"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "**數百個研究、數十個國家**都觀察到相同關聯 → 不同人群、不同情境重複出現 = **consistency upon repetition**（D）。",
-    "topics": [
-      "Hill 準則"
-    ],
+    "topics": ["Hill 準則"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -2403,13 +2117,9 @@
         "t": "Partial causal"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "由**偏差（選樣偏差）或機率**造成、實際上不存在的關聯 → **artifactual（spurious）**（A）。由干擾因子造成的才是 non-causal。",
-    "topics": [
-      "四種相關性"
-    ],
+    "topics": ["四種相關性"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -2441,14 +2151,9 @@
         "t": "Predictor"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "睡眠**在 T2DM → 生活品質的路徑上**，部分解釋這個關聯 → **mediator（中介因子）**（B）。這就是講義 p.15–16 的例子；老師說去年共筆寫「不會考」但有考、全班錯同一題。種族是 modifier。",
-    "topics": [
-      "中介因子",
-      "四種相關性"
-    ],
+    "topics": ["中介因子", "四種相關性"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -2480,13 +2185,9 @@
         "t": "Coherence"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "依**累積用藥天數**分組，OR 由 0.96 → 0.83 → 0.74，用得越多保護效果越強 → **dose-response（生物梯度）**（B）；保護因子也可以有反向的劑量反應。",
-    "topics": [
-      "Hill 準則"
-    ],
+    "topics": ["Hill 準則"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -2518,17 +2219,11 @@
         "t": "Once the necessary cause has been removed, we can prevent the disease development."
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "**不同圓派代表不同機轉，各自造成「不同」比例的疾病**（講義 p.17），不是相同發生率 → B 錯。\n每個圓派 = 一個充分致因（A）；每個圓派由多塊組成 → 沒有單一組成因子能單獨致病（C）；組成因子之間有生物交互作用（D）；必要因子出現在每個圓派裡，移除它就能預防所有病例（E）。",
-    "topics": [
-      "因果圓派"
-    ],
+    "topics": ["因果圓派"],
     "pattern": "選錯誤／否定題",
-    "img": [
-      "figures/questions/k114f-34.webp"
-    ]
+    "img": ["figures/questions/k114f-34.webp"]
   },
   {
     "id": "k108f-10",
@@ -2555,13 +2250,9 @@
         "t": "Modifying factor"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "「身材愈瘦者越明顯」＝辣椒與記憶力衰退的關聯**強度隨身材不同而改變** → **修飾因子（effect modifier）**（D）。\n(A) 報導沒說瘦的人本身比較容易記憶力衰退；(B) 瘦是讓關聯變強，不是保護；(C) 干擾因子要看校正前後的估計值有沒有改變，報導沒有這個資訊。\n關鍵字：「在某一群人更明顯」→ 修飾因子。",
-    "topics": [
-      "交互作用判讀"
-    ],
+    "topics": ["交互作用判讀"],
     "pattern": "判讀題"
   },
   {
@@ -2575,10 +2266,7 @@
     "answer": [],
     "answerText": "考古答案：(a) 9 特異性；(b) 3 劑量反應；(c) 5 生物合理性；(d) 7 暴露停止；(e) 8 與其他知識一致",
     "explain": "- (a) 考古答案是 **9**（沒有菌卻有潰瘍的人極少）。⚠️ 有爭議：課本把這筆世代資料（10 年前先測到菌，之後才得潰瘍）放在 **1 時序性**。\n- (b) 菌越多越容易有潰瘍 → **3 劑量反應**。\n- (c) 用生物機轉解釋 → **5 生物合理性**。\n- (d) 除掉菌就不復發 → **7 暴露停止**（不要被 after 誤導成時序）。\n- (e) 和既有的歷史、流行資料相符 → **8 與其他知識一致**。\n\n老師今年說 *H. pylori* 這個課本範例**不考**，當作準則配對的練習。",
-    "topics": [
-      "Hill 準則",
-      "題目有爭議"
-    ],
+    "topics": ["Hill 準則", "題目有爭議"],
     "pattern": "簡答題"
   },
   {
@@ -2606,13 +2294,9 @@
         "t": "Biologic plausibility"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "兩個線索：\n- 用 **HR** 呈現關聯的大小 → **strength of the association**。\n- 校正年齡、性別、抽菸、喝酒等 → 排除干擾這種**替代解釋**（consideration of alternate explanations）。\n\n所以選 B。描述裡沒有重複其他研究（A）、沒有停止暴露（C）、也沒有談機轉（D）。",
-    "topics": [
-      "Hill 準則"
-    ],
+    "topics": ["Hill 準則"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -2644,13 +2328,9 @@
         "t": "資訊不足無法判斷"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "沒有控制干擾，結果的方向要看干擾因子怎麼作用，**三種都可能**（D）：\n- **正向干擾** → crude **高估**。\n- **負向干擾** → crude **低估**。\n- 該因子其實和暴露或疾病無關 → 沒有影響。\n\n⚠️ 考古詳解把它說成「鑑別性分組錯誤（differential misclassification）」，那是**資訊偏差**，不是干擾；答案不變。",
-    "topics": [
-      "干擾的方向"
-    ],
+    "topics": ["干擾的方向"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -2682,13 +2362,9 @@
         "t": "資訊不足無法判斷"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "**無差異性錯分 → 趨零偏差**：觀察到的 OR 比真正的 OR 更靠近 1。觀察值 6.0 是被**低估**的結果，所以真正的 OR **大於** 6.0（B）。\n老師 12/18 說：只要識別出是無差異性錯分，就一定是低估。",
-    "topics": [
-      "無差異性錯分"
-    ],
+    "topics": ["無差異性錯分"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -2716,18 +2392,11 @@
         "t": "None of the above"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "改變假設或排除部分樣本後重做分析，看結論穩不穩 → **敏感度分析（sensitivity analysis）**（A）。這裡排除前 4 年的病例，是擔心「已經有酒糟鼻症狀才少喝咖啡」的**反向因果**；結果相近，代表原結論穩健。\n- **分層分析**：依第三因子分層，用來控制干擾或看交互作用。\n- **次群組分析（subgroup）**：比較不同特徵族群的效果是否一致。\n\n⚠️ 今年課程沒教 sensitivity analysis，不進模擬考。",
-    "topics": [
-      "排除替代解釋",
-      "範圍外補充"
-    ],
+    "topics": ["排除替代解釋", "範圍外補充"],
     "pattern": "選正確／單一概念題",
-    "img": [
-      "figures/questions/k108f-26.webp"
-    ]
+    "img": ["figures/questions/k108f-26.webp"]
   },
   {
     "id": "k108f-29",
@@ -2754,13 +2423,9 @@
         "t": "Biologic plausibility"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "引用**機轉研究（mechanism studies）**解釋為什麼不同濃度有不同效果 → **生物合理性（biologic plausibility）**（D）。\n陷阱：句子裡有低濃度、高濃度，容易想到劑量反應，但選項沒有，而且重點是「用機轉解釋」。",
-    "topics": [
-      "Hill 準則"
-    ],
+    "topics": ["Hill 準則"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -2792,13 +2457,9 @@
         "t": "One should not start an observational study if only potential biological mechanisms are available to infer a causal effect."
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "流病的觀察性研究以**族群**為對象，和以個別病人為主的 case report 不同（C）。\n(A) 分派暴露是**實驗性**研究；(B) 暴露的強度、時間點、持續時間都重要；(D) 前半對，但 **regardless of systematic bias** 錯——有偏差時證據力一樣會打折；(E) 有可能的生物機轉就可以提出假說、開始觀察性研究。",
-    "topics": [
-      "世代研究"
-    ],
+    "topics": ["世代研究"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -2830,13 +2491,9 @@
         "t": "Prospective cohort study"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "先找到一群透析病人，比較不同 PM2.5 暴露者後來的**死亡率** → 依**暴露**比較的世代研究。\n2015 年才開始做，暴露和死亡（2000–2013）都已經發生並留下紀錄 → **回溯性世代研究**（D）。\n陷阱：空汙濃度來自測站，但分析單位仍是**每位病人**，不是生態研究。",
-    "topics": [
-      "研究設計辨認"
-    ],
+    "topics": ["研究設計辨認"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -2868,18 +2525,11 @@
         "t": "Diabetes and Physical Inactivity"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "**必要因子＝出現在每一個圓派裡的那一塊**：\n\n| 因子 | 圓派 1 | 圓派 2 | 圓派 3 |\n|---|---|---|---|\n| **Physical inactivity** | ✓ | ✓ | ✓ |\n| Air temperature | ✓ | ✓ | ✗ |\n| Diabetes | ✗ | ✓ | ✓ |\n\n只有**身體活動不足**三個都有 → A。它仍要和同一個圓派的其他因子一起才致病，所以是必要但不充分。",
-    "topics": [
-      "因果圓派",
-      "必要與充分因子"
-    ],
+    "topics": ["因果圓派", "必要與充分因子"],
     "pattern": "判讀題",
-    "img": [
-      "figures/questions/k114f-34.webp"
-    ]
+    "img": ["figures/questions/k114f-34.webp"]
   },
   {
     "id": "new-ma-01",
@@ -2910,13 +2560,9 @@
         "t": "暴露資訊在診斷前就已收集，可減少回憶偏差"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "(D) 是 **case-cohort** 的抽法（基線隨機子世代）。巢式的密度取樣（risk-set sampling）是**依時間配對**、從當時的 risk set 抽，同一人可被抽兩次（講義 p.3）。",
-    "topics": [
-      "混合研究設計"
-    ],
+    "topics": ["混合研究設計"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -2948,14 +2594,9 @@
         "t": "前瞻性世代研究"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "**急性結果＋短期暴露**，每個病例比較發病前的危險期與更早的對照期 → **病例交叉研究**（C）；病例自己當對照，省掉對照族群、可比較性高。限制是回憶偏差與季節等隨時間變動的因子。",
-    "topics": [
-      "研究設計辨認",
-      "混合研究設計"
-    ],
+    "topics": ["研究設計辨認", "混合研究設計"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -2987,13 +2628,9 @@
         "t": "RR = 3.0、AR = 0.06"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "Risk_E＝40/500＝0.08；Risk_Ē＝60/1,500＝0.04。\nRR＝0.08 ÷ 0.04＝**2.0**；AR＝0.08 − 0.04＝**0.04**（A）。(D) 的 2.09 是 OR＝(40×1440)÷(460×60)。",
-    "topics": [
-      "RR／IRR"
-    ],
+    "topics": ["RR／IRR"],
     "pattern": "計算題"
   },
   {
@@ -3025,13 +2662,9 @@
         "t": "80%"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "暴露比例 p＝500/2,000＝0.25；Risk_pop＝0.08 × 0.25 ＋ 0.04 × 0.75＝**0.05**（＝100/2,000）。\nPAR%＝(0.05 − 0.04) ÷ 0.05＝**20%**（B）。對照：AR%＝(0.08 − 0.04) ÷ 0.08＝50%（D）——AR% 的分母是 Risk_E，PAR% 的分母是 Risk_pop。",
-    "topics": [
-      "AR／PAR"
-    ],
+    "topics": ["AR／PAR"],
     "pattern": "計算題"
   },
   {
@@ -3063,13 +2696,9 @@
         "t": "3.00"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "病例暴露勝算＝60/40＝1.5；對照暴露勝算＝80/120＝0.667 → OR＝1.5 ÷ 0.667＝**2.25**（D）。也可用 ad/bc＝(60 × 120) ÷ (80 × 40)。",
-    "topics": [
-      "勝算比（OR）"
-    ],
+    "topics": ["勝算比（OR）"],
     "pattern": "計算題"
   },
   {
@@ -3101,13 +2730,9 @@
         "t": "95% CI 越寬代表精確度越高"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "CI 含 1 → p ≥ 0.05，**不顯著**；區間寬代表**精確度低**（常因樣本小）（B）。(A) 不能說顯著；(E) 剛好相反。",
-    "topics": [
-      "信賴區間"
-    ],
+    "topics": ["信賴區間"],
     "pattern": "判讀題"
   },
   {
@@ -3139,13 +2764,9 @@
         "t": "冠心病在不吸菸者的背景死亡率就很高"
       }
     ],
-    "answer": [
-      "D"
-    ],
+    "answer": ["D"],
     "explain": "肺癌：RR 14.0、AR 130、AR% 93%；冠心病：RR 1.6、AR 256、AR% 38%。去除吸菸可預防的人數看 **AR**：冠心病 256 > 肺癌 130 → (D) 錯。\n重點：**RR 大不代表 AR 大**；冠心病背景死亡率高，所以 AR 大但 AR% 小。",
-    "topics": [
-      "AR／PAR"
-    ],
+    "topics": ["AR／PAR"],
     "pattern": "選錯誤／否定題"
   },
   {
@@ -3177,13 +2798,9 @@
         "t": "PPR 4.00、POR 3.00"
       }
     ],
-    "answer": [
-      "A"
-    ],
+    "answer": ["A"],
     "explain": "PPR＝(100/600) ÷ (25/400)＝0.167 ÷ 0.0625 ≈ **2.67**；POR＝(100/500) ÷ (25/375)＝0.2 ÷ 0.0667＝**3.00**（A）。\n講義 p.34 把這個例子的 PPR 寫成 3.0，其實 3.0 是 prevalence OR；PPR 算法同 RR、解讀不同。",
-    "topics": [
-      "PPR"
-    ],
+    "topics": ["PPR"],
     "pattern": "計算題"
   },
   {
@@ -3215,13 +2832,9 @@
         "t": "對照從醫院病人中選出"
       }
     ],
-    "answer": [
-      "B"
-    ],
+    "answer": ["B"],
     "explain": "OR ≈ RR 的條件是**疾病罕見**（rare disease assumption）（B）；與暴露是否罕見、樣本數大小無關。巢式病例對照（密度取樣）則不需要罕見疾病假設也能把 OR 解讀成 RR。",
-    "topics": [
-      "OR 與 RR"
-    ],
+    "topics": ["OR 與 RR"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -3253,13 +2866,9 @@
         "t": "0.29"
       }
     ],
-    "answer": [
-      "C"
-    ],
+    "answer": ["C"],
     "explain": "IR_E＝26/36,581＝7.11／萬人年；IR_Ē＝14/68,239＝2.05／萬人年 → **IRR＝3.47**（C）。分母是**人時**，所以是 rate ratio 不是 risk ratio。",
-    "topics": [
-      "RR／IRR"
-    ],
+    "topics": ["RR／IRR"],
     "pattern": "計算題"
   }
 ]
