@@ -87,8 +87,8 @@
 | 死亡病例 vs 從同一世代隨機抽出的 717 人                                         | **病例世代**     | 隨機子世代                   |
 | 早產前的氣溫 vs 同一位產婦 1–3 週前的氣溫                                       | **病例交叉**     | 自己當自己的對照             |
 
-- 👉 [直接練「研究設計辨認」考古題](#/s/epidemiology/practice?ch=measure-assoc&topic=研究設計辨認&start=1&n=0)
-- 口訣：**先看單位，再看時間，最後看依什麼分組**。
+- 👉 [「研究設計辨認」練習題](#/s/epidemiology/practice?ch=measure-assoc&topic=研究設計辨認&start=1&n=0)
+- **先看單位，再看時間，最後看依什麼分組**。
 - 看到 **incidence、follow-up、person-years** 先想世代；看到 **prevalence、survey** 先想橫斷；看到 **index date、matched controls within a cohort** 先想巢式。
 
 ## 4. 關聯性的測量：各研究設計用什麼指標 ⭐⭐⭐
