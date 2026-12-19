@@ -1321,9 +1321,43 @@
     "topics": [
       "研究設計辨認"
     ],
-    "pattern": "選正確／單一概念題",
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k108f-14",
+    "source": "108 期末考古",
+    "num": 14,
+    "chapter": "measure-assoc",
+    "type": "mcq",
+    "stem": "表格的分析數據最有可能來自哪種研究設計？（Table 2：ARIC Study, 1987–1998，各 BMI 組發生 MetSyn 各組成的 hazard ratio）",
+    "options": [
+      {
+        "k": "A",
+        "t": "病例對照研究（Case-control study）"
+      },
+      {
+        "k": "B",
+        "t": "橫斷式研究（Cross-sectional study）"
+      },
+      {
+        "k": "C",
+        "t": "世代研究（Cohort study）"
+      },
+      {
+        "k": "D",
+        "t": "病例交叉研究（Case crossover study）"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explain": "表中有 **Events／Person-Years**（事件數／追蹤人年）和 **hazard ratio**，標題寫 **incidence**（新發生），期間是 1987–1998 → 依 BMI（暴露）分組、追蹤到事件發生 → **世代研究**（C）。\n- (A) 病例對照從病例與對照出發回推暴露，算的是 OR，通常沒有追蹤人年。\n- (B) 橫斷研究只有單一時間點，得到的是盛行率，沒有人年。\n- (D) 病例交叉研究只收病例，拿同一個人的不同時段自己比自己。",
+    "topics": [
+      "研究設計辨認"
+    ],
+    "pattern": "判讀題",
     "img": [
-      "figures/questions/k108f-12.webp"
+      "figures/questions/k108f-14.webp"
     ]
   },
   {

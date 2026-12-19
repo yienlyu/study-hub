@@ -936,5 +936,42 @@
    "控制干擾：分析階段"
   ],
   "pattern": "選錯誤／否定題"
+ },
+ {
+  "id": "k108f-13",
+  "source": "108 期末考古",
+  "num": 13,
+  "chapter": "confounding",
+  "type": "mcq",
+  "stem": "針對表格所呈現的數據，以下敘述何者正確？",
+  "options": [
+   {
+    "k": "A",
+    "t": "Elevated triglycerides 與 MetSyn components 有顯著的交互作用"
+   },
+   {
+    "k": "B",
+    "t": "Low HDL-C 與 MetSyn components 有顯著的交互作用"
+   },
+   {
+    "k": "C",
+    "t": "Low HDL-C 與 Elevated WC 有顯著的交互作用"
+   },
+   {
+    "k": "D",
+    "t": "Elevated triglycerides 與 Elevated WC 有顯著的交互作用"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "看 **p-interaction**：Low HDL-C 區是 **0.03（< 0.05，顯著）**，Elevated Triglycerides 區是 0.48（不顯著）→ 選 (C)，(D) 錯。\n- 從 HR 也看得出來：BMI ≥ 30 時，Low HDL-C 的 HR 在 normal WC 是 0.57（0.11–2.97），在 elevated WC 是 1.77（1.39–2.24），BMI 的效應隨腰圍而不同。\n- (A)(B) MetSyn components 是這個研究的**結果**，表中沒有檢定它和別的因子的交互作用。\n⚠️ 嚴格說，Low HDL-C 也是結果；0.03 檢定的是 **BMI × 腰圍（WC）**對「發生 Low HDL-C」的交互作用。(C) 的寫法不夠精確，但四個選項中只有它對應到顯著的 p 值。",
+  "topics": [
+   "交互作用判讀"
+  ],
+  "pattern": "判讀題",
+  "img": [
+   "figures/questions/k108f-13.webp"
+  ]
  }
 ]
