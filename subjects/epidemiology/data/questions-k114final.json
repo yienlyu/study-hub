@@ -41,7 +41,7 @@
   "id": "k114f-28",
   "source": "114 期末考古",
   "num": 28,
-  "chapter": "ecologic-cross",
+  "chapter": "measure-assoc",
   "type": "mcq",
   "stem": "Dr. Chen and his team conducted a study to investigate the association between urban greenspace distribution and mortality risk in Taipei City. They collected the information on greenspaces, all-cause mortality, and socioeconomic characteristics in year 2020 for 456 villages（原文 villagers）. The figure shows the association between greenspace metrics component and mortality stratified by age.（圖：依各里 65 歲以上人口比例分三層）\nGiven the information above, what type of study design is this?",
   "options": [
@@ -71,7 +71,7 @@
   ],
   "explain": "分析單位是**里（群體）**，綠地、死亡率、社經都是里的層級資料（平均、比例、率），沒有個人的暴露與死亡資料 → **生態研究**。這題就是今年講義的費城綠地研究換成台北。\n雖然資料都在 2020 年同一時間收，但橫斷研究要在**個人層級**測量暴露與疾病，所以不是 (C)。",
   "topics": [
-   "研究設計判斷",
+   "研究設計辨認",
    "生態研究"
   ],
   "pattern": "選正確／單一概念題",
@@ -83,7 +83,7 @@
   "id": "k114f-29",
   "source": "114 期末考古",
   "num": 29,
-  "chapter": "ecologic-cross",
+  "chapter": "measure-assoc",
   "type": "mcq",
   "stem": "Dr. Chen and his team conducted a study to investigate the association between urban greenspace distribution and mortality risk in Taipei City. They collected the information on greenspaces, all-cause mortality, and socioeconomic characteristics in year 2020 for 456 villages（原文 villagers）. The figure shows the association between greenspace metrics component and mortality stratified by age.（圖：依各里 65 歲以上人口比例分三層）\nWhich of the following statements best describes the figure above?",
   "options": [
@@ -126,7 +126,7 @@
   "id": "k114f-30",
   "source": "114 期末考古",
   "num": 30,
-  "chapter": "ecologic-cross",
+  "chapter": "measure-assoc",
   "type": "mcq",
   "stem": "Dr. Chen and his team conducted a study to investigate the association between urban greenspace distribution and mortality risk in Taipei City. They collected the information on greenspaces, all-cause mortality, and socioeconomic characteristics in year 2020 for 456 villages（原文 villagers）. The figure shows the association between greenspace metrics component and mortality stratified by age.（圖：依各里 65 歲以上人口比例分三層）\nWhich of the following is the best reason for conducting this type of study design?",
   "options": [
@@ -400,7 +400,7 @@
   "id": "k114f-01",
   "source": "114 期末考古",
   "num": 1,
-  "chapter": "cohort-cc",
+  "chapter": "measure-assoc",
   "type": "mcq",
   "stem": "The investigator plans to study a low-incidence disease with a long induction period and highly prevalent risk factors. Which study design would be the most appropriate?",
   "options": [
@@ -430,7 +430,7 @@
   ],
   "explain": "疾病**發生率低**、**誘導期長** → 世代研究要追蹤非常多人、非常久才等得到病例，不划算；**病例對照**直接從已發病的人出發、回問過去暴露，最適合罕見且潛伏期長的疾病（E）。危險因子很普遍也表示對照組中有足夠的暴露者可以比較。\n(A) 實驗研究不能讓人去暴露危險因子；(B) 病例交叉適合**短暫暴露、急性事件**；(C) 橫斷研究抓到的是盛行病例，罕見疾病抽不到；(D) 世代研究適合**罕見暴露**，不適合罕見疾病。",
   "topics": [
-   "研究設計選擇"
+   "研究設計辨認"
   ],
   "pattern": "選正確／單一概念題"
  },
@@ -438,7 +438,7 @@
   "id": "k114f-03",
   "source": "114 期末考古",
   "num": 3,
-  "chapter": "cohort-cc",
+  "chapter": "measure-assoc",
   "type": "mcq",
   "stem": "A study was conducted to determine the association between low-level lead exposure and intellectual function among young adulthood. Investigators enrolled children at birth and followed them until they were 10 years old. Blood lead levels were obtained at birth and several times thereafter. Children were given development assessments when they reached 10 years of age. What type of study design is this?",
   "options": [
@@ -468,7 +468,7 @@
   ],
   "explain": "**出生時收案**，出生時與之後多次測血鉛（暴露），一路**往後追蹤到 10 歲**才評估發展（結果）——研究開始時確定暴露、往未來追蹤，是**前瞻性（同期）世代研究**（E）。\n(C) 雙向世代要**回溯過去紀錄**再往未來追；(D) 回溯性世代的追蹤期在研究開始前就已經發生；(A) 病例對照從疾病出發；(B) 橫斷研究暴露與結果同時測量。",
   "topics": [
-   "世代研究類型判斷"
+   "研究設計辨認"
   ],
   "pattern": "選正確／單一概念題"
  },

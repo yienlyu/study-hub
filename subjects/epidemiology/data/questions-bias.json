@@ -406,7 +406,7 @@
   "id": "k1151-14-20",
   "source": "1151 週考古",
   "num": 20,
-  "chapter": "ecologic-cross",
+  "chapter": "measure-assoc",
   "type": "mcq",
   "stem": "A study was to explore the relationship between serum selenium level and incidence of cardiovascular disease to select 300 counties in Taiwan. Each county recruited 40-60 years old 500 residents to collect their blood and determine serum selenium level. To assess the correlation between average serums selenium level of residents and incidence of cardiovascular disease of each county.\n\nThe study method of above mention, which of the following is true?",
   "options": [
@@ -436,6 +436,7 @@
   ],
   "explain": "雖然有抽每個人的血，但分析時用的是**每個縣的平均硒濃度**和**每個縣的發生率**，分析單位是縣 → **生態研究**。",
   "topics": [
+   "研究設計辨認",
    "生態研究"
   ],
   "pattern": "選正確／單一概念題"
@@ -444,7 +445,7 @@
   "id": "k1151-14-21",
   "source": "1151 週考古",
   "num": 21,
-  "chapter": "ecologic-cross",
+  "chapter": "measure-assoc",
   "type": "mcq",
   "stem": "A study was to explore the relationship between serum selenium level and incidence of cardiovascular disease to select 300 counties in Taiwan. Each county recruited 40-60 years old 500 residents to collect their blood and determine serum selenium level. To assess the correlation between average serums selenium level of residents and incidence of cardiovascular disease of each county.\n\nWhat is the most important weakness of this kind of study?",
   "options": [

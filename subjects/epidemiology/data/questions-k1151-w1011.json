@@ -228,7 +228,7 @@
   "id": "k1151-11-m1",
   "source": "1151 週考古",
   "num": 1,
-  "chapter": "cohort-cc",
+  "chapter": "measure-assoc",
   "type": "mcq",
   "stem": "配合題：請選出下列描述對應的研究設計。\n\nIn this study, the investigator selects a group of exposed individuals and a group of non-exposed individuals and follows up both groups to compare the incidence of disease in the two groups.",
   "options": [
@@ -274,7 +274,7 @@
   ],
   "explain": "依暴露與否分組、往後追蹤、比較發生率 → 世代研究（有因找果）。",
   "topics": [
-   "研究設計辨識"
+   "研究設計辨認"
   ],
   "pattern": "配合題"
  },
@@ -282,7 +282,7 @@
   "id": "k1151-11-m2",
   "source": "1151 週考古",
   "num": 2,
-  "chapter": "cohort-cc",
+  "chapter": "measure-assoc",
   "type": "mcq",
   "stem": "配合題：請選出下列描述對應的研究設計。\n\nThis study design is useful when the risk factor/exposure is transient. For example, cell phone use or sleep disturbances are transitory occurrences.",
   "options": [
@@ -328,7 +328,7 @@
   ],
   "explain": "暴露短暫、結果急性發作 → case-crossover：只收病例，用同一人事件前的「危險期」與較早的「對照期」比較，自己當自己的對照。",
   "topics": [
-   "研究設計辨識",
+   "研究設計辨認",
    "Case-crossover"
   ],
   "pattern": "配合題"
@@ -337,7 +337,7 @@
   "id": "k1151-11-m3",
   "source": "1151 週考古",
   "num": 3,
-  "chapter": "cohort-cc",
+  "chapter": "measure-assoc",
   "type": "mcq",
   "stem": "配合題：請選出下列描述對應的研究設計。\n\nThis study design is often used when the exposure of interest is difficult or expensive to obtain and when the outcome is rare. Using previously collected data and obtaining additional measurements of exposures from available bio-specimens, the investigator compares the exposure frequencies in cases and controls.",
   "options": [
@@ -383,7 +383,7 @@
   ],
   "explain": "在既有世代裡，等病例發生時，從當時仍在風險中的人抽對照，再拿保存的檢體量暴露 → 巢式病例對照（nested case-control）。省下替整個世代測暴露的花費，又保有前瞻收集資料、時序清楚的優點。",
   "topics": [
-   "研究設計辨識",
+   "研究設計辨認",
    "Nested case-control"
   ],
   "pattern": "配合題"
@@ -392,7 +392,7 @@
   "id": "k1151-11-m4",
   "source": "1151 週考古",
   "num": 4,
-  "chapter": "cohort-cc",
+  "chapter": "measure-assoc",
   "type": "mcq",
   "stem": "配合題：請選出下列描述對應的研究設計。\n\nThis study design is used to identify interactions between the effects of genetic and environmental factors on a disease. This design estimates statistical interactions on the multiplicative scale under the assumption genetic and environmental factors are independent within the population.",
   "options": [
@@ -438,7 +438,7 @@
   ],
   "explain": "只收病例、不收對照，在「基因與環境在族群中彼此獨立」的假設下估計兩者的相乘交互作用 → case-only study。\n⚠️ 今年講義沒有教 case-only study，知道名稱即可。",
   "topics": [
-   "研究設計辨識",
+   "研究設計辨認",
    "範圍外補充"
   ],
   "pattern": "配合題"
@@ -447,7 +447,7 @@
   "id": "k1151-11-m5",
   "source": "1151 週考古",
   "num": 5,
-  "chapter": "cohort-cc",
+  "chapter": "measure-assoc",
   "type": "mcq",
   "stem": "配合題：請選出下列描述對應的研究設計。\n\nA scientist investigated the relationship between metabolic syndrome (MetS) and C-reactive protein (CRP). He recruited all volunteer adult participants who underwent a comprehensive health checkup at a Medical University Hospital in 2010. Cases of MetS were defined according to the NCEP ATP III criteria. Finally, he recruited 300 MetS cases and 700 non-MetS controls in the study. The CRP level was determined in the blood collected at the recruitment. What is the study design used by the scientist?",
   "options": [
@@ -493,7 +493,7 @@
   ],
   "explain": "雖然題目用了 cases／controls 的字眼，但研究者是收一次健檢的所有人，同一時間點判定 MetS 並抽血量 CRP，沒有先依疾病選人再回溯暴露，也沒有追蹤 → 橫斷面研究。陷阱就在用字。",
   "topics": [
-   "研究設計辨識"
+   "研究設計辨認"
   ],
   "pattern": "配合題"
  },
@@ -757,7 +757,7 @@
   "id": "k1151-11-11",
   "source": "1151 週考古",
   "num": 11,
-  "chapter": "cohort-cc",
+  "chapter": "measure-assoc",
   "type": "mcq",
   "stem": "Residents of three villages with three different types of water supply were asked to participate in a survey to identify cholera carriers. Because several cholera deaths had occurred recently, virtually everyone present at the time underwent examination. The proportion of residents in each village who were carriers was computed and compared. What is the proper classification for this study?",
   "options": [
@@ -787,7 +787,7 @@
   ],
   "explain": "一次檢查當時在場的所有人，比較各村的帶原比例（盛行率），沒有追蹤、也沒有依疾病選人 → 橫斷面研究。",
   "topics": [
-   "研究設計辨識"
+   "研究設計辨認"
   ],
   "pattern": "選正確／單一概念題"
  },
@@ -795,7 +795,7 @@
   "id": "k1151-11-12",
   "source": "1151 週考古",
   "num": 12,
-  "chapter": "cohort-cc",
+  "chapter": "measure-assoc",
   "type": "mcq",
   "stem": "Which of the following is a case-control study?",
   "options": [
@@ -825,7 +825,7 @@
   ],
   "explain": "從已知病例與對照組蒐集過去病史，比較兩組暴露的相對頻率 → 病例對照研究的定義。\n\n- (A) 用過去趨勢預測未來，是描述性研究。\n- (B) 整合過去研究，是統合分析。\n- (D) 追蹤戒菸者的癌症發生率，是世代研究。",
   "topics": [
-   "研究設計辨識"
+   "研究設計辨認"
   ],
   "pattern": "選正確／單一概念題"
  },
@@ -833,7 +833,7 @@
   "id": "k1151-11-13",
   "source": "1151 週考古",
   "num": 13,
-  "chapter": "cohort-cc",
+  "chapter": "measure-assoc",
   "type": "mcq",
   "stem": "In a study begun in 1965, a group of 3,000 adults in Baltimore were asked about alcohol consumption. The occurrence of cases of cancer between 1981 and 1995 was studied in this group. This is an example of:",
   "options": [
@@ -863,7 +863,7 @@
   ],
   "explain": "1965 年研究開始時就問暴露，之後再看 1981–1995 年的癌症發生 → 暴露在先、往後追蹤結果，而且起點就是研究開始的時間，是同時性（前瞻性）世代研究。",
   "topics": [
-   "研究設計辨識"
+   "研究設計辨認"
   ],
   "pattern": "選正確／單一概念題"
  },
@@ -871,7 +871,7 @@
   "id": "k1151-11-15",
   "source": "1151 週考古",
   "num": 15,
-  "chapter": "cohort-cc",
+  "chapter": "measure-assoc",
   "type": "mcq",
   "stem": "The physical examination records of the entire incoming freshman class of 1935 at the University of Minnesota were examined in 1977 to see if their recorded height and weight at the time of admission to the university was related to the development of coronary heart disease by 1986. This is an example of:",
   "options": [
@@ -901,7 +901,7 @@
   ],
   "explain": "研究在 1977 年才開始，回頭用 1935 年的入學體檢紀錄當暴露，再看到 1986 年的冠心病 → 用過去紀錄定義世代，是回溯性（非同時性）世代研究。仍然是依暴露分組、比較發生率，不是病例對照。",
   "topics": [
-   "研究設計辨識",
+   "研究設計辨認",
    "回溯性世代研究"
   ],
   "pattern": "選正確／單一概念題"
@@ -948,7 +948,7 @@
   "id": "k1151-11-17",
   "source": "1151 週考古",
   "num": 17,
-  "chapter": "cohort-cc",
+  "chapter": "measure-assoc",
   "type": "mcq",
   "stem": "In which one of the following types of study designs does a subject serve as his own control?",
   "options": [
@@ -978,6 +978,7 @@
   ],
   "explain": "Case-crossover 只收病例，比較同一人在事件前「危險期」與較早「對照期」的暴露，個人自己當自己的對照，年齡、基因等固定特質自動配對。",
   "topics": [
+   "研究設計辨認",
    "Case-crossover"
   ],
   "pattern": "選正確／單一概念題"
@@ -1024,7 +1025,7 @@
   "id": "k1151-11-19",
   "source": "1151 週考古",
   "num": 19,
-  "chapter": "cohort-cc",
+  "chapter": "measure-assoc",
   "type": "mcq",
   "stem": "Which study is the most unlikely to prove the causality?",
   "options": [
@@ -1058,6 +1059,7 @@
   ],
   "explain": "生態研究只有群體層級的暴露與疾病資料，不知道暴露的人是不是就是發病的人，還有生態謬誤，在這些設計中最難推論因果。證據力大致是：試驗 > 世代 > 病例對照 > 橫斷面 > 生態研究。",
   "topics": [
+   "研究設計辨認",
    "研究設計與因果推論"
   ],
   "pattern": "選正確／單一概念題"
@@ -1105,7 +1107,7 @@
   "id": "k1151-11-21",
   "source": "1151 週考古",
   "num": 21,
-  "chapter": "cohort-cc",
+  "chapter": "measure-assoc",
   "type": "mcq",
   "stem": "A research group reported that for a given age-group, incidence rates were consistently higher for all outcomes (non-fatal complications as well as mortality) in subjects with longer compared to those with shorter duration of diabetes. This pattern was most evident in the 60-69-year-old. Incidence of microvascular outcomes was much greater among those with longer duration of diabetes compared to those with shorter duration. Which study design did they use?",
   "options": [
@@ -1131,7 +1133,7 @@
   ],
   "explain": "依暴露（糖尿病病程長短）分組，比較之後各種結果（併發症、死亡）的發生率（incidence），而且同時看多種結果 → 世代研究。病例對照和橫斷面都算不出發生率。",
   "topics": [
-   "研究設計辨識"
+   "研究設計辨認"
   ],
   "pattern": "選正確／單一概念題"
  },
@@ -1174,7 +1176,7 @@
   "id": "k1151-11-23",
   "source": "1151 週考古",
   "num": 23,
-  "chapter": "cohort-cc",
+  "chapter": "measure-assoc",
   "type": "mcq",
   "stem": "一項研究持續觀察 1,400 名無肺癌者 5 年，其中 700 名抽菸者有 70 位罹患肺癌，另 700 名不抽菸者中有 26 位罹患肺癌。這屬於下列哪一種研究法？",
   "options": [
@@ -1200,7 +1202,7 @@
   ],
   "explain": "從沒有病的人出發、依暴露（抽菸）分組、往後追蹤 5 年看誰發病 → 前瞻性世代研究。",
   "topics": [
-   "研究設計辨識"
+   "研究設計辨認"
   ],
   "pattern": "選正確／單一概念題"
  },
@@ -1208,7 +1210,7 @@
   "id": "k1151-11-24",
   "source": "1151 週考古",
   "num": 24,
-  "chapter": "cohort-cc",
+  "chapter": "measure-assoc",
   "type": "mcq",
   "stem": "承上題，根據資訊以及研究設計，何者為估計抽菸與肺癌最適合的關聯性指標？",
   "options": [

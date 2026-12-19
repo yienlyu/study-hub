@@ -785,6 +785,7 @@
     ],
     "explain": "在一個**已知世代**裡找出追蹤中發生的病例，再**依 index date（時間）配對**抽對照 → **巢式病例對照**（B）。\nCase-cohort 的對照是基線隨機抽的子世代，不依時間配對；case-crossover 是病例自己當對照。",
     "topics": [
+      "研究設計辨認",
       "混合研究設計"
     ],
     "pattern": "選正確／單一概念題"
@@ -819,6 +820,7 @@
     ],
     "explain": "從長期追蹤的**族群資料庫（世代）**中找出病例，再從同一資料庫依年齡、性別、**日曆年**配對抽對照，用 logistic regression 算 OR 估 RR → **population-based 巢式病例對照**（B）。",
     "topics": [
+      "研究設計辨認",
       "混合研究設計"
     ],
     "pattern": "選正確／單一概念題"
@@ -873,6 +875,7 @@
     ],
     "explain": "**每個病例當自己的對照**，比較發病前的時段與更早的對照時段（1–3 週前）→ **病例交叉研究**（B）；適合短期暴露（氣溫）與急性結果。",
     "topics": [
+      "研究設計辨認",
       "混合研究設計"
     ],
     "pattern": "選正確／單一概念題"
@@ -1058,7 +1061,7 @@
     "id": "k108f-03",
     "source": "108 期末考古",
     "num": 3,
-    "chapter": "ecologic-cross",
+    "chapter": "measure-assoc",
     "type": "mcq",
     "stem": "We surveyed a population in 2016–2017. For each participant, we determined serum cholesterol level (the exposure) and performed an ECG examination for evidence of CHD (the disease). What is the proper classification of this study?",
     "options": [
@@ -1092,7 +1095,7 @@
     "id": "k108f-04",
     "source": "108 期末考古",
     "num": 4,
-    "chapter": "ecologic-cross",
+    "chapter": "measure-assoc",
     "type": "mcq",
     "stem": "（題組 4–5）A study result describes the relationship between breast cancer incidence and average dietary fat consumption in each country. What kind of study design is it?",
     "options": [
@@ -1126,7 +1129,7 @@
     "id": "k108f-05",
     "source": "108 期末考古",
     "num": 5,
-    "chapter": "ecologic-cross",
+    "chapter": "measure-assoc",
     "type": "mcq",
     "stem": "（題組 4–5）A study describes the relationship between breast cancer incidence and average dietary fat consumption in each country. What problem may you have in interpreting the study findings?",
     "options": [
@@ -1256,7 +1259,7 @@
     "id": "k108f-09",
     "source": "108 期末考古",
     "num": 9,
-    "chapter": "cohort-cc",
+    "chapter": "measure-assoc",
     "type": "mcq",
     "stem": "根據《鏡報》報導，一項研究觀察十五年間中國大陸 4,582 名 55 歲以上的成年人，探討飲食習慣和記憶力之間的關係。飲食習慣包括辣椒（新鮮或乾燥）。結果顯示每天吃超過 50 g 辣椒的人，記憶力衰退和認知能力變差的機率是常人的 2 倍，而且身材愈瘦者越明顯（皆達統計顯著）。本研究屬於哪一種流行病學研究設計？",
     "options": [
@@ -1290,7 +1293,7 @@
     "id": "k108f-12",
     "source": "108 期末考古",
     "num": 12,
-    "chapter": "cohort-cc",
+    "chapter": "measure-assoc",
     "type": "mcq",
     "stem": "A figure showed the results of a Kaplan-Meier survival analysis on 1,526 Japanese patients by H. pylori-positive vs. negative. What is the proper classification of study design?",
     "options": [
@@ -1327,7 +1330,7 @@
     "id": "k108f-15",
     "source": "108 期末考古",
     "num": 15,
-    "chapter": "ecologic-cross",
+    "chapter": "measure-assoc",
     "type": "mcq",
     "stem": "哥本哈根一般人口研究的參與者進行了多探測器電腦斷層掃描，在同一次掃描中評估胸廓的骨礦物質密度和是否有冠狀動脈鈣化，目的是評估大樣本男性和女性的胸廓骨礦物質密度與冠狀動脈鈣化之間的潛在相關性。此研究最可能為哪種研究設計？",
     "options": [
@@ -1361,7 +1364,7 @@
     "id": "k108f-16",
     "source": "108 期末考古",
     "num": 16,
-    "chapter": "ecologic-cross",
+    "chapter": "measure-assoc",
     "type": "mcq",
     "stem": "承上題（哥本哈根研究：同一次電腦斷層同時評估胸廓骨礦物質密度與冠狀動脈鈣化），以下哪一個敘述是正確的？",
     "options": [
@@ -1463,6 +1466,7 @@
     ],
     "explain": "從健保**長期追蹤資料庫（世代）**中找病例、從同一資料庫配對抽對照、以 index date 前的處方定義暴露 → **巢式病例對照**（C）；原論文方法就寫 nested case-control。\n原考古答案給 (E)，百十三依原文獻校正為 (C)；廣義來說巢式也是病例對照的一種。",
     "topics": [
+      "研究設計辨認",
       "混合研究設計"
     ],
     "pattern": "選正確／單一概念題",
@@ -1582,7 +1586,7 @@
     "id": "k108f-27",
     "source": "108 期末考古",
     "num": 27,
-    "chapter": "cohort-cc",
+    "chapter": "measure-assoc",
     "type": "mcq",
     "stem": "Li et al. (2018) analyzed 82,737 women in the Nurses' Health Study II, a cohort established in 1989 with biennial follow-up surveys between 1991 and 2005; all analyses took place between June 2017 and June 2018. During 1,120,051 person-years of follow-up, 4,945 incident cases of rosacea were identified, and an inverse association between caffeine intake and rosacea was found. What was the study design?",
     "options": [
@@ -1644,6 +1648,7 @@
     ],
     "explain": "從同一世代**隨機抽子世代（random sub-cohort）**當比較組，和追蹤中發生的死亡病例比 → **病例世代研究**（C）。同一個子世代可同時對照全死因與癌症死亡兩種病例。",
     "topics": [
+      "研究設計辨認",
       "混合研究設計"
     ],
     "pattern": "選正確／單一概念題"
@@ -2561,6 +2566,7 @@
     ],
     "explain": "**急性結果＋短期暴露**，每個病例比較發病前的危險期與更早的對照期 → **病例交叉研究**（C）；病例自己當對照，省掉對照族群、可比較性高。限制是回憶偏差與季節等隨時間變動的因子。",
     "topics": [
+      "研究設計辨認",
       "混合研究設計"
     ],
     "pattern": "選正確／單一概念題"
