@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 630" role="img" aria-label="研究設計判斷決策樹。第一問分析單位是群體還是個人，群體是生態研究。第二問研究者有沒有介入並隨機分派，有就是隨機臨床試驗。第三問暴露和疾病是不是同一時間量、沒有追蹤，是就是橫斷研究。第四問一開始依什麼選人，依暴露是世代研究，研究開始時還沒發病是前瞻性，暴露和疾病都已發生是回溯性。依有病沒病選人則進第五問，對照從哪裡來：另外找沒病的人是傳統病例對照，同一世代中病例發生當時還沒發病的人是巢式病例對照，同一世代基線隨機抽的子世代是病例世代，病例自己的另一段時間是病例交叉。">
+<defs><marker id="design-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="design-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="design-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="design-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="design-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">從上往下問，答到哪裡就停在哪裡</text>
+<g class="hot" data-tip="反過來也要小心：空汙濃度來自測站，但結果是&lt;b&gt;每位病人&lt;/b&gt;各自的，就不是生態研究。" data-label="① 分析單位是群體還是個人？"><rect x="14" y="34" width="330" height="62" rx="10" class="bx"/><text x="179" y="62.075" text-anchor="middle" class="tb" style="font-size:14.5px">① 分析單位是群體還是個人？</text><text x="179" y="78.075" text-anchor="middle" class="ts" style="font-size:12px">看「一筆資料」是一個人，還是一個縣市</text></g>
+<path d="M346 65 L449 65" class="ln" marker-end="url(#design-fk)"/>
+<text x="398" y="57" text-anchor="middle" class="tb">群體</text>
+<g class="hot" data-tip="就算每個人都有抽血，分析時用的是&lt;b&gt;各縣平均值&lt;/b&gt;，仍然是生態研究。" data-label="生態研究 ecologic"><rect x="452" y="34" width="314" height="62" rx="10" class="bw"/><text x="609" y="62.075" text-anchor="middle" class="tb" style="font-size:14.5px">生態研究 ecologic</text><text x="609" y="78.075" text-anchor="middle" class="ts" style="font-size:12px">線索：各國、各縣市、各里的平均值或率</text></g>
+<g class="hot" data-tip="「隨機&lt;b&gt;抽樣&lt;/b&gt;」不是「隨機&lt;b&gt;分派&lt;/b&gt;」。有介入但沒有隨機分派，是非隨機試驗（類實驗），不能叫 RCT。" data-label="② 研究者有沒有介入、隨機分派？"><rect x="14" y="126" width="330" height="62" rx="10" class="bx"/><text x="179" y="154.075" text-anchor="middle" class="tb" style="font-size:14.5px">② 研究者有沒有介入、隨機分派？</text><text x="179" y="170.075" text-anchor="middle" class="ts" style="font-size:12px">暴露是研究者給的，還是本來就有的</text></g>
+<path d="M346 157 L449 157" class="ln" marker-end="url(#design-fk)"/>
+<text x="398" y="149" text-anchor="middle" class="tb">有</text>
+<g class="hot" data-tip="研究者決定誰接受哪種處置。" data-label="隨機臨床試驗 RCT"><rect x="452" y="126" width="314" height="62" rx="10" class="bg"/><text x="609" y="154.075" text-anchor="middle" class="tb" style="font-size:14.5px">隨機臨床試驗 RCT</text><text x="609" y="170.075" text-anchor="middle" class="ts" style="font-size:12px">線索：randomly assigned、安慰劑、盲性</text></g>
+<g class="hot" data-tip="花一年收案&lt;b&gt;不代表有追蹤&lt;/b&gt;；每個人只量一次就是橫斷。" data-label="③ 暴露和疾病是同一時間量的嗎？"><rect x="14" y="218" width="330" height="62" rx="10" class="bx"/><text x="179" y="246.075" text-anchor="middle" class="tb" style="font-size:14.5px">③ 暴露和疾病是同一時間量的嗎？</text><text x="179" y="262.075" text-anchor="middle" class="ts" style="font-size:12px">有沒有追蹤？有沒有先依疾病選人？</text></g>
+<path d="M346 249 L449 249" class="ln" marker-end="url(#design-fk)"/>
+<text x="398" y="241" text-anchor="middle" class="tb">同時</text>
+<g class="hot" data-tip="收所有人、當場同時量暴露和疾病，得到盛行率。題目寫了 cases／controls 也一樣。" data-label="橫斷研究 cross-sectional"><rect x="452" y="218" width="314" height="62" rx="10" class="bp"/><text x="609" y="246.075" text-anchor="middle" class="tb" style="font-size:14.5px">橫斷研究 cross-sectional</text><text x="609" y="262.075" text-anchor="middle" class="ts" style="font-size:12px">線索：survey、prevalence、同一次健檢</text></g>
+<path d="M179 96 L179 123" class="ln" marker-end="url(#design-fk)"/>
+<text x="191" y="113.5" class="tb">個人</text>
+<path d="M179 188 L179 215" class="ln" marker-end="url(#design-fk)"/>
+<text x="191" y="205.5" class="tb">沒有 → 觀察性研究</text>
+<path d="M179 280 L179 307" class="ln" marker-end="url(#design-fk)"/>
+<text x="191" y="297.5" class="tb">不同時間</text>
+<g class="hot" data-tip="回溯性世代和病例對照&lt;b&gt;都用過去的資料&lt;/b&gt;，差別只在一開始依&lt;b&gt;暴露&lt;/b&gt;還是依&lt;b&gt;疾病&lt;/b&gt;分組。" data-label="④ 一開始依什麼選人、分組？"><rect x="14" y="310" width="330" height="112" rx="10" class="bx"/><text x="179" y="355.075" text-anchor="middle" class="tb" style="font-size:14.5px">④ 一開始依什麼選人、分組？</text><text x="179" y="371.075" text-anchor="middle" class="ts" style="font-size:12px">這一步最關鍵：</text><text x="179" y="387.075" text-anchor="middle" class="ts" style="font-size:12px">不要看資料是新是舊，要看從誰出發</text></g>
+<path d="M346 366 L449 366" class="lv" marker-end="url(#design-fv)"/>
+<text x="398" y="358" text-anchor="middle" class="tb">依暴露</text>
+<rect x="452" y="310" width="314" height="112" rx="12" class="bv"/>
+<text x="609" y="332" text-anchor="middle" class="tb" style="font-size:14.5px;">世代研究 cohort</text>
+<text x="609" y="350" text-anchor="middle" class="ts" style="font-size:12px;">再問：研究開始時，疾病發生了沒？</text>
+<g class="hot" data-tip="線索：follow-up、incidence、person-years，先量暴露再等疾病發生。" data-label="還沒 → 前瞻性"><rect x="460" y="360" width="146" height="54" rx="10" class="bx"/><text x="533" y="383.55" text-anchor="middle" class="tb" style="font-size:13px">還沒 → 前瞻性</text><text x="533" y="399.55" text-anchor="middle" class="ts" style="font-size:12px">往未來追蹤</text></g>
+<g class="hot" data-tip="用舊紀錄確定暴露，仍然依暴露比較&lt;b&gt;發生率&lt;/b&gt;。" data-label="已發生 → 回溯性"><rect x="612" y="360" width="146" height="54" rx="10" class="bx"/><text x="685" y="383.55" text-anchor="middle" class="tb" style="font-size:13px">已發生 → 回溯性</text><text x="685" y="399.55" text-anchor="middle" class="ts" style="font-size:12px">調閱舊紀錄</text></g>
+<path d="M179 422 L179 449" class="ln" marker-end="url(#design-fk)"/>
+<text x="191" y="439.5" class="tb">依有病／沒病</text>
+<g class="hot" data-tip="四種都先有病例，差在拿誰來比。" data-label="⑤ 對照從哪裡來？（都是從「病例」出發的設計）"><rect x="14" y="452" width="752" height="44" rx="10" class="br"/><text x="390" y="479.075" text-anchor="middle" class="tb" style="font-size:14.5px">⑤ 對照從哪裡來？（都是從「病例」出發的設計）</text></g>
+<path d="M103.5 498 L103.5 535" class="lr" marker-end="url(#design-fr)"/>
+<rect x="22" y="505" width="163" height="19" rx="5" class="bx" style="stroke:none"/>
+<text x="103.5" y="519" text-anchor="middle" class="tb" style="font-size:12.5px;">另外找沒病的人</text>
+<g class="hot" data-tip="傳統病例對照。線索：比較病例和對照&lt;b&gt;過去的暴露&lt;/b&gt;，只能算 OR。" data-label="病例對照"><rect x="14" y="538" width="179" height="80" rx="10" class="br"/><text x="103.5" y="567.075" text-anchor="middle" class="tb" style="font-size:14.5px">病例對照</text><text x="103.5" y="583.075" text-anchor="middle" class="ts" style="font-size:12px">case-control</text><text x="103.5" y="599.075" text-anchor="middle" class="ts" style="font-size:12px">線索：回頭問過去暴露</text></g>
+<path d="M294.5 498 L294.5 535" class="lr" marker-end="url(#design-fr)"/>
+<rect x="213" y="505" width="163" height="19" rx="5" class="bx" style="stroke:none"/>
+<text x="294.5" y="519" text-anchor="middle" class="tb" style="font-size:12.5px;">同一世代，發病當時抽</text>
+<g class="hot" data-tip="每出現一個病例，就從&lt;b&gt;當時還沒發病&lt;/b&gt;的人（risk set）抽對照，依時間配對。" data-label="巢式病例對照"><rect x="205" y="538" width="179" height="80" rx="10" class="br"/><text x="294.5" y="567.075" text-anchor="middle" class="tb" style="font-size:14.5px">巢式病例對照</text><text x="294.5" y="583.075" text-anchor="middle" class="ts" style="font-size:12px">nested case-control</text><text x="294.5" y="599.075" text-anchor="middle" class="ts" style="font-size:12px">線索：index date、配對</text></g>
+<path d="M485.5 498 L485.5 535" class="lr" marker-end="url(#design-fr)"/>
+<rect x="404" y="505" width="163" height="19" rx="5" class="bx" style="stroke:none"/>
+<text x="485.5" y="519" text-anchor="middle" class="tb" style="font-size:12.5px;">同一世代，基線隨機抽</text>
+<g class="hot" data-tip="一開始就隨機抽好子世代，同一組對照可以研究&lt;b&gt;多種疾病&lt;/b&gt;。" data-label="病例世代"><rect x="396" y="538" width="179" height="80" rx="10" class="br"/><text x="485.5" y="567.075" text-anchor="middle" class="tb" style="font-size:14.5px">病例世代</text><text x="485.5" y="583.075" text-anchor="middle" class="ts" style="font-size:12px">case-cohort</text><text x="485.5" y="599.075" text-anchor="middle" class="ts" style="font-size:12px">線索：random sub-cohort</text></g>
+<path d="M676.5 498 L676.5 535" class="lr" marker-end="url(#design-fr)"/>
+<rect x="595" y="505" width="163" height="19" rx="5" class="bx" style="stroke:none"/>
+<text x="676.5" y="519" text-anchor="middle" class="tb" style="font-size:12.5px;">病例自己的另一段時間</text>
+<g class="hot" data-tip="自己當自己的對照。適合&lt;b&gt;短期暴露、急性結果&lt;/b&gt;。" data-label="病例交叉"><rect x="587" y="538" width="179" height="80" rx="10" class="br"/><text x="676.5" y="567.075" text-anchor="middle" class="tb" style="font-size:14.5px">病例交叉</text><text x="676.5" y="583.075" text-anchor="middle" class="ts" style="font-size:12px">case-crossover</text><text x="676.5" y="599.075" text-anchor="middle" class="ts" style="font-size:12px">線索：危險期 vs 對照期</text></g>
+</svg>

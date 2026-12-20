@@ -713,5 +713,17 @@
   ],
   "keywords": "prevalence incidence duration bathtub model prevalence-incidence bias survival Neyman cross-sectional",
   "caption": "橫斷研究量到的是<strong>缸裡的水</strong>。水多可能是<strong>流入快</strong>（發生率高），也可能是<strong>流出慢</strong>（活得久）。"
+ },
+ {
+  "id": "design-decision-tree",
+  "chapter": "measure-assoc",
+  "title": "研究設計判斷決策樹",
+  "topics": [
+   "研究設計辨認",
+   "研究設計總覽",
+   "混合研究設計"
+  ],
+  "keywords": "decision tree study design ecologic RCT cross-sectional cohort prospective retrospective case-control nested case-cohort case-crossover 決策樹 判斷",
+  "caption": "先看<strong>單位</strong>，再看<strong>有沒有隨機分派</strong>、<strong>是不是同時量</strong>，最後看<strong>從誰出發</strong>：依暴露是世代，依疾病就再問<strong>對照從哪裡來</strong>。"
  }
 ]
