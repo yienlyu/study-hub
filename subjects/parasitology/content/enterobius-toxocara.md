@@ -39,7 +39,7 @@
 - **人是 paratenic host（保幼宿主）**：幼蟲在人體內不會發育為成蟲，所以**人的糞便中找不到犬蛔蟲卵**。幼蟲約 350–445 × 20 µm，像「**生物子彈（biological bullet）**」在體內亂鑽。
 - 幼蟲穿過腸壁後**經門脈**，多數停留在**肝臟**，部分會到肺、肌肉、眼睛、中樞神經。
 - **人體犬蛔蟲症四大類型**（four types of human toxocariasis） ⭐⭐⭐：
-  1. **內臟幼蟲移行症（VLM）**
+  1. **內臟幼蟲移行症（visceral larva migrans）（VLM）**
   2. **眼部犬蛔蟲症（OLM，ocular toxocariasis）**：可能失明，常被誤認為 retinoblastoma。
   3. **神經性犬蛔蟲症（NT）**（neurotoxocariasis (NT)）
   4. **隱蔽性犬蛔蟲症（covert toxocariasis）**
@@ -59,10 +59,10 @@
 <div data-fig="slide-toxocara-egg"></div>
 
 ## 百十四共筆補充（week2）
-- 蟯蟲治療：**Pyrantel pamoate 首選**（Mebendazole、Albendazole 亦可）；**同住家人一起治療，2 週後再給一次藥**（殺掉新孵出的蟲）。
+- 蟯蟲（_Enterobius vermicularis_）治療：**Pyrantel pamoate 首選**（Mebendazole、Albendazole 亦可）；**同住家人一起治療，2 週後再給一次藥**（殺掉新孵出的蟲）。
 - 溫帶比熱帶常見的原因：衣物穿得多、洗澡較少、室內活動時間長。
-- 犬蛔蟲最常見的人類感染途徑是**誤食狗糞中胚胎化蟲卵污染的泥土、沙坑、水或食物**（兒童）；吃生雞肉、兔肉、羊肉（paratenic host）是日韓病例的來源。
-- 犬蛔蟲症**不驗糞便**（人是保幼宿主，沒有成蟲產卵）→ 用 TES-ELISA、Western blot、PCR。
+- 犬蛔蟲（_Toxocara canis_）最常見的人類感染途徑是**誤食狗糞中胚胎化蟲卵污染的泥土、沙坑、水或食物**（兒童）；吃生雞肉、兔肉、羊肉（paratenic host）是日韓病例的來源。
+- 犬蛔蟲症（toxocariasis）**不驗糞便**（人是保幼宿主，沒有成蟲產卵）→ 用 TES-ELISA、Western blot、PCR。
 - 治療 **Albendazole＋類固醇**：類固醇是為了壓住**幼蟲死亡釋放抗原**引起的強烈免疫反應。
 
 === slides ===
@@ -72,13 +72,13 @@
 
 | 主題 | 重點 |
 |---|---|
-| 蟯蟲形態 | ♀ 8–13 mm、♂ 2–5 mm；人是唯一宿主；頸翼、食道球 |
+| 蟯蟲（_Enterobius vermicularis_）形態 | ♀ 8–13 mm、♂ 2–5 mm；人是唯一宿主；頸翼、食道球 |
 | 蟯蟲流病 | 學齡兒童、擁擠環境；溫帶多於熱帶；美國最常見的蠕蟲 |
 | 蟯蟲臨床 | 夜間肛門搔癢；外陰陰道炎；闌尾炎 |
 | 蟯蟲診斷 | **早上、排便清洗前的膠帶法** |
 | 蟯蟲治療 | **Pyrantel pamoate**；家人一起處理、清洗寢具 |
 | RMI 篩檢 | 2017 年幼稚園 22.4% |
-| 犬蛔蟲歷史 | 1950 Wilder（retinoblastoma 眼球）→ 1956 Nichols |
+| 犬蛔蟲（_Toxocara canis_）歷史 | 1950 Wilder（retinoblastoma 眼球）→ 1956 Nichols |
 | 犬蛔蟲感染 | 吃入胚胎化蟲卵或 paratenic host（雞、羊、兔） |
 | 臨床四型 | VLM、OLM、NT、covert |
 | 診斷 | TES-ELISA（IgG2 敏感、IgG4 特異）、Western blot 24–35 kDa、PCR |
@@ -86,28 +86,28 @@
 
 ## 🎙️ 上課錄影重點（范家堃）
 - 肛圍擦拭法「最準確，95%」，「如果題目問你糞便裡面找蟲卵，絕對不要去選它，這也是國考會出的題目」。
-- 一個小朋友有蟯蟲，**全家都要治療**；衣物洗完曬太陽就能殺死蟲卵。
+- 一個小朋友有蟯蟲（_Enterobius vermicularis_），**全家都要治療**；衣物洗完曬太陽就能殺死蟲卵。
 - 幼兒篩檢的訣竅：先找個性活潑的小朋友第一個做，讓氣氛輕鬆。
-- 犬蛔蟲：狗排便後只會象徵性扒土，又喜歡挖別的動物的糞便，所以公園、沙坑容易汙染；日本、韓國病例多是吃生的雞、羊、兔料理。
+- 犬蛔蟲（_Toxocara canis_）：狗排便後只會象徵性扒土，又喜歡挖別的動物的糞便，所以公園、沙坑容易汙染；日本、韓國病例多是吃生的雞、羊、兔料理。
 - 症狀（咳嗽、頭痛、睡不好）沒有特異性，一定要做特殊檢測；全台灣只有范老師實驗室在做 TES Western blot。
 
 === exam ===
 # 考點分析
 
 ## 🔥 高頻考點
-- **蟯蟲診斷用肛圍擦拭法**（Enterobius: perianal Scotch tape test）（早上、排便前），不是糞便檢查。
+- **蟯蟲（_Enterobius vermicularis_）診斷用肛圍擦拭法**（Enterobius: perianal Scotch tape test）（早上、排便前），不是糞便檢查。
 - 蟯蟲治療 **pyrantel pamoate**；全家一起治療。
 - 蟯蟲卵**不對稱**（asymmetric）、內含幼蟲。
-- **犬蛔蟲：人是 paratenic host**，人糞便中不會有犬蛔蟲卵。
-- 犬蛔蟲症四型（VLM、OLM、NT、covert）；OLM 會被誤認為 retinoblastoma。
+- **犬蛔蟲（_Toxocara canis_）：人是 paratenic host**，人糞便中不會有犬蛔蟲卵。
+- 犬蛔蟲症（toxocariasis）四型（VLM、OLM、NT、covert）；OLM 會被誤認為 retinoblastoma。
 - TES-ELISA／Western blot（24–35 kDa）。
 - 美國 CDC 5 大 NPIs。
 
 ## 📝 出題模式
-- 「下列何者是診斷蟯蟲最好的方法？」；「人感染犬蛔蟲後，下列敘述何者錯誤？（糞便可找到蟲卵）」。
+- 「下列何者是診斷蟯蟲（_Enterobius vermicularis_）最好的方法？」；「人感染犬蛔蟲（_Toxocara canis_）後，下列敘述何者錯誤？（糞便可找到蟲卵）」。
 
 ## 🎙️ 老師課堂提示
-- 「糞便找蟯蟲卵，絕對不要選」——國考會出。
+- 「糞便找蟯蟲卵（_Enterobius vermicularis_ egg），絕對不要選」——國考會出。
 
 ## 📚 考古題（共 16 題：113 考古 12、109 期中考古 4）
 - 題型：選正確／單一概念題 10、選錯誤／否定題 4、簡答題 2。
@@ -116,15 +116,15 @@
 ## ⚠️ 陷阱整理
 | 容易選錯 | 正確 |
 |---|---|
-| ✗ 蟯蟲診斷用糞便找卵 | ✓ 用**肛圍擦拭法（Scotch tape）**，早上排便、洗澡前；糞便找到卵 < 5% |
+| ✗ 蟯蟲（_Enterobius vermicularis_）診斷用糞便找卵 | ✓ 用**肛圍擦拭法（Scotch tape）**，早上排便、洗澡前；糞便找到卵 < 5% |
 | ✗ 蟯蟲熱帶比溫帶常見 | ✓ **溫帶比熱帶常見**；美國最常見的蠕蟲感染 |
 | ✗ 蟯蟲卵對稱、內含胚細胞 | ✓ **不對稱（像米粒）**、內含**對摺幼蟲**（約 6 小時就發育） |
 | ✗ 蟯蟲闌尾炎開刀後就好 | ✓ 切除闌尾只處理後果，**仍要給驅蟲藥** |
-| ✗ 人的糞便可以找到犬蛔蟲卵 | ✓ 人是**保幼宿主**（paratenic host），糞便**找不到**犬蛔蟲卵 |
-| ✗ 眼部犬蛔蟲症容易與白內障混淆 | ✓ 常被誤認為**視網膜母細胞瘤（retinoblastoma）** |
+| ✗ 人的糞便可以找到犬蛔蟲卵（_Toxocara canis_ egg） | ✓ 人是**保幼宿主**（paratenic host），糞便**找不到**犬蛔蟲卵 |
+| ✗ 眼部犬蛔蟲症（toxocariasis）容易與白內障混淆 | ✓ 常被誤認為**視網膜母細胞瘤（retinoblastoma）** |
 | ✗ TES-ELISA 特異性最高 | ✓ ELISA 多寄生蟲地區有**交叉反應**（cross-reactivity）；確認用 **TES-Western blot（24–35 kDa）**；IgG2 敏感、IgG4 特異 |
 | ✗ 犬蛔蟲卵排出就有感染力 | ✓ 排出後約 **2–5 週**才胚胎化、具感染力 |
 | ✗ 蟯蟲的宿主包括狗 | ✓ 蟯蟲**只感染人** |
 
 ## 百十三共筆對照
-- 百十三的蟯蟲、犬蛔蟲在 w2（Ch2，與糞小桿線蟲、毛線蟲同一份），內容和百十四大致相同。
+- 百十三的蟯蟲（_Enterobius vermicularis_）、犬蛔蟲（_Toxocara canis_）在 w2（Ch2，與糞小桿線蟲 _Strongyloides stercoralis_、毛線蟲同一份），內容和百十四大致相同。

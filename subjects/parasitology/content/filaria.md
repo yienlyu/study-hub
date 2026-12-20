@@ -2,13 +2,13 @@
 
 # 血絲蟲（Filaria）內容整理（依百十四共筆整理、對照百十三共筆）
 
-> 范家堃，2026/09/22。斑氏絲蟲、馬來絲蟲、羅阿絲蟲、蟠尾絲蟲。 以下依百十四共筆 week3 與今年 slides 整理。
+> 范家堃，2026/09/22。斑氏絲蟲（_Wuchereria bancrofti_）、馬來絲蟲（_Brugia malayi_）、羅阿絲蟲（_Loa loa_）、蟠尾絲蟲（_Onchocerca volvulus_）。 以下依百十四共筆 week3 與今年 slides 整理。
 
 ## 1. 總論 ⭐⭐⭐
 
-- 絲蟲症是**寄生在淋巴管與皮下組織**的線蟲造成的；感染人的主要有 **8 種**。
+- 絲蟲症（filariasis）是**寄生在淋巴管與皮下組織**的線蟲造成的；感染人的主要有 **8 種**。
 - 造成大部分疾病負擔的 3 種：
-  - ***Wuchereria bancrofti*（斑氏絲蟲）**與 **_Brugia malayi_（馬來絲蟲）** → **淋巴絲蟲症**。
+  - ***Wuchereria bancrofti*（斑氏絲蟲）**與 **_Brugia malayi_（馬來絲蟲）** → **淋巴絲蟲症**（lymphatic filariasis）。
   - **_Onchocerca volvulus_（蟠尾絲蟲）** → **河盲症（river blindness）**。
 - 其他 5 種：_Loa loa_、_Mansonella perstans_、_M. streptocerca_、_M. ozzardi_、_Brugia timori_（也造成淋巴絲蟲症）。
 - **所有血絲蟲都要靠節肢動物傳播（arthropod-borne）**，**感染期都是第三期幼蟲（L3）**。
@@ -45,7 +45,7 @@
 ## 4. 診斷 ⭐⭐⭐
 
 - **微絲蚴的週期性（periodicity）**：
-  - **夜間週期性**（nocturnal periodicity）：晚上 **10 點到清晨 4 點**密度最高（斑氏、馬來絲蟲）。
+  - **夜間週期性**（nocturnal periodicity）：晚上 **10 點到清晨 4 點**密度最高（斑氏 _Wuchereria bancrofti_、馬來絲蟲 _Brugia malayi_）。
   - **日間週期性**（diurnal periodicity）：白天出現（_Loa loa_）。
   - **亞週期性（subperiodic）**：隨時都有，但在夜間或白天（中午 12 點到晚上 8 點）達到高峰（太平洋島嶼、越南）。
   - 非週期性。
@@ -80,7 +80,7 @@
 
 - **DEC（diethylcarbamazine，海喘散 Hetrazan）**：**同時殺死成蟲與微絲蚴**，2 mg/kg、2–4 週；劑量不足可能引起全身過敏。
 - **Ivermectin**：讓**微絲蚴麻痺**。
-- 象皮病需要**手術**。
+- 象皮病（elephantiasis）需要**手術**。
 - 防治：防蚊、化學治療、病媒控制。
 - 台灣：民國 40–50 年代本島、澎湖、金門有本土病例；**范秉真教授**在**金門**把 **DEC 混入食鹽**發給家戶，終於**根除**台灣的血絲蟲。
 
@@ -98,7 +98,7 @@
 - 臨床主要由**微絲蚴**（microfilaria）造成（皮膚與眼睛）：**蟠尾絲蟲皮膚炎**、**皮下結節（onchocercoma，成蟲盤繞在其中）**、嗜酸性球增多、淋巴結腫大、**Sowda**（皮膚變黑、水腫、真皮增厚）；腎、肺、肝等器官病灶。
   - 結節位置：**非洲在下軀幹與下肢**；**中美洲在頭、胸、頸**。
   - **豹皮花紋（leopard skin）**（教科書補充，共筆未提）：慢性皮膚炎造成色素脫失與沉澱交錯；也會出現蜥蜴狀皮膚。
-  - **微絲蚴也可能出現在尿液**（教科書補充，共筆未提）：重度感染時尿液、血液、痰、淚液都可能找到，治療後（尤其 DEC）更常見；和斑氏絲蟲的**乳糜尿**（chyluria）是兩回事。
+  - **微絲蚴也可能出現在尿液**（教科書補充，共筆未提）：重度感染時尿液、血液、痰、淚液都可能找到，治療後（尤其 DEC）更常見；和斑氏絲蟲（_Wuchereria bancrofti_）的**乳糜尿**（chyluria）是兩回事。
   - ⚠️ **肺部硬幣狀結節（coin lesion）不是 _Onchocerca_**，是**犬心絲蟲 _Dirofilaria immitis_**：人不是正常宿主，幼蟲卡在肺動脈形成結節，X 光上像肺腫瘤（106-1 國考第 75 題、109 期中考古第 35 題）。
 - **失明原因**（cause of blindness (river blindness)）：微絲蚴蛋白質引起的發炎，以及**共生菌 *Wolbachia*** 引起的發炎。
 - **診斷**（diagnosis）：
@@ -120,7 +120,7 @@
 - 血片：**厚片（10 μL）看有沒有、薄片（5 μL）看是哪一種**。
 - **微絲蚴型態（★考）**（microfilaria morphology）：有外鞘＝斑氏、馬來、羅阿；有尾核＝馬來（尾端單獨兩個）、羅阿（體核連續到尾尖）、_Mansonella_ 類；斑氏蟲體平滑大彎、核柱疏鬆，馬來核柱密集重疊、大彎中有小彎。
 - **Mazzotti test 原理**：老師說是 DEC 讓雌蟲大量釋放微絲蚴；共筆學藝查證較常見的解釋是 DEC **殺死微絲蚴**、死蟲抗原與 _Wolbachia_ 引發強烈發炎 → 可能休克或傷眼，現已被 WHO 禁用。
-- 蟠尾絲蟲治療：**Ivermectin 只殺微絲蚴（已出現抗藥性）**；DEC 殺成蟲與微絲蚴但可能致盲；**nodulectomy** 手術摘除結節。
+- 蟠尾絲蟲（_Onchocerca volvulus_）治療：**Ivermectin 只殺微絲蚴（已出現抗藥性）**；DEC 殺成蟲與微絲蚴但可能致盲；**nodulectomy** 手術摘除結節。
 
 === slides ===
 
@@ -130,9 +130,9 @@
 
 | 主題          | 重點                                                                                                                      |
 | ------------- | ------------------------------------------------------------------------------------------------------------------------- |
-| 主要 3 種     | _W. bancrofti_、_B. malayi_（淋巴絲蟲）、_O. volvulus_（河盲症）                                                          |
-| 病媒          | 蚊（淋巴絲蟲）、黑蠅（_Onchocerca_）、蠓（_M. perstans_、_M. streptocerca_）、蠓＋黑蠅（_M. ozzardi_）、斑虻（_Loa loa_） |
-| 臨床          | 發炎期 → 阻塞期；象皮病、乳糜尿；熱帶肺嗜酸性球症候群                                                                     |
+| 主要 3 種     | _W. bancrofti_、_B. malayi_（淋巴絲蟲）、_O. volvulus_（河盲症 river blindness）                                                          |
+| 病媒          | 蚊（淋巴絲蟲）、黑蠅（_Onchocerca_）、蠓（_M. perstans_、_M. streptocerca_）、蠓＋黑蠅（_M. ozzardi_）、斑虻（deer fly, _Chrysops_）（_Loa loa_） |
+| 臨床          | 發炎期 → 阻塞期；象皮病（elephantiasis）、乳糜尿；熱帶肺嗜酸性球症候群                                                                     |
 | 週期性        | 夜間 10 PM–4 AM；日間（_Loa loa_）；亞週期性                                                                              |
 | 診斷          | 厚薄血片 Giemsa、Knott、Nucleopore；occult → 血清學                                                                       |
 | 微絲蚴        | 斑氏：有鞘無尾核；馬來：有鞘有尾核；羅阿：有鞘、核延伸到尾尖；蟠尾：無鞘                                                  |
@@ -144,7 +144,7 @@
 
 - 「所有血絲蟲感染期都是 L3」；不同血絲蟲的**病媒不一樣，要背，國考常考**。全球暖化可能讓這類疾病回升，是 WHO NTDs 關心的議題。
 - **Mazzotti test「國考曾經考出來過」**：殘忍但實用，用臉部或皮膚的過敏反應判斷有沒有 _Onchocerca_ 感染。
-- 台灣以前是斑氏絲蟲疫區，經過三四十年的努力已經根除；范秉真教授在金門用 DEC 鹽。
+- 台灣以前是斑氏絲蟲（_Wuchereria bancrofti_）疫區，經過三四十年的努力已經根除；范秉真教授在金門用 DEC 鹽。
 - 寄生蟲病的危害在於**長期的痛苦與經濟損失**，不是像病毒、細菌那樣立即致死。
 - 到東南亞或非洲做志工：穿**素色長袖**、常噴防蚊液。
 
@@ -154,17 +154,17 @@
 
 ## 🔥 高頻考點
 
-- **病媒配對**（蚊、黑蠅、蠓、斑虻）——國考常考。
+- **病媒配對**（蚊、黑蠅 black fly, _Simulium_、蠓 biting midge, _Culicoides_、斑虻 deer fly, _Chrysops_）——國考常考。
 - 所有絲蟲的感染期都是 **L3**；雌蟲產微絲蚴。
 - **微絲蚴形態**（microfilaria morphology）：外鞘與尾核（斑氏 vs 馬來 vs 羅阿 vs 蟠尾）。
 - **夜間週期性**（10 PM–4 AM）→ 採血時間；_Loa loa_ 是日間。
-- 象皮病、**乳糜尿**（chyluria）（早白晚紅）；熱帶肺嗜酸性球症候群（沒有微絲蚴、IgE 高）。
+- 象皮病（elephantiasis）、**乳糜尿**（chyluria）（早白晚紅）；熱帶肺嗜酸性球症候群（沒有微絲蚴、IgE 高）。
 - **Mazzotti test**、skin snips；_Wolbachia_ 與失明。
 - DEC vs Ivermectin 的作用對象；_Loa loa_ 合併感染的治療風險。
 
 ## 📝 出題模式
 
-- 「下列何者的微絲蚴有外鞘但沒有尾核？」「河盲症的病媒是？」
+- 「下列何者的微絲蚴有外鞘但沒有尾核？」「河盲症（river blindness）的病媒是？」
 
 ## 🎙️ 老師課堂提示
 
@@ -181,15 +181,15 @@
 | 容易選錯                             | 正確                                                                                                      |
 | ------------------------------------ | --------------------------------------------------------------------------------------------------------- |
 | ✗ 血絲蟲雌蟲產卵                       | ✓ 產**微絲蚴（幼蟲）**（microfilaria (larva)）                                                                                      |
-| ✗ 蚊子吸血傳給人的是微絲蚴             | ✓ 傳給人的感染期是 **L3**；微絲蚴是在人血中被蚊子吸走的                                                     |
-| ✗ 河盲症由蚊子傳播                     | ✓ **黑蠅（_Simulium_）**，白天叮咬                                                                          |
+| ✗ 蚊子（mosquito）吸血傳給人的是微絲蚴             | ✓ 傳給人的感染期是 **L3**；微絲蚴是在人血中被蚊子吸走的                                                     |
+| ✗ 河盲症（river blindness）由蚊子傳播                     | ✓ **黑蠅（_Simulium_）**，白天叮咬                                                                          |
 | ✗ Loa loa 由黑蠅傳播                   | ✓ **斑虻（_Chrysops_，mango fly）**                                                                         |
 | ✗ Calabar swelling 是河盲症            | ✓ **Calabar swelling = _Loa loa_**                                                                          |
 | ✗ Loa loa 微絲蚴夜間週期性             | ✓ **_Loa loa_ 日間週期性**；斑氏、馬來夜間（晚上 10 點到清晨 4 點）                                         |
 | ✗ 河盲症用血片找微絲蚴                 | ✓ **_O. volvulus_ 微絲蚴在皮膚、眼睛** → **skin snip**；Mazzotti test（可能嚴重副作用）／patch test         |
 | ✗ 斑氏絲蟲微絲蚴有尾核                 | ✓ **斑氏：有鞘、無尾核**（W. bancrofti: sheathed, no terminal nuclei）；馬來：有鞘、**尾端 2 個核**；Loa loa：有鞘、核延伸到尾尖；_O. volvulus_：**無鞘**（unsheathed） |
 | ✗ 熱帶肺嗜酸性球症候群血中有大量微絲蚴 | ✓ **血中沒有微絲蚴**、IgE 與嗜酸性球很高                                                                    |
-| ✗ 乳糜尿是馬來絲蟲                     | ✓ 乳糜尿是 **_W. bancrofti_** 晚期表現                                                                      |
+| ✗ 乳糜尿是馬來絲蟲（_Brugia malayi_）                     | ✓ 乳糜尿是 **_W. bancrofti_** 晚期表現                                                                      |
 | ✗ 尿中有微絲蚴＝只有斑氏絲蟲          | ✓ _O. volvulus_ 重度感染時微絲蚴也會出現在**尿液**（乳糜尿才是斑氏特有）                                   |
 | ✗ 河盲症造成肺部 coin lesion           | ✓ coin lesion 是**犬心絲蟲 _Dirofilaria immitis_**；_Onchocerca_ 是皮膚（豹皮花紋）＋眼睛                   |
 | ✗ Ivermectin 同時殺成蟲與微絲蚴        | ✓ **DEC** 殺成蟲＋微絲蚴；**Ivermectin 讓微絲蚴麻痺**                                                       |
@@ -198,4 +198,4 @@
 
 ## 百十三共筆對照
 
-- 百十三的血絲蟲在 w3，內容和百十四大致相同（病媒、夜間週期性、象皮病、羅阿絲蟲、蟠尾絲蟲河盲症）。
+- 百十三的血絲蟲在 w3，內容和百十四大致相同（病媒、夜間週期性、象皮病 elephantiasis、羅阿絲蟲 _Loa loa_、蟠尾絲蟲 _Onchocerca volvulus_ 河盲症 river blindness）。

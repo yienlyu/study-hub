@@ -2,7 +2,7 @@
 
 # 血液與組織鞭毛蟲：錐蟲、利什曼原蟲（Protozoa II）內容整理（依今年 slides 與百十四、百十三共筆整理）
 
-> 📌 **期末範圍。**今年 **11/23（W12）已上課**（莊定武，錄影「MED2*原蟲\_II」2h38m，上課重點已補在「上課重點」頁）。本文依 slides「MED2*原蟲」11/8 版 p.51–84、11/23 錄影與百十三共筆 w12（非洲、美洲錐蟲）、w13（利什曼原蟲）整理；**百十四共筆 week12（115. Nov.23，錐蟲）與 week13（審核 v3，利什曼原蟲）都已上傳，新增的內容整理在文末「百十四共筆（week12）補充」與「百十四共筆（week13）補充：利什曼原蟲」**。（11/16 那一堂是實驗課，在看標本與玻片，不是這一章。）
+> 📌 **期末範圍。**今年 **11/23（W12）已上課**（莊定武，錄影「MED2*原蟲\_II」2h38m，上課重點已補在「上課重點」頁）。本文依 slides「MED2*原蟲」11/8 版 p.51–84、11/23 錄影與百十三共筆 w12（非洲 _Trypanosoma brucei_、美洲錐蟲 _Trypanosoma cruzi_）、w13（利什曼原蟲 _Leishmania_）整理；**百十四共筆 week12（115. Nov.23，錐蟲 _Trypanosoma_）與 week13（審核 v3，利什曼原蟲）都已上傳，新增的內容整理在文末「百十四共筆（week12）補充」與「百十四共筆（week13）補充：利什曼原蟲」**。（11/16 那一堂是實驗課，在看標本與玻片，不是這一章。）
 
 ## 1. 血液鞭毛蟲總論 ⭐⭐
 
@@ -12,16 +12,16 @@
 
 | 類別                               | 種                                                                                                        | 疾病           |
 | ---------------------------------- | --------------------------------------------------------------------------------------------------------- | -------------- |
-| **非洲錐蟲**（Trypanosoma brucei） | _T. brucei gambiense_（岡比亞，**西非**）、_T. b. rhodesiense_（羅德西亞，**東非**）                      | 非洲昏睡病     |
+| **非洲錐蟲**（Trypanosoma brucei） | _T. brucei gambiense_（岡比亞，**西非**）、_T. b. rhodesiense_（羅德西亞，**東非**）                      | 非洲昏睡病（African sleeping sickness）     |
 | **美洲錐蟲**（Trypanosoma cruzi）  | _T. cruzi_（枯西氏）、_T. rangeli_（藍氏，對人無症狀）                                                    | Chagas disease |
-| **利什曼原蟲**（Leishmania）       | _L. donovani_（內臟型 VL）、_L. braziliensis_（黏膜皮膚型 MCL）、_L. tropica_、_L. mexicana_（皮膚型 CL） | 利什曼病       |
+| **利什曼原蟲**（Leishmania）       | _L. donovani_（內臟型 VL）、_L. braziliensis_（黏膜皮膚型 MCL）、_L. tropica_、_L. mexicana_（皮膚型 CL） | 利什曼病（leishmaniasis）       |
 
 ### Kinetoplastida 的構造與型態
 
-- 錐蟲 14–33 µm，「U」或「C」形；有**鞭毛、波動膜（undulating membrane）**、毛基體（kinetosome／basal body）、**動基體（kinetoplast）**。
+- 錐蟲（_Trypanosoma_） 14–33 µm，「U」或「C」形；有**鞭毛、波動膜（undulating membrane）**、毛基體（kinetosome／basal body）、**動基體（kinetoplast）**。
 - Kinetoplast DNA：**maxicircles** 編碼粒線體呼吸蛋白；**minicircles** 編碼 guide RNA，編輯 maxicircle 的 RNA。
 - **四種型態**（依鞭毛起點與波動膜）：
-  - **Amastigote（無鞭毛體）**：細胞內、沒有游離鞭毛（利什曼在巨噬細胞、_T. cruzi_ 在肌肉細胞）。
+  - **Amastigote（無鞭毛體）**：細胞內、沒有游離鞭毛（利什曼 _Leishmania_ 在巨噬細胞、_T. cruzi_ 在肌肉細胞）。
   - **Promastigote（前鞭毛體／無膜）**：鞭毛從前端伸出、沒有波動膜（利什曼在白蛉體內）。
   - **Epimastigote（側鞭毛體／短膜）**：動基體在核前方、短波動膜（錐蟲在病媒體內）。
   - **Trypomastigote（錐鞭毛體）**：動基體在核後方、長波動膜（錐蟲在人血中）。
@@ -67,7 +67,7 @@
   - **潛伏期（10 週到數年）**（indeterminate phase (10 weeks to years)）：無症狀。
   - **慢性期（20–30%）**（chronic phase (20–30%)）：**心臟**（心肌肥大、心律不整、心衰竭；amastigote 在心肌形成 pseudocyst）；**消化道**（**巨食道症、巨結腸症**：破壞腸繫膜神經節與 **Auerbach's plexus**）。
   - 偏好侵犯肝 Kupffer cell、脾巨噬細胞、心肌細胞。
-- 免疫：以 **IgG** 為主（**IgM 升高不像非洲錐蟲明顯**）；trypomastigote 抑制 C3b、C4b（阻斷替代路徑補體）；**沒有明顯的抗原變異**（no significant antigenic variation） → 比較有機會做疫苗。
+- 免疫：以 **IgG** 為主（**IgM 升高不像非洲錐蟲 _Trypanosoma brucei_ 明顯**）；trypomastigote 抑制 C3b、C4b（阻斷替代路徑補體）；**沒有明顯的抗原變異**（no significant antigenic variation） → 比較有機會做疫苗。
 - **其他傳播途徑**：**輸血**（blood transfusion）、器官移植、**先天（母親急性期感染，< 10% 嬰兒）**、實驗室意外、汙染的食物飲料；HIV 等免疫低下可**再活化**。被稱為「美洲的新 AIDS」（玻利維亞、墨西哥、哥倫比亞、中美洲約 800 萬人）。
 - **診斷**：急性期（幼童）**血片找蟲**；慢性期**血清學（IgG：IFA、ELISA、Machado-Guerreiro 補體結合試驗）**、PCR；**xenodiagnosis（病媒接種診斷）**：讓乾淨的錐鼻蟲吸病人的血，再檢查蟲糞中的 trypomastigote。
 - **治療**（treatment）（急性期治療才有效）：**nifurtimox**（90 天，**孕婦禁用**）、**benznidazole**（60 天）、allopurinol。
@@ -99,14 +99,14 @@
 
 ## 5. 錐蟲與利什曼比較 ⭐⭐⭐
 
-|            | 非洲錐蟲                                                 | 美洲錐蟲                                                        | 利什曼原蟲                                             |
+|            | 非洲錐蟲（_Trypanosoma brucei_）                                                 | 美洲錐蟲（_Trypanosoma cruzi_）                                                        | 利什曼原蟲（_Leishmania_）                                             |
 | ---------- | -------------------------------------------------------- | --------------------------------------------------------------- | ------------------------------------------------------ |
 | 病媒       | **采采蠅**（tsetse fly）（叮咬，前位）                   | **錐鼻蟲**（triatomine bug）（**糞便**（stool / feces），後位） | **白蛉**（sand fly (Phlebotomus / Lutzomyia)）（叮咬） |
 | 人體內型態 | **trypomastigote（血液、淋巴、CSF）**                    | trypomastigote（血）＋ **amastigote（組織、心肌）**             | **amastigote（巨噬細胞內）**                           |
 | 感染期     | metacyclic trypomastigote                                | metacyclic trypomastigote                                       | **metacyclic promastigote**                            |
 | 免疫逃脫   | **VSG 抗原變換**（antigenic switching）                  | 躲在細胞內、抑制 C3b／C4b、下調 IL-12；沒有明顯抗原變異         | 躲在巨噬細胞內、下調 IL-12、抑制 Th1                   |
 | 抗體       | **IgM 明顯升高**（約 4 倍）                              | 以 **IgG** 為主                                                 | 內臟型 IgG 上升（通常代表偏 Th2，不代表有保護力）      |
-| 招牌       | chancre、**Winterbottom's sign**、昏睡、**VSG 抗原變換** | chagoma、**Romaña's sign**、心肌病、巨食道、巨結腸              | 東方癤、毀容、**黑熱病（肝脾腫大、皮膚變黑）**、PKDL   |
+| 招牌       | chancre、**Winterbottom's sign**、昏睡、**VSG 抗原變換** | chagoma、**Romaña's sign**、心肌病、巨食道、巨結腸              | 東方癤（oriental sore）、毀容、**黑熱病（kala-azar）（肝脾腫大、皮膚變黑）**、PKDL   |
 | 診斷       | 血、淋巴結、CSF；CATT                                    | 急性血片；慢性血清 IgG；xenodiagnosis                           | 病灶邊緣、**骨髓／脾**（bone marrow / spleen）；rK39   |
 | 藥         | pentamidine、suramin、melarsoprol、DFMO                  | **nifurtimox**、benznidazole                                    | **Pentostam**、amphotericin B、miltefosine             |
 
@@ -125,8 +125,8 @@
 | 代表       | _T. b. gambiense_、_T. b. rhodesiense_            | **_T. cruzi_**                                        |
 | 病媒體內   | 中腸 procyclic → 唾腺 epimastigote → 唾腺 metacyclic | 中腸 epimastigote → 後腸 metacyclic                |
 
-- ⚠️ **例外 _T. rangeli_**：同樣由錐鼻蟲傳播，但經**叮咬**進入，對人無症狀。看到錐鼻蟲不能直接等同後位，要看蟲種。
-- _Leishmania_ 由白蛉**叮咬**注入 promastigote，不經糞便。
+- ⚠️ **例外 _T. rangeli_**：同樣由錐鼻蟲（triatomine bug）傳播，但經**叮咬**進入，對人無症狀。看到錐鼻蟲不能直接等同後位，要看蟲種。
+- _Leishmania_ 由白蛉（sand fly）**叮咬**注入 promastigote，不經糞便。
 
 ### 巨噬細胞殺利什曼：Th1 vs Th2
 
@@ -141,11 +141,11 @@
 | 結果           | 殺死 amastigote                       | 供原蟲生長、增殖                 |
 
 - 考古配合題把這張表拆成四種挖空：Th1 ↔ NO、Th2 ↔ polyamines，兩個方向都會問。
-- **Maxadilan**（白蛉唾液）把天平推向 Th2。
+- **Maxadilan**（白蛉 sand fly 唾液）把天平推向 Th2。
 
 ### 用藥整理
 
-非洲昏睡病先看**蟲種**，再看**有沒有進 CNS**：
+非洲昏睡病（African sleeping sickness）先看**蟲種**，再看**有沒有進 CNS**：
 
 |                  | 早期（血液、淋巴）                  | 晚期（CNS）                                |
 | ---------------- | ----------------------------------- | ------------------------------------------ |
@@ -157,13 +157,13 @@
 | 藥物                                      | 用在                                                  | 關鍵字                                          |
 | ----------------------------------------- | ----------------------------------------------------- | ----------------------------------------------- |
 | **Benznidazole**、**nifurtimox**          | **美洲錐蟲**（Chagas disease）                        | 急性期效果最好；nifurtimox 孕婦禁用             |
-| Pentamidine                               | 非洲錐蟲早期（gambiense）                             | 不能通過 BBB                                    |
+| Pentamidine                               | 非洲錐蟲（_Trypanosoma brucei_）早期（gambiense）                             | 不能通過 BBB                                    |
 | Suramin                                   | 非洲錐蟲早期（rhodesiense）                           | 早期                                            |
 | Melarsoprol                               | 非洲錐蟲晚期                                          | **含砷**、反應性腦病變                          |
 | Eflornithine（DFMO）                      | 非洲錐蟲晚期（gambiense）                             | 抑制 **ornithine decarboxylase**                |
-| **Sodium stibogluconate（Pentostam）**    | **利什曼**                                            | **五價銻**                                      |
-| Metronidazole                             | 阿米巴、梨形鞭毛蟲、陰道滴蟲                          | 腸道與泌尿生殖道原蟲                            |
-| Nitazoxanide                              | **隱孢子蟲**、梨形鞭毛蟲                              | 隱孢子蟲的 HIV 病人沒有有效治療                 |
+| **Sodium stibogluconate（Pentostam）**    | **利什曼**（_Leishmania_）                                            | **五價銻**                                      |
+| Metronidazole                             | 阿米巴、梨形鞭毛蟲（_Giardia lamblia_）、陰道滴蟲（_Trichomonas vaginalis_）                          | 腸道與泌尿生殖道原蟲                            |
+| Nitazoxanide                              | **隱孢子蟲**（_Cryptosporidium_）、梨形鞭毛蟲                              | 隱孢子蟲的 HIV 病人沒有有效治療                 |
 | Primaquine                                | _P. vivax_、_P. ovale_ 的 **hypnozoite**              | G6PD 缺乏者會溶血                               |
 
 - ⚠️ 看到 trypanosomiasis 先分洲：**美洲**選 benznidazole／nifurtimox；pentamidine、melarsoprol 是**非洲**的藥。
@@ -173,11 +173,11 @@
 
 | 題目線索                          | 答案                                   | 常見的錯誤選項                                                      |
 | --------------------------------- | -------------------------------------- | ------------------------------------------------------------------- |
-| 一波波寄生蟲血症＋IgM 持續高      | **非洲錐蟲，VSG 變換**                 | hypnozoite（_P. vivax_、_P. ovale_）、巨噬細胞內 amastigote（利什曼）、自體感染（糞小桿線蟲 _Strongyloides stercoralis_） |
-| 單側眼瞼腫脹                      | **Romaña's sign**，美洲錐蟲            | Winterbottom's sign（後頸淋巴結腫大，非洲錐蟲）                     |
-| 黑**熱**病（kala-azar）           | **內臟型利什曼**                       | 黑**水**熱（blackwater fever）：惡性瘧的血管內溶血                  |
-| 體表偽裝成宿主成分                | **血吸蟲成蟲**                         | 錐蟲、利什曼                                                        |
-| 錐鼻蟲把蟲傳給人                  | **糞便**污染傷口或結膜（_T. cruzi_）   | 唾液注入                                                            |
+| 一波波寄生蟲血症＋IgM 持續高      | **非洲錐蟲（_Trypanosoma brucei_），VSG 變換**                 | hypnozoite（_P. vivax_、_P. ovale_）、巨噬細胞內 amastigote（利什曼 _Leishmania_）、自體感染（糞小桿線蟲 _Strongyloides stercoralis_） |
+| 單側眼瞼腫脹                      | **Romaña's sign**，美洲錐蟲（_Trypanosoma cruzi_）            | Winterbottom's sign（後頸淋巴結腫大，非洲錐蟲）                     |
+| 黑**熱**病（kala-azar）           | **內臟型利什曼**                       | 黑**水**熱（blackwater fever）：惡性瘧（_Plasmodium falciparum_）的血管內溶血                  |
+| 體表偽裝成宿主成分                | **血吸蟲（_Schistosoma_）成蟲**                         | 錐蟲（_Trypanosoma_）、利什曼                                                        |
+| 錐鼻蟲（triatomine bug）把蟲傳給人                  | **糞便**污染傷口或結膜（_T. cruzi_）   | 唾液注入                                                            |
 
 ## 百十四共筆（week12）補充 ⭐⭐
 
@@ -200,21 +200,21 @@
 - **采采蠅**（tsetse fly）：**一次只產一胎**（蛹埋在**土壤**裡）；🎙️ **蛹上「像米老鼠帽子」的部分是氣孔**。
 - 🔥 **VSG 抗原變換不是「同一隻蟲一直換」，而是「一批一批（clone）地換」** —— 殺掉 clone A 還有 clone B、C、D……，所以呈一波一波的寄生蟲血症。
 - **血液檢驗三件事**：🔥 **WBC 數值正常**、**IgM 為正常值的 4 倍**、**DIC → 血小板低下**。
-- ⚠️ 🔥 **非洲錐蟲不會進入細胞形成無鞭毛體（amastigote）；美洲錐蟲會** —— 這是兩者生活史最根本的差別。
+- ⚠️ 🔥 **非洲錐蟲（_Trypanosoma brucei_）不會進入細胞形成無鞭毛體（amastigote）；美洲錐蟲（_Trypanosoma cruzi_）會** —— 這是兩者生活史最根本的差別。
 - ⚠️ **家畜打的其實是「預防性抗原蟲藥物」，目前沒有商用疫苗**（百十四 week12 審核 v1 的學藝補充更正；共筆正文原本寫「給家畜打疫苗」）；防治最大的困難點是**抗原持續變異**。
 - **病媒管制的差別**：**西非有河流滋養采采蠅，比東非難控制**；東非采采蠅密度較低。**共同困難**是非洲藥物販賣控制不佳，亂吃反而篩選出抗藥性。
 
 ### week12 審核 v1 新增的學藝補充 ⭐⭐⭐
 
 - 🔥 ［學藝補充，**國考考過**］**無鞭毛體與前鞭毛體在哪裡轉換**：
-  - **前鞭毛體 → 無鞭毛體：在「人（哺乳類宿主）」體內** —— 白蛉注入前鞭毛體 → 被**巨噬細胞**吞噬 → 在細胞內**脫去鞭毛**成無鞭毛體並大量繁殖。
+  - **前鞭毛體 → 無鞭毛體：在「人（哺乳類宿主）」體內** —— 白蛉（sand fly）注入前鞭毛體 → 被**巨噬細胞**吞噬 → 在細胞內**脫去鞭毛**成無鞭毛體並大量繁殖。
   - **無鞭毛體 → 前鞭毛體：在「白蛉」體內** —— 白蛉吸入含無鞭毛體的巨噬細胞 → 到**中腸**脫離細胞、**長出鞭毛**變回前鞭毛體。
 - **動基體（kinetoplast）的 DNA 分兩種**：**大環 DNA（maxicircle）編碼粒線體呼吸作用的蛋白**；**小環 DNA（minicircle）編碼 guide RNA**，協助大環轉錄出的 RNA 進行編輯。
 - ［學藝補充］**采采蠅是「腺養胎生」**：母蠅從子宮產出的是**三齡幼蟲**，幼蟲落地鑽入土壤後才化蛹。_Glossina_ 約 20–30 種，其中 **6 種是重要病媒**。
 - ⚠️ ［學藝補充］**非洲睡眠症的分期**：老師簡報寫三期，但 **WHO 的標準分期只有兩期** —— **Stage 1 血液淋巴期（hemolymphatic）**、**Stage 2 腦膜腦炎期（meningoencephalitic）**；**局部下疳只算初期局部反應，不是獨立的一期**。
 - ［學藝補充］**melarsoprol 另一個致死率極高的副作用是「反應性腦病變（reactive encephalopathy）」**。
 - **CATT 凝集試驗**：陽性呈**雲霧狀**凝集；⚠️ **只適用於篩檢 _T. b. gambiense_**。
-- ⚠️ **IgM 的對照**：**非洲錐蟲慢性期 IgM 升到正常值 4 倍**（VSG 一直變、一直清不完）；**美洲錐蟲慢性期 IgM 不會上升**（蟲躲在細胞裡），**改看血中 IgG**。
+- ⚠️ **IgM 的對照**：**非洲錐蟲（_Trypanosoma brucei_）慢性期 IgM 升到正常值 4 倍**（VSG 一直變、一直清不完）；**美洲錐蟲（_Trypanosoma cruzi_）慢性期 IgM 不會上升**（蟲躲在細胞裡），**改看血中 IgG**。
 - **先天性 Chagas disease**：生產時母體若處於**急性期**，約 **10%** 的新生兒會因垂直感染一出生就發病。
 - **美洲錐蟲的好發細胞**：特別喜歡 **Kupffer 細胞、脾臟巨噬細胞與心肌細胞**（骨骼肌、平滑肌、神經膠細胞也是）；巨結腸是破壞**腸肌間神經節（Auerbach's plexus）**使結腸無法放鬆。
 - **藥物療程**：**nifurtimox 約 90 天**（抑制發育，孕婦有毒性）、**benznidazole 約 60 天**（抑制核酸合成）；**allopurinol 對慢性期幫助不大**。防治還包括**捐血者血清學篩檢**無症狀帶原者。
@@ -223,7 +223,7 @@
 
 - **三個別名**：🔥 **Kissing bug**（口器不銳利，要從**嘴唇或眼眶周圍的柔軟處**戳刺才吸得到血）、**Assassin bug**（夜行性）、**Vinchuca bug**（拉丁美洲當地語言）。
 - 🔥 **不完全變態**（incomplete metamorphosis）：蟲體從小到大長得一樣；**若蟲（nymph）經五次蛻皮變成蟲**。
-- 🔥 **所有型態（若蟲、雌蟲、雄蟲）都會吸血** —— ⚠️ **對照：蚊子只有雌蟲吸血**。
+- 🔥 **所有型態（若蟲、雌蟲、雄蟲）都會吸血** —— ⚠️ **對照：蚊子（mosquito）只有雌蟲吸血**。
 - **屬獵椿科**（family Reduviidae），以血液為食（非獵椿科的椿象吃樹汁）；**口器像三節棍**，平時藏在錐鼻下。
 - 🔥 **血液進入中腸會刺激排便**（調節水分）→ **邊吸血邊排便**，這正是後位傳播的機制。
 - **行動慢**；⚠️ **若蟲不會飛，成蟲有翅可以飛**（week12 審核 v1），且**具趨光性**，常飛進茅草屋、泥磚屋的縫隙築巢，晚上才出來。**口器不銳利，要助跑才叮得下去**，多叮頭臉部柔軟處。
@@ -233,7 +233,7 @@
 
 - 🔥 **躲避溶小體的方式很特別**：**①把宿主的細胞膜變成自己的細胞膜**、**②把溶小體抓在細胞膜的外側、偽裝成胞器** —— ⚠️ **對照：一般胞內寄生蟲是靠「納蟲空泡」躲避攻擊**。
 - 🔥 **抑制 TH1 反應的機制**：**感染樹突細胞**，抑制參與 TH1 的 **IL-6、IL-12、TNF-α、CD40**。
-- 🔥 **宿主細胞中的鐵離子對蟲體有保護作用** —— 體外實驗證實**阻斷鐵離子的利用會使美洲錐蟲難以進入細胞**。
+- 🔥 **宿主細胞中的鐵離子對蟲體有保護作用** —— 體外實驗證實**阻斷鐵離子的利用會使美洲錐蟲（_Trypanosoma cruzi_）難以進入細胞**。
 - **四成患者的 ECG 心電圖會出現異常**。
 - **不同株的毒力強弱**與慢性期心臟／腸胃道疾病的**發病機率與嚴重度**有關。
 - **Allopurinol 的機制**：原本是痛風用藥，**在蟲體內被分解後產生有毒的副產物（adenine 的異構物）**，間接殺死蟲體。
@@ -241,20 +241,20 @@
 
 ## 百十四共筆（week13）補充：利什曼原蟲 ⭐⭐
 
-> 百十四共筆 week 13 的第一、二節就是利什曼原蟲（前面還複習了一段血液鞭毛蟲總論）。主幹與本章第 4 節一致，以下是共筆**多出來、值得補記**的部分。
+> 百十四共筆 week 13 的第一、二節就是利什曼原蟲（_Leishmania_）（前面還複習了一段血液鞭毛蟲總論）。主幹與本章第 4 節一致，以下是共筆**多出來、值得補記**的部分。
 
 ### 分類與流行病學
 
 - 🔥 **臨床分型與核酸分型要分開記**：臨床上用症狀分 **VL／MCL／CL**（嚴重度 **VL ＞ MCL ＞ CL**）；**以核酸序列可分 7 類**——_L. donovani_ complex、_L. major_、_L. tropica_、_L. aethiopica_、_L. mexicana_ complex、_L. braziliensis_ complex、_L. peruviana_，⚠️ **與臨床症狀沒有一定關聯**。
 - **同一種 _Leishmania_ 在不同部位會造成不同臨床症狀**，所以分類才困難。
-- 🎙️ **台灣有白蛉，但沒有病原**；中國曾有犬源型案例（並以大量撲殺野狗來降低保蟲宿主）。
+- 🎙️ **台灣有白蛉（sand fly），但沒有病原**；中國曾有犬源型案例（並以大量撲殺野狗來降低保蟲宿主）。
 - **CL**：全球約 **1,200 萬**病例、每年新增 > 150 萬；2002–2004 年**美軍在阿富汗、伊拉克、科威特確診 522 例**。可伴**淋巴結腫大**。
 - **MCL**：病程可長達 **16 年**；1990–2003 年亞馬遜地區 > 20,000 例。
 
 ### 生活史與毒力因子
 
 - **白蛉體內 promastigote 的四種型態（依序）**：procyclic（剛釋出，較胖、鞭毛短）→ short nectomonad → long nectomonad → **metacyclic**（在唾液腺，鞭毛長、運動性好，＝感染期）。
-- 白蛉吸血後，蟲體在**中腸**增殖，再往**前腸、咽部與口器**移行。
+- 白蛉（sand fly）吸血後，蟲體在**中腸**增殖，再往**前腸、咽部與口器**移行。
 - **白蛉生物學**：卵產在土壤中，幼蟲**四次脫皮**後結蛹；**成蟲飛行能力差**。
 - **毒力因子補充**：
   - 蟲體**分泌抑制白蛉飛行肌的多肽**，讓病媒吸到最大血量（🔥 有利傳播）。
@@ -273,12 +273,12 @@
   - **Allopurinol**：痛風用藥；**嘌呤類似物被蟲體誤用後產生偽核苷酸**，干擾核酸合成；用於**合併 HIV** 的病人。
   - **Miltefosine（Impavido）**：阻斷細胞訊號傳遞與細胞膜合成；**印度大多用這個**。
 - **VL 其他病理**：侵犯骨髓 → **貧血、白血球減少**；靠 **T 細胞與巨噬細胞（IL-12、IFN-γ）**對抗；**parasite-specific IgG 上升通常代表 Th2 上升**。**PKDL** 可合併**眼部病變**。
-- ⚠️ **黑熱病（kala-azar）≠ 黑水熱（blackwater fever）**：前者是 VL（印度語「皮膚黑黑的」），後者是惡性瘧的血管內溶血。
+- ⚠️ **黑熱病（kala-azar）≠ 黑水熱（blackwater fever）**：前者是 VL（印度語「皮膚黑黑的」），後者是惡性瘧（_Plasmodium falciparum_）的血管內溶血。
 
 ## 百十三共筆對照
 
-- 百十三共筆把非洲、美洲錐蟲放在 w12（「前一週的內容」）、利什曼放在 w13 開頭；今年 slides 是同一份「MED2\_原蟲」的 p.51–84。
-- 百十三共筆 w13 開頭有五種原蟲（利什曼、弓蟲、隱孢子蟲、巴貝氏蟲）的總表；瘧原蟲另有比較表，老師說「參考即可」。
+- 百十三共筆把非洲、美洲錐蟲（_Trypanosoma cruzi_）放在 w12（「前一週的內容」）、利什曼（_Leishmania_）放在 w13 開頭；今年 slides 是同一份「MED2\_原蟲」的 p.51–84。
+- 百十三共筆 w13 開頭有五種原蟲（利什曼、弓蟲 _Toxoplasma gondii_、隱孢子蟲 _Cryptosporidium_、巴貝氏蟲 _Babesia_）的總表；瘧原蟲（_Plasmodium_）另有比較表，老師說「參考即可」。
 
 === slides ===
 
@@ -290,12 +290,12 @@
 
 | 頁    | 內容                   | 重點                                                                                                                          |
 | ----- | ---------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| 51    | 血液鞭毛蟲分類         | 非洲錐蟲（岡比亞、羅德西亞）、美洲錐蟲（枯西氏、藍氏）、利什曼（杜氏 VL、巴西 MCL、熱帶與墨西哥 CL）                          |
+| 51    | 血液鞭毛蟲分類         | 非洲錐蟲（_Trypanosoma brucei_）（岡比亞、羅德西亞）、美洲錐蟲（_Trypanosoma cruzi_）（枯西氏、藍氏）、利什曼（_Leishmania_）（杜氏 VL、巴西 MCL、熱帶與墨西哥 CL）                          |
 | 52    | Kinetoplastida         | 14–33 µm、U／C 形、鞭毛＋波動膜、kinetoplast（maxi／minicircles）；**amastigote、promastigote、epimastigote、trypomastigote** |
 | 53–55 | 非洲錐蟲               | salivarian、**采采蠅**（tsetse fly）、生活史（procyclic 中腸 → epimastigote 唾腺 → metacyclic）；采采蠅特徵                   |
 | 56–57 | 症狀                   | chancre、**Winterbottom's sign**、Kerandel's sign、嗜睡；**VSG 抗原變換**；gambiense 慢 vs rhodesiense 快；IgM ×4、DIC、PGD2  |
 | 58–60 | 診斷、流行、治療       | 血、淋巴、CSF；CATT；**pentamidine、suramin、melarsoprol、DFMO（rhodesiense 無效）**；CSF 追蹤兩年；東非好控制、西非難        |
-| 61–63 | 美洲錐蟲               | Chagas 1909、木乃伊；**錐鼻蟲、stercorarian**；amastigote 在肌肉                                                              |
+| 61–63 | 美洲錐蟲               | Chagas 1909、木乃伊；**錐鼻蟲（triatomine bug）、stercorarian**；amastigote 在肌肉                                                              |
 | 64–66 | 症狀                   | chagoma、**Romaña's sign**；慢性心臟與 **巨食道、巨結腸（Auerbach's plexus）**；IgG 為主、抑制 C3b／C4b；HIV 再活化           |
 | 67–70 | 先天、流行、診斷、治療 | 先天 < 10%；輸血、器官移植；「美洲的新 AIDS」；**xenodiagnosis**、Machado-Guerreiro；**nifurtimox（孕婦禁用）、benznidazole** |
 | 71–76 | 利什曼總論             | **LD body**；白蛉（舊世界 _Phlebotomus_、新世界 _Lutzomyia_）；分布；白蛉體內四期；maxadilan；毒力因子、Th1 vs Th2            |
@@ -307,11 +307,11 @@
 ## 🎙️ 上課錄影重點（莊定武，2026 原蟲\_II 錄影）
 
 - **四種形態什麼時候出現，是考試很重要的地方**（老師原話）：amastigote、promastigote、epimastigote、trypomastigote **不是每隻都有四種**。
-  - **利什曼只有前兩種**（amastigote、promastigote），沒有 epimastigote 與 trypomastigote。
+  - **利什曼（_Leishmania_）只有前兩種**（amastigote、promastigote），沒有 epimastigote 與 trypomastigote。
   - 老師要大家念生活史時特別注意哪一期出現在哪個宿主。
 - **毛基體（basal body）與動基體（kinetoplast）的相對位置**可以幫忙判斷是哪一期；染色時看得到 kinetoplast、basal body 與細胞核。
 - **非洲錐蟲**（Trypanosoma brucei）：
-  - 傳播是**前位傳播（salivarian）**，采采蠅**唾液腺**帶的是 **metacyclic trypomastigote**，老師說「這個名詞很重要，一定要記得」。
+  - 傳播是**前位傳播（salivarian）**，采采蠅（tsetse fly, _Glossina_）**唾液腺**帶的是 **metacyclic trypomastigote**，老師說「這個名詞很重要，一定要記得」。
   - **VSG 是人體內蟲體的外套膜**（多變性醣蛋白）→ 免疫逃避；進到采采蠅體內後會脫掉，變成 procyclic。
   - **Winterbottom's sign（後頸部淋巴結腫大）是第二期很典型的臨床判定症狀**。
   - **嗜睡的機轉是前列腺素 D2（PGD2）異常升高**，打亂睡眠節律。
@@ -319,11 +319,11 @@
   - **診斷第一步是旅遊史**（地理區塊明確），再從 CSF 找蟲體；非洲現場用 **CATT 快篩**。
   - 治療複雜、「不是一服見效」：**pentamidine 不能穿過 BBB**，所以一定要在還沒進 CNS 時診斷出來；**越早診斷越好**。
 - **美洲錐蟲**（Trypanosoma cruzi）：
-  - **錐鼻蟲（錐蝽）吸血策略原始**，口器不尖，要挑**眼窩、嘴唇旁**等皮膚柔軟處；吸血時會後退再往前衝。
+  - **錐鼻蟲（triatomine bug）（錐蝽）吸血策略原始**，口器不尖，要挑**眼窩、嘴唇旁**等皮膚柔軟處；吸血時會後退再往前衝。
   - **後位傳播（posterior station）**：錐蝽體內是 epimastigote；辨識重點是**細胞核、毛基體、動基體都在蟲體中間**。
   - **Romaña's sign（單側眼瞼腫）對應非洲錐蟲的 Winterbottom's sign**，是急性期的典型症狀。
   - **沒有 VSG**：不像非洲錐蟲會讓 IgM／IgG 大幅升高；它是感染樹突細胞後**下調 IL-6、IL-12、TNF** 等，抑制 Th1／Th2 活化，也抑制 **C3b、C4b**，躲在細胞內。
-  - **鐵離子對枯西錐蟲複製很重要**，臨床上會用控制宿主鐵量來抑制複製。
+  - **鐵離子對枯西錐蟲（_Trypanosoma_）複製很重要**，臨床上會用控制宿主鐵量來抑制複製。
   - **只有約四成病人 ECG 異常**。
   - **xenodiagnosis（病媒接種診斷）效果不亞於 PCR**；台灣沒有養錐蝽，日本長崎大學熱帶醫學中心有（日本有巴西移民案例）。
   - 保蟲宿主很多（浣熊、犰狳、負鼠、貓狗），所以**很難防控**。
@@ -342,7 +342,7 @@
 
 ## 🔥 高頻考點（百十三原蟲考古）
 
-1. **病媒配對**：非洲錐蟲 → **采采蠅**（不是蚊子，考古 pz-33）；美洲錐蟲 → **錐鼻蟲**（triatomine bug）；利什曼 → **白蛉**（sand fly (Phlebotomus / Lutzomyia)）。
+1. **病媒配對**：非洲錐蟲（_Trypanosoma brucei_） → **采采蠅**（tsetse fly, _Glossina_）（不是蚊子 mosquito，考古 pz-33）；美洲錐蟲（_Trypanosoma cruzi_） → **錐鼻蟲**（triatomine bug）；利什曼（_Leishmania_） → **白蛉**（sand fly (Phlebotomus / Lutzomyia)）。
 2. **Winterbottom's sign＋下疳＋西非 → _T. b. gambiense_**（pz-10、pz-35）；東非 → rhodesiense（pz-44）。
 3. **Gambiense vs rhodesiense**：**DFMO 只對 gambiense 有效**（「兩種都能用 DFMO」是錯的，pz-36）。
 4. **黑熱病（kala-azar）**：印度、非洲旅遊後**肝脾腫大、貧血、一天兩次高燒**、骨髓巨噬細胞內看到 **amastigote** → _L. donovani_（pz-14、pz-24、pz-50）；**金標準是骨髓／脾臟，不是血片**（pz-34）。
@@ -359,11 +359,11 @@
 
 | ✗ 錯誤說法                       | ✓ 正確                                                                          |
 | -------------------------------- | ------------------------------------------------------------------------------- |
-| 非洲錐蟲由蚊子傳播               | **采采蠅（_Glossina_）**                                                        |
-| 美洲錐蟲靠叮咬時注入             | 錐鼻蟲**糞便**（stool / feces）中的 trypomastigote 經傷口或結膜進入（後位傳播） |
+| 非洲錐蟲（_Trypanosoma brucei_）由蚊子（mosquito）傳播               | **采采蠅（_Glossina_）**                                                        |
+| 美洲錐蟲（_Trypanosoma cruzi_）靠叮咬時注入             | 錐鼻蟲（triatomine bug）**糞便**（stool / feces）中的 trypomastigote 經傷口或結膜進入（後位傳播） |
 | DFMO 兩種非洲錐蟲都有效          | **對 rhodesiense 無效**                                                         |
-| 黑熱病用血片確診                 | **骨髓、肝、脾**（bone marrow, liver, spleen）找 amastigote                     |
-| 利什曼在人體以 promastigote 存在 | 人體內是**巨噬細胞內的 amastigote**；promastigote 在白蛉體內                    |
+| 黑熱病（kala-azar）用血片確診                 | **骨髓、肝、脾**（bone marrow, liver, spleen）找 amastigote                     |
+| 利什曼（_Leishmania_）在人體以 promastigote 存在 | 人體內是**巨噬細胞內的 amastigote**；promastigote 在白蛉體內                    |
 | 利什曼沒有保蟲宿主               | 有（沙鼠、狗、樹懶等）；印度的 VL 可人傳人                                      |
 | Romaña's sign 是非洲錐蟲         | **美洲錐蟲**（Trypanosoma cruzi）（單側眼瞼腫）；非洲是 Winterbottom's sign     |
 | 美洲錐蟲 IgM 顯著升高            | 以 **IgG** 為主；IgM 明顯升高的是非洲錐蟲                                       |
