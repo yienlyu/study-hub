@@ -83,17 +83,17 @@
 
 <div data-fig="vector-transmission"></div>
 
-### 六種傳播方式一次比
+### 傳播方式一次比：有沒有增殖、有沒有發育
 
-| 方式 | 病原在體內 | 例子 |
-|---|---|---|
-| **機械式** mechanical | 不變，只是沾附 | 蒼蠅（housefly）、蟑螂（cockroach） |
-| **繁殖型** propagative | **只增殖** | 登革熱（dengue fever）、黃熱病（yellow fever） |
-| **發育繁殖型** cyclopropagative | **增殖＋發育** | **瘧疾**（malaria） |
-| **發育型** cyclodevelopmental | **只發育** | **絲蟲**（filaria） |
-| **經卵** transovarial | 親代 → 卵 → 子代 | **恙蟲病**（scrub typhus）（恙蟎 trombiculid mite） |
-| **跨蟲期** transstadial | 幼蟲 → 若蟲 → 成蟲 | **洛磯山斑疹熱**（Rocky Mountain spotted fever）（蜱 tick） |
+| 類型 | 增殖（multiply） | 發育（develop） | 例子 |
+|---|---|---|---|
+| **繁殖型** propagative | **✓** | ✗ | 登革熱（dengue fever）、黃熱病（yellow fever） |
+| **發育繁殖型** cyclopropagative | **✓** | **✓** | **瘧疾**（malaria） |
+| **發育型** cyclodevelopmental | ✗ | **✓** | **絲蟲**（filaria） |
+| **機械式** mechanical（不是生物式） | ✗ | ✗ | 蒼蠅（housefly）、蟑螂（cockroach）帶菌 |
 
+- 拆字記：**cyclo-**＝有發育階段；**propagative**＝數量變多；**developmental**＝只發育。
+- 遺傳式另外算：**經卵**（transovarial，親代 → 卵 → 子代）＝**恙蟲病**（scrub typhus，恙蟎 trombiculid mite）；**跨蟲期**（transstadial，幼蟲 → 若蟲 → 成蟲）＝**洛磯山斑疹熱**（Rocky Mountain spotted fever，蜱 tick）。
 - 被**吃進去**的是中間宿主（劍水蚤 copepod, _Cyclops_、甲蟲、蝦蟹），不是叮咬的病媒。
 
 ## 6. 蚊 Mosquitoes ⭐⭐⭐（最重要的醫學節肢動物）
@@ -177,6 +177,27 @@
 - **蠓（Ceratopogonidae）**：1–3 mm；**台灣鋏蠓（_Forcipomyia taiwana_）＝小黑蚊**（幼蟲長在青苔，叮咬下肢、手臂，騷擾性、不傳病）、荒川庫蠓（_Culicoides arakawae_）。2024 年南美**奧羅普切熱病毒（Oropouche）**由 _Culicoides paraensis_ 傳播。
 - **蚋（_Simulium_，black fly）**：1–5 mm、背部隆起；只有雌蠅吸血；幼蟲附著在流水中；**_S. damnosum_ 是蟠尾絲蟲（_Onchocerca volvulus_）的病媒**。
 - **虻（Tabanidae）**：6–30 mm、像特大號蒼蠅（housefly）；只有雌虻吸血；**斑虻 _Chrysops_ 是 _Loa loa_ 的病媒**。
+
+### 采采蠅 Tsetse fly（_Glossina_，舌蠅）
+
+- 8–17 mm、**翅膀像剪刀交疊在背上**、口器向前突出、翅脈有**斧頭形（hatchet）翅室**；基本上**只在撒哈拉以南非洲**，傳**非洲錐蟲（_Trypanosoma brucei_）**。
+- **腺養胎生（adenotrophic viviparity）**：卵在母蠅子宮內孵化，幼蟲靠乳腺（milk gland）分泌物長大，**直接產下三齡幼蟲（third-instar larva）**，一次一隻；幼蟲鑽入**鬆土**後化蛹。
+- ⚠️ 考古（arth-18）：「產卵於潮濕鬆土」是錯的，它**不產卵**，在土裡進行的是**化蛹**。
+
+### 吸血病媒比較：誰吸血、什麼時候吸 ⭐⭐
+
+| 病媒 | 誰吸血 | 主要吸血時間 | 傳播疾病 |
+| --- | --- | --- | --- |
+| **采采蠅**（tsetse fly, _Glossina_） | **雌雄都吸** | **白天** | 非洲昏睡病（African sleeping sickness，_T. brucei_） |
+| **錐鼻蟲**（triatomine bug） | **雌雄、各齡若蟲都吸** | **夜間** | 美洲錐蟲病（Chagas disease，_T. cruzi_，經**糞便**） |
+| **白蛉**（sand fly） | 只有雌蟲 | 黃昏到清晨 | 利什曼病（leishmaniasis） |
+| **蚋**（black fly, _Simulium_） | 只有雌蟲 | **白天** | 蟠尾絲蟲症（onchocerciasis，_O. volvulus_） |
+| **虻**（斑虻 deer fly, _Chrysops_） | 只有雌蟲 | **白天** | 羅阿絲蟲病（loiasis，_Loa loa_） |
+| **瘧蚊**（_Anopheles_） | 只有雌蟲 | 黃昏到清晨 | 瘧疾（malaria） |
+| **家蚊**（_Culex_） | 只有雌蟲 | 夜間 | 日本腦炎（Japanese encephalitis）、班氏絲蟲病（_W. bancrofti_） |
+| **斑蚊**（_Aedes_） | 只有雌蟲 | **白天、晨昏** | 登革熱（dengue fever）、黃熱病（yellow fever） |
+
+- 記法：**蚊、白蛉（sand fly）、蚋（black fly, _Simulium_）、虻只有雌的吸血**；**采采蠅（tsetse fly, _Glossina_）、錐鼻蟲（triatomine bug）、蚤（flea）、臭蟲（bed bug, _Cimex_）雌雄都吸**。
 
 ### 蝨 Lice
 
@@ -419,7 +440,7 @@
 6. **機械性傳播**（mechanical transmission）＝**蒼蠅**（非吸血性蠅類，arth-35）。
 7. **巨蚊幼蟲**是登革熱病媒蚊幼蟲的天敵（arth-24）。
 8. **塵蟎**（house dust mite）是兒童氣喘常見過敏原（arth-17）。
-9. **采采蠅**（tsetse fly）：雌雄都吸血、**胎生（直接產幼蟲）**、只在非洲（arth-18）。
+9. **采采蠅**（tsetse fly）：雌雄都吸血、**腺養胎生（直接產下三齡幼蟲，不產卵）**、白天吸血、只在非洲（arth-18）。
 10. **臨床**（clinical features）：艾利希體症 → **白血球、血小板減少**；萊姆病早期是**遊走性紅斑**（erythema migrans）（關節炎、顏面神經麻痺是晚期）；巴貝氏蟲症多無症狀；恙蟲病的焦痂**不會遊走**（arth-38）。
 
 ## 📝 出題模式

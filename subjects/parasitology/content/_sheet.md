@@ -454,15 +454,15 @@
 ## 期末比較｜傳播方式：機械、生物、遺傳
 @ch arthropods
 @fig vector-transmission
-| 方式 | 病原在體內 | 例子 |
-|---|---|---|
-| **機械式** mechanical | 不變，只是沾附 | 蒼蠅（housefly）、蟑螂（cockroach） |
-| **繁殖型** propagative | **只增殖** | 登革熱（dengue fever）、黃熱病（yellow fever） |
-| **發育繁殖型** cyclopropagative | **增殖＋發育** | **瘧疾**（malaria） |
-| **發育型** cyclodevelopmental | **只發育** | **絲蟲**（filaria） |
-| **經卵** transovarial | 親代 → 卵 → 子代 | **恙蟲病**（scrub typhus）（恙蟎 trombiculid mite） |
-| **跨蟲期** transstadial | 幼蟲 → 若蟲 → 成蟲 | **洛磯山斑疹熱**（Rocky Mountain spotted fever）（蜱 tick） |
+| 類型 | 增殖（multiply） | 發育（develop） | 例子 |
+|---|---|---|---|
+| **繁殖型** propagative | **✓** | ✗ | 登革熱（dengue fever）、黃熱病（yellow fever） |
+| **發育繁殖型** cyclopropagative | **✓** | **✓** | **瘧疾**（malaria） |
+| **發育型** cyclodevelopmental | ✗ | **✓** | **絲蟲**（filaria） |
+| **機械式** mechanical（不是生物式） | ✗ | ✗ | 蒼蠅（housefly）、蟑螂（cockroach）帶菌 |
 
+- 拆字記：**cyclo-**＝有發育階段；**propagative**＝數量變多；**developmental**＝只發育。
+- 遺傳式另外算：**經卵**（transovarial，親代 → 卵 → 子代）＝**恙蟲病**（scrub typhus，恙蟎 trombiculid mite）；**跨蟲期**（transstadial，幼蟲 → 若蟲 → 成蟲）＝**洛磯山斑疹熱**（Rocky Mountain spotted fever，蜱 tick）。
 - 被**吃進去**的是中間宿主（劍水蚤 copepod, _Cyclops_、甲蟲、蝦蟹），不是叮咬的病媒。
 
 ## 期末比較｜三種斑疹傷寒

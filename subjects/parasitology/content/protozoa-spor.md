@@ -102,6 +102,8 @@
 | 發育中活動體（trophozoite） | 多維持環狀                                      | **阿米巴狀**、大空泡                         | **帶狀（band form）**、籃狀（basket form） | 緊實                                                      |
 | 裂殖體                      | **周邊血很少見**（重症才有）、8–24 個 merozoite | 12–24 個                                     | **6–12 個、菊花狀（rosette）**、周邊血常見 | 4–16 個                                                   |
 | 配子體                      | **新月形／香腸形（crescent）**、Laveran's bib   | 圓到橢圓、填滿細胞                           | 緊實                                       | 似 vivax                                                  |
+| 休眠子（hypnozoite） | ✗ | **✓ → relapse** | ✗ | **✓ → relapse** |
+| 招牌 | 腦性瘧（cerebral malaria）、黑水熱（blackwater fever） | 紅血球變大、阿米巴狀 | 72 小時發作、腎病變（nephropathy） | 橢圓、鬚狀邊緣 |
 
 - 周邊血通常只看到 ring form 與 gametocyte；**惡性瘧（_Plasmodium falciparum_）的晚期活動體（trophozoite）與裂殖體黏在深部血管（sequestration）**。
 
@@ -145,6 +147,19 @@
 - **Artemisinin（青蒿素）**：血液裂殖體殺滅劑；衍生物 artesunate、artemether、arteether；**WHO 建議 ACT（artemisinin-based combination therapy）**；**屠呦呦 2015 年諾貝爾獎**。
 - 其他組合：quinine／mefloquine＋**doxycycline**（光敏感）、pyrimethamine＋sulfadoxine（Fansidar，抗藥）、pyrimethamine＋dapsone、**atovaquone＋proguanil（Malarone；出發前 2 天到離開後 7 天）**。
 - **MDA（大規模藥物投予）**：不經個別診斷就給族群投藥，用於接近根除、湄公河多重抗藥地區、流行、緊急狀況；endectocide（如 ivermectin）殺吸血的蚊子（mosquito）。
+
+### 選項常混在一起的藥：哪些能治瘧疾
+
+| 藥物 | 治瘧疾（malaria）？ | 用途 |
+| --- | --- | --- |
+| **ACT**（青蒿素複方） | **✓ 首選** | 惡性瘧（_P. falciparum_），WHO 建議 |
+| **Chloroquine** | ✓ | 血液期；惡性瘧多抗藥；**殺不到 hypnozoite** |
+| **Primaquine** | ✓ | **hypnozoite**、配子體；先驗 **G6PD** |
+| **Doxycycline** | ✓（**搭配**其他藥，不單獨治療） | 預防，或配 quinine／mefloquine；光敏感（photosensitivity） |
+| Praziquantel | ✗ | 吸蟲、絛蟲（牛羊肝吸蟲 _Fasciola hepatica_ 效果差） |
+| Albendazole、Mebendazole | ✗ | 線蟲等蠕蟲 |
+
+- 考古（113 第 2–3 題）：西非回來的惡性瘧病人，選項只有 doxycycline、praziquantel、albendazole、mebendazole → 選 **doxycycline**；選項有 ACT 就選 ACT。
 
 ### 瘧原蟲各時期與用藥對照
 
