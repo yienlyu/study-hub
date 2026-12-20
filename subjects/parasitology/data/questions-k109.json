@@ -2142,7 +2142,7 @@
       }
     ],
     "answer": ["A"],
-    "explain": "(A) 衛氏肺吸蟲（_Paragonimus westermani_）\n常見肺部症狀：咳嗽、血痰\n符合\n(B) 日本血吸蟲（_Schistosoma japonicum_）\n肝脾腫大、腸血吸蟲病（schistosomiasis）\n泌尿性、膀胱相關的請想到埃及血吸蟲（_Schistosoma haematobium_）\n(C) 中華肝吸蟲（_Clonorchis sinensis_）\n肝脾腫大、膽管相關病變\n腦膜炎是因衛氏肺吸蟲NLM 異位寄生造成\n(D) 槍狀肝吸蟲（_Dicrocoelium dendriticum_）\n嚴重會腹瀉和膽管炎\n泌尿性、膀胱相關的請想到埃及血吸蟲",
+    "explain": "(A) 衛氏肺吸蟲（_Paragonimus westermani_）\n常見肺部症狀：咳嗽、血痰\n符合\n(B) 日本血吸蟲（_Schistosoma japonicum_）\n肝脾腫大（hepatosplenomegaly）、腸血吸蟲病（schistosomiasis）\n泌尿性、膀胱相關的請想到埃及血吸蟲（_Schistosoma haematobium_）\n(C) 中華肝吸蟲（_Clonorchis sinensis_）\n肝脾腫大、膽管相關病變\n腦膜炎是因衛氏肺吸蟲NLM 異位寄生造成\n(D) 槍狀肝吸蟲（_Dicrocoelium dendriticum_）\n嚴重會腹瀉和膽管炎\n泌尿性、膀胱相關的請想到埃及血吸蟲",
     "topics": ["吸蟲"],
     "pattern": "選正確／單一概念題"
   },

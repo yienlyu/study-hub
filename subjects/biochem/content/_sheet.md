@@ -127,6 +127,109 @@
 - **HAT 加乙醯基 → 開；HDAC → 關；CpG 甲基化 → 關**。
 - **σ⁷⁰** housekeeping、**σ³²** heat shock。Zinc finger：2 Cys＋2 His 抓 Zn²⁺。
 
+## 期末比較｜Leading vs Lagging strand
+@ch ch25
+@fig replication-fork
+| | Leading strand（領導股） | Lagging strand（落後股） |
+|---|---|---|
+| 和 fork 方向 | **相同** | **相反** |
+| 合成 | **連續** | 不連續，一段段 **Okazaki fragment（DNA）** |
+| Primer | 起始時一個 | **每一段都要一個** |
+| 聚合酶（*E. coli*） | Pol III | Pol III |
+| 聚合酶（真核） | **Pol ε** | **Pol δ** |
+| Ligase | 幾乎不用 | **每段都要接** |
+| 速度 | **一樣**（trombone model） | 一樣 |
+
+## 期末比較｜Pol I、II、III 與兩種 exonuclease
+@ch ch25
+@fig dna-pol-klenow
+|  | Pol I | Pol II | Pol III |
+| --- | --- | --- | --- |
+| 基因 | *polA* | *polB* | *polC* |
+| 每細胞分子數 | **約 400**（要去除很多 primer） | 約 100 | **約 10**（只有一個 oriC，理論上兩個 fork 就夠） |
+| 速度（nt/s） | 16–20 | 2–5 | **250–1,000** |
+| Processivity | 3–200 | 10,000 | **500,000** |
+| **3'→5' exonuclease（校正）** | ＋ | ＋ | ＋（ε subunit／DnaQ） |
+| **5'→3' exonuclease（去 primer）** | **＋（只有 Pol I）** | − | − |
+| 主要功能 | **去除 RNA primer**、修補 | 修補 | **複製（leading＋lagging）** |
+
+| | 3′→5′ exonuclease | 5′→3′ exonuclease |
+|---|---|---|
+| 用途 | **校正**（proofreading） | **去除 RNA primer** |
+| 誰有 | Pol I、II、III **都有** | **只有 Pol I** |
+| Klenow fragment | **保留** | **沒有** → 不能 nick translation |
+
+## 期末比較｜模板股 vs 編碼股
+@ch ch26
+| 用來當模板的那股 | 沒有當模板的那股 |
+| --- | --- |
+| **template strand**（模板股） | **non-template strand** |
+| **antisense strand**（反義股，不要翻成「沒有意義」） | **sense strand**（有義股） |
+| **non-coding strand** | **coding strand**（編碼股） |
+
+- mRNA 和**編碼股**序列一樣（T 換 U），和**模板股**互補。
+
+## 期末比較｜轉錄終止：ρ-independent vs ρ-dependent
+@ch ch26
+@fig prok-transcription
+|  | **ρ-independent** | **ρ-dependent** |
+| --- | --- | --- |
+| 機制 | RNA 自己形成 **hairpin loop（stem-loop）**，造成立體障礙，聚合酶結合不穩而脫離 | **ρ protein** 結合在 RNA 上往 3' 端移動，把 RNA-DNA 雜交解開，RNA 掉下來 |
+| 序列特徵 | hairpin 是 **GC-rich**（要夠緊密才不會被破壞），後面接 **U-rich tract**；U 來自 **模板股上的 A-rich terminator sequence** | **rut（rho utilization）element = CA-rich**，在 **RNA** 上（不是 DNA） |
+| ρ protein | 不需要 | **ATP-dependent RNA-DNA helicase** |
+
+## 期末比較｜三種 splicing
+@ch ch26
+@fig splicing-types
+| 種類 | 催化 | 攻擊者 | 產物 |
+| --- | --- | --- | --- |
+| **Group I** | **self-splicing（ribozyme）** | 外來游離 **guanosine 的 3'-OH** | **線狀**（linear） intron（不形成 lariat） |
+| **Group II** | **self-splicing（ribozyme）** | intron 內部 **adenosine 的 2'-OH** | **lariat（套索）** |
+| **Spliceosome** | snRNA＋蛋白質 | 同 group II 的 lariat 機制 | **lariat** |
+
+## 期末比較｜Negative vs Positive regulation
+@ch ch28
+@fig lac-operon-states
+|  | 訊號分子讓它**離開** DNA | 訊號分子讓它**接上** DNA |
+| --- | --- | --- |
+| **Negative**（repressor） | 基因**打開**（例：lactose 與 lac repressor） | 基因**關掉**（例：Trp 與 trp repressor） |
+| **Positive**（activator） | 基因**關掉** | 基因**打開**（例：cAMP 與 CRP） |
+
+## 期末比較｜Trp operon：Repression vs Attenuation
+@ch ch28
+@fig trp-attenuation
+|  | **Repression**（抑制） | **Attenuation**（衰減作用） |
+| --- | --- | --- |
+| 誰在作用 | **Trp repressor**（trpR 的產物） | leader（trpL）mRNA 的**二級結構** |
+| 感應什麼 | Trp 本身：Trp 是 **corepressor**，接上去 repressor 才能抓 operator | **Trp-tRNA** 夠不夠 |
+| 影響哪一步 | 轉錄**起始** | 轉錄已經開始，**提早終止** |
+| 比喻 | 總開關 | 微調 |
+
+|  | **Trp 多** | **Trp 少** |
+| --- | --- | --- |
+| Trp-tRNA | 夠 | 不夠 |
+| 核糖體 | 很快通過第 1 段，停在 stop codon、**蓋住第 2 段** | **卡在第 1 段的 Trp codon** |
+| 配對 | **3:4** | **2:3** |
+| 結果 | **轉錄提早終止**，只剩短的 leader mRNA | 轉錄繼續，做出完整 trp mRNA |
+
+## 期末比較｜Histone 乙醯化 vs DNA 甲基化
+@ch ch28
+|  | **Histone acetylation** | **DNA methylation** |
+| --- | --- | --- |
+| 加在哪裡 | histone 尾端的 **Lys** | **CpG island** 的 **cytosine**（→ 5-methylcytosine） |
+| 酵素 | **HAT** 加上；**HDAC** 移除 | **DNA methyltransferase** |
+| 染色質 | 加上 → **open chromatin** | 甲基化 → 更緊密，並招來 HDAC 與 methyl-binding protein |
+| 基因表現 | **↑ 活化**；HDAC 去掉乙醯基 → ↓ | **↓ gene silencing**（基因靜默） |
+
+## 期末比較｜miRNA vs siRNA
+@ch ch28
+@fig mirna-sirna
+|  | **miRNA**（含 stRNA） | **siRNA** |
+| --- | --- | --- |
+| 來源 | 自己基因轉錄的 **hairpin precursor** | 長的**雙股 RNA**，或人工合成 |
+| 和目標 mRNA 配對 | 通常**不完全** | **完全互補** |
+| 主要結果 | **抑制轉譯**，也會促進分解 | **切斷 mRNA** |
+
 ## β-oxidation 與 ATP 計算
 @ch ch17
 @fig beta-oxidation

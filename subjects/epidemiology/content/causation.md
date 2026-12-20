@@ -97,6 +97,16 @@
 - **Consistency vs coherence**：consistency = **同一關聯在不同人群或研究重複出現**；coherence = **流病結果和實驗、臨床、基礎醫學證據相符**。
 - **Ioannidis（2016）評論**：現在仍適用的三個是 **consistency、temporality（最重要）、experiment**，其餘要看研究情境；但沒有更好的準則，「每年題目都還是會考 Hill's criteria」。
 
+### Consistency vs Coherence vs Plausibility
+
+| 準則 | 和什麼一致 | 題目線索 |
+|---|---|---|
+| **Consistency** 一致性 | **其他人群、其他研究** | 各國都看到同樣關聯 |
+| **Coherence** 連貫性 | **實驗、臨床、既有知識** | 流病結果和病理、動物實驗不衝突 |
+| **Plausibility** 生物合理性 | **生物機轉** | 有機轉可以解釋 |
+
+- 最重要＝**時序性**；最弱＝**特異性**；強度看 **RR／OR**，不看 P 值。
+
 ### 課本（Gordis）修改版準則
 
 課本用 1964 美國 Surgeon General 抽菸報告的列表，對應 Hill 準則：

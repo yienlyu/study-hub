@@ -83,6 +83,19 @@
 
 <div data-fig="vector-transmission"></div>
 
+### 六種傳播方式一次比
+
+| 方式 | 病原在體內 | 例子 |
+|---|---|---|
+| **機械式** mechanical | 不變，只是沾附 | 蒼蠅（housefly）、蟑螂（cockroach） |
+| **繁殖型** propagative | **只增殖** | 登革熱（dengue fever）、黃熱病（yellow fever） |
+| **發育繁殖型** cyclopropagative | **增殖＋發育** | **瘧疾**（malaria） |
+| **發育型** cyclodevelopmental | **只發育** | **絲蟲**（filaria） |
+| **經卵** transovarial | 親代 → 卵 → 子代 | **恙蟲病**（scrub typhus）（恙蟎 trombiculid mite） |
+| **跨蟲期** transstadial | 幼蟲 → 若蟲 → 成蟲 | **洛磯山斑疹熱**（Rocky Mountain spotted fever）（蜱 tick） |
+
+- 被**吃進去**的是中間宿主（劍水蚤 copepod, _Cyclops_、甲蟲、蝦蟹），不是叮咬的病媒。
+
 ## 6. 蚊 Mosquitoes ⭐⭐⭐（最重要的醫學節肢動物）
 
 ### 分類
@@ -121,6 +134,14 @@
 - **埃及斑蚊只分布在北回歸線以南** → 台南、高雄是登革熱主要流行區（兩種都有）；台北只有白線斑蚊。
 - **埃及斑蚊比白線斑蚊重要**：住在**家戶內**（難防治），且吸血**神經質、多次叮咬**（一次吸飽要叮三四人）→ 傳播效率高；白線斑蚊偏戶外、一次叮一人。
 - 白線斑蚊原產亞洲，**1985 年起隨輪胎、幸運竹入侵美國、歐洲**。東鄉斑蚊（_Aedes togoi_）的孑孓耐鹹水（野柳海蝕洞）。
+
+### 埃及斑蚊 vs 白線斑蚊
+
+| | 埃及斑蚊 *Ae. aegypti* | 白線斑蚊 *Ae. albopictus* |
+|---|---|---|
+| 胸背 | **豎琴狀**白紋 | **一條**白色縱線 |
+| 分布 | 台灣**南部** | **全台** |
+| 棲所 | **室內**，多次叮咬、效率高 | **戶外** |
 
 ### 家蚊 _Culex_
 
@@ -204,6 +225,16 @@
 | **叢林型斑疹傷寒（恙蟲病）**（scrub typhus）  | **恙蟎（trombiculid mite）幼蟲**（chigger (trombiculid larva)） | 未治療 3–60% |
 | **地方性斑疹傷寒**（endemic (murine) typhus） | **鼠蚤**（rat flea (Xenopsylla cheopis)）   | 最輕         |
 
+### 三種斑疹傷寒：病原與特色
+
+| | 流行性 epidemic | 地方性 endemic（murine） | 叢林型 scrub（恙蟲病 scrub typhus） |
+|---|---|---|---|
+| 病原 | *Rickettsia prowazekii* | *R. typhi* | ***Orientia tsutsugamushi*** |
+| 病媒 | **體蝨**（body louse） | **鼠蚤**（rat flea） | **恙蟎（trombiculid mite）「幼蟲」**（chigger） |
+| 特色 | **最嚴重** | 最輕；蚤糞污染傷口 | **焦痂**（eschar）、清明前後 |
+
+- **傷寒**（typhoid fever）是 *Salmonella* 的細菌病，不在這三種裡。
+
 ### 疥蟎 _Sarcoptes scabiei_ var. _hominis_
 
 - 約 0.4 mm，**鑽進表皮角質層挖隧道、產卵**；好發手指間、手腕皺摺（也可在腋下、乳頭、肚臍、外生殖器、足）；對代謝物過敏 → **劇癢、夜間更癢**，抓破繼發細菌感染。
@@ -213,6 +244,20 @@
 ### 塵蟎
 
 - 分泌物、排泄物與蟲體本身都是**過敏原**（allergen）（兒童氣喘）；常見種：歐洲室塵蟎 _D. pteronyssinus_、美洲室塵蟎 _D. farinae_、熱帶無爪蟎 _Blomia tropicalis_ 等五種。
+
+### 蚤、蝨、臭蟲、蜱、蟎比較
+
+| | 蚤 flea | 蝨 louse | 臭蟲 bed bug | 蜱 tick | 蟎 mite |
+|---|---|---|---|---|---|
+| 綱 | 昆蟲 | 昆蟲 | 昆蟲 | **蛛形** | **蛛形** |
+| 成蟲腳數 | 6 | 6 | 6 | **8** | **8** |
+| 外形 | **左右扁**、會跳 | 有爪抓毛髮 | **上下扁** | 無頭胸腹之分 | 多 < 1 mm |
+| 變態 | **完全** | 不完全 | 不完全 | 不完全 | 不完全 |
+| 傳 | **鼠疫**（plague）、地方性斑疹傷寒（endemic (murine) typhus） | 體蝨（body louse, _Pediculus humanus corporis_）：流行性斑疹傷寒（epidemic typhus）、戰壕熱（trench fever）、回歸熱（relapsing fever） | **不傳病** | 萊姆病（Lyme disease）、洛磯山斑疹熱（Rocky Mountain spotted fever）、巴貝氏蟲（_Babesia_）、SFTS | 恙蟎（trombiculid mite）：恙蟲病（scrub typhus）；疥蟎（_Sarcoptes scabiei_）：疥瘡（scabies）；塵蟎（house dust mite, _Dermatophagoides_）：過敏 |
+
+- 頭蝨（head louse, _Pediculus humanus capitis_）、陰蝨（pubic louse, _Pthirus pubis_）**主要是騷擾**，傳病看**體蝨**（body louse, _Pediculus humanus corporis_）。蜱（tick）、蟎的**幼期是 6 隻腳**。
+- **硬蜱**（hard tick）：有盾板、長時間吸血；**軟蜱**（soft tick）：無盾板、短時間多次吸血，傳蜱媒回歸熱（relapsing fever）。
+- 鼠疫（plague）防治：**先殺蚤、再滅鼠**。
 
 ## 百十四共筆（week14）補充 ⭐⭐
 

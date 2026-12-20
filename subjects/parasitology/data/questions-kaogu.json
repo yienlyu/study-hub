@@ -1453,7 +1453,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "人是犬蛔蟲（Toxocara canis）的保幼宿主：吃入胚胎化蟲卵 → 小腸孵出幼蟲 → 穿腸壁經血流到肝、肺、眼、腦等，幼蟲在組織中游走但不發育為成蟲 → 內臟幼蟲移行症（visceral larva migrans）（VLM，肝腫大、嗜酸性球增多）、眼部幼蟲移行症（OLM，可失明、被誤認為視網膜母細胞瘤）、神經型 → 選 D。\n人體內沒有成蟲，所以不會有搶奪營養、阻塞腸管等成蟲造成的傷害；線蟲也沒有吸盤。",
+    "explain": "人是犬蛔蟲（Toxocara canis）的保幼宿主：吃入胚胎化蟲卵 → 小腸孵出幼蟲 → 穿腸壁經血流到肝、肺、眼、腦等，幼蟲在組織中游走但不發育為成蟲 → 內臟幼蟲移行症（visceral larva migrans）（VLM，肝腫大 hepatomegaly、嗜酸性球增多）、眼部幼蟲移行症（OLM，可失明、被誤認為視網膜母細胞瘤）、神經型 → 選 D。\n人體內沒有成蟲，所以不會有搶奪營養、阻塞腸管等成蟲造成的傷害；線蟲也沒有吸盤。",
     "topics": ["蟯蟲與犬蛔蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -1827,7 +1827,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "內臟幼蟲移行症（Visceral Larva Migrans，VLM）最典型的病原是犬蛔蟲 Toxocara canis（與貓蛔蟲 T. cati）：人吃入胚胎化蟲卵後，幼蟲在肝、肺等內臟移行 → 肝腫大、發燒、咳嗽、嗜酸性球明顯增多 → 選 D。\n犬鉤蟲（A. caninum）、巴西鉤蟲（_Ancylostoma braziliense_）造成的是皮膚幼蟲移行症（cutaneous larva migrans）（CLM）；蟯蟲（_Enterobius vermicularis_）、鞭蟲（_Trichuris trichiura_）、薑片蟲（_Fasciolopsis buski_）是腸道寄生，不造成 VLM。",
+    "explain": "內臟幼蟲移行症（Visceral Larva Migrans，VLM）最典型的病原是犬蛔蟲 Toxocara canis（與貓蛔蟲 T. cati）：人吃入胚胎化蟲卵後，幼蟲在肝、肺等內臟移行 → 肝腫大（hepatomegaly）、發燒、咳嗽、嗜酸性球明顯增多 → 選 D。\n犬鉤蟲（A. caninum）、巴西鉤蟲（_Ancylostoma braziliense_）造成的是皮膚幼蟲移行症（cutaneous larva migrans）（CLM）；蟯蟲（_Enterobius vermicularis_）、鞭蟲（_Trichuris trichiura_）、薑片蟲（_Fasciolopsis buski_）是腸道寄生，不造成 VLM。",
     "topics": ["蟯蟲與犬蛔蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -2962,7 +2962,7 @@
       }
     ],
     "answer": ["A"],
-    "explain": "犬蛔蟲症（toxocariasis）相關：(B) 血清犬蛔蟲（_Toxocara canis_）抗體（TES-ELISA）陽性；(C) 內臟幼蟲移行造成肝腫大；(D) 常接觸狗；(E) 常在被狗糞污染的沙坑玩耍、吃入胚胎化蟲卵。\n寄生蟲組織移行的典型血液變化是嗜酸性球增多（eosinophilia），不是嗜中性球增多 → (A) 最不相關，選 A。",
+    "explain": "犬蛔蟲症（toxocariasis）相關：(B) 血清犬蛔蟲（_Toxocara canis_）抗體（TES-ELISA）陽性；(C) 內臟幼蟲移行造成肝腫大（hepatomegaly）；(D) 常接觸狗；(E) 常在被狗糞污染的沙坑玩耍、吃入胚胎化蟲卵。\n寄生蟲組織移行的典型血液變化是嗜酸性球增多（eosinophilia），不是嗜中性球增多 → (A) 最不相關，選 A。",
     "topics": ["蟯蟲與犬蛔蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -4323,7 +4323,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "大量的薑片蟲（_Fasciolopsis buski_）感染會造成十二指腸潰瘍症及腹瀉，嚴重時患者的糞便呈黃綠色並含有大量未消化食物（Markell & Voge’s, p.168）。題幹除了上述內容還有以下幾點線索：\n一、來自嘉南地區：此蟲常見於水源豐富處，農民感染率高\n二、有出血症狀：嚴重的腸機械性損傷，應選大型且住在腸道的蟲\n三、stool（糞便）中有未消化完全的食物：可能是因寄生蟲數量多到覆蓋腸壁，妨礙吸收與消化\n選項皆為吸蟲，由以上線索可知要選大型的腸道吸蟲，故選(D)\n(A) 衛氏肺吸蟲（P. westermani）：肺吸蟲（_Paragonimus_）\n(B) 中華肝吸蟲（C. sinensis）：肝吸蟲（liver fluke）\n(C) 槍形吸蟲（D. dendriticum）：肝吸蟲\n(D) 薑片蟲（F. buski）：腸道吸蟲\n(E) 橫川吸蟲（M. yokogawai）：腸道吸蟲\n\n＊吸蟲與寄生部位小整理：\n\n| 分類 | 吸蟲 | 中間宿主 | 寄生部位 | 症狀 |\n|---|---|---|---|---|\n| 肺吸蟲（_Paragonimus_） | 衛氏肺吸蟲 P. westermani | 1st：螺（自由川蜷）Semisulcospira libertina；2nd：螃蟹 | 幼蟲會在小腸脫囊，穿過腸壁、橫膈及胸膜，到達肺部後形成囊體 | 咳嗽、痰中帶血並有蟲卵、發熱、慢性支氣管炎，臨床症狀和肺結核相似 |\n| 肝吸蟲（liver fluke） | 中華肝吸蟲 C. sinensis | 1st：螺（滿州泥螺）Parafossarulus manchouricus；2nd：淡水魚 | 膽管、膽囊 | 膽管堵塞、黃疸、膽囊結石、膽囊炎、膽道腺癌 |\n| 肝吸蟲 | 槍形吸蟲 D. dendriticum | 1st：陸螺；2nd：螞蟻 | 寄生於牛羊等草食性動物的膽管，人感染是因不小心吃到螞蟻 | 脹氣、腹瀉、嘔吐、便秘、膽絞痛 |\n| 肝吸蟲 | 牛羊肝吸蟲 F. hepatica | 1st：螺（椎實螺）Lymnaea spp.；2nd：不需要 | 寄生於草食性動物，人為偶發性感染；幼蟲穿過十二指腸，進入腹腔，進入肝臟，最後到達膽管 | 損傷性肝炎、腹腔內出血、胃腸不適、肝脾腫大、膽道上皮增生、膽管纖維化／鈣化、膽道阻塞 |\n| 腸道吸蟲 | 薑片蟲 F. buski | 1st：螺（扁捲螺）Planorbid snail；2nd：水生植物 | 可寄生於整個腸道，但以腸道上段為主 | 臉部水腫、腹痛、慢性腹瀉、便秘、出血、貧血，嚴重時會腸阻塞 |\n| 腸道吸蟲 | 異形異形吸蟲 H. heterophyes | 1st：螺；2nd：烏魚、海水魚 | 十二指腸至盲腸 | 一般無症狀；僅有嚴重感染時引起腹痛腹瀉、嘔吐等症狀。當蟲卵隨血液循環至腦或脊髓會引起癲癇 |\n| 腸道吸蟲 | 橫川異形吸蟲 M. yokogawai | 1st：螺；2nd：淡水魚 | 空腸與迴腸上段 | 同異形異形吸蟲 |\n| 腸道吸蟲 | 棘口吸蟲 Echinostoma spp. | 1st：螺；2nd：螺、水生植物、蛙、魚等多樣宿主 | 成蟲寄生於小腸 | 一般無症狀；輕微引起腹痛、腹瀉、便秘；嚴重造成腸黏膜發炎與潰瘍、貧血 |",
+    "explain": "大量的薑片蟲（_Fasciolopsis buski_）感染會造成十二指腸潰瘍症及腹瀉，嚴重時患者的糞便呈黃綠色並含有大量未消化食物（Markell & Voge’s, p.168）。題幹除了上述內容還有以下幾點線索：\n一、來自嘉南地區：此蟲常見於水源豐富處，農民感染率高\n二、有出血症狀：嚴重的腸機械性損傷，應選大型且住在腸道的蟲\n三、stool（糞便）中有未消化完全的食物：可能是因寄生蟲數量多到覆蓋腸壁，妨礙吸收與消化\n選項皆為吸蟲，由以上線索可知要選大型的腸道吸蟲，故選(D)\n(A) 衛氏肺吸蟲（P. westermani）：肺吸蟲（_Paragonimus_）\n(B) 中華肝吸蟲（C. sinensis）：肝吸蟲（liver fluke）\n(C) 槍形吸蟲（D. dendriticum）：肝吸蟲\n(D) 薑片蟲（F. buski）：腸道吸蟲\n(E) 橫川吸蟲（M. yokogawai）：腸道吸蟲\n\n＊吸蟲與寄生部位小整理：\n\n| 分類 | 吸蟲 | 中間宿主 | 寄生部位 | 症狀 |\n|---|---|---|---|---|\n| 肺吸蟲（_Paragonimus_） | 衛氏肺吸蟲 P. westermani | 1st：螺（自由川蜷）Semisulcospira libertina；2nd：螃蟹 | 幼蟲會在小腸脫囊，穿過腸壁、橫膈及胸膜，到達肺部後形成囊體 | 咳嗽、痰中帶血並有蟲卵、發熱、慢性支氣管炎，臨床症狀和肺結核相似 |\n| 肝吸蟲（liver fluke） | 中華肝吸蟲 C. sinensis | 1st：螺（滿州泥螺）Parafossarulus manchouricus；2nd：淡水魚 | 膽管、膽囊 | 膽管堵塞、黃疸、膽囊結石、膽囊炎、膽道腺癌 |\n| 肝吸蟲 | 槍形吸蟲 D. dendriticum | 1st：陸螺；2nd：螞蟻 | 寄生於牛羊等草食性動物的膽管，人感染是因不小心吃到螞蟻 | 脹氣、腹瀉、嘔吐、便秘、膽絞痛 |\n| 肝吸蟲 | 牛羊肝吸蟲 F. hepatica | 1st：螺（椎實螺）Lymnaea spp.；2nd：不需要 | 寄生於草食性動物，人為偶發性感染；幼蟲穿過十二指腸，進入腹腔，進入肝臟，最後到達膽管 | 損傷性肝炎、腹腔內出血、胃腸不適、肝脾腫大（hepatosplenomegaly）、膽道上皮增生、膽管纖維化／鈣化、膽道阻塞 |\n| 腸道吸蟲 | 薑片蟲 F. buski | 1st：螺（扁捲螺）Planorbid snail；2nd：水生植物 | 可寄生於整個腸道，但以腸道上段為主 | 臉部水腫、腹痛、慢性腹瀉、便秘、出血、貧血，嚴重時會腸阻塞 |\n| 腸道吸蟲 | 異形異形吸蟲 H. heterophyes | 1st：螺；2nd：烏魚、海水魚 | 十二指腸至盲腸 | 一般無症狀；僅有嚴重感染時引起腹痛腹瀉、嘔吐等症狀。當蟲卵隨血液循環至腦或脊髓會引起癲癇 |\n| 腸道吸蟲 | 橫川異形吸蟲 M. yokogawai | 1st：螺；2nd：淡水魚 | 空腸與迴腸上段 | 同異形異形吸蟲 |\n| 腸道吸蟲 | 棘口吸蟲 Echinostoma spp. | 1st：螺；2nd：螺、水生植物、蛙、魚等多樣宿主 | 成蟲寄生於小腸 | 一般無症狀；輕微引起腹痛、腹瀉、便秘；嚴重造成腸黏膜發炎與潰瘍、貧血 |",
     "topics": ["吸蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -5221,7 +5221,7 @@
       }
     ],
     "answer": ["C"],
-    "explain": "血吸蟲病（schistosomiasis）致病機轉為蟲卵引起的免疫反應，主要為Granuloma formation，後續會阻塞肝門靜脈引 起肝脾臟腫大",
+    "explain": "血吸蟲病（schistosomiasis）致病機轉為蟲卵引起的免疫反應，主要為Granuloma formation，後續會阻塞肝門靜脈引 起肝脾臟腫大（hepatosplenomegaly）",
     "topics": ["吸蟲"],
     "pattern": "選正確／單一概念題"
   },

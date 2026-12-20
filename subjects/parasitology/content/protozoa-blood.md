@@ -141,6 +141,19 @@
 
 <div data-fig="kinetoplastid-compare"></div>
 
+### 非洲錐蟲 vs 美洲錐蟲
+
+| | 非洲 *T. brucei* | 美洲 *T. cruzi*（Chagas） |
+|---|---|---|
+| 病媒 | 采采蠅（tsetse fly） | 錐鼻蟲（triatomine bug） |
+| 傳播 | **前位** salivarian：**叮咬注入** | **後位** stercorarian：**糞便污染**傷口、結膜 |
+| 叮咬處 | chancre | **chagoma**、**Romaña's sign**（單側眼瞼腫） |
+| 器官 | 淋巴結、**CNS** | **心臟、食道、結腸**（Auerbach's plexus 破壞） |
+| 免疫逃脫 | **VSG 抗原變換** | 躲進細胞，無明顯抗原變異 |
+| 抗體 | **IgM** ↑ | **IgG** 為主 |
+| 特殊診斷 | CSF、CATT | **xenodiagnosis** |
+| 藥 | pentamidine、suramin、melarsoprol、DFMO | **nifurtimox、benznidazole** |
+
 ### 前位傳播 vs 後位傳播
 
 看感染期在病媒的**哪一端**成熟：

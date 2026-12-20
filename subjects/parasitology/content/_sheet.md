@@ -57,7 +57,7 @@
 | 自由生活阿米巴 | *Naegleria fowleri* | *Acanthamoeba* | *Balamuthia* |
 |---|---|---|---|
 | 病 | **PAM**，急性 7–10 天死亡 | **GAE**（慢性）＋**角膜炎** | GAE |
-| 對象 | **健康年輕人**，溫水嗆鼻 | 免疫低下；**隱形眼鏡** | 免疫低下 |
+| 對象 | **健康年輕人**，溫水嗆鼻 | 免疫低下；**隱形眼鏡** | 免疫低下、**免疫正常都會** |
 | 組織裡 | 只有活動體 | 活動體＋囊體 | 活動體＋囊體 |
 
 ## 期末｜血液鞭毛蟲
@@ -127,6 +127,367 @@
 
 - 機械式：蒼蠅（housefly）、蟑螂（cockroach）。**完全變態：蚊、蠅、蚤**（flea）；不完全：蟑螂、蝨（louse）、臭蟲（bed bug, _Cimex_）。
 - **瘧蚊（_Anopheles_）幼蟲沒有呼吸管、平貼水面，成蚊停棲時腹部翹起**；埃及斑蚊（_Aedes aegypti_）只在北回歸線以南、住家裡。
+
+## 期末比較｜假葉目 vs 圓葉目
+@ch cestodes-pseudo
+@fig slide-cestode-scolex, slide-cestode-egg-apolysis
+| | 假葉目 Pseudophyllidea | 圓葉目 Cyclophyllidea |
+|---|---|---|
+| 代表 | *D. latum*、*S. mansoni* | *Taenia*、*Hymenolepis*、*Dipylidium*、*Echinococcus* |
+| 頭節（scolex） | 杏仁形、**2 條吸溝**（bothria） | 球狀、**4 個吸盤**（suckers），可有頂突與鉤 |
+| 子宮孔（uterine pore） | **有** → 直接排卵 | **無** → 節片脫落才排卵 |
+| 生殖孔（genital pore） | **腹面中線** | **側緣** |
+| 蟲卵 | **有卵蓋**（operculum），孵出纖毛幼蟲 coracidium | **無卵蓋**，內含六鉤蚴（oncosphere） |
+| 脫節 | **Anapolytic** | **Apolytic** |
+| 中間宿主 | **2 個** | **0 或 1 個** |
+| 感染期幼蟲 | plerocercoid | cysticercus、cysticercoid、hydatid cyst |
+
+- 兩目共同點：**沒有消化道**、雌雄同體、有**石灰小體**（calcareous corpuscles）、用焰細胞（flame cell）排泄。
+
+## 期末比較｜廣節裂頭 vs 曼氏裂頭絛蟲
+@ch cestodes-pseudo
+@fig slide-dlatum-cycle, slide-spirometra-cycle
+| | *Diphyllobothrium latum* 廣節 | *Spirometra mansoni* 曼氏 |
+|---|---|---|
+| 長度 | **3–10 m**（寄生人體最大） | 60–100 cm |
+| GP 子宮 | **玫瑰花瓣狀**（rosette） | **螺旋、團狀**（coiled） |
+| 人是 | **最終宿主**（成蟲在小腸） | **第二中間／保幼宿主**（幼蟲在組織） |
+| 感染期 | 只有 **plerocercoid** | **procercoid 和 plerocercoid 兩種** |
+| 怎麼感染 | 生淡水魚 | 生水裡的劍水蚤（copepod）、生蛙蛇、**蛙皮敷傷口** |
+| 疾病 | **B12 缺乏 → 惡性貧血**（pernicious anemia） | **裂頭蚴症**（sparganosis） |
+| 最終宿主 | 人、吃魚的哺乳類 | **貓、狗、狐狸** |
+
+- 第一中間宿主都是**劍水蚤**（copepod, _Cyclops_）。
+
+## 期末比較｜豬肉、牛肉、亞洲絛蟲
+@ch cestodes-cyclo
+@fig cestode-segments, taenia-cycle
+| | *Taenia solium* 豬肉 | *T. saginata* 牛肉 | *T. asiatica* 亞洲 |
+|---|---|---|---|
+| 頭節 | 4 吸盤、**頂突＋2 排鉤** | 4 吸盤、**無鉤無頂突** | 無鉤，頂突不明顯 |
+| 長度 | 2–4 m | **4–8 m（更長）** | 4–8 m |
+| 卵巢 | **3 葉** | **2 葉** | 2 葉 |
+| GP 子宮分支 | **7–13** | **15–30** | 16–21 |
+| GP 活動力 | 隨糞便**被動**排出 | **自己爬出肛門** | 可能自己爬出 |
+| 中間宿主 | 豬（**人也可以**） | 牛 | **野豬，幼蟲在肝** |
+| 囊尾蚴症 cysticercosis | **會** | 不會 | 不會 |
+| 題目線索 | 癲癇、皮下結節 | 生牛肉 | **台灣原住民、生豬肝** |
+
+- **蟲卵分不出三者** → 寫 ***Taenia* spp.**。放射紋在**胎蟲被殼**（embryophore），不在卵殼。
+
+## 期末比較｜豬肉絛蟲：吃到囊尾蚴 vs 吃到蟲卵
+@ch cestodes-cyclo
+@fig taenia-cycle
+| | 吃到豬肉裡的**囊尾蚴** | 吃到**蟲卵**（或自體感染） |
+|---|---|---|
+| 人的角色 | **最終宿主** | **意外中間宿主** |
+| 蟲在哪 | 小腸的**成蟲** | 皮下、眼、腦的**幼蟲** |
+| 疾病 | **Taeniasis** | **Cysticercosis**（腦＝NCC，最常見症狀是**癲癇**） |
+| 診斷 | 糞便找蟲卵、GP | **CT／MRI**、切片、血清；糞便不一定有卵 |
+| 治療 | praziquantel＋瀉藥、niclosamide | albendazole、praziquantel、抗癲癇藥；**眼內只能手術** |
+
+## 期末比較｜短小、縮小包膜絛蟲、犬複殖器絛蟲
+@ch cestodes-cyclo
+@fig small-cestodes
+| | *Hymenolepis nana* 短小 | *H. diminuta* 縮小 | *Dipylidium caninum* 犬複殖器 |
+|---|---|---|---|
+| 長度 | 15–40 mm（**感染人最小**） | 200–600 mm | 10–70 cm |
+| 中間宿主 | 甲蟲，**可以不需要** | 甲蟲、蟑螂（cockroach），**一定需要** | **跳蚤**（flea） |
+| 天然宿主 | 人、鼠 | **鼠** | **狗、貓** |
+| 人的感染期 | **蟲卵**或 cysticercoid | cysticercoid | cysticercoid |
+| 自體感染 | **有** | 無 | 無 |
+| 頭節的鉤 | 20–30 個 | **無鉤** | 約 60 個（4 圈），頂突可伸縮 |
+| 幼蟲形狀 | 瓶狀 | 高腳杯狀 | **心形** |
+| 蟲卵 | **檸檬**、**有極絲** | **荷包蛋**、卵殼放射紋、**無極絲** | **卵袋**（egg packet），約 30 顆 |
+| 節片 | 單側生殖孔 | 單側生殖孔 | **兩側各一個生殖孔**、瓜仁狀 |
+
+## 期末比較｜單胞 vs 多胞絛蟲
+@ch cestodes-cyclo
+@fig echinococcus-cycle
+| | *Echinococcus granulosus* 單胞 | *E. multilocularis* 多胞 |
+|---|---|---|
+| 疾病 | **囊型** cystic echinococcosis | **泡型** alveolar echinococcosis（**蟲癌**） |
+| 最終宿主 | **狗** | **狐狸** |
+| 中間宿主 | **羊、牛**（偶蹄目） | **田鼠**（齧齒類） |
+| 分布 | 全世界畜牧區 | **北半球** |
+| 幼蟲 | 單一大囊、**有完整包膜** | 無數小泡、**無包膜、浸潤、會轉移** |
+| 器官 | **肝 70%、肺 20%** | **肝 98%** |
+| Western blot（16–18 kDa） | **diffuse** band | **sharp** band |
+| 治療 | 手術、**PAIR**＋albendazole | 根治切除＋長期 albendazole，**不能 PAIR** |
+| 題目線索 | 牧羊、牧羊犬；囊破 → **過敏性休克** | 獵狐、皮革業；**誤診肝癌** |
+
+- 兩者都是人吃到**蟲卵**，人是**意外中間宿主** → **糞便檢查驗不出來**。
+
+## 期末比較｜絛蟲的幼蟲型態
+@ch cestodes-pseudo,cestodes-cyclo
+@fig slide-cestode-larvae
+| 幼蟲 | 一眼認 | 誰 |
+|---|---|---|
+| **Procercoid** 原尾蚴 | 在**劍水蚤**（copepod, _Cyclops_）體內 | *D. latum*、*S. mansoni* |
+| **Plerocercoid** 長尾蚴（sparganum） | **實心長條**，在魚、蛙、蛇 | *D. latum*、*S. mansoni* |
+| **Cysticercus** 囊尾蚴 | 水泡，**1 個內翻頭節** | *Taenia* spp. |
+| **Cysticercoid** 擬囊尾蚴 | 有尾巴，在**節肢動物**體內 | *H. nana*、*H. diminuta*、*D. caninum* |
+| **Coenurus** 多頭蚴 | **1 囊、多個頭節**，羊腦 | *T. multiceps* |
+| **Hydatid cyst** 包囊蚴 | 囊內有生發囊、**頭砂**（hydatid sand） | *Echinococcus* |
+
+- 假葉目順序：egg → **coracidium → procercoid → plerocercoid** → adult。
+
+## 期末比較｜痢疾阿米巴 vs 梨形鞭毛蟲
+@ch protozoa-lumen
+@fig entamoeba-cycle
+| | *Entamoeba histolytica* | *Giardia lamblia* |
+|---|---|---|
+| 位置 | **大腸** | **小腸** |
+| 侵入黏膜 | **會** → 燒瓶狀潰瘍 | **不會**，壓平絨毛 |
+| 糞便 | **痢疾**：有血、黏液 | **脂肪瀉**：無血、油、惡臭 |
+| 活動體核數 | 1 | **2**（笑臉） |
+| 成熟囊體核數 | **4** | **4** |
+| 運動 | 偽足，有方向性 | 8 根鞭毛，**落葉狀**（falling leaf） |
+| 腸外 | 肝、肺、腦 | 可到膽道 |
+| 治療 | metronidazole＋**腸腔劑** | metronidazole |
+
+## 期末比較｜痢疾阿米巴、E. dispar、大腸阿米巴
+@ch protozoa-lumen
+| | *E. histolytica* | *E. dispar* | *E. coli* 大腸阿米巴 |
+|---|---|---|---|
+| 致病 | **有** | 無 | 無 |
+| 成熟囊體核數 | 4 | 4 | **8** |
+| 核仁 | 中央 | 中央 | **偏位** |
+| 類染色質體 | 兩端**圓鈍** | 兩端圓鈍 | 兩端**碎裂、尖** |
+| 活動體吞紅血球 | **有** | 通常無 | 無 |
+| 怎麼分 | 和 *E. dispar* **形態分不出**，靠 **PCR、抗原 ELISA** | 同左 | 看核數 |
+
+- 附著靠 **Gal/GalNAc lectin**，不是 mannose。
+
+## 期末比較｜原蟲：有沒有囊體、有沒有波動膜
+@ch protozoa-lumen,protozoa-blood
+| 問題 | 答案 |
+|---|---|
+| **沒有囊體**（腸腔道） | **陰道滴蟲**（*Trichomonas vaginalis*）、**齒齦內阿米巴**（*E. gingivalis*） |
+| **組織裡看得到囊體** | **棘阿米巴**（*Acanthamoeba*）、**巴氏阿米巴**（*Balamuthia*） |
+| **組織裡只有活動體** | 痢疾阿米巴（_Entamoeba histolytica_）、**福氏內格里阿米巴**（*Naegleria*） |
+| 成熟囊體 **4 核** | 痢疾阿米巴、梨形鞭毛蟲（_Giardia lamblia_）、*Endolimax nana* |
+| 成熟囊體 **8 核**／**1 核** | *E. coli*／*Iodamoeba*（大肝糖泡） |
+| **鞭毛＋波動膜** | **陰道滴蟲**（到一半）、**錐蟲**（*Trypanosoma*，全長） |
+| 有鞭毛、**沒有**波動膜 | 梨形鞭毛蟲、利什曼（_Leishmania_） **promastigote** |
+| 纖毛 | 大腸纖毛蟲（*Balantidium coli*） |
+
+## 期末比較｜PAM vs GAE vs 角膜炎
+@ch protozoa-lumen
+@fig fla-routes
+| | PAM | GAE | 棘阿米巴（_Acanthamoeba_）角膜炎 AK |
+|---|---|---|---|
+| 病原 | ***Naegleria fowleri*** | *Acanthamoeba*、*Balamuthia* | **只有 *Acanthamoeba*** |
+| 病程 | **急性**，7–10 天死亡 | **慢性** | **劇烈眼痛** |
+| 對象 | 健康年輕人 | 免疫低下（***Balamuthia* 免疫正常也會**） | **戴隱形眼鏡**的健康人 |
+| 途徑 | 鼻腔 → **篩狀板、嗅神經** | 肺、傷口 → **血流** | 角膜 |
+| 組織中 | 只有活動體 | 活動體＋囊體 | 活動體＋囊體 |
+| 特殊 | **有鞭毛型**、嗜熱 | 局灶性肉芽腫 | 要和單純疱疹角膜炎區別 |
+
+## 期末比較｜四種鞭毛體型態
+@ch protozoa-blood
+@fig kinetoplastid-compare
+| 型態 | 鞭毛、波動膜 | *T. brucei* | *T. cruzi* | *Leishmania* |
+|---|---|---|---|---|
+| **Amastigote** | 無游離鞭毛 | ✗ | 人的**組織細胞**（心肌） | 人的**巨噬細胞** |
+| **Promastigote** | 有鞭毛、**無波動膜** | ✗ | ✗ | **白蛉**（sand fly），感染期 |
+| **Epimastigote** | 短波動膜，動基體在核**前** | 采采蠅（tsetse fly, _Glossina_）**唾腺** | 錐鼻蟲（triatomine bug）**中腸** | ✗ |
+| **Trypomastigote** | 長波動膜，動基體在核**後** | 人**血**，感染期 | 人**血**，感染期 | ✗ |
+| **人體內誰在分裂** | | **血中 trypomastigote** | **細胞內 amastigote** | **細胞內 amastigote** |
+
+- 血片看到**分裂中**的錐鞭毛體 → 非洲錐蟲（_Trypanosoma brucei_）；*T. cruzi* 在血中**不分裂**、常呈 **C 形**。
+
+## 期末比較｜西非 vs 東非昏睡病
+@ch protozoa-blood
+| | *T. b. **g**ambiense* | *T. b. **r**hodesiense* |
+|---|---|---|
+| 記法 | **g**radual 慢 | **r**apid 快 |
+| 地區 | **西非、中非**，河岸濕地 | **東非**，莽原 |
+| 循環 | **人傳人** | **野生動物** → 人（打獵） |
+| 進 CNS | 4–6 個月或更久 | **幾週** |
+| 病程 | 慢性，可到 6 年 | 急性，3–7 個月 |
+| 病徵 | **Winterbottom's sign** 典型 | 很快侵犯 CNS |
+| CATT 篩檢 | **可用** | **不適用** |
+| 早期藥 | **pentamidine** | **suramin** |
+| 晚期藥（CNS） | **eflornithine（DFMO）**、melarsoprol | **melarsoprol**（**DFMO 無效**） |
+
+- **鏡檢分不出兩者**；病媒相同（采采蠅 tsetse fly）。
+
+## 期末比較｜非洲錐蟲 vs 美洲錐蟲
+@ch protozoa-blood
+@fig kinetoplastid-compare
+| | 非洲 *T. brucei* | 美洲 *T. cruzi*（Chagas） |
+|---|---|---|
+| 病媒 | 采采蠅（tsetse fly） | 錐鼻蟲（triatomine bug） |
+| 傳播 | **前位** salivarian：**叮咬注入** | **後位** stercorarian：**糞便污染**傷口、結膜 |
+| 叮咬處 | chancre | **chagoma**、**Romaña's sign**（單側眼瞼腫） |
+| 器官 | 淋巴結、**CNS** | **心臟、食道、結腸**（Auerbach's plexus 破壞） |
+| 免疫逃脫 | **VSG 抗原變換** | 躲進細胞，無明顯抗原變異 |
+| 抗體 | **IgM** ↑ | **IgG** 為主 |
+| 特殊診斷 | CSF、CATT | **xenodiagnosis** |
+| 藥 | pentamidine、suramin、melarsoprol、DFMO | **nifurtimox、benznidazole** |
+
+## 期末比較｜利什曼三型與 Th1／Th2
+@ch protozoa-blood
+| | 皮膚型 CL | 黏膜皮膚型 MCL | 內臟型 VL（kala-azar） |
+|---|---|---|---|
+| 病原 | *L. tropica*、*L. major*、*L. mexicana* | ***L. braziliensis*** | ***L. donovani***、*L. infantum* |
+| 表現 | **東方癤**（oriental sore）、火山口狀潰瘍 | **鼻、口黏膜毀容** | **肝脾腫大**（hepatosplenomegaly）、一天 2–3 次高燒、皮膚變黑 |
+| 採檢 | 潰瘍**隆起的邊緣** | 切片難找，靠 **PCR** | **骨髓、脾、肝**，不是血片 |
+| 其他 | 免疫無反應 → DCL | 可隔多年才發生 | 治療後 **PKDL**；**rK39** |
+
+| | **Th1：殺蟲** | **Th2：蟲存活** |
+|---|---|---|
+| 細胞激素 | IL-12 → **IFN-γ** | **IL-4、IL-13** |
+| 酵素 → 產物 | **iNOS → NO** | **arginase → polyamines** |
+
+## 期末比較｜弓蟲三種型態；弓蟲 vs 隱孢子蟲卵囊
+@ch protozoa-spor
+@fig toxoplasma-cycle, cryptosporidium-cycle
+| 弓蟲（_Toxoplasma gondii_）型態 | 時期 | 在哪 | 怎麼傳 |
+|---|---|---|---|
+| **Tachyzoite** 速殖子 | **急性**，快速增生 | 各種有核細胞 | **胎盤** |
+| **Bradyzoite** 緩殖子 | **慢性**，在**組織囊體**內 | 腦、肌肉 | **生肉**、器官移植 |
+| **Oocyst** 卵囊 | 有性生殖產物 | **只在貓** | **貓糞**，要在外界成熟 |
+
+| | 弓蟲 *Toxoplasma* | 隱孢子蟲 *Cryptosporidium* |
+|---|---|---|
+| 卵囊內 | **2 孢子囊 × 4** ＝ 8 個 sporozoite | **沒有孢子囊**，直接 **4 個** |
+| 剛排出時 | 還沒有感染力 | **已有感染力** |
+| 自體感染 | 無 | **有**（**薄壁**卵囊；厚壁的排出） |
+| 診斷 | 血清 IgM／IgG | **改良抗酸染色**、PCR |
+| 藥 | pyrimethamine＋sulfa；孕婦 spiramycin | nitazoxanide |
+
+| 先天性弓蟲症（toxoplasmosis） | 傳給胎兒 | 症狀 |
+|---|---|---|
+| 懷孕**早期**感染 | **不易** | **嚴重** |
+| 懷孕**後期**感染 | **容易** | 較輕 |
+
+## 期末比較｜Relapse vs Recrudescence；瘧原蟲 vs 巴貝氏蟲
+@ch protozoa-spor
+@fig malaria-smear
+| | **Relapse** 復發 | **Recrudescence** 再發 |
+|---|---|---|
+| 蟲從哪來 | **肝臟 hypnozoite** | **紅血球內殘存**的蟲 |
+| 誰 | ***P. vivax*、*P. ovale*** | 治療不完全，如 *P. falciparum* |
+| 預防 | **primaquine**（先驗 **G6PD**） | 把血液期藥物用足、用對 |
+
+| | 惡性瘧 *P. falciparum* | 巴貝氏蟲 *Babesia* |
+|---|---|---|
+| 病媒 | 瘧蚊（*Anopheles*） | **硬蜱**（*Ixodes*） |
+| 肝臟期 | 有 | **無** |
+| 血片 | 環狀體、**新月形配子體**、有瘧色素 | 環狀體、**Maltese cross**、**無色素** |
+| 重症 | 腦性瘧（cerebral malaria）、黑水熱（blackwater fever） | **無脾**、免疫低下、老人 |
+| 藥 | **ACT** | **atovaquone＋azithromycin**、clindamycin＋quinine |
+
+## 期末比較｜瘧疾：誰是感染期、藥打哪一期
+@ch protozoa-spor
+@fig plasmodium-cycle
+| 時期 | 在哪 | 意義 |
+|---|---|---|
+| **Sporozoite** | 蚊唾腺 → 人 | **人的感染期**；**RTS,S 疫苗**的目標 |
+| Hypnozoite | 肝 | relapse |
+| **Merozoite**、ring、schizont | 紅血球 | **發燒、症狀** |
+| **Gametocyte** | 人的血 | **蚊子（mosquito）的感染期** |
+| Zygote → **ookinete → oocyst** | 蚊中腸 | 有性生殖 |
+
+| 藥 | 血液期 | hypnozoite | 配子體 |
+|---|---|---|---|
+| Quinine、chloroquine、mefloquine | ✓ | ✗ | 不是主要目標 |
+| **Artemisinin／ACT** | ✓（**WHO 建議**） | ✗ | 不是主要目標 |
+| **Primaquine** | 不是主要目標 | **✓** | **✓** |
+
+- 診斷：**厚片**看有沒有、**薄片**分種；RDT 快但不是最敏感，**PCR 最敏感**。
+
+## 期末比較｜原蟲用藥總表
+@ch protozoa-lumen,protozoa-blood,protozoa-spor
+| 藥 | 用在 | 關鍵字 |
+|---|---|---|
+| **Metronidazole** | 痢疾阿米巴（_Entamoeba histolytica_）、梨形鞭毛蟲（_Giardia lamblia_）、陰道滴蟲（_Trichomonas vaginalis_） | 腸腔道首選 |
+| Paromomycin、iodoquinol | 阿米巴**囊體** | **腸腔劑** |
+| Tetracycline | 大腸纖毛蟲（_Balantidium coli_） | |
+| Amphotericin B | *Naegleria*、利什曼（_Leishmania_） | |
+| Pentamidine／suramin | *gambiense*／*rhodesiense* **早期** | 沒進 CNS |
+| **Melarsoprol** | 非洲錐蟲（_Trypanosoma brucei_）**晚期** | **含砷** |
+| **Eflornithine（DFMO）** | *gambiense* 晚期 | 抑制 ornithine decarboxylase |
+| **Nifurtimox、benznidazole** | **Chagas** | 急性期 |
+| **Pentostam** | 利什曼 | **五價銻** |
+| **Pyrimethamine＋sulfa** | 弓蟲（_Toxoplasma gondii_） | 加 folinic acid |
+| **Spiramycin** | 孕早期弓蟲 | |
+| **Nitazoxanide** | 隱孢子蟲（_Cryptosporidium_） | HIV 病人沒有有效治療 |
+| **Primaquine** | *vivax*、*ovale* | **G6PD** |
+
+- 別混：**-nidazole** 想原蟲；**-bendazole** 想蠕蟲（但 **benznidazole** 是 Chagas 的藥）。
+
+## 期末比較｜人是最終、中間還是意外宿主
+@ch cestodes-pseudo,cestodes-cyclo,protozoa-spor
+| 人是 | 誰 |
+|---|---|
+| **最終宿主**（成蟲、有性生殖在人） | *D. latum*、*T. saginata*、*T. solium*（吃囊尾蚴）、*T. asiatica*、*H. nana* |
+| **意外最終宿主** | *H. diminuta*（原本是鼠）、*D. caninum*（原本是狗貓） |
+| **中間宿主** | **瘧原蟲**（_Plasmodium_）（最終＝瘧蚊 _Anopheles_）、**弓蟲**（_Toxoplasma gondii_）（最終＝貓） |
+| **意外中間宿主** | **包生絛蟲**（_Echinococcus_）（最終＝狗、狐狸）、***T. solium*（吃蟲卵）** |
+| **第二中間／保幼宿主** | ***S. mansoni***（最終＝貓狗） |
+
+| 會自體感染（autoinfection） | |
+|---|---|
+| 蠕蟲 5 種 | *E. vermicularis*、*S. stercoralis*、*C. philippinensis*、***T. solium*、*H. nana*** |
+| 原蟲 | ***Cryptosporidium*** |
+
+## 期末比較｜家蚊、斑蚊、瘧蚊
+@ch arthropods
+| | 家蚊 *Culex* | 斑蚊 *Aedes* | 瘧蚊 *Anopheles* |
+|---|---|---|---|
+| 卵 | **卵筏**（egg raft） | 單顆、容器壁、**耐旱** | 單顆、**有浮囊**（floats） |
+| 幼蟲 | 呼吸管**細長**，倒吊 | 呼吸管**粗短**，倒吊 | **無呼吸管**，**平貼水面** |
+| 成蚊 | 黃棕色、無花紋 | **黑白相間** | 翅有斑點、**腹部翹起 45°** |
+| 吸血 | **夜間** | **白天、晨昏** | 夜間或晨昏 |
+| 孳生地 | 有機質多的**污水** | **乾淨小容器** | 溪流、稻田 |
+| 傳 | **日本腦炎**（Japanese encephalitis）、班氏絲蟲（_Wuchereria bancrofti_）、西尼羅 | **登革熱**（dengue fever）、屈公、茲卡（Zika virus）、黃熱 | **瘧疾**（malaria） |
+
+| | 埃及斑蚊 *Ae. aegypti* | 白線斑蚊 *Ae. albopictus* |
+|---|---|---|
+| 胸背 | **豎琴狀**白紋 | **一條**白色縱線 |
+| 分布 | 台灣**南部** | **全台** |
+| 棲所 | **室內**，多次叮咬、效率高 | **戶外** |
+
+## 期末比較｜傳播方式：機械、生物、遺傳
+@ch arthropods
+@fig vector-transmission
+| 方式 | 病原在體內 | 例子 |
+|---|---|---|
+| **機械式** mechanical | 不變，只是沾附 | 蒼蠅（housefly）、蟑螂（cockroach） |
+| **繁殖型** propagative | **只增殖** | 登革熱（dengue fever）、黃熱病（yellow fever） |
+| **發育繁殖型** cyclopropagative | **增殖＋發育** | **瘧疾**（malaria） |
+| **發育型** cyclodevelopmental | **只發育** | **絲蟲**（filaria） |
+| **經卵** transovarial | 親代 → 卵 → 子代 | **恙蟲病**（scrub typhus）（恙蟎 trombiculid mite） |
+| **跨蟲期** transstadial | 幼蟲 → 若蟲 → 成蟲 | **洛磯山斑疹熱**（Rocky Mountain spotted fever）（蜱 tick） |
+
+- 被**吃進去**的是中間宿主（劍水蚤 copepod, _Cyclops_、甲蟲、蝦蟹），不是叮咬的病媒。
+
+## 期末比較｜三種斑疹傷寒
+@ch arthropods
+| | 流行性 epidemic | 地方性 endemic（murine） | 叢林型 scrub（恙蟲病 scrub typhus） |
+|---|---|---|---|
+| 病原 | *Rickettsia prowazekii* | *R. typhi* | ***Orientia tsutsugamushi*** |
+| 病媒 | **體蝨**（body louse） | **鼠蚤**（rat flea） | **恙蟎（trombiculid mite）「幼蟲」**（chigger） |
+| 特色 | **最嚴重** | 最輕；蚤糞污染傷口 | **焦痂**（eschar）、清明前後 |
+
+- **傷寒**（typhoid fever）是 *Salmonella* 的細菌病，不在這三種裡。
+
+## 期末比較｜蚤、蝨、臭蟲、蜱、蟎
+@ch arthropods
+| | 蚤 flea | 蝨 louse | 臭蟲 bed bug | 蜱 tick | 蟎 mite |
+|---|---|---|---|---|---|
+| 綱 | 昆蟲 | 昆蟲 | 昆蟲 | **蛛形** | **蛛形** |
+| 成蟲腳數 | 6 | 6 | 6 | **8** | **8** |
+| 外形 | **左右扁**、會跳 | 有爪抓毛髮 | **上下扁** | 無頭胸腹之分 | 多 < 1 mm |
+| 變態 | **完全** | 不完全 | 不完全 | 不完全 | 不完全 |
+| 傳 | **鼠疫**（plague）、地方性斑疹傷寒（endemic (murine) typhus） | 體蝨（body louse, _Pediculus humanus corporis_）：流行性斑疹傷寒（epidemic typhus）、戰壕熱（trench fever）、回歸熱（relapsing fever） | **不傳病** | 萊姆病（Lyme disease）、洛磯山斑疹熱（Rocky Mountain spotted fever）、巴貝氏蟲（_Babesia_）、SFTS | 恙蟎（trombiculid mite）：恙蟲病（scrub typhus）；疥蟎（_Sarcoptes scabiei_）：疥瘡（scabies）；塵蟎（house dust mite, _Dermatophagoides_）：過敏 |
+
+- 頭蝨（head louse, _Pediculus humanus capitis_）、陰蝨（pubic louse, _Pthirus pubis_）**主要是騷擾**，傳病看**體蝨**（body louse, _Pediculus humanus corporis_）。蜱（tick）、蟎的**幼期是 6 隻腳**。
+- **硬蜱**（hard tick）：有盾板、長時間吸血；**軟蜱**（soft tick）：無盾板、短時間多次吸血，傳蜱媒回歸熱（relapsing fever）。
+- 鼠疫（plague）防治：**先殺蚤、再滅鼠**。
 
 ## 一眼看完：感染期 × 進入途徑
 
@@ -241,7 +602,7 @@
 | *Spirometra (D.) mansoni* 曼氏裂頭絛蟲 | **Procercoid＋plerocercoid**（兩種） | 生水裡帶 procercoid 的橈足類；生的蛙、蛇；**蛙皮、蛇肉敷傷口** | 第二中間宿主或保幼宿主 → sparganosis |
 
 - 考古必考：*D. mansoni* 有**兩種感染期**。
-- 圓葉目（囊尾蚴、擬囊尾蚴、包囊蚴）還沒上到，上完再補。
+- 圓葉目（囊尾蚴、擬囊尾蚴、包囊蚴）看前面「期末」的絛蟲卡。
 
 ## 感染期 vs 診斷期：容易搞混的
 

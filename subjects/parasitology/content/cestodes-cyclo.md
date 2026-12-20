@@ -61,6 +61,16 @@
 
 - 老師：「吃囊尾蚴形成腸道成蟲；吞蟲卵形成組織幼蟲。」牛肉絛蟲（_Taenia saginata_）沒有第二條路，所以豬肉絕不能生吃。
 
+### 吃到囊尾蚴 vs 吃到蟲卵
+
+| | 吃到豬肉裡的**囊尾蚴** | 吃到**蟲卵**（或自體感染） |
+|---|---|---|
+| 人的角色 | **最終宿主** | **意外中間宿主** |
+| 蟲在哪 | 小腸的**成蟲** | 皮下、眼、腦的**幼蟲** |
+| 疾病 | **Taeniasis** | **Cysticercosis**（腦＝NCC，最常見症狀是**癲癇**） |
+| 診斷 | 糞便找蟲卵、GP | **CT／MRI**、切片、血清；糞便不一定有卵 |
+| 治療 | praziquantel＋瀉藥、niclosamide | albendazole、praziquantel、抗癲癇藥；**眼內只能手術** |
+
 ### 囊尾蚴症（cysticercosis）
 
 - **皮下**（subcutaneous）：頭、四肢、頸、腹、背的皮下結節，**可推動、不痛**；囊尾蚴死掉後**鈣化**，X 光可見許多白點，通常沒有症狀。
@@ -170,6 +180,20 @@
 - 診斷：蟲卵與節片（百十四另列 Western blot、SDS-PAGE、immunoblotting）；治療：**Praziquantel ＋ 瀉藥**。
 - 預防：別和貓狗太親密（親親、一起睡），定期幫寵物驅蟲、驅跳蚤；狗感染率比貓高（狗會扒糞）。和狗太親密可能感染：犬蛔蟲（_Toxocara canis_）、犬鉤蟲、單胞絛蟲（_Echinococcus granulosus_）、多胞絛蟲（_Echinococcus multilocularis_）、犬複殖器絛蟲。
 
+### _H. nana_、_H. diminuta_、_D. caninum_ 三者比較
+
+| | *Hymenolepis nana* 短小 | *H. diminuta* 縮小 | *Dipylidium caninum* 犬複殖器 |
+|---|---|---|---|
+| 長度 | 15–40 mm（**感染人最小**） | 200–600 mm | 10–70 cm |
+| 中間宿主 | 甲蟲，**可以不需要** | 甲蟲、蟑螂（cockroach），**一定需要** | **跳蚤**（flea） |
+| 天然宿主 | 人、鼠 | **鼠** | **狗、貓** |
+| 人的感染期 | **蟲卵**或 cysticercoid | cysticercoid | cysticercoid |
+| 自體感染 | **有** | 無 | 無 |
+| 頭節的鉤 | 20–30 個 | **無鉤** | 約 60 個（4 圈），頂突可伸縮 |
+| 幼蟲形狀 | 瓶狀 | 高腳杯狀 | **心形** |
+| 蟲卵 | **檸檬**、**有極絲** | **荷包蛋**、卵殼放射紋、**無極絲** | **卵袋**（egg packet），約 30 顆 |
+| 節片 | 單側生殖孔 | 單側生殖孔 | **兩側各一個生殖孔**、瓜仁狀 |
+
 ## 9. 包生絛蟲 _Echinococcus_（包蟲症 hydatid disease）⭐⭐⭐
 
 - **人是意外的中間宿主**（不是最終宿主），誤食**蟲卵**（egg / ova）感染。
@@ -223,6 +247,21 @@
 ## 10. 絛蟲大小排序 ⭐⭐
 
 - _D. latum_（寄生人體最大，m）＞ _Taenia_ spp.（m）＞ _D. caninum_、_H. diminuta_（cm）＞ _H. nana_（mm，**寄生人體最小**）＞ _Echinococcus_（mm，**絛蟲界最小**，人不是最終宿主）。
+
+### 人是最終、中間還是意外宿主
+
+| 人是 | 誰 |
+|---|---|
+| **最終宿主**（成蟲、有性生殖在人） | *D. latum*、*T. saginata*、*T. solium*（吃囊尾蚴）、*T. asiatica*、*H. nana* |
+| **意外最終宿主** | *H. diminuta*（原本是鼠）、*D. caninum*（原本是狗貓） |
+| **中間宿主** | **瘧原蟲**（_Plasmodium_）（最終＝瘧蚊 _Anopheles_）、**弓蟲**（_Toxoplasma gondii_）（最終＝貓） |
+| **意外中間宿主** | **包生絛蟲**（_Echinococcus_）（最終＝狗、狐狸）、***T. solium*（吃蟲卵）** |
+| **第二中間／保幼宿主** | ***S. mansoni***（最終＝貓狗） |
+
+| 會自體感染（autoinfection） | |
+|---|---|
+| 蠕蟲 5 種 | *E. vermicularis*、*S. stercoralis*、*C. philippinensis*、***T. solium*、*H. nana*** |
+| 原蟲 | ***Cryptosporidium*** |
 
 ## 百十四共筆補充（week10-1 審核 v1）
 

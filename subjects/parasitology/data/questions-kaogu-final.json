@@ -2119,7 +2119,7 @@
   "answer": [
    "D"
   ],
-  "explain": "(A)感染日本血吸蟲（_Schistosoma japonicum_），常見症狀為片山熱（Katayama fever）、尾蚴引起的搔癢症狀\n(B) 感染杜氏利什曼原蟲（_Leishmania_），常見症狀為發燒、肝脾腫大、貧血\n(C) 感染班氏絲蟲（_Wuchereria bancrofti_），常見症狀為淋巴結腫大、象皮病（elephantiasis）(淋巴相關疾病)\n(D) 感染惡性瘧原蟲（_Plasmodium falciparum_），常見症狀為黑水熱、腦性瘧疾＊惡性瘧原蟲常考特徵：（參考百十一考古詳解） ➢ 瘧原蟲（_Plasmodium_）中，最易引起貧血、中樞神經症狀 ➢ 黑水熱（blackwater fever）：破壞 RBC，除了引起貧血，若大量溶血會造成黑尿 ➢ 腦性瘧疾（cerebral malaria）：RBC 被破壞時，釋出的 TNF-alpha 使 RBC 容易凝結，在腦血管造成血塊、堵塞，導致 CNS 症狀",
+  "explain": "(A)感染日本血吸蟲（_Schistosoma japonicum_），常見症狀為片山熱（Katayama fever）、尾蚴引起的搔癢症狀\n(B) 感染杜氏利什曼原蟲（_Leishmania_），常見症狀為發燒、肝脾腫大（hepatosplenomegaly）、貧血\n(C) 感染班氏絲蟲（_Wuchereria bancrofti_），常見症狀為淋巴結腫大、象皮病（elephantiasis）(淋巴相關疾病)\n(D) 感染惡性瘧原蟲（_Plasmodium falciparum_），常見症狀為黑水熱、腦性瘧疾＊惡性瘧原蟲常考特徵：（參考百十一考古詳解） ➢ 瘧原蟲（_Plasmodium_）中，最易引起貧血、中樞神經症狀 ➢ 黑水熱（blackwater fever）：破壞 RBC，除了引起貧血，若大量溶血會造成黑尿 ➢ 腦性瘧疾（cerebral malaria）：RBC 被破壞時，釋出的 TNF-alpha 使 RBC 容易凝結，在腦血管造成血塊、堵塞，導致 CNS 症狀",
   "topics": [
    "孢子蟲"
   ],
@@ -2391,7 +2391,7 @@
   "answer": [
    "B"
   ],
-  "explain": "由肝脾腫大、發現無鞭毛體可知是 Leishmania spp.造成的黑熱病（kala-azar）",
+  "explain": "由肝脾腫大（hepatosplenomegaly）、發現無鞭毛體可知是 Leishmania spp.造成的黑熱病（kala-azar）",
   "topics": [
    "血液鞭毛蟲"
   ],
@@ -2755,7 +2755,7 @@
   "answer": [
    "E"
   ],
-  "explain": "黑熱病（Kala-azar Disease）是內臟型利什曼原蟲症，主要是由 L. donovani 造成，蟲媒是白蛉（Sandfly），症狀包含肝脾腫大、腹水以及皮膚變黑（尤其是額頭和嘴唇周圍），且一天內可能會有兩到三次高熱。\n(E) 診斷黃金準則是進行骨髓、肝臟切片或脾臟穿刺，用 PCR 偵測鞭毛體；血液培養是非常態性做法，而且利什曼原蟲（_Leishmania_）是住在巨噬細胞內，在血液中看不到蟲體，所以無法用血液抹片診斷",
+  "explain": "黑熱病（Kala-azar Disease）是內臟型利什曼原蟲症，主要是由 L. donovani 造成，蟲媒是白蛉（Sandfly），症狀包含肝脾腫大（hepatosplenomegaly）、腹水以及皮膚變黑（尤其是額頭和嘴唇周圍），且一天內可能會有兩到三次高熱。\n(E) 診斷黃金準則是進行骨髓、肝臟切片或脾臟穿刺，用 PCR 偵測鞭毛體；血液培養是非常態性做法，而且利什曼原蟲（_Leishmania_）是住在巨噬細胞內，在血液中看不到蟲體，所以無法用血液抹片診斷",
   "topics": [
    "血液鞭毛蟲"
   ],
@@ -3668,7 +3668,7 @@
   "answer": [
    "E"
   ],
-  "explain": "(C) 正確，會造成肝脾腫大\n(D) 正確，一天內會造成兩三次高燒高峰\n(E) 錯誤，診斷的黃金準則是進行骨髓、肝臟切片或脾臟穿刺，用PCR 偵測鞭毛體；血液培養是非常態性的做法，而且利什曼原蟲（_Leishmania_）是住在巨噬細胞內，在血液中看不到蟲體，所以無法用血液抹片診斷",
+  "explain": "(C) 正確，會造成肝脾腫大（hepatosplenomegaly）\n(D) 正確，一天內會造成兩三次高燒高峰\n(E) 錯誤，診斷的黃金準則是進行骨髓、肝臟切片或脾臟穿刺，用PCR 偵測鞭毛體；血液培養是非常態性的做法，而且利什曼原蟲（_Leishmania_）是住在巨噬細胞內，在血液中看不到蟲體，所以無法用血液抹片診斷",
   "topics": [
    "血液鞭毛蟲"
   ],

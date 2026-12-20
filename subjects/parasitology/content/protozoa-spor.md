@@ -33,6 +33,19 @@
 
 <div data-fig="toxoplasma-cycle"></div>
 
+### 弓蟲三種型態與先天感染時機
+
+| 弓蟲（_Toxoplasma gondii_）型態 | 時期 | 在哪 | 怎麼傳 |
+|---|---|---|---|
+| **Tachyzoite** 速殖子 | **急性**，快速增生 | 各種有核細胞 | **胎盤** |
+| **Bradyzoite** 緩殖子 | **慢性**，在**組織囊體**內 | 腦、肌肉 | **生肉**、器官移植 |
+| **Oocyst** 卵囊 | 有性生殖產物 | **只在貓** | **貓糞**，要在外界成熟 |
+
+| 先天性弓蟲症（toxoplasmosis） | 傳給胎兒 | 症狀 |
+|---|---|---|
+| 懷孕**早期**感染 | **不易** | **嚴重** |
+| 懷孕**後期**感染 | **容易** | 較輕 |
+
 ## 3. 隱孢子蟲 _Cryptosporidium parvum_ ⭐⭐⭐
 
 - **寄生蟲性腹瀉的主要原因**；**自體感染**（autoinfection）；在**納蟲空泡**中發育（細胞內、細胞質外）；**耐氯消毒**（chlorine-resistant）、主要**經水傳播**；動物保蟲宿主很多。
@@ -45,6 +58,16 @@
 - **治療**（treatment）：免疫正常 **nitazoxanide**；**HIV 病人沒有有效治療**。
 
 <div data-fig="cryptosporidium-cycle"></div>
+
+### 弓蟲 vs 隱孢子蟲：卵囊與診斷
+
+| | 弓蟲 *Toxoplasma* | 隱孢子蟲 *Cryptosporidium* |
+|---|---|---|
+| 卵囊內 | **2 孢子囊 × 4** ＝ 8 個 sporozoite | **沒有孢子囊**，直接 **4 個** |
+| 剛排出時 | 還沒有感染力 | **已有感染力** |
+| 自體感染 | 無 | **有**（**薄壁**卵囊；厚壁的排出） |
+| 診斷 | 血清 IgM／IgG | **改良抗酸染色**、PCR |
+| 藥 | pyrimethamine＋sulfa；孕婦 spiramycin | nitazoxanide |
 
 ## 4. 瘧原蟲 _Plasmodium_ spp. ⭐⭐⭐
 
@@ -98,6 +121,14 @@
   - 痢疾型瘧疾、肺水腫（DIC）、**低血糖**（quinine 造成高胰島素 → 孕晚期胎兒死亡的重要原因）。
 - **對瘧疾有抵抗力的情況**：**鐮刀型貧血異型合子（HbAS）**、**G6PD 缺乏**、地中海型貧血、**Duffy 抗原陰性（西非黑人）→ 抵抗間日瘧**、東南亞橢圓形紅血球症（band 3 變異 → 抵抗惡性瘧）、**premunition（帶蟲免疫）**。
 
+### Relapse vs Recrudescence
+
+| | **Relapse** 復發 | **Recrudescence** 再發 |
+|---|---|---|
+| 蟲從哪來 | **肝臟 hypnozoite** | **紅血球內殘存**的蟲 |
+| 誰 | ***P. vivax*、*P. ovale*** | 治療不完全，如 *P. falciparum* |
+| 預防 | **primaquine**（先驗 **G6PD**） | 把血液期藥物用足、用對 |
+
 ### 診斷 ⭐⭐⭐
 
 - 症狀＋**旅遊史**（travel history）。
@@ -115,6 +146,24 @@
 - 其他組合：quinine／mefloquine＋**doxycycline**（光敏感）、pyrimethamine＋sulfadoxine（Fansidar，抗藥）、pyrimethamine＋dapsone、**atovaquone＋proguanil（Malarone；出發前 2 天到離開後 7 天）**。
 - **MDA（大規模藥物投予）**：不經個別診斷就給族群投藥，用於接近根除、湄公河多重抗藥地區、流行、緊急狀況；endectocide（如 ivermectin）殺吸血的蚊子（mosquito）。
 
+### 瘧原蟲各時期與用藥對照
+
+| 時期 | 在哪 | 意義 |
+|---|---|---|
+| **Sporozoite** | 蚊唾腺 → 人 | **人的感染期**；**RTS,S 疫苗**的目標 |
+| Hypnozoite | 肝 | relapse |
+| **Merozoite**、ring、schizont | 紅血球 | **發燒、症狀** |
+| **Gametocyte** | 人的血 | **蚊子（mosquito）的感染期** |
+| Zygote → **ookinete → oocyst** | 蚊中腸 | 有性生殖 |
+
+| 藥 | 血液期 | hypnozoite | 配子體 |
+|---|---|---|---|
+| Quinine、chloroquine、mefloquine | ✓ | ✗ | 不是主要目標 |
+| **Artemisinin／ACT** | ✓（**WHO 建議**） | ✗ | 不是主要目標 |
+| **Primaquine** | 不是主要目標 | **✓** | **✓** |
+
+- 診斷：**厚片**看有沒有、**薄片**分種；RDT 快但不是最敏感，**PCR 最敏感**。
+
 ### 流行病學與防治
 
 - **台灣 1965 年根除瘧疾**（病媒**矮小瘧蚊 *Anopheles minimus***；DDT 室內殘效噴灑）；現在只有境外移入。
@@ -131,6 +180,16 @@
 - 診斷：厚薄血片、PCR 分種。
 - 治療（至少 7–10 天）：**atovaquone＋azithromycin**，或 **clindamycin＋quinine**。
 
+### 惡性瘧 vs 巴貝氏蟲
+
+| | 惡性瘧 *P. falciparum* | 巴貝氏蟲 *Babesia* |
+|---|---|---|
+| 病媒 | 瘧蚊（*Anopheles*） | **硬蜱**（*Ixodes*） |
+| 肝臟期 | 有 | **無** |
+| 血片 | 環狀體、**新月形配子體**、有瘧色素 | 環狀體、**Maltese cross**、**無色素** |
+| 重症 | 腦性瘧（cerebral malaria）、黑水熱（blackwater fever） | **無脾**、免疫低下、老人 |
+| 藥 | **ACT** | **atovaquone＋azithromycin**、clindamycin＋quinine |
+
 ## 6. 孢子蟲總整理 ⭐⭐⭐
 
 |          | 弓蟲（_Toxoplasma gondii_）                                     | 隱孢子蟲（_Cryptosporidium_）                | 瘧原蟲（_Plasmodium_）                                 | 巴貝氏蟲（_Babesia_）                              |
@@ -142,6 +201,26 @@
 | 招牌     | 先天：水腦、腦鈣化、網膜脈絡膜炎         | 水瀉、AIDS 慢性腹瀉     | 週期性發燒、腦性瘧（cerebral malaria）、黑水熱（blackwater fever）             | 四分體、無脾者嚴重                    |
 | 診斷     | 血清學（Sabin-Feldman、IgM／IgG）、PCR   | 改良抗酸染色、PCR、抗原 | 厚薄血片、RDT、PCR                     | 血片、PCR                             |
 | 藥       | pyrimethamine＋sulfa、spiramycin（孕婦） | nitazoxanide            | ACT、primaquine…                       | atovaquone＋azithromycin              |
+
+### 原蟲用藥總表
+
+| 藥 | 用在 | 關鍵字 |
+|---|---|---|
+| **Metronidazole** | 痢疾阿米巴（_Entamoeba histolytica_）、梨形鞭毛蟲（_Giardia lamblia_）、陰道滴蟲（_Trichomonas vaginalis_） | 腸腔道首選 |
+| Paromomycin、iodoquinol | 阿米巴**囊體** | **腸腔劑** |
+| Tetracycline | 大腸纖毛蟲（_Balantidium coli_） | |
+| Amphotericin B | *Naegleria*、利什曼（_Leishmania_） | |
+| Pentamidine／suramin | *gambiense*／*rhodesiense* **早期** | 沒進 CNS |
+| **Melarsoprol** | 非洲錐蟲（_Trypanosoma brucei_）**晚期** | **含砷** |
+| **Eflornithine（DFMO）** | *gambiense* 晚期 | 抑制 ornithine decarboxylase |
+| **Nifurtimox、benznidazole** | **Chagas** | 急性期 |
+| **Pentostam** | 利什曼 | **五價銻** |
+| **Pyrimethamine＋sulfa** | 弓蟲（_Toxoplasma gondii_） | 加 folinic acid |
+| **Spiramycin** | 孕早期弓蟲 | |
+| **Nitazoxanide** | 隱孢子蟲（_Cryptosporidium_） | HIV 病人沒有有效治療 |
+| **Primaquine** | *vivax*、*ovale* | **G6PD** |
+
+- 別混：**-nidazole** 想原蟲；**-bendazole** 想蠕蟲（但 **benznidazole** 是 Chagas 的藥）。
 
 ## 百十四共筆（week13）補充 ⭐⭐
 
