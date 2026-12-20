@@ -27,7 +27,7 @@
   "answer": [
    "D"
   ],
-  "explain": "恙蟎幼蟲叮咬宿主，藉唾液傳染立克次體，非直接人傳人。(有恙=有病，有病孩童立刻吐口水) 詳見疾管署恙蟲（https://www.cdc.gov.tw/Category/Page/uoJu4kugqQMThmC8cnCWFA）",
+  "explain": "恙蟎（trombiculid mite）幼蟲叮咬宿主，藉唾液傳染立克次體，非直接人傳人。(有恙=有病，有病孩童立刻吐口水) 詳見疾管署恙蟲（https://www.cdc.gov.tw/Category/Page/uoJu4kugqQMThmC8cnCWFA）",
   "topics": [
    "醫學節肢動物"
   ],
@@ -61,7 +61,7 @@
   "answer": [
    "D"
   ],
-  "explain": "蜱會傳播巴貝氏蟲症（Babesiosis）、立克次體疾病（Rickettsia）、萊姆病（Lyme disease）、蜱癱瘓症（Tick paralysis）等，戰壕熱則由體蝨（Lice）傳播",
+  "explain": "蜱會傳播巴貝氏蟲症（Babesiosis）、立克次體疾病（Rickettsia）、萊姆病（Lyme disease）、蜱癱瘓症（Tick paralysis）等，戰壕熱（trench fever）則由體蝨（Lice）傳播",
   "topics": [
    "醫學節肢動物"
   ],
@@ -201,7 +201,7 @@
   "answer": [
    "D"
   ],
-  "explain": "惡性瘧的schizonts 在周邊血液中難以觀察到\n(A) 惡性瘧的Gametocyte 無致病力\n(B) 三日瘧（P. malariae）的Older trophozoite 會在RBC 形成band－form\n(C) 出絲現象（exflagellation）只發生於瘧蚊體內，不會出現於人體\n(E) Chloroquine 對於惡性瘧沒有療效（具抗性）",
+  "explain": "惡性瘧（_Plasmodium falciparum_）的schizonts 在周邊血液中難以觀察到\n(A) 惡性瘧的Gametocyte 無致病力\n(B) 三日瘧（P. malariae）的Older trophozoite 會在RBC 形成band－form\n(C) 出絲現象（exflagellation）只發生於瘧蚊體內，不會出現於人體\n(E) Chloroquine 對於惡性瘧沒有療效（具抗性）",
   "topics": [
    "孢子蟲"
   ],
@@ -353,7 +353,7 @@
   "answer": [
    "C"
   ],
-  "explain": "隱孢子蟲會感染腸道上皮細胞，形成納蟲空泡（Parasitophorous vacuole）。",
+  "explain": "隱孢子蟲（_Cryptosporidium_）會感染腸道上皮細胞，形成納蟲空泡（Parasitophorous vacuole）。",
   "topics": [
    "孢子蟲"
   ],
@@ -425,7 +425,7 @@
   "answer": [
    "A"
   ],
-  "explain": "跳蚤會傳播鼠疫、地方性斑疹傷寒、寄生蟲（犬複殖器絛蟲）",
+  "explain": "跳蚤（flea）會傳播鼠疫（plague）、地方性斑疹傷寒（endemic (murine) typhus）、寄生蟲（犬複殖器絛蟲 _Dipylidium caninum_）",
   "topics": [
    "醫學節肢動物"
   ],
@@ -459,7 +459,7 @@
   "answer": [
    "C"
   ],
-  "explain": "全球性分布的是跳蚤造成的地方性斑疹傷寒（Endemic typhus）\n(A) 恙蟎的動物宿主有齧齒類（主要）、哺乳類（羊、豬、狗、貓）、鳥類等，並可長期保菌和傳播恙蟲病立克次體（*Orientia tsutsugamushi*）\n(B) 台灣地區以地里恙蟎（*Leptotrombidium deliense*）為主\n\n| 恙蟎種類 | 流行地區 |\n|---|---|\n| 地里恙蟎（*L. deliense*） | 中國大陸、台灣、菲律賓、泰國、馬來西亞 |\n| 小盾恙蟎（*L. scutellare*） | 日本、中國大陸、泰國、馬來西亞 |\n| 粗毛恙蟎（*L. pallidum*） | 日本、韓國 |\n\n資料來源：疾管署\n\n**斑疹傷寒比較表**\n\n| 項目 | 傳染媒介 | 宿主 | 流行區域 | 症狀 |\n|---|---|---|---|---|\n| 叢林型斑疹傷寒 Scrub typhus | 恙蟎幼蟲 | 齧齒類 | 印度南部、中亞、東亞、東南亞、澳洲 | 致死率 3–60％；發燒、頭痛、盜汗、焦痂、出疹 |\n| 地方性斑疹傷寒 Endemic typhus | 鼠蚤、貓蚤 | 老鼠、貓 | 世界性分布；台灣南部有病例 | 致死率＜5％；頭痛、發燒、畏寒、出疹，症狀較溫和 |\n| 流行性斑疹傷寒 Epidemic typhus | 體蝨成蟲 | 人、飛鼠 | 非洲、亞洲、中南美洲的高山寒冷地區；台灣無確診病例 | 致死率 10–40％；頭痛、發燒、畏寒、出疹 |",
+  "explain": "全球性分布的是跳蚤（flea）造成的地方性斑疹傷寒（Endemic typhus）\n(A) 恙蟎（trombiculid mite）的動物宿主有齧齒類（主要）、哺乳類（羊、豬、狗、貓）、鳥類等，並可長期保菌和傳播恙蟲病（scrub typhus）立克次體（*Orientia tsutsugamushi*）\n(B) 台灣地區以地里恙蟎（*Leptotrombidium deliense*）為主\n\n| 恙蟎（trombiculid mite）種類 | 流行地區 |\n|---|---|\n| 地里恙蟎（*L. deliense*） | 中國大陸、台灣、菲律賓、泰國、馬來西亞 |\n| 小盾恙蟎（*L. scutellare*） | 日本、中國大陸、泰國、馬來西亞 |\n| 粗毛恙蟎（*L. pallidum*） | 日本、韓國 |\n\n資料來源：疾管署\n\n**斑疹傷寒比較表**\n\n| 項目 | 傳染媒介 | 宿主 | 流行區域 | 症狀 |\n|---|---|---|---|---|\n| 叢林型斑疹傷寒 Scrub typhus | 恙蟎（trombiculid mite）幼蟲 | 齧齒類 | 印度南部、中亞、東亞、東南亞、澳洲 | 致死率 3–60％；發燒、頭痛、盜汗、焦痂、出疹 |\n| 地方性斑疹傷寒 Endemic typhus | 鼠蚤（rat flea）、貓蚤（_Ctenocephalides felis_） | 老鼠、貓 | 世界性分布；台灣南部有病例 | 致死率＜5％；頭痛、發燒、畏寒、出疹，症狀較溫和 |\n| 流行性斑疹傷寒 Epidemic typhus | 體蝨（body louse, _Pediculus humanus corporis_）成蟲 | 人、飛鼠 | 非洲、亞洲、中南美洲的高山寒冷地區；台灣無確診病例 | 致死率 10–40％；頭痛、發燒、畏寒、出疹 |",
   "topics": [
    "醫學節肢動物"
   ],
@@ -493,7 +493,7 @@
   "answer": [
    "C"
   ],
-  "explain": "感染鉤蟲造成缺鐵性貧血；感染廣節裂頭絛蟲導致惡性貧血（維生素B12 吸收不良）",
+  "explain": "感染鉤蟲造成缺鐵性貧血；感染廣節裂頭絛蟲（_Diphyllobothrium latum_）導致惡性貧血（維生素B12 吸收不良）",
   "topics": [
    "假葉目絛蟲"
   ],
@@ -565,7 +565,7 @@
   "answer": [
    "B"
   ],
-  "explain": "「具有八隻腳的蟲體」叮咬的記錄，暗示可能接觸蜱 (Tick) 巴貝氏原蟲感染常導致溶血性貧血(對應題幹輕度溶血性貧血、血小板低下) 題幹的雙核形（binucleate form）為巴貝氏原蟲在紅血球內的常見型態，其最典型的診斷特徵則為四分體（tetrad form）",
+  "explain": "「具有八隻腳的蟲體」叮咬的記錄，暗示可能接觸蜱 (Tick) 巴貝氏原蟲（_Babesia_）感染常導致溶血性貧血(對應題幹輕度溶血性貧血、血小板低下) 題幹的雙核形（binucleate form）為巴貝氏原蟲在紅血球內的常見型態，其最典型的診斷特徵則為四分體（tetrad form）",
   "topics": [
    "孢子蟲"
   ],
@@ -667,7 +667,7 @@
   "answer": [
    "B"
   ],
-  "explain": "豬肉絛蟲生活史可參照1.的詳解\n(A) 短小包膜絛蟲（Hymenolepis nana）的IH/FH：甲蟲／人類\n(C) 曼森裂頭絛蟲（Spirometra mansonoides）的1st IH/2nd IH：甲殼類／蛙、蛇、人\n(D) 牛肉絛蟲（Taenia saginata）的IH/FH：牛／人類",
+  "explain": "豬肉絛蟲（_Taenia solium_）生活史可參照1.的詳解\n(A) 短小包膜絛蟲（Hymenolepis nana）的IH/FH：甲蟲／人類\n(C) 曼森裂頭絛蟲（Spirometra mansonoides）的1st IH/2nd IH：甲殼類／蛙、蛇、人\n(D) 牛肉絛蟲（Taenia saginata）的IH/FH：牛／人類",
   "topics": [
    "圓葉目絛蟲"
   ],
@@ -701,7 +701,7 @@
   "answer": [
    "D"
   ],
-  "explain": "(A)血基質（Heme）對蟲體具有毒性，會被聚合在一起形成瘧原蟲色素\n(B) Duffy antigen 為RBC 表面抗原，為「間日瘧」進入RBC 的重要receptor，因此duffy 陰性對間日瘧有抗性\n(C) Primaquine 才能消除間日瘧和卵原瘧的休眠子（hypnozoite） Ø 對瘧疾感染的抗性鐮刀型貧血（Sickle Cell Anemia）瘧原蟲無法進入變異的鐮刀型紅血球，無法完成生活史非洲國家因瘧疾天擇效果使鐮刀型貧血的盛行率較高蠶豆症（G6PD Deficiency）帶有Mahidol variant 的紅血球（不正常）導致在惡性瘧和間日瘧的抗性較為顯著地中海型貧血（Thalassemia）血球缺損導致的抗性 Duffy antigen 紅血球上正常的一種抗原，是間日瘧進入紅血球的受體天生不帶Duffy antigen：不感染間日瘧，但卵原瘧嚴重西非盛行東南亞卵圓形紅血球症（Southeast Asian Ovalocytosis） Band 3 Protein（惡性瘧進入紅血球的受體）有變異馬來西亞、印尼和巴布亞幾內亞感染免疫（Premunition）在個體不斷被感染的情況下產生，雖然無法消滅病源，但可以讓症狀減輕。如果中斷病原體的暴露，感染免疫就會消失",
+  "explain": "(A)血基質（Heme）對蟲體具有毒性，會被聚合在一起形成瘧原蟲（_Plasmodium_）色素\n(B) Duffy antigen 為RBC 表面抗原，為「間日瘧」（_Plasmodium vivax_）進入RBC 的重要receptor，因此duffy 陰性對間日瘧有抗性\n(C) Primaquine 才能消除間日瘧和卵原瘧的休眠子（hypnozoite） Ø 對瘧疾（malaria）感染的抗性鐮刀型貧血（Sickle Cell Anemia）瘧原蟲無法進入變異的鐮刀型紅血球，無法完成生活史非洲國家因瘧疾天擇效果使鐮刀型貧血的盛行率較高蠶豆症（G6PD Deficiency）帶有Mahidol variant 的紅血球（不正常）導致在惡性瘧（_Plasmodium falciparum_）和間日瘧的抗性較為顯著地中海型貧血（Thalassemia）血球缺損導致的抗性 Duffy antigen 紅血球上正常的一種抗原，是間日瘧進入紅血球的受體天生不帶Duffy antigen：不感染間日瘧，但卵原瘧嚴重西非盛行東南亞卵圓形紅血球症（Southeast Asian Ovalocytosis） Band 3 Protein（惡性瘧進入紅血球的受體）有變異馬來西亞、印尼和巴布亞幾內亞感染免疫（Premunition）在個體不斷被感染的情況下產生，雖然無法消滅病源，但可以讓症狀減輕。如果中斷病原體的暴露，感染免疫就會消失",
   "topics": [
    "孢子蟲"
   ],
@@ -777,7 +777,7 @@
   "answer": [
    "C"
   ],
-  "explain": "P. vivax 名稱 Plasmodium vivax 間日瘧分布盛行於東南亞及拉美外型活動體(Trophozoite)：感染時 RBC 會變大，存在Ring form Matured Trophozoite：阿米巴狀(Amoeboid)、結晶稱為薛氏小點(Schüffner's dots)裂殖體(Schizont)：占據RBC 所有位置並膨脹，含有12~24 個 Merozoites 配子體(Gametocyte)：圓形；雌配子的核會靠細胞邊緣，雄配子的核大概維持在中間治療這裡針對如何殺死hypnozoite Anti-relapse Treatment：消除休眠子 Primaquine：消除Hypnozoite 和Gametocyte（疾病傳播控制），蠶豆症不適合（溶血） Chloroquine：治療惡性瘧以外的其他幾種瘧疾（但無法消除休眠子嗚嗚重點在肝臟有休眠子(Hypnozoite)潛伏感染，可能造成復發盛行率僅次惡性瘧\n(A) 謬論（學長姐留下的，超級好笑，這個應該是指阿米巴）\n(B) (E) 都是指惡性瘧",
+  "explain": "P. vivax 名稱 Plasmodium vivax 間日瘧分布盛行於東南亞及拉美外型活動體(Trophozoite)：感染時 RBC 會變大，存在Ring form Matured Trophozoite：阿米巴狀(Amoeboid)、結晶稱為薛氏小點(Schüffner's dots)裂殖體(Schizont)：占據RBC 所有位置並膨脹，含有12~24 個 Merozoites 配子體(Gametocyte)：圓形；雌配子的核會靠細胞邊緣，雄配子的核大概維持在中間治療這裡針對如何殺死hypnozoite Anti-relapse Treatment：消除休眠子 Primaquine：消除Hypnozoite 和Gametocyte（疾病傳播控制），蠶豆症不適合（溶血） Chloroquine：治療惡性瘧（_Plasmodium falciparum_）以外的其他幾種瘧疾（但無法消除休眠子嗚嗚重點在肝臟有休眠子(Hypnozoite)潛伏感染，可能造成復發盛行率僅次惡性瘧\n(A) 謬論（學長姐留下的，超級好笑，這個應該是指阿米巴）\n(B) (E) 都是指惡性瘧",
   "topics": [
    "孢子蟲"
   ],
@@ -815,7 +815,7 @@
   "answer": [
    "C"
   ],
-  "explain": "耶！又是考古 Ø 非洲錐蟲比較比較 T. gambiense T. rhodesiense Pathogen in blood 感染後2–3 週感染後 2–3 週 CNS penetration 較長，感染後4–6 個月或更久較短，只需數週 Progress of disease 較長，數個月至 6 年較短，約 3–7 個月 Range 西非東非 Infection area 溼地（Wetland Biotope）莽原（Savanna Biotope） Transmission cycles 人傳人、畜牧業野生動物間，偶爾傳人（打獵） Treatment DFMO Suramin Prevention 給家畜打預防性藥物野生動物難防治 Ø 錐蟲治療藥物治療 Pentamidine：早期，尚未侵犯CNS適用，進入血液循環殺蟲 Suramin：對付 T. brucei rhodesiense，為酵素抑制劑 Melarsoprol（Arsobal）：抑制蟲體酵素合成（任何時期皆可用）藥效強會引起過敏反應DFMO（Eflornithine）：晚期對付T. b. gambiense，抑制Ornithine Decarboxylase 活性用藥後持續追蹤兩年確認 CSF 沒有蟲體較為保險",
+  "explain": "耶！又是考古 Ø 非洲錐蟲比較比較 T. gambiense T. rhodesiense Pathogen in blood 感染後2–3 週感染後 2–3 週 CNS penetration 較長，感染後4–6 個月或更久較短，只需數週 Progress of disease 較長，數個月至 6 年較短，約 3–7 個月 Range 西非東非 Infection area 溼地（Wetland Biotope）莽原（Savanna Biotope） Transmission cycles 人傳人、畜牧業野生動物間，偶爾傳人（打獵） Treatment DFMO Suramin Prevention 給家畜打預防性藥物野生動物難防治 Ø 錐蟲（_Trypanosoma_）治療藥物治療 Pentamidine：早期，尚未侵犯CNS適用，進入血液循環殺蟲 Suramin：對付 T. brucei rhodesiense，為酵素抑制劑 Melarsoprol（Arsobal）：抑制蟲體酵素合成（任何時期皆可用）藥效強會引起過敏反應DFMO（Eflornithine）：晚期對付T. b. gambiense，抑制Ornithine Decarboxylase 活性用藥後持續追蹤兩年確認 CSF 沒有蟲體較為保險",
   "topics": [
    "血液鞭毛蟲"
   ],

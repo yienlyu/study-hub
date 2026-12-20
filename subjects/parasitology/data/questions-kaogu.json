@@ -29,7 +29,7 @@
       }
     ],
     "answer": ["A"],
-    "explain": "(A) Obligatory Parasite 必須寄生在宿主體內才能存活\n(B) Facultative Parasite 沒寄生在宿主體內也能存活，可能視環境好壞決定是否寄生\n(C) Pseudo Parasite 檢驗時被誤認為是寄生蟲，但僅是偶然出現，如花粉、蝨子\n(D) Spurious/Coprozoic Parasite，Pseudo Parasite 的一種，在糞便中發現但未成功感染\n(E) Temporary Parasite 生活史某階段寄生在宿主上，利用完就離開，如蚊子、跳蚤\n\n可參考以下表格（參考自百十一共筆）：\n\n| 中文 | 英文 | 定義 |\n|---|---|---|\n| 中間宿主 | Intermediate Host | 幼蟲或無性生殖階段寄生的宿主，在其體內無法達到性成熟 |\n| 保幼宿主 | Paratenic Host | 感染到最終宿主前的宿主，在其體內幼蟲停止發育 |\n| 最終宿主 | Definitive Host | 寄生蟲在其體內達到性成熟 |\n| 保蟲宿主 | Reservoir Host | 又稱自然宿主，能在宿主體內達到性成熟（人類以外物種） |\n| 病媒 | Vector | 將寄生蟲從一物種傳播到另一物種 |\n| 帶原者 | Carrier | 攜帶特定傳染源而無明顯病徵的動物，可能成為潛在感染源 |\n| 專性寄生蟲 | Obligatory Parasite | 必須寄生在宿主體內才能存活 |\n| 兼性寄生蟲 | Facultative Parasite | 沒寄生在宿主體內也能存活，可能視環境好壞決定是否寄生 |\n| 假性寄生蟲 | Pseudo Parasite | 檢驗時被誤認為是寄生蟲，但僅是偶然出現，如花粉、蝨子 |\n| 過誤寄生蟲 | Spurious Parasite | Pseudo Parasite 的一種，在糞便中發現但未成功感染 |\n| 暫時性寄生蟲 | Temporary Parasite | 生活史某階段寄生在宿主上，利用完就離開，如蚊子、跳蚤 |\n| 偶然性寄生蟲 | Accidental Parasite | 偶然進入非正常宿主體內的寄生蟲 |\n| 伺機性寄生蟲 | Opportunistic Parasite | 宿主免疫功能正常時為隱性感染，受損時才異常增殖 |",
+    "explain": "(A) Obligatory Parasite 必須寄生在宿主體內才能存活\n(B) Facultative Parasite 沒寄生在宿主體內也能存活，可能視環境好壞決定是否寄生\n(C) Pseudo Parasite 檢驗時被誤認為是寄生蟲，但僅是偶然出現，如花粉、蝨子\n(D) Spurious/Coprozoic Parasite，Pseudo Parasite 的一種，在糞便中發現但未成功感染\n(E) Temporary Parasite 生活史某階段寄生在宿主上，利用完就離開，如蚊子（mosquito）、跳蚤（flea）\n\n可參考以下表格（參考自百十一共筆）：\n\n| 中文 | 英文 | 定義 |\n|---|---|---|\n| 中間宿主 | Intermediate Host | 幼蟲或無性生殖階段寄生的宿主，在其體內無法達到性成熟 |\n| 保幼宿主 | Paratenic Host | 感染到最終宿主前的宿主，在其體內幼蟲停止發育 |\n| 最終宿主 | Definitive Host | 寄生蟲在其體內達到性成熟 |\n| 保蟲宿主 | Reservoir Host | 又稱自然宿主，能在宿主體內達到性成熟（人類以外物種） |\n| 病媒 | Vector | 將寄生蟲從一物種傳播到另一物種 |\n| 帶原者 | Carrier | 攜帶特定傳染源而無明顯病徵的動物，可能成為潛在感染源 |\n| 專性寄生蟲 | Obligatory Parasite | 必須寄生在宿主體內才能存活 |\n| 兼性寄生蟲 | Facultative Parasite | 沒寄生在宿主體內也能存活，可能視環境好壞決定是否寄生 |\n| 假性寄生蟲 | Pseudo Parasite | 檢驗時被誤認為是寄生蟲，但僅是偶然出現，如花粉、蝨子 |\n| 過誤寄生蟲 | Spurious Parasite | Pseudo Parasite 的一種，在糞便中發現但未成功感染 |\n| 暫時性寄生蟲 | Temporary Parasite | 生活史某階段寄生在宿主上，利用完就離開，如蚊子（mosquito）、跳蚤（flea） |\n| 偶然性寄生蟲 | Accidental Parasite | 偶然進入非正常宿主體內的寄生蟲 |\n| 伺機性寄生蟲 | Opportunistic Parasite | 宿主免疫功能正常時為隱性感染，受損時才異常增殖 |",
     "topics": ["總論：宿主與寄生型態"],
     "pattern": "選正確／單一概念題"
   },
@@ -97,7 +97,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "(A) Obligatory Parasite 必須寄生在宿主體內才能存活。\n(B) Facultative Parasite 沒寄生在宿主體內也能存活，可能視環境好壞決定是否寄生。\n(C) Pseudo Parasite 檢驗時被誤認為是寄生蟲，但僅是偶然出現，如花粉、蝨子。\n(D) Spurious Parasite, Pseudo Parasite 的一種，在糞便中發現但未成功感染。\n(E) Temporary Parasite 生活史某階段寄生在宿主上，利用完就離開，如蚊子、跳蚤。",
+    "explain": "(A) Obligatory Parasite 必須寄生在宿主體內才能存活。\n(B) Facultative Parasite 沒寄生在宿主體內也能存活，可能視環境好壞決定是否寄生。\n(C) Pseudo Parasite 檢驗時被誤認為是寄生蟲，但僅是偶然出現，如花粉、蝨子。\n(D) Spurious Parasite, Pseudo Parasite 的一種，在糞便中發現但未成功感染。\n(E) Temporary Parasite 生活史某階段寄生在宿主上，利用完就離開，如蚊子（mosquito）、跳蚤（flea）。",
     "topics": ["總論：宿主與寄生型態"],
     "pattern": "選正確／單一概念題"
   },
@@ -335,7 +335,7 @@
       }
     ],
     "answer": ["E"],
-    "explain": "(A) Embryonated egg（內含幼蟲）：蛔蟲、鞭蟲、蟯蟲、肝毛細線蟲\n(B) Filaria form larva：鉤蟲、糞小桿線蟲\n(C) Cercaria：血吸蟲無第二中間宿主，亦無Redia 和Metacercaria\n(D) Metacercaria：腸吸蟲、肝吸蟲、肺吸蟲\n(E) Rhabditiform larva 無感染力；需經過兩次蛻皮變成Filaria form larva 後始具有感染力。 例：鉤蟲（Ancylostoma spp./Hookworm）生活史（感染期=Filariform larva）： 絲狀幼蟲（Filariform larva）：接觸皮膚→進入血液循環→心→肺→咽喉 A. If 吐出 → 生命週期結束 B. If 吞下 → 進入消化系統 → 小腸（35 天內發育成熟交配產卵，一次能產出數千顆蟲 卵）→卵藉糞便排出體外 → 在土壤中經一周後孵化 → 桿狀幼蟲（Rhabditiform larva，在 土裡）→ 絲狀幼蟲（Filariform larva，為 F form 的第三期幼蟲，有感染力），完成生活史",
+    "explain": "(A) Embryonated egg（內含幼蟲）：蛔蟲（_Ascaris lumbricoides_）、鞭蟲（_Trichuris trichiura_）、蟯蟲（_Enterobius vermicularis_）、肝毛細線蟲（_Capillaria hepatica_）\n(B) Filaria form larva：鉤蟲（hookworm）、糞小桿線蟲（_Strongyloides stercoralis_）\n(C) Cercaria：血吸蟲（_Schistosoma_）無第二中間宿主，亦無Redia 和Metacercaria\n(D) Metacercaria：腸吸蟲、肝吸蟲（liver fluke）、肺吸蟲（_Paragonimus_）\n(E) Rhabditiform larva 無感染力；需經過兩次蛻皮變成Filaria form larva 後始具有感染力。 例：鉤蟲（Ancylostoma spp./Hookworm）生活史（感染期=Filariform larva）： 絲狀幼蟲（Filariform larva）：接觸皮膚→進入血液循環→心→肺→咽喉 A. If 吐出 → 生命週期結束 B. If 吞下 → 進入消化系統 → 小腸（35 天內發育成熟交配產卵，一次能產出數千顆蟲 卵）→卵藉糞便排出體外 → 在土壤中經一周後孵化 → 桿狀幼蟲（Rhabditiform larva，在 土裡）→ 絲狀幼蟲（Filariform larva，為 F form 的第三期幼蟲，有感染力），完成生活史",
     "topics": ["線蟲綜合比較"],
     "pattern": "選錯誤／否定題"
   },
@@ -399,7 +399,7 @@
       }
     ],
     "answer": ["C"],
-    "explain": "(A)(D) 鉤蟲病理特徵：\n\n| 部位 | 病理特徵 |\n|---|---|\n| 表皮（幼蟲） | 皮下幼蟲移行症（Cutaneous Larva Migrans, CLM）造成局部皮膚搔癢，並在皮膚表面可見線狀病灶（Lesion） |\n| 肺 | 引起出血或嗜酸性細胞等免疫細胞攻擊，從而造成呼吸系統疾病，如 Loeffler syndrome／Eosinophilia（嗜酸性球增多症） |\n| 小腸（人鉤蟲的成蟲） | 1. 太多蟲體寄生腸道容易造成腸道糜爛、穿孔等急性症狀 2. 犬鉤蟲（A. caninum）在澳洲發現有寄生情形，且造成腸胃炎 |\n| 吸血相關 | 1. 鉤蟲會用牙齒咬十二指腸絨毛，藉由吸吮流出的血液維生 2. 吸血量：十二指腸鉤蟲 > 美洲鉤蟲 3. 造成缺鐵性貧血（Iron Deficiency Anemia, IDA）、心臟疾病 4. 異食症（Pica）（會想吃牆壁、泥土補鐵）、糞潛血（Occult blood） |\n\n(B) 美洲鉤蟲的口腔具有一對齒板：\n\n| 型態分類 | 美洲鉤蟲 | 十二指腸鉤蟲（亞洲鉤蟲） |\n|---|---|---|\n| 牙齒 | 一對齒板 | 兩對相似大小的尖牙 |\n| 體型 | 較小，呈微 S 型 | 較大，呈 C 型 |\n| 末端兩根交尾刺 | 合在一起 | 分岔 |\n\n(C) 鉤蟲感染的第一線用藥為 Albendazole 與 Mebendazole。",
+    "explain": "(A)(D) 鉤蟲病理特徵：\n\n| 部位 | 病理特徵 |\n|---|---|\n| 表皮（幼蟲） | 皮下幼蟲移行症（Cutaneous Larva Migrans, CLM）造成局部皮膚搔癢，並在皮膚表面可見線狀病灶（Lesion） |\n| 肺 | 引起出血或嗜酸性細胞等免疫細胞攻擊，從而造成呼吸系統疾病，如 Loeffler syndrome／Eosinophilia（嗜酸性球增多症） |\n| 小腸（人鉤蟲的成蟲） | 1. 太多蟲體寄生腸道容易造成腸道糜爛、穿孔等急性症狀 2. 犬鉤蟲（A. caninum）在澳洲發現有寄生情形，且造成腸胃炎 |\n| 吸血相關 | 1. 鉤蟲（hookworm）會用牙齒咬十二指腸絨毛，藉由吸吮流出的血液維生 2. 吸血量：十二指腸鉤蟲（_Ancylostoma duodenale_） > 美洲鉤蟲（_Necator americanus_） 3. 造成缺鐵性貧血（Iron Deficiency Anemia, IDA）、心臟疾病 4. 異食症（Pica）（會想吃牆壁、泥土補鐵）、糞潛血（Occult blood） |\n\n(B) 美洲鉤蟲（_Necator americanus_）的口腔具有一對齒板：\n\n| 型態分類 | 美洲鉤蟲（_Necator americanus_） | 十二指腸鉤蟲（_Ancylostoma duodenale_）（亞洲鉤蟲） |\n|---|---|---|\n| 牙齒 | 一對齒板 | 兩對相似大小的尖牙 |\n| 體型 | 較小，呈微 S 型 | 較大，呈 C 型 |\n| 末端兩根交尾刺 | 合在一起 | 分岔 |\n\n(C) 鉤蟲（hookworm）感染的第一線用藥為 Albendazole 與 Mebendazole。",
     "topics": ["土源性蠕蟲"],
     "pattern": "選錯誤／否定題"
   },
@@ -429,7 +429,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "不包含VLM。瘧疾、愛滋病毒、肺結核及被忽視的熱帶疾病等，因這些疾病已經對許多低收入戶 國家造成不容忽視的影響，佔國家疾病負擔60%以上。",
+    "explain": "不包含VLM。瘧疾（malaria）、愛滋病毒、肺結核及被忽視的熱帶疾病等，因這些疾病已經對許多低收入戶 國家造成不容忽視的影響，佔國家疾病負擔60%以上。",
     "topics": ["總論：宿主與寄生型態"],
     "pattern": "選錯誤／否定題"
   },
@@ -459,7 +459,7 @@
       }
     ],
     "answer": ["A"],
-    "explain": "最終宿主為人類：蛔蟲、美洲鉤蟲、十二指腸鉤蟲、鞭蟲、蟯蟲、菲律賓毛線蟲、糞小桿線蟲、 住肉旋毛蟲、血絲蟲 其他：犬鉤蟲—狗、肝毛細線蟲—囓齒科動物、海獸胃線蟲—海洋哺乳類、廣東住血線蟲—大 鼠、有棘顎口線蟲—一般哺乳類",
+    "explain": "最終宿主為人類：蛔蟲（_Ascaris lumbricoides_）、美洲鉤蟲（_Necator americanus_）、十二指腸鉤蟲（_Ancylostoma duodenale_）、鞭蟲（_Trichuris trichiura_）、蟯蟲（_Enterobius vermicularis_）、菲律賓毛線蟲（_Capillaria philippinensis_）、糞小桿線蟲（_Strongyloides stercoralis_）、 住肉旋毛蟲（_Trichinella spiralis_）、血絲蟲（filaria） 其他：犬鉤蟲（_Ancylostoma caninum_）—狗、肝毛細線蟲（_Capillaria hepatica_）—囓齒科動物、海獸胃線蟲（_Anisakis simplex_）—海洋哺乳類、廣東住血線蟲（_Angiostrongylus cantonensis_）—大 鼠、有棘顎口線蟲（_Gnathostoma spinigerum_）—一般哺乳類",
     "topics": ["土源性蠕蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -489,7 +489,7 @@
       }
     ],
     "answer": ["B", "D"],
-    "explain": "(D) 犬蛔蟲的保幼宿主可為雞、小羊、兔或是人，犬科動物（狼、狐狸）則為最終宿主。",
+    "explain": "(D) 犬蛔蟲（_Toxocara canis_）的保幼宿主可為雞、小羊、兔或是人，犬科動物（狼、狐狸）則為最終宿主。",
     "topics": ["蟯蟲與犬蛔蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -519,7 +519,7 @@
       }
     ],
     "answer": ["A", "C"],
-    "explain": "答案 (A) 或 (C) 都算對。\n(A) 受精蛔蟲卵：橢圓、中型，卵殼厚、外層有乳頭狀蛋白膜。\n(B) 未受精蛔蟲卵：狹長、中大型，內含雜亂的折光顆粒，不會發育 → 不能感染。\n(C) 鞭蟲卵：桶狀，兩端有透明栓塞（polar plugs）。\n蛔蟲與鞭蟲卵排出時都還沒胚胎化，要在土壤中發育成含幼蟲卵（embryonated egg）後被吃下才會感染，並在人體內長成成蟲（蛔蟲在小腸、鞭蟲在盲腸），所以 (A) 和 (C) 依同樣的邏輯都成立。\n※ 原本答案只有 (A)；依寄蟲考古勘誤（2026/11/02）的質疑，(C) 也算對。",
+    "explain": "答案 (A) 或 (C) 都算對。\n(A) 受精蛔蟲卵（_Ascaris lumbricoides_ egg）：橢圓、中型，卵殼厚、外層有乳頭狀蛋白膜。\n(B) 未受精蛔蟲卵：狹長、中大型，內含雜亂的折光顆粒，不會發育 → 不能感染。\n(C) 鞭蟲卵（_Trichuris trichiura_ egg）：桶狀，兩端有透明栓塞（polar plugs）。\n蛔蟲與鞭蟲卵排出時都還沒胚胎化，要在土壤中發育成含幼蟲卵（embryonated egg）後被吃下才會感染，並在人體內長成成蟲（蛔蟲在小腸、鞭蟲在盲腸），所以 (A) 和 (C) 依同樣的邏輯都成立。\n※ 原本答案只有 (A)；依寄蟲考古勘誤（2026/11/02）的質疑，(C) 也算對。",
     "topics": ["土源性蠕蟲"],
     "pattern": "選正確／單一概念題",
     "img": [
@@ -552,7 +552,7 @@
       }
     ],
     "answer": ["C"],
-    "explain": "由食道中的串珠狀構造（stichosome），可推測答案應為鞭蟲。",
+    "explain": "由食道中的串珠狀構造（stichosome），可推測答案應為鞭蟲（_Trichuris trichiura_）。",
     "topics": ["土源性蠕蟲"],
     "pattern": "選正確／單一概念題",
     "img": [
@@ -585,7 +585,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "犬鉤蟲的感染型為絲狀幼蟲（F-form larva）。",
+    "explain": "犬鉤蟲（_Ancylostoma caninum_）的感染型為絲狀幼蟲（F-form larva）。",
     "topics": ["土源性蠕蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -705,7 +705,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "此病狀描述為感染鞭蟲之特徵。\n※ 嚴重感染才有臨床症狀（幼童較易發生）\n\n| 部位 | 病理特徵 |\n|---|---|\n| 小腸（幼蟲） | 造成腸胃道疾病：腹痛、腹瀉、下痢、消化不良 |\n| 盲腸（成蟲） | 提肛肌麻痺，造成直腸脫垂（Rectal Prolapse） |\n| 吸血相關 | 會利用牙齒咬盲腸的上皮細胞，藉由吸吮流出的血液維生。吸血量：每隻蟲每天只約 0.005 ml，遠低於鉤蟲（A. duodenale > N. americanus > T. trichiura）；靠「蟲數多」才會失血。造成缺鐵性貧血（IDA）、杵狀指（Clubbing）、生長遲緩（Growth Retardation） |",
+    "explain": "此病狀描述為感染鞭蟲（_Trichuris trichiura_）之特徵。\n※ 嚴重感染才有臨床症狀（幼童較易發生）\n\n| 部位 | 病理特徵 |\n|---|---|\n| 小腸（幼蟲） | 造成腸胃道疾病：腹痛、腹瀉、下痢、消化不良 |\n| 盲腸（成蟲） | 提肛肌麻痺，造成直腸脫垂（Rectal Prolapse） |\n| 吸血相關 | 會利用牙齒咬盲腸的上皮細胞，藉由吸吮流出的血液維生。吸血量：每隻蟲每天只約 0.005 ml，遠低於鉤蟲（A. duodenale > N. americanus > T. trichiura）；靠「蟲數多」才會失血。造成缺鐵性貧血（IDA）、杵狀指（Clubbing）、生長遲緩（Growth Retardation） |",
     "topics": ["土源性蠕蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -739,7 +739,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "(A) 感染期是filariform larvae\n(B) 正確，請見Markell and Voge’s Medical Parasitology by Edward K. Markell, Marietta Voge 第263 頁第二段：In humans, larvae of Necator must penetrate through the skin, whereas Ancylostoma infections may be percutanous, oral, transmammary（經乳汁傳染）, and probably transplacental. 鉤蟲傳染途徑： A. Necator：必透過皮膚接觸傳染 B. Ancylostoma：透過皮膚接觸、口腔、乳汁、胎盤傳染\n(C) 主要是filaria form larvae 具有感染力\n(D) 兩者直徑差不多\n(E) 成蟲主要寄生於人體之小腸",
+    "explain": "(A) 感染期是filariform larvae\n(B) 正確，請見Markell and Voge’s Medical Parasitology by Edward K. Markell, Marietta Voge 第263 頁第二段：In humans, larvae of Necator must penetrate through the skin, whereas Ancylostoma infections may be percutanous, oral, transmammary（經乳汁傳染）, and probably transplacental. 鉤蟲（hookworm）傳染途徑： A. Necator：必透過皮膚接觸傳染 B. Ancylostoma：透過皮膚接觸、口腔、乳汁、胎盤傳染\n(C) 主要是filaria form larvae 具有感染力\n(D) 兩者直徑差不多\n(E) 成蟲主要寄生於人體之小腸",
     "topics": ["土源性蠕蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -909,7 +909,7 @@
       }
     ],
     "answer": ["C"],
-    "explain": "答案 (C)。每隻蟲每天造成的失血量：Ancylostoma duodenale 約 0.2 ml ＞ Necator americanus 約 0.03 ml ＞ Trichuris trichiura 約 0.005 ml。「感染相同的嚴重」= 同樣蟲數比較，所以十二指腸鉤蟲最多、鞭蟲最少（鞭蟲比美洲鉤蟲少 6–10 倍、比十二指腸鉤蟲少 30–50 倍；Layrisse 1967）。\n鞭蟲只有在非常重度的感染（大量蟲體，多為幼童，Trichuris dysentery syndrome）才會造成缺鐵性貧血，同時有慢性血便、直腸脫垂、杵狀指、生長遲緩。\n出處：上課 slides W1（STHs）p.56 圖說：A. duodenale 每天可吸 0.2 ml，多於 N. americanus；p.55 鉤蟲最常見症狀為缺鐵性貧血。百十四共筆 week1（審核v3）p.17：「吸血量遠低於鉤蟲（A. duodenale＞N. americanus＞T. trichiura）」；1151 寄蟲考古 Book1 p.31 本題答案為 (C)。\n※ 113 考古解答原本給 (A)，並寫鞭蟲 8.6 ml——這個數字是重度感染病人「整個人」一天的總失血量（文獻範圍約 0.8–8.6 ml/天），不是每隻蟲，因此答案有誤。",
+    "explain": "答案 (C)。每隻蟲每天造成的失血量：Ancylostoma duodenale 約 0.2 ml ＞ Necator americanus 約 0.03 ml ＞ Trichuris trichiura 約 0.005 ml。「感染相同的嚴重」= 同樣蟲數比較，所以十二指腸鉤蟲最多、鞭蟲最少（鞭蟲比美洲鉤蟲少 6–10 倍、比十二指腸鉤蟲少 30–50 倍；Layrisse 1967）。\n鞭蟲只有在非常重度的感染（大量蟲體，多為幼童，Trichuris dysentery syndrome）才會造成缺鐵性貧血，同時有慢性血便、直腸脫垂、杵狀指、生長遲緩。\n出處：上課 slides W1（STHs）p.56 圖說：A. duodenale 每天可吸 0.2 ml，多於 N. americanus；p.55 鉤蟲（hookworm）最常見症狀為缺鐵性貧血。百十四共筆 week1（審核v3）p.17：「吸血量遠低於鉤蟲（A. duodenale＞N. americanus＞T. trichiura）」；1151 寄蟲考古 Book1 p.31 本題答案為 (C)。\n※ 113 考古解答原本給 (A)，並寫鞭蟲 8.6 ml——這個數字是重度感染病人「整個人」一天的總失血量（文獻範圍約 0.8–8.6 ml/天），不是每隻蟲，因此答案有誤。",
     "topics": ["土源性蠕蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -977,7 +977,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "(A) 由於幼蟲的遊走性（見上題），引起皮膚幼蟲移行症，可在各臟器內寄居，肺、氣管、胃腸 道、尿道、子宮、陰莖、眼、耳、腦和脊髓中都有蟲體發現的報導。\n(B) 胃腺蟲主要寄生在胃和小腸中，造成上腹部、腹部痛。請見工作細胞第一季第四集\n(C) Trichinella spirals 可以感染腦或腦膜，造成meningoencephalitis,、cerebrovascular accident、 brain tumor。\n(D) Strongyloides stercoralis 造成disseminated strongyloidiasis 時，會傷害到中樞神經系統，並且有 brain lesion 的案例。\n(E) Toxocara canis 的幼蟲可以通過血腦障壁造成neurotoxocariasis。",
+    "explain": "(A) 由於幼蟲的遊走性（見上題），引起皮膚幼蟲移行症（cutaneous larva migrans），可在各臟器內寄居，肺、氣管、胃腸 道、尿道、子宮、陰莖、眼、耳、腦和脊髓中都有蟲體發現的報導。\n(B) 胃腺蟲主要寄生在胃和小腸中，造成上腹部、腹部痛。請見工作細胞第一季第四集\n(C) Trichinella spirals 可以感染腦或腦膜，造成meningoencephalitis,、cerebrovascular accident、 brain tumor。\n(D) Strongyloides stercoralis 造成disseminated strongyloidiasis 時，會傷害到中樞神經系統，並且有 brain lesion 的案例。\n(E) Toxocara canis 的幼蟲可以通過血腦障壁造成neurotoxocariasis。",
     "topics": ["線蟲綜合比較"],
     "pattern": "選正確／單一概念題"
   },
@@ -1045,7 +1045,7 @@
       }
     ],
     "answer": ["A"],
-    "explain": "(A) 感染糞小桿線蟲可在糞便中或是痰液中採集到桿狀幼蟲，而不會有蟲卵。\n(B) 可在糞便中發現十二指腸鉤蟲蟲卵，而且鉤蟲卵要在土壤中發育7～8 天才會形成桿狀幼蟲， 除非你的小腸環境像土壤，然後你必須便秘七天。\n(C) 蟯蟲很少能在糞便之中檢出蟲卵，但以肛圍擦拭法（cellophane tape swab）於早晨沐浴及排便 前以一膠帶黏貼肛圍四周，並將膠帶置於顯微鏡下可以檢查是否有蟲卵。\n(D) 鞭蟲雌蟲每天能產2,000～10,000 枚卵，為臨床診斷的標準。\n(E) 班氏血絲蟲在淋巴系統產下微絲蚴，微絲蚴不進入腸道，故不可能在糞便發現。",
+    "explain": "(A) 感染糞小桿線蟲（_Strongyloides stercoralis_）可在糞便中或是痰液中採集到桿狀幼蟲，而不會有蟲卵。\n(B) 可在糞便中發現十二指腸鉤蟲（_Ancylostoma duodenale_）蟲卵，而且鉤蟲卵要在土壤中發育7～8 天才會形成桿狀幼蟲， 除非你的小腸環境像土壤，然後你必須便秘七天。\n(C) 蟯蟲（_Enterobius vermicularis_）很少能在糞便之中檢出蟲卵，但以肛圍擦拭法（cellophane tape swab）於早晨沐浴及排便 前以一膠帶黏貼肛圍四周，並將膠帶置於顯微鏡下可以檢查是否有蟲卵。\n(D) 鞭蟲（_Trichuris trichiura_）雌蟲每天能產2,000～10,000 枚卵，為臨床診斷的標準。\n(E) 班氏血絲蟲在淋巴系統產下微絲蚴，微絲蚴不進入腸道，故不可能在糞便發現。",
     "topics": ["線蟲綜合比較"],
     "pattern": "選正確／單一概念題"
   },
@@ -1113,7 +1113,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "(A) 鞭蟲直接寄居大腸或直腸，而不經過血液循環。\n(B) Toxocara canis 不會在人體發育成成蟲\n(C) Trichinella spiralis 幼蟲會經淋巴管進入全身循環，但是在肌肉形成encystment 而不是發育為成 蟲，只有留在腸道發育的雌蟲才可以繼續交配產卵。\n(D) 蛔蟲會經由血液循環發展成成蟲，連這個還不知道的話請再讀一次共筆謝謝。\n(E) 蟯蟲只會出現在腸道與肛門；不經血循：蟯蟲、菲律賓毛線蟲、鞭蟲",
+    "explain": "(A) 鞭蟲（_Trichuris trichiura_）直接寄居大腸或直腸，而不經過血液循環。\n(B) Toxocara canis 不會在人體發育成成蟲\n(C) Trichinella spiralis 幼蟲會經淋巴管進入全身循環，但是在肌肉形成encystment 而不是發育為成 蟲，只有留在腸道發育的雌蟲才可以繼續交配產卵。\n(D) 蛔蟲（_Ascaris lumbricoides_）會經由血液循環發展成成蟲，連這個還不知道的話請再讀一次共筆謝謝。\n(E) 蟯蟲（_Enterobius vermicularis_）只會出現在腸道與肛門；不經血循：蟯蟲、菲律賓毛線蟲（_Capillaria philippinensis_）、鞭蟲",
     "topics": ["線蟲綜合比較"],
     "pattern": "選正確／單一概念題"
   },
@@ -1181,7 +1181,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "曾在台灣流行的是Wuchereria bancrofti：臺灣本島和金門、澎湖的居民在1960 年之前有感染淋巴 絲蟲病的風險，目前臺灣已無淋巴絲蟲病病例。 目前或曾經於台灣流行：E. vermicularis、A. lumbricoides、W. brancrofti、T. spiralis",
+    "explain": "曾在台灣流行的是Wuchereria bancrofti：臺灣本島和金門、澎湖的居民在1960 年之前有感染淋巴 絲蟲病（filariasis）的風險，目前臺灣已無淋巴絲蟲病病例。 目前或曾經於台灣流行：E. vermicularis、A. lumbricoides、W. brancrofti、T. spiralis",
     "topics": ["血絲蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -1453,7 +1453,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "人是犬蛔蟲（Toxocara canis）的保幼宿主：吃入胚胎化蟲卵 → 小腸孵出幼蟲 → 穿腸壁經血流到肝、肺、眼、腦等，幼蟲在組織中游走但不發育為成蟲 → 內臟幼蟲移行症（VLM，肝腫大、嗜酸性球增多）、眼部幼蟲移行症（OLM，可失明、被誤認為視網膜母細胞瘤）、神經型 → 選 D。\n人體內沒有成蟲，所以不會有搶奪營養、阻塞腸管等成蟲造成的傷害；線蟲也沒有吸盤。",
+    "explain": "人是犬蛔蟲（Toxocara canis）的保幼宿主：吃入胚胎化蟲卵 → 小腸孵出幼蟲 → 穿腸壁經血流到肝、肺、眼、腦等，幼蟲在組織中游走但不發育為成蟲 → 內臟幼蟲移行症（visceral larva migrans）（VLM，肝腫大、嗜酸性球增多）、眼部幼蟲移行症（OLM，可失明、被誤認為視網膜母細胞瘤）、神經型 → 選 D。\n人體內沒有成蟲，所以不會有搶奪營養、阻塞腸管等成蟲造成的傷害；線蟲也沒有吸盤。",
     "topics": ["蟯蟲與犬蛔蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -1521,7 +1521,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "Ascaris infection（蛔蟲感染）：Larvae 穿過十二指腸並移行至肺循環，之後經食道重回小腸\n(A)死亡的成蟲隨糞便排出?\n(B) larvae 在肺泡、成蟲在小腸\n(C)壽命一至兩年\n(E)二至三週",
+    "explain": "Ascaris infection（蛔蟲 _Ascaris lumbricoides_ 感染）：Larvae 穿過十二指腸並移行至肺循環，之後經食道重回小腸\n(A)死亡的成蟲隨糞便排出?\n(B) larvae 在肺泡、成蟲在小腸\n(C)壽命一至兩年\n(E)二至三週",
     "topics": ["土源性蠕蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -1657,7 +1657,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "鉤蟲幼蟲發育：糞便中的卵孵出桿狀幼蟲（rhabditiform，L1）→ 在土壤中蛻皮兩次 → 絲狀幼蟲（filariform larva，L3），外面保留前一期的鞘，所以也叫被鞘幼蟲（sheathed larva），是鑽皮感染的感染期 → 選 D。\n囊狀幼蟲與尾動幼蟲是吸蟲的幼蟲期；血絲蟲是另一類線蟲。",
+    "explain": "鉤蟲（hookworm）幼蟲發育：糞便中的卵孵出桿狀幼蟲（rhabditiform，L1）→ 在土壤中蛻皮兩次 → 絲狀幼蟲（filariform larva，L3），外面保留前一期的鞘，所以也叫被鞘幼蟲（sheathed larva），是鑽皮感染的感染期 → 選 D。\n囊狀幼蟲與尾動幼蟲是吸蟲的幼蟲期；血絲蟲（filaria）是另一類線蟲。",
     "topics": ["血絲蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -1827,7 +1827,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "內臟幼蟲移行症（Visceral Larva Migrans，VLM）最典型的病原是犬蛔蟲 Toxocara canis（與貓蛔蟲 T. cati）：人吃入胚胎化蟲卵後，幼蟲在肝、肺等內臟移行 → 肝腫大、發燒、咳嗽、嗜酸性球明顯增多 → 選 D。\n犬鉤蟲（A. caninum）、巴西鉤蟲造成的是皮膚幼蟲移行症（CLM）；蟯蟲、鞭蟲、薑片蟲是腸道寄生，不造成 VLM。",
+    "explain": "內臟幼蟲移行症（Visceral Larva Migrans，VLM）最典型的病原是犬蛔蟲 Toxocara canis（與貓蛔蟲 T. cati）：人吃入胚胎化蟲卵後，幼蟲在肝、肺等內臟移行 → 肝腫大、發燒、咳嗽、嗜酸性球明顯增多 → 選 D。\n犬鉤蟲（A. caninum）、巴西鉤蟲（_Ancylostoma braziliense_）造成的是皮膚幼蟲移行症（cutaneous larva migrans）（CLM）；蟯蟲（_Enterobius vermicularis_）、鞭蟲（_Trichuris trichiura_）、薑片蟲（_Fasciolopsis buski_）是腸道寄生，不造成 VLM。",
     "topics": ["蟯蟲與犬蛔蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -1929,7 +1929,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "(A) 中川幸庵為日治時期於新竹一帶研究肺吸蟲的學者。\n(B) Patrick Manson 中文名萬巴德，研究各種寄生蟲及傳染病，出版了《熱帶疾病》（Tropical Diseases）一書。這是最早討論熱帶疾病的教科書之一，綜合萬巴德對熱帶醫學的生態研究方 法，並以自然史及昆蟲學的觀點探索細菌學、病理學等領域。因此被稱為「熱帶醫學之父」。\n(C) Theodor Bilharz 為發現導致昏睡病的埃及血吸蟲的學者。\n(D) 許雨階為對台灣寄生蟲學有極大影響力的博士，對台灣瘧疾的研究貢獻頗深。\n(E) 橫川定為日治時期台灣寄生蟲學者，同時為國立臺灣大學醫學院寄生蟲學科的開山始祖，並發 現橫川吸蟲（Metagonimus yokogawai）。",
+    "explain": "(A) 中川幸庵為日治時期於新竹一帶研究肺吸蟲（_Paragonimus_）的學者。\n(B) Patrick Manson 中文名萬巴德，研究各種寄生蟲及傳染病，出版了《熱帶疾病》（Tropical Diseases）一書。這是最早討論熱帶疾病的教科書之一，綜合萬巴德對熱帶醫學的生態研究方 法，並以自然史及昆蟲學的觀點探索細菌學、病理學等領域。因此被稱為「熱帶醫學之父」。\n(C) Theodor Bilharz 為發現導致昏睡病的埃及血吸蟲（_Schistosoma haematobium_）的學者。\n(D) 許雨階為對台灣寄生蟲學有極大影響力的博士，對台灣瘧疾（malaria）的研究貢獻頗深。\n(E) 橫川定為日治時期台灣寄生蟲學者，同時為國立臺灣大學醫學院寄生蟲學科的開山始祖，並發 現橫川吸蟲（Metagonimus yokogawai）。",
     "topics": ["總論：宿主與寄生型態"],
     "pattern": "選正確／單一概念題"
   },
@@ -1989,7 +1989,7 @@
       }
     ],
     "answer": ["C"],
-    "explain": "(A) 感染人類的主要途徑：食用未煮熟受汙染/寄生之福壽螺、蝸牛或蛞蝓、受到幼蟲污染的水或 沾染受感染蝸牛之黏液。並非糞口傳染：傳染途徑和攝入含有感染因子的人類或動物糞便有 關。糞便的傳遞可經由食品及水而發生，或在環境中（例如水龍頭）接觸到，再經手口接觸而 轉移。\n(B) 軟體動物（如蛞蝓、非洲大蝸牛、福壽螺）作為中間宿主。\n(C) 抽取腦脊髓液後，由觀察以下四個特徵來判斷：\n♦ 嗜酸性白血球數目增加\n♦ 蛋白質增加、葡萄糖輕微減少\n♦ 是否有第五期幼蟲\n♦ 是否有Charcot-Leyden crystals（又稱岑克爾（Zenker）氏結晶、萊登（Leyden）結晶。為嗜 酸性粒細胞碎裂時出現的無色晶狀体。可用碘染色，呈菱形或針狀六邊形。常見於罹患阿米 巴病或其他腸道潰瘍的患者糞便中，亦出現在患氣喘或其他肺部疾病患者的痰液中。）\n(D) 經常侵入腦部、脊髓等神經組織，造成神經學症狀而非腹瀉。",
+    "explain": "(A) 感染人類的主要途徑：食用未煮熟受汙染/寄生之福壽螺（apple snail）、蝸牛或蛞蝓、受到幼蟲污染的水或 沾染受感染蝸牛之黏液。並非糞口傳染：傳染途徑和攝入含有感染因子的人類或動物糞便有 關。糞便的傳遞可經由食品及水而發生，或在環境中（例如水龍頭）接觸到，再經手口接觸而 轉移。\n(B) 軟體動物（如蛞蝓、非洲大蝸牛 _Achatina fulica_、福壽螺）作為中間宿主。\n(C) 抽取腦脊髓液後，由觀察以下四個特徵來判斷：\n♦ 嗜酸性白血球數目增加\n♦ 蛋白質增加、葡萄糖輕微減少\n♦ 是否有第五期幼蟲\n♦ 是否有Charcot-Leyden crystals（又稱岑克爾（Zenker）氏結晶、萊登（Leyden）結晶。為嗜 酸性粒細胞碎裂時出現的無色晶狀体。可用碘染色，呈菱形或針狀六邊形。常見於罹患阿米 巴病或其他腸道潰瘍的患者糞便中，亦出現在患氣喘或其他肺部疾病患者的痰液中。）\n(D) 經常侵入腦部、脊髓等神經組織，造成神經學症狀而非腹瀉。",
     "topics": ["食源性線蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -2189,7 +2189,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "Thiabendazole 過去曾是治療糞小桿線蟲的首選藥物，然而因為其噁心、嘔吐的副作用，現在則改 為Ivermectin，Albendazole 及Thiabendazole 為替代藥物。當時出題的時間可能還在用？",
+    "explain": "Thiabendazole 過去曾是治療糞小桿線蟲（_Strongyloides stercoralis_）的首選藥物，然而因為其噁心、嘔吐的副作用，現在則改 為Ivermectin，Albendazole 及Thiabendazole 為替代藥物。當時出題的時間可能還在用？",
     "topics": ["毛線蟲與糞小桿線蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -2223,7 +2223,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "絲蟲的病媒：斑氏絲蟲 — 蚊子（家蚊、斑蚊、曼蚊、瘧蚊）；馬來絲蟲 — 蚊子；羅阿絲蟲（Loa loa）— 斑虻屬（Chrysops，deerfly、mango fly），白天叮咬 → 選 D；蟠尾絲蟲 — 蚋（黑蠅，Simulium）；Mansonella — 庫蠓（Culicoides）；水蚤（Cyclops）是麥地那線蟲的中間宿主。",
+    "explain": "絲蟲（filaria）的病媒：斑氏絲蟲（_Wuchereria bancrofti_） — 蚊子（mosquito）（家蚊 _Culex_、斑蚊 _Aedes_、曼蚊 _Mansonia_、瘧蚊 _Anopheles_）；馬來絲蟲（_Brugia malayi_） — 蚊子；羅阿絲蟲（Loa loa）— 斑虻屬（Chrysops，deerfly、mango fly），白天叮咬 → 選 D；蟠尾絲蟲（_Onchocerca volvulus_） — 蚋（黑蠅，Simulium）；Mansonella — 庫蠓（Culicoides）；水蚤（Cyclops）是麥地那線蟲的中間宿主。",
     "topics": ["血絲蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -2257,7 +2257,7 @@
       }
     ],
     "answer": ["C"],
-    "explain": "蟠尾絲蟲（Onchocerca volvulus，河盲症）由蚋（黑蠅，Simulium）傳播，黑蠅在湍急的河流中產卵繁殖，所以疾病集中在河流附近 → 選 C。\n對照：Loa loa — 斑虻 Chrysops；斑氏、馬來絲蟲 — 蚊子；Mansonella — 庫蠓 Culicoides；麥地那線蟲 — 水蚤 Cyclops。",
+    "explain": "蟠尾絲蟲（Onchocerca volvulus，河盲症 river blindness）由蚋（黑蠅，Simulium）傳播，黑蠅在湍急的河流中產卵繁殖，所以疾病集中在河流附近 → 選 C。\n對照：Loa loa — 斑虻 Chrysops；斑氏（_Wuchereria bancrofti_）、馬來絲蟲（_Brugia malayi_） — 蚊子（mosquito）；Mansonella — 庫蠓 Culicoides；麥地那線蟲 — 水蚤 Cyclops。",
     "topics": ["血絲蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -2325,7 +2325,7 @@
       }
     ],
     "answer": ["C"],
-    "explain": "雌蟲只有一條生殖管（單套，monodelphic）的線蟲：旋毛蟲 Trichinella spiralis 與鞭蟲 Trichuris trichiura（Aphasmid 類，食道為 stichosome）→ 選 C。\n蟯蟲、鉤蟲、弓首線蟲（犬蛔蟲）等多數線蟲雌蟲的生殖系統是雙管型（didelphic）。",
+    "explain": "雌蟲只有一條生殖管（單套，monodelphic）的線蟲：旋毛蟲 Trichinella spiralis 與鞭蟲 Trichuris trichiura（Aphasmid 類，食道為 stichosome）→ 選 C。\n蟯蟲（_Enterobius vermicularis_）、鉤蟲（hookworm）、弓首線蟲（犬蛔蟲 _Toxocara canis_）等多數線蟲雌蟲的生殖系統是雙管型（didelphic）。",
     "topics": ["線蟲綜合比較"],
     "pattern": "選正確／單一概念題"
   },
@@ -2427,7 +2427,7 @@
       }
     ],
     "answer": [],
-    "explain": "X (A) 雄蟲有乳頭狀生殖器官。念珠狀也就是共筆所說的串珠狀。 (B) 正確，幼蟲則是寄生在肌肉。 (C) 自然宿主也就是保蟲宿主。豬是最主要的保蟲宿主，之所以會感染是因為吞食含有旋毛蟲被囊 蚴的肉或鼠類，老鼠也有可能因吃了有被囊蚴的肉而感染；旋毛蟲是可以在豬和老鼠體內達到 性成熟的，符合保蟲宿主的定義。（補充：人類通常不會被其他生物捕食，故為最終宿主）。 (D) 幼蟲進入肌肉後，穿過微血管進入肌纖維內。感染後約一個月內幼蟲周圍會形成梭形包囊（被 囊蚴）。約半年後，囊的兩端開始鈣化，幼蟲隨之死亡。但有時鈣化包囊內幼蟲可存活數年或 更久。",
+    "explain": "X (A) 雄蟲有乳頭狀生殖器官。念珠狀也就是共筆所說的串珠狀。 (B) 正確，幼蟲則是寄生在肌肉。 (C) 自然宿主也就是保蟲宿主。豬是最主要的保蟲宿主，之所以會感染是因為吞食含有旋毛蟲（_Trichinella spiralis_）被囊 蚴的肉或鼠類，老鼠也有可能因吃了有被囊蚴的肉而感染；旋毛蟲是可以在豬和老鼠體內達到 性成熟的，符合保蟲宿主的定義。（補充：人類通常不會被其他生物捕食，故為最終宿主）。 (D) 幼蟲進入肌肉後，穿過微血管進入肌纖維內。感染後約一個月內幼蟲周圍會形成梭形包囊（被 囊蚴）。約半年後，囊的兩端開始鈣化，幼蟲隨之死亡。但有時鈣化包囊內幼蟲可存活數年或 更久。",
     "topics": [
       "食源性線蟲"
     ],
@@ -2464,7 +2464,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "河盲症：微絲蚴引起的發炎反應和角膜損傷。當眼睛受損、發生點狀角膜炎，隨著發炎消退，這 些症狀也會隨之清除；但如果是慢性感染，角膜可能硬化，使鄰近區域模糊或無法透光，會導致 失明致病機轉：（參維基百科）成蟲停留在皮下結節，使宿主免疫系統受到限制，微絲蟲則可以 誘發強烈的發炎反應（尤其當它們死亡時）。近年發現死亡的微絲蟲會釋放抗原性的物質 Wolbachia，啟動先天性免疫反應，並產生發炎和相關病變。病症的嚴重不只和發炎程度正相關， 也和微絲蟲的數量成正比。",
+    "explain": "河盲症（river blindness）：微絲蚴引起的發炎反應和角膜損傷。當眼睛受損、發生點狀角膜炎，隨著發炎消退，這 些症狀也會隨之清除；但如果是慢性感染，角膜可能硬化，使鄰近區域模糊或無法透光，會導致 失明致病機轉：（參維基百科）成蟲停留在皮下結節，使宿主免疫系統受到限制，微絲蟲則可以 誘發強烈的發炎反應（尤其當它們死亡時）。近年發現死亡的微絲蟲會釋放抗原性的物質 Wolbachia，啟動先天性免疫反應，並產生發炎和相關病變。病症的嚴重不只和發炎程度正相關， 也和微絲蟲的數量成正比。",
     "topics": ["血絲蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -2532,7 +2532,7 @@
       }
     ],
     "answer": ["C"],
-    "explain": "答案 (C) 測特異抗體。\n・老師上課（2026/09/14 錄影 [51:14]）：「懷疑說欸我這個肌肉酸痛啊，我是可以採做 biopsy 來看，也是一個辦法，但是大海裡面撈一根針，很難，所以呢用抗體偵測，測你的 IgG 抗體…如果是 IgG 抗體你可以識別它，那 95 percent 以上可以說你是感染上它」；講到肌肉生檢又強調「機會很渺茫」，運氣好染色看到 nurse cell 包住幼蟲才算確診。\n・筆記：食源性線蟲 → 旋毛蟲「診斷」段（血清抗體 IgG、95% 以上；肌肉切片「大海撈針」）。\n→ 依今年上課：實務上確認診斷靠特異 IgG 抗體檢測；肌肉生檢雖能看到被囊幼蟲，但機會渺茫 → 選 C。\n(B) 肌肉生檢：理論上看到 encysted larva 可確診，但老師明講「大海撈針、機會很渺茫」，不是最適當的做法。(A) 臨床症狀只能懷疑；(D) 血液中看不到幼蟲作為診斷依據；(E) 生吃豬肉只是暴露史。\n陷阱：測的是 IgG，不是 IgA。\n※ 去年（2025/09/22 錄影）老師較強調切片確診，所以曾改成 (B)；今年上課明確說抗體優先、切片大海撈針，改回 (C)。\n同類題：k109a-40「使用肌肉活體切片，對於下列何種寄生蟲的診斷最有幫助？」答案是 T. spiralis（問的是切片適用哪種蟲，跟本題不衝突）。",
+    "explain": "答案 (C) 測特異抗體。\n・老師上課（2026/09/14 錄影 [51:14]）：「懷疑說欸我這個肌肉酸痛啊，我是可以採做 biopsy 來看，也是一個辦法，但是大海裡面撈一根針，很難，所以呢用抗體偵測，測你的 IgG 抗體…如果是 IgG 抗體你可以識別它，那 95 percent 以上可以說你是感染上它」；講到肌肉生檢又強調「機會很渺茫」，運氣好染色看到 nurse cell 包住幼蟲才算確診。\n・筆記：食源性線蟲 → 旋毛蟲（_Trichinella spiralis_）「診斷」段（血清抗體 IgG、95% 以上；肌肉切片「大海撈針」）。\n→ 依今年上課：實務上確認診斷靠特異 IgG 抗體檢測；肌肉生檢雖能看到被囊幼蟲，但機會渺茫 → 選 C。\n(B) 肌肉生檢：理論上看到 encysted larva 可確診，但老師明講「大海撈針、機會很渺茫」，不是最適當的做法。(A) 臨床症狀只能懷疑；(D) 血液中看不到幼蟲作為診斷依據；(E) 生吃豬肉只是暴露史。\n陷阱：測的是 IgG，不是 IgA。\n※ 去年（2025/09/22 錄影）老師較強調切片確診，所以曾改成 (B)；今年上課明確說抗體優先、切片大海撈針，改回 (C)。\n同類題：k109a-40「使用肌肉活體切片，對於下列何種寄生蟲的診斷最有幫助？」答案是 T. spiralis（問的是切片適用哪種蟲，跟本題不衝突）。",
     "topics": ["食源性線蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -2566,7 +2566,7 @@
       }
     ],
     "answer": ["E"],
-    "explain": "斑氏絲蟲的微絲蚴呈夜間週期性（nocturnal periodicity）：白天躲在肺微血管，晚上約 10 點到凌晨 2–4 點大量出現在周邊血液，配合病媒蚊夜間叮咬。因此診斷要在夜間採取末梢血液做厚血片（Giemsa 染色）→ 選 E；也可用 Knott 濃縮法、Nucleopore 濾膜法提高檢出率。",
+    "explain": "斑氏絲蟲（_Wuchereria bancrofti_）的微絲蚴呈夜間週期性（nocturnal periodicity）：白天躲在肺微血管，晚上約 10 點到凌晨 2–4 點大量出現在周邊血液，配合病媒蚊夜間叮咬。因此診斷要在夜間採取末梢血液做厚血片（Giemsa 染色）→ 選 E；也可用 Knott 濃縮法、Nucleopore 濾膜法提高檢出率。",
     "topics": ["血絲蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -2630,7 +2630,7 @@
       }
     ],
     "answer": ["C"],
-    "explain": "答案 (C) 蔓延性皮膚炎。\n依 0914 投影片（Capillaria／Strongyloides／Foodborne Nematodes）p.32 Clinical Features（Trichinella spiralis）：\n・幼蟲移行進入肌肉（larval migration into muscle tissues，感染後約一週）可造成：眼眶與臉部水腫（B）、結膜炎、發燒、肌肉痛、指甲下裂片狀出血（splinter hemorrhages，A）、皮疹與嗜酸性球增多。\n・同一段也寫「Occasional life-threatening manifestations include myocarditis, central nervous system involvement, and pneumonitis」→ 心肌炎（D）就是發生在幼蟲移行／肌肉侵犯期的嚴重併發症。\n・被囊期（encystment）只造成肌肉痛與無力，之後症狀逐漸緩解，投影片沒有把心肌炎放在被囊期。\n(C) 蔓延性皮膚炎（creeping eruption）是皮膚幼蟲移行症（CLM）的典型表現，見於犬鉤蟲、巴西鉤蟲、糞小桿線蟲，不是旋毛蟲症的症狀（投影片的 rashes 是一般皮疹，不是蔓延性皮膚炎）→ 選 C。\n※ 原本網站答案 (D)、詳解「心肌炎會出現在被囊期」與投影片不符，已更正。",
+    "explain": "答案 (C) 蔓延性皮膚炎。\n依 0914 投影片（Capillaria／Strongyloides／Foodborne Nematodes）p.32 Clinical Features（Trichinella spiralis）：\n・幼蟲移行進入肌肉（larval migration into muscle tissues，感染後約一週）可造成：眼眶與臉部水腫（B）、結膜炎、發燒、肌肉痛、指甲下裂片狀出血（splinter hemorrhages，A）、皮疹與嗜酸性球增多。\n・同一段也寫「Occasional life-threatening manifestations include myocarditis, central nervous system involvement, and pneumonitis」→ 心肌炎（D）就是發生在幼蟲移行／肌肉侵犯期的嚴重併發症。\n・被囊期（encystment）只造成肌肉痛與無力，之後症狀逐漸緩解，投影片沒有把心肌炎放在被囊期。\n(C) 蔓延性皮膚炎（creeping eruption）是皮膚幼蟲移行症（cutaneous larva migrans）（CLM）的典型表現，見於犬鉤蟲（_Ancylostoma caninum_）、巴西鉤蟲（_Ancylostoma braziliense_）、糞小桿線蟲（_Strongyloides stercoralis_），不是旋毛蟲症（trichinellosis）的症狀（投影片的 rashes 是一般皮疹，不是蔓延性皮膚炎）→ 選 C。\n※ 原本網站答案 (D)、詳解「心肌炎會出現在被囊期」與投影片不符，已更正。",
     "topics": ["食源性線蟲"],
     "pattern": "選錯誤／否定題"
   },
@@ -2724,7 +2724,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "土源性蠕蟲（STHs）是蟲卵或幼蟲必須在土壤中發育才具感染力的線蟲：蛔蟲 Ascaris lumbricoides、鞭蟲 Trichuris trichiura、鉤蟲（Necator、Ancylostoma），廣義也包括糞小桿線蟲。\n馬來絲蟲（Brugia malayi）是由蚊子傳播的血絲蟲，不是土源性 → 選 D。",
+    "explain": "土源性蠕蟲（STHs）是蟲卵或幼蟲必須在土壤中發育才具感染力的線蟲：蛔蟲 Ascaris lumbricoides、鞭蟲 Trichuris trichiura、鉤蟲（Necator、Ancylostoma），廣義也包括糞小桿線蟲（_Strongyloides stercoralis_）。\n馬來絲蟲（Brugia malayi）是由蚊子（mosquito）傳播的血絲蟲，不是土源性 → 選 D。",
     "topics": ["土源性蠕蟲"],
     "pattern": "選錯誤／否定題"
   },
@@ -2792,7 +2792,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "A. cantonensi（廣東住血線蟲），中間宿主有蛞蝓、陸地蝸牛、非洲大蝸牛、蚯蚓等。",
+    "explain": "A. cantonensi（廣東住血線蟲 _Angiostrongylus cantonensis_），中間宿主有蛞蝓、陸地蝸牛、非洲大蝸牛（_Achatina fulica_）、蚯蚓等。",
     "topics": ["食源性線蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -2860,7 +2860,7 @@
       }
     ],
     "answer": ["E"],
-    "explain": "台灣、澎湖、金門在民國 40–50 年代曾有斑氏絲蟲（Wuchereria bancrofti）流行，淋巴管阻塞造成象皮病（elephantiasis）與乳糜尿 → 選 E。范秉真教授在金門推行 DEC 鹽（把 diethylcarbamazine 混入食鹽）的集體投藥，最終根除台灣的血絲蟲病。\n馬來絲蟲主要在東南亞；蟠尾絲蟲、羅阿絲蟲、麥地那線蟲在非洲。",
+    "explain": "台灣、澎湖、金門在民國 40–50 年代曾有斑氏絲蟲（Wuchereria bancrofti）流行，淋巴管阻塞造成象皮病（elephantiasis）與乳糜尿 → 選 E。范秉真教授在金門推行 DEC 鹽（把 diethylcarbamazine 混入食鹽）的集體投藥，最終根除台灣的血絲蟲病。\n馬來絲蟲（_Brugia malayi_）主要在東南亞；蟠尾絲蟲（_Onchocerca volvulus_）、羅阿絲蟲（_Loa loa_）、麥地那線蟲在非洲。",
     "topics": ["血絲蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -2928,7 +2928,7 @@
       }
     ],
     "answer": ["A"],
-    "explain": "(A) 蛔蟲：蛔蟲卵被吃下後，在胃部被胃酸刺激，在十二指腸孵化，從腸道經血流遷移到肺臟，待 發育成熟後（約20 天），途經氣管，透過吞嚥再度回到腸道\n(B) 犬蛔蟲：人類是T. canis 的保幼宿主\n(C) 豬旋線蟲：幼蟲穿過小腸黏膜，隨著血液循環，跑到全身肌肉組織中，形成被囊蚴\n(D) 毛首鞭形線蟲：受孕的卵被攝入後，經胃酸刺激後在小腸孵化。寄居到大腸、直腸，靠近末端 的位置。卵經糞便排出後，一樣需要在環境中發育成具感染力的胚胎\n(E) 蟯蟲：糞口感染，攝入北蟲卵污染的食物沙塵，或是因搔抓肛門附近造成自體感染。經過約一 個月，蟲卵會在大腸、直腸中發育成蟲，雄蟲於交配後死亡，雌蟲則跑到肛門外產卵，會引發 autoinfection。",
+    "explain": "(A) 蛔蟲（_Ascaris lumbricoides_）：蛔蟲卵被吃下後，在胃部被胃酸刺激，在十二指腸孵化，從腸道經血流遷移到肺臟，待 發育成熟後（約20 天），途經氣管，透過吞嚥再度回到腸道\n(B) 犬蛔蟲：人類是T. canis 的保幼宿主\n(C) 豬旋線蟲：幼蟲穿過小腸黏膜，隨著血液循環，跑到全身肌肉組織中，形成被囊蚴\n(D) 毛首鞭形線蟲：受孕的卵被攝入後，經胃酸刺激後在小腸孵化。寄居到大腸、直腸，靠近末端 的位置。卵經糞便排出後，一樣需要在環境中發育成具感染力的胚胎\n(E) 蟯蟲（_Enterobius vermicularis_）：糞口感染，攝入北蟲卵污染的食物沙塵，或是因搔抓肛門附近造成自體感染。經過約一 個月，蟲卵會在大腸、直腸中發育成蟲，雄蟲於交配後死亡，雌蟲則跑到肛門外產卵，會引發 autoinfection。",
     "topics": ["線蟲綜合比較"],
     "pattern": "選正確／單一概念題"
   },
@@ -2962,7 +2962,7 @@
       }
     ],
     "answer": ["A"],
-    "explain": "犬蛔蟲症（toxocariasis）相關：(B) 血清犬蛔蟲抗體（TES-ELISA）陽性；(C) 內臟幼蟲移行造成肝腫大；(D) 常接觸狗；(E) 常在被狗糞污染的沙坑玩耍、吃入胚胎化蟲卵。\n寄生蟲組織移行的典型血液變化是嗜酸性球增多（eosinophilia），不是嗜中性球增多 → (A) 最不相關，選 A。",
+    "explain": "犬蛔蟲症（toxocariasis）相關：(B) 血清犬蛔蟲（_Toxocara canis_）抗體（TES-ELISA）陽性；(C) 內臟幼蟲移行造成肝腫大；(D) 常接觸狗；(E) 常在被狗糞污染的沙坑玩耍、吃入胚胎化蟲卵。\n寄生蟲組織移行的典型血液變化是嗜酸性球增多（eosinophilia），不是嗜中性球增多 → (A) 最不相關，選 A。",
     "topics": ["蟯蟲與犬蛔蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -2992,7 +2992,7 @@
       }
     ],
     "answer": ["A"],
-    "explain": "蟯蟲（Enterobius vermicularis）：雌蟲約 8–13 mm（約 1 公分），特徵是頭端兩側透明的頸翼（cephalic alae）與食道末端明顯的燈泡狀食道球（esophageal bulb）→ 選 A。\n鉤蟲約 1 cm，但特徵是口囊的牙齒或切板；糞小桿線蟲寄生雌蟲只有約 2 mm；蛔蟲 20–35 cm。",
+    "explain": "蟯蟲（Enterobius vermicularis）：雌蟲約 8–13 mm（約 1 公分），特徵是頭端兩側透明的頸翼（cephalic alae）與食道末端明顯的燈泡狀食道球（esophageal bulb）→ 選 A。\n鉤蟲（hookworm）約 1 cm，但特徵是口囊的牙齒或切板；糞小桿線蟲（_Strongyloides stercoralis_）寄生雌蟲只有約 2 mm；蛔蟲（_Ascaris lumbricoides_） 20–35 cm。",
     "topics": ["線蟲綜合比較"],
     "pattern": "選正確／單一概念題"
   },
@@ -3026,7 +3026,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "以下是四大常見蛔蟲症： 隱蔽性犬蛔蟲症（Covert Toxocariasis）：無特殊症狀，佔大多數症狀 內臟幼蟲移行症（Visceral Larva Migran，VLM）：跑到各個內臟，eg.肝臟 眼部犬蛔蟲症（Ocular Larva Migran，OLM）：爬行至眼睛，可能失明 神經性犬蛔蟲症（Neural Toxocariasis，NT）：入侵中樞神經系統(腦部、脊隨)，引起癲癇",
+    "explain": "以下是四大常見蛔蟲症（ascariasis）： 隱蔽性犬蛔蟲症（Covert Toxocariasis）：無特殊症狀，佔大多數症狀 內臟幼蟲移行症（Visceral Larva Migran，VLM）：跑到各個內臟，eg.肝臟 眼部犬蛔蟲症（Ocular Larva Migran，OLM）：爬行至眼睛，可能失明 神經性犬蛔蟲症（Neural Toxocariasis，NT）：入侵中樞神經系統(腦部、脊隨)，引起癲癇",
     "topics": ["線蟲綜合比較"],
     "pattern": "選正確／單一概念題"
   },
@@ -3060,7 +3060,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "會自體感染的寄生蟲（線蟲）：菲律賓毛線蟲、糞小桿線蟲、蟯蟲",
+    "explain": "會自體感染的寄生蟲（線蟲）：菲律賓毛線蟲（_Capillaria philippinensis_）、糞小桿線蟲（_Strongyloides stercoralis_）、蟯蟲（_Enterobius vermicularis_）",
     "topics": ["線蟲綜合比較"],
     "pattern": "選正確／單一概念題"
   },
@@ -3094,7 +3094,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "會侵犯腦部的：廣東住血線蟲（嗜酸性腦膜炎，最常見病因）、旋毛蟲（幼蟲移行，可致腦炎）、糞小桿線蟲（免疫低下者散布性感染、細菌性腦膜炎）、犬蛔蟲（神經型犬蛔蟲症）。\n海獸胃線蟲（Anisakis simplex）的 L3 幼蟲侵入胃壁或腸壁（胃型最常見）或引起過敏反應，不會侵犯腦部 → 選 B。",
+    "explain": "會侵犯腦部的：廣東住血線蟲（_Angiostrongylus cantonensis_）（嗜酸性腦膜炎，最常見病因）、旋毛蟲（_Trichinella spiralis_）（幼蟲移行，可致腦炎）、糞小桿線蟲（_Strongyloides stercoralis_）（免疫低下者散布性感染、細菌性腦膜炎）、犬蛔蟲（_Toxocara canis_）（神經型犬蛔蟲症 toxocariasis）。\n海獸胃線蟲（Anisakis simplex）的 L3 幼蟲侵入胃壁或腸壁（胃型最常見）或引起過敏反應，不會侵犯腦部 → 選 B。",
     "topics": ["線蟲綜合比較"],
     "pattern": "選正確／單一概念題"
   },
@@ -3162,7 +3162,7 @@
       }
     ],
     "answer": ["A", "B", "C", "D", "E"],
-    "explain": "全\n(A)廣東住血線蟲：幼蟲隨著血液循環侵入葡萄膜、虹膜、睫狀體等組織，導致發炎甚至失明\n(B)犬蛔蟲：可能攻擊眼睛（OLM），臨床上需注意誤診為視網膜胚細胞瘤（retinoblastoma）\n(C)羅阿絲蟲：俗稱眼蟲（eye worm），跑到眼睛可能造成搔癢\n(D)蟠尾絲蟲：到達眼睛可能引發強烈免疫反應，造成Keratitis、River Blindness\n(E)東方眼蟲：成蟲會寄生於眼瞼、淚囊，或稱為「結膜吸吮線蟲」",
+    "explain": "全\n(A)廣東住血線蟲（_Angiostrongylus cantonensis_）：幼蟲隨著血液循環侵入葡萄膜、虹膜、睫狀體等組織，導致發炎甚至失明\n(B)犬蛔蟲（_Toxocara canis_）：可能攻擊眼睛（OLM），臨床上需注意誤診為視網膜胚細胞瘤（retinoblastoma）\n(C)羅阿絲蟲（_Loa loa_）：俗稱眼蟲（eye worm），跑到眼睛可能造成搔癢\n(D)蟠尾絲蟲（_Onchocerca volvulus_）：到達眼睛可能引發強烈免疫反應，造成Keratitis、River Blindness\n(E)東方眼蟲（_Thelazia callipaeda_）：成蟲會寄生於眼瞼、淚囊，或稱為「結膜吸吮線蟲」",
     "topics": ["線蟲綜合比較"],
     "pattern": "多選題",
     "multi": true
@@ -3232,7 +3232,7 @@
       }
     ],
     "answer": ["A", "B", "D", "E"],
-    "explain": "(B)(D)(E) parasitic zoonoses，選擇能夠同時感染動物及人類的寄生蟲。\n(A)「犬」蛔蟲\n(B)住肉旋毛蟲：豬及鼠為保蟲宿主、中間宿主，人透過生食豬肉感染，為住肉旋毛蟲的最終宿主\n(C)只以人類作為最終宿主\n(D)肝毛細線蟲：大鼠為最終宿主，人類為其保幼宿主。儘管蟲隻不會在人體內發育成蟲，但侵犯 人類肝臟組織會生成肉芽腫（granuloma）導致肝纖維化、肝炎或肝硬化。\n(E)「犬」鉤蟲",
+    "explain": "(B)(D)(E) parasitic zoonoses，選擇能夠同時感染動物及人類的寄生蟲。\n(A)「犬」蛔蟲（_Ascaris lumbricoides_）\n(B)住肉旋毛蟲（_Trichinella spiralis_）：豬及鼠為保蟲宿主、中間宿主，人透過生食豬肉感染，為住肉旋毛蟲的最終宿主\n(C)只以人類作為最終宿主\n(D)肝毛細線蟲（_Capillaria hepatica_）：大鼠為最終宿主，人類為其保幼宿主。儘管蟲隻不會在人體內發育成蟲，但侵犯 人類肝臟組織會生成肉芽腫（granuloma）導致肝纖維化、肝炎或肝硬化。\n(E)「犬」鉤蟲（hookworm）",
     "topics": ["線蟲綜合比較"],
     "pattern": "多選題",
     "multi": true
@@ -3267,7 +3267,7 @@
       }
     ],
     "answer": ["C"],
-    "explain": "(A) 廣東住血線蟲：L3 larvae 為其感染期\n(B) 住肉旋毛蟲：Encysted larvae（被囊蚴）\n(C) 正解\n(D) 馬來絲蟲：Microfilaria（L3）\n(E) 埃及血吸蟲：Cercaria（尾端分岔的尾蚴）由皮膚鑽入",
+    "explain": "(A) 廣東住血線蟲（_Angiostrongylus cantonensis_）：L3 larvae 為其感染期\n(B) 住肉旋毛蟲（_Trichinella spiralis_）：Encysted larvae（被囊蚴）\n(C) 正解\n(D) 馬來絲蟲（_Brugia malayi_）：Microfilaria（L3）\n(E) 埃及血吸蟲（_Schistosoma haematobium_）：Cercaria（尾端分岔的尾蚴）由皮膚鑽入",
     "topics": ["線蟲綜合比較"],
     "pattern": "多選題",
     "multi": true
@@ -3337,7 +3337,7 @@
       }
     ],
     "answer": ["A", "B", "E"],
-    "explain": "(B)(E) (A) 犬鉤蟲：CLM（皮下幼蟲移行症）\n(B) 顎棘口線蟲：會造成Cutaneous gnathostomiasis，亦會移行到各器官\n(C) 海獸胃線蟲：誤食受汙染的魚，到胃和小腸寄生\n(D) 班氏絲蟲：造成Lymphatic filariasis\n(E) 糞小桿線蟲：Filariform larvae 由皮膚入侵，造成CLM",
+    "explain": "(B)(E) (A) 犬鉤蟲（_Ancylostoma caninum_）：CLM（皮下幼蟲移行症）\n(B) 顎棘口線蟲：會造成Cutaneous gnathostomiasis，亦會移行到各器官\n(C) 海獸胃線蟲（_Anisakis simplex_）：誤食受汙染的魚，到胃和小腸寄生\n(D) 班氏絲蟲（_Wuchereria bancrofti_）：造成Lymphatic filariasis\n(E) 糞小桿線蟲（_Strongyloides stercoralis_）：Filariform larvae 由皮膚入侵，造成CLM",
     "topics": ["線蟲綜合比較"],
     "pattern": "多選題",
     "multi": true
@@ -3372,7 +3372,7 @@
       }
     ],
     "answer": ["C", "E"],
-    "explain": "(E) (A) 蛔蟲多數寄生在腸道環境當中，發生異位寄生的位置多為膽管、胰臟及食道\n(B) 肝毛細線蟲：由腸道鑽至肝臟寄生\n(C) 住肉旋毛蟲：被囊蚴侵入心肌、中樞神經將導致較嚴重的臨床症狀包括心肌炎、腦炎\n(D) 海獸胃線蟲：以胃、腸道做為寄生位置\n(E) 犬蛔蟲：神經性犬蛔蟲症（NT, neurological toxocariasis）",
+    "explain": "(E) (A) 蛔蟲（_Ascaris lumbricoides_）多數寄生在腸道環境當中，發生異位寄生的位置多為膽管、胰臟及食道\n(B) 肝毛細線蟲（_Capillaria hepatica_）：由腸道鑽至肝臟寄生\n(C) 住肉旋毛蟲（_Trichinella spiralis_）：被囊蚴侵入心肌、中樞神經將導致較嚴重的臨床症狀包括心肌炎、腦炎\n(D) 海獸胃線蟲（_Anisakis simplex_）：以胃、腸道做為寄生位置\n(E) 犬蛔蟲（_Toxocara canis_）：神經性犬蛔蟲症（NT, neurological toxocariasis）",
     "topics": ["線蟲綜合比較"],
     "pattern": "多選題",
     "multi": true
@@ -3407,7 +3407,7 @@
       }
     ],
     "answer": ["A", "B", "C"],
-    "explain": "(B)(C) (A) 犬蛔蟲：生物子彈，幼蟲在內臟中移行可能侵入心臟（VLM）\n(B) 顎棘口線蟲：造成Visceral gnathostomiasis，侵入各種內臟器官\n(C) 住肉旋毛蟲被囊期侵犯心肌引起發炎\n(D) 馬來絲蟲：主要造成lymphatic filariasis，不會侵犯到心臟\n(E) 蟯蟲：以腸胃道為主要寄生處",
+    "explain": "(B)(C) (A) 犬蛔蟲（_Toxocara canis_）：生物子彈，幼蟲在內臟中移行可能侵入心臟（VLM）\n(B) 顎棘口線蟲：造成Visceral gnathostomiasis，侵入各種內臟器官\n(C) 住肉旋毛蟲（_Trichinella spiralis_）被囊期侵犯心肌引起發炎\n(D) 馬來絲蟲（_Brugia malayi_）：主要造成lymphatic filariasis，不會侵犯到心臟\n(E) 蟯蟲（_Enterobius vermicularis_）：以腸胃道為主要寄生處",
     "topics": ["線蟲綜合比較"],
     "pattern": "多選題",
     "multi": true
@@ -3442,7 +3442,7 @@
       }
     ],
     "answer": ["B", "C", "D", "E"],
-    "explain": "(C)(D)(E) (A) 犬蛔蟲生活史有兩個感染期：embryonated egg 中的L3 larvae（人在環境中接觸得到），或者為 encapsulated larvae（食用未煮熟肉品）\n(D) 顎棘口線蟲的感染多來自食用未煮熟之體內含有第三期幼蟲的淡水魚、家禽類、蛇等\n(E) 上課講義指出，最長的線蟲為Ascaris lumbricoides。然而，答案與CDC 資料皆顯示 Dracunculus medinensis 更長。（雌蛔蟲約20～35 cm，雌麥地那龍線蟲約70～120 cm）",
+    "explain": "(C)(D)(E) (A) 犬蛔蟲（_Toxocara canis_）生活史有兩個感染期：embryonated egg 中的L3 larvae（人在環境中接觸得到），或者為 encapsulated larvae（食用未煮熟肉品）\n(D) 顎棘口線蟲的感染多來自食用未煮熟之體內含有第三期幼蟲的淡水魚、家禽類、蛇等\n(E) 上課講義指出，最長的線蟲為Ascaris lumbricoides。然而，答案與CDC 資料皆顯示 Dracunculus medinensis 更長。（雌蛔蟲約20～35 cm，雌麥地那龍線蟲約70～120 cm）",
     "topics": ["線蟲綜合比較"],
     "pattern": "多選題",
     "multi": true
@@ -3477,7 +3477,7 @@
       }
     ],
     "answer": ["A"],
-    "explain": "節肢動物為血吸蟲傳播的vector\n(A)犬蛔蟲以感染性蟲卵或被囊蚴為其傳染途徑\n(B)馬來絲蟲的傳播需透過蚊子（Aedes、Mansonia、Anopheles）\n(C)麥地那線蟲：以水蚤（copepod，節肢動物的一種）作為中間宿主\n(D)班氏絲蟲的傳播需透過蚊子（Culex、Aedes、Mansonia、Anopheles）\n(E)東方眼蟲：原先寄生於最終宿主（通常為犬科動物）的眼瞼、淚囊。下一代的L1 會透過淚液， 進入攝食淚液為食的蠅類體內，逐步發育至L3，然後回到最終宿主的眼睛附屬組織長大成蟲",
+    "explain": "節肢動物為血吸蟲（_Schistosoma_）傳播的vector\n(A)犬蛔蟲（_Toxocara canis_）以感染性蟲卵或被囊蚴為其傳染途徑\n(B)馬來絲蟲（_Brugia malayi_）的傳播需透過蚊子（Aedes、Mansonia、Anopheles）\n(C)麥地那線蟲：以水蚤（copepod，節肢動物的一種）作為中間宿主\n(D)班氏絲蟲（_Wuchereria bancrofti_）的傳播需透過蚊子（Culex、Aedes、Mansonia、Anopheles）\n(E)東方眼蟲（_Thelazia callipaeda_）：原先寄生於最終宿主（通常為犬科動物）的眼瞼、淚囊。下一代的L1 會透過淚液， 進入攝食淚液為食的蠅類體內，逐步發育至L3，然後回到最終宿主的眼睛附屬組織長大成蟲",
     "topics": ["血絲蟲"],
     "pattern": "多選題",
     "multi": true
@@ -3547,7 +3547,7 @@
       }
     ],
     "answer": ["A", "D", "E"],
-    "explain": "(D)(E) (B) 犬蛔蟲會透過血液循環至全身，但人類非其最終宿主。\n(C) 幼蟲被吃下肚之後，發育為成蟲的過程不須經血液循環，成蟲交配後產下的幼蟲進入血液循環 來到肌肉組織中形成encysted larva，不會繼續發育成蟲",
+    "explain": "(D)(E) (B) 犬蛔蟲（_Toxocara canis_）會透過血液循環至全身，但人類非其最終宿主。\n(C) 幼蟲被吃下肚之後，發育為成蟲的過程不須經血液循環，成蟲交配後產下的幼蟲進入血液循環 來到肌肉組織中形成encysted larva，不會繼續發育成蟲",
     "topics": ["線蟲綜合比較"],
     "pattern": "多選題",
     "multi": true
@@ -3617,7 +3617,7 @@
       }
     ],
     "answer": ["B", "D", "E"],
-    "explain": "(D)(E) soil-transmitted helminths 包括蛔蟲、鉤蟲、鞭蟲及糞小桿蟲\n(A) 透過誤食魚類傳播\n(C) 透過蚊子傳播",
+    "explain": "(D)(E) soil-transmitted helminths 包括蛔蟲（_Ascaris lumbricoides_）、鉤蟲（hookworm）、鞭蟲（_Trichuris trichiura_）及糞小桿蟲\n(A) 透過誤食魚類傳播\n(C) 透過蚊子（mosquito）傳播",
     "topics": ["線蟲綜合比較"],
     "pattern": "多選題",
     "multi": true
@@ -3652,7 +3652,7 @@
       }
     ],
     "answer": ["A", "C", "D"],
-    "explain": "答案 (A)(C)(D)。\n(A) ✅ 蟯蟲：分布於世界各地，台灣也有。\n(B) ❌ 肝毛細線蟲：以大鼠為主要宿主，人類案例很少見。\n(C) ✅ 蛔蟲：分布於世界各地，熱帶、亞熱帶盛行率較高；台灣過去曾流行。\n(D) ✅ 班氏絲蟲：台灣 CDC 指出臺灣本島和金門、澎湖的居民在 1960 年之前有感染淋巴絲蟲病的風險；1958 年起執行長期防治計畫後病例逐年下降，目前臺灣已無淋巴絲蟲病病例。（https://www.cdc.gov.tw/Disease/SubIndex/sj0UyYO8dh8ynsjIrNzH-g）\n(E) ❌ 住肉旋毛蟲：多分布於溫帶地區（歐洲、南北美洲、紐西蘭，亞洲亦有）。2009 年疾管局公布台灣首例，八位民眾生吃鱉後感染。在台灣只有零星案例，不到流行程度。\n※ 百十四寄蟲考古 Book1 的答案是 (A)(C)(D)(E)。這裡依「旋毛蟲在台灣只有零星案例、不到流行程度」不選 (E)；109 補考解答同類題也採這個看法。",
+    "explain": "答案 (A)(C)(D)。\n(A) ✅ 蟯蟲（_Enterobius vermicularis_）：分布於世界各地，台灣也有。\n(B) ❌ 肝毛細線蟲（_Capillaria hepatica_）：以大鼠為主要宿主，人類案例很少見。\n(C) ✅ 蛔蟲（_Ascaris lumbricoides_）：分布於世界各地，熱帶、亞熱帶盛行率較高；台灣過去曾流行。\n(D) ✅ 班氏絲蟲（_Wuchereria bancrofti_）：台灣 CDC 指出臺灣本島和金門、澎湖的居民在 1960 年之前有感染淋巴絲蟲病（lymphatic filariasis）的風險；1958 年起執行長期防治計畫後病例逐年下降，目前臺灣已無淋巴絲蟲病病例。（https://www.cdc.gov.tw/Disease/SubIndex/sj0UyYO8dh8ynsjIrNzH-g）\n(E) ❌ 住肉旋毛蟲（_Trichinella spiralis_）：多分布於溫帶地區（歐洲、南北美洲、紐西蘭，亞洲亦有）。2009 年疾管局公布台灣首例，八位民眾生吃鱉後感染。在台灣只有零星案例，不到流行程度。\n※ 百十四寄蟲考古 Book1 的答案是 (A)(C)(D)(E)。這裡依「旋毛蟲在台灣只有零星案例、不到流行程度」不選 (E)；109 補考解答同類題也採這個看法。",
     "topics": ["線蟲綜合比較"],
     "pattern": "多選題",
     "multi": true
@@ -3687,7 +3687,7 @@
       }
     ],
     "answer": ["B", "C"],
-    "explain": "(C) 六大熱帶醫學疾病：Leprosy（痲瘋桿菌）、Malaria（瘧原蟲）、Filariasis（絲蟲）、Trypanosomiasis （錐蟲）、Schistosomiasis（血吸蟲）、Leishmaniasis（利什曼原蟲）。對應本題選屬於絲蟲的(B)日 本血絲蟲與(C)蟠尾絲蟲。",
+    "explain": "(C) 六大熱帶醫學疾病：Leprosy（痲瘋桿菌）、Malaria（瘧原蟲 _Plasmodium_）、Filariasis（絲蟲）、Trypanosomiasis （錐蟲 _Trypanosoma_）、Schistosomiasis（血吸蟲 _Schistosoma_）、Leishmaniasis（利什曼原蟲）。對應本題選屬於絲蟲的(B)日 本血絲蟲與(C)蟠尾絲蟲（_Onchocerca volvulus_）。",
     "topics": ["線蟲綜合比較"],
     "pattern": "多選題",
     "multi": true
@@ -3722,7 +3722,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "(A) 衛氏肺吸蟲：以誤食淡水甲殼類（例如醉蝦、醉蟹）為主\n(C) 顎棘口線蟲：以生食淡水魚或未煮熟隻家禽類感染為主。豬是顎棘口線蟲的最終宿主，但其體 內成蟲對人類無感染力。\n(D) 哥斯大黎加住血線蟲哥斯大黎加住血線蟲（A. costaricensis），為一種絲狀線蟲，長約14～35 mm，存在於棉花鼠盲腸腸系膜動脈，為棉花鼠（cotton rat）和一些其他大鼠之寄生蟲，主要 於美洲，中間宿主為陸棲軟體動物，囓齒類動物食入經軟體動物分泌物含感染性仔蟲污染之食 物或水，或經由食入感染性軟體動物而感染。人類亦經由同樣方式感染，例如經由食入含有小 蛞蝓或其分泌物之未清洗乾淨之蔬菜，引起腹腔住血線蟲症。\n(E) 麥地那龍線蟲：喝下被劍水蚤污染的水（原文：ingestion of water contaminated by the presence of infected copepods, the intermediate host）",
+    "explain": "(A) 衛氏肺吸蟲（_Paragonimus westermani_）：以誤食淡水甲殼類（例如醉蝦、醉蟹）為主\n(C) 顎棘口線蟲：以生食淡水魚或未煮熟隻家禽類感染為主。豬是顎棘口線蟲的最終宿主，但其體 內成蟲對人類無感染力。\n(D) 哥斯大黎加住血線蟲哥斯大黎加住血線蟲（A. costaricensis），為一種絲狀線蟲，長約14～35 mm，存在於棉花鼠盲腸腸系膜動脈，為棉花鼠（cotton rat）和一些其他大鼠之寄生蟲，主要 於美洲，中間宿主為陸棲軟體動物，囓齒類動物食入經軟體動物分泌物含感染性仔蟲污染之食 物或水，或經由食入感染性軟體動物而感染。人類亦經由同樣方式感染，例如經由食入含有小 蛞蝓（slug）或其分泌物之未清洗乾淨之蔬菜，引起腹腔住血線蟲症。\n(E) 麥地那龍線蟲：喝下被劍水蚤污染的水（原文：ingestion of water contaminated by the presence of infected copepods, the intermediate host）",
     "topics": ["食源性線蟲"],
     "pattern": "多選題",
     "multi": true
@@ -3827,7 +3827,7 @@
       }
     ],
     "answer": ["A", "B", "D"],
-    "explain": "(B)(D) (A)W. bancrofti 的傳播媒介應是蚊子；D. dendriticum（槍狀肝吸蟲）才是以螞蟻做為傳播媒介\n(B)W. bancrofti 的Periodicity 為Nocturnal periodic form（夜行性），小心AM 與PM 的陷阱\n(D)Elephantiasis 好發於下肢、陰囊、外陰部",
+    "explain": "(B)(D) (A)W. bancrofti 的傳播媒介應是蚊子（mosquito）；D. dendriticum（槍狀肝吸蟲）才是以螞蟻做為傳播媒介\n(B)W. bancrofti 的Periodicity 為Nocturnal periodic form（夜行性），小心AM 與PM 的陷阱\n(D)Elephantiasis 好發於下肢、陰囊、外陰部",
     "topics": ["血絲蟲"],
     "pattern": "多選題",
     "multi": true
@@ -3897,7 +3897,7 @@
       }
     ],
     "answer": ["C", "E"],
-    "explain": "(E) P. westemani 的第一中間宿主包含川蜷、瘤蜷，而第二中間宿主則包括淡水蟹和淡水蝦。 T. spiralis 最常出現於豬肉中。 水蚤為G. spinigerum 第一中間宿主、淡水魚和青蛙為第二中間宿主，而鳥、家禽、青蛙以及蛇等 等都有可能成為paratenic host（保幼宿主）。 海獸胃線蟲，通常出現於魚肉中。 犬蛔蟲寄生於犬及狐狸小腸，但除了第15 題詳解提到的動物，鴨子亦可做為其保幼宿主。 \n吃鴨子：G. spinigerum、T. canis \n吃豬肉：T. solium、T. asiatica、T. gondii、T. spiralis \n吃魚肉：C. philipinesis、A. simplex",
+    "explain": "(E) P. westemani 的第一中間宿主包含川蜷（_Semisulcospira libertina_）、瘤蜷，而第二中間宿主則包括淡水蟹（freshwater crab）和淡水蝦。 T. spiralis 最常出現於豬肉中。 水蚤為G. spinigerum 第一中間宿主、淡水魚和青蛙為第二中間宿主，而鳥、家禽、青蛙以及蛇等 等都有可能成為paratenic host（保幼宿主）。 海獸胃線蟲（_Anisakis simplex_），通常出現於魚肉中。 犬蛔蟲（_Toxocara canis_）寄生於犬及狐狸小腸，但除了第15 題詳解提到的動物，鴨子亦可做為其保幼宿主。 \n吃鴨子：G. spinigerum、T. canis \n吃豬肉：T. solium、T. asiatica、T. gondii、T. spiralis \n吃魚肉：C. philipinesis、A. simplex",
     "topics": ["食源性線蟲"],
     "pattern": "多選題",
     "multi": true
@@ -3932,7 +3932,7 @@
       }
     ],
     "answer": ["A", "B", "D"],
-    "explain": "(B)(D) 大部分人感染犬蛔蟲通常沒有症狀，而嚴重的話感染的話會有VLM、OLM 的症狀。另外蛔蟲在 輕度感染下，學齡前的幼兒會有乳糖不耐症的情形，嚴重感染的話會有腸道阻塞、腹部疼痛等問 題，而根據范老師QA 回覆，蛔蟲感染小腸會造成腹瀉。另外兩種寄生蟲均有機會造成腹瀉。 腹瀉：T. ctricjura、A. limbricoides、S. stecoralis、C. philipinesis、A. simplex CLM：G. spinigerum、S. stercoralis、Ancylostoma spp.",
+    "explain": "(B)(D) 大部分人感染犬蛔蟲（_Toxocara canis_）通常沒有症狀，而嚴重的話感染的話會有VLM、OLM 的症狀。另外蛔蟲（_Ascaris lumbricoides_）在 輕度感染下，學齡前的幼兒會有乳糖不耐症的情形，嚴重感染的話會有腸道阻塞、腹部疼痛等問 題，而根據范老師QA 回覆，蛔蟲感染小腸會造成腹瀉。另外兩種寄生蟲均有機會造成腹瀉。 腹瀉：T. ctricjura、A. limbricoides、S. stecoralis、C. philipinesis、A. simplex CLM：G. spinigerum、S. stercoralis、Ancylostoma spp.",
     "topics": ["線蟲綜合比較"],
     "pattern": "多選題",
     "multi": true
@@ -3967,7 +3967,7 @@
       }
     ],
     "answer": ["C", "E"],
-    "explain": "(E) (A) 成蟲不會寄生在人類的肺動脈（但有極少數會移行到肺部引發肺炎）。L3 幼蟲被食入後，會 穿過腸道的血管經血液循環到腦膜生長。\n(B) 應為抽取腦脊髓液（主要方法）。\n(C) 食用受寄生／污染且「未煮熟」的生蝸牛或福壽螺、受幼蟲污染的生菜而感染。手遭蝸牛黏液 污染也有可能間接食入廣東住血線蟲幼蟲，導致感染。",
+    "explain": "(E) (A) 成蟲不會寄生在人類的肺動脈（但有極少數會移行到肺部引發肺炎）。L3 幼蟲被食入後，會 穿過腸道的血管經血液循環到腦膜生長。\n(B) 應為抽取腦脊髓液（主要方法）。\n(C) 食用受寄生／污染且「未煮熟」的生蝸牛或福壽螺（apple snail）、受幼蟲污染的生菜而感染。手遭蝸牛黏液 污染也有可能間接食入廣東住血線蟲（_Angiostrongylus cantonensis_）幼蟲，導致感染。",
     "topics": ["食源性線蟲"],
     "pattern": "多選題",
     "multi": true
@@ -4038,7 +4038,7 @@
     "options": [],
     "answer": [],
     "answerText": "生活史：分為 free-living cycle，間接發育，獨自生活（上半張圖）跟 parasitic cycle（下半張圖），直接發育，侵入人體\n♦ Free-living cycle：卵孵化 → rhabditiform larva → 脫皮2 次 → filariform larva → 脫皮2 次 → 成蟲雌雄交配 → 卵\n♦ Parasitic cycle：filariform larva 穿過皮膚到肺 → 支氣管 → 咽 → 食道 → 小腸 → 脫皮2 次 → 雌性成蟲單性生殖產卵 → 卵孵化 → rhabditiform larva → 脫皮2 次 → filariform larva → 可行自體感染\n\n犬蛔蟲（參考百十一考古）：\n\n| 宿主 | 生活史 |\n|---|---|\n| 人類 | 為保幼宿主，不會發育為成蟲，會在人體內造成 VLM 和 OLM |\n| 幼犬 | 蟲卵在小腸內孵化 → 穿透腸道黏膜 → 經血液循環到達支氣管 → 經吞嚥再次回到小腸發育為成蟲、產卵 |\n| 成犬 | 上述幼犬生活史仍可發生，但更常見的是幼蟲在成犬組織中發育停滯。然而在母犬懷孕時這些幼蟲又可經由胎盤或乳汁傳染給幼犬，在其體內發育為成蟲 |",
-    "explain": "(B) 寄生於犬隻腸道、可感染人的線蟲：犬蛔蟲 Toxocara canis（人為保幼宿主）、犬鉤蟲 Ancylostoma caninum／A. braziliense（皮膚幼蟲移行症）；糞小桿線蟲 Strongyloides stercoralis 也可寄生於狗（課程：「狗也可以傳播」）。\n⚠️ 但 S. stercoralis 由狗傳人尚未證實：type A 見於人與狗、type B 只見於狗；人狗共有基因型可能因狗吃人糞（coprophagia）而起。寫答案時以 T. canis、Ancylostoma 為主較穩，S. stercoralis 可附註「可能的人畜共通」。\n筆記：capillaria-strongyloides「3. 糞小桿線蟲」🔎 補充、生活史段落。\n文獻：Bradbury RS, Streit A. Is strongyloidiasis a zoonosis from dogs? Phil Trans R Soc B. 2024. https://pubmed.ncbi.nlm.nih.gov/38008118/",
+    "explain": "(B) 寄生於犬隻腸道、可感染人的線蟲：犬蛔蟲 Toxocara canis（人為保幼宿主）、犬鉤蟲 Ancylostoma caninum／A. braziliense（皮膚幼蟲移行症 cutaneous larva migrans）；糞小桿線蟲 Strongyloides stercoralis 也可寄生於狗（課程：「狗也可以傳播」）。\n⚠️ 但 S. stercoralis 由狗傳人尚未證實：type A 見於人與狗、type B 只見於狗；人狗共有基因型可能因狗吃人糞（coprophagia）而起。寫答案時以 T. canis、Ancylostoma 為主較穩，S. stercoralis 可附註「可能的人畜共通」。\n筆記：capillaria-strongyloides「3. 糞小桿線蟲」🔎 補充、生活史段落。\n文獻：Bradbury RS, Streit A. Is strongyloidiasis a zoonosis from dogs? Phil Trans R Soc B. 2024. https://pubmed.ncbi.nlm.nih.gov/38008118/",
     "topics": ["毛線蟲與糞小桿線蟲"],
     "pattern": "簡答題"
   },
@@ -4052,7 +4052,7 @@
     "options": [],
     "answer": [],
     "answerText": "廣東住血吸蟲感染期為第三期幼蟲(L3)",
-    "explain": "廣東住血線蟲的感染期是第三期幼蟲（L3）：在中間宿主（非洲大蝸牛、福壽螺、蛞蝓）體內由 L1 發育而成。人生吃螺肉、保幼宿主（淡水蝦、陸蟹、青蛙），或吃到被螺黏液污染的生菜而吃入 L3 → 幼蟲移行到中樞神經 → 嗜酸性腦膜炎。",
+    "explain": "廣東住血線蟲（_Angiostrongylus cantonensis_）的感染期是第三期幼蟲（L3）：在中間宿主（非洲大蝸牛 _Achatina fulica_、福壽螺 apple snail、蛞蝓 slug）體內由 L1 發育而成。人生吃螺肉、保幼宿主（淡水蝦、陸蟹、青蛙），或吃到被螺黏液污染的生菜而吃入 L3 → 幼蟲移行到中樞神經 → 嗜酸性腦膜炎。",
     "topics": ["食源性線蟲"],
     "pattern": "簡答題"
   },
@@ -4153,7 +4153,7 @@
     "options": [],
     "answer": [],
     "answerText": "大鼠、肺動脈。（廣東住血線蟲又名鼠肺蟲）。",
-    "explain": "廣東住血線蟲又名鼠肺線蟲（rat lungworm）：最終宿主是大鼠，成蟲寄生在大鼠的肺動脈（和右心）。卵在肺微血管孵出 L1 → 經氣管吞下隨糞便排出 → 被螺吃下發育為 L3 → 大鼠吃螺後幼蟲先到腦發育，再經靜脈回到肺動脈成熟。人是意外宿主，幼蟲停在腦部不會成熟。",
+    "explain": "廣東住血線蟲（_Angiostrongylus cantonensis_）又名鼠肺線蟲（rat lungworm）：最終宿主是大鼠，成蟲寄生在大鼠的肺動脈（和右心）。卵在肺微血管孵出 L1 → 經氣管吞下隨糞便排出 → 被螺吃下發育為 L3 → 大鼠吃螺後幼蟲先到腦發育，再經靜脈回到肺動脈成熟。人是意外宿主，幼蟲停在腦部不會成熟。",
     "topics": ["食源性線蟲"],
     "pattern": "簡答題"
   },
@@ -4255,7 +4255,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "(A) Paragonimus westermani／自由川蜷／淡水甲殼綱動物（蝦、蟹）\n(B) Fasciola hepatica／椎實螺／不需要第二中間宿主\n(C) Fasciolopsis buski／扁捲螺／水生植物（如菱角、荸薺、筊白筍等）\n(D) Echinostoma spp.／扁捲螺／宿主多樣，如：螺類、水生植物、昆蟲、青蛙、魚",
+    "explain": "(A) Paragonimus westermani／自由川蜷（_Semisulcospira libertina_）／淡水甲殼綱動物（蝦、蟹）\n(B) Fasciola hepatica／椎實螺（_Lymnaea_）／不需要第二中間宿主\n(C) Fasciolopsis buski／扁捲螺（planorbid snail）／水生植物（如菱角、荸薺、筊白筍等）\n(D) Echinostoma spp.／扁捲螺／宿主多樣，如：螺類、水生植物、昆蟲、青蛙、魚",
     "topics": ["吸蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -4289,7 +4289,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "(A) 治療線蟲為主\n(B) Praziquantel 除了對牛羊肝吸蟲效果不彰以外，可用來治療所有的吸蟲病\n(C) 治療線蟲為主\n(D) 抗生素可藉由消滅蟲體的內共生細菌來輔助治療蟠尾絲蟲症\n(E) 即DEC，治療絲蟲病最重要的藥品",
+    "explain": "(A) 治療線蟲為主\n(B) Praziquantel 除了對牛羊肝吸蟲（_Fasciola hepatica_）效果不彰以外，可用來治療所有的吸蟲病\n(C) 治療線蟲為主\n(D) 抗生素可藉由消滅蟲體的內共生細菌來輔助治療蟠尾絲蟲症（onchocerciasis）\n(E) 即DEC，治療絲蟲病（filariasis）最重要的藥品",
     "topics": ["吸蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -4323,7 +4323,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "大量的薑片蟲感染會造成十二指腸潰瘍症及腹瀉，嚴重時患者的糞便呈黃綠色並含有大量未消化食物（Markell & Voge’s, p.168）。題幹除了上述內容還有以下幾點線索：\n一、來自嘉南地區：此蟲常見於水源豐富處，農民感染率高\n二、有出血症狀：嚴重的腸機械性損傷，應選大型且住在腸道的蟲\n三、stool（糞便）中有未消化完全的食物：可能是因寄生蟲數量多到覆蓋腸壁，妨礙吸收與消化\n選項皆為吸蟲，由以上線索可知要選大型的腸道吸蟲，故選(D)\n(A) 衛氏肺吸蟲（P. westermani）：肺吸蟲\n(B) 中華肝吸蟲（C. sinensis）：肝吸蟲\n(C) 槍形吸蟲（D. dendriticum）：肝吸蟲\n(D) 薑片蟲（F. buski）：腸道吸蟲\n(E) 橫川吸蟲（M. yokogawai）：腸道吸蟲\n\n＊吸蟲與寄生部位小整理：\n\n| 分類 | 吸蟲 | 中間宿主 | 寄生部位 | 症狀 |\n|---|---|---|---|---|\n| 肺吸蟲 | 衛氏肺吸蟲 P. westermani | 1st：螺（自由川蜷）Semisulcospira libertina；2nd：螃蟹 | 幼蟲會在小腸脫囊，穿過腸壁、橫膈及胸膜，到達肺部後形成囊體 | 咳嗽、痰中帶血並有蟲卵、發熱、慢性支氣管炎，臨床症狀和肺結核相似 |\n| 肝吸蟲 | 中華肝吸蟲 C. sinensis | 1st：螺（滿州泥螺）Parafossarulus manchouricus；2nd：淡水魚 | 膽管、膽囊 | 膽管堵塞、黃疸、膽囊結石、膽囊炎、膽道腺癌 |\n| 肝吸蟲 | 槍形吸蟲 D. dendriticum | 1st：陸螺；2nd：螞蟻 | 寄生於牛羊等草食性動物的膽管，人感染是因不小心吃到螞蟻 | 脹氣、腹瀉、嘔吐、便秘、膽絞痛 |\n| 肝吸蟲 | 牛羊肝吸蟲 F. hepatica | 1st：螺（椎實螺）Lymnaea spp.；2nd：不需要 | 寄生於草食性動物，人為偶發性感染；幼蟲穿過十二指腸，進入腹腔，進入肝臟，最後到達膽管 | 損傷性肝炎、腹腔內出血、胃腸不適、肝脾腫大、膽道上皮增生、膽管纖維化／鈣化、膽道阻塞 |\n| 腸道吸蟲 | 薑片蟲 F. buski | 1st：螺（扁捲螺）Planorbid snail；2nd：水生植物 | 可寄生於整個腸道，但以腸道上段為主 | 臉部水腫、腹痛、慢性腹瀉、便秘、出血、貧血，嚴重時會腸阻塞 |\n| 腸道吸蟲 | 異形異形吸蟲 H. heterophyes | 1st：螺；2nd：烏魚、海水魚 | 十二指腸至盲腸 | 一般無症狀；僅有嚴重感染時引起腹痛腹瀉、嘔吐等症狀。當蟲卵隨血液循環至腦或脊髓會引起癲癇 |\n| 腸道吸蟲 | 橫川異形吸蟲 M. yokogawai | 1st：螺；2nd：淡水魚 | 空腸與迴腸上段 | 同異形異形吸蟲 |\n| 腸道吸蟲 | 棘口吸蟲 Echinostoma spp. | 1st：螺；2nd：螺、水生植物、蛙、魚等多樣宿主 | 成蟲寄生於小腸 | 一般無症狀；輕微引起腹痛、腹瀉、便秘；嚴重造成腸黏膜發炎與潰瘍、貧血 |",
+    "explain": "大量的薑片蟲（_Fasciolopsis buski_）感染會造成十二指腸潰瘍症及腹瀉，嚴重時患者的糞便呈黃綠色並含有大量未消化食物（Markell & Voge’s, p.168）。題幹除了上述內容還有以下幾點線索：\n一、來自嘉南地區：此蟲常見於水源豐富處，農民感染率高\n二、有出血症狀：嚴重的腸機械性損傷，應選大型且住在腸道的蟲\n三、stool（糞便）中有未消化完全的食物：可能是因寄生蟲數量多到覆蓋腸壁，妨礙吸收與消化\n選項皆為吸蟲，由以上線索可知要選大型的腸道吸蟲，故選(D)\n(A) 衛氏肺吸蟲（P. westermani）：肺吸蟲（_Paragonimus_）\n(B) 中華肝吸蟲（C. sinensis）：肝吸蟲（liver fluke）\n(C) 槍形吸蟲（D. dendriticum）：肝吸蟲\n(D) 薑片蟲（F. buski）：腸道吸蟲\n(E) 橫川吸蟲（M. yokogawai）：腸道吸蟲\n\n＊吸蟲與寄生部位小整理：\n\n| 分類 | 吸蟲 | 中間宿主 | 寄生部位 | 症狀 |\n|---|---|---|---|---|\n| 肺吸蟲（_Paragonimus_） | 衛氏肺吸蟲 P. westermani | 1st：螺（自由川蜷）Semisulcospira libertina；2nd：螃蟹 | 幼蟲會在小腸脫囊，穿過腸壁、橫膈及胸膜，到達肺部後形成囊體 | 咳嗽、痰中帶血並有蟲卵、發熱、慢性支氣管炎，臨床症狀和肺結核相似 |\n| 肝吸蟲（liver fluke） | 中華肝吸蟲 C. sinensis | 1st：螺（滿州泥螺）Parafossarulus manchouricus；2nd：淡水魚 | 膽管、膽囊 | 膽管堵塞、黃疸、膽囊結石、膽囊炎、膽道腺癌 |\n| 肝吸蟲 | 槍形吸蟲 D. dendriticum | 1st：陸螺；2nd：螞蟻 | 寄生於牛羊等草食性動物的膽管，人感染是因不小心吃到螞蟻 | 脹氣、腹瀉、嘔吐、便秘、膽絞痛 |\n| 肝吸蟲 | 牛羊肝吸蟲 F. hepatica | 1st：螺（椎實螺）Lymnaea spp.；2nd：不需要 | 寄生於草食性動物，人為偶發性感染；幼蟲穿過十二指腸，進入腹腔，進入肝臟，最後到達膽管 | 損傷性肝炎、腹腔內出血、胃腸不適、肝脾腫大、膽道上皮增生、膽管纖維化／鈣化、膽道阻塞 |\n| 腸道吸蟲 | 薑片蟲 F. buski | 1st：螺（扁捲螺）Planorbid snail；2nd：水生植物 | 可寄生於整個腸道，但以腸道上段為主 | 臉部水腫、腹痛、慢性腹瀉、便秘、出血、貧血，嚴重時會腸阻塞 |\n| 腸道吸蟲 | 異形異形吸蟲 H. heterophyes | 1st：螺；2nd：烏魚、海水魚 | 十二指腸至盲腸 | 一般無症狀；僅有嚴重感染時引起腹痛腹瀉、嘔吐等症狀。當蟲卵隨血液循環至腦或脊髓會引起癲癇 |\n| 腸道吸蟲 | 橫川異形吸蟲 M. yokogawai | 1st：螺；2nd：淡水魚 | 空腸與迴腸上段 | 同異形異形吸蟲 |\n| 腸道吸蟲 | 棘口吸蟲 Echinostoma spp. | 1st：螺；2nd：螺、水生植物、蛙、魚等多樣宿主 | 成蟲寄生於小腸 | 一般無症狀；輕微引起腹痛、腹瀉、便秘；嚴重造成腸黏膜發炎與潰瘍、貧血 |",
     "topics": ["吸蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -4357,7 +4357,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "肺吸蟲的特徵是會住在肺臟中，人體中免疫細胞會將蟲體包起來形成囊腫（cyst），其病理發展分 成三個階段：\n一、Stage of Abscess（浸潤期／膿腫期）\n二、Stage of Fibrous Cyst（囊腫期）\n三、Stage of Fibroscar（纖維疤痕期） 若這些囊腫異位寄生（Ectopic infections）於腦部時，常產生空間占據性病灶的症狀或膿瘍 （Abscesses）（Markell& Voge’s, p.200），造成急性腦炎，為肺吸蟲的最嚴重症狀",
+    "explain": "肺吸蟲（_Paragonimus_）的特徵是會住在肺臟中，人體中免疫細胞會將蟲體包起來形成囊腫（cyst），其病理發展分 成三個階段：\n一、Stage of Abscess（浸潤期／膿腫期）\n二、Stage of Fibrous Cyst（囊腫期）\n三、Stage of Fibroscar（纖維疤痕期） 若這些囊腫異位寄生（Ectopic infections）於腦部時，常產生空間占據性病灶的症狀或膿瘍 （Abscesses）（Markell& Voge’s, p.200），造成急性腦炎，為肺吸蟲的最嚴重症狀",
     "topics": ["吸蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -4481,7 +4481,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "(A) Metagonimus yokogawai（1～2.5 × 0.3～0.4 mm）＜Opisthorchis viverrini（5.4～10 × 0.8～1.9 mm）\n(B) Fasciolopsis buski（30～70 × 10～20 mm）＞Schistosoma japonicum（雄蟲：12～22 × 0.5～0.55 mm、雌蟲：12～28 × 0.3 mm）\n(C) Opisthorchis viverrini（5.4～10 × 0.8～1.9 mm）＞Heterophyes heterophyes（1～1.7 × 0.3～0.4 mm）\n(D) Fasciola hepatica（30～40 × 10～15 mm）＞Clonorchis sinensis（10～25 × 3～5 mm） 大小比較：（大型吸蟲）薑片蟲＞牛羊肝吸蟲＞肝吸蟲、肺吸蟲＞血吸蟲（條狀的）＞（小型吸 蟲）橫川異形吸蟲＞異形異形吸蟲",
+    "explain": "(A) Metagonimus yokogawai（1～2.5 × 0.3～0.4 mm）＜Opisthorchis viverrini（5.4～10 × 0.8～1.9 mm）\n(B) Fasciolopsis buski（30～70 × 10～20 mm）＞Schistosoma japonicum（雄蟲：12～22 × 0.5～0.55 mm、雌蟲：12～28 × 0.3 mm）\n(C) Opisthorchis viverrini（5.4～10 × 0.8～1.9 mm）＞Heterophyes heterophyes（1～1.7 × 0.3～0.4 mm）\n(D) Fasciola hepatica（30～40 × 10～15 mm）＞Clonorchis sinensis（10～25 × 3～5 mm） 大小比較：（大型吸蟲）薑片蟲（_Fasciolopsis buski_）＞牛羊肝吸蟲＞肝吸蟲（liver fluke）、肺吸蟲（_Paragonimus_）＞血吸蟲（_Schistosoma_）（條狀的）＞（小型吸 蟲）橫川異形吸蟲（_Metagonimus yokogawai_）＞異形異形吸蟲（_Heterophyes heterophyes_）",
     "topics": ["吸蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -4511,7 +4511,7 @@
       }
     ],
     "answer": ["A"],
-    "explain": "(A) 正確\n(B) 應是埃及血吸蟲（Schistosoma haematobium）\n(C) 血吸蟲的主要檢體是糞便或尿液\n(D) 中國大陸地區流行的主要是日本血吸蟲（Schistosoma japonicum）",
+    "explain": "(A) 正確\n(B) 應是埃及血吸蟲（Schistosoma haematobium）\n(C) 血吸蟲（_Schistosoma_）的主要檢體是糞便或尿液\n(D) 中國大陸地區流行的主要是日本血吸蟲（Schistosoma japonicum）",
     "topics": ["吸蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -4571,7 +4571,7 @@
       }
     ],
     "answer": ["A"],
-    "explain": "(A) 埃及血吸蟲（Schistosoma haematobium）寄生在膀胱、前列腺、子宮靜脈叢，攻擊泌尿系統。 因此檢測時應採尿液檢體\n(D) 可以注意槍狀肝吸蟲雖然是以糞便中的蟲卵做檢查，但也可能是假性感染（吃被感染的動物肝 臟）",
+    "explain": "(A) 埃及血吸蟲（Schistosoma haematobium）寄生在膀胱、前列腺、子宮靜脈叢，攻擊泌尿系統。 因此檢測時應採尿液檢體\n(D) 可以注意槍狀肝吸蟲（_Dicrocoelium dendriticum_）雖然是以糞便中的蟲卵做檢查，但也可能是假性感染（吃被感染的動物肝 臟）",
     "topics": ["吸蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -4767,7 +4767,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "多數吸蟲的生活史具有metacercaria 階段，而血吸蟲例外，其尾蚴可以直接入侵人體，並發育成成 蟲，不具有redia 與metacercaria 階段，故選(D)",
+    "explain": "多數吸蟲的生活史具有metacercaria 階段，而血吸蟲（_Schistosoma_）例外，其尾蚴可以直接入侵人體，並發育成成 蟲，不具有redia 與metacercaria 階段，故選(D)",
     "topics": ["吸蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -4831,7 +4831,7 @@
       }
     ],
     "answer": ["A"],
-    "explain": "(B) 主要侵犯膀胱的血吸蟲為Schistosoma haematobium，且危害較不嚴重\n(C) 埃及血吸蟲的診斷檢體以尿液為主\n(D) 中國主要的血吸蟲種類應為Schistosoma japonicum",
+    "explain": "(B) 主要侵犯膀胱的血吸蟲為Schistosoma haematobium，且危害較不嚴重\n(C) 埃及血吸蟲（_Schistosoma haematobium_）的診斷檢體以尿液為主\n(D) 中國主要的血吸蟲種類應為Schistosoma japonicum",
     "topics": ["吸蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -4861,7 +4861,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "薑片蟲（Fasciolopsis buski）是人體最大的吸蟲（3–7 cm，像斜切的薑片），寄生小腸；人生吃附著囊蚴的水生植物（菱角、荸薺、茭白筍）感染 → 選 B。\n泰國肝吸蟲、中華肝吸蟲約 1–2.5 cm；異形異形吸蟲約 1–1.7 mm，是最小的人體吸蟲。",
+    "explain": "薑片蟲（Fasciolopsis buski）是人體最大的吸蟲（3–7 cm，像斜切的薑片），寄生小腸；人生吃附著囊蚴的水生植物（菱角、荸薺、茭白筍）感染 → 選 B。\n泰國肝吸蟲（_Opisthorchis viverrini_）、中華肝吸蟲（_Clonorchis sinensis_）約 1–2.5 cm；異形異形吸蟲（_Heterophyes heterophyes_）約 1–1.7 mm，是最小的人體吸蟲。",
     "topics": ["吸蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -4921,7 +4921,7 @@
       }
     ],
     "answer": ["C"],
-    "explain": "吸蟲卵多數有卵蓋（operculum），毛蚴從卵蓋孵出；血吸蟲是例外，卵沒有卵蓋，以刺區分：日本血吸蟲 — 圓形、小側刺（最小）；曼森血吸蟲 — 大側刺；埃及血吸蟲 — 大尾刺 → 選 C。\n薑片蟲、牛羊肝吸蟲（卵蓋小不明顯）、肺吸蟲（卵蓋在較寬平的一端、另一端增厚）都有卵蓋。",
+    "explain": "吸蟲卵多數有卵蓋（operculum），毛蚴從卵蓋孵出；血吸蟲（_Schistosoma_）是例外，卵沒有卵蓋，以刺區分：日本血吸蟲（_Schistosoma japonicum_） — 圓形、小側刺（最小）；曼森血吸蟲（_Schistosoma mansoni_） — 大側刺；埃及血吸蟲（_Schistosoma haematobium_） — 大尾刺 → 選 C。\n薑片蟲（_Fasciolopsis buski_）、牛羊肝吸蟲（_Fasciola hepatica_）（卵蓋小不明顯）、肺吸蟲（_Paragonimus_）（卵蓋在較寬平的一端、另一端增厚）都有卵蓋。",
     "topics": ["吸蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -4981,7 +4981,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "肺吸蟲侵入肺臟，引發激烈的免疫反應，在肺部會形成結晶狀的抗原抗體複合物，稱為Charcot- Leyden crystals",
+    "explain": "肺吸蟲（_Paragonimus_）侵入肺臟，引發激烈的免疫反應，在肺部會形成結晶狀的抗原抗體複合物，稱為Charcot- Leyden crystals",
     "topics": ["吸蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -5041,7 +5041,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "(A) 口服Praziquantel 對於血吸蟲有療效，作用包括使其鈣離子流失、破壞tegument、抑制核酸與 蛋白質合成。而Oxamniquine 針對曼森血吸蟲症、Artemether 針對童蟲，並不能說沒有特效藥\n(B) 血吸蟲無自體感染行為 (C) 鏡檢蟲卵為主要檢驗方法。其他包括Hatching Test、Tissue Biopsy、Ultrasonic Examination、 Serodiagnosis 等方法亦可以檢驗Schistosomiasis\n(D) 血吸蟲的保蟲宿主包括牛、羊等家畜，增加在農業發達地區防治的難度，長江流域以南感染的 耕牛高達百萬頭",
+    "explain": "(A) 口服Praziquantel 對於血吸蟲（_Schistosoma_）有療效，作用包括使其鈣離子流失、破壞tegument、抑制核酸與 蛋白質合成。而Oxamniquine 針對曼森血吸蟲症、Artemether 針對童蟲，並不能說沒有特效藥\n(B) 血吸蟲無自體感染行為 (C) 鏡檢蟲卵為主要檢驗方法。其他包括Hatching Test、Tissue Biopsy、Ultrasonic Examination、 Serodiagnosis 等方法亦可以檢驗Schistosomiasis\n(D) 血吸蟲的保蟲宿主包括牛、羊等家畜，增加在農業發達地區防治的難度，長江流域以南感染的 耕牛高達百萬頭",
     "topics": ["吸蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -5131,7 +5131,7 @@
       }
     ],
     "answer": ["A"],
-    "explain": "(A) 1 與2 皆有可能，湖泊與濱海水域有水棲鳥類的血吸蟲，能造成嚴重的皮膚炎，俗稱泳者之癢\n(C) 可能檢查糞便發現Schistosoma japonicum 的蟲卵\n(D) 一般血吸蟲的成蟲不會在血液中出現，而兩週時間亦不足以產卵（最少也須三週以上）；血便 現象為典型的Stage 3 感染，代表纖毛蚴穿過腸壁，需要更久的時間",
+    "explain": "(A) 1 與2 皆有可能，湖泊與濱海水域有水棲鳥類的血吸蟲（_Schistosoma_），能造成嚴重的皮膚炎，俗稱泳者之癢\n(C) 可能檢查糞便發現Schistosoma japonicum 的蟲卵\n(D) 一般血吸蟲的成蟲不會在血液中出現，而兩週時間亦不足以產卵（最少也須三週以上）；血便 現象為典型的Stage 3 感染，代表纖毛蚴穿過腸壁，需要更久的時間",
     "topics": ["吸蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -5161,7 +5161,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "牛羊肝吸蟲為少數Praziquantel 療效不佳之血吸蟲，故使用療效較長之Bithionol",
+    "explain": "牛羊肝吸蟲（_Fasciola hepatica_）為少數Praziquantel 療效不佳之血吸蟲（_Schistosoma_），故使用療效較長之Bithionol",
     "topics": ["吸蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -5191,7 +5191,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "衛氏肺吸蟲的典型症狀之一為血痰（含有衛氏肺吸蟲的蟲卵及Charcot-Leyden 結晶）。人主要傳播 蟲卵方式為經由痰、或吞下痰液後由糞便排出",
+    "explain": "衛氏肺吸蟲（_Paragonimus westermani_）的典型症狀之一為血痰（含有衛氏肺吸蟲的蟲卵及Charcot-Leyden 結晶）。人主要傳播 蟲卵方式為經由痰、或吞下痰液後由糞便排出",
     "topics": ["吸蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -5221,7 +5221,7 @@
       }
     ],
     "answer": ["C"],
-    "explain": "血吸蟲病致病機轉為蟲卵引起的免疫反應，主要為Granuloma formation，後續會阻塞肝門靜脈引 起肝脾臟腫大",
+    "explain": "血吸蟲病（schistosomiasis）致病機轉為蟲卵引起的免疫反應，主要為Granuloma formation，後續會阻塞肝門靜脈引 起肝脾臟腫大",
     "topics": ["吸蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -5251,7 +5251,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "(A) 泰國肝吸蟲，主要感染透過食用生魚；食用未熟甲殼類則會感染衛氏肺吸蟲\n(B) 棘口吸蟲，主要透過食用第二中間宿主感染。棘口吸蟲對第二中宿主要求不嚴格，可以是螺貝 類、水生植物、昆蟲、蛙、魚；另外同樣透過菱角等水生植物感染的是薑片蟲\n(C) 牛羊肝吸蟲，主要透過喝受污染生水、水生植物感染\n(D) 血尿是感染埃及血吸蟲的症狀，非衛氏肺吸蟲",
+    "explain": "(A) 泰國肝吸蟲（_Opisthorchis viverrini_），主要感染透過食用生魚；食用未熟甲殼類則會感染衛氏肺吸蟲（_Paragonimus westermani_）\n(B) 棘口吸蟲（_Echinostoma_），主要透過食用第二中間宿主感染。棘口吸蟲對第二中宿主要求不嚴格，可以是螺貝 類、水生植物、昆蟲、蛙、魚；另外同樣透過菱角等水生植物感染的是薑片蟲（_Fasciolopsis buski_）\n(C) 牛羊肝吸蟲（_Fasciola hepatica_），主要透過喝受污染生水、水生植物感染\n(D) 血尿是感染埃及血吸蟲（_Schistosoma haematobium_）的症狀，非衛氏肺吸蟲",
     "topics": ["吸蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -5281,7 +5281,7 @@
       }
     ],
     "answer": ["C"],
-    "explain": "中華肝吸蟲的成蟲寄生於膽管或膽管遠側端，除膽道癌外亦有可能引發腺癌（Adenocarcinoma）與 膽管癌（Cholangiocarcinoma）",
+    "explain": "中華肝吸蟲（_Clonorchis sinensis_）的成蟲寄生於膽管或膽管遠側端，除膽道癌外亦有可能引發腺癌（Adenocarcinoma）與 膽管癌（Cholangiocarcinoma）",
     "topics": ["吸蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -5341,7 +5341,7 @@
       }
     ],
     "answer": ["A"],
-    "explain": "(A) 橫川異形吸蟲（Metagonimus yokogawai）的1stIH 為淡水螺類，2ndIH 為淡水魚蛙\n(C)(D) 薑片蟲、牛羊肝吸蟲、人雙口吸蟲的生活史、感染人類的方式都很相近！",
+    "explain": "(A) 橫川異形吸蟲（Metagonimus yokogawai）的1stIH 為淡水螺類，2ndIH 為淡水魚蛙\n(C)(D) 薑片蟲（_Fasciolopsis buski_）、牛羊肝吸蟲（_Fasciola hepatica_）、人雙口吸蟲（_Gastrodiscoides hominis_）的生活史、感染人類的方式都很相近！",
     "topics": ["吸蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -5581,7 +5581,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "P. westermani 的metacercaria 被食入後會先侵犯腸道，並循腹腔穿過橫膈到肺部發育成蟲。注意這 邊是分解酵素直接穿過橫膈膜，不是像住肉旋毛蟲一樣進入血液循環到達目標器官",
+    "explain": "P. westermani 的metacercaria 被食入後會先侵犯腸道，並循腹腔穿過橫膈到肺部發育成蟲。注意這 邊是分解酵素直接穿過橫膈膜，不是像住肉旋毛蟲（_Trichinella spiralis_）一樣進入血液循環到達目標器官",
     "topics": ["吸蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -5611,7 +5611,7 @@
       }
     ],
     "answer": ["A"],
-    "explain": "槍狀肝吸蟲（Dicrocoelium dendriticum）的生活史中沒有雷蚴，但在第二間宿主螞蟻體內時是囊蚴 比較：血吸蟲沒有第二中間宿主，沒有雷蚴及囊蚴",
+    "explain": "槍狀肝吸蟲（Dicrocoelium dendriticum）的生活史中沒有雷蚴，但在第二間宿主螞蟻體內時是囊蚴 比較：血吸蟲（_Schistosoma_）沒有第二中間宿主，沒有雷蚴及囊蚴",
     "topics": ["吸蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -5641,7 +5641,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "Heterophyes heterophyes 成蟲體型小，在腸道寄生時有鑽入腸壁的傾向，因而蟲卵可進入腸壁血 管，隨著血流到其他器官（如腦）；Paragonimus westermani 蟲體可移行至各處異位寄生（ectopic paragonimiasis），造成其他器官損害形成囊腫（如腦）。（異位寄生侵犯腦組織的還有血吸蟲）",
+    "explain": "Heterophyes heterophyes 成蟲體型小，在腸道寄生時有鑽入腸壁的傾向，因而蟲卵可進入腸壁血 管，隨著血流到其他器官（如腦）；Paragonimus westermani 蟲體可移行至各處異位寄生（ectopic paragonimiasis），造成其他器官損害形成囊腫（如腦）。（異位寄生侵犯腦組織的還有血吸蟲 _Schistosoma_）",
     "topics": ["吸蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -5671,7 +5671,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "中華肝吸蟲（Clonorchis sinensis）的蟲卵具有感染力，遭滿州泥螺濾食後會在其體內孵化。另外異 形吸蟲也是第一中間宿主吃下蟲卵而被感染",
+    "explain": "中華肝吸蟲（Clonorchis sinensis）的蟲卵具有感染力，遭滿州泥螺（_Parafossarulus manchouricus_）濾食後會在其體內孵化。另外異 形吸蟲也是第一中間宿主吃下蟲卵而被感染",
     "topics": ["吸蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -5761,7 +5761,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "吸蟲的發育途徑（除血吸蟲）：卵（Egg）→纖毛幼蟲（Miracidium）→胞狀幼蟲（Sporocyst）→雷 氏幼蟲（Redia）→尾動幼蟲（Cercaria）→囊狀幼蟲（Metacercaria）→成蟲（Adult）",
+    "explain": "吸蟲的發育途徑（除血吸蟲 _Schistosoma_）：卵（Egg）→纖毛幼蟲（Miracidium）→胞狀幼蟲（Sporocyst）→雷 氏幼蟲（Redia）→尾動幼蟲（Cercaria）→囊狀幼蟲（Metacercaria）→成蟲（Adult）",
     "topics": ["吸蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -5971,7 +5971,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "橫川異形吸蟲為日治時期橫川定教授在台灣北部的河川所發現。另外衛氏肺吸蟲的首個病例也出 現在台灣，當時還使新竹成為全球研究肺吸蟲的重要基地",
+    "explain": "橫川異形吸蟲（_Metagonimus yokogawai_）為日治時期橫川定教授在台灣北部的河川所發現。另外衛氏肺吸蟲（_Paragonimus westermani_）的首個病例也出 現在台灣，當時還使新竹成為全球研究肺吸蟲（_Paragonimus_）的重要基地",
     "topics": ["吸蟲"],
     "pattern": "選正確／單一概念題"
   },
@@ -6299,7 +6299,7 @@
     "num": 3,
     "chapter": "trematodes",
     "stem": "（配合題）下列吸蟲中，寄生在大腸的是？",
-    "explain": "Gastrodiscoides hominis（人雙口吸蟲）是少數寄生在盲腸、升結腸的腸吸蟲。薑片蟲數量多時可擴散到胃與大腸，但主要寄生在小腸上段。",
+    "explain": "Gastrodiscoides hominis（人雙口吸蟲）是少數寄生在盲腸、升結腸的腸吸蟲。薑片蟲（_Fasciolopsis buski_）數量多時可擴散到胃與大腸，但主要寄生在小腸上段。",
     "topics": ["吸蟲"],
     "pattern": "配對題",
     "type": "mcq",
@@ -6596,7 +6596,7 @@
     "num": 7,
     "chapter": "trematodes",
     "stem": "（配合題）下列吸蟲中，會經由食用螃蟹感染的是？",
-    "explain": "Paragonimus westermani（衛氏肺吸蟲）：第一中間宿主是川蜷螺，第二中間宿主是淡水蟹、蝦；生吃或吃醉蟹會感染。",
+    "explain": "Paragonimus westermani（衛氏肺吸蟲）：第一中間宿主是川蜷（_Semisulcospira libertina_）螺，第二中間宿主是淡水蟹（freshwater crab）、蝦；生吃或吃醉蟹會感染。",
     "topics": ["吸蟲"],
     "pattern": "配對題",
     "type": "mcq",
@@ -6746,7 +6746,7 @@
     "num": 9,
     "chapter": "trematodes",
     "stem": "（配合題，可複選）下列吸蟲中，可能引發腦部病理損傷的是？",
-    "explain": "答案：(B)(C)(J)(L)(M)(N)(O)。\n(B)(C) 橫川吸蟲、異形吸蟲：蟲體很小，蟲卵可進入腸壁血管，隨血流到達腦、脊髓、心肌（for2h-1）。\n(J) 牛羊肝吸蟲：童蟲穿腸壁、在腹腔移行時可異位寄生（extrahepatic fascioliasis）。今年 slides 只列「心、肺、胰臟等」與腹部皮下結節，但 CDC 臨床概覽明列異位部位包含 brain，系統性回顧 26 例異位病例中腦部 3 例（neurofascioliasis）→ 罕見但「可能」，要選。\n(L) 衛氏肺吸蟲：異位寄生以腦部最嚴重，造成佔位性病灶、癲癇，CT 可見 soap bubble sign（for2h-1）。\n(M)(N)(O) 血吸蟲：Ectopic schistosomiasis，蟲卵可沉積在大腦皮質靜脈、脊髓旁靜脈叢；日本血吸蟲最常侵犯腦（for2h-2）。\n其餘：薑片蟲、人雙口吸蟲、胰臟吸蟲、中華與貓肝吸蟲、棘口吸蟲、槍狀肝吸蟲都侷限在腸道或肝膽胰，不會到腦（槍狀肝吸蟲跑到的是螞蟻的腦）。",
+    "explain": "答案：(B)(C)(J)(L)(M)(N)(O)。\n(B)(C) 橫川吸蟲（_Metagonimus yokogawai_）、異形吸蟲（_Heterophyes heterophyes_）：蟲體很小，蟲卵可進入腸壁血管，隨血流到達腦、脊髓、心肌（for2h-1）。\n(J) 牛羊肝吸蟲（_Fasciola hepatica_）：童蟲穿腸壁、在腹腔移行時可異位寄生（extrahepatic fascioliasis）。今年 slides 只列「心、肺、胰臟等」與腹部皮下結節，但 CDC 臨床概覽明列異位部位包含 brain，系統性回顧 26 例異位病例中腦部 3 例（neurofascioliasis）→ 罕見但「可能」，要選。\n(L) 衛氏肺吸蟲（_Paragonimus westermani_）：異位寄生以腦部最嚴重，造成佔位性病灶、癲癇，CT 可見 soap bubble sign（for2h-1）。\n(M)(N)(O) 血吸蟲（_Schistosoma_）：Ectopic schistosomiasis，蟲卵可沉積在大腦皮質靜脈、脊髓旁靜脈叢；日本血吸蟲（_Schistosoma japonicum_）最常侵犯腦（for2h-2）。\n其餘：薑片蟲（_Fasciolopsis buski_）、人雙口吸蟲（_Gastrodiscoides hominis_）、胰臟吸蟲（_Eurytrema pancreaticum_）、中華（_Clonorchis sinensis_）與貓肝吸蟲（_Opisthorchis felineus_）、棘口吸蟲（_Echinostoma_）、槍狀肝吸蟲（_Dicrocoelium dendriticum_）都侷限在腸道或肝膽胰，不會到腦（槍狀肝吸蟲跑到的是螞蟻的腦）。",
     "topics": ["吸蟲"],
     "pattern": "配對題",
     "type": "mcq",
@@ -6957,7 +6957,7 @@
     "num": 14,
     "chapter": "trematodes",
     "stem": "（配合題）中間宿主「毛蟹（crab）」對應的是哪一種寄生蟲？",
-    "explain": "Paragonimus westermani：第二中間宿主是淡水蟹、蝦（毛蟹、澤蟹等）。",
+    "explain": "Paragonimus westermani：第二中間宿主是淡水蟹（freshwater crab）、蝦（毛蟹 _Eriocheir japonica_、澤蟹 _Potamon_ 等）。",
     "topics": ["吸蟲"],
     "pattern": "配對題",
     "type": "mcq",

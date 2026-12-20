@@ -256,7 +256,7 @@
    "Q",
    "R"
   ],
-  "explain": "依類別記：\n- **絛蟲**：D. mansoni（腦裂頭蚴症）、T. solium（NCC）、E. granulosus、E. multilocularis\n- **原蟲**：T. gondii、T. cruzi、P. falciparum（腦性瘧）\n- **線蟲**：T. canis、T. spiralis、A. cantonensis（嗜酸性球腦膜炎）\n- **吸蟲**：P. westermani、S. japonicum\n\n表上沒列、但也會進腦的原蟲：非洲錐蟲、痢疾阿米巴、*Naegleria*、*Acanthamoeba*、*Balamuthia*。S. stercoralis 在免疫低下者的瀰漫性感染也可能進腦，但考古答案沒有列。",
+  "explain": "依類別記：\n- **絛蟲**：D. mansoni（腦裂頭蚴症 sparganosis）、T. solium（NCC）、E. granulosus、E. multilocularis\n- **原蟲**：T. gondii、T. cruzi、P. falciparum（腦性瘧 cerebral malaria）\n- **線蟲**：T. canis、T. spiralis、A. cantonensis（嗜酸性球腦膜炎）\n- **吸蟲**：P. westermani、S. japonicum\n\n表上沒列、但也會進腦的原蟲：非洲錐蟲（_Trypanosoma brucei_）、痢疾阿米巴（_Entamoeba histolytica_）、*Naegleria*、*Acanthamoeba*、*Balamuthia*。S. stercoralis 在免疫低下者的瀰漫性感染也可能進腦，但考古答案沒有列。",
   "topics": [
    "配合題",
    "圓葉目絛蟲"
@@ -386,7 +386,7 @@
    "W",
    "Z"
   ],
-  "explain": "口訣「菲短桿蟯，有隱」：\n- **菲**律賓毛線蟲 C. philippinensis\n- **短**小包膜絛蟲 H. nana\n- 糞小**桿**線蟲 S. stercoralis\n- **蟯**蟲 E. vermicularis\n- **有**鉤絛蟲 T. solium\n- **隱**孢子蟲 C. hominis（*Cryptosporidium*）",
+  "explain": "口訣「菲短桿蟯，有隱」：\n- **菲**律賓毛線蟲 C. philippinensis\n- **短**小包膜絛蟲（_Hymenolepis_） H. nana\n- 糞小**桿**線蟲 S. stercoralis\n- **蟯**蟲 E. vermicularis\n- **有**鉤絛蟲 T. solium\n- **隱**孢子蟲 C. hominis（*Cryptosporidium*）",
   "topics": [
    "配合題",
    "圓葉目絛蟲"
@@ -465,7 +465,7 @@
    "E",
    "M"
   ],
-  "explain": "**H. nana**、**T. solium**（囊尾蚴症）、**E. granulosus** 的蟲卵都能直接感染人。\n⚠️ **E. multilocularis** 其實也是吃到蟲卵感染，嚴格算有四種；原題只要三項，考古答案沒有列它。",
+  "explain": "**H. nana**、**T. solium**（囊尾蚴症 cysticercosis）、**E. granulosus** 的蟲卵都能直接感染人。\n⚠️ **E. multilocularis** 其實也是吃到蟲卵感染，嚴格算有四種；原題只要三項，考古答案沒有列它。",
   "topics": [
    "配合題",
    "圓葉目絛蟲"
@@ -621,7 +621,7 @@
    "A",
    "E"
   ],
-  "explain": "**H. nana**：吃到蟲卵就能在腸絨毛內發育再長成成蟲。\n**T. solium**：吃到蟲卵 → 人自己當中間宿主（囊尾蚴症）。",
+  "explain": "**H. nana**：吃到蟲卵就能在腸絨毛內發育再長成成蟲。\n**T. solium**：吃到蟲卵 → 人自己當中間宿主（囊尾蚴症 cysticercosis）。",
   "topics": [
    "配合題",
    "圓葉目絛蟲"
@@ -698,7 +698,7 @@
    "K",
    "L"
   ],
-  "explain": "**假葉目**才需要兩個中間宿主：第一個是劍水蚤；第二個 D. latum 是淡水魚、D. mansoni 是蛙、蛇。",
+  "explain": "**假葉目**才需要兩個中間宿主：第一個是劍水蚤（copepod, _Cyclops_）；第二個 D. latum 是淡水魚、D. mansoni 是蛙、蛇。",
   "topics": [
    "配合題",
    "圓葉目絛蟲"
@@ -855,7 +855,7 @@
    "K",
    "L"
   ],
-  "explain": "- 昆蟲：**H. nana**（甲蟲，非必要）、**H. diminuta**（甲蟲、蟑螂）、**D. caninum**（跳蚤、蝨子）\n- 劍水蚤：**D. mansoni、D. latum**\n\n劍水蚤是甲殼類，也是節肢動物。",
+  "explain": "- 昆蟲：**H. nana**（甲蟲，非必要）、**H. diminuta**（甲蟲、蟑螂 cockroach）、**D. caninum**（跳蚤 flea、蝨子）\n- 劍水蚤（copepod, _Cyclops_）：**D. mansoni、D. latum**\n\n劍水蚤是甲殼類，也是節肢動物。",
   "topics": [
    "配合題",
    "圓葉目絛蟲"
@@ -934,7 +934,7 @@
    "M",
    "N"
   ],
-  "explain": "- **T. canis**：吃到狗糞中的蟲卵\n- **D. caninum**：誤食帶 cysticercoid 的跳蚤\n- **E. granulosus、E. multilocularis**：吃到狗糞中的蟲卵\n\nD. mansoni 的最終宿主雖然是狗，但人是喝生水、吃或敷蛙蛇肉感染，不是從狗得到。109 期末也問過同樣的題目，答案另外列了犬鉤蟲 *A. caninum*。",
+  "explain": "- **T. canis**：吃到狗糞中的蟲卵\n- **D. caninum**：誤食帶 cysticercoid 的跳蚤（flea）\n- **E. granulosus、E. multilocularis**：吃到狗糞中的蟲卵\n\nD. mansoni 的最終宿主雖然是狗，但人是喝生水、吃或敷蛙蛇肉感染，不是從狗得到。109 期末也問過同樣的題目，答案另外列了犬鉤蟲 *A. caninum*。",
   "topics": [
    "配合題",
    "圓葉目絛蟲"
@@ -1579,7 +1579,7 @@
   "answer": [
    "I"
   ],
-  "explain": "間日瘧的成熟活動體是**阿米巴狀**；帶狀（band form）是三日瘧。",
+  "explain": "間日瘧（_Plasmodium vivax_）的成熟活動體是**阿米巴狀**；帶狀（band form）是三日瘧（_Plasmodium malariae_）。",
   "topics": [
    "配合題",
    "孢子蟲"
@@ -1900,7 +1900,7 @@
   "answer": [
    "R"
   ],
-  "explain": "蚊子吸血吸到 **gametocyte** 才會被感染。",
+  "explain": "蚊子（mosquito）吸血吸到 **gametocyte** 才會被感染。",
   "topics": [
    "配合題",
    "孢子蟲"
@@ -2007,7 +2007,7 @@
   "answer": [
    "V"
   ],
-  "explain": "**Sporozoite** 在瘧蚊唾腺，叮咬時注入人體，是人的感染期。",
+  "explain": "**Sporozoite** 在瘧蚊（_Anopheles_）唾腺，叮咬時注入人體，是人的感染期。",
   "topics": [
    "配合題",
    "孢子蟲"
@@ -2114,7 +2114,7 @@
   "answer": [
    "A"
   ],
-  "explain": "考古答案是 **epimastigote**，只在病媒體內出現。⚠️ 非洲錐蟲的 epimastigote 也會在采采蠅唾腺增殖，「只在中腸」並不精確。",
+  "explain": "考古答案是 **epimastigote**，只在病媒體內出現。⚠️ 非洲錐蟲（_Trypanosoma brucei_）的 epimastigote 也會在采采蠅（tsetse fly, _Glossina_）唾腺增殖，「只在中腸」並不精確。",
   "topics": [
    "配合題",
    "血液鞭毛蟲"
@@ -2590,7 +2590,7 @@
   "answer": [
    "A"
   ],
-  "explain": "鼠蚤傳**地方性**斑疹傷寒，也傳鼠疫。\n\n三種斑疹傷寒：**蚤＝地方性、蝨＝流行性、蟎＝叢林型**。登革熱是斑蚊、日本腦炎是三斑家蚊。",
+  "explain": "鼠蚤（rat flea）傳**地方性**斑疹傷寒，也傳鼠疫（plague）。\n\n三種斑疹傷寒：**蚤（flea）＝地方性、蝨（louse）＝流行性、蟎（mite）＝叢林型**。登革熱（dengue fever）是斑蚊（_Aedes_）、日本腦炎（Japanese encephalitis）是三斑家蚊（_Culex tritaeniorhynchus_）。",
   "topics": [
    "配合題",
    "醫學節肢動物"
@@ -2638,7 +2638,7 @@
   "answer": [
    "B"
   ],
-  "explain": "體蝨傳**流行性**斑疹傷寒、戰壕熱、回歸熱。\n\n三種斑疹傷寒：**蚤＝地方性、蝨＝流行性、蟎＝叢林型**。登革熱是斑蚊、日本腦炎是三斑家蚊。",
+  "explain": "體蝨（body louse, _Pediculus humanus corporis_）傳**流行性**斑疹傷寒、戰壕熱（trench fever）、回歸熱（relapsing fever）。\n\n三種斑疹傷寒：**蚤（flea）＝地方性、蝨（louse）＝流行性、蟎（mite）＝叢林型**。登革熱（dengue fever）是斑蚊（_Aedes_）、日本腦炎（Japanese encephalitis）是三斑家蚊（_Culex tritaeniorhynchus_）。",
   "topics": [
    "配合題",
    "醫學節肢動物"
@@ -2686,7 +2686,7 @@
   "answer": [
    "C"
   ],
-  "explain": "恙蟎**幼蟲**傳恙蟲病（叢林型斑疹傷寒）。\n\n三種斑疹傷寒：**蚤＝地方性、蝨＝流行性、蟎＝叢林型**。登革熱是斑蚊、日本腦炎是三斑家蚊。",
+  "explain": "恙蟎（trombiculid mite）**幼蟲**傳恙蟲病（scrub typhus）（叢林型斑疹傷寒）。\n\n三種斑疹傷寒：**蚤（flea）＝地方性、蝨（louse）＝流行性、蟎（mite）＝叢林型**。登革熱（dengue fever）是斑蚊（_Aedes_）、日本腦炎（Japanese encephalitis）是三斑家蚊（_Culex tritaeniorhynchus_）。",
   "topics": [
    "配合題",
    "醫學節肢動物"
@@ -2734,7 +2734,7 @@
   "answer": [
    "D"
   ],
-  "explain": "用無菌綠頭蒼蠅的蛆清創，只吃壞死組織。\n\n三種斑疹傷寒：**蚤＝地方性、蝨＝流行性、蟎＝叢林型**。登革熱是斑蚊、日本腦炎是三斑家蚊。",
+  "explain": "用無菌綠頭蒼蠅（housefly）的蛆清創，只吃壞死組織。\n\n三種斑疹傷寒：**蚤（flea）＝地方性、蝨（louse）＝流行性、蟎（mite）＝叢林型**。登革熱（dengue fever）是斑蚊（_Aedes_）、日本腦炎（Japanese encephalitis）是三斑家蚊（_Culex tritaeniorhynchus_）。",
   "topics": [
    "配合題",
    "醫學節肢動物"
@@ -2782,7 +2782,7 @@
   "answer": [
    "E"
   ],
-  "explain": "蟹、蝲蛄是衛氏肺吸蟲的第二中間宿主。\n\n三種斑疹傷寒：**蚤＝地方性、蝨＝流行性、蟎＝叢林型**。登革熱是斑蚊、日本腦炎是三斑家蚊。",
+  "explain": "蟹、蝲蛄是衛氏肺吸蟲（_Paragonimus westermani_）的第二中間宿主。\n\n三種斑疹傷寒：**蚤（flea）＝地方性、蝨（louse）＝流行性、蟎（mite）＝叢林型**。登革熱（dengue fever）是斑蚊（_Aedes_）、日本腦炎（Japanese encephalitis）是三斑家蚊（_Culex tritaeniorhynchus_）。",
   "topics": [
    "配合題",
    "醫學節肢動物"
@@ -2817,7 +2817,7 @@
   "options": [],
   "answer": [],
   "answerText": "| Parasite | Infective stage | Diagnostic stage |\n|---|---|---|\n| *E. granulosus* | Egg | Hydatid cyst（影像、血清學） |\n| *D. caninum* | Cysticercoid | Egg、GP |\n| *T. saginata* | Cysticercus bovis | Egg、GP |\n| *H. diminuta* | Cysticercoid | Egg、GP |\n| *D. latum* | Plerocercoid | Egg、GP |\n| *D. mansoni* | Procercoid、plerocercoid | 病灶切片找幼蟲 |\n| *T. solium* | Cysticercus cellulosae、egg | Egg、GP；囊尾蚴症看影像找 cysticercus |\n| *H. nana* | Egg、cysticercoid | Egg、GP |",
-  "explain": "有**兩種感染期**的要特別記：\n- *T. solium*：吃囊尾蚴 → 腸道絛蟲症；吃蟲卵 → 囊尾蚴症。\n- *H. nana*：蟲卵或 cysticercoid。\n- *D. mansoni*：procercoid（喝生水）或 plerocercoid（蛙、蛇肉）。",
+  "explain": "有**兩種感染期**的要特別記：\n- *T. solium*：吃囊尾蚴 → 腸道絛蟲症；吃蟲卵 → 囊尾蚴症（cysticercosis）。\n- *H. nana*：蟲卵或 cysticercoid。\n- *D. mansoni*：procercoid（喝生水）或 plerocercoid（蛙、蛇肉）。",
   "topics": [
    "圓葉目絛蟲"
   ],
@@ -2851,7 +2851,7 @@
   "options": [],
   "answer": [],
   "answerText": "**Anopheles minimus**（矮小瘧蚊）",
-  "explain": "台灣的瘧疾在 1965 年根除，當時的主要病媒是矮小瘧蚊。",
+  "explain": "台灣的瘧疾（malaria）在 1965 年根除，當時的主要病媒是矮小瘧蚊（_Anopheles minimus_）。",
   "topics": [
    "醫學節肢動物"
   ],
@@ -2885,7 +2885,7 @@
   "options": [],
   "answer": [],
   "answerText": "| Parasites／pathogen | Vectors |\n|---|---|\n| *T. rhodesiense* | **Tsetse fly** |\n| **Dengue virus** | *Aedes aegypti* |\n| ***Trypanosoma cruzi*** | Kissing bug |\n| ***Mansonella* spp.** | *Culicoides* spp. |\n| *Plasmodium* spp. | ***Anopheles* spp.** |\n| *Babesia* spp. | **Tick（*Ixodes*）** |\n| ***Onchocerca volvulus*** | *Simulium* spp. |\n| ***D. latum*、*D. mansoni*、*Gnathostoma spinigerum*、*Dracunculus medinensis*** | Copepod |\n| *Leishmania* spp. | **Sand fly** |",
-  "explain": "前五列是 109 醫技期末，後四列是 113 Arthropods 考古的同型題。\n劍水蚤是**中間宿主**，不是叮咬傳播的病媒。",
+  "explain": "前五列是 109 醫技期末，後四列是 113 Arthropods 考古的同型題。\n劍水蚤（copepod, _Cyclops_）是**中間宿主**，不是叮咬傳播的病媒。",
   "topics": [
    "醫學節肢動物"
   ],
@@ -2901,7 +2901,7 @@
   "options": [],
   "answer": [],
   "answerText": "*Ancylostoma caninum*、*Toxocara canis*、*Echinococcus granulosus*、*Echinococcus multilocularis*、*Dipylidium caninum*",
-  "explain": "- 蟲卵（狗糞）：*T. canis*、兩種 *Echinococcus*\n- 誤食跳蚤：*D. caninum*\n- 幼蟲鑽皮膚：*A. caninum*\n\n考古另外列了狗蚤、蜱等體外寄生蟲。",
+  "explain": "- 蟲卵（狗糞）：*T. canis*、兩種 *Echinococcus*\n- 誤食跳蚤（flea）：*D. caninum*\n- 幼蟲鑽皮膚：*A. caninum*\n\n考古另外列了狗蚤（_Ctenocephalides canis_）、蜱等體外寄生蟲。",
   "topics": [
    "圓葉目絛蟲"
   ],
@@ -2917,7 +2917,7 @@
   "options": [],
   "answer": [],
   "answerText": "**人體內**：錐鼻蟲吸血時排糞，糞便中的 **metacyclic trypomastigote** 從傷口或黏膜進入 → 在細胞內變成 **amastigote**，二分裂增殖 → 變成 **trypomastigote**，破出細胞進入血流，再感染其他細胞。\n\n**錐鼻蟲內**：吸血攝入 **trypomastigote** → 中腸變成 **epimastigote** 增殖 → 後腸變成 **metacyclic trypomastigote** → 隨糞便排出。",
-  "explain": "關鍵：\n- 美洲錐蟲是**後位傳播**（糞便），不是由口器注入。\n- 在人體內**增殖的是細胞內的 amastigote**，血中的 trypomastigote 不分裂；非洲錐蟲則是在血液中以 trypomastigote 分裂。",
+  "explain": "關鍵：\n- 美洲錐蟲（_Trypanosoma cruzi_）是**後位傳播**（糞便），不是由口器注入。\n- 在人體內**增殖的是細胞內的 amastigote**，血中的 trypomastigote 不分裂；非洲錐蟲（_Trypanosoma brucei_）則是在血液中以 trypomastigote 分裂。",
   "topics": [
    "血液鞭毛蟲"
   ],
@@ -2950,7 +2950,7 @@
   "options": [],
   "answer": [],
   "answerText": "雌瘧蚊吸血攝入 **gametocyte** → microgametocyte 出絲（exflagellation）形成 **microgamete**，macrogametocyte 成熟為 **macrogamete** → 受精成 **zygote** → 會動的 **ookinete** 穿過中腸上皮 → 在中腸外壁形成 **oocyst** → 破裂釋出 **sporozoite** → 移到**唾腺**，下次叮咬時注入人體。",
-  "explain": "有性生殖在蚊子體內完成，所以**瘧蚊是最終宿主**，人是中間宿主。",
+  "explain": "有性生殖在蚊子體內完成，所以**瘧蚊（_Anopheles_）是最終宿主**，人是中間宿主。",
   "topics": [
    "孢子蟲"
   ],
@@ -2967,7 +2967,7 @@
   "options": [],
   "answer": [],
   "answerText": "(A) 對人：**metacyclic trypomastigote**；對采采蠅：血中的 **trypomastigote**\n(B) **Trypomastigote**，在血液、淋巴液、腦脊髓液中二分裂\n(C) Trypomastigote → **procyclic trypomastigote**（中腸）→ **epimastigote** → **metacyclic trypomastigote**（唾腺）",
-  "explain": "非洲錐蟲是**前位傳播**（唾液），全程都在細胞外，**沒有 amastigote 期**。這兩點和 *T. cruzi* 相反。",
+  "explain": "非洲錐蟲（_Trypanosoma brucei_）是**前位傳播**（唾液），全程都在細胞外，**沒有 amastigote 期**。這兩點和 *T. cruzi* 相反。",
   "topics": [
    "血液鞭毛蟲"
   ],

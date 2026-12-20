@@ -26,6 +26,18 @@
   - **Epimastigote（側鞭毛體／短膜）**：動基體在核前方、短波動膜（錐蟲在病媒體內）。
   - **Trypomastigote（錐鞭毛體）**：動基體在核後方、長波動膜（錐蟲在人血中）。
 
+**四種型態各在哪裡出現**（✗＝沒有這一期）：
+
+| 型態 | 鞭毛與波動膜 | 利什曼原蟲 _Leishmania_ | 美洲錐蟲 _T. cruzi_ | 非洲錐蟲 _T. brucei_ |
+| --- | --- | --- | --- | --- |
+| **Amastigote**（無鞭毛體） | 鞭毛不伸出體外、無波動膜 | **人：巨噬細胞（macrophage）內增殖** | 人：組織細胞、心肌內增殖 | ✗ |
+| **Promastigote**（前鞭毛體） | 鞭毛從前端伸出、無波動膜 | **白蛉（sand fly）體內；感染期（metacyclic）** | ✗ | ✗ |
+| **Epimastigote**（側鞭毛體） | 短波動膜，動基體在核**前**方 | ✗ | 錐鼻蟲（triatomine bug）**中腸** | 采采蠅（tsetse fly）**唾腺** |
+| **Trypomastigote**（錐鞭毛體） | 長波動膜，動基體在核**後**方 | ✗ | 人血；錐鼻蟲**後腸**（metacyclic，感染期） | 人血、淋巴、CSF；采采蠅中腸（procyclic）、**唾腺**（metacyclic，感染期） |
+
+- 記法：**A**mastigote 沒有游離鞭毛 → 待在細胞裡；**P**romastigote 有鞭毛 → 在白蛉體內游動。
+- ⚠️ 常考順序題：_Leishmania_ 在人的巨噬細胞內增殖的是 **amastigote**，白蛉（sand fly）注入的是 **promastigote**，不要顛倒。
+
 ## 2. 非洲錐蟲 _T. brucei gambiense_／_T. b. rhodesiense_ ⭐⭐⭐
 
 - **非洲昏睡病（African sleeping sickness）**；**Salivarian（前位傳播）**：病媒**采采蠅（tsetse fly，舌蠅 *Glossina* spp.）**叮咬時從**唾腺**注入；只在非洲鄉村。

@@ -31,7 +31,7 @@
   "answer": [
    "B"
   ],
-  "explain": "(B) ✅ 吞入胚胎化蟲卵 → 小腸孵出幼蟲 → 移到大腸（盲腸、升結腸）發育為成蟲，不經血液循環（A 錯）。\n(C) 鞭蟲沒有 autoinfection；常考會 autoinfection 的是 S. stercoralis、C. philippinensis、E. vermicularis。\n(D) 直腸脫垂是「重度」感染的表現，輕度感染通常無症狀。\n(E) 蟲體前細後粗（前 3/5 細如鞭），是細的頭部埋進黏膜。",
+  "explain": "(B) ✅ 吞入胚胎化蟲卵 → 小腸孵出幼蟲 → 移到大腸（盲腸、升結腸）發育為成蟲，不經血液循環（A 錯）。\n(C) 鞭蟲（_Trichuris trichiura_）沒有 autoinfection；常考會 autoinfection 的是 S. stercoralis、C. philippinensis、E. vermicularis。\n(D) 直腸脫垂是「重度」感染的表現，輕度感染通常無症狀。\n(E) 蟲體前細後粗（前 3/5 細如鞭），是細的頭部埋進黏膜。",
   "topics": [
    "土源性蠕蟲"
   ],
@@ -107,7 +107,7 @@
   "answer": [
    "C"
   ],
-  "explain": "(C) ✅ Brugia malayi 分布在中國長江以南、東南亞、南亞，台灣沒有流行過。\n(A)(B) 蛔蟲、十二指腸鉤蟲過去在台灣農村極為盛行。(D) 班氏絲蟲曾流行於台灣南部、澎湖、金門，已根除。(E) C. philippinensis 在台灣有生食淡水魚蝦的本土及境外移入病例。",
+  "explain": "(C) ✅ Brugia malayi 分布在中國長江以南、東南亞、南亞，台灣沒有流行過。\n(A)(B) 蛔蟲（_Ascaris lumbricoides_）、十二指腸鉤蟲（_Ancylostoma duodenale_）過去在台灣農村極為盛行。(D) 班氏絲蟲（_Wuchereria bancrofti_）曾流行於台灣南部、澎湖、金門，已根除。(E) C. philippinensis 在台灣有生食淡水魚蝦的本土及境外移入病例。",
   "topics": [
    "線蟲綜合比較"
   ],
@@ -145,7 +145,7 @@
   "answer": [
    "E"
   ],
-  "explain": "(E) ✅ T. canis 造成 VLM（肝、肺、腦）與 OLM（眼）；G. spinigerum 幼蟲在組織遊走，常侵犯中樞神經與眼睛。\n(A) L. loa 主要在皮下與眼結膜下，不以侵犯內臟、腦為特徵。(B) W. bancrofti 寄生淋巴系統。(C) A. caninum 主要造成皮膚幼蟲移行症（CLM）。(D) 蟯蟲侷限在盲腸與肛門周圍。",
+  "explain": "(E) ✅ T. canis 造成 VLM（肝、肺、腦）與 OLM（眼）；G. spinigerum 幼蟲在組織遊走，常侵犯中樞神經與眼睛。\n(A) L. loa 主要在皮下與眼結膜下，不以侵犯內臟、腦為特徵。(B) W. bancrofti 寄生淋巴系統。(C) A. caninum 主要造成皮膚幼蟲移行症（cutaneous larva migrans）（CLM）。(D) 蟯蟲（_Enterobius vermicularis_）侷限在盲腸與肛門周圍。",
   "topics": [
    "線蟲綜合比較"
   ],
@@ -183,7 +183,7 @@
   "answer": [
    "C"
   ],
-  "explain": "(C) ✅ 被忽視熱帶疾病（NTDs）多數致死率不高，但致殘率高、慢性併發症多（河盲症失明、血吸蟲生殖器官纖維化、象皮病）。\n(A) NTDs 超過 20 種，寄生蟲造成的超過 10 種。(B) 受影響國家遠多於 30 國。(D) 歐美高收入國家仍有寄生蟲病。(E) 設有熱帶醫學研究所不是寄生蟲病盛行的原因。",
+  "explain": "(C) ✅ 被忽視熱帶疾病（NTDs）多數致死率不高，但致殘率高、慢性併發症多（河盲症 river blindness 失明、血吸蟲 _Schistosoma_ 生殖器官纖維化、象皮病 elephantiasis）。\n(A) NTDs 超過 20 種，寄生蟲造成的超過 10 種。(B) 受影響國家遠多於 30 國。(D) 歐美高收入國家仍有寄生蟲病。(E) 設有熱帶醫學研究所不是寄生蟲病盛行的原因。",
   "topics": [
    "總論：宿主與寄生型態"
   ],
@@ -257,7 +257,7 @@
    "B",
    "C"
   ],
-  "explain": "答案 (B)(C)。\n生活史：成蟲在人的小腸產卵 → 卵隨糞便排出，在水中胚胎化 → 淡水魚吞下含幼蟲的卵，幼蟲在魚的腸道與肌肉內發育成第三期幼蟲（L3）→ 人生食這種魚，吃進 L3 → L3 在小腸發育成熟、雌雄交配、產卵。\n(B) ✅ C. philippinensis 會在腸道內 autoinfection：部分卵在小腸內就孵出幼蟲，直接發育為新一代成蟲，不必離開宿主，蟲數因此愈來愈多 → 腹瀉愈來愈嚴重，造成蛋白質與電解質大量流失（protein-losing enteropathy），不治療可能惡病質、死亡。\n(C) ✅ 感染期是魚體內的 L3 幼蟲，生食淡水魚就是吃進 L3。原考古詳解說「感染期是魚體內的感染性幼蟲，不是 L3」，但魚體內的感染性幼蟲就是 L3，兩種說法並不衝突，所以 (C) 也算對。\n(A) ❌ 感染途徑是生食淡水魚，不靠節肢動物（arthropod）傳播。\n(D) ❌ 毛細線蟲和鞭蟲一樣，食道由 stichocytes 串成 stichosome（念珠狀食道），不是肌肉性食道。\n※ 寄蟲考古勘誤（2026/11/03）認為 (C) 有爭議：題目只寫「感染期為第三期幼蟲」時，通常指鉤蟲、糞小桿線蟲那種經皮膚穿刺的絲狀幼蟲（L3 filariform larva），建議只選一定對的 (B)。不過今年 2026/09/14 錄影老師講到菲律賓毛細線蟲時直接說「它身上（鯖魚）的第三期幼蟲…是它的感染期」，所以本站仍算 (B)(C)；如果考試只能選一個，選 (B) 最保險。",
+  "explain": "答案 (B)(C)。\n生活史：成蟲在人的小腸產卵 → 卵隨糞便排出，在水中胚胎化 → 淡水魚吞下含幼蟲的卵，幼蟲在魚的腸道與肌肉內發育成第三期幼蟲（L3）→ 人生食這種魚，吃進 L3 → L3 在小腸發育成熟、雌雄交配、產卵。\n(B) ✅ C. philippinensis 會在腸道內 autoinfection：部分卵在小腸內就孵出幼蟲，直接發育為新一代成蟲，不必離開宿主，蟲數因此愈來愈多 → 腹瀉愈來愈嚴重，造成蛋白質與電解質大量流失（protein-losing enteropathy），不治療可能惡病質、死亡。\n(C) ✅ 感染期是魚體內的 L3 幼蟲，生食淡水魚就是吃進 L3。原考古詳解說「感染期是魚體內的感染性幼蟲，不是 L3」，但魚體內的感染性幼蟲就是 L3，兩種說法並不衝突，所以 (C) 也算對。\n(A) ❌ 感染途徑是生食淡水魚，不靠節肢動物（arthropod）傳播。\n(D) ❌ 毛細線蟲和鞭蟲（_Trichuris trichiura_）一樣，食道由 stichocytes 串成 stichosome（念珠狀食道），不是肌肉性食道。\n※ 寄蟲考古勘誤（2026/11/03）認為 (C) 有爭議：題目只寫「感染期為第三期幼蟲」時，通常指鉤蟲、糞小桿線蟲（_Strongyloides stercoralis_）那種經皮膚穿刺的絲狀幼蟲（L3 filariform larva），建議只選一定對的 (B)。不過今年 2026/09/14 錄影老師講到菲律賓毛細線蟲（_Capillaria philippinensis_）時直接說「它身上（鯖魚）的第三期幼蟲…是它的感染期」，所以本站仍算 (B)(C)；如果考試只能選一個，選 (B) 最保險。",
   "topics": [
    "毛線蟲與糞小桿線蟲"
   ],
@@ -327,7 +327,7 @@
   "answer": [
    "D"
   ],
-  "explain": "(D) ✅ 鉤蟲成蟲在小腸產卵，卵隨糞便排出 → 糞便檢查找蟲卵。\n(A) W. bancrofti：夜間採血做血液抹片找 microfilariae。(B) Anisakis：幼蟲鑽在胃腸壁，用內視鏡檢查並夾出。(C) C. hepatica：肝臟切片找成蟲與卵（糞便中的卵是假性感染）。",
+  "explain": "(D) ✅ 鉤蟲（hookworm）成蟲在小腸產卵，卵隨糞便排出 → 糞便檢查找蟲卵。\n(A) W. bancrofti：夜間採血做血液抹片找 microfilariae。(B) Anisakis：幼蟲鑽在胃腸壁，用內視鏡檢查並夾出。(C) C. hepatica：肝臟切片找成蟲與卵（糞便中的卵是假性感染）。",
   "topics": [
    "線蟲綜合比較"
   ],
@@ -403,7 +403,7 @@
   "answer": [
    "D"
   ],
-  "explain": "美國 CDC 2014 年列為優先防治的五種被忽視寄生蟲感染（NPIs）：弓形蟲症（Toxoplasmosis）、陰道滴蟲症（Trichomoniasis）、囊尾蟲症（Cysticercosis）、查加斯病（Chagas disease）、犬貓蛔蟲症（Toxocariasis）。蛔蟲症與糞小桿線蟲症不在其中。",
+  "explain": "美國 CDC 2014 年列為優先防治的五種被忽視寄生蟲感染（NPIs）：弓形蟲症（Toxoplasmosis）、陰道滴蟲症（Trichomoniasis）、囊尾蟲症（Cysticercosis）、查加斯病（Chagas disease）、犬貓蛔蟲症（Toxocariasis）。蛔蟲症（ascariasis）與糞小桿線蟲症（strongyloidiasis）不在其中。",
   "topics": [
    "總論：宿主與寄生型態"
   ],
@@ -480,7 +480,7 @@
   "answer": [
    "D"
   ],
-  "explain": "(A) 河盲症是 Onchocerca volvulus，由黑蠅（Simulium）傳播；W. bancrofti 是淋巴絲蟲（蚊子），而且傳給人的感染期是 L3，不是 microfilaria。\n(B) Calabar swelling 是 Loa loa（斑虻 Chrysops）。\n(C) 主要流行於撒哈拉以南非洲，另有葉門與中南美少數疫區；東南亞不是主要流行區。\n(D) ✅ microfilariae 在皮膚移行並侵犯眼睛，死亡時引起強烈發炎，反覆發作造成角膜病變而失明。\n(E) 經典診斷是 skin snip（皮膚切片）找 microfilariae，不是血液抹片；Mazzotti test 是另一個考點。",
+  "explain": "(A) 河盲症（river blindness）是 Onchocerca volvulus，由黑蠅（Simulium）傳播；W. bancrofti 是淋巴絲蟲（蚊子 mosquito），而且傳給人的感染期是 L3，不是 microfilaria。\n(B) Calabar swelling 是 Loa loa（斑虻 Chrysops）。\n(C) 主要流行於撒哈拉以南非洲，另有葉門與中南美少數疫區；東南亞不是主要流行區。\n(D) ✅ microfilariae 在皮膚移行並侵犯眼睛，死亡時引起強烈發炎，反覆發作造成角膜病變而失明。\n(E) 經典診斷是 skin snip（皮膚切片）找 microfilariae，不是血液抹片；Mazzotti test 是另一個考點。",
   "topics": [
    "血絲蟲"
   ],
@@ -514,7 +514,7 @@
   "answer": [
    "C"
   ],
-  "explain": "典型吸蟲：egg → miracidium（纖毛幼蟲）→ sporocyst（胞狀幼蟲）→ redia（雷氏幼蟲）→ cercaria（尾動幼蟲）→ metacercaria（囊狀幼蟲）→ adult。\n只有 (C) 的先後順序正確（中間省略 redia 但沒有顛倒）。血吸蟲例外：沒有 redia 與 metacercaria，cercaria 直接鑽皮。",
+  "explain": "典型吸蟲：egg → miracidium（纖毛幼蟲）→ sporocyst（胞狀幼蟲）→ redia（雷氏幼蟲）→ cercaria（尾動幼蟲）→ metacercaria（囊狀幼蟲）→ adult。\n只有 (C) 的先後順序正確（中間省略 redia 但沒有顛倒）。血吸蟲（_Schistosoma_）例外：沒有 redia 與 metacercaria，cercaria 直接鑽皮。",
   "topics": [
    "吸蟲"
   ],
@@ -617,7 +617,7 @@
   "answer": [
    "C"
   ],
-  "explain": "(C) ✅ 血吸蟲沒有 metacercaria（囊狀幼蟲）：螺類釋出的分叉尾 cercaria 直接經皮膚鑽入，尾巴脫落變成童蟲（schistosomulum）。\n(A) Swimmer’s itch：cercaria 鑽皮時引起的皮膚炎（禽類血吸蟲最典型）。\n(B) 致病主因是蟲卵沉積在肝臟、腸壁 → 遲發型過敏 → 肉芽腫與纖維化。\n(D) Katayama fever：初次感染數週後、開始大量產卵時的急性全身性過敏與高燒。",
+  "explain": "(C) ✅ 血吸蟲（_Schistosoma_）沒有 metacercaria（囊狀幼蟲）：螺類釋出的分叉尾 cercaria 直接經皮膚鑽入，尾巴脫落變成童蟲（schistosomulum）。\n(A) Swimmer’s itch：cercaria 鑽皮時引起的皮膚炎（禽類血吸蟲最典型）。\n(B) 致病主因是蟲卵沉積在肝臟、腸壁 → 遲發型過敏 → 肉芽腫與纖維化。\n(D) Katayama fever：初次感染數週後、開始大量產卵時的急性全身性過敏與高燒。",
   "topics": [
    "吸蟲"
   ],
@@ -753,7 +753,7 @@
   "answer": [
    "D"
   ],
-  "explain": "Paragonimus westermani 的 metacercaria 在淡水蟹、蝦（第二中間宿主）的組織內，不會游離在水中 → 感染要靠生食或半生食蟹蝦（或轉續宿主的肉），喝生水不會感染。\nFasciolopsis、Fasciola 的 metacercaria 附著在水生植物上，也可能脫落浮在水裡；S. mansoni 的 cercaria 在水中游動，喝下時可經口腔黏膜鑽入。",
+  "explain": "Paragonimus westermani 的 metacercaria 在淡水蟹（freshwater crab）、蝦（第二中間宿主）的組織內，不會游離在水中 → 感染要靠生食或半生食蟹蝦（或轉續宿主的肉），喝生水不會感染。\nFasciolopsis、Fasciola 的 metacercaria 附著在水生植物上，也可能脫落浮在水裡；S. mansoni 的 cercaria 在水中游動，喝下時可經口腔黏膜鑽入。",
   "topics": [
    "吸蟲"
   ],
@@ -859,7 +859,7 @@
   "answer": [
    "D"
   ],
-  "explain": "Dicrocoelium dendriticum 的蟲體與蟲卵侷限在肝膽系統，不會異位到腦。\n(A) Heterophyes：蟲卵可穿過腸黏膜進入血流，異位到心臟、腦、脊髓。\n(B) S. japonicum：所有血吸蟲中最容易讓蟲卵進入中樞神經（腦肉芽腫、癲癇）。\n(C) Paragonimus：童蟲移行時最常見的異位部位就是腦（膿瘍、囊腫）。",
+  "explain": "Dicrocoelium dendriticum 的蟲體與蟲卵侷限在肝膽系統，不會異位到腦。\n(A) Heterophyes：蟲卵可穿過腸黏膜進入血流，異位到心臟、腦、脊髓。\n(B) S. japonicum：所有血吸蟲（_Schistosoma_）中最容易讓蟲卵進入中樞神經（腦肉芽腫、癲癇）。\n(C) Paragonimus：童蟲移行時最常見的異位部位就是腦（膿瘍、囊腫）。",
   "topics": [
    "吸蟲"
   ],

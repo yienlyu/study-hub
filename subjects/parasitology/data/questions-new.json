@@ -158,7 +158,7 @@
   "answer": [
    "C"
   ],
-  "explain": "蛔蟲是人類最常見的蠕蟲感染，鉤蟲第二，鞭蟲是第三常見的線蟲。（蟯蟲是美國最常見的蠕蟲感染。）",
+  "explain": "蛔蟲（_Ascaris lumbricoides_）是人類最常見的蠕蟲感染，鉤蟲（hookworm）第二，鞭蟲（_Trichuris trichiura_）是第三常見的線蟲。（蟯蟲 _Enterobius vermicularis_ 是美國最常見的蠕蟲感染。）",
   "topics": [
    "STH 流病"
   ],
@@ -191,7 +191,7 @@
   "answer": [
    "B"
   ],
-  "explain": "鞭蟲大量感染（尤其幼童）會造成腹痛、腹瀉、直腸脫垂與生長遲緩。",
+  "explain": "鞭蟲（_Trichuris trichiura_）大量感染（尤其幼童）會造成腹痛、腹瀉、直腸脫垂與生長遲緩。",
   "topics": [
    "STH 臨床"
   ],
@@ -257,7 +257,7 @@
   "answer": [
    "B"
   ],
-  "explain": "美洲鉤蟲的兩根交尾刺在末端合而為一，雌蟲沒有尾刺；十二指腸鉤蟲的交尾刺分開，雌蟲有尾刺。",
+  "explain": "美洲鉤蟲（_Necator americanus_）的兩根交尾刺在末端合而為一，雌蟲沒有尾刺；十二指腸鉤蟲（_Ancylostoma duodenale_）的交尾刺分開，雌蟲有尾刺。",
   "topics": [
    "鉤蟲形態"
   ],
@@ -290,7 +290,7 @@
   "answer": [
    "D"
   ],
-  "explain": "巴西鉤蟲只鑽皮膚造成 CLM，不會進一步發育；錫蘭鉤蟲可以在人體寄生。",
+  "explain": "巴西鉤蟲（_Ancylostoma braziliense_）只鑽皮膚造成 CLM，不會進一步發育；錫蘭鉤蟲可以在人體寄生。",
   "topics": [
    "鉤蟲"
   ],
@@ -389,7 +389,7 @@
   "answer": [
    "D"
   ],
-  "explain": "蟯蟲卵是不對稱的（像米粒，一邊扁一邊凸）、卵殼光滑乾淨。蛋白質外套膜是蛔蟲卵的特徵。",
+  "explain": "蟯蟲卵（_Enterobius vermicularis_ egg）是不對稱的（像米粒，一邊扁一邊凸）、卵殼光滑乾淨。蛋白質外套膜是蛔蟲卵（_Ascaris lumbricoides_ egg）的特徵。",
   "topics": [
    "蟯蟲"
   ],
@@ -422,7 +422,7 @@
   "answer": [
    "C"
   ],
-  "explain": "人是犬蛔蟲的 paratenic host，幼蟲在體內移行（VLM、OLM、NT、covert），不會發育為成蟲，所以人的糞便沒有犬蛔蟲卵；診斷靠 TES-ELISA 或 Western blot。",
+  "explain": "人是犬蛔蟲（_Toxocara canis_）的 paratenic host，幼蟲在體內移行（VLM、OLM、NT、covert），不會發育為成蟲，所以人的糞便沒有犬蛔蟲卵；診斷靠 TES-ELISA 或 Western blot。",
   "topics": [
    "犬蛔蟲"
   ],
@@ -455,7 +455,7 @@
   "answer": [
    "B"
   ],
-  "explain": "眼部犬蛔蟲症常被誤認為 retinoblastoma；1956 年 Nichols 鑑定出是 Toxocara canis。",
+  "explain": "眼部犬蛔蟲症（toxocariasis）常被誤認為 retinoblastoma；1956 年 Nichols 鑑定出是 Toxocara canis。",
   "topics": [
    "犬蛔蟲"
   ],
@@ -554,7 +554,7 @@
   "answer": [
    "B"
   ],
-  "explain": "糞小桿線蟲在免疫抑制病人會發生 hyperinfection 或 disseminated infection：絲狀幼蟲破壞微血管造成出血，並把腸道革蘭氏陰性菌帶入組織造成敗血症。",
+  "explain": "糞小桿線蟲（_Strongyloides stercoralis_）在免疫抑制病人會發生 hyperinfection 或 disseminated infection：絲狀幼蟲破壞微血管造成出血，並把腸道革蘭氏陰性菌帶入組織造成敗血症。",
   "topics": [
    "糞小桿線蟲"
   ],
@@ -587,7 +587,7 @@
   "answer": [
    "B"
   ],
-  "explain": "無併發症的糞小桿線蟲症首選 Ivermectin，thiabendazole 為替代；有散布風險的病人都要治療。",
+  "explain": "無併發症的糞小桿線蟲症（strongyloidiasis）首選 Ivermectin，thiabendazole 為替代；有散布風險的病人都要治療。",
   "topics": [
    "糞小桿線蟲"
   ],
@@ -620,7 +620,7 @@
   "answer": [
    "B"
   ],
-  "explain": "糞小桿線蟲第一天就出現清晰連續的波狀痕跡；鉤蟲要 3–5 天，痕跡不規則；東方毛線蟲的痕跡淡而不明顯。",
+  "explain": "糞小桿線蟲（_Strongyloides stercoralis_）第一天就出現清晰連續的波狀痕跡；鉤蟲（hookworm）要 3–5 天，痕跡不規則；東方毛線蟲的痕跡淡而不明顯。",
   "topics": [
    "糞小桿線蟲診斷"
   ],
@@ -653,7 +653,7 @@
   "answer": [
    "B"
   ],
-  "explain": "旋毛蟲的幼蟲在感染後約 1 週移行到橫紋肌，造成眼眶與臉部水腫、肌肉痛、splinter hemorrhages 與嗜酸性球增多。",
+  "explain": "旋毛蟲（_Trichinella spiralis_）的幼蟲在感染後約 1 週移行到橫紋肌，造成眼眶與臉部水腫、肌肉痛、splinter hemorrhages 與嗜酸性球增多。",
   "topics": [
    "旋毛蟲"
   ],
@@ -785,7 +785,7 @@
   "answer": [
    "B"
   ],
-  "explain": "蟠尾絲蟲由黑蠅傳播；淋巴絲蟲由蚊傳播；Loa loa 由斑虻（mango fly）傳播；M. perstans、M. streptocerca 由蠓傳播。",
+  "explain": "蟠尾絲蟲（_Onchocerca volvulus_）由黑蠅（black fly, _Simulium_）傳播；淋巴絲蟲由蚊傳播；Loa loa 由斑虻（mango fly）傳播；M. perstans、M. streptocerca 由蠓傳播。",
   "topics": [
    "絲蟲病媒"
   ],
@@ -818,7 +818,7 @@
   "answer": [
    "A"
   ],
-  "explain": "斑氏絲蟲：有鞘、無尾核。馬來絲蟲：有鞘、有尾核。Loa loa：有鞘、體核延伸到尾尖。蟠尾絲蟲：無鞘，而且在皮膚。",
+  "explain": "斑氏絲蟲（_Wuchereria bancrofti_）：有鞘、無尾核。馬來絲蟲（_Brugia malayi_）：有鞘、有尾核。Loa loa：有鞘、體核延伸到尾尖。蟠尾絲蟲（_Onchocerca volvulus_）：無鞘，而且在皮膚。",
   "topics": [
    "微絲蚴鑑別"
   ],
@@ -851,7 +851,7 @@
   "answer": [
    "D"
   ],
-  "explain": "斑氏與馬來絲蟲是夜間週期性，微絲蚴在晚上 10 點到清晨 4 點密度最高。",
+  "explain": "斑氏（_Wuchereria bancrofti_）與馬來絲蟲（_Brugia malayi_）是夜間週期性，微絲蚴在晚上 10 點到清晨 4 點密度最高。",
   "topics": [
    "絲蟲診斷"
   ],
@@ -884,7 +884,7 @@
   "answer": [
    "B"
   ],
-  "explain": "口服 50 mg DEC 後觀察皮膚過敏反應，用來輔助診斷蟠尾絲蟲，但可能造成嚴重副作用。老師說國考曾經考過。",
+  "explain": "口服 50 mg DEC 後觀察皮膚過敏反應，用來輔助診斷蟠尾絲蟲（_Onchocerca volvulus_），但可能造成嚴重副作用。老師說國考曾經考過。",
   "topics": [
    "蟠尾絲蟲"
   ],
@@ -950,7 +950,7 @@
   "answer": [
    "C"
   ],
-  "explain": "鞭蟲卵是桶狀（橄欖球狀）、兩端有透明極塞、約 54 µm，是跑台常見的「重修卵」。",
+  "explain": "鞭蟲卵（_Trichuris trichiura_ egg）是桶狀（橄欖球狀）、兩端有透明極塞、約 54 µm，是跑台常見的「重修卵」。",
   "topics": [
    "蟲卵鑑別"
   ],
@@ -1125,7 +1125,7 @@
   "answer": [
    "B"
   ],
-  "explain": "玫瑰花瓣狀子宮 → Diphyllobothrium latum。蟲在小腸搶走維生素 **B12** → 巨球性（惡性）貧血。缺鐵性貧血是鉤蟲、鞭蟲、血吸蟲；溶血性貧血是瘧疾、巴貝氏蟲。",
+  "explain": "玫瑰花瓣狀子宮 → Diphyllobothrium latum。蟲在小腸搶走維生素 **B12** → 巨球性（惡性）貧血。缺鐵性貧血是鉤蟲、鞭蟲（_Trichuris trichiura_）、血吸蟲（_Schistosoma_）；溶血性貧血是瘧疾（malaria）、巴貝氏蟲（_Babesia_）。",
   "topics": [
    "廣節裂頭絛蟲",
    "貧血"
@@ -1162,7 +1162,7 @@
   "answer": [
    "B"
   ],
-  "explain": "**石灰小體**（calcareous corpuscles，碳酸鈣）在實質組織中，成蟲與幼蟲都有，是絛蟲的特徵構造；病理切片（裂頭蚴症、囊尾蚴症、包蟲症）看到同心圓層狀、嗜鹼性的小體就是絛蟲組織。焰細胞吸蟲也有；吸溝只有假葉目；microthrix 是體表構造。",
+  "explain": "**石灰小體**（calcareous corpuscles，碳酸鈣）在實質組織中，成蟲與幼蟲都有，是絛蟲的特徵構造；病理切片（裂頭蚴症 sparganosis、囊尾蚴症 cysticercosis、包蟲症 hydatid disease）看到同心圓層狀、嗜鹼性的小體就是絛蟲組織。焰細胞吸蟲也有；吸溝只有假葉目；microthrix 是體表構造。",
   "topics": [
    "絛蟲總論"
   ],
@@ -1195,7 +1195,7 @@
   "answer": [
    "D"
   ],
-  "explain": "假葉目蟲卵要在水中孵出 coracidium、被劍水蚤吃下發育成 procercoid 才有感染力，**蟲卵本身不能感染人**。曼氏的感染期有兩種：**procercoid（喝生水）與 plerocercoid（生食或接觸蛙、蛇）**。",
+  "explain": "假葉目蟲卵要在水中孵出 coracidium、被劍水蚤（copepod, _Cyclops_）吃下發育成 procercoid 才有感染力，**蟲卵本身不能感染人**。曼氏的感染期有兩種：**procercoid（喝生水）與 plerocercoid（生食或接觸蛙、蛇）**。",
   "topics": [
    "曼氏裂頭絛蟲",
    "感染途徑"
@@ -1229,7 +1229,7 @@
   "answer": [
    "A"
   ],
-  "explain": "卵在水中孵出有纖毛的 **coracidium** → 被劍水蚤（第一中間宿主）吃下成 **procercoid（L1）** → 淡水魚（第二中間宿主）吃下劍水蚤，在肌肉成 **plerocercoid（L2）** → 人生食魚，在小腸長成成蟲。",
+  "explain": "卵在水中孵出有纖毛的 **coracidium** → 被劍水蚤（copepod, _Cyclops_）（第一中間宿主）吃下成 **procercoid（L1）** → 淡水魚（第二中間宿主）吃下劍水蚤，在肌肉成 **plerocercoid（L2）** → 人生食魚，在小腸長成成蟲。",
   "topics": [
    "廣節裂頭絛蟲",
    "生活史"
@@ -1296,7 +1296,7 @@
   "answer": [
    "A"
   ],
-  "explain": "D. latum：**praziquantel ＋ 瀉藥**把蟲排出，必要時以內視鏡夾出；一定要確認**頭節**排出，頭節或頸部殘留會再長。手術取出是曼氏裂頭蚴症；albendazole＋類固醇是腦部囊尾蚴症。",
+  "explain": "D. latum：**praziquantel ＋ 瀉藥**把蟲排出，必要時以內視鏡夾出；一定要確認**頭節**排出，頭節或頸部殘留會再長。手術取出是曼氏裂頭蚴症（sparganosis）；albendazole＋類固醇是腦部囊尾蚴症（cysticercosis）。",
   "topics": [
    "廣節裂頭絛蟲",
    "治療"
@@ -1364,7 +1364,7 @@
   "answer": [
    "B"
   ],
-  "explain": "**H. nana** 吃到蟲卵即可感染（卵在腸道孵化、鑽入絨毛發育成 cysticercoid，再回腸腔長成成蟲），可**自體感染**；也可經甲蟲。H. diminuta 一定要甲蟲；D. caninum 要跳蚤；E. granulosus 要以人或羊為中間宿主、狗為終宿主。",
+  "explain": "**H. nana** 吃到蟲卵即可感染（卵在腸道孵化、鑽入絨毛發育成 cysticercoid，再回腸腔長成成蟲），可**自體感染**；也可經甲蟲。H. diminuta 一定要甲蟲；D. caninum 要跳蚤（flea）；E. granulosus 要以人或羊為中間宿主、狗為終宿主。",
   "topics": [
    "短小包膜絛蟲"
   ],
@@ -1397,7 +1397,7 @@
   "answer": [
    "C"
   ],
-  "explain": "Dipylidium caninum：**跳蚤幼蟲**吃下蟲卵，跳蚤成蟲體內帶 cysticercoid；人（多為幼兒）**誤食跳蚤**而感染。頭節有可伸縮的頂突與鉤；GP 有雙套生殖器，蟲卵包在**卵袋（egg packet）**中。",
+  "explain": "Dipylidium caninum：**跳蚤（flea）幼蟲**吃下蟲卵，跳蚤成蟲體內帶 cysticercoid；人（多為幼兒）**誤食跳蚤**而感染。頭節有可伸縮的頂突與鉤；GP 有雙套生殖器，蟲卵包在**卵袋（egg packet）**中。",
   "topics": [
    "犬複殖器絛蟲"
   ],
@@ -1463,7 +1463,7 @@
   "answer": [
    "B"
   ],
-  "explain": "子宮分支 **15–30 → T. saginata**（7–13 是 T. solium）。T. saginata 中間宿主是**牛**、頭節無鉤、卵巢 2 葉、不會造成囊尾蚴症。有鉤、三葉卵巢、囊尾蚴症都是 T. solium。",
+  "explain": "子宮分支 **15–30 → T. saginata**（7–13 是 T. solium）。T. saginata 中間宿主是**牛**、頭節無鉤、卵巢 2 葉、不會造成囊尾蚴症（cysticercosis）。有鉤、三葉卵巢、囊尾蚴症都是 T. solium。",
   "topics": [
    "牛肉絛蟲",
    "三種肉絛蟲比較"
@@ -1530,7 +1530,7 @@
   "answer": [
    "C"
   ],
-  "explain": "眼內囊尾蚴症**不用化療**（蟲死後的發炎反應會傷眼），以**手術取出**。類固醇只考慮用於蜘蛛膜下腔囊腫。",
+  "explain": "眼內囊尾蚴症（cysticercosis）**不用化療**（蟲死後的發炎反應會傷眼），以**手術取出**。類固醇只考慮用於蜘蛛膜下腔囊腫。",
   "topics": [
    "囊尾蚴症",
    "治療"
@@ -1630,7 +1630,7 @@
   "answer": [
    "C"
   ],
-  "explain": "陰道滴蟲**沒有囊體**，性接觸傳活動體；有 5 根鞭毛＋**波動膜**；感染使陰道 pH **升高到 > 5**；草莓狀子宮頸；治療 metronidazole，**伴侶要同時治療**。",
+  "explain": "陰道滴蟲（_Trichomonas vaginalis_）**沒有囊體**，性接觸傳活動體；有 5 根鞭毛＋**波動膜**；感染使陰道 pH **升高到 > 5**；草莓狀子宮頸；治療 metronidazole，**伴侶要同時治療**。",
   "topics": [
    "陰道滴蟲"
   ],
@@ -1697,7 +1697,7 @@
   "answer": [
    "B"
   ],
-  "explain": "Giardia 造成**無血**的脂肪瀉（steatorrhea，惡臭油便）；**燒瓶狀潰瘍**、血便是痢疾阿米巴。Giardia 活動體 2 核 8 鞭毛＋吸盤、囊體 4 核、耐氯、糞檢 3 次。",
+  "explain": "Giardia 造成**無血**的脂肪瀉（steatorrhea，惡臭油便）；**燒瓶狀潰瘍**、血便是痢疾阿米巴（_Entamoeba histolytica_）。Giardia 活動體 2 核 8 鞭毛＋吸盤、囊體 4 核、耐氯、糞檢 3 次。",
   "topics": [
    "梨形鞭毛蟲"
   ],
@@ -1831,7 +1831,7 @@
   "answer": [
    "B"
   ],
-  "explain": "美洲錐蟲是 **stercorarian（後位傳播）**：錐鼻蟲（triatomine bug）吸血時排糞，糞便中的 trypomastigote 經傷口或結膜進入（結膜入侵 → Romaña's sign）。采采蠅是非洲錐蟲（salivarian），白蛉是利什曼。",
+  "explain": "美洲錐蟲（_Trypanosoma cruzi_）是 **stercorarian（後位傳播）**：錐鼻蟲（triatomine bug）吸血時排糞，糞便中的 trypomastigote 經傷口或結膜進入（結膜入侵 → Romaña's sign）。采采蠅（tsetse fly, _Glossina_）是非洲錐蟲（salivarian），白蛉（sand fly）是利什曼（_Leishmania_）。",
   "topics": [
    "美洲錐蟲"
   ],
@@ -1931,7 +1931,7 @@
   "answer": [
    "D"
   ],
-  "explain": "利什曼**有動物保蟲宿主**（狗、沙鼠、樹懶等）；印度的 VL 可以人傳人。皮膚病灶要從潰瘍**邊緣**採檢。",
+  "explain": "利什曼（_Leishmania_）**有動物保蟲宿主**（狗、沙鼠、樹懶等）；印度的 VL 可以人傳人。皮膚病灶要從潰瘍**邊緣**採檢。",
   "topics": [
    "利什曼原蟲"
   ],
@@ -1964,7 +1964,7 @@
   "answer": [
    "C"
   ],
-  "explain": "**Gametocyte** 沒有病理意義，是**蚊子的感染期**；sporozoite 是人的感染期（蚊子唾腺注入）；merozoite 侵入紅血球；hypnozoite 是 vivax／ovale 的肝臟休眠期。",
+  "explain": "**Gametocyte** 沒有病理意義，是**蚊子（mosquito）的感染期**；sporozoite 是人的感染期（蚊子唾腺注入）；merozoite 侵入紅血球；hypnozoite 是 vivax／ovale 的肝臟休眠期。",
   "topics": [
    "瘧原蟲生活史"
   ],
@@ -2064,7 +2064,7 @@
   "answer": [
    "A"
   ],
-  "explain": "隱孢子蟲卵囊用**改良抗酸染色**（modified acid-fast）呈紅色；一般糞便直接鏡檢最不敏感（約 30%），PCR、單株抗體抗原檢測敏感度高。Sabin-Feldman 是弓蟲血清學。",
+  "explain": "隱孢子蟲卵（_Cryptosporidium_ egg）囊用**改良抗酸染色**（modified acid-fast）呈紅色；一般糞便直接鏡檢最不敏感（約 30%），PCR、單株抗體抗原檢測敏感度高。Sabin-Feldman 是弓蟲（_Toxoplasma gondii_）血清學。",
   "topics": [
    "隱孢子蟲",
    "診斷"
@@ -2098,7 +2098,7 @@
   "answer": [
    "B"
   ],
-  "explain": "**巴貝氏蟲**：硬蜱（Ixodes）傳播、也可經輸血；血片有**四分體（Maltese cross）**，和惡性瘧環狀體的差別是**沒有瘧色素、沒有配子體**；無脾、免疫低下、老人會嚴重。治療 atovaquone＋azithromycin。",
+  "explain": "**巴貝氏蟲**（_Babesia_）：硬蜱（Ixodes）傳播、也可經輸血；血片有**四分體（Maltese cross）**，和惡性瘧（_Plasmodium falciparum_）環狀體的差別是**沒有瘧色素、沒有配子體**；無脾、免疫低下、老人會嚴重。治療 atovaquone＋azithromycin。",
   "topics": [
    "巴貝氏蟲"
   ],
@@ -2131,7 +2131,7 @@
   "answer": [
    "A"
   ],
-  "explain": "感染紅血球表面的 **PfEMP-1** 與血管內皮 **ICAM-1** 結合，使紅血球**隔離（sequestration）**在腦微血管；只有惡性瘧會造成。腎絲球的免疫複合體是瘧疾腎病（惡性瘧、三日瘧）。",
+  "explain": "感染紅血球表面的 **PfEMP-1** 與血管內皮 **ICAM-1** 結合，使紅血球**隔離（sequestration）**在腦微血管；只有惡性瘧（_Plasmodium falciparum_）會造成。腎絲球的免疫複合體是瘧疾（malaria）腎病（惡性瘧、三日瘧 _Plasmodium malariae_）。",
   "topics": [
    "瘧原蟲",
    "致病機轉"
@@ -2165,7 +2165,7 @@
   "answer": [
    "A"
   ],
-  "explain": "恙蟲病由**恙蟎幼蟲**叮咬傳播（成蟎不吸血），台灣病媒是地里恙蟎；焦痂（eschar）不會遊走。鼠蚤傳鼠疫與地方性斑疹傷寒。",
+  "explain": "恙蟲病（scrub typhus）由**恙蟎（trombiculid mite）幼蟲**叮咬傳播（成蟎不吸血），台灣病媒是地里恙蟎（_Leptotrombidium deliense_）；焦痂（eschar）不會遊走。鼠蚤（rat flea）傳鼠疫（plague）與地方性斑疹傷寒（endemic (murine) typhus）。",
   "topics": [
    "恙蟲病",
    "病媒"
@@ -2199,7 +2199,7 @@
   "answer": [
    "D"
   ],
-  "explain": "絲蟲＝**發育型**（cyclodevelopmental，只發育不增殖）；登革熱＝繁殖型（propagative）；瘧疾＝發育繁殖型（cyclopropagative）；蒼蠅、蟑螂＝機械式。老師說「考試有可能會出」。",
+  "explain": "絲蟲（filaria）＝**發育型**（cyclodevelopmental，只發育不增殖）；登革熱（dengue fever）＝繁殖型（propagative）；瘧疾（malaria）＝發育繁殖型（cyclopropagative）；蒼蠅（housefly）、蟑螂（cockroach）＝機械式。老師說「考試有可能會出」。",
   "topics": [
    "傳播方式"
   ],
@@ -2232,7 +2232,7 @@
   "answer": [
    "D"
   ],
-  "explain": "**戰壕熱由體蝨傳播**。萊姆病、巴貝氏蟲症、洛磯山斑疹熱、蜱麻痺都和蜱有關。",
+  "explain": "**戰壕熱（trench fever）由體蝨（body louse, _Pediculus humanus corporis_）傳播**。萊姆病（Lyme disease）、巴貝氏蟲症（babesiosis）、洛磯山斑疹熱（Rocky Mountain spotted fever）、蜱麻痺都和蜱有關。",
   "topics": [
    "蜱媒疾病"
   ],
@@ -2265,7 +2265,7 @@
   "answer": [
    "B"
   ],
-  "explain": "日本腦炎 → **三斑家蚊**（Culex tritaeniorhynchus）；矮小瘧蚊 → 瘧疾；埃及斑蚊 → 登革熱；熱帶家蚊 → 金門班氏絲蟲病。",
+  "explain": "日本腦炎（Japanese encephalitis） → **三斑家蚊**（Culex tritaeniorhynchus）；矮小瘧蚊（_Anopheles minimus_） → 瘧疾（malaria）；埃及斑蚊（_Aedes aegypti_） → 登革熱（dengue fever）；熱帶家蚊（_Culex quinquefasciatus_） → 金門班氏絲蟲病。",
   "topics": [
    "台灣病媒蚊"
   ],
@@ -2298,7 +2298,7 @@
   "answer": [
    "C"
   ],
-  "explain": "斑蚊**白天、晨昏**吸血，家蚊才在夜間；埃及斑蚊喜歡**室內**、多次叮咬，只在北回歸線以南；卵產在容器壁、耐旱，所以容器要「刷」。",
+  "explain": "斑蚊（_Aedes_）**白天、晨昏**吸血，家蚊（_Culex_）才在夜間；埃及斑蚊（_Aedes aegypti_）喜歡**室內**、多次叮咬，只在北回歸線以南；卵產在容器壁、耐旱，所以容器要「刷」。",
   "topics": [
    "埃及斑蚊"
   ],
@@ -2347,7 +2347,7 @@
   "answer": [
    "B"
   ],
-  "explain": "牛肉絛蟲 → 牛。 其餘選項：劍水蚤＋淡水魚是 D. latum；蛙、蛇是 S. mansoni；H. nana 可以不需中間宿主，但不是「一定不需要」，本組沒有對應題目。",
+  "explain": "牛肉絛蟲（_Taenia saginata_） → 牛。 其餘選項：劍水蚤（copepod, _Cyclops_）＋淡水魚是 D. latum；蛙、蛇是 S. mansoni；H. nana 可以不需中間宿主，但不是「一定不需要」，本組沒有對應題目。",
   "topics": [
    "配合題",
    "絛蟲宿主"
@@ -2397,7 +2397,7 @@
   "answer": [
    "C"
   ],
-  "explain": "犬複殖器絛蟲 → 跳蚤（幼蟲吃卵）。 其餘選項：劍水蚤＋淡水魚是 D. latum；蛙、蛇是 S. mansoni；H. nana 可以不需中間宿主，但不是「一定不需要」，本組沒有對應題目。",
+  "explain": "犬複殖器絛蟲（_Dipylidium caninum_） → 跳蚤（flea）（幼蟲吃卵）。 其餘選項：劍水蚤（copepod, _Cyclops_）＋淡水魚是 D. latum；蛙、蛇是 S. mansoni；H. nana 可以不需中間宿主，但不是「一定不需要」，本組沒有對應題目。",
   "topics": [
    "配合題",
    "絛蟲宿主"
@@ -2447,7 +2447,7 @@
   "answer": [
    "D"
   ],
-  "explain": "縮小包膜絛蟲一定要甲蟲等昆蟲。 其餘選項：劍水蚤＋淡水魚是 D. latum；蛙、蛇是 S. mansoni；H. nana 可以不需中間宿主，但不是「一定不需要」，本組沒有對應題目。",
+  "explain": "縮小包膜絛蟲（_Hymenolepis diminuta_）一定要甲蟲等昆蟲。 其餘選項：劍水蚤（copepod, _Cyclops_）＋淡水魚是 D. latum；蛙、蛇是 S. mansoni；H. nana 可以不需中間宿主，但不是「一定不需要」，本組沒有對應題目。",
   "topics": [
    "配合題",
    "絛蟲宿主"
@@ -2497,7 +2497,7 @@
   "answer": [
    "E"
   ],
-  "explain": "單胞包生絛蟲 → 羊（人是意外中間宿主）。 其餘選項：劍水蚤＋淡水魚是 D. latum；蛙、蛇是 S. mansoni；H. nana 可以不需中間宿主，但不是「一定不需要」，本組沒有對應題目。",
+  "explain": "單胞包生絛蟲（_Echinococcus_） → 羊（人是意外中間宿主）。 其餘選項：劍水蚤（copepod, _Cyclops_）＋淡水魚是 D. latum；蛙、蛇是 S. mansoni；H. nana 可以不需中間宿主，但不是「一定不需要」，本組沒有對應題目。",
   "topics": [
    "配合題",
    "絛蟲宿主"
@@ -2547,7 +2547,7 @@
   "answer": [
    "A"
   ],
-  "explain": "豬肉絛蟲 → 豬（人也可當中間宿主）。 其餘選項：劍水蚤＋淡水魚是 D. latum；蛙、蛇是 S. mansoni；H. nana 可以不需中間宿主，但不是「一定不需要」，本組沒有對應題目。",
+  "explain": "豬肉絛蟲（_Taenia solium_） → 豬（人也可當中間宿主）。 其餘選項：劍水蚤（copepod, _Cyclops_）＋淡水魚是 D. latum；蛙、蛇是 S. mansoni；H. nana 可以不需中間宿主，但不是「一定不需要」，本組沒有對應題目。",
   "topics": [
    "配合題",
    "絛蟲宿主"
@@ -3057,7 +3057,7 @@
   "answer": [
    "C"
   ],
-  "explain": "嗜碘阿米巴：1 核、大肝糖泡。 其餘選項：E. coli 囊體 8 核；N. fowleri 造成 PAM；B. coli 是最大的腸道原蟲、有纖毛與大小核。",
+  "explain": "嗜碘阿米巴（_Iodamoeba bütschlii_）：1 核、大肝糖泡。 其餘選項：E. coli 囊體 8 核；N. fowleri 造成 PAM；B. coli 是最大的腸道原蟲、有纖毛與大小核。",
   "topics": [
    "配合題",
    "腸腔道原蟲"
@@ -3107,7 +3107,7 @@
   "answer": [
    "A"
   ],
-  "explain": "痢疾阿米巴：燒瓶狀潰瘍、活動體吞紅血球。 其餘選項：E. coli 囊體 8 核；N. fowleri 造成 PAM；B. coli 是最大的腸道原蟲、有纖毛與大小核。",
+  "explain": "痢疾阿米巴（_Entamoeba histolytica_）：燒瓶狀潰瘍、活動體吞紅血球。 其餘選項：E. coli 囊體 8 核；N. fowleri 造成 PAM；B. coli 是最大的腸道原蟲、有纖毛與大小核。",
   "topics": [
    "配合題",
    "腸腔道原蟲"
@@ -3157,7 +3157,7 @@
   "answer": [
    "E"
   ],
-  "explain": "陰道滴蟲：無囊體、草莓狀子宮頸。 其餘選項：E. coli 囊體 8 核；N. fowleri 造成 PAM；B. coli 是最大的腸道原蟲、有纖毛與大小核。",
+  "explain": "陰道滴蟲（_Trichomonas vaginalis_）：無囊體、草莓狀子宮頸。 其餘選項：E. coli 囊體 8 核；N. fowleri 造成 PAM；B. coli 是最大的腸道原蟲、有纖毛與大小核。",
   "topics": [
    "配合題",
    "腸腔道原蟲"
@@ -3207,7 +3207,7 @@
   "answer": [
    "G"
   ],
-  "explain": "棘阿米巴：隱形眼鏡角膜炎（也會造成免疫低下者的 GAE）。 其餘選項：E. coli 囊體 8 核；N. fowleri 造成 PAM；B. coli 是最大的腸道原蟲、有纖毛與大小核。",
+  "explain": "棘阿米巴（_Acanthamoeba_）：隱形眼鏡角膜炎（也會造成免疫低下者的 GAE）。 其餘選項：E. coli 囊體 8 核；N. fowleri 造成 PAM；B. coli 是最大的腸道原蟲、有纖毛與大小核。",
   "topics": [
    "配合題",
    "腸腔道原蟲"
@@ -3257,7 +3257,7 @@
   "answer": [
    "D"
   ],
-  "explain": "梨形鞭毛蟲：2 核＋吸盤、脂肪瀉。 其餘選項：E. coli 囊體 8 核；N. fowleri 造成 PAM；B. coli 是最大的腸道原蟲、有纖毛與大小核。",
+  "explain": "梨形鞭毛蟲（_Giardia lamblia_）：2 核＋吸盤、脂肪瀉。 其餘選項：E. coli 囊體 8 核；N. fowleri 造成 PAM；B. coli 是最大的腸道原蟲、有纖毛與大小核。",
   "topics": [
    "配合題",
    "腸腔道原蟲"
@@ -3307,7 +3307,7 @@
   "answer": [
    "A"
   ],
-  "explain": "Winterbottom's sign＋西非、慢性 → gambiense。 其餘選項：L. tropica 是皮膚型（東方癤）；惡性瘧、巴貝氏蟲是孢子蟲。",
+  "explain": "Winterbottom's sign＋西非、慢性 → gambiense。 其餘選項：L. tropica 是皮膚型（東方癤 oriental sore）；惡性瘧（_Plasmodium falciparum_）、巴貝氏蟲（_Babesia_）是孢子蟲。",
   "topics": [
    "配合題",
    "血液鞭毛蟲"
@@ -3357,7 +3357,7 @@
   "answer": [
    "C"
   ],
-  "explain": "Romaña's sign → 美洲錐蟲。 其餘選項：L. tropica 是皮膚型（東方癤）；惡性瘧、巴貝氏蟲是孢子蟲。",
+  "explain": "Romaña's sign → 美洲錐蟲（_Trypanosoma cruzi_）。 其餘選項：L. tropica 是皮膚型（東方癤 oriental sore）；惡性瘧（_Plasmodium falciparum_）、巴貝氏蟲（_Babesia_）是孢子蟲。",
   "topics": [
    "配合題",
    "血液鞭毛蟲"
@@ -3407,7 +3407,7 @@
   "answer": [
    "D"
   ],
-  "explain": "黑熱病、PKDL → L. donovani。 其餘選項：L. tropica 是皮膚型（東方癤）；惡性瘧、巴貝氏蟲是孢子蟲。",
+  "explain": "黑熱病（kala-azar）、PKDL → L. donovani。 其餘選項：L. tropica 是皮膚型（東方癤 oriental sore）；惡性瘧（_Plasmodium falciparum_）、巴貝氏蟲（_Babesia_）是孢子蟲。",
   "topics": [
    "配合題",
    "血液鞭毛蟲"
@@ -3457,7 +3457,7 @@
   "answer": [
    "E"
   ],
-  "explain": "黏膜皮膚型 → L. braziliensis（老師說可以記）。 其餘選項：L. tropica 是皮膚型（東方癤）；惡性瘧、巴貝氏蟲是孢子蟲。",
+  "explain": "黏膜皮膚型 → L. braziliensis（老師說可以記）。 其餘選項：L. tropica 是皮膚型（東方癤 oriental sore）；惡性瘧（_Plasmodium falciparum_）、巴貝氏蟲（_Babesia_）是孢子蟲。",
   "topics": [
    "配合題",
    "血液鞭毛蟲"
@@ -3507,7 +3507,7 @@
   "answer": [
    "B"
   ],
-  "explain": "東非、進展快、DFMO 無效 → rhodesiense。 其餘選項：L. tropica 是皮膚型（東方癤）；惡性瘧、巴貝氏蟲是孢子蟲。",
+  "explain": "東非、進展快、DFMO 無效 → rhodesiense。 其餘選項：L. tropica 是皮膚型（東方癤 oriental sore）；惡性瘧（_Plasmodium falciparum_）、巴貝氏蟲（_Babesia_）是孢子蟲。",
   "topics": [
    "配合題",
    "血液鞭毛蟲"
@@ -3557,7 +3557,7 @@
   "answer": [
    "B"
   ],
-  "explain": "肝臟休眠子 hypnozoite（只有間日瘧、卵圓瘧）。 其餘選項：merozoite 由裂殖體釋出、侵入紅血球；gametocyte 是蚊子的感染期；oocyst 在蚊子中腸壁（瘧原蟲）或貓糞（弓蟲）。老師：「各個階段叫什麼形態，相當重要」。",
+  "explain": "肝臟休眠子 hypnozoite（只有間日瘧 _Plasmodium vivax_、卵圓瘧 _Plasmodium ovale_）。 其餘選項：merozoite 由裂殖體釋出、侵入紅血球；gametocyte 是蚊子（mosquito）的感染期；oocyst 在蚊子中腸壁（瘧原蟲 _Plasmodium_）或貓糞（弓蟲 _Toxoplasma gondii_）。老師：「各個階段叫什麼形態，相當重要」。",
   "topics": [
    "配合題",
    "瘧原蟲生活史"
@@ -3607,7 +3607,7 @@
   "answer": [
    "E"
   ],
-  "explain": "會動的合子 ookinete，穿過蚊子中腸上皮後成 oocyst。 其餘選項：merozoite 由裂殖體釋出、侵入紅血球；gametocyte 是蚊子的感染期；oocyst 在蚊子中腸壁（瘧原蟲）或貓糞（弓蟲）。老師：「各個階段叫什麼形態，相當重要」。",
+  "explain": "會動的合子 ookinete，穿過蚊子（mosquito）中腸上皮後成 oocyst。 其餘選項：merozoite 由裂殖體釋出、侵入紅血球；gametocyte 是蚊子的感染期；oocyst 在蚊子中腸壁（瘧原蟲 _Plasmodium_）或貓糞（弓蟲 _Toxoplasma gondii_）。老師：「各個階段叫什麼形態，相當重要」。",
   "topics": [
    "配合題",
    "瘧原蟲生活史"
@@ -3657,7 +3657,7 @@
   "answer": [
    "A"
   ],
-  "explain": "唾腺中的 sporozoite 是人的感染期。 其餘選項：merozoite 由裂殖體釋出、侵入紅血球；gametocyte 是蚊子的感染期；oocyst 在蚊子中腸壁（瘧原蟲）或貓糞（弓蟲）。老師：「各個階段叫什麼形態，相當重要」。",
+  "explain": "唾腺中的 sporozoite 是人的感染期。 其餘選項：merozoite 由裂殖體釋出、侵入紅血球；gametocyte 是蚊子（mosquito）的感染期；oocyst 在蚊子中腸壁（瘧原蟲 _Plasmodium_）或貓糞（弓蟲 _Toxoplasma gondii_）。老師：「各個階段叫什麼形態，相當重要」。",
   "topics": [
    "配合題",
    "瘧原蟲生活史"
@@ -3707,7 +3707,7 @@
   "answer": [
    "G"
   ],
-  "explain": "速殖子 tachyzoite。 其餘選項：merozoite 由裂殖體釋出、侵入紅血球；gametocyte 是蚊子的感染期；oocyst 在蚊子中腸壁（瘧原蟲）或貓糞（弓蟲）。老師：「各個階段叫什麼形態，相當重要」。",
+  "explain": "速殖子 tachyzoite。 其餘選項：merozoite 由裂殖體釋出、侵入紅血球；gametocyte 是蚊子（mosquito）的感染期；oocyst 在蚊子中腸壁（瘧原蟲 _Plasmodium_）或貓糞（弓蟲 _Toxoplasma gondii_）。老師：「各個階段叫什麼形態，相當重要」。",
   "topics": [
    "配合題",
    "瘧原蟲生活史"
@@ -3757,7 +3757,7 @@
   "answer": [
    "H"
   ],
-  "explain": "緩殖子 bradyzoite，在組織囊體內。 其餘選項：merozoite 由裂殖體釋出、侵入紅血球；gametocyte 是蚊子的感染期；oocyst 在蚊子中腸壁（瘧原蟲）或貓糞（弓蟲）。老師：「各個階段叫什麼形態，相當重要」。",
+  "explain": "緩殖子 bradyzoite，在組織囊體內。 其餘選項：merozoite 由裂殖體釋出、侵入紅血球；gametocyte 是蚊子（mosquito）的感染期；oocyst 在蚊子中腸壁（瘧原蟲 _Plasmodium_）或貓糞（弓蟲 _Toxoplasma gondii_）。老師：「各個階段叫什麼形態，相當重要」。",
   "topics": [
    "配合題",
    "瘧原蟲生活史"
@@ -3807,7 +3807,7 @@
   "answer": [
    "C"
   ],
-  "explain": "帶狀體、菊花狀裂殖體、72 小時 → 三日瘧。 其餘選項：P. vivax 紅血球變大、阿米巴狀；P. knowlesi 是獼猴瘧原蟲（台灣有境外移入）；弓蟲的最終宿主是貓。",
+  "explain": "帶狀體、菊花狀裂殖體、72 小時 → 三日瘧（_Plasmodium malariae_）。 其餘選項：P. vivax 紅血球變大、阿米巴狀；P. knowlesi 是獼猴瘧原蟲（_Plasmodium_）（台灣有境外移入）；弓蟲（_Toxoplasma gondii_）的最終宿主是貓。",
   "topics": [
    "配合題",
    "孢子蟲"
@@ -3857,7 +3857,7 @@
   "answer": [
    "A"
   ],
-  "explain": "新月形配子體、Maurer's clefts、腦性瘧 → 惡性瘧。 其餘選項：P. vivax 紅血球變大、阿米巴狀；P. knowlesi 是獼猴瘧原蟲（台灣有境外移入）；弓蟲的最終宿主是貓。",
+  "explain": "新月形配子體、Maurer's clefts、腦性瘧（cerebral malaria） → 惡性瘧（_Plasmodium falciparum_）。 其餘選項：P. vivax 紅血球變大、阿米巴狀；P. knowlesi 是獼猴瘧原蟲（_Plasmodium_）（台灣有境外移入）；弓蟲（_Toxoplasma gondii_）的最終宿主是貓。",
   "topics": [
    "配合題",
    "孢子蟲"
@@ -3907,7 +3907,7 @@
   "answer": [
    "D"
   ],
-  "explain": "橢圓、邊緣鬚狀＋Schüffner's dots → 卵圓瘧（間日瘧是變大、不橢圓）。 其餘選項：P. vivax 紅血球變大、阿米巴狀；P. knowlesi 是獼猴瘧原蟲（台灣有境外移入）；弓蟲的最終宿主是貓。",
+  "explain": "橢圓、邊緣鬚狀＋Schüffner's dots → 卵圓瘧（_Plasmodium ovale_）（間日瘧是變大、不橢圓）。 其餘選項：P. vivax 紅血球變大、阿米巴狀；P. knowlesi 是獼猴瘧原蟲（_Plasmodium_）（台灣有境外移入）；弓蟲（_Toxoplasma gondii_）的最終宿主是貓。",
   "topics": [
    "配合題",
    "孢子蟲"
@@ -3957,7 +3957,7 @@
   "answer": [
    "F"
   ],
-  "explain": "四分體、無色素、硬蜱 → 巴貝氏蟲。 其餘選項：P. vivax 紅血球變大、阿米巴狀；P. knowlesi 是獼猴瘧原蟲（台灣有境外移入）；弓蟲的最終宿主是貓。",
+  "explain": "四分體、無色素、硬蜱（hard tick, _Ixodes_） → 巴貝氏蟲（_Babesia_）。 其餘選項：P. vivax 紅血球變大、阿米巴狀；P. knowlesi 是獼猴瘧原蟲（_Plasmodium_）（台灣有境外移入）；弓蟲（_Toxoplasma gondii_）的最終宿主是貓。",
   "topics": [
    "配合題",
    "孢子蟲"
@@ -4007,7 +4007,7 @@
   "answer": [
    "H"
   ],
-  "explain": "耐氯、改良抗酸染色、AIDS 慢性腹瀉 → 隱孢子蟲。 其餘選項：P. vivax 紅血球變大、阿米巴狀；P. knowlesi 是獼猴瘧原蟲（台灣有境外移入）；弓蟲的最終宿主是貓。",
+  "explain": "耐氯、改良抗酸染色、AIDS 慢性腹瀉 → 隱孢子蟲（_Cryptosporidium_）。 其餘選項：P. vivax 紅血球變大、阿米巴狀；P. knowlesi 是獼猴瘧原蟲（_Plasmodium_）（台灣有境外移入）；弓蟲（_Toxoplasma gondii_）的最終宿主是貓。",
   "topics": [
    "配合題",
    "孢子蟲"
@@ -4057,7 +4057,7 @@
   "answer": [
    "A"
   ],
-  "explain": "鼠蚤 → 鼠疫、地方性斑疹傷寒。 其餘選項：硬蜱 → 萊姆病、巴貝氏蟲；蚋 → 蟠尾絲蟲；錐鼻蟲 → Chagas disease。",
+  "explain": "鼠蚤（rat flea） → 鼠疫（plague）、地方性斑疹傷寒（endemic (murine) typhus）。 其餘選項：硬蜱（hard tick, _Ixodes_） → 萊姆病（Lyme disease）、巴貝氏蟲（_Babesia_）；蚋（black fly, _Simulium_） → 蟠尾絲蟲（_Onchocerca volvulus_）；錐鼻蟲（triatomine bug） → Chagas disease。",
   "topics": [
    "配合題",
    "病媒對應"
@@ -4107,7 +4107,7 @@
   "answer": [
    "B"
   ],
-  "explain": "體蝨 → 流行性斑疹傷寒（最嚴重）、戰壕熱、回歸熱。 其餘選項：硬蜱 → 萊姆病、巴貝氏蟲；蚋 → 蟠尾絲蟲；錐鼻蟲 → Chagas disease。",
+  "explain": "體蝨（body louse, _Pediculus humanus corporis_） → 流行性斑疹傷寒（epidemic typhus）（最嚴重）、戰壕熱（trench fever）、回歸熱（relapsing fever）。 其餘選項：硬蜱（hard tick, _Ixodes_） → 萊姆病（Lyme disease）、巴貝氏蟲（_Babesia_）；蚋（black fly, _Simulium_） → 蟠尾絲蟲（_Onchocerca volvulus_）；錐鼻蟲（triatomine bug） → Chagas disease。",
   "topics": [
    "配合題",
    "病媒對應"
@@ -4157,7 +4157,7 @@
   "answer": [
    "C"
   ],
-  "explain": "恙蟎幼蟲 → 恙蟲病（叢林型斑疹傷寒）。 其餘選項：硬蜱 → 萊姆病、巴貝氏蟲；蚋 → 蟠尾絲蟲；錐鼻蟲 → Chagas disease。",
+  "explain": "恙蟎（trombiculid mite）幼蟲 → 恙蟲病（scrub typhus）（叢林型斑疹傷寒）。 其餘選項：硬蜱（hard tick, _Ixodes_） → 萊姆病（Lyme disease）、巴貝氏蟲（_Babesia_）；蚋（black fly, _Simulium_） → 蟠尾絲蟲（_Onchocerca volvulus_）；錐鼻蟲（triatomine bug） → Chagas disease。",
   "topics": [
    "配合題",
    "病媒對應"
@@ -4207,7 +4207,7 @@
   "answer": [
    "E"
   ],
-  "explain": "采采蠅 → 非洲錐蟲。 其餘選項：硬蜱 → 萊姆病、巴貝氏蟲；蚋 → 蟠尾絲蟲；錐鼻蟲 → Chagas disease。",
+  "explain": "采采蠅（tsetse fly, _Glossina_） → 非洲錐蟲（_Trypanosoma brucei_）。 其餘選項：硬蜱（hard tick, _Ixodes_） → 萊姆病（Lyme disease）、巴貝氏蟲（_Babesia_）；蚋（black fly, _Simulium_） → 蟠尾絲蟲（_Onchocerca volvulus_）；錐鼻蟲（triatomine bug） → Chagas disease。",
   "topics": [
    "配合題",
    "病媒對應"
@@ -4257,7 +4257,7 @@
   "answer": [
    "F"
   ],
-  "explain": "白蛉 → 利什曼。 其餘選項：硬蜱 → 萊姆病、巴貝氏蟲；蚋 → 蟠尾絲蟲；錐鼻蟲 → Chagas disease。",
+  "explain": "白蛉（sand fly） → 利什曼（_Leishmania_）。 其餘選項：硬蜱（hard tick, _Ixodes_） → 萊姆病（Lyme disease）、巴貝氏蟲（_Babesia_）；蚋（black fly, _Simulium_） → 蟠尾絲蟲（_Onchocerca volvulus_）；錐鼻蟲（triatomine bug） → Chagas disease。",
   "topics": [
    "配合題",
    "病媒對應"
@@ -4307,7 +4307,7 @@
   "answer": [
    "A"
   ],
-  "explain": "矮小瘧蚊 → 瘧疾（台灣 1965 年根除）。 其餘選項：恙蟲病是恙蟎幼蟲；鼠疫是鼠蚤；萊姆病是硬蜱。",
+  "explain": "矮小瘧蚊（_Anopheles minimus_） → 瘧疾（malaria）（台灣 1965 年根除）。 其餘選項：恙蟲病（scrub typhus）是恙蟎（trombiculid mite）幼蟲；鼠疫（plague）是鼠蚤（rat flea）；萊姆病（Lyme disease）是硬蜱（hard tick, _Ixodes_）。",
   "topics": [
    "配合題",
    "台灣病媒蚊"
@@ -4357,7 +4357,7 @@
   "answer": [
    "B"
   ],
-  "explain": "三斑家蚊 → 日本腦炎。 其餘選項：恙蟲病是恙蟎幼蟲；鼠疫是鼠蚤；萊姆病是硬蜱。",
+  "explain": "三斑家蚊（_Culex tritaeniorhynchus_） → 日本腦炎（Japanese encephalitis）。 其餘選項：恙蟲病（scrub typhus）是恙蟎（trombiculid mite）幼蟲；鼠疫（plague）是鼠蚤（rat flea）；萊姆病（Lyme disease）是硬蜱（hard tick, _Ixodes_）。",
   "topics": [
    "配合題",
    "台灣病媒蚊"
@@ -4407,7 +4407,7 @@
   "answer": [
    "D"
   ],
-  "explain": "熱帶家蚊 → 金門班氏絲蟲病。 其餘選項：恙蟲病是恙蟎幼蟲；鼠疫是鼠蚤；萊姆病是硬蜱。",
+  "explain": "熱帶家蚊（_Culex quinquefasciatus_） → 金門班氏絲蟲病。 其餘選項：恙蟲病（scrub typhus）是恙蟎（trombiculid mite）幼蟲；鼠疫（plague）是鼠蚤（rat flea）；萊姆病（Lyme disease）是硬蜱（hard tick, _Ixodes_）。",
   "topics": [
    "配合題",
    "台灣病媒蚊"
@@ -4457,7 +4457,7 @@
   "answer": [
    "C"
   ],
-  "explain": "埃及斑蚊 → 登革熱（北回歸線以南）。 其餘選項：恙蟲病是恙蟎幼蟲；鼠疫是鼠蚤；萊姆病是硬蜱。",
+  "explain": "埃及斑蚊（_Aedes aegypti_） → 登革熱（dengue fever）（北回歸線以南）。 其餘選項：恙蟲病（scrub typhus）是恙蟎（trombiculid mite）幼蟲；鼠疫（plague）是鼠蚤（rat flea）；萊姆病（Lyme disease）是硬蜱（hard tick, _Ixodes_）。",
   "topics": [
    "配合題",
    "台灣病媒蚊"
@@ -4507,7 +4507,7 @@
   "answer": [
    "H"
   ],
-  "explain": "家蠅 → 機械式傳播。 其餘選項：恙蟲病是恙蟎幼蟲；鼠疫是鼠蚤；萊姆病是硬蜱。",
+  "explain": "家蠅（house fly, _Musca domestica_） → 機械式傳播。 其餘選項：恙蟲病（scrub typhus）是恙蟎（trombiculid mite）幼蟲；鼠疫（plague）是鼠蚤（rat flea）；萊姆病（Lyme disease）是硬蜱（hard tick, _Ixodes_）。",
   "topics": [
    "配合題",
    "台灣病媒蚊"

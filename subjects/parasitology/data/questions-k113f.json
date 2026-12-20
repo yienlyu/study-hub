@@ -31,7 +31,7 @@
   "answer": [
    "C"
   ],
-  "explain": "(C) 正確，喝到含 procercoid 的劍水蚤、或接觸含 plerocercoid 的蛙蛇肉都會感染。\n(A) 主要是曼森裂頭絛蟲（S. mansoni）造成。\n(B) 人是第二中間宿主或保幼宿主；最終宿主是貓、狗等。\n(D)(E) 裂頭蚴症患者體內一般沒有成蟲，糞便驗不到蟲卵，要靠組織切片、手術取蟲或血清學。",
+  "explain": "(C) 正確，喝到含 procercoid 的劍水蚤（copepod, _Cyclops_）、或接觸含 plerocercoid 的蛙蛇肉都會感染。\n(A) 主要是曼森裂頭絛蟲（S. mansoni）造成。\n(B) 人是第二中間宿主或保幼宿主；最終宿主是貓、狗等。\n(D)(E) 裂頭蚴症（sparganosis）患者體內一般沒有成蟲，糞便驗不到蟲卵，要靠組織切片、手術取蟲或血清學。",
   "topics": [
    "假葉目絛蟲"
   ],
@@ -72,7 +72,7 @@
   "answer": [
    "D"
   ],
-  "explain": "(D) 正確，劍水蚤是兩者的第一中間宿主；喝到含 procercoid 劍水蚤的生水會感染 S. mansoni，D. latum 則是吃到含 plerocercoid 的淡水魚。\n(B) 兩個寫反了。\n(C) 人體內一般沒有 S. mansoni 成蟲，糞便驗不到蟲卵。\n(E) 蛙皮敷傷口感染的是後者 S. mansoni。\n※ 選項 (A) 的兩張圖佚失，不影響作答。",
+  "explain": "(D) 正確，劍水蚤（copepod, _Cyclops_）是兩者的第一中間宿主；喝到含 procercoid 劍水蚤的生水會感染 S. mansoni，D. latum 則是吃到含 plerocercoid 的淡水魚。\n(B) 兩個寫反了。\n(C) 人體內一般沒有 S. mansoni 成蟲，糞便驗不到蟲卵。\n(E) 蛙皮敷傷口感染的是後者 S. mansoni。\n※ 選項 (A) 的兩張圖佚失，不影響作答。",
   "topics": [
    "假葉目絛蟲"
   ],
@@ -148,7 +148,7 @@
   "answer": [
    "D"
   ],
-  "explain": "(D) 正確，成熟體節（MP）有兩套生殖器官，所以叫「複殖器」絛蟲。\n(A) 中間宿主是跳蚤（蝨子也可以）。\n(B) 最終宿主是狗、貓，人是偶然宿主。\n(C) Hydatid cyst 是 E. granulosus。",
+  "explain": "(D) 正確，成熟體節（MP）有兩套生殖器官，所以叫「複殖器」絛蟲。\n(A) 中間宿主是跳蚤（flea）（蝨子也可以）。\n(B) 最終宿主是狗、貓，人是偶然宿主。\n(C) Hydatid cyst 是 E. granulosus。",
   "topics": [
    "圓葉目絛蟲"
   ],
@@ -258,7 +258,7 @@
   "answer": [
    "D"
   ],
-  "explain": "(D) Chagas disease 由錐鼻蟲（kissing bug）傳播。\n(A) 萊姆病：硬蜱 Ixodes。\n(B) SFTS（發熱伴血小板減少綜合症）：長角血蜱 Haemaphysalis longicornis 等。\n(C) 巴貝氏蟲：硬蜱 Ixodes。",
+  "explain": "(D) Chagas disease 由錐鼻蟲（kissing bug）傳播。\n(A) 萊姆病（Lyme disease）：硬蜱 Ixodes。\n(B) SFTS（發熱伴血小板減少綜合症）：長角血蜱 Haemaphysalis longicornis 等。\n(C) 巴貝氏蟲（_Babesia_）：硬蜱 Ixodes。",
   "topics": [
    "醫學節肢動物"
   ],
@@ -296,7 +296,7 @@
   "answer": [
    "A"
   ],
-  "explain": "(A) 正確，鼠疫由跳蚤（印度鼠蚤）傳播。\n(B) 茲卡病毒由斑蚊傳播；臭蟲不傳播。\n(C) Loa loa 由斑虻（Chrysops）傳播；黑蠅傳播的是 Onchocerca volvulus。\n(D) 台灣鋏蠓（小黑蚊）只造成叮咬搔癢與過敏，目前不知道會傳播人類病原體。\n(E) 蜱、蟎是蛛形綱，不是昆蟲。",
+  "explain": "(A) 正確，鼠疫（plague）由跳蚤（flea）（印度鼠蚤 _Xenopsylla cheopis_）傳播。\n(B) 茲卡病毒由斑蚊（_Aedes_）傳播；臭蟲（bed bug, _Cimex_）不傳播。\n(C) Loa loa 由斑虻（Chrysops）傳播；黑蠅（black fly, _Simulium_）傳播的是 Onchocerca volvulus。\n(D) 台灣鋏蠓（_Forcipomyia taiwana_）（小黑蚊）只造成叮咬搔癢與過敏，目前不知道會傳播人類病原體。\n(E) 蜱（tick）、蟎是蛛形綱，不是昆蟲。",
   "topics": [
    "醫學節肢動物"
   ],
@@ -410,7 +410,7 @@
   "answer": [
    "C"
   ],
-  "explain": "(C) Epimastigote 只出現在病媒體內，例如 T. cruzi 在錐鼻蟲中腸增殖，本題選它。\n(A) Amastigote 在脊椎動物宿主的細胞內。\n(B) Promastigote 在白蛉中腸發育後會移到口器，再注入人體。\n(D) Trypomastigote 在人的血液中也看得到。\n(E) Trophozoite 不是動質體類的形態。\n※ 非洲錐蟲的 epimastigote 在采采蠅唾腺，不在中腸；題目說的中腸是 T. cruzi 的情形。",
+  "explain": "(C) Epimastigote 只出現在病媒體內，例如 T. cruzi 在錐鼻蟲（triatomine bug）中腸增殖，本題選它。\n(A) Amastigote 在脊椎動物宿主的細胞內。\n(B) Promastigote 在白蛉（sand fly）中腸發育後會移到口器，再注入人體。\n(D) Trypomastigote 在人的血液中也看得到。\n(E) Trophozoite 不是動質體類的形態。\n※ 非洲錐蟲（_Trypanosoma brucei_）的 epimastigote 在采采蠅（tsetse fly, _Glossina_）唾腺，不在中腸；題目說的中腸是 T. cruzi 的情形。",
   "topics": [
    "血液鞭毛蟲"
   ],
@@ -448,7 +448,7 @@
   "answer": [
    "D"
   ],
-  "explain": "(D) 錯誤，糞口途徑吃到成熟囊體是痢疾阿米巴等腸道阿米巴；自由生活阿米巴是經鼻腔、呼吸道、破損皮膚或角膜傷口進入。\n(A) 正確，生活在土壤和水中。\n(B) 正確，Naegleria fowleri 經鼻黏膜沿嗅神經入腦，造成 PAM。\n(C) 正確，戴隱形眼鏡者的角膜炎。\n(E) 正確，Acanthamoeba、Balamuthia 造成 GAE。",
+  "explain": "(D) 錯誤，糞口途徑吃到成熟囊體是痢疾阿米巴（_Entamoeba histolytica_）等腸道阿米巴；自由生活阿米巴是經鼻腔、呼吸道、破損皮膚或角膜傷口進入。\n(A) 正確，生活在土壤和水中。\n(B) 正確，Naegleria fowleri 經鼻黏膜沿嗅神經入腦，造成 PAM。\n(C) 正確，戴隱形眼鏡者的角膜炎。\n(E) 正確，Acanthamoeba、Balamuthia 造成 GAE。",
   "topics": [
    "阿米巴與腸腔道原蟲"
   ],

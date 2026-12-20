@@ -209,7 +209,7 @@
 - 童蟲：皮下 3–4 天 → 血流經右心到肺（約第 4 天，停 2–3 天）→ 對免疫產生抗性。
 - 診斷：糞便（**Kato thick smear**、濃縮法）、**尿液**、直腸切片、**毛蚴孵化法**；血清學（ELISA、IFA）**無法區分現在或過去感染**；抗原（CAA、CCA）檢測；感染早期（尚未產卵）只能靠免疫學。
 - 治療：**PZQ**（對所有血吸蟲 _Schistosoma_ 有效、破壞 tegument）；**Artemether**（青蒿素衍生物，**針對童蟲**）；**Oxamniquine**（只對曼森）。
-- WHO 重點防治六大熱帶病：瘧疾（malaria）、**血吸蟲病**（schistosomiasis）、絲蟲病、利什曼（_Leishmania_）、錐蟲（_Trypanosoma_）、痲瘋。
+- WHO 重點防治六大熱帶病：瘧疾（malaria）、**血吸蟲病**（schistosomiasis）、絲蟲病（filariasis）、利什曼（_Leishmania_）、錐蟲（_Trypanosoma_）、痲瘋。
 
 ### 成蟲大小排序 ⭐⭐⭐
 
