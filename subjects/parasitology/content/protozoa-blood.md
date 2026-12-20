@@ -104,11 +104,80 @@
 | 病媒       | **采采蠅**（tsetse fly）（叮咬，前位）                   | **錐鼻蟲**（triatomine bug）（**糞便**（stool / feces），後位） | **白蛉**（sand fly (Phlebotomus / Lutzomyia)）（叮咬） |
 | 人體內型態 | **trypomastigote（血液、淋巴、CSF）**                    | trypomastigote（血）＋ **amastigote（組織、心肌）**             | **amastigote（巨噬細胞內）**                           |
 | 感染期     | metacyclic trypomastigote                                | metacyclic trypomastigote                                       | **metacyclic promastigote**                            |
+| 免疫逃脫   | **VSG 抗原變換**（antigenic switching）                  | 躲在細胞內、抑制 C3b／C4b、下調 IL-12；沒有明顯抗原變異         | 躲在巨噬細胞內、下調 IL-12、抑制 Th1                   |
+| 抗體       | **IgM 明顯升高**（約 4 倍）                              | 以 **IgG** 為主                                                 | 內臟型 IgG 上升（通常代表偏 Th2，不代表有保護力）      |
 | 招牌       | chancre、**Winterbottom's sign**、昏睡、**VSG 抗原變換** | chagoma、**Romaña's sign**、心肌病、巨食道、巨結腸              | 東方癤、毀容、**黑熱病（肝脾腫大、皮膚變黑）**、PKDL   |
 | 診斷       | 血、淋巴結、CSF；CATT                                    | 急性血片；慢性血清 IgG；xenodiagnosis                           | 病灶邊緣、**骨髓／脾**（bone marrow / spleen）；rK39   |
 | 藥         | pentamidine、suramin、melarsoprol、DFMO                  | **nifurtimox**、benznidazole                                    | **Pentostam**、amphotericin B、miltefosine             |
 
 <div data-fig="kinetoplastid-compare"></div>
+
+### 前位傳播 vs 後位傳播
+
+看感染期在病媒的**哪一端**成熟：
+
+|            | 前位（anterior station）                          | 後位（posterior station）                              |
+| ---------- | ------------------------------------------------- | ----------------------------------------------------- |
+| 又稱       | **Salivarian**（saliva 唾液）                     | **Stercorarian**（stercus 糞便）                      |
+| 成熟位置   | **唾腺**（salivary gland）                        | **後腸**（hindgut）                                   |
+| 進入人體   | 叮咬時隨唾液**注入**                              | 糞便**污染**叮咬傷口或結膜                            |
+| 病媒       | 采采蠅（tsetse fly）                              | 錐鼻蟲（triatomine bug）                              |
+| 代表       | _T. b. gambiense_、_T. b. rhodesiense_            | **_T. cruzi_**                                        |
+| 病媒體內   | 中腸 procyclic → 唾腺 epimastigote → 唾腺 metacyclic | 中腸 epimastigote → 後腸 metacyclic                |
+
+- ⚠️ **例外 _T. rangeli_**：同樣由錐鼻蟲傳播，但經**叮咬**進入，對人無症狀。看到錐鼻蟲不能直接等同後位，要看蟲種。
+- _Leishmania_ 由白蛉**叮咬**注入 promastigote，不經糞便。
+
+### 巨噬細胞殺利什曼：Th1 vs Th2
+
+同一個原料 **L-arginine**，走不同的酵素：
+
+|                | **Th1（殺蟲）**                       | **Th2（蟲存活）**                |
+| -------------- | ------------------------------------- | -------------------------------- |
+| 細胞激素       | IL-12 → **IFN-γ**                     | **IL-4、IL-13**                  |
+| 巨噬細胞       | M1（classical activation）            | M2（alternative activation）     |
+| 酵素           | **iNOS**                              | **arginase**                     |
+| 產物           | **NO**（nitric oxide）                | ornithine → **polyamines**       |
+| 結果           | 殺死 amastigote                       | 供原蟲生長、增殖                 |
+
+- 考古配合題把這張表拆成四種挖空：Th1 ↔ NO、Th2 ↔ polyamines，兩個方向都會問。
+- **Maxadilan**（白蛉唾液）把天平推向 Th2。
+
+### 用藥整理
+
+非洲昏睡病先看**蟲種**，再看**有沒有進 CNS**：
+
+|                  | 早期（血液、淋巴）                  | 晚期（CNS）                                |
+| ---------------- | ----------------------------------- | ------------------------------------------ |
+| _T. b. gambiense_ | **pentamidine**（不能通過 BBB）    | **eflornithine（DFMO）**、melarsoprol      |
+| _T. b. rhodesiense_ | **suramin**                      | **melarsoprol**（DFMO 無效）               |
+
+抗原蟲藥配合題常放在一起的選項：
+
+| 藥物                                      | 用在                                                  | 關鍵字                                          |
+| ----------------------------------------- | ----------------------------------------------------- | ----------------------------------------------- |
+| **Benznidazole**、**nifurtimox**          | **美洲錐蟲**（Chagas disease）                        | 急性期效果最好；nifurtimox 孕婦禁用             |
+| Pentamidine                               | 非洲錐蟲早期（gambiense）                             | 不能通過 BBB                                    |
+| Suramin                                   | 非洲錐蟲早期（rhodesiense）                           | 早期                                            |
+| Melarsoprol                               | 非洲錐蟲晚期                                          | **含砷**、反應性腦病變                          |
+| Eflornithine（DFMO）                      | 非洲錐蟲晚期（gambiense）                             | 抑制 **ornithine decarboxylase**                |
+| **Sodium stibogluconate（Pentostam）**    | **利什曼**                                            | **五價銻**                                      |
+| Metronidazole                             | 阿米巴、梨形鞭毛蟲、陰道滴蟲                          | 腸道與泌尿生殖道原蟲                            |
+| Nitazoxanide                              | **隱孢子蟲**、梨形鞭毛蟲                              | 隱孢子蟲的 HIV 病人沒有有效治療                 |
+| Primaquine                                | _P. vivax_、_P. ovale_ 的 **hypnozoite**              | G6PD 缺乏者會溶血                               |
+
+- ⚠️ 看到 trypanosomiasis 先分洲：**美洲**選 benznidazole／nifurtimox；pentamidine、melarsoprol 是**非洲**的藥。
+- Chagas 療程：課堂寫 nifurtimox 90 天、急性期治療才有效，**考試照課堂**。CDC 目前寫 60 天，慢性感染的兒童與部分成人也建議治療，但已形成的心臟與消化道病變無法逆轉。
+
+### 容易選錯的配對
+
+| 題目線索                          | 答案                                   | 常見的錯誤選項                                                      |
+| --------------------------------- | -------------------------------------- | ------------------------------------------------------------------- |
+| 一波波寄生蟲血症＋IgM 持續高      | **非洲錐蟲，VSG 變換**                 | hypnozoite（_P. vivax_、_P. ovale_）、巨噬細胞內 amastigote（利什曼）、自體感染（糞小桿線蟲 _Strongyloides stercoralis_） |
+| 單側眼瞼腫脹                      | **Romaña's sign**，美洲錐蟲            | Winterbottom's sign（後頸淋巴結腫大，非洲錐蟲）                     |
+| 黑**熱**病（kala-azar）           | **內臟型利什曼**                       | 黑**水**熱（blackwater fever）：惡性瘧的血管內溶血                  |
+| 體表偽裝成宿主成分                | **血吸蟲成蟲**                         | 錐蟲、利什曼                                                        |
+| 錐鼻蟲把蟲傳給人                  | **糞便**污染傷口或結膜（_T. cruzi_）   | 唾液注入                                                            |
 
 ## 百十四共筆（week12）補充 ⭐⭐
 
