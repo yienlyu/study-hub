@@ -37,6 +37,7 @@
 
 - 記法：**A**mastigote 沒有游離鞭毛 → 待在細胞裡；**P**romastigote 有鞭毛 → 在白蛉體內游動。
 - ⚠️ 常考順序題：_Leishmania_ 在人的巨噬細胞內增殖的是 **amastigote**，白蛉（sand fly）注入的是 **promastigote**，不要顛倒。
+- ⚠️ **在人體哪一型會二分裂（binary fission）**：非洲錐蟲 _T. brucei_＝**血中的 trypomastigote**；美洲錐蟲 _T. cruzi_ 與利什曼原蟲 _Leishmania_＝**細胞內的 amastigote**。
 
 ## 2. 非洲錐蟲 _T. brucei gambiense_／_T. b. rhodesiense_ ⭐⭐⭐
 
@@ -44,6 +45,7 @@
 - 采采蠅：6 種是病媒、8–17 mm、**翅膀完全疊起**、長口器。
 - **生活史**（life cycle）：
   - 人體：**metacyclic trypomastigote（後循環期，感染期）** → 血中 trypomastigote（slender、stumpy、intermediate form）。
+    - **Trypomastigote 直接在血液中二分裂（binary fission）增殖**，所以血片可見分裂中的蟲體；全程在細胞外，**沒有 amastigote**。
   - 采采蠅：trypomastigote → **procyclic trypomastigote（前循環期，中腸）** → **epimastigote（唾腺）** → metacyclic trypomastigote（唾腺）。
 - **症狀分期**（clinical stages）：
   1. **Stage 1（急性，1–3 週）**：叮咬處 **trypanosomal chancre（下疳）**。
@@ -87,6 +89,7 @@
   - _T. rangeli_ 經 reduviid bug **叮咬**傳播，對人無症狀。
 - **生活史**（life cycle）：
   - 人體：metacyclic trypomastigote → **amastigote（在各種組織細胞內複製，特別是肌肉）** → trypomastigote（入血）。
+    - ⚠️ **血中的 trypomastigote 不分裂**（和非洲錐蟲 _T. brucei_ 相反）；要進入細胞變成 **amastigote** 才以二分裂（binary fission）增殖。
   - 錐鼻蟲：trypomastigote → epimastigote（**中腸**（midgut））→ metacyclic trypomastigote（**後腸**（hindgut））。
 - **症狀**（symptoms）：
   - **急性期（4–8 週）**（acute phase (4–8 weeks)）：叮咬處 **chagoma**；**Romaña's sign（單側眼瞼腫脹，oculoglandular syndrome）**；發燒、疲倦、皮疹；1% 嚴重（心肌炎、腦部損傷，5 歲以下兒童可能死亡）。
@@ -114,7 +117,7 @@
 | ------------------------------------- | ---------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **皮膚型 CL（東方癤 oriental sore）** | _L. tropica_、_L. major_、_L. mexicana_ complex                        | 叮咬處 2–8 週出現**無痛紅色丘疹** → 擴大、**火山口狀潰瘍**（邊緣隆起）→ 留疤；多在臉、手、腳等暴露處。免疫無反應（anergy）→ **瀰漫性皮膚型（DCL）**；過敏 → leishmaniasis recidiva（再發）                    |
 | **黏膜皮膚型 MCL**                    | **_L. braziliensis_** complex                                          | **口、鼻黏膜潰瘍**、鼻中隔、唇、上顎嚴重毀容；南美（巴西、玻利維亞、秘魯）；潛伏 1 個月–30 年，可在初次病灶痊癒多年後發生                                                                                     |
-| **內臟型 VL（黑熱病 kala-azar）**     | **_L. donovani_** complex（新世界 _L. chagasi_、地中海 _L. infantum_） | 侵犯**網狀內皮系統**（reticuloendothelial system）：**肝脾腫大**、**一天兩到三次發燒高峰**、腹水、**皮膚變黑**；骨髓侵犯 → 貧血、白血球低下；**未治療 2 年內死亡率 75–90%**；> 90% 在印度、孟加拉、蘇丹、巴西 |
+| **內臟型 VL（黑熱病 kala-azar）**     | **_L. donovani_** complex（新世界 _L. chagasi_、地中海 _L. infantum_） | 侵犯**網狀內皮系統**（reticuloendothelial system）：**肝脾腫大**（hepatosplenomegaly）、**一天兩到三次發燒高峰**、腹水、**皮膚變黑**；骨髓侵犯 → 貧血、白血球低下；**未治療 2 年內死亡率 75–90%**；> 90% 在印度、孟加拉、蘇丹、巴西 |
 
 - **PKDL（post-kala-azar dermal leishmaniasis）**：內臟型治療後（多為治療失敗）出現的紅斑丘疹，**像瘤型痲瘋**。
 - **診斷**（diagnosis）：
@@ -132,7 +135,7 @@
 | 感染期     | metacyclic trypomastigote                                | metacyclic trypomastigote                                       | **metacyclic promastigote**                                                        |
 | 免疫逃脫   | **VSG 抗原變換**（antigenic switching）                  | 躲在細胞內、抑制 C3b／C4b、下調 IL-12；沒有明顯抗原變異         | 躲在巨噬細胞內、下調 IL-12、抑制 Th1                                               |
 | 抗體       | **IgM 明顯升高**（約 4 倍）                              | 以 **IgG** 為主                                                 | 內臟型 IgG 上升（通常代表偏 Th2，不代表有保護力）                                  |
-| 招牌       | chancre、**Winterbottom's sign**、昏睡、**VSG 抗原變換** | chagoma、**Romaña's sign**、心肌病、巨食道、巨結腸              | 東方癤（oriental sore）、毀容、**黑熱病（kala-azar）（肝脾腫大、皮膚變黑）**、PKDL |
+| 招牌       | chancre、**Winterbottom's sign**、昏睡、**VSG 抗原變換** | chagoma、**Romaña's sign**、心肌病、巨食道、巨結腸              | 東方癤（oriental sore）、毀容、**黑熱病（kala-azar）（肝脾腫大 hepatosplenomegaly、皮膚變黑）**、PKDL |
 | 診斷       | 血、淋巴結、CSF；CATT                                    | 急性血片；慢性血清 IgG；xenodiagnosis                           | 病灶邊緣、**骨髓／脾**（bone marrow / spleen）；rK39                               |
 | 藥         | pentamidine、suramin、melarsoprol、DFMO                  | **nifurtimox**、benznidazole                                    | **Pentostam**、amphotericin B、miltefosine                                         |
 
@@ -319,7 +322,7 @@
 | 71–76 | 利什曼總論             | **LD body**；白蛉（舊世界 _Phlebotomus_、新世界 _Lutzomyia_）；分布；白蛉體內四期；maxadilan；毒力因子、Th1 vs Th2                                                  |
 | 77–78 | 皮膚型                 | **東方癤**（oriental sore (cutaneous leishmaniasis)）、火山口狀潰瘍、DCL、recidiva                                                                                  |
 | 79    | 黏膜皮膚型             | **_L. braziliensis_**、口鼻黏膜毀容                                                                                                                                 |
-| 80–81 | 內臟型                 | **黑熱病**（kala-azar）、_L. donovani_、肝脾腫大、雙峰熱、皮膚變黑、**PKDL**                                                                                        |
+| 80–81 | 內臟型                 | **黑熱病**（kala-azar）、_L. donovani_、肝脾腫大（hepatosplenomegaly）、雙峰熱、皮膚變黑、**PKDL**                                                                                        |
 | 82–84 | 診斷、治療、防治       | 病灶**邊緣**採檢；MCL 用 PCR；**VL 金標準＝骨髓／肝／脾**；NNN 培養、rK39；**Pentostam**、amphotericin B、miltefosine                                               |
 
 ## 🎙️ 上課錄影重點（莊定武，2026 原蟲\_II 錄影）
@@ -363,7 +366,7 @@
 1. **病媒配對**：非洲錐蟲（_Trypanosoma brucei_） → **采采蠅**（tsetse fly, _Glossina_）（不是蚊子 mosquito，考古 pz-33）；美洲錐蟲（_Trypanosoma cruzi_） → **錐鼻蟲**（triatomine bug）；利什曼（_Leishmania_） → **白蛉**（sand fly (Phlebotomus / Lutzomyia)）。
 2. **Winterbottom's sign＋下疳＋西非 → _T. b. gambiense_**（pz-10、pz-35）；東非 → rhodesiense（pz-44）。
 3. **Gambiense vs rhodesiense**：**DFMO 只對 gambiense 有效**（「兩種都能用 DFMO」是錯的，pz-36）。
-4. **黑熱病（kala-azar）**：印度、非洲旅遊後**肝脾腫大、貧血、一天兩次高燒**、骨髓巨噬細胞內看到 **amastigote** → _L. donovani_（pz-14、pz-24、pz-50）；**金標準是骨髓／脾臟，不是血片**（pz-34）。
+4. **黑熱病（kala-azar）**：印度、非洲旅遊後**肝脾腫大（hepatosplenomegaly）、貧血、一天兩次高燒**、骨髓巨噬細胞內看到 **amastigote** → _L. donovani_（pz-14、pz-24、pz-50）；**金標準是骨髓／脾臟，不是血片**（pz-34）。
 5. **利什曼有動物保蟲宿主**（「沒有保蟲宿主」是錯的，pz-32）。
 6. **感染期比較**：_T. cruzi_ 是 **trypomastigote**、_Leishmania_ 是 **promastigote**（pz-52）。
 

@@ -97,7 +97,7 @@
 | 招牌 | **新月形配子體**、Maurer | 阿米巴狀 | **帶狀、菊花狀** | 像 vivax |
 | 發燒週期 | 36–48 h，不規則 | 48 h | **72 h** | 48 h |
 | 休眠子 | 無 | **有 → relapse** | 無 | **有 → relapse** |
-| 重症 | **腦性瘧（cerebral malaria）、黑水熱**（blackwater fever） | 脾腫大 | **腎炎** | 輕 |
+| 重症 | **腦性瘧（cerebral malaria）、黑水熱**（blackwater fever） | 脾腫大（splenomegaly） | **腎炎** | 輕 |
 
 - **Primaquine** 殺 **hypnozoite 和配子體**；**G6PD 缺乏會溶血**。
 - Relapse＝肝臟休眠子；recrudescence＝紅血球內殘存。

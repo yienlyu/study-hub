@@ -220,7 +220,7 @@
 - ⚠️ **但 anti-NS1 也出事了**：Falconar（Arch Virol 1997）發現 **anti-NS1 單株抗體會交叉結合人類的 fibrinogen、血小板與血管內皮細胞**（與凝血因子、integrin／adhesin 有共同 epitope），打進小鼠造成**腹腔出血**。
 - **台灣的在地證據**：1998 年 11 月–1999 年 1 月南台灣 **DV3** 流行期間採集的病人血清，確實測到**針對血小板與內皮細胞的自體抗體**（成大的研究；Lin et al., *Viral Immunol.* 2006）。
 - 🔥 **一句話總結**：**anti-E → ADE；anti-NS1 → autoimmunity。** 登革疫苗到現在還這麼難做，就是因為兩條路都有坑。
-- **DHF/DSS 的病理機轉（p.30）**：**Viral pathogenesis（直接毒殺、病毒變異、病毒量／ADE）＋ Immunopathogenesis（發炎活化、自體免疫、分子擬態／自體抗原／耐受性崩解）**→ 血小板減少、血漿滲漏、出血傾向、肝腫大。
+- **DHF/DSS 的病理機轉（p.30）**：**Viral pathogenesis（直接毒殺、病毒變異、病毒量／ADE）＋ Immunopathogenesis（發炎活化、自體免疫、分子擬態／自體抗原／耐受性崩解）**→ 血小板減少、血漿滲漏、出血傾向、肝腫大（hepatomegaly）。
 
 ## 10. COVID-19 疫苗的現實面 ⭐（p.31–33）
 

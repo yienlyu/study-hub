@@ -116,7 +116,7 @@
 
 ### Type II
 - 補體走**古典途徑**（classical pathway）；NK、吞噬細胞用 **Fcγ receptor** 抓住 IgG。目標太大吞不下 → **frustrated phagocytosis**，改放溶酶體酵素。
-- **HDN 的關鍵是記憶型 B 細胞**：第一胎分娩、胎盤剝離時致敏（初次反應，**IgM**）→ 再懷 Rh⁺ 胎兒時次級反應做出 **IgG**，通過胎盤。胎兒肝脾腫大、貧血，**bilirubin 沉積在腦部**。
+- **HDN 的關鍵是記憶型 B 細胞**：第一胎分娩、胎盤剝離時致敏（初次反應，**IgM**）→ 再懷 Rh⁺ 胎兒時次級反應做出 **IgG**，通過胎盤。胎兒肝脾腫大（hepatosplenomegaly）、貧血，**bilirubin 沉積在腦部**。
 - **Rhesus prophylaxis 的原理**：現成的 anti-Rh 先清掉胎兒紅血球，母親的 Rh 專一性 B 細胞就不會被活化、不產生記憶細胞；**每次**生下 Rh⁺ 胎兒後都要立刻打。
 - **Goodpasture**：肺和腎都表現 type IV collagen → 交叉反應。
 

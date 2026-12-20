@@ -60,7 +60,7 @@
 - **感染劑量高：~10⁵ CFU**（_Shigella_ 只要 10–100）。
 - 經 **M cell** 入侵（invasion），可在 macrophage 內存活 → 進入**淋巴、血液**造成全身感染（SPI-1、SPI-2、T3SS）。
 - 非傷寒（_S._ Typhimurium、Enteritidis）：**生雞蛋、家禽、乳製品**；腸胃炎；不必通報。
-- **傷寒（_S._ Typhi）**：人唯一宿主、**帶原者（膽囊，Typhoid Mary）**、糞口（fecal-oral） / 水源；高燒、玫瑰疹、肝脾腫大；第 1 週血液培養、第 3 週糞便；**Widal test**；Vi 抗原疫苗（vaccine）。
+- **傷寒（_S._ Typhi）**：人唯一宿主、**帶原者（膽囊，Typhoid Mary）**、糞口（fecal-oral） / 水源；高燒、玫瑰疹、肝脾腫大（hepatosplenomegaly）；第 1 週血液培養、第 3 週糞便；**Widal test**；Vi 抗原疫苗（vaccine）。
 
 ## 6. _Shigella_（志賀氏桿菌）
 
@@ -225,7 +225,7 @@
 
 ## 📝 出題模式
 
-- 情境題：「某國小學童腹瀉、裡急後重，不發酵乳糖、無運動」→ Shigella；「越南女孩持續發燒、肝腫大、不發酵乳糖」→ Salmonella。
+- 情境題：「某國小學童腹瀉、裡急後重，不發酵乳糖、無運動」→ Shigella；「越南女孩持續發燒、肝腫大（hepatomegaly）、不發酵乳糖」→ Salmonella。
 - E. coli 表格一定要背（共筆標「粗體必背」）。
 
 ## 🎙️ 老師課堂提示

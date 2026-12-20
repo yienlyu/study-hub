@@ -246,7 +246,7 @@
 | p19 | 感染比較表 | **立克次體與相關細菌的節肢動物媒介** |
 | p20 | ***R. rickettsii*** | **落磯山斑疹熱**；**美國最常見**；**突發發燒、頭痛、肌肉痛，隨後出現紅疹**；**在內皮細胞的細胞質與細胞核中複製 → 血管炎**；**媒介：蜱（ticks）** |
 | p21 | ***R. prowazekii*／*R. typhi*** | ***prowazekii* → 流行性斑疹傷寒、高燒／嚴重頭痛／肌肉痛、只在細胞質複製、媒介是人體蝨**；***typhi* → 地方性／鼠型斑疹傷寒、頭痛／發燒／肌肉痛／關節痛／噁心嘔吐、血管炎** |
-| p22 | ***O. tsutsugamushi*** | **tsutsuga（病）＋ mushi（蟲）**；**叢林型斑疹傷寒／恙蟲病**；**發燒、頭痛、肌肉痛、咳嗽、腸胃道症狀**；**出血與血管內凝血、morbilliform rash、eschar（洞穿式皮膚潰瘍型焦痂）、脾臟腫大、淋巴結腫大**；**早期：白血球低下＋肝功能異常**；**晚期：肺炎、腦炎、心肌炎**；🔥 **Weil-Felix：OXK ＋＋＋**；**媒介：chigger、red mites** |
+| p22 | ***O. tsutsugamushi*** | **tsutsuga（病）＋ mushi（蟲）**；**叢林型斑疹傷寒／恙蟲病**；**發燒、頭痛、肌肉痛、咳嗽、腸胃道症狀**；**出血與血管內凝血、morbilliform rash、eschar（洞穿式皮膚潰瘍型焦痂）、脾臟腫大（splenomegaly）、淋巴結腫大**；**早期：白血球低下＋肝功能異常**；**晚期：肺炎、腦炎、心肌炎**；🔥 **Weil-Felix：OXK ＋＋＋**；**媒介：chigger、red mites** |
 | p25 | *Ehrlichia*／*Anaplasma* | ***E. chaffeensis* → human monocytic ehrlichiosis**；***E. ewingii* → human granulocytic ehrlichiosis**；***A. phagocytophilum* → human granulocytic anaplasmosis**；**flu-like（高燒、頭痛、倦怠、肌肉痛）**；**白血球低下、血小板減少、轉胺酶上升、低血鈉**；**血清學與 NAAT**；**doxycycline**；**無疫苗** |
 | p26 | ***C. burnetii*** | **Q fever**；**類似立克次體但有許多遺傳與生理差異**；**高度抗環境壓力（高溫、滲透壓、紫外線、酸性 —— 因為在 phagosome 內複製）**；**SCV（抗壓）vs LCV（代謝活躍）**；**Phase I ＝ 完整 LPS（抗原性差）、Phase II ＝ 缺 O-antigen** |
 | p27–28 | Q fever 血清學 | **急性 Q fever：phase II IgG**；**慢性 Q fever：phase I ＋ phase II IgG** |

@@ -82,7 +82,7 @@
 | **門脈循環**（portal circulation）（腸 → 門靜脈 → 肝）   | **蛔蟲 _Ascaris lumbricoides_**                                | 吃入蟲卵 → 小腸孵化 → 幼蟲**穿過腸壁 → 門脈到肝** → 心 → **肺**（Ascaris pneumonia）→ 氣管 → 吞回小腸                                   |
 |                                    | **肝毛線蟲 _Capillaria hepatica_**                             | 吃入胚胎化的卵 → 小腸孵化 → **經門脈到肝** → 在肝內長成成蟲，卵留在肝實質                                                               |
 |                                    | **犬貓蛔蟲 _Toxocara canis / cati_**                           | 幼蟲穿過腸壁後**多數停在肝**，部分到肺、肌肉、眼、CNS（VLM／OLM）                                                                       |
-|                                    | **血吸蟲 _Schistosoma japonicum / mansoni_**                   | 成蟲**住在門脈系統本身**（日本＝上腸繫膜靜脈、曼森＝下腸繫膜靜脈）→ 蟲卵順門脈流到肝 → egg granuloma → 肝脾腫大、**門脈高壓**、側枝循環 |
+|                                    | **血吸蟲 _Schistosoma japonicum / mansoni_**                   | 成蟲**住在門脈系統本身**（日本＝上腸繫膜靜脈、曼森＝下腸繫膜靜脈）→ 蟲卵順門脈流到肝 → egg granuloma → 肝脾腫大（hepatosplenomegaly）、**門脈高壓**、側枝循環 |
 |                                    | 📌 課外：**痢疾阿米巴 _Entamoeba histolytica_**                | 大腸 → 門脈 → 肝 → **阿米巴肝膿瘍**（amebic liver abscess）                                                                                                     |
 |                                    | 📌 課外：**包生絛蟲 _Echinococcus_、豬肉絛蟲 _Taenia solium_** | 六鉤蚴穿過腸壁 → 門脈 → 肝（包生絛蟲包囊最常見於肝）→ 再擴散到肺、腦等                                                                  |
 | **皮膚 → 體循環靜脈**（右心 → 肺） | 鉤蟲（hookworm）、糞小桿線蟲（_Strongyloides stercoralis_）、**血吸蟲童蟲**                               | 鑽皮膚 → 靜脈 → 右心 → 肺；血吸蟲童蟲之後才到門脈定居（**進入走體循環，成蟲住門脈**）                                                   |

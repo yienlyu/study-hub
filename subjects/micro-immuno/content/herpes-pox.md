@@ -109,7 +109,7 @@
 ## 6. EBV（Epstein-Barr virus）⭐⭐⭐
 
 - 無所不在；感染淋巴組織與唾腺；**唾液、口腔接觸、共用牙刷杯子** → 「**kissing disease**」。中年前 **90–95%** 都感染過；**潛伏在（記憶）B 細胞**。
-- **Infectious mononucleosis（傳染性單核球增多症）**：潛伏 30–50 天；**三聯徵：淋巴腺腫、脾腫大、滲出性咽炎**＋高燒、疲倦；扁桃腺偽膜、oral hairy leukoplakia；**給 ampicillin 會起疹**。
+- **Infectious mononucleosis（傳染性單核球增多症）**：潛伏 30–50 天；**三聯徵：淋巴腺腫、脾腫大（splenomegaly）、滲出性咽炎**＋高燒、疲倦；扁桃腺偽膜、oral hairy leukoplakia；**給 ampicillin 會起疹**。
 - **Downey cell（atypical lymphocyte）＝ 活化增生的 T 細胞**（不是 B 細胞）：細胞質更嗜鹼、有空泡，核呈卵形、腎形或分葉，邊緣被紅血球壓出鋸齒。⭐ 考古：❌「Downey cells 是被 EBV 永生化的 B 細胞」。
 - 致癌（EBV＋其他因子）：
   - **Burkitt's lymphoma**：B 細胞惡性腫瘤，**中非 4–8 歲兒童、下顎**，和瘧疾等慢性共感染有關。
@@ -144,7 +144,7 @@
 
 | 族群               | 表現                                                                                         |
 | ------------------ | -------------------------------------------------------------------------------------------- |
-| **先天（新生兒）** | 肝脾腫大、黃疸、出血點、**小頭畸形、腦內鈣化**、眼部發炎；存活者**失聰、視力障礙、智能缺陷** |
+| **先天（新生兒）** | 肝脾腫大（hepatosplenomegaly）、黃疸、出血點、**小頭畸形、腦內鈣化**、眼部發炎；存活者**失聰、視力障礙、智能缺陷** |
 | 周產期             | 多無症狀，或肺炎、類單核球增多症                                                             |
 | **AIDS**           | CMV mononucleosis、瀰漫性 CMV、**視網膜炎（retinitis）**                                     |
 | **移植**           | **肺炎**、肝炎、心肌炎、腦膜腦炎                                                             |
@@ -170,7 +170,7 @@
 | Varicella                | 5 歲男童接觸表弟 **14 天後**發燒、腹部斑丘疹，陸續 3–5 天新疹向外擴散                                     |
 | Zoster                   | 65 歲女性**胸椎皮節**帶狀水泡、劇痛                                                                       |
 | Infectious mononucleosis | 23 歲大學生倦怠、發燒、腺體腫、咽炎；**ampicillin 後出疹**；**heterophile Ab＋atypical lymphocyte**       |
-| Congenital CMV           | 新生兒**小頭、肝脾腫大、疹、腦內鈣化**；母親第三孕期有類 mono 症狀                                        |
+| Congenital CMV           | 新生兒**小頭、肝脾腫大（hepatosplenomegaly）、疹、腦內鈣化**；母親第三孕期有類 mono 症狀                                        |
 | Roseola（HHV-6）         | 4 歲孩童**高燒 3 天後突然退燒，兩天後**軀幹斑丘疹                                                         |
 | 新生兒 HSV（百十三共筆） | 臀位胎兒監視器 → 第 6 天臀部紅斑基底水泡、呼吸中止、癲癇；分離出 HSV；當年用 **Ara-A**，現用 acyclovir 等 |
 
