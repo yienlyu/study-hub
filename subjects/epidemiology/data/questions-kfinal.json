@@ -1461,7 +1461,7 @@
     "num": 28,
     "chapter": "measure-assoc",
     "type": "mcq",
-    "stem": "Kojima et al. (2018) conducted an adiponectin–cancer association study within the NISSIN Project, a cohort of elderly Japanese established from 1996 through 2005. The study identified 282 death cases from the base cohort, and from the same cohort they randomly selected 717 participants for comparison. After excluding prevalent cancer patients, they compared cases of all-cause death (n=269) and cancer death (n=149) with the random sub-cohort (n=697) during a mean follow-up of 10.8 years. What is the proper classification for this study?",
+    "stem": "（題組 28–29）Kojima et al. (2018) conducted an adiponectin–cancer association study within the NISSIN Project, a cohort of elderly Japanese established from 1996 through 2005. The study identified 282 death cases from the base cohort, and from the same cohort they randomly selected 717 participants for comparison. After excluding prevalent cancer patients, they compared cases of all-cause death (n=269) and cancer death (n=149) with the random sub-cohort (n=697) during a mean follow-up of 10.8 years. What is the proper classification for this study?",
     "options": [
       {
         "k": "A",
@@ -1483,6 +1483,36 @@
     "answer": ["C"],
     "explain": "從同一世代**隨機抽子世代（random sub-cohort）**當比較組，和追蹤中發生的死亡病例比 → **病例世代研究**（C）。同一個子世代可同時對照全死因與癌症死亡兩種病例。",
     "topics": ["研究設計辨認", "混合研究設計"],
+    "pattern": "選正確／單一概念題"
+  },
+  {
+    "id": "k108f-29",
+    "source": "108 期末考古",
+    "num": 29,
+    "chapter": "causation",
+    "type": "mcq",
+    "stem": "（題組 28–29）承上題（Kojima 2018 的 adiponectin（APN）與死亡研究）：In discussion, researchers referred to mechanism studies in literature, saying that \"In the low concentration range, APN might exert anti-cancer effect through anti-proliferative action as the concentration increases, whereas in the high concentration range, a higher level of APN might indicate resistance and compensatory up-regulation that eventually leads to an increased risk of death.\" Which one of the following guidelines did the researchers use to support that their finding is a causal association?",
+    "options": [
+      {
+        "k": "A",
+        "t": "Strength of the association"
+      },
+      {
+        "k": "B",
+        "t": "Replication of the findings"
+      },
+      {
+        "k": "C",
+        "t": "Consideration of alternate explanations"
+      },
+      {
+        "k": "D",
+        "t": "Biologic plausibility"
+      }
+    ],
+    "answer": ["D"],
+    "explain": "引用**機轉研究（mechanism studies）**解釋為什麼不同濃度有不同效果 → **生物合理性（biologic plausibility）**（D）。\n陷阱：句子裡有低濃度、高濃度，容易想到劑量反應，但選項沒有，而且重點是「用機轉解釋」。",
+    "topics": ["Hill 準則"],
     "pattern": "選正確／單一概念題"
   },
   {
@@ -2397,36 +2427,6 @@
     "topics": ["排除替代解釋", "範圍外補充"],
     "pattern": "選正確／單一概念題",
     "img": ["figures/questions/k108f-26.webp"]
-  },
-  {
-    "id": "k108f-29",
-    "source": "108 期末考古",
-    "num": 29,
-    "chapter": "causation",
-    "type": "mcq",
-    "stem": "（承第 28 題 Kojima 2018 的 adiponectin（APN）與死亡研究）In discussion, researchers referred to mechanism studies in literature, saying that \"In the low concentration range, APN might exert anti-cancer effect through anti-proliferative action as the concentration increases, whereas in the high concentration range, a higher level of APN might indicate resistance and compensatory up-regulation that eventually leads to an increased risk of death.\" Which one of the following guidelines did the researchers use to support that their finding is a causal association?",
-    "options": [
-      {
-        "k": "A",
-        "t": "Strength of the association"
-      },
-      {
-        "k": "B",
-        "t": "Replication of the findings"
-      },
-      {
-        "k": "C",
-        "t": "Consideration of alternate explanations"
-      },
-      {
-        "k": "D",
-        "t": "Biologic plausibility"
-      }
-    ],
-    "answer": ["D"],
-    "explain": "引用**機轉研究（mechanism studies）**解釋為什麼不同濃度有不同效果 → **生物合理性（biologic plausibility）**（D）。\n陷阱：句子裡有低濃度、高濃度，容易想到劑量反應，但選項沒有，而且重點是「用機轉解釋」。",
-    "topics": ["Hill 準則"],
-    "pattern": "選正確／單一概念題"
   },
   {
     "id": "k114f-23",
