@@ -1,0 +1,1102 @@
+[
+ {
+  "id": "sfb-01",
+  "source": "老師風格新題",
+  "chapter": "ch22n",
+  "type": "mcq",
+  "stem": "痛風病人服用 allopurinol 後，嘌呤代謝的最終產物主要是什麼？",
+  "options": [
+   {
+    "k": "A",
+    "t": "只有 hypoxanthine"
+   },
+   {
+    "k": "B",
+    "t": "只有 xanthine"
+   },
+   {
+    "k": "C",
+    "t": "Hypoxanthine 與 xanthine"
+   },
+   {
+    "k": "D",
+    "t": "Uric acid 與 allantoin"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "Allopurinol 被 **xanthine oxidase** 轉成 oxypurinol 後抑制該酵素，兩個反應都停：hypoxanthine ✗→ xanthine ✗→ uric acid。\n- **A** 的分解停在 **hypoxanthine**\n- **G** 的分解停在 **xanthine**（guanine 脫胺直接變 xanthine）\n老師課堂強調：「不是只有 xanthine，也不是只有 hypoxanthine」，兩個都有。📍 核苷酸章 痛風。\n\n🧑‍🏫 依**鄭嘉雄**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "尿酸與痛風",
+   "Allopurinol"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "鄭嘉雄"
+ },
+ {
+  "id": "sfb-02",
+  "source": "老師風格新題",
+  "chapter": "ch22n",
+  "type": "mcq",
+  "stem": "關於 IMP 轉變為 AMP 與 GMP，下列何者正確？",
+  "options": [
+   {
+    "k": "A",
+    "t": "兩條路徑都受 CTP 抑制"
+   },
+   {
+    "k": "B",
+    "t": "合成 AMP 需要 ATP，合成 GMP 需要 GTP，各自促進自己的生成"
+   },
+   {
+    "k": "C",
+    "t": "合成 AMP 需要 GTP，合成 GMP 需要 ATP，有助於兩者平衡"
+   },
+   {
+    "k": "D",
+    "t": "GMP 抑制 adenylosuccinate synthetase，AMP 抑制 IMP dehydrogenase"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "**互相幫忙**：GTP 多 → 推動 **AMP** 合成；ATP 多 → 推動 **GMP** 合成。\n回饋抑制是**自己抑制自己**那一支：AMP 抑制 adenylosuccinate synthetase、GMP 抑制 IMP dehydrogenase（(D) 對調）。CTP 抑制的是 pyrimidine 的 **ATCase**。老師：「這考試有考過」「把它記起來」。📍 核苷酸章 purine 回饋圖。\n\n🧑‍🏫 依**鄭嘉雄**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "Purine 合成與調控"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "鄭嘉雄"
+ },
+ {
+  "id": "sfb-03",
+  "source": "老師風格新題",
+  "chapter": "ch22n",
+  "type": "mcq",
+  "stem": "Glucose-6-phosphatase 缺乏（von Gierke disease）的病人常合併高尿酸血症。就核苷酸代謝而言，主要原因為何？",
+  "options": [
+   {
+    "k": "A",
+    "t": "G6P 堆積，經 pentose phosphate pathway 產生較多 ribose 5-phosphate，使 PRPP 與 de novo purine 合成增加"
+   },
+   {
+    "k": "B",
+    "t": "HGPRT 同時缺乏，salvage pathway 無法進行"
+   },
+   {
+    "k": "C",
+    "t": "Adenosine deaminase 活性下降，dATP 堆積"
+   },
+   {
+    "k": "D",
+    "t": "Glucose 6-phosphate 直接抑制 xanthine oxidase"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "G6P 出不去 → 走 **PPP** → **ribose-5-P ↑ → PRPP ↑ → purine de novo ↑ → uric acid ↑**。\n老師列的痛風三原因：①**HGPRT** 異常 ②**PRPP synthetase** 不受回饋抑制 ③**glucose-6-phosphatase** 缺乏，「考試常考」。(D) xanthine oxidase 被抑制時尿酸會**下降**；(C) 是 ADA 缺乏造成的免疫缺乏。📍 核苷酸章 尿酸過多的原因。\n\n🧑‍🏫 依**鄭嘉雄**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "尿酸與痛風"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "鄭嘉雄"
+ },
+ {
+  "id": "sfb-04",
+  "source": "老師風格新題",
+  "chapter": "ch22n",
+  "type": "mcq",
+  "stem": "有關 ribonucleotide reductase（RNR），下列敘述何者**錯誤**？",
+  "options": [
+   {
+    "k": "A",
+    "t": "受質是 ADP、GDP、CDP、UDP"
+   },
+   {
+    "k": "B",
+    "t": "ATP 結合在 activity site 時活化酵素"
+   },
+   {
+    "k": "C",
+    "t": "可以直接把 TDP 還原成 dTDP"
+   },
+   {
+    "k": "D",
+    "t": "dATP 結合在 activity site 時抑制酵素"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "RNR 的受質是**核糖核苷二磷酸（NDP）**：ADP、GDP、CDP、UDP，**沒有 TDP**。dTMP 要由 **dUMP** 經 **thymidylate synthase** 甲基化而來。\n開關記法：**ATP = 開、dATP = 關**。ADA 缺乏時 dATP 堆積，把 RNR 關掉，淋巴球就不能分裂 → SCID。📍 核苷酸章 RNR。\n\n🧑‍🏫 依**鄭嘉雄**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "Ribonucleotide reductase"
+  ],
+  "pattern": "選錯誤／否定題",
+  "teacher": "鄭嘉雄"
+ },
+ {
+  "id": "sfb-05",
+  "source": "老師風格新題",
+  "chapter": "ch22n",
+  "type": "mcq",
+  "stem": "關於人類 pyrimidine 的 de novo 合成，下列敘述何者正確？",
+  "options": [
+   {
+    "k": "A",
+    "t": "使用粒線體的 carbamoyl phosphate synthetase I，氮來自 NH₄⁺"
+   },
+   {
+    "k": "B",
+    "t": "使用細胞質的 carbamoyl phosphate synthetase II，氮來自 glutamine"
+   },
+   {
+    "k": "C",
+    "t": "需要 glycine 提供環上的碳與氮"
+   },
+   {
+    "k": "D",
+    "t": "先接上 PRPP，再一步一步把環組裝起來"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "| | CPS I | CPS II |\n|---|---|---|\n| 位置 | 粒線體 | **細胞質** |\n| 氮源 | NH₄⁺ | **glutamine** |\n| 路徑 | 尿素循環 | **pyrimidine** |\n\n(C) **glycine 只用在 purine**；pyrimidine 用 aspartate＋carbamoyl phosphate。(D) 說的是 **purine**：purine 在 PRPP 上組裝；pyrimidine **先做好環（orotate）再接 PRPP**。📍 核苷酸章 pyrimidine。\n\n🧑‍🏫 依**鄭嘉雄**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "Pyrimidine 合成"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "鄭嘉雄"
+ },
+ {
+  "id": "sfb-06",
+  "source": "老師風格新題",
+  "chapter": "ch12",
+  "type": "mcq",
+  "stem": "During prolonged epinephrine exposure, which of the following correctly describes the roles of βARK and β-arrestin?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Both are kinases that phosphorylate Gsα"
+   },
+   {
+    "k": "B",
+    "t": "β-arrestin phosphorylates the receptor; βARK binds and internalizes it"
+   },
+   {
+    "k": "C",
+    "t": "βARK hydrolyzes cAMP; β-arrestin hydrolyzes GTP"
+   },
+   {
+    "k": "D",
+    "t": "βARK phosphorylates the receptor; β-arrestin binds the phosphorylated receptor and blocks its coupling to the G protein"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "順序：Gβγ 帶 **βARK** 到膜上 → **磷酸化受體 C 端** → **β-arrestin 結合** → 擋住 G 蛋白、受體內吞 → **desensitization**。\n**βARK 是激酶，β-arrestin 不是酵素**。水解 cAMP 的是 PDE；水解 GTP 的是 Gα 自己。📍 訊息傳遞章 §3 關受體。\n\n🧑‍🏫 依**黃彥華**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "GPCR 去敏感"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "黃彥華"
+ },
+ {
+  "id": "sfb-07",
+  "source": "老師風格新題",
+  "chapter": "ch12",
+  "type": "mcq",
+  "stem": "Cholera toxin ADP-ribosylates Gsα and blocks its GTPase activity. What happens in intestinal epithelial cells?",
+  "options": [
+   {
+    "k": "A",
+    "t": "cAMP falls because Gsα cannot bind GTP"
+   },
+   {
+    "k": "B",
+    "t": "cGMP rises because phosphodiesterase is activated"
+   },
+   {
+    "k": "C",
+    "t": "IP₃ rises because phospholipase C is activated"
+   },
+   {
+    "k": "D",
+    "t": "cAMP remains high because Gsα stays in the GTP-bound state"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "GTPase 壞掉 → Gsα **關不掉**，一直是 GTP 型 → adenylyl cyclase 一直活化 → **cAMP 持續高** → 大量分泌水和離子 → 水瀉。\n考古的問法是「What happens when the GTPase activity of a G protein is blocked?」，換成霍亂毒素就是臨床版。Ras 突變致癌也是同一個道理。📍 訊息傳遞章 §3 怎麼關。\n\n🧑‍🏫 依**黃彥華**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "G 蛋白",
+   "cAMP"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "黃彥華"
+ },
+ {
+  "id": "sfb-08",
+  "source": "老師風格新題",
+  "chapter": "ch12",
+  "type": "mcq",
+  "stem": "Which drug–target pairing is CORRECT?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Mifepristone (RU486) – antagonist of the progesterone receptor"
+   },
+   {
+    "k": "B",
+    "t": "Tamoxifen – agonist of the progesterone receptor"
+   },
+   {
+    "k": "C",
+    "t": "Sildenafil – activator of soluble guanylyl cyclase"
+   },
+   {
+    "k": "D",
+    "t": "Isoproterenol – antagonist of the β-adrenergic receptor"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "- **RU486（mifepristone）**：**progesterone receptor 拮抗劑** → 子宮內膜不穩定。\n- **Tamoxifen**：**estrogen receptor** 拮抗（乳癌）。\n- **Sildenafil**：抑制 **cGMP PDE**；活化 soluble GC 的是 **NO**。\n- **Isoproterenol**：β 受體**致效劑（agonist）**。\n老師說 Tamoxifen 和 RU486「這兩個例子都要會」。📍 訊息傳遞章 固醇類荷爾蒙。\n\n🧑‍🏫 依**黃彥華**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "固醇類荷爾蒙",
+   "藥物"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "黃彥華"
+ },
+ {
+  "id": "sfb-09",
+  "source": "老師風格新題",
+  "chapter": "ch12",
+  "type": "mcq",
+  "stem": "After DNA double-strand breaks, which sequence leads to G1 arrest?",
+  "options": [
+   {
+    "k": "A",
+    "t": "p53 ↓ → p21 ↓ → CDK2 active → pRb phosphorylated"
+   },
+   {
+    "k": "B",
+    "t": "p53 ↑ → p21 ↑ → cyclin E–CDK2 inhibited → pRb keeps E2F bound"
+   },
+   {
+    "k": "C",
+    "t": "p53 ↑ → cyclin E ↑ → pRb phosphorylated → E2F released"
+   },
+   {
+    "k": "D",
+    "t": "p21 ↑ → E2F activated → DNA synthesis genes transcribed"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "DNA 受損 → ATM／ATR → **p53 ↑ → p21 ↑** → 抑制 **cyclin E–CDK2** → pRb 不能充分磷酸化 → **抓住 E2F** → 停在 G1。\n記法：**磷酸化的 pRb 是「鬆手」的 pRb**，放開 E2F 才能進 S 期。📍 訊息傳遞章 §10 pRb–E2F。\n\n🧑‍🏫 依**黃彥華**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "細胞週期",
+   "p53"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "黃彥華"
+ },
+ {
+  "id": "sfb-10",
+  "source": "老師風格新題",
+  "chapter": "ch12",
+  "type": "mcq",
+  "stem": "In apoptosis triggered by Fas ligand, which order is correct when the mitochondrial pathway is involved?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Cytochrome c → caspase-8 → Fas → caspase-9"
+   },
+   {
+    "k": "B",
+    "t": "Caspase-3 → caspase-9 → cytochrome c → caspase-8"
+   },
+   {
+    "k": "C",
+    "t": "Fas → caspase-9 → cytochrome c → caspase-8 → caspase-3"
+   },
+   {
+    "k": "D",
+    "t": "Fas → caspase-8 → cytochrome c release → caspase-9 → caspase-3"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "**Fas（CD95）→ death domain → caspase-8（起始）→ 粒線體放出 cytochrome c → caspase-9（起始）→ caspase-3、6、7（執行）**。\n老師給的關鍵字：「8、3、6、7、9」；題目也可能寫成 *programmed cell death*。📍 訊息傳遞章 Apoptosis。\n\n🧑‍🏫 依**黃彥華**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "Apoptosis"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "黃彥華"
+ },
+ {
+  "id": "sfb-11",
+  "source": "老師風格新題",
+  "chapter": "ch24",
+  "type": "mcq",
+  "stem": "A relaxed circular DNA of 4,200 bp (10.5 bp per turn) is underwound by 20 turns. What are its linking number (Lk) and superhelical density (σ)?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Lk = 400; σ = −0.05"
+   },
+   {
+    "k": "B",
+    "t": "Lk = 380; σ = −0.05"
+   },
+   {
+    "k": "C",
+    "t": "Lk = 420; σ = +0.05"
+   },
+   {
+    "k": "D",
+    "t": "Lk = 380; σ = +0.05"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "Lk₀ = 4,200 ÷ 10.5 = **400**；少轉 20 圈 → Lk = **380**；σ = (380 − 400) ÷ 400 = **−0.05**。\n**負號 = underwound = negative supercoil**。細胞內的 DNA 約 −0.05 到 −0.07，方便打開雙股。📍 Ch24 §3 超螺旋。\n\n🧑‍🏫 依**施純明**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "超螺旋",
+   "Linking number"
+  ],
+  "pattern": "計算題",
+  "teacher": "施純明"
+ },
+ {
+  "id": "sfb-12",
+  "source": "老師風格新題",
+  "chapter": "ch24",
+  "type": "mcq",
+  "stem": "下列有關組蛋白（histone）的敘述，何者正確？",
+  "options": [
+   {
+    "k": "A",
+    "t": "核心由 H1、H2A、H2B、H3 各兩個組成"
+   },
+   {
+    "k": "B",
+    "t": "富含 lysine 與 arginine，帶正電，可與 DNA 的磷酸根結合"
+   },
+   {
+    "k": "C",
+    "t": "原核生物用 nucleosome 包裝染色體"
+   },
+   {
+    "k": "D",
+    "t": "屬於酸性蛋白質，靠疏水作用結合 DNA"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "DNA 磷酸根帶**負電**，histone 富含 **Lys、Arg** 帶**正電**，是**鹼性蛋白質**。\n核心 octamer = **H2A、H2B、H3、H4 各兩個**；**H1 在外面**、結合 linker DNA（(A) 錯）。(C) nucleosome 是真核的構造。接到 Ch28：Lys 被**乙醯化**後正電消失 → DNA 鬆開 → 轉錄增加。📍 Ch24 §5。\n\n🧑‍🏫 依**施純明**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "Histone 與 nucleosome"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "施純明"
+ },
+ {
+  "id": "sfb-13",
+  "source": "老師風格新題",
+  "chapter": "ch25",
+  "type": "mcq",
+  "stem": "During initiation of *E. coli* DNA replication, which pairing of protein and function is CORRECT?",
+  "options": [
+   {
+    "k": "A",
+    "t": "DnaA – synthesizes the RNA primer"
+   },
+   {
+    "k": "B",
+    "t": "SSB – relieves positive supercoils ahead of the fork"
+   },
+   {
+    "k": "C",
+    "t": "DnaG – unwinds the double helix at the fork"
+   },
+   {
+    "k": "D",
+    "t": "DnaC – loads the DnaB helicase onto the unwound DNA"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "| 蛋白 | 功能 |\n|---|---|\n| **DnaA** | 辨識 oriC，打開 AT-rich 的 DUE |\n| **DnaC** | 像 cargo，把 DnaB **裝上去** |\n| **DnaB** | **helicase**，解開雙股 |\n| **DnaG** | **primase**，做 RNA primer |\n| SSB | 保護單股，防止再配對 |\n| **DNA gyrase** | 解除前方的正超螺旋 |\n\n老師：這幾個 Dna 各是什麼「都要知道」。📍 Ch25 §3。\n\n🧑‍🏫 依**施純明**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "DNA 複製起始"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "施純明"
+ },
+ {
+  "id": "sfb-14",
+  "source": "老師風格新題",
+  "chapter": "ch25",
+  "type": "mcq",
+  "stem": "The Klenow fragment of *E. coli* DNA polymerase I can carry out which of the following?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Nick translation"
+   },
+   {
+    "k": "B",
+    "t": "Removal of RNA primers"
+   },
+   {
+    "k": "C",
+    "t": "DNA synthesis with 3′→5′ proofreading"
+   },
+   {
+    "k": "D",
+    "t": "Sealing of nicks between Okazaki fragments"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "Klenow = Pol I 用蛋白酶切開後的**大片段**，保留 **polymerase ＋ 3′→5′ exo（校正）**，**少了 5′→3′ exo**。\n沒有 5′→3′ exo 就**不能去除 primer、不能做 nick translation**（(A)(B)）。封 nick 的是 **DNA ligase**。別和 **Okazaki fragment** 搞混：那是一段 **DNA**，Klenow 是一段**蛋白質**。📍 Ch25 §5。\n\n🧑‍🏫 依**施純明**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "DNA polymerase",
+   "Klenow fragment"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "施純明"
+ },
+ {
+  "id": "sfb-15",
+  "source": "老師風格新題",
+  "chapter": "ch25",
+  "type": "mcq",
+  "stem": "In *E. coli* methyl-directed mismatch repair, how is the newly synthesized strand recognized?",
+  "options": [
+   {
+    "k": "A",
+    "t": "It contains uracil instead of thymine"
+   },
+   {
+    "k": "B",
+    "t": "It carries a cyclobutane pyrimidine dimer"
+   },
+   {
+    "k": "C",
+    "t": "It is transiently unmethylated at GATC sequences"
+   },
+   {
+    "k": "D",
+    "t": "It is bound by photolyase"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "複製剛完成時，舊股的 **GATC** 已被 **Dam methylase** 甲基化，**新股還沒有** → **MutH** 在沒甲基化的那股切開，MutS、MutL 找錯配。\n補洞用的是 **DNA Pol III**（四種修復裡只有這個），**ligase** 接合。📍 Ch25 §11 修復四種。\n\n🧑‍🏫 依**施純明**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "DNA repair",
+   "Mismatch repair"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "施純明"
+ },
+ {
+  "id": "sfb-16",
+  "source": "老師風格新題",
+  "chapter": "ch25",
+  "type": "mcq",
+  "stem": "下列 DNA 修復機制與酵素的配對，何者正確？",
+  "options": [
+   {
+    "k": "A",
+    "t": "Base-excision repair：DNA glycosylase 切除受損鹼基，形成 AP site"
+   },
+   {
+    "k": "B",
+    "t": "Nucleotide-excision repair：photolyase 直接打開嘧啶雙體"
+   },
+   {
+    "k": "C",
+    "t": "Mismatch repair：UvrA、UvrB、UvrC 切下一段寡核苷酸"
+   },
+   {
+    "k": "D",
+    "t": "Direct repair：MutS、MutL、MutH 辨識錯誤配對"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "- **Base-excision**：**glycosylase** → **AP site** → AP endonuclease → Pol I、ligase。\n- **Nucleotide-excision**：**UvrABC** 切下一段。\n- **Mismatch**：**MutS、MutL、MutH**。\n- **Direct**：**photolyase**，**不需要 ligase**；**人類沒有** photolyase。\n其他三項的酵素都互換了。老師：修復「偏記憶但國考常考」。📍 Ch25 §11。\n\n🧑‍🏫 依**施純明**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "DNA repair"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "施純明"
+ },
+ {
+  "id": "sfb-17",
+  "source": "老師風格新題",
+  "chapter": "ch25",
+  "type": "mcq",
+  "stem": "DnaA binds DNA through a helix-turn-helix motif. Which pair of amino acids is most often found in such turns?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Lysine and arginine"
+   },
+   {
+    "k": "B",
+    "t": "Leucine and valine"
+   },
+   {
+    "k": "C",
+    "t": "Glutamate and aspartate"
+   },
+   {
+    "k": "D",
+    "t": "Glycine and proline"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "**造成 turn 的胺基酸：glycine（最小、最靈活）和 proline（環狀、本身就有彎折）**。老師課堂現場問過。\nLys、Arg 帶正電，負責**接觸 DNA**；Leu 每隔 7 個出現一次是 **leucine zipper**。📍 Ch25 §3、Ch28 DNA-binding motif。\n\n🧑‍🏫 依**施純明**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "DNA-binding motif"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "施純明"
+ },
+ {
+  "id": "sfb-18",
+  "source": "老師風格新題",
+  "chapter": "ch26",
+  "type": "mcq",
+  "stem": "The template strand of a gene segment is 5′-GAATGCCAT-3′. What is the sequence of the transcribed mRNA?",
+  "options": [
+   {
+    "k": "A",
+    "t": "5′-AUGGCAUUC-3′"
+   },
+   {
+    "k": "B",
+    "t": "5′-GAAUGCCAU-3′"
+   },
+   {
+    "k": "C",
+    "t": "5′-CUUACGGUA-3′"
+   },
+   {
+    "k": "D",
+    "t": "5′-ATGGCATTC-3′"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "模板股從 **3′ 讀到 5′**，mRNA 從 5′ 長到 3′：\n\n模板 3′-TACCGTAAG-5′\nmRNA 5′-**AUGGCAUUC**-3′\n\n(B) 把題目給的股當成 **coding strand**，直接 T 換 U。(C) 有互補但**方向寫反**。(D) 是 coding strand 的 **DNA** 序列（有 T）。先看題目給的是 template 還是 coding，再看 5′、3′ 寫在哪一端。📍 Ch26 §1。\n\n🧑‍🏫 依**施純明**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "模板股與編碼股"
+  ],
+  "pattern": "計算題",
+  "teacher": "施純明"
+ },
+ {
+  "id": "sfb-19",
+  "source": "老師風格新題",
+  "chapter": "ch26",
+  "type": "mcq",
+  "stem": "Which statement about the C-terminal domain (CTD) of eukaryotic RNA polymerase II is CORRECT?",
+  "options": [
+   {
+    "k": "A",
+    "t": "It is also present in E. coli RNA polymerase"
+   },
+   {
+    "k": "B",
+    "t": "Its phosphorylation, in part by TFIIH, accompanies the transition from initiation to elongation"
+   },
+   {
+    "k": "C",
+    "t": "It recognizes the −10 sequence of the promoter"
+   },
+   {
+    "k": "D",
+    "t": "It is phosphorylated before the pre-initiation complex can assemble"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "CTD **未磷酸化 → initiation**；**磷酸化 → 進入 elongation**；終止後去磷酸化、重新使用。**TFIIH** 同時有 **helicase** 和 **CTD kinase** 活性。\nCTD **只有真核 Pol II 有**，老師稱為「重點中的重點」。−10 是原核 promoter，由 **σ factor** 辨識。📍 Ch26 §4。\n\n🧑‍🏫 依**施純明**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "CTD 磷酸化",
+   "真核轉錄"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "施純明"
+ },
+ {
+  "id": "sfb-20",
+  "source": "老師風格新題",
+  "chapter": "ch26",
+  "type": "mcq",
+  "stem": "A patient develops liver failure after eating *Amanita phalloides* mushrooms. The toxin responsible primarily inhibits:",
+  "options": [
+   {
+    "k": "A",
+    "t": "Eukaryotic RNA polymerase II"
+   },
+   {
+    "k": "B",
+    "t": "Bacterial RNA polymerase β subunit"
+   },
+   {
+    "k": "C",
+    "t": "Both bacterial and eukaryotic transcription by intercalating into DNA"
+   },
+   {
+    "k": "D",
+    "t": "Reverse transcriptase"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "毒蕈 → **α-amanitin** → 抑制**真核 Pol II**（高濃度也抑制 Pol III）→ mRNA 做不出來。\n(B) 是 **rifampin**；(C) 是 **actinomycin D**，原核、真核都抑制。老師：「唯一只抑制真核、不抑制原核的就是 α-amanitin，這個比較常考」。📍 Ch26 §4 藥物表。\n\n🧑‍🏫 依**施純明**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "轉錄抑制劑"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "施純明"
+ },
+ {
+  "id": "sfb-21",
+  "source": "老師風格新題",
+  "chapter": "ch26",
+  "type": "mcq",
+  "stem": "有關 spliceosome 與 intron 剪接，下列敘述何者**錯誤**？",
+  "options": [
+   {
+    "k": "A",
+    "t": "Branch point 的 adenosine 以 2′-OH 攻擊 5′ splice site"
+   },
+   {
+    "k": "B",
+    "t": "Intron 5′ 端多為 GU、3′ 端多為 AG"
+   },
+   {
+    "k": "C",
+    "t": "Spliceosome 含有 U1、U2、U3、U4、U5 五種 snRNA"
+   },
+   {
+    "k": "D",
+    "t": "反應中會形成 lariat 構造"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "Spliceosome 的 snRNA 是 **U1、U2、U4、U5、U6，沒有 U3**（老師強調兩次）。\nBranch point A 的 **2′-OH** 攻擊 5′ splice site，形成 **2′,5′-磷酸二酯鍵**的 **lariat**；group II intron 也會形成 lariat，**group I 不會**（用 guanosine 的 3′-OH）。📍 Ch26 §5。\n\n🧑‍🏫 依**施純明**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "Spliceosome",
+   "snRNA"
+  ],
+  "pattern": "選錯誤／否定題",
+  "teacher": "施純明"
+ },
+ {
+  "id": "sfb-22",
+  "source": "老師風格新題",
+  "chapter": "ch26",
+  "type": "mcq",
+  "stem": "Which statement about retroviral reverse transcription is CORRECT?",
+  "options": [
+   {
+    "k": "A",
+    "t": "A host tRNA serves as the primer, and the viral RNA serves as the template"
+   },
+   {
+    "k": "B",
+    "t": "The enzyme has 3′→5′ exonuclease activity, so its error rate is very low"
+   },
+   {
+    "k": "C",
+    "t": "A host tRNA serves as the template"
+   },
+   {
+    "k": "D",
+    "t": "Reverse transcriptase contains only RNA-dependent DNA polymerase activity"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "**模板 = 病毒 RNA，引子 = 宿主 tRNA**（老師口頭說過「tRNA 當模板」，slides 標的是 **tRNA primer**，以 slides 為準）。\n反轉錄酶一條 polypeptide 有**三種活性**：RNA-dependent DNA polymerase、**RNase H**、DNA-dependent DNA polymerase。**沒有 3′→5′ 校正** → 錯誤率高 → 突變快、容易抗藥。📍 Ch26 §6。\n\n🧑‍🏫 依**施純明**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "反轉錄酶"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "施純明"
+ },
+ {
+  "id": "sfb-23",
+  "source": "老師風格新題",
+  "chapter": "ch27",
+  "type": "mcq",
+  "stem": "細菌轉譯時，下列哪一個 aminoacyl-tRNA 是直接進入核糖體的 P site，不經過 A site？",
+  "options": [
+   {
+    "k": "A",
+    "t": "所有的 aminoacyl-tRNA"
+   },
+   {
+    "k": "B",
+    "t": "第二個胺基酸的 tRNA"
+   },
+   {
+    "k": "C",
+    "t": "最後一個胺基酸的 tRNA"
+   },
+   {
+    "k": "D",
+    "t": "第一個 fMet-tRNA"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "**起始的 fMet-tRNA 由 IF2–GTP 帶到 P site，是唯一的例外**；之後每一個都由 **EF-Tu–GTP** 帶進 **A site**。\n順序：A（進來）→ P（帶著胜肽鏈）→ E（離開）。老師：以前國考常考，「最近這兩三年又進入國考的題庫」。📍 Ch27 §6。\n\n🧑‍🏫 依**施純明**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "轉譯起始"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "施純明"
+ },
+ {
+  "id": "sfb-24",
+  "source": "老師風格新題",
+  "chapter": "ch27",
+  "type": "mcq",
+  "stem": "How many high-energy phosphate bonds are used to synthesize a 101-residue polypeptide (counting the initiating fMet) in *E. coli*, including amino-acid activation, initiation, elongation and termination?",
+  "options": [
+   {
+    "k": "A",
+    "t": "202"
+   },
+   {
+    "k": "B",
+    "t": "302"
+   },
+   {
+    "k": "C",
+    "t": "404"
+   },
+   {
+    "k": "D",
+    "t": "505"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "- **活化**：101 × 2 = **202**（ATP → AMP ＋ PPi，算 2 個）\n- **Initiation**：**1** GTP\n- **Elongation**：**100** 個 peptide bond × 2 GTP = **200**\n- **Termination**：**1** GTP\n\n合計 202 + 1 + 200 + 1 = **404**。\n注意胜肽鍵是 **n − 1** 個。若題目寫「不含活化」就是 202（(A)）。先看清楚 fMet 有沒有算在內。📍 Ch27 §9。\n\n🧑‍🏫 依**施純明**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "轉譯能量"
+  ],
+  "pattern": "計算題",
+  "teacher": "施純明"
+ },
+ {
+  "id": "sfb-25",
+  "source": "老師風格新題",
+  "chapter": "ch27",
+  "type": "mcq",
+  "stem": "During translation elongation in bacteria, translocation of the ribosome by one codon toward the 3′ end of the mRNA requires:",
+  "options": [
+   {
+    "k": "A",
+    "t": "EF-Tu and GTP"
+   },
+   {
+    "k": "B",
+    "t": "RF1 and GTP"
+   },
+   {
+    "k": "C",
+    "t": "Peptidyl transferase and ATP"
+   },
+   {
+    "k": "D",
+    "t": "EF-G and GTP"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "| 步驟 | 因子 | 能量 |\n|---|---|---|\n| tRNA 進 A site | **EF-Tu**（EF-Ts 換 GTP） | 1 GTP |\n| 形成 peptide bond | **23S rRNA**（ribozyme） | 不另外用 |\n| **Translocation** | **EF-G** | 1 GTP |\n\nRF1 認 stop codon。📍 Ch27 §7。\n\n🧑‍🏫 依**施純明**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "轉譯延長"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "施純明"
+ },
+ {
+  "id": "sfb-26",
+  "source": "老師風格新題",
+  "chapter": "ch27",
+  "type": "mcq",
+  "stem": "Which pairing of protein destination and targeting component is CORRECT?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Nucleus – NLS recognized by importin, with cargo released by Ran-GTP"
+   },
+   {
+    "k": "B",
+    "t": "Endoplasmic reticulum – importin α/β"
+   },
+   {
+    "k": "C",
+    "t": "Proteasome – nuclear localization sequence (NLS)"
+   },
+   {
+    "k": "D",
+    "t": "Nucleus – signal recognition particle (SRP)"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "- **細胞核**：**NLS** → **importin α/β** → 核內 **Ran-GTP** 讓 importin 放開貨物。\n- **ER（分泌蛋白）**：N 端 **signal sequence** → **SRP** → ER 上的受體；進去後由 signal peptidase 切掉。\n- **Proteasome**：靠 **ubiquitin** 標記。📍 Ch27 §11。\n\n🧑‍🏫 依**施純明**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "蛋白質定位"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "施純明"
+ },
+ {
+  "id": "sfb-27",
+  "source": "老師風格新題",
+  "chapter": "ch27",
+  "type": "mcq",
+  "stem": "在 ubiquitin–proteasome 系統中，把 ubiquitin 轉接到目標蛋白、主要決定受質專一性的是：",
+  "options": [
+   {
+    "k": "A",
+    "t": "E1 activating enzyme"
+   },
+   {
+    "k": "B",
+    "t": "E3 ligase"
+   },
+   {
+    "k": "C",
+    "t": "E2 conjugating enzyme"
+   },
+   {
+    "k": "D",
+    "t": "26S proteasome"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "**E1 活化（用 ATP）→ E2 接手 → E3 ligase 辨識目標蛋白並接上** → 送到 proteasome 分解。E3 種類最多，負責**認受質**。\n接到 Ch12：cyclin 也是被 ubiquitin 標記後分解。另外記 N 端規則：**Met、Ala、Gly、Ser 等穩定（> 20 小時）；Arg 最不穩定（約 2 分鐘）**。📍 Ch27 §12。\n\n🧑‍🏫 依**施純明**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "Ubiquitin",
+   "蛋白質降解"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "施純明"
+ },
+ {
+  "id": "sfb-28",
+  "source": "老師風格新題",
+  "chapter": "ch28",
+  "type": "mcq",
+  "stem": "*E. coli* is grown in medium containing neither glucose nor lactose. Which describes the lac operon?",
+  "options": [
+   {
+    "k": "A",
+    "t": "CRP–cAMP is bound, but the repressor remains on the operator: essentially no transcription"
+   },
+   {
+    "k": "B",
+    "t": "CRP–cAMP is bound and the repressor is off: high transcription"
+   },
+   {
+    "k": "C",
+    "t": "CRP–cAMP is not bound and the repressor is off: low transcription"
+   },
+   {
+    "k": "D",
+    "t": "CRP–cAMP is not bound and the repressor is on: no transcription"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "分成兩個開關：\n1. **沒有 glucose** → cAMP ↑ → CRP–cAMP **接上**。\n2. **沒有 lactose** → 沒有 allolactose → repressor **還在 operator** → 開不了。\n\n(B) 是**無 glucose、有 lactose**；(C) 是**兩種都有**；(D) 是**有 glucose、無 lactose**，結果一樣不轉錄，但 CRP 沒接上。老師 slides 寫 *Lactose plays the pivotal key role*。📍 Ch28 §3 四種組合。\n\n🧑‍🏫 依**施純明**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "Lac operon"
+  ],
+  "pattern": "判讀題",
+  "teacher": "施純明"
+ },
+ {
+  "id": "sfb-29",
+  "source": "老師風格新題",
+  "chapter": "ch28",
+  "type": "mcq",
+  "stem": "When tryptophan is scarce, which event allows transcription of the trp operon to continue past the leader region?",
+  "options": [
+   {
+    "k": "A",
+    "t": "The ribosome quickly covers region 2, and regions 3 and 4 pair"
+   },
+   {
+    "k": "B",
+    "t": "The ribosome stalls at the Trp codons in region 1, and regions 2 and 3 pair"
+   },
+   {
+    "k": "C",
+    "t": "Tryptophan binds the trp repressor, which leaves the operator"
+   },
+   {
+    "k": "D",
+    "t": "Charged Trp-tRNA binds directly to RNA polymerase"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "**Trp 少 → Trp-tRNA 不夠 → 核糖體卡在第 1 段的兩個 Trp codon → 2:3 配對 → 不形成終止結構 → 繼續轉錄**。\nTrp 多時核糖體很快通過、蓋住第 2 段 → **3:4 配對**（GC-rich hairpin ＋ U 串）= attenuator → 提早終止（(A)）。(C) 相反：Trp 是 **corepressor**，接上後 repressor 才**抓住** operator。📍 Ch28 §4。\n\n🧑‍🏫 依**施純明**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "Trp operon",
+   "Attenuation"
+  ],
+  "pattern": "判讀題",
+  "teacher": "施純明"
+ },
+ {
+  "id": "sfb-30",
+  "source": "老師風格新題",
+  "chapter": "ch28",
+  "type": "mcq",
+  "stem": "In the *E. coli* SOS response, the role of RecA bound to single-stranded DNA is to:",
+  "options": [
+   {
+    "k": "A",
+    "t": "Bind the SOS box and repress repair genes"
+   },
+   {
+    "k": "B",
+    "t": "Methylate GATC sequences"
+   },
+   {
+    "k": "C",
+    "t": "Synthesize ppGpp"
+   },
+   {
+    "k": "D",
+    "t": "Stimulate autocleavage of the LexA repressor"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "DNA 受損 → 出現單股 DNA → **RecA** 結合而活化 → 促進 **LexA 自我切割** → SOS 基因打開。\n**切 LexA 的是 LexA 自己**，RecA 只是促進。(A) 是 LexA 平常的工作；(C) ppGpp 是 **RelA** 在**胺基酸缺乏**時合成（stringent response），抑制 **rRNA** 合成。📍 Ch28 §5–6。\n\n🧑‍🏫 依**施純明**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "SOS response"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "施純明"
+ },
+ {
+  "id": "sfb-31",
+  "source": "老師風格新題",
+  "chapter": "ch28",
+  "type": "mcq",
+  "stem": "下列哪一種變化最可能使真核基因的轉錄**增加**？",
+  "options": [
+   {
+    "k": "A",
+    "t": "啟動子的 CpG island 甲基化"
+   },
+   {
+    "k": "B",
+    "t": "HDAC 活性增加"
+   },
+   {
+    "k": "C",
+    "t": "HAT 將組蛋白尾端的 lysine 乙醯化"
+   },
+   {
+    "k": "D",
+    "t": "組蛋白 lysine 的正電荷增加"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "**乙醯化開、DNA 甲基化關。** HAT 加上乙醯基 → Lys **正電消失** → DNA 鬆開（open chromatin）→ 轉錄 ↑。\n(B) HDAC 拿掉乙醯基 → 正電恢復（(D)）→ 纏緊 → 轉錄 ↓；(A) CpG 甲基化 → gene silencing。slides p.35、p.37 都標「國考題 see Zuvio」。📍 Ch28 §7。\n\n🧑‍🏫 依**施純明**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "組蛋白乙醯化",
+   "DNA 甲基化"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "施純明"
+ },
+ {
+  "id": "sfb-32",
+  "source": "老師風格新題",
+  "chapter": "ch28",
+  "type": "mcq",
+  "stem": "In RNA interference triggered by siRNA, which sequence of events is CORRECT?",
+  "options": [
+   {
+    "k": "A",
+    "t": "RISC cuts the dsRNA into 21–25-nt pieces; Dicer then cleaves the target mRNA"
+   },
+   {
+    "k": "B",
+    "t": "Dicer cuts the dsRNA into 21–25-nt pieces; one strand guides RISC, and Ago2 cleaves the complementary mRNA"
+   },
+   {
+    "k": "C",
+    "t": "siRNA binds the promoter and blocks RNA polymerase II"
+   },
+   {
+    "k": "D",
+    "t": "siRNA is translated into a protein that degrades the mRNA"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "**Dicer 切雙股 RNA → RISC 留下一股當嚮導 → Ago2 切斷 mRNA**。(A) 把 Dicer 和 RISC 對調。\n\n| | siRNA | miRNA |\n|---|---|---|\n| 配對 | **完全互補** | 通常不完全 |\n| 結果 | **切斷 mRNA** | 主要**抑制轉譯** |\n\n📍 Ch28 §7 RNAi。\n\n🧑‍🏫 依**施純明**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "RNAi"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "施純明"
+ }
+]

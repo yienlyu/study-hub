@@ -1,0 +1,1136 @@
+[
+ {
+  "id": "sfp-01",
+  "source": "老師風格新題",
+  "chapter": "cestodes-pseudo",
+  "type": "mcq",
+  "stem": "關於假葉目（Pseudophyllidea）與圓葉目（Cyclophyllidea）絛蟲的比較，下列何者正確？",
+  "options": [
+   {
+    "k": "A",
+    "t": "假葉目的 scolex 有 4 個 suckers；圓葉目有 2 條 bothria"
+   },
+   {
+    "k": "B",
+    "t": "假葉目的蟲卵排出時已含 oncosphere；圓葉目的蟲卵排出時未胚胎化"
+   },
+   {
+    "k": "C",
+    "t": "假葉目沒有 uterine pore；圓葉目有 uterine pore"
+   },
+   {
+    "k": "D",
+    "t": "假葉目的蟲卵有 operculum；圓葉目的蟲卵沒有 operculum"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "| | 假葉目 | 圓葉目 |\n|---|---|---|\n| Scolex | **2 條 bothria** | **4 個 suckers** |\n| Uterine pore | **有**，持續排卵 | **沒有**，靠節片脫落、破裂 |\n| 蟲卵 | **有 operculum**、未胚胎化 | 無 operculum、已含 **oncosphere** |\n\n其他三個選項都把兩邊對調了，這是最常見的出題手法。📍 絛蟲 I 章 兩目比較。\n\n🧑‍🏫 依**范家堃**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "假葉目 vs 圓葉目"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "范家堃"
+ },
+ {
+  "id": "sfp-02",
+  "source": "老師風格新題",
+  "chapter": "cestodes-pseudo",
+  "type": "mcq",
+  "stem": "Regarding the role of humans in the life cycles of *Diphyllobothrium latum* and *Spirometra mansoni*, which statement is correct?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Humans are the definitive host of D. latum, but the second intermediate or paratenic host of Spirometra mansoni"
+   },
+   {
+    "k": "B",
+    "t": "Humans are the first intermediate host of Spirometra mansoni"
+   },
+   {
+    "k": "C",
+    "t": "Humans are the definitive host of both species"
+   },
+   {
+    "k": "D",
+    "t": "Humans are the paratenic host of D. latum, but the definitive host of Spirometra mansoni"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "- ***D. latum***：人吃生魚（plerocercoid）→ 小腸長成**成蟲** → 人是**最終宿主**。\n- ***Spirometra mansoni***：成蟲在**狗、貓**；人體內只有幼蟲。喝到含 procercoid 劍水蚤的水 → 人當**第二中間宿主**；生食或敷貼蛙、蛇（plerocercoid）→ 人當**保幼宿主（paratenic host）**。\n第一中間宿主兩種都是**劍水蚤（copepod）**。📍 絛蟲 I 章 人是保幼宿主的整理。\n\n🧑‍🏫 依**范家堃**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "曼氏裂頭絛蟲",
+   "廣節裂頭絛蟲",
+   "宿主"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "范家堃"
+ },
+ {
+  "id": "sfp-03",
+  "source": "老師風格新題",
+  "chapter": "cestodes-pseudo",
+  "type": "mcq",
+  "stem": "一名 58 歲病人因眼睛紅腫，依偏方將生蛙肉敷在眼皮上。兩週後眼皮出現會移動的腫塊，切開取出一條約 3 cm、白色、沒有體腔的長條狀蟲體。下列敘述何者正確？",
+  "options": [
+   {
+    "k": "A",
+    "t": "取出的是 cysticercus，病人應該吃過未煮熟的豬肉"
+   },
+   {
+    "k": "B",
+    "t": "取出的是成蟲，應檢查糞便中的蟲卵以確定診斷"
+   },
+   {
+    "k": "C",
+    "t": "取出的是 plerocercoid，手術完整取出是較佳的治療"
+   },
+   {
+    "k": "D",
+    "t": "此蟲會在人的小腸發育為成蟲，造成巨球性貧血"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "生蛙肉敷眼 → 眼裂頭蚴症（ocular **sparganosis**），蟲體是 *Spirometra mansoni* 的 **plerocercoid（sparganum）**；**手術取出**效果比藥物好，取出蟲體也就確定診斷。\n(B) 人體內不會長成成蟲，**糞便找不到蟲卵**。(A) cysticercus 是小囊泡，不是長條狀。(D) 惡性貧血是 *D. latum*。📍 絛蟲 I 章 曼氏裂頭絛蟲。\n\n🧑‍🏫 依**范家堃**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "裂頭蚴症",
+   "治療"
+  ],
+  "pattern": "臨床情境題",
+  "teacher": "范家堃"
+ },
+ {
+  "id": "sfp-04",
+  "source": "老師風格新題",
+  "chapter": "cestodes-pseudo",
+  "type": "mcq",
+  "stem": "絛蟲病人服藥後排出長達 2 公尺的 strobila，醫師仍要求檢查糞便中有沒有 scolex，最主要的理由是什麼？",
+  "options": [
+   {
+    "k": "A",
+    "t": "若 scolex 與 neck 留在腸道，neck 的生發細胞會再長出新的 proglottids"
+   },
+   {
+    "k": "B",
+    "t": "Scolex 含有大量蟲卵，會造成 autoinfection"
+   },
+   {
+    "k": "C",
+    "t": "只有 scolex 的型態可以分辨蟲種"
+   },
+   {
+    "k": "D",
+    "t": "Scolex 含有消化道，留下來會造成 malabsorption"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "節片由**頸部（neck）的生發細胞**不斷產生，頭頸沒排出就會再長回來，所以治療要確認**頭節排出**。\n(D) 絛蟲**沒有口和消化道**，靠 tegument（microtriches）吸收養分。(B) 蟲卵在**受孕節片**。(C) 蟲卵、受孕節片也能幫助鑑別。📍 絛蟲 I 章 總論。\n\n🧑‍🏫 依**范家堃**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "絛蟲構造",
+   "治療"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "范家堃"
+ },
+ {
+  "id": "sfp-05",
+  "source": "老師風格新題",
+  "chapter": "cestodes-cyclo",
+  "type": "mcq",
+  "stem": "An indigenous villager in the mountains of Taiwan passes motile proglottids. The patient never eats beef but often eats raw wild-boar liver. *Taenia* eggs are found in the stool. Which is the most likely parasite?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Taenia saginata"
+   },
+   {
+    "k": "B",
+    "t": "Echinococcus multilocularis"
+   },
+   {
+    "k": "C",
+    "t": "Taenia asiatica"
+   },
+   {
+    "k": "D",
+    "t": "Dipylidium caninum"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "原住民＋**生食山豬內臟**＋ *Taenia* 卵 → ***T. asiatica***。老師講過它的發現故事：病人不吃生牛肉，生活史兜不起來，最後用 PCR 證實是另一種。\n*T. saginata* 的中間宿主是**牛**；*Echinococcus* 在人體是**幼蟲包囊**，糞便找不到蟲卵；*D. caninum* 是誤食**跳蚤**，蟲卵成**卵囊包（egg packet）**。\n三種 *Taenia* 的蟲卵長得一樣，要靠病史、受孕節片或 PCR。📍 絛蟲 II 章 §3。\n\n🧑‍🏫 依**莊定武**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "亞洲絛蟲"
+  ],
+  "pattern": "臨床情境題",
+  "teacher": "莊定武"
+ },
+ {
+  "id": "sfp-06",
+  "source": "老師風格新題",
+  "chapter": "cestodes-cyclo",
+  "type": "mcq",
+  "stem": "Which statement comparing cystic echinococcosis (*Echinococcus granulosus*) and alveolar echinococcosis (*E. multilocularis*) is FALSE?",
+  "options": [
+   {
+    "k": "A",
+    "t": "The typical definitive hosts are dogs for E. granulosus and foxes for E. multilocularis"
+   },
+   {
+    "k": "B",
+    "t": "The liver is the organ most often involved in both diseases"
+   },
+   {
+    "k": "C",
+    "t": "PAIR is the treatment of choice for alveolar lesions because they are large single cysts"
+   },
+   {
+    "k": "D",
+    "t": "Alveolar lesions infiltrate without a complete fibrous capsule and may mimic liver cancer"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "**PAIR 用在單房包囊（*E. granulosus*）**。*E. multilocularis* 是無數蜂窩狀小囊，抽不出來，**不能用 PAIR**，要根治性切除，加上長期 albendazole。\n其他三項正確：狗 vs 狐狸；兩者都以**肝**最多；泡球蚴**沒有完整包膜**、浸潤生長，容易誤認為**肝癌**。📍 絛蟲 II 章 *Echinococcus* 比較表。\n\n🧑‍🏫 依**莊定武**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "包生絛蟲",
+   "多胞絛蟲"
+  ],
+  "pattern": "選錯誤／否定題",
+  "teacher": "莊定武"
+ },
+ {
+  "id": "sfp-07",
+  "source": "老師風格新題",
+  "chapter": "protozoa-lumen",
+  "type": "mcq",
+  "stem": "Which statement about free-living amoebae is FALSE?",
+  "options": [
+   {
+    "k": "A",
+    "t": "In PAM caused by Naegleria fowleri, both cysts and trophozoites are commonly seen in brain tissue"
+   },
+   {
+    "k": "B",
+    "t": "Naegleria fowleri usually infects healthy young people after exposure to warm fresh water"
+   },
+   {
+    "k": "C",
+    "t": "Granulomatous amebic encephalitis occurs mainly in immunocompromised patients"
+   },
+   {
+    "k": "D",
+    "t": "Contact-lens wearers are at increased risk of Acanthamoeba keratitis"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "***Naegleria* 在組織裡只看得到活動體（trophozoite）**，看不到囊體；組織中活動體和囊體**都看得到**的是 ***Acanthamoeba* 和 *Balamuthia***（GAE）。\n\n| | PAM（*Naegleria*） | GAE（*Acanthamoeba*、*Balamuthia*） |\n|---|---|---|\n| 宿主 | 健康年輕人、戲水 | 免疫低下 |\n| 途徑 | 鼻腔 → 嗅神經 | 肺、傷口 → 血流 |\n| 病程 | 7–10 天死亡 | 較慢 |\n\n📍 腸腔道原蟲章 自由生活阿米巴。\n\n🧑‍🏫 依**莊定武**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "自由生活阿米巴"
+  ],
+  "pattern": "選錯誤／否定題",
+  "teacher": "莊定武"
+ },
+ {
+  "id": "sfp-08",
+  "source": "老師風格新題",
+  "chapter": "protozoa-lumen",
+  "type": "mcq",
+  "stem": "A migrant worker has fever and right upper-quadrant pain. Ultrasound shows a single abscess in the right lobe of the liver, and aspiration yields odorless, reddish-brown \"anchovy paste\" material. Which statement is correct?",
+  "options": [
+   {
+    "k": "A",
+    "t": "A luminal agent alone is sufficient treatment"
+   },
+   {
+    "k": "B",
+    "t": "Quadrinucleate cysts are abundant in the center of the abscess"
+   },
+   {
+    "k": "C",
+    "t": "The patient acquired the infection by swallowing trophozoites"
+   },
+   {
+    "k": "D",
+    "t": "Trophozoites are most likely to be found at the edge of the abscess"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "阿米巴肝膿瘍：中央是壞死組織，**活動體在膿瘍邊緣**；組織裡沒有囊體（(B) 錯）。\n(C) 感染期是**成熟四核囊體**，活動體會被胃酸殺死。(A) 要用 **metronidazole**（組織）**加上** paromomycin 等**腸腔劑**（殺囊體）。多數單純膿瘍用藥就會好；72 小時沒改善、太大或在**左葉**才考慮抽吸。📍 腸腔道原蟲章 痢疾阿米巴。\n\n🧑‍🏫 依**莊定武**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "痢疾阿米巴",
+   "肝膿瘍"
+  ],
+  "pattern": "臨床情境題",
+  "teacher": "莊定武"
+ },
+ {
+  "id": "sfp-09",
+  "source": "老師風格新題",
+  "chapter": "protozoa-blood",
+  "type": "mcq",
+  "stem": "Which morphological forms are found in the life cycle of *Trypanosoma brucei*?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Amastigote and promastigote"
+   },
+   {
+    "k": "B",
+    "t": "Amastigote and trypomastigote"
+   },
+   {
+    "k": "C",
+    "t": "Promastigote and epimastigote"
+   },
+   {
+    "k": "D",
+    "t": "Epimastigote and trypomastigote"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "- ***T. brucei***：人體血中 **trypomastigote**；采采蠅體內 trypomastigote 與 **epimastigote**。它**不進細胞**，所以**沒有 amastigote**。\n- ***T. cruzi***：amastigote（細胞內）＋ trypomastigote ＋ epimastigote。\n- ***Leishmania***：amastigote（巨噬細胞內）＋ promastigote（白蛉）。\n老師：四種形態什麼時候出現「是考試很重要的地方」，而且「不是每隻都有四種」。📍 血液鞭毛蟲章 形態表。\n\n🧑‍🏫 依**莊定武**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "血液鞭毛蟲型態"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "莊定武"
+ },
+ {
+  "id": "sfp-10",
+  "source": "老師風格新題",
+  "chapter": "protozoa-blood",
+  "type": "mcq",
+  "stem": "Waves of parasitemia and persistently high IgM levels in African trypanosomiasis are best explained by:",
+  "options": [
+   {
+    "k": "A",
+    "t": "Dormant hypnozoites in the liver"
+   },
+   {
+    "k": "B",
+    "t": "Survival of amastigotes inside macrophages"
+   },
+   {
+    "k": "C",
+    "t": "Repeated autoinfection through the intestinal wall"
+   },
+   {
+    "k": "D",
+    "t": "Antigenic switching of variant surface glycoprotein (VSG)"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "抗體清掉一批（clone）之後，換上另一種 **VSG** 的 clone 又長起來 → **一波一波**的寄生蟲血症；免疫系統一直遇到新抗原 → **IgM 持續偏高**（約 4 倍以上）。\n(A) 是 *P. vivax*、*P. ovale*；(B) 是 *Leishmania*。對照：***T. cruzi* 沒有明顯的抗原變異**，慢性期看 IgG。📍 血液鞭毛蟲章 免疫逃脫。\n\n🧑‍🏫 依**莊定武**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "非洲錐蟲",
+   "VSG"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "莊定武"
+ },
+ {
+  "id": "sfp-11",
+  "source": "老師風格新題",
+  "chapter": "protozoa-blood",
+  "type": "mcq",
+  "stem": "Which pairing of parasite and mode of vector transmission is correct?",
+  "options": [
+   {
+    "k": "A",
+    "t": "T. brucei gambiense – posterior station: infective forms in tsetse feces are rubbed into the skin"
+   },
+   {
+    "k": "B",
+    "t": "T. cruzi – posterior station (stercorarian): metacyclic trypomastigotes in bug feces enter the bite wound or conjunctiva"
+   },
+   {
+    "k": "C",
+    "t": "T. cruzi – anterior station (salivarian): infective forms are injected with the saliva of the bug"
+   },
+   {
+    "k": "D",
+    "t": "Leishmania donovani – posterior station: promastigotes in sand-fly feces are swallowed"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "- ***T. cruzi* = 後位（stercorarian）**：錐鼻蟲**邊吸血邊排便**，糞便裡的 metacyclic trypomastigote 從傷口或結膜進入。\n- ***T. brucei* = 前位（salivarian）**：采采蠅**唾腺**注入 metacyclic trypomastigote。\n- *Leishmania*：白蛉**叮咬**時注入 metacyclic promastigote。📍 血液鞭毛蟲章 比較表。\n\n🧑‍🏫 依**莊定武**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "傳播方式",
+   "美洲錐蟲"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "莊定武"
+ },
+ {
+  "id": "sfp-12",
+  "source": "老師風格新題",
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "A sporulated oocyst of *Toxoplasma gondii* and an oocyst of *Cryptosporidium parvum* contain, respectively:",
+  "options": [
+   {
+    "k": "A",
+    "t": "8 sporozoites in 2 sporocysts; 4 sporozoites without sporocysts"
+   },
+   {
+    "k": "B",
+    "t": "4 sporozoites; 8 sporozoites"
+   },
+   {
+    "k": "C",
+    "t": "8 sporozoites in 4 sporocysts; 4 sporozoites in 2 sporocysts"
+   },
+   {
+    "k": "D",
+    "t": "4 sporozoites in 2 sporocysts; 8 sporozoites without sporocysts"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "- ***T. gondii***：1 個 oocyst → **2 sporocysts × 4 sporozoites = 8**；只在**貓**的糞便，排出後要在外界**成熟**才有感染力。\n- ***C. parvum***：1 個 oocyst → **4 個 sporozoites，沒有 sporocyst**；排出時**就有感染力**。\n老師特別把這兩個數目放在一起對照，還說這兩隻是考試重點。📍 孢子蟲章。\n\n🧑‍🏫 依**莊定武**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "卵囊比較",
+   "弓蟲",
+   "隱孢子蟲"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "莊定武"
+ },
+ {
+  "id": "sfp-13",
+  "source": "老師風格新題",
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "A traveller is treated with chloroquine for *Plasmodium vivax* malaria and the blood smear becomes negative. Six months later, without further travel, the same infection returns. Which explanation is correct?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Recrudescence from parasites surviving in red blood cells, as is typical of P. falciparum"
+   },
+   {
+    "k": "B",
+    "t": "Relapse caused by reactivation of hypnozoites in the liver"
+   },
+   {
+    "k": "C",
+    "t": "Recrudescence from bradyzoites in muscle"
+   },
+   {
+    "k": "D",
+    "t": "Reinfection by gametocytes left in the blood"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "**Relapse（復發）** = 血中的蟲已清除，**肝臟 hypnozoite** 再活化 → 只有 ***P. vivax、P. ovale***。Chloroquine 殺不到 hypnozoite，要加 **primaquine**。\n**Recrudescence（再發）** = 治療不完全，**紅血球內**殘存的蟲再增生。(D) gametocyte 是**蚊子**的感染期，不會在人體增殖；(C) bradyzoite 是弓蟲。📍 孢子蟲章 Relapse vs Recrudescence。\n\n🧑‍🏫 依**莊定武**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "瘧疾復發"
+  ],
+  "pattern": "臨床情境題",
+  "teacher": "莊定武"
+ },
+ {
+  "id": "sfp-14",
+  "source": "老師風格新題",
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "Before prescribing primaquine for radical cure of *Plasmodium vivax* malaria, which test is most important?",
+  "options": [
+   {
+    "k": "A",
+    "t": "HLA typing"
+   },
+   {
+    "k": "B",
+    "t": "Serum vitamin B12"
+   },
+   {
+    "k": "C",
+    "t": "G6PD activity"
+   },
+   {
+    "k": "D",
+    "t": "Modified acid-fast staining of stool"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "**Primaquine** 在 **G6PD 缺乏**的人會引起**溶血**，用藥前要先檢查。\n它殺 **hypnozoite**（*P. vivax*、*P. ovale*）和所有瘧原蟲的 **gametocyte**。B12 對應 *D. latum*；modified acid-fast 對應 *Cryptosporidium*。📍 孢子蟲章 治療。\n\n🧑‍🏫 依**莊定武**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "瘧疾治療",
+   "Primaquine"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "莊定武"
+ },
+ {
+  "id": "sfp-15",
+  "source": "老師風格新題",
+  "chapter": "protozoa-spor",
+  "type": "mcq",
+  "stem": "Which finding is NOT characteristic of *Plasmodium falciparum* infection?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Multiple ring forms in one erythrocyte and appliqué (accolé) forms"
+   },
+   {
+    "k": "B",
+    "t": "Enlarged erythrocytes with Schüffner's dots"
+   },
+   {
+    "k": "C",
+    "t": "Crescent-shaped gametocytes"
+   },
+   {
+    "k": "D",
+    "t": "Detection of HRP2 by a rapid diagnostic test"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "**紅血球變大＋Schüffner's dots** 是 ***P. vivax***（*P. ovale* 也有 Schüffner's dots）。\n惡性瘧：紅血球**大小不變**、一顆多隻 ring、**accolé**、**Maurer's clefts**、**新月形 gametocyte**、RDT 測 **HRP2**；周邊血很少看到 schizont，因為躲在深部微血管。📍 孢子蟲章 血片比較。\n\n🧑‍🏫 依**莊定武**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "惡性瘧"
+  ],
+  "pattern": "選錯誤／否定題",
+  "teacher": "莊定武"
+ },
+ {
+  "id": "sfp-16",
+  "source": "老師風格新題",
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "In which type of biological transmission does the pathogen multiply in the vector WITHOUT changing its form?",
+  "options": [
+   {
+    "k": "A",
+    "t": "Propagative – dengue fever"
+   },
+   {
+    "k": "B",
+    "t": "Cyclodevelopmental – filariasis"
+   },
+   {
+    "k": "C",
+    "t": "Cyclopropagative – malaria"
+   },
+   {
+    "k": "D",
+    "t": "Mechanical – enteric bacteria carried by house flies"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "| 類型 | 增殖 | 發育 | 例子 |\n|---|---|---|---|\n| **Propagative** | ✓ | ✗ | **登革熱**、黃熱病 |\n| **Cyclopropagative** | ✓ | ✓ | **瘧疾** |\n| **Cyclodevelopmental** | ✗ | ✓ | **絲蟲** |\n| Mechanical（不是生物式） | ✗ | ✗ | 蒼蠅、蟑螂帶菌 |\n\n老師：「這個大家要記一下……考試有可能會出」。📍 節肢動物章 §5。\n\n🧑‍🏫 依**莊定武**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "生物式傳播"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "莊定武"
+ },
+ {
+  "id": "sfp-17",
+  "source": "老師風格新題",
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "Why can a chigger (larval trombiculid mite) transmit scrub typhus even though it feeds on a vertebrate host only once in its life?",
+  "options": [
+   {
+    "k": "A",
+    "t": "It acquires the pathogen from human feces"
+   },
+   {
+    "k": "B",
+    "t": "The pathogen is passed from the infected female mite to her eggs (transovarial transmission)"
+   },
+   {
+    "k": "C",
+    "t": "It becomes infected as an adult by biting humans"
+   },
+   {
+    "k": "D",
+    "t": "It carries the pathogen mechanically on its legs"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "恙蟎只有**幼蟲期**叮咬脊椎動物；病原由感染的雌蟎**經卵傳給子代（transovarial）**，所以幼蟲一孵出就可能帶病原。\n對照：**跨蟲期傳播（transstadial）**是幼蟲 → 若蟲 → 成蟲一路帶著病原，例：蜱與洛磯山斑疹熱。📍 節肢動物章 §5。\n\n🧑‍🏫 依**莊定武**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "恙蟎",
+   "經卵傳播"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "莊定武"
+ },
+ {
+  "id": "sfp-18",
+  "source": "老師風格新題",
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "Indoor residual spraying (IRS) is most effective against mosquitoes that are:",
+  "options": [
+   {
+    "k": "A",
+    "t": "Exophilic, resting outdoors after a blood meal"
+   },
+   {
+    "k": "B",
+    "t": "Endophilic, resting indoors after a blood meal"
+   },
+   {
+    "k": "C",
+    "t": "Non-blood-feeding, such as Toxorhynchites"
+   },
+   {
+    "k": "D",
+    "t": "Autogenous, laying eggs without a blood meal"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "IRS 把藥劑噴在**室內牆面**，蚊子吸血後要**停在室內**（**endophilic**）才會碰到藥。\n注意兩組字：**-phagic 是吸血地點**（endophagic 室內吸血），**-philic 是停棲地點**。巨蚊（*Toxorhynchites*）不吸血，幼蟲會吃其他孑孓，用在生物防治。📍 節肢動物章 §6。\n\n🧑‍🏫 依**莊定武**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "病媒蚊防治"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "莊定武"
+ },
+ {
+  "id": "sfp-19",
+  "source": "老師風格新題",
+  "chapter": "protozoa-blood",
+  "type": "mcq",
+  "stem": "（題組・配合 J）配合題 1／5：Match each description with the drug.（每個選項最多用一次）\n\n1. Used for early-stage T. b. gambiense infection; does not cross the blood–brain barrier",
+  "options": [
+   {
+    "k": "A",
+    "t": "Benznidazole"
+   },
+   {
+    "k": "B",
+    "t": "Eflornithine (DFMO)"
+   },
+   {
+    "k": "C",
+    "t": "Melarsoprol"
+   },
+   {
+    "k": "D",
+    "t": "Metronidazole"
+   },
+   {
+    "k": "E",
+    "t": "Nitazoxanide"
+   },
+   {
+    "k": "F",
+    "t": "Pentamidine"
+   },
+   {
+    "k": "G",
+    "t": "Primaquine"
+   },
+   {
+    "k": "H",
+    "t": "Sodium stibogluconate (Pentostam)"
+   }
+  ],
+  "answer": [
+   "F"
+  ],
+  "explain": "早期西非昏睡病用 **pentamidine**；不能通過 BBB，所以要在侵犯 CNS **之前**診斷出來。",
+  "topics": [
+   "配合題",
+   "血液鞭毛蟲治療"
+  ],
+  "pattern": "配合題",
+  "teacher": "莊定武"
+ },
+ {
+  "id": "sfp-20",
+  "source": "老師風格新題",
+  "chapter": "protozoa-blood",
+  "type": "mcq",
+  "stem": "（題組・配合 J）配合題 2／5：Match each description with the drug.（每個選項最多用一次）\n\n2. Arsenic-containing drug used for CNS-stage African trypanosomiasis, including T. b. rhodesiense",
+  "options": [
+   {
+    "k": "A",
+    "t": "Benznidazole"
+   },
+   {
+    "k": "B",
+    "t": "Eflornithine (DFMO)"
+   },
+   {
+    "k": "C",
+    "t": "Melarsoprol"
+   },
+   {
+    "k": "D",
+    "t": "Metronidazole"
+   },
+   {
+    "k": "E",
+    "t": "Nitazoxanide"
+   },
+   {
+    "k": "F",
+    "t": "Pentamidine"
+   },
+   {
+    "k": "G",
+    "t": "Primaquine"
+   },
+   {
+    "k": "H",
+    "t": "Sodium stibogluconate (Pentostam)"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "含**砷**、可用於 CNS 期，兩個亞種都有效 → **melarsoprol**。",
+  "topics": [
+   "配合題",
+   "血液鞭毛蟲治療"
+  ],
+  "pattern": "配合題",
+  "teacher": "莊定武"
+ },
+ {
+  "id": "sfp-21",
+  "source": "老師風格新題",
+  "chapter": "protozoa-blood",
+  "type": "mcq",
+  "stem": "（題組・配合 J）配合題 3／5：Match each description with the drug.（每個選項最多用一次）\n\n3. Inhibits ornithine decarboxylase; not effective against T. b. rhodesiense",
+  "options": [
+   {
+    "k": "A",
+    "t": "Benznidazole"
+   },
+   {
+    "k": "B",
+    "t": "Eflornithine (DFMO)"
+   },
+   {
+    "k": "C",
+    "t": "Melarsoprol"
+   },
+   {
+    "k": "D",
+    "t": "Metronidazole"
+   },
+   {
+    "k": "E",
+    "t": "Nitazoxanide"
+   },
+   {
+    "k": "F",
+    "t": "Pentamidine"
+   },
+   {
+    "k": "G",
+    "t": "Primaquine"
+   },
+   {
+    "k": "H",
+    "t": "Sodium stibogluconate (Pentostam)"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "抑制 **ornithine decarboxylase** → **DFMO（eflornithine）**，只用於 *gambiense*。這是歷屆考最多次的藥。",
+  "topics": [
+   "配合題",
+   "血液鞭毛蟲治療"
+  ],
+  "pattern": "配合題",
+  "teacher": "莊定武"
+ },
+ {
+  "id": "sfp-22",
+  "source": "老師風格新題",
+  "chapter": "protozoa-blood",
+  "type": "mcq",
+  "stem": "（題組・配合 J）配合題 4／5：Match each description with the drug.（每個選項最多用一次）\n\n4. Used for the acute phase of Chagas disease",
+  "options": [
+   {
+    "k": "A",
+    "t": "Benznidazole"
+   },
+   {
+    "k": "B",
+    "t": "Eflornithine (DFMO)"
+   },
+   {
+    "k": "C",
+    "t": "Melarsoprol"
+   },
+   {
+    "k": "D",
+    "t": "Metronidazole"
+   },
+   {
+    "k": "E",
+    "t": "Nitazoxanide"
+   },
+   {
+    "k": "F",
+    "t": "Pentamidine"
+   },
+   {
+    "k": "G",
+    "t": "Primaquine"
+   },
+   {
+    "k": "H",
+    "t": "Sodium stibogluconate (Pentostam)"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "*T. cruzi* 急性期：**benznidazole** 或 nifurtimox（孕婦禁用）。慢性期效果差。",
+  "topics": [
+   "配合題",
+   "血液鞭毛蟲治療"
+  ],
+  "pattern": "配合題",
+  "teacher": "莊定武"
+ },
+ {
+  "id": "sfp-23",
+  "source": "老師風格新題",
+  "chapter": "protozoa-blood",
+  "type": "mcq",
+  "stem": "（題組・配合 J）配合題 5／5：Match each description with the drug.（每個選項最多用一次）\n\n5. Pentavalent antimonial used for leishmaniasis",
+  "options": [
+   {
+    "k": "A",
+    "t": "Benznidazole"
+   },
+   {
+    "k": "B",
+    "t": "Eflornithine (DFMO)"
+   },
+   {
+    "k": "C",
+    "t": "Melarsoprol"
+   },
+   {
+    "k": "D",
+    "t": "Metronidazole"
+   },
+   {
+    "k": "E",
+    "t": "Nitazoxanide"
+   },
+   {
+    "k": "F",
+    "t": "Pentamidine"
+   },
+   {
+    "k": "G",
+    "t": "Primaquine"
+   },
+   {
+    "k": "H",
+    "t": "Sodium stibogluconate (Pentostam)"
+   }
+  ],
+  "answer": [
+   "H"
+  ],
+  "explain": "**五價銻** → **sodium stibogluconate**，利什曼原蟲的傳統用藥。沒用到的選項：primaquine（瘧疾 hypnozoite）、metronidazole（腸腔道原蟲）、nitazoxanide（隱孢子蟲）。",
+  "topics": [
+   "配合題",
+   "血液鞭毛蟲治療"
+  ],
+  "pattern": "配合題",
+  "teacher": "莊定武"
+ },
+ {
+  "id": "sfp-24",
+  "source": "老師風格新題",
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "（題組・配合 K）配合題 1／5：Match each feature with the arthropod.（每個選項最多用一次）\n\n1. Larvae have no respiratory siphon and lie parallel to the water surface",
+  "options": [
+   {
+    "k": "A",
+    "t": "Aedes aegypti"
+   },
+   {
+    "k": "B",
+    "t": "Aedes albopictus"
+   },
+   {
+    "k": "C",
+    "t": "Anopheles spp."
+   },
+   {
+    "k": "D",
+    "t": "Culex spp."
+   },
+   {
+    "k": "E",
+    "t": "Tsetse fly (Glossina)"
+   },
+   {
+    "k": "F",
+    "t": "Toxorhynchites spp."
+   },
+   {
+    "k": "G",
+    "t": "Sand fly (Phlebotomus)"
+   },
+   {
+    "k": "H",
+    "t": "Hard tick (Ixodes)"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "幼蟲**沒有呼吸管、平貼水面** → **瘧蚊**；成蚊停棲時腹部翹起約 45°。",
+  "topics": [
+   "配合題",
+   "病媒形態"
+  ],
+  "pattern": "配合題",
+  "teacher": "莊定武"
+ },
+ {
+  "id": "sfp-25",
+  "source": "老師風格新題",
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "（題組・配合 K）配合題 2／5：Match each feature with the arthropod.（每個選項最多用一次）\n\n2. Eggs are laid in rafts on the water surface",
+  "options": [
+   {
+    "k": "A",
+    "t": "Aedes aegypti"
+   },
+   {
+    "k": "B",
+    "t": "Aedes albopictus"
+   },
+   {
+    "k": "C",
+    "t": "Anopheles spp."
+   },
+   {
+    "k": "D",
+    "t": "Culex spp."
+   },
+   {
+    "k": "E",
+    "t": "Tsetse fly (Glossina)"
+   },
+   {
+    "k": "F",
+    "t": "Toxorhynchites spp."
+   },
+   {
+    "k": "G",
+    "t": "Sand fly (Phlebotomus)"
+   },
+   {
+    "k": "H",
+    "t": "Hard tick (Ixodes)"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "**卵筏（egg raft）** → **家蚊**。斑蚊單顆產在容器壁、耐旱；瘧蚊單顆浮水面、有浮囊。",
+  "topics": [
+   "配合題",
+   "病媒形態"
+  ],
+  "pattern": "配合題",
+  "teacher": "莊定武"
+ },
+ {
+  "id": "sfp-26",
+  "source": "老師風格新題",
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "（題組・配合 K）配合題 3／5：Match each feature with the arthropod.（每個選項最多用一次）\n\n3. Lyre-shaped white markings on the thorax; lives mainly inside houses in southern Taiwan",
+  "options": [
+   {
+    "k": "A",
+    "t": "Aedes aegypti"
+   },
+   {
+    "k": "B",
+    "t": "Aedes albopictus"
+   },
+   {
+    "k": "C",
+    "t": "Anopheles spp."
+   },
+   {
+    "k": "D",
+    "t": "Culex spp."
+   },
+   {
+    "k": "E",
+    "t": "Tsetse fly (Glossina)"
+   },
+   {
+    "k": "F",
+    "t": "Toxorhynchites spp."
+   },
+   {
+    "k": "G",
+    "t": "Sand fly (Phlebotomus)"
+   },
+   {
+    "k": "H",
+    "t": "Hard tick (Ixodes)"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "胸背**豎琴狀**白紋、住在**家戶內**、北回歸線以南 → **埃及斑蚊**，登革熱主要病媒。",
+  "topics": [
+   "配合題",
+   "病媒形態"
+  ],
+  "pattern": "配合題",
+  "teacher": "莊定武"
+ },
+ {
+  "id": "sfp-27",
+  "source": "老師風格新題",
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "（題組・配合 K）配合題 4／5：Match each feature with the arthropod.（每個選項最多用一次）\n\n4. A single white longitudinal stripe on the thorax; mainly outdoors",
+  "options": [
+   {
+    "k": "A",
+    "t": "Aedes aegypti"
+   },
+   {
+    "k": "B",
+    "t": "Aedes albopictus"
+   },
+   {
+    "k": "C",
+    "t": "Anopheles spp."
+   },
+   {
+    "k": "D",
+    "t": "Culex spp."
+   },
+   {
+    "k": "E",
+    "t": "Tsetse fly (Glossina)"
+   },
+   {
+    "k": "F",
+    "t": "Toxorhynchites spp."
+   },
+   {
+    "k": "G",
+    "t": "Sand fly (Phlebotomus)"
+   },
+   {
+    "k": "H",
+    "t": "Hard tick (Ixodes)"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "胸背**一條**白色縱線、偏**戶外** → **白線斑蚊**（Asian tiger mosquito）。",
+  "topics": [
+   "配合題",
+   "病媒形態"
+  ],
+  "pattern": "配合題",
+  "teacher": "莊定武"
+ },
+ {
+  "id": "sfp-28",
+  "source": "老師風格新題",
+  "chapter": "arthropods",
+  "type": "mcq",
+  "stem": "（題組・配合 K）配合題 5／5：Match each feature with the arthropod.（每個選項最多用一次）\n\n5. The female deposits one mature larva at a time, which pupates in soil",
+  "options": [
+   {
+    "k": "A",
+    "t": "Aedes aegypti"
+   },
+   {
+    "k": "B",
+    "t": "Aedes albopictus"
+   },
+   {
+    "k": "C",
+    "t": "Anopheles spp."
+   },
+   {
+    "k": "D",
+    "t": "Culex spp."
+   },
+   {
+    "k": "E",
+    "t": "Tsetse fly (Glossina)"
+   },
+   {
+    "k": "F",
+    "t": "Toxorhynchites spp."
+   },
+   {
+    "k": "G",
+    "t": "Sand fly (Phlebotomus)"
+   },
+   {
+    "k": "H",
+    "t": "Hard tick (Ixodes)"
+   }
+  ],
+  "answer": [
+   "E"
+  ],
+  "explain": "雌蠅**一次只產一隻幼蟲**、蛹在土壤中 → **采采蠅**。沒用到的選項：巨蚊（不吸血、幼蟲捕食孑孓）、白蛉（利什曼原蟲）、硬蜱（萊姆病、巴貝氏蟲）。",
+  "topics": [
+   "配合題",
+   "病媒形態"
+  ],
+  "pattern": "配合題",
+  "teacher": "莊定武"
+ }
+]

@@ -1,0 +1,658 @@
+[
+ {
+  "id": "sfm-01",
+  "source": "老師風格新題",
+  "chapter": "hypersensitivity",
+  "type": "mcq",
+  "stem": "O 型 Rh 陰性的母親懷有 O 型 Rh 陽性的胎兒。下列關於新生兒溶血症的敘述，何者正確？",
+  "options": [
+   {
+    "k": "A",
+    "t": "第一胎分娩時母親較容易被致敏，下一胎 Rh 陽性胎兒受攻擊的風險增加"
+   },
+   {
+    "k": "B",
+    "t": "母親天然就有 anti-RhD IgM，會通過胎盤攻擊胎兒紅血球"
+   },
+   {
+    "k": "C",
+    "t": "第一胎最嚴重，之後因產生耐受性而減輕"
+   },
+   {
+    "k": "D",
+    "t": "產後應替新生兒注射 anti-RhD 抗體，以保護下一胎"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "第一胎**分娩**時胎兒紅血球進入母體 → 母親致敏、產生 **anti-RhD IgG** 與記憶細胞 → **下一胎** IgG 通過胎盤攻擊紅血球（**type II**）。\n(B) anti-RhD **不是天然存在**，而且 **IgM 過不了胎盤**，能通過的是 IgG。(D) anti-RhD 要打給**母親**，在她致敏前清掉胎兒紅血球。老師：Rh 不合「每次必考」。📍 過敏章 §2。\n\n🧑‍🏫 依**李岳倫**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "第二型過敏",
+   "新生兒溶血症"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "李岳倫"
+ },
+ {
+  "id": "sfm-02",
+  "source": "老師風格新題",
+  "chapter": "hypersensitivity",
+  "type": "mcq",
+  "stem": "一位農夫每次整理發霉的乾草後 4–8 小時，就出現發燒、咳嗽與呼吸困難。血清中有高量針對黴菌抗原的 IgG。此反應主要屬於哪一型？機轉為何？",
+  "options": [
+   {
+    "k": "A",
+    "t": "第一型；IgE 使肥大細胞去顆粒"
+   },
+   {
+    "k": "B",
+    "t": "第二型；IgG 結合肺泡細胞表面的抗原"
+   },
+   {
+    "k": "C",
+    "t": "第四型；Th1 細胞活化巨噬細胞"
+   },
+   {
+    "k": "D",
+    "t": "第三型；抗原–IgG 免疫複合物沉積並活化補體"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "**Farmer's lung**：反覆吸入黴菌抗原 → 誘發 **IgG** → **免疫複合物** → type III。\n陷阱是「吸入 → 呼吸困難」就選 type I：第一型看 **IgE**、**幾分鐘內**發作；這題是 **IgG**、**數小時**後。type II 的抗原在**細胞或組織表面**，type III 是**可溶性**抗原。📍 過敏章 §3。\n\n🧑‍🏫 依**李岳倫**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "第三型過敏"
+  ],
+  "pattern": "臨床情境題",
+  "teacher": "李岳倫"
+ },
+ {
+  "id": "sfm-03",
+  "source": "老師風格新題",
+  "chapter": "hypersensitivity",
+  "type": "mcq",
+  "stem": "某人戴了新的含鎳手錶，兩天後手腕接觸處出現紅疹、搔癢與水泡。下列敘述何者正確？",
+  "options": [
+   {
+    "k": "A",
+    "t": "血清 IgE 上升是主要原因"
+   },
+   {
+    "k": "B",
+    "t": "由循環中的免疫複合物沉積造成"
+   },
+   {
+    "k": "C",
+    "t": "由 T 細胞主導，Langerhans' cell 與 keratinocyte 參與"
+   },
+   {
+    "k": "D",
+    "t": "第一次接觸鎳就一定在數分鐘內發作"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "**接觸性皮膚炎 = type IV（遲發型）**：致敏期 10–14 天，之後再接觸約 **2–3 天**發作；**Langerhans' cell** 呈現抗原，**keratinocyte** 釋放細胞激素，由 **T 細胞**造成發炎。\n判斷順序：先看時間（兩天 → IV），再看部位（只在接觸處）。📍 過敏章 §4。\n\n🧑‍🏫 依**李岳倫**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "第四型過敏"
+  ],
+  "pattern": "臨床情境題",
+  "teacher": "李岳倫"
+ },
+ {
+  "id": "sfm-04",
+  "source": "老師風格新題",
+  "chapter": "hypersensitivity",
+  "type": "mcq",
+  "stem": "一名病人同時有肺出血與腎絲球腎炎，血中測得針對第四型膠原蛋白（type IV collagen）的 IgG。下列何者最可能？",
+  "options": [
+   {
+    "k": "A",
+    "t": "SLE；第三型過敏反應"
+   },
+   {
+    "k": "B",
+    "t": "Farmer's lung；第三型過敏反應"
+   },
+   {
+    "k": "C",
+    "t": "Goodpasture's syndrome；第二型過敏反應"
+   },
+   {
+    "k": "D",
+    "t": "過敏性氣喘；第一型過敏反應"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "**抗 type IV collagen（基底膜）抗體＋肺出血＋腎炎** → **Goodpasture's syndrome**；抗體直接結合**組織上固定的抗原** → **type II**。\n最容易混淆的是 SLE 腎炎：那是 DNA–抗 DNA **複合物沉積** → **type III**。同樣是腎炎，看抗體認的是**組織本身**還是**循環中的複合物**。📍 過敏章 §2 (C)。\n\n🧑‍🏫 依**李岳倫**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "Goodpasture's syndrome",
+   "第二型過敏"
+  ],
+  "pattern": "臨床情境題",
+  "teacher": "李岳倫"
+ },
+ {
+  "id": "sfm-05",
+  "source": "老師風格新題",
+  "chapter": "autoimmunity",
+  "type": "mcq",
+  "stem": "一名病人右眼嚴重外傷，數週後沒有受傷的左眼也出現發炎。這最能用哪一種自體免疫誘發機制解釋？",
+  "options": [
+   {
+    "k": "A",
+    "t": "多株 B 細胞活化（polyclonal B-cell activation）"
+   },
+   {
+    "k": "B",
+    "t": "分子擬態（molecular mimicry）"
+   },
+   {
+    "k": "C",
+    "t": "隱蔽性抗原釋放（release of sequestered antigens）"
+   },
+   {
+    "k": "D",
+    "t": "第二類 MHC 分子不當表現"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "眼內蛋白平常與免疫系統**隔離**，T 細胞在胸腺沒看過、沒有建立耐受；外傷使它釋放 → T 細胞活化 → 連另一眼也被攻擊。講義的例子是**水晶體蛋白**與**心肌梗塞後的心肌抗原**。\n老師：四大途徑「考試一定會考」。對應例子：擬態 → 狂犬病疫苗後腦炎；多株 B 活化 → LPS、EBV；class II 不當表現 → IDDM 的 β 細胞。📍 自體免疫章 §5。\n\n🧑‍🏫 依**李岳倫**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "隱蔽性抗原",
+   "自體免疫機制"
+  ],
+  "pattern": "臨床情境題",
+  "teacher": "李岳倫"
+ },
+ {
+  "id": "sfm-06",
+  "source": "老師風格新題",
+  "chapter": "autoimmunity",
+  "type": "mcq",
+  "stem": "關於橋本氏甲狀腺炎（Hashimoto's thyroiditis）與 Graves' disease，下列何者正確？",
+  "options": [
+   {
+    "k": "A",
+    "t": "兩者都屬於非器官專一性自體免疫疾病"
+   },
+   {
+    "k": "B",
+    "t": "Hashimoto 的自體抗體刺激 TSH receptor，造成甲狀腺亢進"
+   },
+   {
+    "k": "C",
+    "t": "Graves' disease 的自體抗體結合 TSH receptor 並持續刺激，造成甲狀腺亢進"
+   },
+   {
+    "k": "D",
+    "t": "Graves' disease 主要是甲狀腺被破壞，造成甲狀腺低下"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "| | Hashimoto | Graves |\n|---|---|---|\n| 抗體 | anti-**thyroglobulin**、anti-**TPO** | anti-**TSH receptor**（刺激型） |\n| 功能 | **低下**、goiter | **亢進**、突眼 |\n\n兩者都是**器官專一性**。老師的記法：只要記少數的**非**器官專一性（**SLE、RA**），其他大多是器官專一性。📍 自體免疫章 §3。\n\n🧑‍🏫 依**李岳倫**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "器官專一性",
+   "甲狀腺自體免疫"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "李岳倫"
+ },
+ {
+  "id": "sfm-07",
+  "source": "老師風格新題",
+  "chapter": "autoimmunity",
+  "type": "mcq",
+  "stem": "類風濕性關節炎病人血中的類風濕因子（rheumatoid factor），最典型的是：",
+  "options": [
+   {
+    "k": "A",
+    "t": "針對 IgG Fc 區的 IgM"
+   },
+   {
+    "k": "B",
+    "t": "針對 DNA 的 IgG"
+   },
+   {
+    "k": "C",
+    "t": "針對 acetylcholine receptor 的 IgG"
+   },
+   {
+    "k": "D",
+    "t": "針對 type IV collagen 的 IgE"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "**RF = IgM 自體抗體，認自己 IgG 的 Fc** → IgM–IgG 複合物沉積在關節 → 活化補體 → **type III**。\n抗 DNA → SLE；抗 acetylcholine receptor → 重症肌無力；抗 type IV collagen → Goodpasture（是 IgG）。📍 自體免疫章 §4。\n\n🧑‍🏫 依**李岳倫**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "類風濕性關節炎",
+   "第三型過敏"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "李岳倫"
+ },
+ {
+  "id": "sfm-08",
+  "source": "老師風格新題",
+  "chapter": "transplant",
+  "type": "mcq",
+  "stem": "一名女性接受 HLA 完全相同的兄弟捐贈的腎臟，沒有使用免疫抑制劑，數週後仍出現 T 細胞媒介的排斥。最合理的解釋為何？",
+  "options": [
+   {
+    "k": "A",
+    "t": "供者與受者的 HLA class II 一定不同"
+   },
+   {
+    "k": "B",
+    "t": "受者 T 細胞辨識到供者的 H-Y 等次要組織相容性抗原"
+   },
+   {
+    "k": "C",
+    "t": "受者先天就有針對 HLA 的 IgM"
+   },
+   {
+    "k": "D",
+    "t": "腎臟不表現 MHC，因此被 NK 細胞攻擊"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "HLA 相同**不等於**所有蛋白都相同。男性 Y 染色體的蛋白（**H-Y**）切成胜肽，由**供受者共有的 MHC** 呈現，女性受者沒有對它建立耐受 → 排斥。\n**HLA 配對只降低風險，不能消除排斥**；只有同卵雙胞胎才接近不需要免疫抑制。📍 移植章 §4。\n\n🧑‍🏫 依**賴傳穎**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "次要組織相容性抗原"
+  ],
+  "pattern": "臨床情境題",
+  "teacher": "賴傳穎"
+ },
+ {
+  "id": "sfm-09",
+  "source": "老師風格新題",
+  "chapter": "transplant",
+  "type": "mcq",
+  "stem": "一名生過三胎、曾多次輸血的女性接受腎臟移植，血管接通後 10 分鐘腎臟就變成暗紫色、出現廣泛微血栓。哪一項移植前檢查最能預測這種情況？",
+  "options": [
+   {
+    "k": "A",
+    "t": "用受者血清與供者白血球做交叉配對（crossmatch）"
+   },
+   {
+    "k": "B",
+    "t": "混合淋巴球反應，觀察 5 天後的 T 細胞增生"
+   },
+   {
+    "k": "C",
+    "t": "檢測供者的 T 細胞數目"
+   },
+   {
+    "k": "D",
+    "t": "檢測受者血清 IgE"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "懷孕、輸血 → 致敏 → **既存的抗 HLA 抗體** → 接通後**數分鐘**結合血管內皮，活化補體與凝血 → **超急性排斥**。\n**Crossmatch = 受者血清（抗體）＋ 供者白血球（HLA 抗原）**，陽性就不適合移植。(B) MLR 看的是 **T 細胞**反應，和超急性排斥無關。📍 移植章 §6、§8。\n\n🧑‍🏫 依**賴傳穎**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "超急性排斥",
+   "Crossmatch"
+  ],
+  "pattern": "臨床情境題",
+  "teacher": "賴傳穎"
+ },
+ {
+  "id": "sfm-10",
+  "source": "老師風格新題",
+  "chapter": "transplant",
+  "type": "mcq",
+  "stem": "下列免疫抑制劑與作用機轉的配對，何者正確？",
+  "options": [
+   {
+    "k": "A",
+    "t": "Basiliximab：抑制 calcineurin"
+   },
+   {
+    "k": "B",
+    "t": "Sirolimus：抑制核苷酸合成"
+   },
+   {
+    "k": "C",
+    "t": "Tacrolimus：阻斷 IL-2 受體的 CD25"
+   },
+   {
+    "k": "D",
+    "t": "Belatacept：以 CTLA-4-Ig 結合 CD80/CD86，阻斷 CD28 共刺激"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "| 訊號 | 標的 | 藥物 |\n|---|---|---|\n| 1 | calcineurin → NFAT | **cyclosporine、tacrolimus** |\n| 2 | CD80/86–CD28 | **belatacept** |\n| 3 | CD25（IL-2R） | **basiliximab** |\n| 3 之後 | mTOR | **sirolimus** |\n| 增生 | 核苷酸合成 | mycophenolate、azathioprine |\n\n照 T 細胞活化的順序記，就不會混。📍 移植章 §9。\n\n🧑‍🏫 依**賴傳穎**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "免疫抑制劑"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "賴傳穎"
+ },
+ {
+  "id": "sfm-11",
+  "source": "老師風格新題",
+  "chapter": "transplant",
+  "type": "mcq",
+  "stem": "白血病病人接受異體造血幹細胞移植。若先把移植物中的成熟 T 細胞去除，最可能的結果為何？",
+  "options": [
+   {
+    "k": "A",
+    "t": "GVHD 增加，白血病復發減少"
+   },
+   {
+    "k": "B",
+    "t": "GVHD 與白血病復發都完全消失"
+   },
+   {
+    "k": "C",
+    "t": "超急性排斥的風險增加"
+   },
+   {
+    "k": "D",
+    "t": "GVHD 減少，但 GVL 效應減弱，白血病復發風險可能增加"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "**供者的成熟 T 細胞**同時負責兩件事：攻擊受者健康組織（**GVHD**：皮膚、腸道、肝臟）和清除殘存白血病細胞（**GVL**）。去掉 T 細胞 → 兩個都減少。\n超急性排斥來自**受者既存抗體**，和供者 T 細胞無關。📍 移植章 §11。\n\n🧑‍🏫 依**賴傳穎**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "GVHD 與 GVL"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "賴傳穎"
+ },
+ {
+  "id": "sfm-12",
+  "source": "老師風格新題",
+  "chapter": "tumor-immunity",
+  "type": "mcq",
+  "stem": "將同一種腫瘤的兩個細胞株分別植入正常小鼠與裸鼠（nude mice，無胸腺）。甲株帶有 MHC class I：在正常小鼠被清除，在裸鼠持續長大。乙株失去 MHC class I：在裸鼠長得反而比正常小鼠慢。下列推論何者最適當？",
+  "options": [
+   {
+    "k": "A",
+    "t": "甲株主要由 CD8⁺ T 細胞清除，乙株主要受 NK 細胞控制"
+   },
+   {
+    "k": "B",
+    "t": "裸鼠沒有任何抗腫瘤免疫能力"
+   },
+   {
+    "k": "C",
+    "t": "甲株主要由 NK 細胞清除，乙株主要由 CD8⁺ T 細胞清除"
+   },
+   {
+    "k": "D",
+    "t": "失去 MHC class I 使腫瘤更容易被 CD8⁺ T 細胞辨識"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "- **有 MHC I** → **CD8⁺ T 細胞**看得到；裸鼠沒有 T 細胞，所以一路長大。\n- **沒有 MHC I** → T 細胞看不到，但解除了對 **NK** 的抑制（missing self）；裸鼠仍有 NK，而且活性較強，所以長得較慢。\n\n臨床意義：免疫療法後「先消後復發」，常是**沒有 MHC I** 的那群留下來（腫瘤異質性）。📍 腫瘤免疫章 §10 植入實驗。\n\n🧑‍🏫 依**林秋烽**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "MHC I 流失",
+   "NK 細胞"
+  ],
+  "pattern": "判讀題",
+  "teacher": "林秋烽"
+ },
+ {
+  "id": "sfm-13",
+  "source": "老師風格新題",
+  "chapter": "tumor-immunity",
+  "type": "mcq",
+  "stem": "Which statement about immune checkpoint blockade is CORRECT?",
+  "options": [
+   {
+    "k": "A",
+    "t": "PD-1 is highly expressed on naïve T cells before antigen stimulation"
+   },
+   {
+    "k": "B",
+    "t": "Pembrolizumab is an agonistic antibody that activates PD-1"
+   },
+   {
+    "k": "C",
+    "t": "Ipilimumab blocks CTLA-4, which competes with CD28 for B7 mainly during T-cell priming"
+   },
+   {
+    "k": "D",
+    "t": "CTLA-4 binds PD-L1 on tumor cells"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explain": "| | CTLA-4 | PD-1 |\n|---|---|---|\n| 配體 | **B7（CD80/86）** | **PD-L1、PD-L2** |\n| 時機 | 淋巴結 **priming** | 周邊、腫瘤旁的**作用期** |\n| 藥物 | **ipilimumab** | **pembrolizumab、nivolumab** |\n\n兩類藥都是**中和（blocking）**抗體，作用是「**解除煞車**」，不是直接活化（(B) 錯）。naïve T 細胞不表現 PD-1。最主要的副作用是**自體免疫**。📍 腫瘤免疫章 §13。\n\n🧑‍🏫 依**林秋烽**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "免疫檢查點"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "林秋烽"
+ },
+ {
+  "id": "sfm-14",
+  "source": "老師風格新題",
+  "chapter": "tumor-immunity",
+  "type": "mcq",
+  "stem": "關於 CAR-T 細胞，下列敘述何者**錯誤**？",
+  "options": [
+   {
+    "k": "A",
+    "t": "胞外的 scFv 來自抗體的可變區"
+   },
+   {
+    "k": "B",
+    "t": "需要腫瘤以 MHC class I 呈現抗原胜肽才能辨識"
+   },
+   {
+    "k": "C",
+    "t": "可直接辨識腫瘤表面抗原，不受 MHC 限制"
+   },
+   {
+    "k": "D",
+    "t": "第一代只有 CD3ζ，第二代再加上 CD28 等共刺激區"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "CAR 用 **scFv** 直接抓**表面抗原**（如 CD19），**不需要 MHC**，所以腫瘤丟掉 MHC I 也逃不掉。一般 T 細胞的 TCR 才需要胜肽–MHC。\n\n三代：**1G** CD3ζ → **2G** ＋CD28 → **3G** ＋4-1BB／OX40（增加存活）。限制：只能認**表面**抗原，對**固體腫瘤**效果差；典型急性副作用是 **CRS**。📍 腫瘤免疫章 §7。\n\n🧑‍🏫 依**林秋烽**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "CAR-T"
+  ],
+  "pattern": "選錯誤／否定題",
+  "teacher": "林秋烽"
+ },
+ {
+  "id": "sfm-15",
+  "source": "老師風格新題",
+  "chapter": "tumor-immunity",
+  "type": "mcq",
+  "stem": "某腫瘤病人使用單株抗體治療。研究發現，抗體一結合腫瘤表面抗原，腫瘤就迅速將「抗原–抗體複合物」胞吞，使 NK 細胞與補體來不及作用。這屬於哪一種免疫逃脫機制？",
+  "options": [
+   {
+    "k": "A",
+    "t": "低免疫原性（low immunogenicity）"
+   },
+   {
+    "k": "B",
+    "t": "抗原調變（antigenic modulation）"
+   },
+   {
+    "k": "C",
+    "t": "腫瘤誘導免疫抑制（IDO、TGF-β）"
+   },
+   {
+    "k": "D",
+    "t": "腫瘤誘導免疫豁免位置（privileged site）"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "抗體結合 → 快速 **endocytosis** → 表面抗原消失 → **ADCC、補體**都用不上 = **antigenic modulation**。\n同一個特性反過來可以利用：**immunotoxin** 就是靠腫瘤把抗體**吞進去**，把毒素帶進細胞。\n其他機制：低免疫原性 = 沒有 MHC I、B7；免疫抑制 = IDO、TGF-β、IL-10、PD-L1；豁免位置 = 纖維化屏障。📍 腫瘤免疫章 §10。\n\n🧑‍🏫 依**林秋烽**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "免疫逃脫",
+   "單株抗體"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "林秋烽"
+ },
+ {
+  "id": "sfm-16",
+  "source": "老師風格新題",
+  "chapter": "vaccine",
+  "type": "mcq",
+  "stem": "一名正在接受化療、免疫功能低下的病人詢問疫苗接種。依疫苗類型，下列哪一種最應該避免？",
+  "options": [
+   {
+    "k": "A",
+    "t": "重組 B 型肝炎疫苗"
+   },
+   {
+    "k": "B",
+    "t": "注射型流感疫苗"
+   },
+   {
+    "k": "C",
+    "t": "破傷風類毒素"
+   },
+   {
+    "k": "D",
+    "t": "鼻噴式流感疫苗"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explain": "免疫低下者避免**活的減毒疫苗**，因為仍可能複製、致病。\n**鼻噴流感 = 減毒活疫苗**；**注射流感 = 不活化**。同一種疾病兩種劑型、類型不同，是講義表格裡最好考的一格。其他活疫苗：**MMR、水痘、帶狀疱疹（減毒型）、Sabin 口服小兒麻痺**。\nB 肝 = 次單位；破傷風 = 類毒素，都不含活病原。📍 疫苗章 §2–3。\n\n🧑‍🏫 依**林秋烽**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "疫苗種類",
+   "減毒活疫苗"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "林秋烽"
+ },
+ {
+  "id": "sfm-17",
+  "source": "老師風格新題",
+  "chapter": "vaccine",
+  "type": "mcq",
+  "stem": "Halstead 將登革病人的抗體被動輸入恆河猴，再接種登革病毒，猴子出現類似出血熱的表現。此實驗主要證明什麼？",
+  "options": [
+   {
+    "k": "A",
+    "t": "既存抗體可以加重感染，抗體不一定具有保護作用"
+   },
+   {
+    "k": "B",
+    "t": "登革病毒本身不具致病性"
+   },
+   {
+    "k": "C",
+    "t": "所有抗登革抗體都有中和能力"
+   },
+   {
+    "k": "D",
+    "t": "T 細胞是造成出血熱的唯一原因"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explain": "唯一多給的是**抗體** → 證明抗體本身可以使病情加重 = **antibody-dependent enhancement（ADE）**。\n機轉：抗體**能結合但不能中和**（不同血清型，或**效價太低**）→ 免疫複合物經 **Fc receptor** 進入細胞 → 病毒量增加。\n老師的結論：「打疫苗 ≠ 有免疫」，要看有沒有產生**中和性抗體**。📍 疫苗章 §9。\n\n🧑‍🏫 依**林秋烽**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "ADE"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "林秋烽"
+ },
+ {
+  "id": "sfm-18",
+  "source": "老師風格新題",
+  "chapter": "vaccine",
+  "type": "mcq",
+  "stem": "關於疫苗的分類名詞，下列敘述何者**錯誤**？",
+  "options": [
+   {
+    "k": "A",
+    "t": "13 價肺炎鏈球菌疫苗涵蓋同一種細菌的 13 個血清型"
+   },
+   {
+    "k": "B",
+    "t": "Toxoid 疫苗含有活的減毒細菌"
+   },
+   {
+    "k": "C",
+    "t": "以牛痘預防天花屬於異種型（heterotypic）疫苗"
+   },
+   {
+    "k": "D",
+    "t": "Conjugate 疫苗把多醣接上載體蛋白"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "**Toxoid = 去毒化的毒素**，不含細菌本身（破傷風、白喉）。\n**多價**的嚴格定義是同一病原的**不同血清型**；MMR 是三種**不同病原**，老師說只能算廣義的多價。**異種型**例子：牛痘 → 天花、BCG → 結核。📍 疫苗章 §2、§5。\n\n🧑‍🏫 依**林秋烽**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "疫苗名詞",
+   "多價疫苗"
+  ],
+  "pattern": "選錯誤／否定題",
+  "teacher": "林秋烽"
+ },
+ {
+  "id": "sfm-19",
+  "source": "老師風格新題",
+  "chapter": "vaccine",
+  "type": "mcq",
+  "stem": "In dendritic-cell vaccination, patient monocytes are cultured ex vivo. Which cytokine combination is used to differentiate them into immature dendritic cells?",
+  "options": [
+   {
+    "k": "A",
+    "t": "IL-10 and TGF-β"
+   },
+   {
+    "k": "B",
+    "t": "IL-4 and GM-CSF"
+   },
+   {
+    "k": "C",
+    "t": "IL-2 and IL-15"
+   },
+   {
+    "k": "D",
+    "t": "IL-5 and IL-13"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explain": "**Monocyte →（IL-4 ＋ GM-CSF）→ immature DC →（IFN-γ ＋ LPS）→ mature DC**（CD80/CD86 ↑）→ 加入腫瘤抗原 → 回輸，活化 T 細胞。\nIL-10、TGF-β 是**免疫抑制**；IL-2、IL-15 支持 T、NK 細胞；IL-5、IL-13 屬於 **Th2**。發現樹突細胞的是 **Ralph Steinman**（2011 諾貝爾獎）。📍 疫苗章 §11。\n\n🧑‍🏫 依**林秋烽**老師的出題習慣與上課提示編寫。",
+  "topics": [
+   "樹突細胞疫苗"
+  ],
+  "pattern": "選正確／單一概念題",
+  "teacher": "林秋烽"
+ }
+]

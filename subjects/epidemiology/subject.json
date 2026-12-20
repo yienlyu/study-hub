@@ -20,7 +20,8 @@
     "data/questions-kfinal.json",
     "data/questions-confounding.json",
     "data/questions-bias.json",
-    "data/questions-k1151-w1011.json"
+    "data/questions-k1151-w1011.json",
+    "data/questions-stylefinal.json"
   ],
   "sources": [
     {

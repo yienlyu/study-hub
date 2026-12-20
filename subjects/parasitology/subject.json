@@ -41,7 +41,8 @@
     "data/questions-kaogu-match.json",
     "data/questions-k113mid.json",
     "data/questions-k109.json",
-    "data/questions-new.json"
+    "data/questions-new.json",
+    "data/questions-stylefinal.json"
   ],
   "sources": [
     {
@@ -101,6 +102,12 @@
     {
       "key": "new",
       "label": "模擬新題",
+      "kind": "new",
+      "pill": "good"
+    },
+    {
+      "key": "style",
+      "label": "老師風格新題",
       "kind": "new",
       "pill": "good"
     }

@@ -17,7 +17,8 @@
     "data/questions-quiz.json",
     "data/questions-class.json",
     "data/questions-style.json",
-    "data/questions-k112.json"
+    "data/questions-k112.json",
+    "data/questions-stylefinal.json"
   ],
   "groups": [
     {

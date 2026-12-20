@@ -13,7 +13,8 @@
     "data/questions-k114.json",
     "data/questions-class.json",
     "data/questions-prac.json",
-    "data/questions-new.json"
+    "data/questions-new.json",
+    "data/questions-stylefinal.json"
   ],
   "sources": [
     {
@@ -67,6 +68,12 @@
     {
       "key": "new",
       "label": "模擬新題",
+      "kind": "new",
+      "pill": "good"
+    },
+    {
+      "key": "style",
+      "label": "老師風格新題",
       "kind": "new",
       "pill": "good"
     }
