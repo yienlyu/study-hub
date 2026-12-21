@@ -197,7 +197,7 @@
   "answer": [
    "D"
   ],
-  "explain": "順序：Gβγ 帶 **βARK** 到膜上 → **磷酸化受體 C 端** → **β-arrestin 結合** → 擋住 G 蛋白、受體內吞 → **desensitization**。\n**βARK 是激酶，β-arrestin 不是酵素**。水解 cAMP 的是 PDE；水解 GTP 的是 Gα 自己。📍 訊息傳遞章 §3 關受體。\n\n🧑‍🏫 依**黃彥華**老師的出題習慣與上課提示編寫。",
+  "explain": "答案 (D)：βARK 磷酸化受體；β-arrestin 結合已磷酸化的受體，擋住它和 G 蛋白偶聯。\n**βARK 是激酶，負責磷酸化；β-arrestin 不是酵素，負責結合、擋住，並帶受體去內吞。**\n\n流程（epinephrine 持續存在時）：\n① Gsα 離開後，留下的 Gβγ 把 **βARK（GRK2）** 招到膜內側（PKA 也會活化 βARK，是 cAMP 上升後的負回饋）\n↓\n② **βARK 磷酸化**受體 C 端的 Ser\n↓\n③ **β-arrestin 結合**磷酸化的 C 端 → 擋住受體，Gs 接不上 → cAMP 不再上升\n↓\n④ 受體＋arrestin 被**內吞**進小泡 → 膜上受體變少＝**desensitization**\n↓\n⑤ 小泡裡 arrestin 解離、受體去磷酸化，送回細胞膜＝**resensitization**\n\n| 選項 | 錯在哪 |\n| --- | --- |\n| (A) 兩個都是激酶，磷酸化 Gsα | 只有 **βARK** 是激酶，磷酸化的是**受體**；β-arrestin 不是激酶 |\n| (B) β-arrestin 磷酸化；βARK 結合、內吞 | **角色顛倒** |\n| (C) βARK 水解 cAMP；β-arrestin 水解 GTP | 水解 cAMP 的是 **PDE**；水解 GTP 的是 **Gsα 自己的 GTPase** |\n| (D) | ✓ |\n\ncAMP 訊號的四種關法：\n| 關在哪一步 | 誰負責 |\n| --- | --- |\n| 荷爾蒙濃度下降 | 配體離開受體 |\n| G 蛋白 | **Gsα 的 GTPase**（RGS 加速） |\n| 第二傳訊者 | **cAMP PDE**：cAMP → 5′-AMP |\n| 受體（持續刺激） | **βARK＋β-arrestin** |\n\n📍 訊息傳遞章 §3-7「訊號如何關掉」③ 關受體，有示意圖。\n\n🧑‍🏫 依**黃彥華**老師的出題習慣與上課提示編寫。",
   "topics": [
    "GPCR 去敏感"
   ],
