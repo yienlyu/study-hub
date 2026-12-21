@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 470" role="img" aria-label="四種 DNA 結合 motif。Helix-turn-helix：兩段 α 螺旋夾一個短 turn，recognition helix 插進 DNA 大溝，例子 lac repressor。Zinc finger：Zn 離子由兩個 Cys 和兩個 His 抓住、穩定結構，α 螺旋插進大溝，例子 Zif268、TFIIIA、類固醇受體。Leucine zipper：每隔七個胺基酸一個 Leu，兩條螺旋靠疏水作用拉成二聚體，旁邊的鹼性區抓 DNA，例子 C/EBP、AP-1。Helix-loop-helix：兩段螺旋之間是較長的 loop，負責形成二聚體，例子 Max。snRNP 是 snRNA 加蛋白質的顆粒，結合 pre-mRNA 的 intron 進行剪接，不是 DNA 結合 motif。">
+<defs><marker id="dnabin-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="dnabin-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="dnabin-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="dnabin-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="dnabin-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">DNA-binding motif：誰抓 DNA、誰負責 dimer</text>
+<rect x="14" y="40" width="179" height="268" rx="10" class="bx"/>
+<text x="103.5" y="62" text-anchor="middle" class="tb" style="font-size:13px;">Helix-turn-helix</text>
+<text x="103.5" y="80" text-anchor="middle" class="ts tr" style="font-size:10.5px;">名字說的是：抓 DNA</text>
+<rect x="43.5" y="110" width="70" height="22" rx="11.0" class="fm" style="opacity:.85"/>
+<path d="M 113.5 121 q 22 0 18 30" class="ln" style="fill:none;stroke-width:2.4"/>
+<rect x="117.5" y="152" width="22" height="70" rx="11.0" class="fv" style="opacity:.85"/>
+<text x="111.5" y="190" text-anchor="end" class="ts" style="font-size:10px;">recognition</text>
+<text x="111.5" y="203" text-anchor="end" class="ts" style="font-size:10px;">helix</text>
+<text x="53.5" y="150" class="ts" style="font-size:10px;">turn</text>
+<path d="M24 240 L183 240" class="lv" style="stroke-width:3"/>
+<path d="M24 252 L183 252" class="lv" style="stroke-width:3"/>
+<text x="103.5" y="270" text-anchor="middle" class="ts" style="font-size:10.5px;">DNA（major groove）</text>
+<text x="103.5" y="294" text-anchor="middle" class="ts" style="font-size:10.5px;">Lac repressor；真核 homeodomain</text>
+<rect x="205" y="40" width="179" height="268" rx="10" class="bx"/>
+<text x="294.5" y="62" text-anchor="middle" class="tb" style="font-size:13px;">Zinc finger</text>
+<text x="294.5" y="80" text-anchor="middle" class="ts tr" style="font-size:10.5px;">名字說的是：抓 DNA</text>
+<rect x="300.5" y="132" width="22" height="86" rx="11.0" class="fv" style="opacity:.85"/>
+<path d="M 254.5 218 L 254.5 110 Q 274.5 96 294.5 110 L 280.5 190" class="ln" style="fill:none;stroke-width:2.2"/>
+<circle cx="276.5" cy="152" r="11" class="fr"/>
+<text x="276.5" y="156" text-anchor="middle" class="tb" style="font-size:10px;">Zn</text>
+<text x="234.5" y="136" class="ts" style="font-size:10px;">Cys</text>
+<text x="234.5" y="176" class="ts" style="font-size:10px;">Cys</text>
+<text x="328.5" y="140" class="ts" style="font-size:10px;">His</text>
+<text x="328.5" y="170" class="ts" style="font-size:10px;">His</text>
+<path d="M215 240 L374 240" class="lv" style="stroke-width:3"/>
+<path d="M215 252 L374 252" class="lv" style="stroke-width:3"/>
+<text x="294.5" y="270" text-anchor="middle" class="ts" style="font-size:10.5px;">DNA（major groove）</text>
+<text x="294.5" y="294" text-anchor="middle" class="ts" style="font-size:10.5px;">Zif268、TFIIIA、類固醇受體</text>
+<rect x="396" y="40" width="179" height="268" rx="10" class="bx"/>
+<text x="485.5" y="62" text-anchor="middle" class="tb" style="font-size:13px;">Leucine zipper（bZIP）</text>
+<text x="485.5" y="80" text-anchor="middle" class="ts tr" style="font-size:10.5px;">名字說的是：形成 dimer</text>
+<rect x="455.5" y="98" width="20" height="90" rx="10.0" class="fm" style="opacity:.85"/>
+<rect x="495.5" y="98" width="20" height="90" rx="10.0" class="fm" style="opacity:.85"/>
+<text x="485.5" y="116" text-anchor="middle" class="tb tr" style="font-size:11px;">L</text>
+<text x="485.5" y="136" text-anchor="middle" class="tb tr" style="font-size:11px;">L</text>
+<text x="485.5" y="156" text-anchor="middle" class="tb tr" style="font-size:11px;">L</text>
+<text x="485.5" y="176" text-anchor="middle" class="tb tr" style="font-size:11px;">L</text>
+<path d="M 465.5 188 L 433.5 230" class="lv" style="stroke-width:12;stroke-linecap:round;opacity:.8"/>
+<path d="M 505.5 188 L 537.5 230" class="lv" style="stroke-width:12;stroke-linecap:round;opacity:.8"/>
+<text x="485.5" y="216" text-anchor="middle" class="ts" style="font-size:10px;">鹼性區</text>
+<text x="485.5" y="228" text-anchor="middle" class="ts" style="font-size:10px;">（Lys、Arg）</text>
+<path d="M406 240 L565 240" class="lv" style="stroke-width:3"/>
+<path d="M406 252 L565 252" class="lv" style="stroke-width:3"/>
+<text x="485.5" y="270" text-anchor="middle" class="ts" style="font-size:10.5px;">DNA（major groove）</text>
+<text x="485.5" y="294" text-anchor="middle" class="ts" style="font-size:10.5px;">C/EBP、AP-1（Fos／Jun）</text>
+<rect x="587" y="40" width="179" height="268" rx="10" class="bx"/>
+<text x="676.5" y="62" text-anchor="middle" class="tb" style="font-size:13px;">Helix-loop-helix</text>
+<text x="676.5" y="80" text-anchor="middle" class="ts tr" style="font-size:10.5px;">名字說的是：形成 dimer</text>
+<rect x="646.5" y="98" width="20" height="60" rx="10.0" class="fm" style="opacity:.85"/>
+<rect x="686.5" y="98" width="20" height="60" rx="10.0" class="fm" style="opacity:.85"/>
+<path d="M 656.5 158 q -30 20 -10 40" class="ln" style="fill:none;stroke-width:2.2"/>
+<path d="M 696.5 158 q 30 20 10 40" class="ln" style="fill:none;stroke-width:2.2"/>
+<rect x="632.5" y="198" width="20" height="34" rx="10.0" class="fv" style="opacity:.85"/>
+<rect x="700.5" y="198" width="20" height="34" rx="10.0" class="fv" style="opacity:.85"/>
+<text x="676.5" y="180" text-anchor="middle" class="ts" style="font-size:10px;">loop</text>
+<path d="M597 240 L756 240" class="lv" style="stroke-width:3"/>
+<path d="M597 252 L756 252" class="lv" style="stroke-width:3"/>
+<text x="676.5" y="270" text-anchor="middle" class="ts" style="font-size:10.5px;">DNA（major groove）</text>
+<text x="676.5" y="294" text-anchor="middle" class="ts" style="font-size:10.5px;">Max（HLH／Zip）</text>
+<rect x="14" y="322" width="370" height="134" rx="10" class="br"/><text x="199" y="370.475" text-anchor="middle" class="tb" style="font-size:13.5px">✗ snRNP 不是 DNA-binding motif</text><text x="199" y="385.975" text-anchor="middle" class="ts" style="font-size:11.5px">snRNA＋蛋白質組成的顆粒（U1、U2、U4、U5、U6）</text><text x="199" y="401.475" text-anchor="middle" class="ts" style="font-size:11.5px">結合 pre-mRNA 的 intron 做剪接</text><text x="199" y="416.975" text-anchor="middle" class="ts" style="font-size:11.5px">作用對象是 RNA，不是 DNA（考古 ch26-27）</text>
+<rect x="396" y="322" width="370" height="134" rx="10" class="bx"/><text x="581" y="362.725" text-anchor="middle" class="tb" style="font-size:13.5px">記法</text><text x="581" y="378.225" text-anchor="middle" class="ts" style="font-size:11.5px">HTH、zinc finger：名字說的是「抓 DNA」</text><text x="581" y="393.725" text-anchor="middle" class="ts" style="font-size:11.5px">HLH、leucine zipper：名字說的是「形成 dimer」</text><text x="581" y="409.225" text-anchor="middle" class="ts" style="font-size:11.5px">多數 motif 都插進 major groove</text><text x="581" y="424.725" text-anchor="middle" class="ts" style="font-size:11.5px">Zn²⁺ 由 2 His＋2 Cys 抓住（不是 4 Cys）</text>
+</svg>

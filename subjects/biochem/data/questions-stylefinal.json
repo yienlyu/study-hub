@@ -651,13 +651,16 @@
   "answer": [
    "B"
   ],
-  "explain": "CTD **未磷酸化 → initiation**；**磷酸化 → 進入 elongation**；終止後去磷酸化、重新使用。**TFIIH** 同時有 **helicase** 和 **CTD kinase** 活性。\nCTD **只有真核 Pol II 有**，老師稱為「重點中的重點」。−10 是原核 promoter，由 **σ factor** 辨識。📍 Ch26 §4。\n\n🧑‍🏫 依**施純明**老師的出題習慣與上課提示編寫。",
+  "explain": "答案 **B**：TFIIH 的 **CTD kinase（CDK7）** 把 CTD 的 Ser 磷酸化 → 大量負電改變 Pol II 構型、脫離 promoter → 從 **initiation 轉為 elongation**。\n\n| 選項 | 對錯 | 說明 |\n|---|---|---|\n| (A) E. coli RNA 聚合酶也有 | ✗ | **CTD 只有真核 Pol II 有**；原核的開關是 **σ 離開**（NusA 取代） |\n| (B) 磷酸化（部分由 TFIIH）伴隨起始 → 延長 | ✓ | TFIIH 一個因子兩種活性：**helicase**（開雙股）＋**CTD kinase** |\n| (C) 辨識 −10 序列 | ✗ | −10 是原核 promoter，由 **σ factor** 辨識；真核是 **TBP** 認 TATA box |\n| (D) 先磷酸化 PIC 才能組裝 | ✗ | 順序相反：Pol II 以**未磷酸化**形式加入 PIC，起始完才磷酸化 |\n\n**CTD 循環**：未磷酸化 → initiation；磷酸化 → elongation；終止後去磷酸化、回收再用。CTD 由 **YSPTSPS** 七胺基酸重複組成，含很多 Ser（–OH）可被磷酸化。老師：「重點中的重點」。\n\n示意圖：按下方「看觀念圖」。",
   "topics": [
    "CTD 磷酸化",
    "真核轉錄"
   ],
   "pattern": "選正確／單一概念題",
-  "teacher": "施純明"
+  "teacher": "施純明",
+  "figs": [
+   "pol2-ctd"
+  ]
  },
  {
   "id": "sfb-20",

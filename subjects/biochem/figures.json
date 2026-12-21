@@ -1008,5 +1008,15 @@
   ],
   "keywords": "hairpin stem-loop inverted repeat reverse complement loop rho-independent terminator GC-rich RNA secondary structure palindrome",
   "caption": "<strong>Hairpin</strong>：一段序列和後面另一段<strong>反向互補</strong>（inverted repeat），中間留至少 3–4 nt 當 loop；stem 越長、GC 越多越穩定（ρ-independent terminator）。"
+ },
+ {
+  "id": "dna-binding-motifs",
+  "chapter": "ch28",
+  "title": "DNA-binding motif：誰抓 DNA、誰負責 dimer",
+  "topics": [
+   "DNA 結合蛋白與 hairpin"
+  ],
+  "keywords": "DNA-binding motif helix-turn-helix HTH zinc finger Cys2His2 leucine zipper bZIP helix-loop-helix HLH Max lac repressor Zif268 TFIIIA C/EBP AP-1 major groove snRNP homeodomain",
+  "caption": "<strong>HTH、zinc finger</strong> 的名字說的是抓 DNA 的部分；<strong>HLH、leucine zipper</strong> 說的是形成 dimer 的部分。<strong>snRNP</strong> 結合 pre-mRNA 做剪接，不是 DNA-binding motif。"
  }
 ]
