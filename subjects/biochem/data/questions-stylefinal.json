@@ -758,12 +758,15 @@
   "answer": [
    "A"
   ],
-  "explain": "**模板 = 病毒 RNA，引子 = 宿主 tRNA**（老師口頭說過「tRNA 當模板」，slides 標的是 **tRNA primer**，以 slides 為準）。\n反轉錄酶一條 polypeptide 有**三種活性**：RNA-dependent DNA polymerase、**RNase H**、DNA-dependent DNA polymerase。**沒有 3′→5′ 校正** → 錯誤率高 → 突變快、容易抗藥。📍 Ch26 §6。\n\n🧑‍🏫 依**施純明**老師的出題習慣與上課提示編寫。",
+  "explain": "答案 **A**：宿主 **tRNA** 的 3′ 端和病毒 RNA 5′ 端附近的 primer binding site 配對，提供 **3′-OH 當 primer**；**病毒 RNA 當模板**。\n\n| 選項 | 對錯 | 說明 |\n|---|---|---|\n| (A) tRNA 當 primer、病毒 RNA 當模板 | ✓ | |\n| (B) 有 3′→5′ exo，錯誤率很低 | ✗ | 反轉錄酶**沒有** 3′→5′ exo、不能校正 → 錯誤率比 DNA 聚合酶高 10–100 倍 → HIV 突變快、易抗藥 |\n| (C) tRNA 當模板 | ✗ | tRNA 是 primer（老師口頭說過「模板」，slides p.53 標 **primer**，以 slides 為準） |\n| (D) 只有 RNA-dependent DNA pol 活性 | ✗ | 一條 polypeptide **三種**活性：RNA-dependent DNA pol、**RNase H**、DNA-dependent DNA pol |\n\n**對照 Pol I**：也是一條蛋白三種活性，但**有** 3′→5′ 校正；反轉錄酶沒有。\n\n示意圖：按下方「看觀念圖」。",
   "topics": [
    "反轉錄酶"
   ],
   "pattern": "選正確／單一概念題",
-  "teacher": "施純明"
+  "teacher": "施純明",
+  "figs": [
+   "reverse-transcription"
+  ]
  },
  {
   "id": "sfb-23",

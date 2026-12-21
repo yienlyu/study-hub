@@ -3767,11 +3767,14 @@
   "answer": [
    "A"
   ],
-  "explain": "類第 18 題。合成新的 RNA 鏈需要 Holoenzyme（＝core enzyme＋σ factor）\n(A) 的敘述會比較像 DNA Polymerase 會出現的行為。Core enzyme 不能自行開始新的轉錄（無法 de novo 起始），需要 sigma factor。\n(B) Rifampicin 為半合成廣效殺菌性抗生素，藉與 RNA 聚合酶的 β 次單元之強力結合，而抑制細菌RNA 的合成。",
+  "explain": "答案 **A**（問哪句**錯**）：core enzyme 不能自己在 promoter 起始新鏈，要接上 **σ** 成 holoenzyme；「能 de novo 起始或延長」比較像在描述 DNA 聚合酶的說法。（細節：RNA 聚合酶本來就不需要 primer，core 在試管中仍可非專一起始，所以這句有解讀空間，但其他三句都對。）\n\n| 選項 | 判斷 | 說明 |\n|---|---|---|\n| (A) 能 de novo 起始新鏈或延長舊鏈 | ✗ | 起始要 σ |\n| (B) 起始需要 σ | ✓ | σ 認 promoter（−10、−35） |\n| (C) 用 NTP 當受質 | ✓ | ATP、GTP、CTP、UTP |\n| (D) 被 rifampicin 抑制 | ✓ | rifampicin 結合 **β subunit**（原詳解把這行標成 (B)，應為 (D)） |\n\n同型題 ch26-18 的 B 改成「沒有 σ 就沒有催化活性」（錯），所以那題答案是 A、B。\n\n示意圖：按下方「看觀念圖」。",
   "topics": [
    "RNA polymerase 與 σ factor"
   ],
-  "pattern": "選錯誤（否定）題"
+  "pattern": "選錯誤（否定）題",
+  "figs": [
+   "prok-transcription"
+  ]
  },
  {
   "id": "k113f-ch26-05",
@@ -3802,11 +3805,14 @@
   "answer": [
    "B"
   ],
-  "explain": "DNA helicase 是否參與 RNA 轉錄作用尚有爭議；參與 DNA 複製的 DNA polymerase 和 RNA 轉錄作用無直接相關。",
+  "explain": "答案 **B**：轉錄是 **DNA → RNA**，由 Pol II 自己合成 RNA；Pol II 起始過程**用不到 DNA 聚合酶活性**（那是 DNA 複製的事）。\n\n| 選項 | 有沒有參與 | 說明 |\n|---|---|---|\n| (A) DNA helicase 活性 | ✓ | **TFIIH**（XPB）解開 promoter；新研究認為它主要是 ATPase 推 DNA（translocase），課本仍寫 helicase |\n| (B) DNA polymerase 活性 | ✗ | 轉錄合成 RNA，不需要 DNA 聚合酶 |\n| (C) 形成 open complex | ✓ | closed complex → open complex，模板股露出 |\n| (D) 蛋白質結合特定 DNA 序列 | ✓ | **TBP 結合 TATA box**，再召集其他 TFII |\n\n**Pol II 起始五步**：TBP 認 TATA → TFIIF 帶 Pol II（closed complex）→ TFIIH helicase 解開 → open complex → TFIIH 的 CTD kinase 磷酸化 CTD → elongation。\n\n示意圖：按下方「看觀念圖」。",
   "topics": [
    "RNA polymerase 與 σ factor"
   ],
-  "pattern": "選錯誤（否定）題"
+  "pattern": "選錯誤（否定）題",
+  "figs": [
+   "pol2-ctd"
+  ]
  },
  {
   "id": "k113f-ch26-06",
@@ -4287,12 +4293,15 @@
    "A",
    "B"
   ],
-  "explain": "類第 4 題\n(A) 合成新的 RNA 鏈需要 Holo Enzyme。\n(B) Elongation 時缺乏 sigma factor，Core Enzyme 依然有酵素活性。\n(C) Triphosphatases 是水解酶，水解酶不該是受質，要抓錯字的話(C)也可以算錯。",
+  "explain": "題庫答案 **A、B**（問哪句**錯**）。\n\n| 選項 | 判斷 | 說明 |\n|---|---|---|\n| (A) 能 de novo 起始新鏈或延長舊鏈 | ✗（課程） | core 不能自己在 promoter 起始，要接上 **σ** 成 holoenzyme。細節：RNA 聚合酶本來就不需要 primer，core 在試管中仍可非專一起始，所以這句有解讀空間 |\n| (B) 沒有 σ 就沒有催化活性 | **✗（一定錯）** | 延長期 σ 已離開，**core 自己合成 RNA**，本身就有催化活性；σ 只負責認 promoter |\n| (C) 用 nucleoside 5′-triphosphatases 當受質 | ✓（不抓錯字） | 本意是 **NTP**；triphosph**atase** 是水解酶，要抓錯字也可算錯 |\n| (D) 被 rifampicin 抑制 | ✓ | rifampicin 結合 **β subunit**，阻斷起始 |\n\n**單選先選 B**（沒有爭議）。同型題 ch26-04 把 B 改成正確敘述，答案是 A。\n\n示意圖：按下方「看觀念圖」。",
   "note": "共筆公布的答案為 A、B（複選或送分），選任一個都算對。",
   "topics": [
    "RNA polymerase 與 σ factor"
   ],
-  "pattern": "選錯誤（否定）題"
+  "pattern": "選錯誤（否定）題",
+  "figs": [
+   "prok-transcription"
+  ]
  },
  {
   "id": "k113f-ch26-19",

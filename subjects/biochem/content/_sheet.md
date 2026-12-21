@@ -242,6 +242,20 @@
 
 **記法**：r、s、t → 把 s 換 m → **rRNA、mRNA、tRNA = Pol I、II、III**；Pol III 的 promoter 在**基因內部**；真核聚合酶**都不認原核 promoter**（要靠轉錄因子，不用 σ）。
 
+## 期末比較｜RNA 聚合酶：core enzyme vs holoenzyme
+@ch ch26
+@fig prok-transcription
+|  | Core enzyme（α₂ββ′ω） | Holoenzyme（core＋σ） |
+| --- | --- | --- |
+| 催化合成 RNA | **有** | 有 |
+| 認 promoter | **不行** | **可以**（σ 認 −10、−35） |
+| 負責階段 | **elongation**（σ 離開、NusA 取代） | **initiation** |
+| 需要 primer？ | 不需要（RNA 聚合酶都不用） | 不需要 |
+| 受質 | **NTP**（ATP、GTP、CTP、UTP） | NTP |
+| Rifampicin | 結合 **β subunit** → 抑制（原核） | 同左 |
+
+**記法**：core **有催化活性**（延長靠它）、**不認 promoter**；σ 只負責認 promoter；RNA 聚合酶**不需要 primer**；rifampicin 卡 **β subunit**。
+
 ## 期末比較｜轉錄起始：原核 vs 真核
 @ch ch26
 @fig pol2-ctd
