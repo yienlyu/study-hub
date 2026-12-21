@@ -3833,11 +3833,15 @@
   "answer": [
    "B"
   ],
-  "explain": "真核和原核生物的轉錄系統有根本的差異，包括啟動子序列和所需的輔助因子都不同。在細菌中RNA polymerase 需要相關的輔助因子來和啟動子識別和結合。另一方面，真核生物的過程要複雜得多。真核生物至少需要七個轉錄因子才能使 RNA polymerase II 與啟動子結合。",
+  "explain": "答案 **B**：真核的三種 RNA 聚合酶**自己都不認 promoter**，要先由各自的**轉錄因子**（Pol I：SL1／UBF；Pol II：TBP／TFII；Pol III：TFIIIA／B／C）結合 promoter，再把聚合酶帶過來。原核 promoter（−10、−35）是給 **σ factor** 認的，真核沒有 σ，所以三種都不認得原核 promoter。\n\n| 選項 | 對錯 | 說明 |\n|---|---|---|\n| (A) 三種都認得原核 promoter | ✗ | 原核 promoter 由 σ 辨識；真核靠自己的轉錄因子 |\n| (B) 三種都認不得 | ✓ | 聚合酶本身不認 promoter，轉錄因子只認真核序列 |\n| (C) 只有 Pol I 認得 | ✗ | Pol I 的 promoter 是 rRNA 基因上游 GC-rich 的 core＋UCE，靠 SL1／UBF |\n| (D) 只有 Pol II 認得 | ✗ | 最容易誤選：Pol II 的 **TATA box（約 −30）** 長得像原核 −10（TATAAT），但認它的是 **TBP**，不是 σ |\n\n| | Pol I | Pol II | Pol III |\n|---|---|---|---|\n| 轉錄 | rRNA（28S、18S、5.8S） | mRNA | tRNA、5S rRNA |\n| Promoter | 上游 GC-rich | 上游 TATA box | **基因內部** |\n| 轉錄因子 | SL1、UBF | TFII（TBP） | TFIIIA、B、C |\n\n示意圖：按下方「看觀念圖」。",
   "topics": [
    "RNA polymerase 與 σ factor"
   ],
-  "pattern": "選正確／單一概念題"
+  "pattern": "選正確／單一概念題",
+  "figs": [
+   "prok-transcription",
+   "pol2-ctd"
+  ]
  },
  {
   "id": "k113f-ch26-07",
@@ -3939,12 +3943,16 @@
   "answer": [
    "D"
   ],
-  "explain": "真核細胞中的 TBP 與大腸桿菌中 Holo Enzyme 的 σ 次單元作用類似，皆是辨識啟動子（Promoter Recognition）。TBP 可以和各個 TBP 相關因子共同組成通用轉錄因子 TFIID，再進一步組成 RNA polymerase II 的轉錄起始複合物。",
+  "explain": "答案 **D**：TBP 和 σ factor 都負責**辨識 promoter**、把 RNA 聚合酶帶到起點。原核 **σ** 認 **−10、−35**，帶著 holoenzyme 就位；真核 **TBP**（TFIID）**最先**結合 **TATA box（約 −30）**，再召集 TFIIB 等 TFII，最後帶 **Pol II** 就位。\n\n| 選項 | 對錯 | _E. coli_ 的這個蛋白做什麼 |\n|---|---|---|\n| (A) CAP | ✗ | cAMP–CAP 是特定 operon（如 lac）的 **activator**（正向調控）；真核類比是 activator／enhancer 結合蛋白 |\n| (B) ρ factor | ✗ | **ρ-dependent 終止**（ATP-dependent helicase），是終止不是起始 |\n| (C) lac I | ✗ | **repressor**，結合 operator 關掉轉錄（負向調控） |\n| (D) σ factor | ✓ | 辨識 promoter、帶 RNA 聚合酶就位，起始後離開 |\n\n**判斷法**：先問它在轉錄的哪一步、是不是每個基因都需要 → 起始＋辨識 promoter＋基本因子 → **σ ≈ TBP**。對應關係：σ 離開 ≈ CTD 磷酸化（起始 → 延長）。\n\n示意圖：按下方「看觀念圖」。",
   "topics": [
    "RNA polymerase 與 σ factor",
    "轉錄終止"
   ],
-  "pattern": "選正確／單一概念題"
+  "pattern": "選正確／單一概念題",
+  "figs": [
+   "prok-transcription",
+   "pol2-ctd"
+  ]
  },
  {
   "id": "k113f-ch26-10",

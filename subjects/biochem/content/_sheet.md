@@ -230,6 +230,35 @@
 
 - mRNA 和**編碼股**序列一樣（T 換 U），和**模板股**互補。
 
+## 期末比較｜真核三種 RNA 聚合酶與 promoter
+@ch ch26
+@fig pol2-ctd
+|  | Pol I | Pol II | Pol III |
+| --- | --- | --- | --- |
+| 轉錄什麼 | **rRNA**（28S、18S、5.8S） | **mRNA**、多數 snRNA | **tRNA、5S rRNA**、U6 |
+| Promoter 位置 | 上游，GC-rich（core＋UCE） | 上游，**TATA box（約 −30）**、Inr | **在基因內部**（box A、box B／C） |
+| 轉錄因子 | SL1、UBF | **TFII**（TBP／TFIID、B、E、F、H） | **TFIIIA、B、C**（5S：A → C → B） |
+| α-amanitin | 不受抑制 | **非常敏感** | 高濃度才抑制 |
+
+**記法**：r、s、t → 把 s 換 m → **rRNA、mRNA、tRNA = Pol I、II、III**；Pol III 的 promoter 在**基因內部**；真核聚合酶**都不認原核 promoter**（要靠轉錄因子，不用 σ）。
+
+## 期末比較｜轉錄起始：原核 vs 真核
+@ch ch26
+@fig pol2-ctd
+|  | _E. coli_ | 真核（Pol II） |
+| --- | --- | --- |
+| RNA Pol | **一種**（α₂ββ′ωσ） | **三種**（I：rRNA、II：mRNA、III：tRNA、5S） |
+| 辨識 promoter | **σ factor**（σ70 housekeeping、σ32 heat shock） | **TBP**（TFIID）→ 召集 TFIIA、B、E、F、H |
+| Promoter | **−10（Pribnow box）、−35** | **TATA box（約 −30）**、Inr |
+| 打開雙股 | RNA 聚合酶自己打開（bending） | **TFIIH 的 helicase** |
+| 起始 → 延長的開關 | **σ 離開**，NusA 取代 | **CTD 磷酸化**（TFIIH 的 CTD kinase） |
+| 正向調控 | **CAP**（cAMP–CRP，activator） | activator、enhancer |
+| 負向調控 | **lac I**（repressor 結合 operator） | repressor、silencer |
+| 終止 | ρ-independent（GC-rich hairpin＋U）、**ρ-dependent**（ATP helicase） | 和 3′ 端 endonuclease 切斷、poly(A) 偶聯 |
+| 轉錄與轉譯 | **同時**（細胞質） | 分開（核內轉錄 → 加工 → 送出） |
+
+**記法**：**σ ≈ TBP**（辨識 promoter）；σ 離開 ≈ **CTD 磷酸化**（起始 → 延長）；CAP＝activator、lac I＝repressor、ρ＝終止。
+
 ## 期末比較｜轉錄終止：ρ-independent vs ρ-dependent
 @ch ch26
 @fig prok-transcription
