@@ -938,5 +938,15 @@
   ],
   "keywords": "steroid hormone nuclear receptor serum binding protein HRE hormone response element zinc finger DNA-binding domain hormone-binding domain dimer coactivator corepressor transcription tamoxifen RU486 mifepristone thyroid",
   "caption": "類固醇穿過細胞膜 → 結合<strong>細胞質受體</strong> → 複合體進核、用 <strong>zinc finger 抓住 HRE</strong>（DNA 調控序列）→ 改變<strong>轉錄</strong>，數小時到數天才有效應。"
+ },
+ {
+  "id": "reverse-complement",
+  "chapter": "ch24",
+  "title": "互補股怎麼寫：配對＋倒過來（反向平行）",
+  "topics": [
+   "DNA 結構與染色體"
+  ],
+  "keywords": "complementary strand reverse complement antiparallel hybridization base pairing 5' 3' palindrome hydrogen bond A=T G≡C 雜交 互補 反向平行",
+  "caption": "先<strong>逐一配對</strong>（A=T、G≡C），再<strong>倒過來從 5′ 寫起</strong>。只配對不倒（同向平行）是最常見的陷阱。"
  }
 ]

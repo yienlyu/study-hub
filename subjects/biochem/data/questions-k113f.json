@@ -2193,11 +2193,14 @@
   "answer": [
    "A"
   ],
-  "explain": "Operator 是 DNA 上讓 repressor 結合的序列。Activator、repressor、transactivator 都是蛋白質（會結合 DNA，但本身不是 DNA 序列）。",
+  "explain": "答案 (A)：只有 **operator** 是 **DNA 上的一段序列**（repressor 的結合位置，在 promoter 附近）。另外三個都是**蛋白質**（轉錄因子）：會**結合** DNA，但本身不是 DNA。\n示意圖：按下方「看觀念圖」（Lac operon 的四種狀態），operator 是 DNA 上的一格，repressor 是接上去的蛋白質。\n\n| 選項 | 本質 | 做什麼 |\n| --- | --- | --- |\n| (A) Operator | **DNA 序列** ✓ | repressor 結合的位置；接上就擋住轉錄 |\n| (B) Activator | 蛋白質 | 結合 DNA，**促進**轉錄，例如 CRP（CAP）–cAMP |\n| (C) Repressor | 蛋白質 | 結合 operator，**抑制**轉錄，例如 lacI 的產物 |\n| (D) Transactivator | 蛋白質 | 從別的基因做出來、再回頭活化目標基因（trans-acting），例如類固醇受體 |\n\n記法：結尾是 **-or** 的蛋白質是會「做事」的分子；**operator 是被它們抓住的「位置」**。\n\n| | 本質 | 例子 |\n| --- | --- | --- |\n| **cis-acting element** | DNA 序列 | operator、promoter、CRP site、enhancer、HRE |\n| **trans-acting factor** | 蛋白質（或 RNA） | repressor、activator、transactivator、類固醇受體 |\n\n⚠️ 中文譯名：老師的 slides 把 operator 寫「操縱子」、operon 寫「操縱基因」；很多書和國考題把 **operon** 叫「操縱子」。看到「操縱子」先看括號裡的英文。\n\n📍 基因表現調控章「Lac operon：各個零件」表格下方，有觀念圖；基因體章「高頻考點」第 8 點。",
   "topics": [
    "DNA 結構與染色體"
   ],
-  "pattern": "選正確／單一概念題"
+  "pattern": "選正確／單一概念題",
+  "figs": [
+   "lac-operon-states"
+  ]
  },
  {
   "id": "k113f-ch25-05",
