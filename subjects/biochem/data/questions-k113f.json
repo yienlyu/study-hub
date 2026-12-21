@@ -3136,12 +3136,15 @@
   "answer": [
    "D"
   ],
-  "explain": "先利用 primase 合成 RNA 引子，再 DNA polymerase III 延長，然後利用 DNA polymerase I 移除引子，最後利用 DNA ligase 連接 Backbone。",
+  "explain": "先利用 primase 合成 RNA 引子，再 DNA polymerase III 延長，然後利用 DNA polymerase I 移除引子，最後利用 DNA ligase 連接 Backbone。\n示意圖：按下方「看觀念圖」（Fig. 36 複製叉上的蛋白質）。",
   "topics": [
    "DNA polymerase 種類與活性",
    "Replication fork：primase、helicase、Okazaki"
   ],
-  "pattern": "選正確／單一概念題"
+  "pattern": "選正確／單一概念題",
+  "figs": [
+   "replication-fork"
+  ]
  },
  {
   "id": "k113f-ch25-32",
@@ -3599,12 +3602,15 @@
   "answer": [
    "B"
   ],
-  "explain": "PCNA 是真核的 DNA sliding clamp（三聚體環），和 pol δ 結合，讓聚合酶一次能合成數千個核苷酸而不脫離（提高 processivity），功能等同 E. coli Pol III 的 β clamp。",
+  "explain": "答案 (B)：**PCNA** 是真核的 **sliding clamp**，功能和 *E. coli* **DNA Pol III 的 β subunit（β clamp）** 一樣：像甜甜圈一樣套在 DNA 上，把聚合酶「扣」在 DNA 上滑動，聚合酶就不會合成幾個核苷酸就掉下來 → 提高 **processivity**（結合一次、不脫離能連續合成的核苷酸數）。\n示意圖：按下方「看觀念圖」。\n\n| 選項 | 對錯 | 說明 |\n| --- | --- | --- |\n| (A) 幫助端粒複製 | ✗ | 端粒靠 **telomerase**（RNA 模板＋反轉錄酶 TERT） |\n| (B) 環狀 sliding clamp，提高 processivity | ✓ | PCNA 和 β clamp 共同的核心功能 |\n| (C) 3′→5′ 校正活性 | ✗ | 校正是**聚合酶自己**的 exonuclease（Pol III 的 ε subunit、Pol δ／ε）；clamp 沒有酵素活性 |\n| (D) 增加速度但不增加 processivity | ✗ | 剛好相反，clamp 增加的就是 **processivity** |\n| (E) 參與 DNA 修復 | △ | 對 PCNA 來說是對的（mismatch repair、translesion synthesis 的平台），但題目問的是它**和 β subunit 相似的功能** |\n\n記法：clamp ＝ 夾子 ＝ **環** ＝ 不掉下來 ＝ **processivity**。\n\n| | E. coli | 真核 |\n| --- | --- | --- |\n| 名稱 | β clamp（Pol III 的 β subunit） | **PCNA** |\n| 組成 | 同二聚體 | **同三聚體** |\n| 裝上它的（clamp loader，用 ATP） | γ complex | **RFC** |\n| 搭配的聚合酶 | Pol III | Pol δ、Pol ε |\n\n相關數字：processivity Pol I 約 3–200、Pol III 約 **500,000**。\n\n📍 DNA 代謝章「DNA polymerase 種類」Pol III holoenzyme 段落，有觀念圖。",
   "topics": [
    "DNA polymerase 種類與活性",
    "Topoisomerase 與 telomerase"
   ],
-  "pattern": "選正確／單一概念題"
+  "pattern": "選正確／單一概念題",
+  "figs": [
+   "sliding-clamp"
+  ]
  },
  {
   "id": "k113f-ch26-01",

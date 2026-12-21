@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 410" role="img" aria-label="Sliding clamp：clamp loader 用 ATP 把環打開、套在 primer 和模板交界的雙股 DNA 上；聚合酶扣在環上，環沿著 DNA 滑動，聚合酶不會掉下來，processivity 提高。大腸桿菌是 Pol III 的 β subunit（β clamp，同二聚體，由 γ complex 裝上）；真核是 PCNA（同三聚體，由 RFC 裝上，搭配 Pol δ 和 Pol ε）。錯誤選項：端粒靠 telomerase；校正是聚合酶自己的 3 到 5 exonuclease；clamp 增加的是 processivity 不是速度；PCNA 也參與修復，但不是它和 β subunit 相似的核心功能。">
+<defs><marker id="slidin-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="slidin-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="slidin-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="slidin-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="slidin-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">Sliding clamp：把聚合酶「扣」在 DNA 上</text>
+<path d="M34 158 L466 158" class="lv" style="stroke-width:3.4"/>
+<text x="18" y="162" class="ts" style="font-size:11px;">3′</text>
+<text x="470" y="162" class="ts" style="font-size:11px;">5′</text>
+<text x="18" y="182" class="ts" style="font-size:11px;">5′</text>
+<path d="M34 178 L96 178" class="lr" style="stroke-width:5"/>
+<path d="M96 178 L262 178" class="lg" marker-end="url(#slidin-fg)" style="stroke-width:3.4"/>
+<text x="64" y="196" text-anchor="middle" class="ts tr" style="font-size:10.5px;">primer</text>
+<text x="372" y="150" text-anchor="middle" class="ts" style="font-size:11px;">模板股</text>
+<ellipse cx="272" cy="168" rx="17" ry="34" class="lv" style="fill:none;stroke-width:6"/>
+<g class="hot" data-tip="聚合酶本身負責合成和 &lt;b&gt;3′→5′ 校正&lt;/b&gt;（Pol III 的 ε subunit），clamp 沒有酵素活性。" data-label="聚合酶"><rect x="208" y="52" width="148" height="48" rx="10" class="bg"/><text x="282" y="72.975" text-anchor="middle" class="tb" style="font-size:13.5px">聚合酶</text><text x="282" y="88.475" text-anchor="middle" class="ts" style="font-size:11.5px">Pol III core／Pol δ</text></g>
+<path d="M282 100 L276 134" class="ln" style="stroke-width:2"/>
+<text x="290" y="122" class="ts" style="font-size:11px;">扣在環上</text>
+<g class="hot" data-tip="大腸桿菌是 γ complex（Pol III 的 clamp-loading complex），真核是 &lt;b&gt;RFC&lt;/b&gt;。裝好後 loader 要先離開，聚合酶才接得上。" data-label="clamp loader（ATP）"><rect x="24" y="52" width="168" height="52" rx="10" class="bw"/><text x="108" y="67.05" text-anchor="middle" class="tb" style="font-size:13px">clamp loader（ATP）</text><text x="108" y="82.55" text-anchor="middle" class="ts" style="font-size:11.5px">γ complex／RFC</text><text x="108" y="98.05" text-anchor="middle" class="ts" style="font-size:11.5px">打開環、套上 DNA</text></g>
+<path d="M150 104 L252 150" class="ln dash" marker-end="url(#slidin-fk)"/>
+<path d="M300 214 L420 214" class="lv" marker-end="url(#slidin-fv)"/>
+<text x="360" y="232" text-anchor="middle" class="ts">沿著 DNA 滑動，不掉下來</text>
+<g class="hot" data-tip="Processivity：聚合酶結合一次、不脫離能連續合成的核苷酸數。Pol III 約 500,000，Pol I 只有 3–200。" data-label="環不鬆開 → 一次合成很長 → processivity ↑（不是速度）"><rect x="14" y="244" width="456" height="42" rx="10" class="bp"/><text x="242" y="269.725" text-anchor="middle" class="tb" style="font-size:13.5px">環不鬆開 → 一次合成很長 → processivity ↑（不是速度）</text></g>
+<rect x="14" y="296" width="456" height="100" rx="10" class="bx"/>
+<text x="26" y="318" class="tb" style="font-size:12.5px;"></text>
+<text x="132" y="318" class="tb" style="font-size:12.5px;">E. coli</text>
+<text x="316" y="318" class="tb" style="font-size:12.5px;">真核</text>
+<text x="26" y="336" class="tb" style="font-size:12.5px;">名稱</text>
+<text x="132" y="336" class="ts" style="font-size:12.5px;">β clamp（β subunit）</text>
+<text x="316" y="336" class="tb tv" style="font-size:12.5px;">PCNA</text>
+<text x="26" y="354" class="tb" style="font-size:12.5px;">組成</text>
+<text x="132" y="354" class="ts" style="font-size:12.5px;">同二聚體（2 個）</text>
+<text x="316" y="354" class="tb tv" style="font-size:12.5px;">同三聚體（3 個）</text>
+<text x="26" y="372" class="tb" style="font-size:12.5px;">裝上它的</text>
+<text x="132" y="372" class="ts" style="font-size:12.5px;">γ complex</text>
+<text x="316" y="372" class="tb tv" style="font-size:12.5px;">RFC</text>
+<text x="26" y="390" class="tb" style="font-size:12.5px;">搭配</text>
+<text x="132" y="390" class="ts" style="font-size:12.5px;">Pol III</text>
+<text x="316" y="390" class="tb tv" style="font-size:12.5px;">Pol δ、Pol ε</text>
+<rect x="486" y="34" width="280" height="86" rx="10" class="br"/><text x="626" y="66.225" text-anchor="middle" class="tb" style="font-size:13.5px">✗ 幫助端粒複製</text><text x="626" y="81.725" text-anchor="middle" class="ts" style="font-size:11.5px">端粒靠 telomerase</text><text x="626" y="97.225" text-anchor="middle" class="ts" style="font-size:11.5px">（RNA 模板＋反轉錄酶 TERT）</text>
+<rect x="486" y="126" width="280" height="86" rx="10" class="br"/><text x="626" y="158.225" text-anchor="middle" class="tb" style="font-size:13.5px">✗ 3′→5′ 校正活性</text><text x="626" y="173.725" text-anchor="middle" class="ts" style="font-size:11.5px">校正是聚合酶自己的 exo</text><text x="626" y="189.225" text-anchor="middle" class="ts" style="font-size:11.5px">（Pol III 的 ε）；clamp 沒有酵素活性</text>
+<rect x="486" y="218" width="280" height="86" rx="10" class="br"/><text x="626" y="250.225" text-anchor="middle" class="tb" style="font-size:13.5px">✗ 加快速度、不增加 processivity</text><text x="626" y="265.725" text-anchor="middle" class="ts" style="font-size:11.5px">剛好相反：clamp 增加的就是</text><text x="626" y="281.225" text-anchor="middle" class="ts" style="font-size:11.5px">processivity</text>
+<rect x="486" y="310" width="280" height="86" rx="10" class="bw"/><text x="626" y="342.225" text-anchor="middle" class="tb" style="font-size:13.5px">△ 參與 DNA 修復</text><text x="626" y="357.725" text-anchor="middle" class="ts" style="font-size:11.5px">PCNA 確實也是修復蛋白的平台</text><text x="626" y="373.225" text-anchor="middle" class="ts" style="font-size:11.5px">但不是它和 β subunit 相似的核心功能</text>
+</svg>

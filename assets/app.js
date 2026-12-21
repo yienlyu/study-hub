@@ -3470,9 +3470,9 @@
       id: "killer",
       name: "殺手數獨",
       en: "Killer Sudoku",
-      blurb: "虛線籠子和總和，外加零星幾個提示數字。",
+      blurb: "開局一個數字都沒有，只有虛線籠子和總和；要會用 45 法則才解得開。",
       rules:
-        "規則同數獨；另外每個虛線籠子裡的數字加起來要等於左上角的總和，籠子裡的數字也不能重複。小技巧：任何一橫列、一直行、一宮加起來都是 45。",
+        "規則同數獨；另外每個虛線籠子裡的數字加起來要等於左上角的總和，籠子裡的數字也不能重複。難度比照 sudoku.com 的 expert：開局不給任何數字，一定要用 45 法則（任何一橫列、一直行、一宮加起來都是 45）才能起步，但全程不用猜。",
     },
     {
       id: "nonogram",
@@ -4504,7 +4504,7 @@
       })
       .join("");
     side.innerHTML = `
-      <div class="game-msg" id="gMsg" aria-live="polite">${killer ? "先找總和很小或很大的籠子（例如 2 格 = 3 只能是 1、2），再用「每一宮總和 45」去推。" : "點一格，再按數字或用鍵盤輸入。"}</div>
+      <div class="game-msg" id="gMsg" aria-live="polite">${killer ? "開局沒有數字：先找一宮（或一列）裡只差一格沒被籠子包完的地方，用「總和 45」算出那一格；再搭配總和很小或很大的籠子（例如 2 格 = 3 只能是 1、2）往下推。" : "點一格，再按數字或用鍵盤輸入。"}</div>
       <div class="sd-pad">${[1, 2, 3, 4, 5, 6, 7, 8, 9].map((d) => `<button type="button" class="sd-key" data-d="${d}"><b>${d}</b><small></small></button>`).join("")}</div>
       <div class="game-tools">
         <button class="btn" type="button" id="gUndo">${ic("rotate")}復原</button>
@@ -4630,7 +4630,13 @@
           ? `<b>${where}</b>：把同一橫列、直行、宮${killer ? "和籠子總和" : ""}已有的數字刪掉後，這格只剩 <b>${h.d}</b>。`
           : h.why === "hidden"
             ? `<b>${h.d}</b> 在這一${h.unit}裡只剩 <b>${where}</b> 能放。`
-            : `這一步需要進階技巧，直接揭曉 <b>${where}</b> 是 <b>${h.d}</b>。`,
+            : h.why === "cage"
+              ? `<b>${where}</b>：列出籠子總和可能的數字組合，再和同列、行、宮交叉排除，這格只能是 <b>${h.d}</b>。`
+              : h.why === "rule45"
+                ? h.kind === "in"
+                  ? `<b>45 法則</b>：${h.region}加起來是 ${45 * h.n}，扣掉完整落在裡面的籠子（共 ${h.inner}），剩下沒被包住的格子總和是 ${h.total}${h.known ? `，再扣掉已填的 ${h.known}` : ""} → <b>${where}</b> 是 <b>${h.d}</b>。`
+                  : `<b>45 法則</b>：${h.region}加起來是 ${45 * h.n}；跨出去的籠子伸到外面的格子，總和是 ${h.total}${h.known ? `，扣掉已填的 ${h.known}` : ""} → <b>${where}</b> 是 <b>${h.d}</b>。`
+                : `這一步需要進階技巧，直接揭曉 <b>${where}</b> 是 <b>${h.d}</b>。`,
       );
       commit(ch, false);
     };

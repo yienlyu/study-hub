@@ -2,7 +2,7 @@
  * window.SH_GAMES = { sudoku, killer, nonogram, minesweeper }；也可當 Web Worker 在背景出題
  * 四種都只出 expert：
  *   數獨      唯一解、只用唯一候選數 / 隱性唯一解不能解完；挖到最少後再補回幾格（約 30 格提示）
- *   殺手數獨  籠子 2–5 格（偏小）、另給 8 格提示數字，唯一解
+ *   殺手數獨  開局不給數字、籠子 2–5 格；唯一解，且基本技巧解不完、要用 45 法則（不用猜）
  *   數織      15×15，唯一解且只靠逐行推理就能解完（不用猜），取推理輪數偏少的那盤
  *   踩地雷    30×16、99 顆雷，先翻開一塊起始區，之後只靠單格 / 子集推理就能掃完（不用猜）
  */
@@ -34,18 +34,24 @@
   const COL = (i) => i % 9;
   const BOX = (i) => ((ROW(i) / 3) | 0) * 3 + ((COL(i) / 3) | 0);
   const UNITS = [];
-  for (let r = 0; r < 9; r++) UNITS.push([...Array(9)].map((_, c) => r * 9 + c));
-  for (let c = 0; c < 9; c++) UNITS.push([...Array(9)].map((_, r) => r * 9 + c));
+  for (let r = 0; r < 9; r++)
+    UNITS.push([...Array(9)].map((_, c) => r * 9 + c));
+  for (let c = 0; c < 9; c++)
+    UNITS.push([...Array(9)].map((_, r) => r * 9 + c));
   for (let b = 0; b < 9; b++)
     UNITS.push(
       [...Array(9)].map(
-        (_, k) => (((b / 3) | 0) * 3 + ((k / 3) | 0)) * 9 + (b % 3) * 3 + (k % 3),
+        (_, k) =>
+          (((b / 3) | 0) * 3 + ((k / 3) | 0)) * 9 + (b % 3) * 3 + (k % 3),
       ),
     );
   const PEERS = [...Array(81)].map((_, i) => {
     const s = new Set();
     for (let j = 0; j < 81; j++)
-      if (j !== i && (ROW(j) === ROW(i) || COL(j) === COL(i) || BOX(j) === BOX(i)))
+      if (
+        j !== i &&
+        (ROW(j) === ROW(i) || COL(j) === COL(i) || BOX(j) === BOX(i))
+      )
         s.add(j);
     return [...s];
   });
@@ -131,7 +137,10 @@
   }
 
   // 回溯解題：limit 解就停；maxNodes 超過就丟 "abort"
-  function solve(grid, { cages = null, limit = 2, random = false, maxNodes = Infinity } = {}) {
+  function solve(
+    grid,
+    { cages = null, limit = 2, random = false, maxNodes = Infinity } = {},
+  ) {
     const st = makeState(grid, cages);
     const sols = [];
     if (!st.ok) return sols;
@@ -145,7 +154,8 @@
         bm = 0,
         bc = 10;
       for (let i = 0; i < 81; i++)
-        if (!st.g[i]) cm[i] = ALL & ~(st.rowM[ROW(i)] | st.colM[COL(i)] | st.boxM[BOX(i)]);
+        if (!st.g[i])
+          cm[i] = ALL & ~(st.rowM[ROW(i)] | st.colM[COL(i)] | st.boxM[BOX(i)]);
       // 籠子：只留「剩下的數字都還有格子可放」的組合
       if (st.cs)
         for (let k = 0; k < st.cs.length; k++) {
@@ -156,7 +166,7 @@
           for (const i of st.cells[k]) if (!st.g[i]) room |= cm[i];
           for (const combo of COMBOS[c.size][c.sum])
             if ((combo & c.used) === c.used && !(combo & ~c.used & ~room))
-              (allow |= combo), (must &= combo);
+              ((allow |= combo), (must &= combo));
           if (!allow) return false;
           c.allow = allow & ~c.used;
           c.must = must & ~c.used;
@@ -166,7 +176,7 @@
         if (st.g[i]) continue;
         const c = popc(cm[i]);
         if (!c) return false;
-        if (c < bc) (bc = c), (bm = cm[i]), (best = i);
+        if (c < bc) ((bc = c), (bm = cm[i]), (best = i));
       }
       if (best < 0) {
         sols.push(Array.from(st.g));
@@ -180,7 +190,7 @@
           const at = [];
           for (const i of cells) if (!st.g[i] && cm[i] & (1 << d)) at.push(i);
           if (!at.length) return false;
-          if (at.length < bc) (bc = at.length), (digit = d), (spots = at);
+          if (at.length < bc) ((bc = at.length), (digit = d), (spots = at));
         }
         return true;
       };
@@ -215,7 +225,8 @@
     return sols;
   }
 
-  const fullGrid = () => solve(Array(81).fill(0), { limit: 1, random: true })[0];
+  const fullGrid = () =>
+    solve(Array(81).fill(0), { limit: 1, random: true })[0];
 
   // 只用唯一候選數（naked single）與隱性唯一解（hidden single）能不能解完
   function singlesSolve(grid) {
@@ -238,7 +249,7 @@
             have = false;
           for (const i of u) {
             if (st.g[i] === d) have = true;
-            else if (!st.g[i] && cand(st, i) & (1 << d)) (at = i), n++;
+            else if (!st.g[i] && cand(st, i) & (1 << d)) ((at = i), n++);
           }
           if (!have && n === 1) {
             place(st, at, d);
@@ -265,21 +276,266 @@
           have = false;
         for (const i of UNITS[k]) {
           if (st.g[i] === d) have = true;
-          else if (!st.g[i] && cand(st, i) & (1 << d)) (at = i), n++;
+          else if (!st.g[i] && cand(st, i) & (1 << d)) ((at = i), n++);
         }
         if (!have && n === 1)
           return { i: at, d, why: "hidden", unit: names[(k / 9) | 0] };
       }
     let best = -1,
       bc = 10;
+    if (prefer === -2) return { why: "reveal" };
     if (prefer >= 0 && !st.g[prefer]) best = prefer;
     else
       for (let i = 0; i < 81; i++) {
         if (st.g[i]) continue;
         const c = popc(cand(st, i));
-        if (c < bc) (bc = c), (best = i);
+        if (c < bc) ((bc = c), (best = i));
       }
     return best < 0 ? null : { i: best, d: solution[best], why: "reveal" };
+  }
+
+  // ------------------------------------------------------------ 殺手數獨：邏輯解題（分級、提示用）
+  // 總和限制 { cells, sum, cage }：真的籠子（cage: true），或 45 法則推出來的虛擬籠子
+  const sameUnit = (a, b) =>
+    ROW(a) === ROW(b) || COL(a) === COL(b) || BOX(a) === BOX(b);
+  const UNIT_NAME = (k) =>
+    `第 ${(k % 9) + 1} ${["橫列", "直行", "宮"][(k / 9) | 0]}`;
+  // 45 法則：區域（1 個單位，或 2–3 條相鄰的橫列 / 直行）總和 = 45 × 單位數
+  //   innies：區域裡、不屬於「完整落在區域內的籠子」的格子，總和 = 45k − 內部籠子總和
+  //   outies：跨出區域的籠子伸出去的格子，總和 = 這些籠子總和 − innies 總和
+  function rule45(cages) {
+    const regions = [];
+    for (let k = 0; k < 27; k++)
+      regions.push({ cells: UNITS[k], n: 1, name: UNIT_NAME(k) });
+    for (const base of [0, 9])
+      for (const len of [2, 3])
+        for (let a = 0; a + len <= 9; a++) {
+          const cells = [];
+          for (let k = a; k < a + len; k++) cells.push(...UNITS[base + k]);
+          const kind = base ? "直行" : "橫列";
+          regions.push({
+            cells,
+            n: len,
+            name: `第 ${a + 1}–${a + len} ${kind}`,
+          });
+        }
+    const out = [],
+      seen = new Set();
+    for (const R of regions) {
+      const inR = new Set(R.cells);
+      let sin = 0,
+        spart = 0;
+      const innies = [],
+        outies = [];
+      for (const c of cages) {
+        const k = c.cells.filter((i) => inR.has(i)).length;
+        if (!k) continue;
+        if (k === c.cells.length) sin += c.sum;
+        else {
+          spart += c.sum;
+          for (const i of c.cells) (inR.has(i) ? innies : outies).push(i);
+        }
+      }
+      const isum = 45 * R.n - sin;
+      for (const [cells, sum, kind] of [
+        [innies, isum, "in"],
+        [outies, spart - isum, "out"],
+      ]) {
+        if (!cells.length || cells.length > 4) continue;
+        const key = cells
+          .slice()
+          .sort((a, b) => a - b)
+          .join(",");
+        if (seen.has(key)) continue;
+        seen.add(key);
+        out.push({
+          cells,
+          sum,
+          cage: false,
+          kind,
+          region: R.name,
+          n: R.n,
+          inner: sin,
+        });
+      }
+    }
+    return out;
+  }
+  // 依候選數列出某個總和限制所有可能的填法（同一單位的兩格不能相同）；回傳每格可用數字與必含數字
+  function consScan(con, cand) {
+    const cells = con.cells
+        .slice()
+        .sort((a, b) => popc(cand[a]) - popc(cand[b])),
+      n = cells.length,
+      can = new Int32Array(n),
+      pick = new Int8Array(n);
+    let must = ALL,
+      any = false;
+    const lo = cells.map((i) => digitsOf(cand[i])[0] || 10),
+      hi = cells.map((i) => digitsOf(cand[i]).pop() || 0);
+    const rest = (j, f) => {
+      let t = 0;
+      for (let k = j; k < n; k++) t += f[k];
+      return t;
+    };
+    const rec = (j, sum) => {
+      if (j === n) {
+        if (sum !== con.sum) return;
+        any = true;
+        let m = 0;
+        for (let k = 0; k < n; k++)
+          ((can[k] |= 1 << pick[k]), (m |= 1 << pick[k]));
+        must &= m;
+        return;
+      }
+      const left = con.sum - sum;
+      if (left < rest(j, lo) || left > rest(j, hi)) return;
+      for (const d of digitsOf(cand[cells[j]])) {
+        let ok = true;
+        for (let k = 0; k < j; k++)
+          if (pick[k] === d && (con.cage || sameUnit(cells[k], cells[j]))) {
+            ok = false;
+            break;
+          }
+        if (!ok) continue;
+        pick[j] = d;
+        rec(j + 1, sum + d);
+      }
+    };
+    rec(0, 0);
+    const allow = new Map();
+    cells.forEach((i, k) => allow.set(i, any ? can[k] : 0));
+    return { allow, must: any ? must : 0, cells };
+  }
+  // 邏輯解題：level 1 = 唯一候選 / 隱性唯一 / 籠子組合 / 區塊排除 / 數對；level 2 再加 45 法則
+  function killerLogic(cages, level, grid = null, virt = null) {
+    const cand = new Int32Array(81).fill(ALL);
+    const cons = cages.map((c) => ({ cells: c.cells, sum: c.sum, cage: true }));
+    if (level >= 2) cons.push(...(virt || rule45(cages)));
+    let bad = false;
+    const elim = (i, m) => {
+      if (!(cand[i] & m)) return false;
+      cand[i] &= ~m;
+      if (!cand[i]) bad = true;
+      return true;
+    };
+    const set = (i, d) => {
+      cand[i] = 1 << d;
+    };
+    if (grid) for (let i = 0; i < 81; i++) if (grid[i]) set(i, grid[i]);
+    for (let changed = true; changed && !bad; ) {
+      changed = false;
+      // 唯一候選：從同列 / 行 / 宮 / 籠子刪掉
+      for (let i = 0; i < 81; i++)
+        if (popc(cand[i]) === 1)
+          for (const j of PEERS[i]) changed = elim(j, cand[i]) || changed;
+      for (const c of cages)
+        for (const i of c.cells)
+          if (popc(cand[i]) === 1)
+            for (const j of c.cells)
+              if (j !== i) changed = elim(j, cand[i]) || changed;
+      if (bad) break;
+      // 隱性唯一
+      for (const u of UNITS)
+        for (let d = 1; d <= 9; d++) {
+          const at = u.filter((i) => cand[i] & (1 << d));
+          if (!at.length) bad = true;
+          else if (at.length === 1 && popc(cand[at[0]]) > 1)
+            (set(at[0], d), (changed = true));
+        }
+      if (bad) break;
+      // 籠子組合（含 45 法則的虛擬籠子）＋必含數字的區塊排除
+      for (const con of cons) {
+        const r = consScan(con, cand);
+        for (const [i, m] of r.allow) changed = elim(i, ALL & ~m) || changed;
+        if (bad) break;
+        if (
+          !con.cage &&
+          !con.cells.every((a) =>
+            con.cells.every((b) => a === b || sameUnit(a, b)),
+          )
+        )
+          continue;
+        for (const d of digitsOf(r.must)) {
+          const at = con.cells.filter((i) => cand[i] & (1 << d));
+          for (const u of UNITS)
+            if (at.every((i) => u.includes(i)))
+              for (const j of u)
+                if (!con.cells.includes(j))
+                  changed = elim(j, 1 << d) || changed;
+        }
+      }
+      if (bad) break;
+      // 區塊排除（pointing / claiming）
+      for (let b = 18; b < 27; b++)
+        for (let d = 1; d <= 9; d++) {
+          const at = UNITS[b].filter(
+            (i) => cand[i] & (1 << d) && popc(cand[i]) > 1,
+          );
+          if (at.length < 2) continue;
+          for (const k of [ROW, COL]) {
+            if (!at.every((i) => k(i) === k(at[0]))) continue;
+            const line = k === ROW ? UNITS[ROW(at[0])] : UNITS[9 + COL(at[0])];
+            for (const j of line)
+              if (BOX(j) !== b - 18) changed = elim(j, 1 << d) || changed;
+          }
+        }
+      for (let l = 0; l < 18; l++)
+        for (let d = 1; d <= 9; d++) {
+          const at = UNITS[l].filter((i) => cand[i] & (1 << d));
+          if (at.length < 2 || !at.every((i) => BOX(i) === BOX(at[0])))
+            continue;
+          for (const j of UNITS[18 + BOX(at[0])])
+            if (!UNITS[l].includes(j)) changed = elim(j, 1 << d) || changed;
+        }
+      // 數對（naked pair）
+      for (const u of UNITS)
+        for (let a = 0; a < 9; a++) {
+          const m = cand[u[a]];
+          if (popc(m) !== 2) continue;
+          for (let b = a + 1; b < 9; b++)
+            if (cand[u[b]] === m)
+              for (const j of u)
+                if (j !== u[a] && j !== u[b]) changed = elim(j, m) || changed;
+        }
+    }
+    return { solved: !bad && cand.every((m) => popc(m) === 1), bad, cand };
+  }
+
+  // 殺手數獨的提示：籠子組合 → 隱性唯一 → 45 法則 → 直接揭曉
+  function killerHint(grid, solution, cages, prefer = -1) {
+    const simple = sudokuHint(grid, solution, cages, -2);
+    if (simple && simple.why !== "reveal") return simple;
+    const r1 = killerLogic(cages, 1, grid);
+    if (!r1.bad) {
+      const order =
+        prefer >= 0 ? [prefer, ...Array(81).keys()] : [...Array(81).keys()];
+      for (const i of order)
+        if (
+          !grid[i] &&
+          popc(r1.cand[i]) === 1 &&
+          r1.cand[i] === 1 << solution[i]
+        )
+          return { i, d: solution[i], why: "cage" };
+    }
+    for (const v of rule45(cages)) {
+      const open = v.cells.filter((i) => !grid[i]);
+      if (open.length !== 1) continue;
+      const i = open[0];
+      const known = v.cells.reduce((t, j) => t + (grid[j] || 0), 0);
+      return {
+        i,
+        d: solution[i],
+        why: "rule45",
+        region: v.region,
+        kind: v.kind,
+        n: v.n,
+        inner: v.inner,
+        total: v.sum,
+        known,
+      };
+    }
+    return sudokuHint(grid, solution, cages, prefer);
   }
 
   // ------------------------------------------------------------ 數獨
@@ -295,7 +551,11 @@
       }
       const clues = p.filter(Boolean).length;
       const hard = !singlesSolve(p);
-      if (!best || (hard && !best.hard) || (hard === best.hard && clues < best.clues))
+      if (
+        !best ||
+        (hard && !best.hard) ||
+        (hard === best.hard && clues < best.clues)
+      )
         best = { puzzle: p, solution: sol, clues, hard };
       if (hard && clues <= 25) break;
     }
@@ -351,7 +611,12 @@
         .map((n) => cageOf[n])
         .find((h) => {
           const hc = m.get(h);
-          return h !== k && hc.length && hc.length < 6 && !hc.some((c) => sol[c] === sol[i]);
+          return (
+            h !== k &&
+            hc.length &&
+            hc.length < 6 &&
+            !hc.some((c) => sol[c] === sol[i])
+          );
         });
       if (host === undefined) continue;
       m.get(host).push(i);
@@ -365,8 +630,11 @@
         sum: cells.reduce((s, i) => s + sol[i], 0),
       }));
   }
+  // expert（參考 sudoku.com）：開局一個數字都不給；只靠基本技巧解不完，加上 45 法則就能解完（不用猜）
   function genKiller() {
-    for (let tries = 0; tries < 40; tries++) {
+    let fallback = null;
+    const t0 = Date.now();
+    for (let tries = 0; tries < 400 && Date.now() - t0 < 20000; tries++) {
       const sol = fullGrid();
       const cageOf = new Int16Array(81).fill(-1);
       let next = growCages(sol, cageOf, [...Array(81).keys()], 0);
@@ -380,22 +648,22 @@
           break; // 解太久 → 換一盤
         }
         if (sols.length === 1) {
-          // 另給 8 格提示，每格在不同的宮
-          const puzzle = Array(81).fill(0);
-          for (const b of shuffle([...Array(9).keys()]).slice(0, 8)) {
-            const i = UNITS[18 + b][rand(9)];
-            puzzle[i] = sol[i];
-          }
-          return { cages, puzzle, solution: sol };
+          const game = { cages, puzzle: Array(81).fill(0), solution: sol };
+          if (!killerLogic(cages, 2).solved) break; // 要猜才解得完 → 換一盤
+          if (!killerLogic(cages, 1).solved) return game;
+          fallback = fallback || game;
+          break;
         }
         const diff = new Set();
-        for (let i = 0; i < 81; i++) if (sols[0][i] !== sols[1][i]) diff.add(cageOf[i]);
+        for (let i = 0; i < 81; i++)
+          if (sols[0][i] !== sols[1][i]) diff.add(cageOf[i]);
         const free = [];
         for (let i = 0; i < 81; i++)
-          if (diff.has(cageOf[i])) free.push(i), (cageOf[i] = -1);
+          if (diff.has(cageOf[i])) (free.push(i), (cageOf[i] = -1));
         next = growCages(sol, cageOf, free, next);
       }
     }
+    if (fallback) return fallback;
     throw new Error("killer generation failed");
   }
 
@@ -439,7 +707,8 @@
     const empt = new Uint8Array(n),
       fill = new Int32Array(n + 1);
     for (let i = 0; i < n; i++)
-      if (canE(i)) for (let j = 0; j <= k; j++) if (fw[i][j] && bw[i + 1][j]) empt[i] = 1;
+      if (canE(i))
+        for (let j = 0; j <= k; j++) if (fw[i][j] && bw[i + 1][j]) empt[i] = 1;
     for (let j = 0; j < k; j++) {
       const L = clue[j];
       for (let s = 0; s + L <= n; s++) {
@@ -447,7 +716,7 @@
         const pre = s === 0 ? j === 0 : canE(s - 1) && fw[s - 1][j];
         const e = s + L;
         const suf = e === n ? j + 1 === k : canE(e) && bw[e + 1][j + 1];
-        if (pre && suf) fill[s]++, fill[e]--;
+        if (pre && suf) (fill[s]++, fill[e]--);
       }
     }
     const out = line.slice();
@@ -465,7 +734,7 @@
     let r = 0;
     for (const v of cells) {
       if (v === 1) r++;
-      else if (r) out.push(r), (r = 0);
+      else if (r) (out.push(r), (r = 0));
     }
     if (r) out.push(r);
     return out;
@@ -487,7 +756,8 @@
         const diff = nx.findIndex((v, c) => v !== cur[c]);
         if (diff < 0) continue;
         nx.forEach((v, c) => (g[r * W + c] = v));
-        if (step) return { grid: g, line: { kind: "row", idx: r }, at: r * W + diff };
+        if (step)
+          return { grid: g, line: { kind: "row", idx: r }, at: r * W + diff };
         changed = true;
       }
       for (let c = 0; c < W; c++) {
@@ -497,7 +767,8 @@
         const diff = nx.findIndex((v, r) => v !== cur[r]);
         if (diff < 0) continue;
         nx.forEach((v, r) => (g[r * W + c] = v));
-        if (step) return { grid: g, line: { kind: "col", idx: c }, at: diff * W + c };
+        if (step)
+          return { grid: g, line: { kind: "col", idx: c }, at: diff * W + c };
         changed = true;
       }
     }
@@ -513,7 +784,14 @@
       const cols = [...Array(W)].map((_, c) => runsOf(colOf(sol, W, H, c)));
       const g = nonoPropagate(rows, cols, Array(W * H).fill(-1));
       if (!g || g.some((v) => v < 0)) continue;
-      found.push({ W, H, rows, cols, solution: sol, rounds: nonoPropagate.rounds });
+      found.push({
+        W,
+        H,
+        rows,
+        cols,
+        solution: sol,
+        rounds: nonoPropagate.rounds,
+      });
     }
     if (!found.length) throw new Error("nonogram generation failed");
     found.sort((a, b) => b.rounds - a.rounds);
@@ -531,12 +809,15 @@
       for (let dc = -1; dc <= 1; dc++) {
         const y = r + dr,
           x = c + dc;
-        if ((dr || dc) && y >= 0 && y < H && x >= 0 && x < W) out.push(y * W + x);
+        if ((dr || dc) && y >= 0 && y < H && x >= 0 && x < W)
+          out.push(y * W + x);
       }
     return out;
   };
   const msNumbers = (W, H, mines) =>
-    mines.map((m, i) => (m ? -1 : msNbrs(W, H, i).filter((j) => mines[j]).length));
+    mines.map((m, i) =>
+      m ? -1 : msNbrs(W, H, i).filter((j) => mines[j]).length,
+    );
   // 從目前已知（open 已翻開、known 已確定是雷）找出能確定的格子
   // 回傳 [{ i, mine, from }]；from 是推出這格的數字格（全盤雷數推得的為空陣列）；all=false 找到一個就停
   function msDeduce(W, H, N, num, open, known, all = false) {
@@ -573,7 +854,11 @@
       const near = new Set(A.unk.flatMap((j) => consOf.get(j)));
       for (const kb of near) {
         const B = cons[kb];
-        if (B === A || B.unk.length <= A.unk.length || !A.unk.every((j) => B.set.has(j)))
+        if (
+          B === A ||
+          B.unk.length <= A.unk.length ||
+          !A.unk.every((j) => B.set.has(j))
+        )
           continue;
         const rest = B.unk.filter((j) => !A.set.has(j)),
           d = B.need - A.need;
@@ -603,7 +888,8 @@
       if (open[j]) continue;
       open[j] = 1;
       got.push(j);
-      if (num[j] === 0) for (const n of msNbrs(W, H, j)) if (!open[n]) st.push(n);
+      if (num[j] === 0)
+        for (const n of msNbrs(W, H, j)) if (!open[n]) st.push(n);
     }
     return got;
   }
@@ -613,13 +899,18 @@
       const start = (1 + rand(H - 2)) * W + 1 + rand(W - 2);
       const safe = new Set([start, ...msNbrs(W, H, start)]);
       const mines = Array(W * H).fill(0);
-      for (const i of shuffle([...Array(W * H).keys()].filter((i) => !safe.has(i))).slice(0, N))
+      for (const i of shuffle(
+        [...Array(W * H).keys()].filter((i) => !safe.has(i)),
+      ).slice(0, N))
         mines[i] = 1;
       const num = msNumbers(W, H, mines),
         open = new Uint8Array(W * H),
         known = new Uint8Array(W * H);
       let left = W * H - N - msOpen(W, H, num, open, start).length;
-      for (let ds; left > 0 && (ds = msDeduce(W, H, N, num, open, known, true)).length; )
+      for (
+        let ds;
+        left > 0 && (ds = msDeduce(W, H, N, num, open, known, true)).length;
+      )
         for (const d of ds)
           if (d.mine) known[d.i] = 1;
           else left -= msOpen(W, H, num, open, d.i).length;
@@ -629,12 +920,21 @@
   }
 
   const G = {
-    sudoku: { generate: genSudoku, hint: (g, s, p) => sudokuHint(g, s, null, p) },
+    sudoku: {
+      generate: genSudoku,
+      hint: (g, s, p) => sudokuHint(g, s, null, p),
+    },
     killer: {
       generate: genKiller,
-      hint: (g, s, cages, p) => sudokuHint(g, s, cages, p),
+      hint: killerHint,
+      logic: killerLogic,
     },
-    nonogram: { generate: genNonogram, propagate: nonoPropagate, runsOf, lineSolve },
+    nonogram: {
+      generate: genNonogram,
+      propagate: nonoPropagate,
+      runsOf,
+      lineSolve,
+    },
     minesweeper: {
       generate: genMinesweeper,
       nbrs: msNbrs,

@@ -958,5 +958,15 @@
   ],
   "keywords": "PCR polymerase chain reaction Kary Mullis Taq polymerase Thermus aquaticus primer dNTP Mg denaturation annealing extension 94 55 72 exponential 2^n RT-PCR reverse transcriptase real-time qPCR SYBR Green TaqMan probe helicase primase ligase 聚合酶連鎖反應",
   "caption": "三步一循環：<strong>94 °C 變性 → 55 °C 黏合 → 72 °C 延長</strong>，每循環加倍（2ⁿ）。用<strong>加熱</strong>取代 helicase、用<strong>DNA primer</strong> 取代 primase；<strong>反轉錄酶只有 RT-PCR 才要</strong>。"
+ },
+ {
+  "id": "sliding-clamp",
+  "chapter": "ch25",
+  "title": "Sliding clamp：β clamp 與 PCNA",
+  "topics": [
+   "DNA polymerase 種類與活性"
+  ],
+  "keywords": "sliding clamp beta subunit beta clamp PCNA proliferating cell nuclear antigen processivity clamp loader gamma complex RFC Pol III Pol delta homodimer homotrimer",
+  "caption": "<strong>β clamp（E. coli）＝ PCNA（真核）</strong>：環狀 sliding clamp 套在 DNA 上、把聚合酶扣住，提高 <strong>processivity</strong>；由 clamp loader（γ complex／RFC）用 ATP 裝上。"
  }
 ]
