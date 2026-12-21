@@ -928,5 +928,15 @@
   ],
   "keywords": "RNA interference RNAi miRNA siRNA Dicer RISC Ago2 argonaute 3' UTR knockdown RNA 干擾",
   "caption": "<strong>Dicer 切雙股 RNA</strong>，<strong>切 mRNA 的是 RISC 裡的 Ago2</strong>。部分互補擋轉譯，完全互補就切斷。"
+ },
+ {
+  "id": "steroid-hre",
+  "chapter": "ch12",
+  "title": "類固醇荷爾蒙與 HRE：直接改變轉錄",
+  "topics": [
+   "核受體與類固醇激素"
+  ],
+  "keywords": "steroid hormone nuclear receptor serum binding protein HRE hormone response element zinc finger DNA-binding domain hormone-binding domain dimer coactivator corepressor transcription tamoxifen RU486 mifepristone thyroid",
+  "caption": "類固醇穿過細胞膜 → 結合<strong>細胞質受體</strong> → 複合體進核、用 <strong>zinc finger 抓住 HRE</strong>（DNA 調控序列）→ 改變<strong>轉錄</strong>，數小時到數天才有效應。"
  }
 ]

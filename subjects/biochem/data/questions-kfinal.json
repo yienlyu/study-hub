@@ -61,11 +61,14 @@
   "answer": [
    "B"
   ],
-  "explain": "答案 (B)：HRE（hormone response element，類固醇的叫 SRE）是 **DNA 上的調控序列**；和它結合的是**荷爾蒙–受體複合體**；改變的是**轉錄**。（考古未附答案，網站依課本判斷）\n\n流程：\n① 類固醇荷爾蒙很疏水，在血液中搭 serum binding protein，到目標細胞後直接穿過細胞膜\n↓\n② 在細胞質和受體結合 → 受體構型改變、形成二聚體，一起進細胞核\n↓\n③ 受體用 **zinc finger** 抓住 DNA 上的 **HRE**\n↓\n④ 招來 coactivator 或 corepressor → 鄰近基因的**轉錄**增加或減少\n↓\n⑤ 蛋白質量改變 → 要**數小時到數天**才看到效應\n\n受體的「兩隻手」：中段 **DNA-binding domain**（zinc finger，Zn²⁺ 由 Cys 抓住）結合 HRE；C 端 **hormone-binding domain** 結合荷爾蒙、負責二聚化。\n\n| 選項 | 錯在哪 |\n| --- | --- |\n| (A) 內含子；類固醇荷爾蒙；RNA 剪接 | HRE 是基因上游的調控序列，不在 intron；直接結合 DNA 的是**受體**；影響的是轉錄，不是剪接 |\n| (B) | ✓ |\n| (C) 蛋白質模體；第二傳訊者；轉譯 | HRE 是 **DNA**，不是蛋白質；類固醇受體**不用第二傳訊者** |\n| (D) 啟動子；RNA 聚合酶；轉譯後修飾 | HRE 是另外的調控序列（像 enhancer），不是 promoter 本身；結合它的是受體，不是 RNA 聚合酶 |\n\n相關考點：\n| 考點 | 答案 |\n| --- | --- |\n| 大多數類固醇最先結合哪裡的受體？ | **細胞質**（甲狀腺素的受體在細胞核） |\n| Glucocorticoid 為什麼抗發炎？ | 促進 **IκBα** 合成，把 NF-κB 扣在細胞質 |\n| Tamoxifen | 擋 **estrogen** receptor（乳癌） |\n| RU486（mifepristone） | 擋 **progesterone** receptor（事後避孕、引產） |\n\n📍 訊息傳遞章 §9「核受體與類固醇荷爾蒙」，有流程圖。",
+  "explain": "答案 (B)：HRE（hormone response element，類固醇的叫 SRE）是 **DNA 上的調控序列**；和它結合的是**荷爾蒙–受體複合體**；改變的是**轉錄**。（考古未附答案，網站依課本判斷）\n\n流程：類固醇穿過細胞膜 → 結合**細胞質受體**、形成二聚體 → 進細胞核，用 **zinc finger** 抓住 **HRE** → 招來 coactivator／corepressor → **轉錄**改變，數小時到數天才有效應。\n示意圖：按下方「看觀念圖」。\n\n受體的「兩隻手」：中段 **DNA-binding domain**（zinc finger，Zn²⁺ 由 Cys 抓住）結合 HRE；C 端 **hormone-binding domain** 結合荷爾蒙、負責二聚化。\n\n| 選項 | 錯在哪 |\n| --- | --- |\n| (A) 內含子；類固醇荷爾蒙；RNA 剪接 | HRE 是基因上游的調控序列，不在 intron；直接結合 DNA 的是**受體**；影響的是轉錄，不是剪接 |\n| (B) | ✓ |\n| (C) 蛋白質模體；第二傳訊者；轉譯 | HRE 是 **DNA**，不是蛋白質；類固醇受體**不用第二傳訊者** |\n| (D) 啟動子；RNA 聚合酶；轉譯後修飾 | HRE 是另外的調控序列（像 enhancer），不是 promoter 本身；結合它的是受體，不是 RNA 聚合酶 |\n\n相關考點：\n| 考點 | 答案 |\n| --- | --- |\n| 大多數類固醇最先結合哪裡的受體？ | **細胞質**（甲狀腺素的受體在細胞核） |\n| Glucocorticoid 為什麼抗發炎？ | 促進 **IκBα** 合成，把 NF-κB 扣在細胞質 |\n| Tamoxifen | 擋 **estrogen** receptor（乳癌） |\n| RU486（mifepristone） | 擋 **progesterone** receptor（事後避孕、引產） |\n\n📍 訊息傳遞章 §9「核受體與類固醇荷爾蒙」，有觀念圖。",
   "topics": [
    "核受體與類固醇激素"
   ],
-  "pattern": "選正確／單一概念題"
+  "pattern": "選正確／單一概念題",
+  "figs": [
+   "steroid-hre"
+  ]
  },
  {
   "id": "k114f-06",

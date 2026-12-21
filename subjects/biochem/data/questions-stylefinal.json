@@ -197,12 +197,15 @@
   "answer": [
    "D"
   ],
-  "explain": "答案 (D)：βARK 磷酸化受體；β-arrestin 結合已磷酸化的受體，擋住它和 G 蛋白偶聯。\n**βARK 是激酶，負責磷酸化；β-arrestin 不是酵素，負責結合、擋住，並帶受體去內吞。**\n\n流程（epinephrine 持續存在時）：\n① Gsα 離開後，留下的 Gβγ 把 **βARK（GRK2）** 招到膜內側（PKA 也會活化 βARK，是 cAMP 上升後的負回饋）\n↓\n② **βARK 磷酸化**受體 C 端的 Ser\n↓\n③ **β-arrestin 結合**磷酸化的 C 端 → 擋住受體，Gs 接不上 → cAMP 不再上升\n↓\n④ 受體＋arrestin 被**內吞**進小泡 → 膜上受體變少＝**desensitization**\n↓\n⑤ 小泡裡 arrestin 解離、受體去磷酸化，送回細胞膜＝**resensitization**\n\n| 選項 | 錯在哪 |\n| --- | --- |\n| (A) 兩個都是激酶，磷酸化 Gsα | 只有 **βARK** 是激酶，磷酸化的是**受體**；β-arrestin 不是激酶 |\n| (B) β-arrestin 磷酸化；βARK 結合、內吞 | **角色顛倒** |\n| (C) βARK 水解 cAMP；β-arrestin 水解 GTP | 水解 cAMP 的是 **PDE**；水解 GTP 的是 **Gsα 自己的 GTPase** |\n| (D) | ✓ |\n\ncAMP 訊號的四種關法：\n| 關在哪一步 | 誰負責 |\n| --- | --- |\n| 荷爾蒙濃度下降 | 配體離開受體 |\n| G 蛋白 | **Gsα 的 GTPase**（RGS 加速） |\n| 第二傳訊者 | **cAMP PDE**：cAMP → 5′-AMP |\n| 受體（持續刺激） | **βARK＋β-arrestin** |\n\n📍 訊息傳遞章 §3-7「訊號如何關掉」③ 關受體，有示意圖。\n\n🧑‍🏫 依**黃彥華**老師的出題習慣與上課提示編寫。",
+  "explain": "答案 (D)：βARK 磷酸化受體；β-arrestin 結合已磷酸化的受體，擋住它和 G 蛋白偶聯。\n**βARK 是激酶，負責磷酸化；β-arrestin 不是酵素，負責結合、擋住，並帶受體去內吞。**\n\n流程：Gβγ 招來 **βARK** → **βARK 磷酸化**受體 C 端 Ser → **β-arrestin 結合**、擋住 Gs → 受體被**內吞**（desensitization）→ 去磷酸化後回到膜上（resensitization）。\n示意圖：按下方「看觀念圖」。\n\n| 選項 | 錯在哪 |\n| --- | --- |\n| (A) 兩個都是激酶，磷酸化 Gsα | 只有 **βARK** 是激酶，磷酸化的是**受體**；β-arrestin 不是激酶 |\n| (B) β-arrestin 磷酸化；βARK 結合、內吞 | **角色顛倒** |\n| (C) βARK 水解 cAMP；β-arrestin 水解 GTP | 水解 cAMP 的是 **PDE**；水解 GTP 的是 **Gsα 自己的 GTPase** |\n| (D) | ✓ |\n\ncAMP 訊號的四種關法：\n| 關在哪一步 | 誰負責 |\n| --- | --- |\n| 荷爾蒙濃度下降 | 配體離開受體 |\n| G 蛋白 | **Gsα 的 GTPase**（RGS 加速） |\n| 第二傳訊者 | **cAMP PDE**：cAMP → 5′-AMP |\n| 受體（持續刺激） | **βARK＋β-arrestin** |\n\n📍 訊息傳遞章 §3-7「訊號如何關掉」③ 關受體，有觀念圖。\n\n🧑‍🏫 依**黃彥華**老師的出題習慣與上課提示編寫。",
   "topics": [
    "GPCR 去敏感"
   ],
   "pattern": "選正確／單一概念題",
-  "teacher": "黃彥華"
+  "teacher": "黃彥華",
+  "figs": [
+   "receptor-desensitization"
+  ]
  },
  {
   "id": "sfb-07",
@@ -301,13 +304,16 @@
   "answer": [
    "B"
   ],
-  "explain": "答案 (B)：DNA 雙股斷裂時，細胞要**停在 G1**、先修 DNA，整條路一路踩煞車。\n\n流程：\n① 斷裂 → MRN complex 偵測 → **ATM／ATR** 活化\n↓\n② **p53 ↑**（穩定、活化）；p53 是轉錄因子，啟動 p21 基因\n↓\n③ **p21 ↑**（CDK inhibitor）結合並抑制 **cyclin E–CDK2**\n↓\n④ pRb **無法充分磷酸化** → 繼續**抓住 E2F** → S 期基因不表現\n↓\n⑤ **G1 arrest**，先修 DNA；修不好，p53 也會推向 apoptosis\n\n記法：**磷酸化的 pRb 是「鬆手」的 pRb**。正常分裂時 cyclin D–CDK4/6、cyclin E–CDK2 把 pRb 磷酸化 → 放開 E2F → G1 → S。\n\n| 選項 | 錯在哪 |\n| --- | --- |\n| (A) p53 ↓ → p21 ↓ → CDK2 活化 → pRb 磷酸化 | **方向全反**，這是正常分裂（或 p53 突變）的情形 |\n| (B) | ✓ |\n| (C) p53 ↑ → cyclin E ↑ → pRb 磷酸化 → E2F 放出 | p53 啟動的是 **p21**，不是 cyclin E；後半段是繼續分裂 |\n| (D) p21 ↑ → E2F 活化 → DNA 合成基因轉錄 | p21 ↑ 會讓 E2F **被 pRb 抓住**，不是活化 |\n\n| | 正常增生 | DNA 受損 |\n| --- | --- | --- |\n| p53 | 未明顯活化 | **活化** |\n| p21 | 低 | **增加** |\n| cyclin E–CDK2 | 活化 | **被抑制** |\n| pRb | **磷酸化**（鬆手） | 無法充分磷酸化（抓住） |\n| E2F | 自由，啟動 S 期基因 | **被 pRb 抓住** |\n| 結果 | G1 → S | **G1 arrest** |\n\n📍 訊息傳遞章 §10-4「pRb–E2F：G1/S 的開關」，有示意圖和流程圖。\n\n🧑‍🏫 依**黃彥華**老師的出題習慣與上課提示編寫。",
+  "explain": "答案 (B)：DNA 雙股斷裂時，細胞要**停在 G1**、先修 DNA，整條路一路踩煞車。\n\n流程：DNA 斷裂 → **ATM／ATR** → **p53 ↑** → **p21 ↑** → 抑制 **cyclin E–CDK2** → pRb 無法充分磷酸化、繼續**抓住 E2F** → **G1 arrest**，先修 DNA（修不好，p53 推向 apoptosis）。\n示意圖：按下方「看觀念圖」，左半是正常分裂、右半是 DNA 受損。\n\n記法：**磷酸化的 pRb 是「鬆手」的 pRb**。正常分裂時 cyclin D–CDK4/6、cyclin E–CDK2 把 pRb 磷酸化 → 放開 E2F → G1 → S。\n\n| 選項 | 錯在哪 |\n| --- | --- |\n| (A) p53 ↓ → p21 ↓ → CDK2 活化 → pRb 磷酸化 | **方向全反**，這是正常分裂（或 p53 突變）的情形 |\n| (B) | ✓ |\n| (C) p53 ↑ → cyclin E ↑ → pRb 磷酸化 → E2F 放出 | p53 啟動的是 **p21**，不是 cyclin E；後半段是繼續分裂 |\n| (D) p21 ↑ → E2F 活化 → DNA 合成基因轉錄 | p21 ↑ 會讓 E2F **被 pRb 抓住**，不是活化 |\n\n| | 正常增生 | DNA 受損 |\n| --- | --- | --- |\n| p53 | 未明顯活化 | **活化** |\n| p21 | 低 | **增加** |\n| cyclin E–CDK2 | 活化 | **被抑制** |\n| pRb | **磷酸化**（鬆手） | 無法充分磷酸化（抓住） |\n| E2F | 自由，啟動 S 期基因 | **被 pRb 抓住** |\n| 結果 | G1 → S | **G1 arrest** |\n\n📍 訊息傳遞章 §10-4「pRb–E2F：G1/S 的開關」，有觀念圖。\n\n🧑‍🏫 依**黃彥華**老師的出題習慣與上課提示編寫。",
   "topics": [
    "細胞週期",
    "p53"
   ],
   "pattern": "選正確／單一概念題",
-  "teacher": "黃彥華"
+  "teacher": "黃彥華",
+  "figs": [
+   "prb-e2f"
+  ]
  },
  {
   "id": "sfb-10",
