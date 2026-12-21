@@ -726,7 +726,10 @@
    "snRNA"
   ],
   "pattern": "選錯誤／否定題",
-  "teacher": "施純明"
+  "teacher": "施純明",
+  "figs": [
+   "splicing-types"
+  ]
  },
  {
   "id": "sfb-22",

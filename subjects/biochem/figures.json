@@ -978,5 +978,25 @@
   ],
   "keywords": "exonuclease endonuclease free end circular linear DNA restriction enzyme AP endonuclease MutH lambda exonuclease Pol I 5 to 3 exonuclease 3 to 5 proofreading primase RNA primer nuclease",
   "caption": "<strong>Exonuclease</strong> 從<strong>游離末端</strong>一個一個切（環狀 DNA 切不動）；<strong>Endonuclease</strong> 切鏈內部、不需要末端。校正是 <strong>3′→5′</strong> exo，5′→3′ exo 只有 Pol I（去 primer）。"
+ },
+ {
+  "id": "mrna-ends",
+  "chapter": "ch26",
+  "title": "真核 mRNA 兩端怎麼做：5′ cap 與 3′ 切斷＋poly(A)",
+  "topics": [
+   "mRNA 加工：cap、poly(A)、splicing"
+  ],
+  "keywords": "5' cap capping RNA triphosphatase guanylyltransferase guanine-7-methyltransferase SAM m7G 5'-5' triphosphate poly(A) AAUAAA endonuclease CPSF73 poly(A) polymerase RNase P tRNA 5' leader",
+  "caption": "<strong>5′ cap</strong>：pppN → triphosphatase 去一個磷酸 → guanylyltransferase 接 GMP → 甲基化成 m⁷G；<strong>3′ 端</strong>：AAUAAA 下游由 endonuclease 切斷，再由 poly(A) polymerase 加尾。RNase P 是 tRNA 的酵素。"
+ },
+ {
+  "id": "ecoli-rrn-operon",
+  "chapter": "ch26",
+  "title": "E. coli rRNA operon：rRNA 和 tRNA 在同一條轉錄本",
+  "topics": [
+   "mRNA 加工：cap、poly(A)、splicing"
+  ],
+  "keywords": "E. coli rRNA operon rrn 30S pre-rRNA 16S 23S 5S spacer tRNA RNase III RNase P seven copies methylation processing prokaryotic rRNA",
+  "caption": "<strong>E. coli</strong> 的 rRNA operon（7 個）轉錄成一條 <strong>30S pre-rRNA</strong>：16S、spacer tRNA、23S、5S；<strong>RNase III</strong> 先切，tRNA 5′ 端由 RNase P 切出。"
  }
 ]

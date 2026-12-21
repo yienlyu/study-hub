@@ -239,6 +239,57 @@
 | 序列特徵 | hairpin 是 **GC-rich**（要夠緊密才不會被破壞），後面接 **U-rich tract**；U 來自 **模板股上的 A-rich terminator sequence** | **rut（rho utilization）element = CA-rich**，在 **RNA** 上（不是 DNA） |
 | ρ protein | 不需要 | **ATP-dependent RNA-DNA helicase** |
 
+## 期末比較｜5′ cap vs 3′ poly(A)
+@ch ch26
+@fig mrna-ends
+|  | 5′ cap | 3′ poly(A) |
+| --- | --- | --- |
+| 結構 | **m⁷G**，以 **5′–5′ 三磷酸**連到第一個核苷酸 | 約 80–250 個 A |
+| 怎麼做 | triphosphatase → **guanylyltransferase**（GTP）→ methyltransferase（**SAM**） | **AAUAAA** 下游 11–30 nt **endonuclease 切斷** → **poly(A) polymerase**（**ATP**） |
+| 需要模板？ | 不需要 | **不需要**（不是 poly(T) 轉錄來的） |
+| 保護對抗 | **5′→3′** exonuclease | **3′→5′** exonuclease（主要降解方向） |
+| 其他功能 | 參與**轉譯 initiation** | 穩定 mRNA |
+| 例外 | histone mRNA 沒有 cap（老師說法） | **histone mRNA 沒有 poly(A)**（國考） |
+
+**記法**：cap 防 **5′→3′**、poly(A) 防 **3′→5′**；兩者都**不需模板**；3′ 端是 **endonuclease 先切**再加尾。
+
+## 期末比較｜mRNA vs tRNA vs rRNA 加工
+@ch ch26
+|  | mRNA | tRNA | rRNA |
+| --- | --- | --- | --- |
+| 真核 RNA Pol | **Pol II** | **Pol III** | **Pol I**（28S、18S、5.8S）；**5S 是 Pol III** |
+| 5′ 端 | **cap**（m⁷G） | **RNase P**（ribozyme）切掉 5′ leader | 長前驅物切開 |
+| 3′ 端 | **endonuclease 切斷 → poly(A)** | 切掉後接上 **CCA**（胺基酸接在 A） | 長前驅物切開 |
+| 中間 | **splicing**（spliceosome） | 少數有 intron；**鹼基修飾**（inosine、pseudouridine 等） | 一段段切開、修飾（snoRNA 引導） |
+| cap／poly(A) | 有（histone 例外沒有 poly(A)） | **沒有** | **沒有** |
+
+**記法**：cap、poly(A)、splicing 是 **mRNA** 的；**RNase P、CCA、鹼基修飾**是 **tRNA** 的。
+
+## 期末比較｜snRNA vs snoRNA
+@ch ch26
+@fig splicing-types
+| | **snRNA**（spliceosome） | **snoRNA** |
+| --- | --- | --- |
+| 例子 | **U1、U2、U4、U5、U6** | **U3**（等） |
+| 位置 | 細胞核（nucleoplasm） | **核仁**（nucleolus） |
+| 功能 | **pre-mRNA 剪接** | **rRNA 加工**與修飾 |
+
+**記法**：spliceosome **沒有 U3**（U3 在核仁做 rRNA）；U6 由 **Pol III** 合成。
+
+## 期末比較｜rRNA 合成：原核 vs 真核
+@ch ch26
+@fig ecoli-rrn-operon
+|  | _E. coli_ | 真核 |
+| --- | --- | --- |
+| RNA Pol | **一種** RNA polymerase | 28S、18S、5.8S 由 **Pol I**；**5S 由 Pol III** 另外轉錄 |
+| 前驅物 | **30S pre-rRNA**：**16S、spacer tRNA、23S、5S**（部分 3′ 端還有 tRNA） | **45S pre-rRNA**：18S、5.8S、28S（**不含 5S、不含 tRNA**） |
+| 基因份數 | **7 個 rrn operon** | 數百份，串連重複 |
+| 第一刀 | **RNase III** | 多種 nuclease＋**snoRNA（如 U3）**引導 |
+| 修飾 | rRNA、tRNA **都會甲基化**、pseudouridine | 同樣有甲基化、pseudouridine（snoRNA 引導） |
+| 核糖體 | **70S**（30S＋50S） | **80S**（40S＋60S） |
+
+**記法**：_E. coli_ 是 **16S–tRNA–23S–5S 一條轉錄本**（7 份），RNase III 先切；真核 **5S 另外由 Pol III** 轉錄、45S 不含 tRNA。
+
 ## 期末比較｜三種 splicing
 @ch ch26
 @fig splicing-types

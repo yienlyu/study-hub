@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 432" role="img" aria-label="大腸桿菌的 rRNA operon。同一個 promoter 轉錄出一條 30S pre-rRNA，依序是 16S、spacer tRNA、23S、5S，有些 operon 的 3 端還有 tRNA。RNase III 先在 16S 和 23S 兩側的雙股莖部切開，再由其他 nuclease 修剪；tRNA 的 5 端由 RNase P 切出。rRNA 和 tRNA 都會甲基化。大腸桿菌有 7 個 rRNA operon。下方對照考古 ch26-20 的五個選項，答案 A：rRNA 和部分 tRNA 在同一條初級轉錄本。">
+<defs><marker id="ecolir-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="ecolir-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="ecolir-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="ecolir-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="ecolir-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">E. coli rRNA operon：rRNA 和 tRNA 在同一條轉錄本</text>
+<text x="14" y="50" class="tb" style="font-size:13px;">rrn operon（共 7 個）</text>
+<rect x="14" y="60" width="70" height="40" rx="10" class="bw"/><text x="49" y="84.2" text-anchor="middle" class="tb" style="font-size:12px">promoter</text>
+<rect x="94" y="60" width="160" height="40" rx="10" class="bv"/><text x="174" y="84.725" text-anchor="middle" class="tb" style="font-size:13.5px">16S</text>
+<rect x="262" y="60" width="70" height="40" rx="10" class="bg"/><text x="297" y="84.725" text-anchor="middle" class="tb" style="font-size:13.5px">tRNA</text>
+<rect x="340" y="60" width="220" height="40" rx="10" class="bv"/><text x="450" y="84.725" text-anchor="middle" class="tb" style="font-size:13.5px">23S</text>
+<rect x="568" y="60" width="60" height="40" rx="10" class="bv"/><text x="598" y="84.725" text-anchor="middle" class="tb" style="font-size:13.5px">5S</text>
+<rect x="636" y="60" width="70" height="40" rx="10" class="bg"/><text x="671" y="84.725" text-anchor="middle" class="tb" style="font-size:13.5px">tRNA</text>
+<path d="M94 112 L706 112" class="ln" marker-end="url(#ecolir-fk)"/>
+<text x="404" y="130" text-anchor="middle" class="ts">轉錄成一條 30S pre-rRNA（同一個 promoter）</text>
+<text x="297" y="150" text-anchor="middle" class="ts tr" style="font-size:11px;">spacer tRNA</text>
+<text x="671" y="150" text-anchor="middle" class="ts" style="font-size:11px;">部分 operon 有</text>
+<path d="M90 54 L90 106" class="lr" style="stroke-width:2.2;stroke-dasharray:4 3"/>
+<path d="M258 54 L258 106" class="lr" style="stroke-width:2.2;stroke-dasharray:4 3"/>
+<path d="M336 54 L336 106" class="lr" style="stroke-width:2.2;stroke-dasharray:4 3"/>
+<path d="M564 54 L564 106" class="lr" style="stroke-width:2.2;stroke-dasharray:4 3"/>
+<path d="M261 54 L261 106" class="lg" style="stroke-width:2.2;stroke-dasharray:4 3"/>
+<path d="M635 54 L635 106" class="lg" style="stroke-width:2.2;stroke-dasharray:4 3"/>
+<text x="14" y="176" class="ts" style="font-size:11.5px;">✂ 紅虛線：RNase III（第一刀，切 16S、23S 兩側的雙股莖部）　✂ 綠虛線：RNase P（切出 tRNA 5′ 端）</text>
+<rect x="14" y="190" width="752" height="64" rx="10" class="bx"/><text x="390" y="211.225" text-anchor="middle" class="tb" style="font-size:13.5px">切開 → 修剪 → 修飾</text><text x="390" y="226.725" text-anchor="middle" class="ts" style="font-size:11.5px">RNase III 切出 16S、23S、5S 的前驅物 → 其他 nuclease 修剪兩端 → tRNA 3′ 端接上 CCA</text><text x="390" y="242.225" text-anchor="middle" class="ts" style="font-size:11.5px">rRNA 和 tRNA 都會甲基化、pseudouridine 等修飾</text>
+<rect x="14" y="270" width="752" height="150" rx="10" class="bx"/>
+<text x="26" y="292" class="tb" style="font-size:13px;">考古 ch26-20：答案 A</text>
+<rect x="26" y="306" width="140" height="76" rx="10" class="bg"/><text x="96" y="333.225" text-anchor="middle" class="tb" style="font-size:13.5px">✓ A</text><text x="96" y="348.725" text-anchor="middle" class="ts" style="font-size:11.5px">rRNA 和部分 tRNA</text><text x="96" y="364.225" text-anchor="middle" class="ts" style="font-size:11.5px">在同一條轉錄本</text>
+<rect x="174" y="306" width="140" height="76" rx="10" class="br"/><text x="244" y="333.225" text-anchor="middle" class="tb" style="font-size:13.5px">✗ B</text><text x="244" y="348.725" text-anchor="middle" class="ts" style="font-size:11.5px">16S、23S、5S 是</text><text x="244" y="364.225" text-anchor="middle" class="ts" style="font-size:11.5px">一起轉錄再切開</text>
+<rect x="322" y="306" width="140" height="76" rx="10" class="br"/><text x="392" y="333.225" text-anchor="middle" class="tb" style="font-size:13.5px">✗ C</text><text x="392" y="348.725" text-anchor="middle" class="ts" style="font-size:11.5px">rRNA 也會</text><text x="392" y="364.225" text-anchor="middle" class="ts" style="font-size:11.5px">甲基化</text>
+<rect x="470" y="306" width="140" height="76" rx="10" class="br"/><text x="540" y="333.225" text-anchor="middle" class="tb" style="font-size:13.5px">✗ D</text><text x="540" y="348.725" text-anchor="middle" class="ts" style="font-size:11.5px">有 tRNA 夾在</text><text x="540" y="364.225" text-anchor="middle" class="ts" style="font-size:11.5px">16S 和 23S 之間</text>
+<rect x="618" y="306" width="140" height="76" rx="10" class="br"/><text x="688" y="333.225" text-anchor="middle" class="tb" style="font-size:13.5px">✗ E</text><text x="688" y="348.725" text-anchor="middle" class="ts" style="font-size:11.5px">rRNA 基因</text><text x="688" y="364.225" text-anchor="middle" class="ts" style="font-size:11.5px">有 7 份</text>
+<text x="26" y="406" class="ts tv" style="font-size:12px;">對照真核：28S、18S、5.8S 由 Pol I 轉成 45S pre-rRNA（不含 tRNA）；5S 由 Pol III 另外轉錄</text>
+</svg>

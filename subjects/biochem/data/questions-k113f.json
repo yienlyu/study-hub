@@ -4082,12 +4082,16 @@
   "answer": [
    "C"
   ],
-  "explain": "1：改成 leaves two phosphates。3：cellular nucleases 改成 nuclear nucleases。",
+  "explain": "官方答案 **C（2、4、5）**。\n\n| 敘述 | 官方 | 說明 |\n|---|---|---|\n| (1) 5′ 端由 RNase P 切出、留下一個磷酸 | ✗ | **RNase P 是 tRNA 的酵素**（切 pre-tRNA 的 5′ leader）。mRNA 的 5′ 端是轉錄起點、帶**三個磷酸**；triphosphatase 去掉一個剩**兩個**，再由 guanylyltransferase 接上 GMP 形成 cap（共筆改成「leaves **two** phosphates」） |\n| (2) 5′ cap 防 exonuclease | ✓ | cap 防 **5′→3′** exonuclease，也參與轉譯 initiation |\n| (3) poly(A) 穩定 mRNA、抵抗 cellular nucleases | ✗（有爭議） | 依課本與老師，poly(A) 的功能就是防 **3′→5′** exonuclease、穩定 mRNA，這句其實是**對的**；共筆以「應為 nuclear nucleases」判錯，理由牽強 |\n| (4) endonuclease 修剪 3′ 端 | ✓ | 在 **AAUAAA** 下游 11–30 nt 由 endonuclease（CPSF73）切斷，再由 poly(A) polymerase 加尾 |\n| (5) splicing | ✓ | 切掉 intron、接起 exon |\n\n照課本正確的是 2、3、4、5，但沒有這個選項；考試照官方選 **C**，真正要記的是 **(1) 錯：RNase P 是 tRNA 的酵素**。\n\n示意圖：按下方「看觀念圖」。",
   "note": "依共筆公布答案為 C。第 3 項的判斷有爭議（poly(A) 一般認為能保護 mRNA 不被細胞質核酸酶分解）；第 5 項嚴格說是剪掉 intron、接合 exon。",
   "topics": [
    "mRNA 加工：cap、poly(A)、splicing"
   ],
-  "pattern": "選正確／單一概念題"
+  "pattern": "選正確／單一概念題",
+  "figs": [
+   "mrna-ends",
+   "mrna-processing"
+  ]
  },
  {
   "id": "k113f-ch26-14",
@@ -4342,11 +4346,14 @@
   "answer": [
    "A"
   ],
-  "explain": "E.coli 的 rRNA 和 tRNA 在相同基因段上，有相同啟動子。\n(B) 先轉錄成一條 pre-rRNA，再以 cleavage 形成不同 rRNA。\n(C) 都會甲基化。\n(D) 有時會與 rRNA 序列交錯排列。\n(E) 不只一個（E.coli 有 7 個 copy）。",
+  "explain": "答案 **A**：_E. coli_ 的 rRNA operon 由**同一個 promoter** 轉錄出一條 **30S pre-rRNA**，依序是 **16S → spacer tRNA → 23S → 5S**（部分 operon 3′ 端還有 tRNA），再由 **RNase III** 等切開；所以 rRNA 和部分 tRNA 在同一條初級轉錄本。\n\n| 選項 | 對錯 | 說明 |\n|---|---|---|\n| (A) rRNA 和部分 tRNA 在同一條初級轉錄本 | ✓ | 同一個 promoter、一條 30S pre-rRNA |\n| (B) 16S、23S、5S 各自轉錄 | ✗ | 三種 rRNA **一起轉錄**，再切開 |\n| (C) tRNA 會甲基化、rRNA 不會 | ✗ | rRNA 和 tRNA **都會甲基化**（也有 pseudouridine 等修飾） |\n| (D) tRNA 都在 rRNA 轉錄本的 3′ 端 | ✗ | 有 **spacer tRNA 夾在 16S 和 23S 之間** |\n| (E) rRNA 基因只有一份 | ✗ | _E. coli_ 有 **7 個 rRNA operon** |\n\n**對照真核**：28S、18S、5.8S 由 **Pol I** 轉成 45S pre-rRNA（不含 tRNA）；**5S 由 Pol III** 另外轉錄。\n\n示意圖：按下方「看觀念圖」。",
   "topics": [
    "rRNA／tRNA 與 RNA 穩定性"
   ],
-  "pattern": "選正確／單一概念題"
+  "pattern": "選正確／單一概念題",
+  "figs": [
+   "ecoli-rrn-operon"
+  ]
  },
  {
   "id": "k113f-ch26-21",
