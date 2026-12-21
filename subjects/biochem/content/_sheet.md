@@ -127,6 +127,31 @@
 - **HAT 加乙醯基 → 開；HDAC → 關；CpG 甲基化 → 關**。
 - **σ⁷⁰** housekeeping、**σ³²** heat shock。Zinc finger：2 Cys＋2 His 抓 Zn²⁺。
 
+## 期末比較｜DNA 代謝：原核 vs 真核
+@ch ch25
+@fig replication-fork
+|  | 原核（_E. coli_） | 真核 |
+| --------------------- | ------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------- |
+| 染色體 | **環狀**、一條 | **線狀**、多條，包成 chromatin（nucleosome） |
+| **Origin** | **一個 oriC**（11 個 GATC、DUE） | **很多個**（基因體大、複製慢） |
+| 起始／裝 helicase | **DnaA** 結合 oriC → **DnaC** 把 **DnaB** 裝上 | **ORC＋CDC6＋CDT1** 耗 ATP 裝兩組 **MCM2–7**（pre-RC）→ CDC45＋GINS → **CMG helicase** |
+| Helicase | **DnaB** | **MCM2–7**（CMG） |
+| 單股結合蛋白 | **SSB** | **RPA** |
+| Primer 由誰做 | **Primase（DnaG）**，RNA primer | **Pol α**（帶 primase 活性） |
+| 主要聚合酶 | **Pol III** 同時做 leading＋lagging | **Pol ε → leading**、**Pol δ → lagging** |
+| Sliding clamp／loader | **β clamp**（同二聚體）／γ complex | **PCNA**（同三聚體）／**RFC** |
+| 去除 RNA primer | **Pol I** 的 **5′→3′ exo**（nick translation） | RNase H＋**FEN1**（課外補充） |
+| Okazaki fragment | 約 1000–2000 nt | 約 100–200 nt（和 nucleosome 間距有關；課外補充） |
+| **Ligase 能量** | **NAD⁺**（放出 NMN） | **ATP**（放出 PPi）；噬菌體也用 ATP |
+| 終止 | **Ter**（fork trap）相遇 → 套在一起的兩個環由 **topoisomerase IV** 分開 | 線狀末端有 **end-replication problem** → **telomerase**（RNA 模板＋TERT 反轉錄酶）延長 3′ 端（**telomerase 只有真核**） |
+| Chromatin | 無 | nucleosome 先解離；新 DNA 成 immature nucleosome，fork 後 5–40 kb 接上 **H1** 成熟 |
+| 其他聚合酶 | Pol II（修復） | **Pol γ → 粒線體**；Pol β → 修補 |
+| Mismatch repair | **MutS、MutL、MutH**，靠 GATC 甲基化分新舊股 | 同源蛋白 **MSH、MLH** |
+| Nucleotide-excision | UvrABC 切 **12–13 nt** | 切 **27–29 nt** |
+| Direct repair | **Photolyase**（FADH⁻、folate）修 pyrimidine dimer | **人類沒有 photolyase** |
+
+**記法**：真核＝多 origin、線狀要 **telomerase**、名字全換（SSB→**RPA**、β clamp→**PCNA**、primase→**Pol α**、Pol III→**Pol ε／δ**）、ligase 用 **ATP**。
+
 ## 期末比較｜Leading vs Lagging strand
 @ch ch25
 @fig replication-fork
