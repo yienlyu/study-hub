@@ -319,6 +319,29 @@
 
 **記法**：_E. coli_ 是 **16S–tRNA–23S–5S 一條轉錄本**（7 份），RNase III 先切；真核 **5S 另外由 Pol III** 轉錄、45S 不含 tRNA。
 
+## 期末比較｜反轉錄酶 vs ribozyme
+@ch ch26
+@fig telomerase
+| 類別 | 例子 | 重點 |
+| --- | --- | --- |
+| **反轉錄酶**（RNA 模板 → DNA） | **Retrovirus RT**（HIV） | 一條 polypeptide、三種活性（RNA-dependent DNA pol、**RNase H**、DNA-dependent DNA pol）；**tRNA 當 primer** |
+| | **Telomerase（TERT）** | 自帶 RNA 模板，延長染色體 3′ 端 |
+| | Retrotransposon | 和 retrovirus 類似 |
+| **Ribozyme**（RNA 當催化劑） | **Group I／II self-splicing intron** | Cech 1982（四膜蟲），1989 諾貝爾 |
+| | **RNase P** | 切掉 pre-tRNA 的 5′ leader |
+| | **Hammerhead ribozyme** | RNA **自我切割**（類病毒、植物病毒 RNA），產生 2′,3′-環磷酸 |
+| | **23S／28S rRNA** | **peptidyl transferase**（Ch27） |
+| 都不是 | **RNA polymerase I／II／III** | **DNA → RNA**（轉錄），是蛋白質酵素 |
+
+**記法**：端粒酶的 RNA 是**模板**、催化的是蛋白質 TERT → 反轉錄酶；ribozyme 是 **RNA 自己催化**（self-splicing、RNase P、hammerhead、peptidyl transferase）。
+
+## 期末比較｜Hairpin 怎麼找
+@ch ch26
+@fig hairpin-find
+**三步**：① 找**反向互補**的兩段（inverted repeat，不是回文）② 中間至少留 **3–4 nt loop** ③ stem 越長、**GC 越多**越穩定。
+
+例：5′-**ACAGACAGA** CAG **UCUGUCUGU** C-3′ → 9 bp stem＋CAG loop。陷阱：互補段**緊貼沒有 loop** 彎不過來；序列混 **T** 不是 RNA。
+
 ## 期末比較｜三種 splicing
 @ch ch26
 @fig splicing-types

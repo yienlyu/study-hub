@@ -998,5 +998,15 @@
   ],
   "keywords": "E. coli rRNA operon rrn 30S pre-rRNA 16S 23S 5S spacer tRNA RNase III RNase P seven copies methylation processing prokaryotic rRNA",
   "caption": "<strong>E. coli</strong> 的 rRNA operon（7 個）轉錄成一條 <strong>30S pre-rRNA</strong>：16S、spacer tRNA、23S、5S；<strong>RNase III</strong> 先切，tRNA 5′ 端由 RNase P 切出。"
+ },
+ {
+  "id": "hairpin-find",
+  "chapter": "ch26",
+  "title": "Hairpin 怎麼找：反向互補＋中間留 loop",
+  "topics": [
+   "原核轉錄：initiation、elongation、termination"
+  ],
+  "keywords": "hairpin stem-loop inverted repeat reverse complement loop rho-independent terminator GC-rich RNA secondary structure palindrome",
+  "caption": "<strong>Hairpin</strong>：一段序列和後面另一段<strong>反向互補</strong>（inverted repeat），中間留至少 3–4 nt 當 loop；stem 越長、GC 越多越穩定（ρ-independent terminator）。"
  }
 ]

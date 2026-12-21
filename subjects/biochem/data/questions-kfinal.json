@@ -304,11 +304,15 @@
   "answer": [
    "A"
   ],
-  "explain": "（考古未附答案，網站依課本判斷）**Telomerase 用自帶的 RNA 當模板合成 DNA**，就是反轉錄酶（TERT）。\n(B) Hammerhead ribozyme 切 RNA。\n(C) RNase P 切 tRNA 前驅物的 5′ 端，也是 ribozyme。\n(D) 以 DNA 為模板合成 RNA。",
+  "explain": "答案 **A**：反轉錄酶＝**以 RNA 為模板合成 DNA**。端粒酶＝蛋白質 **TERT（telomerase reverse transcriptase）**＋一條自帶的 RNA，用這條 RNA 當模板延長染色體 **3′ 端**（人類 TTAGGG）。（考古未附答案，依課本判斷。）\n\n| 選項 | 模板 → 產物 | 說明 |\n|---|---|---|\n| (A) Telomerase | **RNA → DNA** | ✓ 反轉錄酶 |\n| (B) Hammerhead ribozyme | 無模板 | **RNA 自我切割**（ribozyme），產生 2′,3′-環磷酸 |\n| (C) RNase P | 無模板 | 切掉 pre-tRNA 的 **5′ leader**（ribozyme） |\n| (D) RNA polymerase III | **DNA → RNA** | 轉錄 tRNA、5S rRNA，方向相反 |\n\n**陷阱**：端粒酶也含 RNA，但那條 RNA 只是**模板**，催化的是蛋白質 TERT，所以它是反轉錄酶、**不是 ribozyme**。\n\n示意圖：按下方「看觀念圖」。",
   "topics": [
    "反轉錄與 telomerase"
   ],
-  "pattern": "選正確／單一概念題"
+  "pattern": "選正確／單一概念題",
+  "figs": [
+   "telomerase",
+   "reverse-transcription"
+  ]
  },
  {
   "id": "k114f-31",

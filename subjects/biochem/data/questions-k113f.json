@@ -2123,11 +2123,15 @@
   "answer": [
    "C"
   ],
-  "explain": "Hairpin 需要一段序列和後面的序列反向互補。(C) 5′-ACAGACAGA… 和 3′ 端的 …UCUGUCUGU 可以配成 9 bp 的 stem，中間的 CAG 當 loop，最容易形成 hairpin。",
+  "explain": "答案 **C**：hairpin 要一段序列和後面另一段**反向互補**（inverted repeat），中間留至少 3–4 nt 當 loop。5′-**ACAGACAGA** CAG **UCUGUCUGU** C-3′：左半和右半倒過來讀九個位置全配對（A–U、C–G），**CAG** 當 loop → **9 bp stem**。\n\n| 選項 | 最長 stem | 判斷 |\n|---|---|---|\n| A | 最多 4 bp | 太短 |\n| B | 6 bp | 序列混了 **T**，不是合法 RNA |\n| C | **9 bp＋CAG loop** | ✓ 設計好的 inverted repeat |\n| D | 4 bp | GGAACC 與 GGUUCC 互補但**緊貼、沒有 loop**，彎不過來 |\n\n**判斷三步**：找反向互補（不是回文）→ 中間留 loop → stem 越長、GC 越多越穩定。ρ-independent terminator 就是 GC-rich hairpin＋一串 U。\n\n示意圖：按下方「看觀念圖」。",
   "topics": [
    "DNA 結構與染色體"
   ],
-  "pattern": "選正確／單一概念題"
+  "pattern": "選正確／單一概念題",
+  "figs": [
+   "hairpin-find",
+   "prok-transcription"
+  ]
  },
  {
   "id": "k113f-ch24-03",
@@ -4169,11 +4173,15 @@
   "answer": [
    "C"
   ],
-  "explain": "類第 26 題。回文序列，以中間標示的 A 為對稱點：ACAGACAGACAGUCUGUCUGUC。",
+  "explain": "答案 **C**：hairpin 要一段序列和後面另一段**反向互補**（inverted repeat），中間留至少 3–4 nt 當 loop。5′-**ACAGACAGA** CAG **UCUGUCUGU** C-3′：左半和右半倒過來讀九個位置全配對（A–U、C–G），**CAG** 當 loop → **9 bp stem**。\n\n| 選項 | 最長 stem | 判斷 |\n|---|---|---|\n| A | 4 bp（兩端 ACGU…ACGU），loop 14 nt | 太短、loop 太大 |\n| B | 6 bp | 序列混了 **T**，不是合法 RNA |\n| C | **9 bp＋CAG loop** | ✓ 設計好的 inverted repeat |\n| D | 4 bp | GGAACC 與 GGUUCC 互補但**緊貼、沒有 loop**，彎不過來 |\n\n**判斷三步**：找反向互補（不是回文）→ 中間留 loop → stem 越長、GC 越多越穩定。ρ-independent terminator 就是 GC-rich hairpin＋一串 U。\n\n示意圖：按下方「看觀念圖」。\n\n（本題有 E none of the above：C 可以，所以 E 錯。）",
   "topics": [
    "DNA 結合蛋白與 hairpin"
   ],
-  "pattern": "選正確／單一概念題"
+  "pattern": "選正確／單一概念題",
+  "figs": [
+   "hairpin-find",
+   "prok-transcription"
+  ]
  },
  {
   "id": "k113f-ch26-16",
@@ -4571,11 +4579,15 @@
   "answer": [
    "C"
   ],
-  "explain": "ACAGACAGACAGUCUGUCUGUC，CAG 兩邊鹼基對互補。",
+  "explain": "答案 **C**：hairpin 要一段序列和後面另一段**反向互補**（inverted repeat），中間留至少 3–4 nt 當 loop。5′-**ACAGACAGA** CAG **UCUGUCUGU** C-3′：左半和右半倒過來讀九個位置全配對（A–U、C–G），**CAG** 當 loop → **9 bp stem**。\n\n| 選項 | 最長 stem | 判斷 |\n|---|---|---|\n| A | 最多 4 bp | 太短 |\n| B | 6 bp | 序列混了 **T**，不是合法 RNA |\n| C | **9 bp＋CAG loop** | ✓ 設計好的 inverted repeat |\n| D | 4 bp | GGAACC 與 GGUUCC 互補但**緊貼、沒有 loop**，彎不過來 |\n\n**判斷三步**：找反向互補（不是回文）→ 中間留 loop → stem 越長、GC 越多越穩定。ρ-independent terminator 就是 GC-rich hairpin＋一串 U。\n\n示意圖：按下方「看觀念圖」。",
   "topics": [
    "DNA 結合蛋白與 hairpin"
   ],
-  "pattern": "選正確／單一概念題"
+  "pattern": "選正確／單一概念題",
+  "figs": [
+   "hairpin-find",
+   "prok-transcription"
+  ]
  },
  {
   "id": "k113f-ch26-27",
