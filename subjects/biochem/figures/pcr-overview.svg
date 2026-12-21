@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 684" role="img" aria-label="PCR 觀念圖。試管裡要放模板 DNA、兩段 DNA primer、dNTP、耐熱的 Taq DNA polymerase 和 Mg 離子；不需要 helicase、primase、ligase，反轉錄酶只有 RT-PCR 才要。一個循環三步：94 度變性把雙股拆成單股；約 55 度黏合，primer 和目標兩端互補結合；72 度延長，Taq 從 primer 的 3 端 OH 往 5 到 3 方向延伸。重複 n 次，產物以 2 的 n 次方指數增加。細胞內複製和 PCR 的比較：拆雙股靠 helicase 或加熱，primer 是 RNA 或 DNA，聚合酶是 Pol III 或 Taq。三種 PCR：傳統 PCR 要跑電泳、只能看有沒有；RT-PCR 先用反轉錄酶把 RNA 變 cDNA；real-time PCR 每個循環量螢光，可以定量，SYBR Green 不專一，TaqMan probe 專一。">
+<defs><marker id="pcrove-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="pcrove-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="pcrove-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="pcrove-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="pcrove-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">PCR：在試管裡做 DNA 複製，用「溫度」取代酵素</text>
+<g class="hot" data-tip="Taq 來自溫泉細菌 &lt;i&gt;Thermus aquaticus&lt;/i&gt;，94 °C 也不會變性，所以不用每個循環重加酵素。" data-label="試管裡要放"><rect x="14" y="32" width="371" height="112" rx="10" class="bg"/><text x="199.5" y="60.075" text-anchor="middle" class="tb" style="font-size:14.5px">試管裡要放</text><text x="199.5" y="76.575" text-anchor="middle" class="ts" style="font-size:12.5px">模板 DNA</text><text x="199.5" y="93.075" text-anchor="middle" class="ts" style="font-size:12.5px">兩段 DNA primer → 提供 3′-OH</text><text x="199.5" y="109.575" text-anchor="middle" class="ts" style="font-size:12.5px">dNTP（不是 NTP，也不是 ddNTP）</text><text x="199.5" y="126.075" text-anchor="middle" class="ts" style="font-size:12.5px">耐熱 DNA polymerase（Taq）＋ Mg²⁺</text></g>
+<g class="hot" data-tip="百十二、109 期末考古：「PCR 不需要下列何者？」答案是&lt;b&gt;反轉錄酶&lt;/b&gt;。" data-label="不需要（常見的錯誤選項）"><rect x="395" y="32" width="371" height="112" rx="10" class="br"/><text x="580.5" y="60.075" text-anchor="middle" class="tb" style="font-size:14.5px">不需要（常見的錯誤選項）</text><text x="580.5" y="76.575" text-anchor="middle" class="ts" style="font-size:12.5px">helicase → 改用 94 °C 加熱拆開</text><text x="580.5" y="93.075" text-anchor="middle" class="ts" style="font-size:12.5px">primase → primer 事先合成好，是 DNA</text><text x="580.5" y="109.575" text-anchor="middle" class="ts" style="font-size:12.5px">ligase → 沒有 Okazaki fragment 要接</text><text x="580.5" y="126.075" text-anchor="middle" class="ts" style="font-size:12.5px">反轉錄酶 → 只有 RT-PCR 才要</text></g>
+<text x="14" y="170" class="tb" style="font-size:13.5px;">一個循環三步（重複 n 次）</text>
+<g class="hot" data-tip="取代細胞裡的 &lt;b&gt;helicase&lt;/b&gt;。延長出來的產物也在這一步和模板分開。" data-label="① 變性 denaturation"><rect x="14" y="180" width="236" height="156" rx="10" class="bx"/><text x="26" y="202" class="tb" style="font-size:14px;">① 變性 denaturation</text><text x="238" y="202" text-anchor="end" class="tb tv" style="font-size:13.5px;">約 94 °C</text><text x="26" y="298" class="ts" style="font-size:12px;">加熱打斷氫鍵</text><text x="26" y="315" class="ts" style="font-size:12px;">雙股 → 兩條單股模板</text></g>
+<g class="hot" data-tip="兩段 primer 各接一股，3′ 端&lt;b&gt;朝向目標區的中間&lt;/b&gt;，所以只放大兩段 primer 夾住的那一段。" data-label="② 黏合 annealing"><rect x="272" y="180" width="236" height="156" rx="10" class="bv"/><text x="284" y="202" class="tb" style="font-size:14px;">② 黏合 annealing</text><text x="496" y="202" text-anchor="end" class="tb tv" style="font-size:13.5px;">約 55 °C</text><text x="284" y="298" class="ts" style="font-size:12px;">primer 和目標兩端互補結合</text><text x="284" y="315" class="ts" style="font-size:12px;">溫度看 primer 的 Tm（GC 多 → 較高）</text></g>
+<g class="hot" data-tip="72 °C 是 Taq 的最適溫度。Taq 沒有 3′→5′ 校正活性，錯誤率比細胞內複製高。" data-label="③ 延長 extension"><rect x="530" y="180" width="236" height="156" rx="10" class="bg"/><text x="542" y="202" class="tb" style="font-size:14px;">③ 延長 extension</text><text x="754" y="202" text-anchor="end" class="tb tv" style="font-size:13.5px;">約 72 °C</text><text x="542" y="298" class="ts" style="font-size:12px;">Taq 從 primer 的 3′-OH</text><text x="542" y="315" class="ts" style="font-size:12px;">沿 5′→3′ 方向延伸</text></g>
+<path d="M48 236 L228 236" class="lv" style="stroke-width:3"/>
+<path d="M48 244 L228 244" class="lv" style="stroke-width:3"/>
+<path d="M138 252 L138 270" class="ln" marker-end="url(#pcrove-fk)"/>
+<path d="M48 276 L228 276" class="lv" style="stroke-width:3"/>
+<path d="M306 234 L486 234" class="lv" style="stroke-width:3"/>
+<path d="M422 244 L486 244" class="lr" style="stroke-width:5"/>
+<text x="290" y="238" class="ts" style="font-size:10px;">5′</text>
+<text x="490" y="238" class="ts" style="font-size:10px;">3′</text>
+<path d="M306 276 L486 276" class="lv" style="stroke-width:3"/>
+<path d="M306 266 L370 266" class="lr" style="stroke-width:5"/>
+<text x="290" y="280" class="ts" style="font-size:10px;">3′</text>
+<text x="490" y="280" class="ts" style="font-size:10px;">5′</text>
+<text x="454" y="258" text-anchor="middle" class="ts tr" style="font-size:10.5px;">primer</text>
+<path d="M564 234 L744 234" class="lv" style="stroke-width:3"/>
+<path d="M680 244 L744 244" class="lr" style="stroke-width:5"/>
+<path d="M680 244 L570 244" class="lg" marker-end="url(#pcrove-fg)" style="stroke-width:3"/>
+<path d="M564 276 L744 276" class="lv" style="stroke-width:3"/>
+<path d="M564 266 L628 266" class="lr" style="stroke-width:5"/>
+<path d="M628 266 L738 266" class="lg" marker-end="url(#pcrove-fg)" style="stroke-width:3"/>
+<path d="M252 255 L269 255" class="ln" marker-end="url(#pcrove-fk)"/>
+<path d="M510 255 L527 255" class="ln" marker-end="url(#pcrove-fk)"/>
+<path d="M648 336 L648 354 L132 354 L132 339" class="ln dash" marker-end="url(#pcrove-fk)"/>
+<text x="390" y="349" text-anchor="middle" class="ts">再回到 ①：重複 n 次（約 25–35 次）</text>
+<rect x="14" y="372" width="300" height="128" rx="10" class="bp"/>
+<text x="26" y="394" class="tb" style="font-size:14px;">每循環加倍 → 2ⁿ 指數放大</text>
+<rect x="30" y="459.8" width="34" height="12.2" rx="3" class="fv"/>
+<text x="47" y="488" text-anchor="middle" class="ts" style="font-size:11.5px;">1</text>
+<rect x="86" y="455.6" width="34" height="16.4" rx="3" class="fv"/>
+<text x="103" y="488" text-anchor="middle" class="ts" style="font-size:11.5px;">2</text>
+<rect x="142" y="447.2" width="34" height="24.8" rx="3" class="fv"/>
+<text x="159" y="488" text-anchor="middle" class="ts" style="font-size:11.5px;">4</text>
+<rect x="198" y="430.4" width="34" height="41.6" rx="3" class="fv"/>
+<text x="215" y="488" text-anchor="middle" class="ts" style="font-size:11.5px;">8</text>
+<rect x="254" y="396.8" width="34" height="75.2" rx="3" class="fv"/>
+<text x="271" y="488" text-anchor="middle" class="ts" style="font-size:11.5px;">16</text>
+<text x="300" y="444" class="tb" style="font-size:16px;">…</text>
+<g class="hot" data-tip="起始 1 個雙股分子：1 → 2 → 4 → 8 … 30 個循環約 10⁹ 倍。教科書三循環圖：到&lt;b&gt;第 3 循環&lt;/b&gt;才出現第一批只含目標長度的雙股產物，之後它們成為主流。" data-label="每循環加倍"><rect x="14" y="372" width="300" height="128" rx="10" class="bx" style="fill:none;stroke:none"/></g>
+<rect x="326" y="372" width="440" height="128" rx="10" class="bx"/>
+<text x="338" y="394" class="tb" style="font-size:14px;">細胞內複製 vs PCR</text>
+<text x="338" y="416" class="tb" style="font-size:12.5px;"></text>
+<text x="458" y="416" class="tb" style="font-size:12.5px;">細胞內（E. coli）</text>
+<text x="612" y="416" class="tb" style="font-size:12.5px;">PCR</text>
+<text x="338" y="435" class="tb" style="font-size:12.5px;">拆開雙股</text>
+<text x="458" y="435" class="ts" style="font-size:12.5px;">helicase（DnaB）</text>
+<text x="612" y="435" class="tb tv" style="font-size:12.5px;">94 °C 加熱</text>
+<text x="338" y="454" class="tb" style="font-size:12.5px;">primer</text>
+<text x="458" y="454" class="ts" style="font-size:12.5px;">RNA（primase 做）</text>
+<text x="612" y="454" class="tb tv" style="font-size:12.5px;">DNA（人工合成）</text>
+<text x="338" y="473" class="tb" style="font-size:12.5px;">聚合酶</text>
+<text x="458" y="473" class="ts" style="font-size:12.5px;">Pol III</text>
+<text x="612" y="473" class="tb tv" style="font-size:12.5px;">Taq（耐熱）</text>
+<text x="338" y="492" class="tb" style="font-size:12.5px;">接合</text>
+<text x="458" y="492" class="ts" style="font-size:12.5px;">ligase 接 Okazaki</text>
+<text x="612" y="492" class="tb tv" style="font-size:12.5px;">不需要</text>
+<text x="14" y="528" class="tb" style="font-size:13.5px;">三種 PCR 不要搞混</text>
+<g class="hot" data-tip="傳統 PCR 的限制（百十四共筆）：靈敏度低、精準度差、結果無法給精確數值、要跑電泳等 post-PCR 處理。" data-label="傳統 PCR（end-point）"><rect x="14" y="534" width="236" height="92" rx="10" class="bw"/><text x="24" y="560.9" class="tb" style="font-size:14px">傳統 PCR（end-point）</text><text x="24" y="576.9" class="ts" style="font-size:12px">做完再跑電泳看條帶</text><text x="24" y="592.9" class="ts" style="font-size:12px">只看有沒有；靈敏度、精準度差</text><text x="24" y="608.9" class="ts" style="font-size:12px">不能給精確數值</text></g>
+<g class="hot" data-tip="RT 是 &lt;b&gt;reverse transcriptase&lt;/b&gt;，不是 real-time。這是唯一需要反轉錄酶的 PCR。" data-label="RT-PCR（反轉錄）"><rect x="272" y="534" width="236" height="92" rx="10" class="bv"/><text x="282" y="560.9" class="tb" style="font-size:14px">RT-PCR（反轉錄）</text><text x="282" y="576.9" class="ts" style="font-size:12px">RNA → 反轉錄酶 → cDNA</text><text x="282" y="592.9" class="ts" style="font-size:12px">再做一般 PCR、跑電泳</text><text x="282" y="608.9" class="ts" style="font-size:12px">測 RNA（如病毒、mRNA）</text></g>
+<g class="hot" data-tip="&lt;b&gt;不用跑電泳&lt;/b&gt;。TaqMan 探針上有螢光基團和抑制基團，Taq 延伸時用 5′→3′ exo 把探針切斷，螢光基團脫離抑制就發光。" data-label="Real-time PCR（qPCR）"><rect x="530" y="534" width="236" height="92" rx="10" class="bg"/><text x="540" y="560.9" class="tb" style="font-size:14px">Real-time PCR（qPCR）</text><text x="540" y="576.9" class="ts" style="font-size:12px">每個循環即時量螢光 → 定量</text><text x="540" y="592.9" class="ts" style="font-size:12px">SYBR Green：嵌入雙股，不專一</text><text x="540" y="608.9" class="ts" style="font-size:12px">TaqMan probe：被切斷才發光，專一</text></g>
+<rect x="14" y="638" width="752" height="34" rx="10" class="br"/><text x="390" y="659.55" text-anchor="middle" class="tb" style="font-size:13px">陷阱：RT-PCR（反轉錄）≠ real-time PCR（即時定量）；PCR 只放大核酸，不能用來測蛋白質濃度</text>
+</svg>

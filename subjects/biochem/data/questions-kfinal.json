@@ -760,7 +760,10 @@
   "topics": [
    "PCR"
   ],
-  "pattern": "選錯誤／否定題"
+  "pattern": "選錯誤／否定題",
+  "figs": [
+   "pcr-overview"
+  ]
  },
  {
   "id": "k109f-11",

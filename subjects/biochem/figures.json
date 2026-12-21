@@ -948,5 +948,15 @@
   ],
   "keywords": "complementary strand reverse complement antiparallel hybridization base pairing 5' 3' palindrome hydrogen bond A=T G≡C 雜交 互補 反向平行",
   "caption": "先<strong>逐一配對</strong>（A=T、G≡C），再<strong>倒過來從 5′ 寫起</strong>。只配對不倒（同向平行）是最常見的陷阱。"
+ },
+ {
+  "id": "pcr-overview",
+  "chapter": "ch25",
+  "title": "PCR 與考點一張看完",
+  "topics": [
+   "PCR"
+  ],
+  "keywords": "PCR polymerase chain reaction Kary Mullis Taq polymerase Thermus aquaticus primer dNTP Mg denaturation annealing extension 94 55 72 exponential 2^n RT-PCR reverse transcriptase real-time qPCR SYBR Green TaqMan probe helicase primase ligase 聚合酶連鎖反應",
+  "caption": "三步一循環：<strong>94 °C 變性 → 55 °C 黏合 → 72 °C 延長</strong>，每循環加倍（2ⁿ）。用<strong>加熱</strong>取代 helicase、用<strong>DNA primer</strong> 取代 primase；<strong>反轉錄酶只有 RT-PCR 才要</strong>。"
  }
 ]
