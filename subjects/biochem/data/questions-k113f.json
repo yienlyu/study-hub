@@ -2711,12 +2711,16 @@
   "answer": [
    "D"
   ],
-  "explain": "DNA polymerase 的 5’→3’外切酶活性是用來去除 primer 的。",
+  "explain": "答案 **D**：Pol I 的 **5′→3′ exonuclease** 從 nick 處把 RNA primer 從 5′ 端一個一個切掉，**polymerase** 同時從上一段的 3′-OH 補上 DNA，nick 往前平移 → **nick translation**；最後剩下的 nick 由 **DNA ligase** 封起來。\n\n| 選項 | 對錯 | 說明 |\n|---|---|---|\n| (A) 在複製原點切出 nick | ✗ | oriC 由 **DnaA** 結合、把 AT-rich 的 DUE 解開，沒有切 nick |\n| (B) 形成 Okazaki fragment | ✗ | Okazaki fragment 由 **Pol III** 合成；Pol I 是之後才把 primer 換成 DNA |\n| (C) 校正 | ✗ | 校正是 **3′→5′** exo，方向相反 |\n| (D) nick translation 移除 RNA primer | ✓ | 5′→3′ exo 切 primer、polymerase 同時補 DNA |\n\n**記法**：**3′→5′ exo＝校正**（Pol I、II、III 都有）；**5′→3′ exo＝去 primer**（只有 Pol I；Klenow fragment 沒有）。Lagging strand 順序：primase → Pol III → Pol I → ligase。\n\n示意圖：按下方「看觀念圖」。",
   "topics": [
    "DNA polymerase 種類與活性",
    "Replication fork：primase、helicase、Okazaki"
   ],
-  "pattern": "選正確／單一概念題"
+  "pattern": "選正確／單一概念題",
+  "figs": [
+   "dna-pol-klenow",
+   "replication-fork"
+  ]
  },
  {
   "id": "k113f-ch25-19",
@@ -3448,11 +3452,14 @@
   "answer": [
    "E"
   ],
-  "explain": "校正：偵測錯配 → 3′→5′ 外切酶水解 phosphodiester bond，切掉錯的核苷酸 → 重新依鹼基配對接上正確的。\n這是水解反應，不是聚合反應的逆反應（pyrophosphorolysis），所以 (E) 不屬於校正。",
+  "explain": "答案 **E**：校正是在 **exo domain** 用 **3′→5′ exonuclease** **水解**最後一個磷酸二酯鍵、放出 **dNMP**；不是把聚合反應倒著做（pyrophosphorolysis：PPi 加回去、放出 dNTP）。\n\n校正流程：錯配無法正確**配對**（B）→ **偵測到錯配**（C）→ 3′ 端甩到 **3′→5′ exo**（A）的位置 → **水解磷酸二酯鍵**（D）切掉錯的核苷酸 → 回到 polymerase 依配對接上正確的。\n\n| | 聚合 | 逆聚合（pyrophosphorolysis） | 校正（3′→5′ exo） |\n|---|---|---|---|\n| 誰攻擊 | 3′-OH 攻擊 dNTP 的 α-P | **PPi** | **H₂O** |\n| 放出 | PPi | dNTP | **dNMP** |\n| 反應 | 聚合 | 焦磷酸解 | **水解** |\n| 活性部位 | polymerase | polymerase | **exo domain** |\n\n**記法**：聚合放 PPi、校正放 dNMP（水解）、逆聚合得 dNTP。\n\n示意圖：按下方「看觀念圖」。",
   "topics": [
    "DNA polymerase 種類與活性"
   ],
-  "pattern": "選錯誤（否定）題"
+  "pattern": "選錯誤（否定）題",
+  "figs": [
+   "dna-pol-klenow"
+  ]
  },
  {
   "id": "k113f-ch25-41",
@@ -3487,12 +3494,16 @@
   "answer": [
    "D"
   ],
-  "explain": "Nick translation：Pol I 從 nick 處用 5′→3′ 外切酶一邊切掉 RNA primer，一邊用 5′→3′ polymerase 補上 DNA；最後由 ligase 封口（(E) 是 ligase 的工作）。",
+  "explain": "答案 **D**：Pol I 的 **5′→3′ exonuclease** 從 nick 處把 RNA primer 從 5′ 端一個一個切掉，**polymerase** 同時從上一段的 3′-OH 補上 DNA，nick 往前平移 → **nick translation**；最後剩下的 nick 由 **DNA ligase** 封起來。\n\n| 選項 | 對錯 | 說明 |\n|---|---|---|\n| (A) 在複製原點切出 nick | ✗ | oriC 由 **DnaA** 結合、把 AT-rich 的 DUE 解開，沒有切 nick |\n| (B) 形成 Okazaki fragment | ✗ | Okazaki fragment 由 **Pol III** 合成；Pol I 是之後才把 primer 換成 DNA |\n| (C) 校正 | ✗ | 校正是 **3′→5′** exo，方向相反 |\n| (D) nick translation 移除 RNA primer | ✓ | 5′→3′ exo 切 primer、polymerase 同時補 DNA |\n| (E) ligase 封 nick | ✗ | 封 nick 是 **DNA ligase** **形成**磷酸二酯鍵（_E. coli_ 用 NAD⁺）；Pol I 的 exo 是**水解**，剛好相反 |\n\n**記法**：**3′→5′ exo＝校正**（Pol I、II、III 都有）；**5′→3′ exo＝去 primer**（只有 Pol I；Klenow fragment 沒有）。Lagging strand 順序：primase → Pol III → Pol I → ligase。\n\n示意圖：按下方「看觀念圖」。",
   "topics": [
    "DNA polymerase 種類與活性",
    "Replication fork：primase、helicase、Okazaki"
   ],
-  "pattern": "選正確／單一概念題"
+  "pattern": "選正確／單一概念題",
+  "figs": [
+   "dna-pol-klenow",
+   "replication-fork"
+  ]
  },
  {
   "id": "k113f-ch25-42",

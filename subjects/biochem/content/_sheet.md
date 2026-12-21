@@ -152,6 +152,42 @@
 
 **記法**：真核＝多 origin、線狀要 **telomerase**、名字全換（SSB→**RPA**、β clamp→**PCNA**、primase→**Pol α**、Pol III→**Pol ε／δ**）、ligase 用 **ATP**。
 
+## 期末比較｜聚合 vs 逆聚合 vs 校正
+@ch ch25
+@fig dna-pol-klenow
+|  | 聚合反應 | 聚合的**逆反應**（pyrophosphorolysis） | **校正**（3′→5′ exo） |
+| --- | --- | --- | --- |
+| 誰攻擊誰 | 3′-OH 攻擊 dNTP 的 **α-P** | **PPi** 攻擊磷酸二酯鍵 | **H₂O** 攻擊磷酸二酯鍵 |
+| 放出 | **PPi** | **dNTP** | **dNMP** |
+| 反應類型 | 聚合 | 焦磷酸解 | **水解** |
+| 活性部位 | polymerase | polymerase | **exo domain**（另一個位置） |
+
+**記法**：聚合放 **PPi**；校正是**水解**放 **dNMP**；逆聚合加回 PPi 得 **dNTP**。校正 ≠ 逆聚合（ch25-40）。
+
+## 期末比較｜複製叉上誰動到 DNA 的哪個鍵
+@ch ch25
+@fig replication-fork
+| 酵素 | 作用的鍵 | 會切斷 DNA 嗎？ | 備註 |
+| --- | --- | --- | --- |
+| **Helicase（DnaB）** | 鹼基間的**氫鍵** | **不切** | 耗 ATP 解開雙股 |
+| **SSB** | — | 不切 | 只結合、保護已打開的單股 |
+| **Topoisomerase I** | 磷酸二酯鍵 | **暫時切一股**再原樣接回 | **不需 ATP** |
+| **Topoisomerase II（gyrase、topo IV）** | 磷酸二酯鍵 | **暫時切兩股**再原樣接回 | **需 ATP**；gyrase 引入負超螺旋；topo IV 分開終止時套在一起的兩個環 |
+| **Primase（DnaG）** | 形成 RNA 的磷酸二酯鍵 | 不切 | 合成 RNA primer（不是轉錄用的 RNA polymerase） |
+| **Pol I 5′→3′ exo** | **水解**磷酸二酯鍵 | **切**（exonuclease） | 去除 RNA primer（nick translation） |
+| **DNA ligase** | **形成**磷酸二酯鍵 | 不切，**接** | _E. coli_ 用 NAD⁺ |
+
+**記法**：helicase 拆**氫鍵**不切；topoisomerase **暫時切、原樣接回**（tyrosine 共價中間物，不算 nuclease）；真正水解切 DNA 的是 Pol I 的 exo；ligase 負責**接**。
+
+## 期末比較｜AT-rich vs GC-rich
+@ch ch25
+| AT-rich（A＝T 兩個氫鍵，好打開） | GC-rich（G≡C 三個氫鍵，結合緊） |
+| --- | --- |
+| 複製原點 **DUE**（13 bp × 3） | ρ-independent terminator 的 **hairpin 莖部** |
+| Promoter 的 **−10（Pribnow box）**、真核 **TATA box** | 熔點 **Tm 高**（GC 越多越耐熱） |
+
+**記法**：要被**打開**的都是 AT-rich，要**緊密結合**的都是 GC-rich（老師：用理解的，不要背）。
+
 ## 期末比較｜Leading vs Lagging strand
 @ch ch25
 @fig replication-fork
