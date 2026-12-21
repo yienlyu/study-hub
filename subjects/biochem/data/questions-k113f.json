@@ -3365,12 +3365,16 @@
   "answer": [
    "C"
   ],
-  "explain": "(A) DNA polymerase I 有 5'→3'外切酶活性（移除 primer），也有 3'→5' 外切酶的活性（校正）\n(B) 跟 DNA 是環形或線形沒有關係\n(C) 正確\n(D) 5'→3'外切酶活性是移除 primer 用的，不是校正\n(E) primase 合成 RNA primer 不是 DNA primer",
+  "explain": "答案 **C**：**Exonuclease（外切酶）**從 DNA 的**游離末端**（5′ 或 3′）一個一個切下核苷酸，所以需要末端；**Endonuclease（內切酶）**切鏈**內部**的磷酸二酯鍵，不需要末端。\n\n| 選項 | 對錯 | 說明 |\n|---|---|---|\n| (A) Pol I 只有 5′→3′ exo | ✗ | Pol I 兩種都有：**5′→3′ exo** 去除 RNA primer（nick translation）、**3′→5′ exo** 校正。它特別的地方是**唯一**有 5′→3′ exo 的 *E. coli* 聚合酶 |\n| (B) endo 只切環狀、不切線狀 | ✗ | 內切酶切鏈內部，**和環狀或線狀無關**，兩種都切得斷；切不動環狀 DNA 的是**外切酶**（沒有末端） |\n| (C) exo 從游離末端分解 | ✓ | 外切酶的定義 |\n| (D) 很多聚合酶有 5′→3′ 校正 exo | ✗ | 校正是 **3′→5′** exo（Pol I、II、III 都有）；5′→3′ exo 只有 Pol I，用來去 primer |\n| (E) primase 合成短段 DNA | ✗ | primase 合成的是 **RNA** primer（約 10 nt），提供 3′-OH |\n\n**記法**：exo＝從外面（末端）啃進來；endo＝從裡面剪斷。**3′→5′ exo＝校正、5′→3′ exo＝去 primer（只有 Pol I）**。\n\n示意圖：按下方「看觀念圖」。",
   "topics": [
    "DNA polymerase 種類與活性",
    "Replication fork：primase、helicase、Okazaki"
   ],
-  "pattern": "選正確／單一概念題"
+  "pattern": "選正確／單一概念題",
+  "figs": [
+   "exo-endo-nuclease",
+   "dna-pol-klenow"
+  ]
  },
  {
   "id": "k113f-ch25-39",

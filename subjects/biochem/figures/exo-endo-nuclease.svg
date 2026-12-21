@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 470" role="img" aria-label="核酸外切酶與核酸內切酶。外切酶從 DNA 的游離末端（5 或 3 端）一個一個切下核苷酸，所以需要末端；環狀 DNA 沒有末端，外切酶無從下手。內切酶切鏈內部的磷酸二酯鍵，不需要末端，線狀和環狀 DNA 都切得斷，例如限制酶、AP endonuclease、MutH。右側整理錯誤選項：Pol I 兩種外切酶都有；內切酶和環狀或線狀無關；校正是 3 到 5 外切酶；primase 合成的是 RNA primer。">
+<defs><marker id="exoend-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="exoend-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="exoend-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="exoend-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="exoend-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">Exonuclease vs Endonuclease：從末端啃 vs 從中間剪</text>
+<text x="14" y="50" class="tb" style="font-size:13px;">線狀 DNA（有末端）</text>
+<path d="M70 96 L410 96" class="lv" style="stroke-width:3.4"/>
+<path d="M70 108 L410 108" class="lv" style="stroke-width:3.4"/>
+<text x="56" y="100" text-anchor="end" class="ts" style="font-size:11px;">5′</text>
+<text x="424" y="100" class="ts" style="font-size:11px;">3′</text>
+<text x="56" y="112" text-anchor="end" class="ts" style="font-size:11px;">3′</text>
+<text x="424" y="112" class="ts" style="font-size:11px;">5′</text>
+<circle cx="74" cy="82" r="3.2" class="fr"/>
+<circle cx="84" cy="82" r="3.2" class="fr"/>
+<circle cx="94" cy="82" r="3.2" class="fr"/>
+<path d="M122 82 L102 82" class="lr" marker-end="url(#exoend-fr)"/>
+<text x="130" y="86" class="ts tr" style="font-size:11.5px;">exo：從末端一個一個切</text>
+<path d="M240 86 L240 118" class="lg" style="stroke-width:2.4;stroke-dasharray:4 3"/>
+<text x="240" y="136" text-anchor="middle" class="ts" style="font-size:11.5px;">✂ endo：切鏈內部</text>
+<text x="424" y="86" text-anchor="end" class="tb tv" style="font-size:12px;">✓ exo、endo 都能作用</text>
+<text x="14" y="160" class="tb" style="font-size:13px;">環狀 DNA（沒有末端：質體、細菌染色體）</text>
+<circle cx="110" cy="232" r="46" class="lv" style="fill:none;stroke-width:3.4"/>
+<circle cx="110" cy="232" r="36" class="lv" style="fill:none;stroke-width:3.4"/>
+<path d="M150 212 L176 200" class="lg" style="stroke-width:2.4;stroke-dasharray:4 3"/>
+<rect x="196" y="184" width="232" height="40" rx="10" class="bg"/><text x="312" y="201.05" text-anchor="middle" class="tb" style="font-size:13px">✓ endo 照切不誤</text><text x="312" y="216.05" text-anchor="middle" class="ts" style="font-size:11px">不需要末端，切開後變成線狀</text>
+<rect x="196" y="236" width="232" height="40" rx="10" class="br"/><text x="312" y="253.05" text-anchor="middle" class="tb" style="font-size:13px">✗ exo 無從下手</text><text x="312" y="268.05" text-anchor="middle" class="ts" style="font-size:11px">沒有游離末端可以開始</text>
+<rect x="14" y="296" width="456" height="160" rx="10" class="bx"/>
+<text x="26" y="322" class="tb" style="font-size:12.5px;"></text>
+<text x="120" y="322" class="tb" style="font-size:12.5px;">Exonuclease（外切）</text>
+<text x="296" y="322" class="tb" style="font-size:12.5px;">Endonuclease（內切）</text>
+<text x="26" y="345" class="tb" style="font-size:12.5px;">切哪裡</text>
+<text x="120" y="345" class="ts tr" style="font-size:12.5px;">游離末端（5′ 或 3′）</text>
+<text x="296" y="345" class="ts tv" style="font-size:12.5px;">鏈內部的磷酸二酯鍵</text>
+<text x="26" y="368" class="tb" style="font-size:12.5px;">要末端？</text>
+<text x="120" y="368" class="ts tr" style="font-size:12.5px;">要</text>
+<text x="296" y="368" class="ts tv" style="font-size:12.5px;">不用</text>
+<text x="26" y="391" class="tb" style="font-size:12.5px;">環狀 DNA</text>
+<text x="120" y="391" class="ts tr" style="font-size:12.5px;">不能切</text>
+<text x="296" y="391" class="ts tv" style="font-size:12.5px;">能切</text>
+<text x="26" y="414" class="tb" style="font-size:12.5px;">例子</text>
+<text x="120" y="414" class="ts tr" style="font-size:12.5px;">Pol I 的 5′→3′、3′→5′ exo</text>
+<text x="296" y="414" class="ts tv" style="font-size:12.5px;">限制酶、AP endo、MutH</text>
+<text x="26" y="437" class="tb" style="font-size:12.5px;"></text>
+<text x="120" y="437" class="ts tr" style="font-size:12.5px;">λ exonuclease</text>
+<text x="296" y="437" class="ts tv" style="font-size:12.5px;">凋亡 DNase（切 linker）</text>
+<rect x="486" y="34" width="280" height="78" rx="10" class="br"/><text x="626" y="62.35" text-anchor="middle" class="tb" style="font-size:13px">✗ A Pol I 只有 5′→3′ exo</text><text x="626" y="77.55" text-anchor="middle" class="ts" style="font-size:11.2px">兩種都有：5′→3′ 去 primer、</text><text x="626" y="92.75" text-anchor="middle" class="ts" style="font-size:11.2px">3′→5′ 校正（特別在於唯一有 5′→3′）</text>
+<rect x="486" y="120" width="280" height="78" rx="10" class="br"/><text x="626" y="148.35" text-anchor="middle" class="tb" style="font-size:13px">✗ B endo 只切環狀、不切線狀</text><text x="626" y="163.55" text-anchor="middle" class="ts" style="font-size:11.2px">endo 切鏈內部、不需要末端</text><text x="626" y="178.75" text-anchor="middle" class="ts" style="font-size:11.2px">線狀、環狀都切得斷</text>
+<rect x="486" y="206" width="280" height="78" rx="10" class="bg"/><text x="626" y="241.95" text-anchor="middle" class="tb" style="font-size:13px">✓ C exo 從游離末端分解</text><text x="626" y="257.15" text-anchor="middle" class="ts" style="font-size:11.2px">外切酶的定義</text>
+<rect x="486" y="292" width="280" height="78" rx="10" class="br"/><text x="626" y="320.35" text-anchor="middle" class="tb" style="font-size:13px">✗ D 很多聚合酶有 5′→3′ 校正</text><text x="626" y="335.55" text-anchor="middle" class="ts" style="font-size:11.2px">校正是 3′→5′ exo（Pol I、II、III 都有）</text><text x="626" y="350.75" text-anchor="middle" class="ts" style="font-size:11.2px">5′→3′ exo 只有 Pol I，用來去 primer</text>
+<rect x="486" y="378" width="280" height="78" rx="10" class="br"/><text x="626" y="406.35" text-anchor="middle" class="tb" style="font-size:13px">✗ E primase 合成短段 DNA</text><text x="626" y="421.55" text-anchor="middle" class="ts" style="font-size:11.2px">primase 合成的是 RNA primer</text><text x="626" y="436.75" text-anchor="middle" class="ts" style="font-size:11.2px">（約 10 nt，提供 3′-OH）</text>
+</svg>

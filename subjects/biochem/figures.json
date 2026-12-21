@@ -968,5 +968,15 @@
   ],
   "keywords": "sliding clamp beta subunit beta clamp PCNA proliferating cell nuclear antigen processivity clamp loader gamma complex RFC Pol III Pol delta homodimer homotrimer",
   "caption": "<strong>β clamp（E. coli）＝ PCNA（真核）</strong>：環狀 sliding clamp 套在 DNA 上、把聚合酶扣住，提高 <strong>processivity</strong>；由 clamp loader（γ complex／RFC）用 ATP 裝上。"
+ },
+ {
+  "id": "exo-endo-nuclease",
+  "chapter": "ch25",
+  "title": "Exonuclease vs Endonuclease：從末端啃 vs 從中間剪",
+  "topics": [
+   "DNA polymerase 種類與活性"
+  ],
+  "keywords": "exonuclease endonuclease free end circular linear DNA restriction enzyme AP endonuclease MutH lambda exonuclease Pol I 5 to 3 exonuclease 3 to 5 proofreading primase RNA primer nuclease",
+  "caption": "<strong>Exonuclease</strong> 從<strong>游離末端</strong>一個一個切（環狀 DNA 切不動）；<strong>Endonuclease</strong> 切鏈內部、不需要末端。校正是 <strong>3′→5′</strong> exo，5′→3′ exo 只有 Pol I（去 primer）。"
  }
 ]
