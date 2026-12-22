@@ -2059,7 +2059,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "⚠️ 🎙️ 老師特別強調：**「它不是 AB toxin 哦！」** —— 只是剛好**一個叫 toxin A、一個叫 toxin B**，是**兩個獨立的毒素**。\n\n| 毒素 | 性質 | 作用 |\n|---|---|---|\n| **Toxin A** | **腸毒素（enterotoxin）** | **趨化嗜中性球**（像 chemokine）；**打斷 cell–cell junction** → 上皮破壞 → 偽膜性腸炎 |\n| **Toxin B** | **細胞毒素（cytotoxin）** | **破壞細胞骨架（cytoskeleton）** |\n\n(E) 梭菌的毒素**全部是外毒素（蛋白質）**；細菌唯一的內毒素是 **LPS**，而且 _C. difficile_ 是**革蘭氏陽性菌**，根本沒有 LPS。\n\n📍 clostridium-anaerobes 章 §2 _Clostridium difficile_、§9 A-B toxin 總整理。",
+    "explain": "老師特別強調它不是 AB toxin，只是剛好一個叫 toxin A、一個叫 toxin B，是兩個獨立的毒素。\n\n| 毒素 | 性質 | 作用 |\n|---|---|---|\n| **Toxin A** | **腸毒素（enterotoxin）** | **趨化嗜中性球**（像 chemokine）；**打斷 cell–cell junction** → 上皮破壞 → 偽膜性腸炎 |\n| **Toxin B** | **細胞毒素（cytotoxin）** | **破壞細胞骨架（cytoskeleton）** |\n\n(E) 梭菌的毒素**全部是外毒素（蛋白質）**；細菌唯一的內毒素是 **LPS**，而且 _C. difficile_ 是**革蘭氏陽性菌**，根本沒有 LPS。\n\n📍 clostridium-anaerobes 章 §2 _Clostridium difficile_、§9 A-B toxin 總整理。",
     "topics": ["C. difficile", "毒素"],
     "pattern": "選正確／單一概念題"
   },
