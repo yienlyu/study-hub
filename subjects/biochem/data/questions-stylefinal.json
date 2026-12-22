@@ -1003,13 +1003,16 @@
   "answer": [
    "B"
   ],
-  "explain": "**Trp 少 → Trp-tRNA 不夠 → 核糖體卡在第 1 段的兩個 Trp codon → 2:3 配對 → 不形成終止結構 → 繼續轉錄**。\nTrp 多時核糖體很快通過、蓋住第 2 段 → **3:4 配對**（GC-rich hairpin ＋ U 串）= attenuator → 提早終止（(A)）。(C) 相反：Trp 是 **corepressor**，接上後 repressor 才**抓住** operator。📍 Ch28 §4。\n\n🧑‍🏫 依**施純明**老師的出題習慣與上課提示編寫。",
+  "explain": "**Trp 少 → Trp-tRNA 不夠 → 核糖體卡在第 1 段的兩個 Trp codon → 2:3 配對 → 不形成終止結構 → 繼續轉錄**。\nTrp 多時核糖體很快通過、蓋住第 2 段 → **3:4 配對**（GC-rich hairpin ＋ U 串）= attenuator → 提早終止（(A)）。(C) 相反：Trp 是 **corepressor**，接上後 repressor 才**抓住** operator。📍 Ch28 §4。\n\n示意圖：按下方「看觀念圖」。\n\n🧑‍🏫 依**施純明**老師的出題習慣與上課提示編寫。",
   "topics": [
    "Trp operon",
    "Attenuation"
   ],
   "pattern": "判讀題",
-  "teacher": "施純明"
+  "teacher": "施純明",
+  "figs": [
+   "trp-attenuation"
+  ]
  },
  {
   "id": "sfb-30",
