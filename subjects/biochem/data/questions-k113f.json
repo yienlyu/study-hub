@@ -4710,11 +4710,15 @@
   "answer": [
    "A"
   ],
-  "explain": "葡萄糖存在時 cAMP 低，CRP-cAMP 無法結合 → 即使有乳糖也只有低度表現（catabolite repression），所以 glucose 會降低 lactose 的誘導效果。\n(D) lac operon 主要在轉錄層次調控；(E) 有葡萄糖時就無法完全誘導。",
+  "explain": "**答案 A。** 葡萄糖存在時，即使有乳糖，lac operon 也只能**微弱誘導**，叫 **catabolite repression（分解物抑制）**：細菌優先用葡萄糖。\n\n**兩個機制同時作用**\n\n| 機制 | 怎麼發生 | 結果 |\n|---|---|---|\n| ① CRP–cAMP 正調控消失 | 葡萄糖高 → EIIA^Glc 去磷酸化 → adenylyl cyclase 不被活化 → **cAMP ↓** → CRP 接不上 | lac promoter 是弱啟動子、很依賴 CRP；repressor 離開了轉錄仍弱 |\n| ② Inducer exclusion | 去磷酸化的 EIIA^Glc **直接抑制 lactose permease（LacY）** | 乳糖進不來 → 沒有 allolactose → repressor 放不掉 |\n\n葡萄糖等於**同時切斷負調控的解除與正調控的活化**；只有「**沒葡萄糖＋有乳糖**」才完全誘導。\n\n| 選項 | 問題 |\n|---|---|\n| B | 忽略 catabolite repression |\n| C | 方向相反 |\n| D | lac operon 是**轉錄層次**調控的教科書範例（repressor 擋、CRP 招 RNA polymerase） |\n| E | 「whenever」絕對詞；有葡萄糖時不會完全誘導，正是 A 的反面 |\n\n延伸：生長曲線上表現為 **diauxic growth（二度生長）**：葡萄糖用完後的 lag 是在合成 β-galactosidase 和 permease。📍 Ch28 §3。\n\n示意圖：按下方「看觀念圖」。",
   "topics": [
    "Lac operon 與 CRP"
   ],
-  "pattern": "選正確／單一概念題"
+  "pattern": "選正確／單一概念題",
+  "figs": [
+   "catabolite-repression",
+   "lac-operon-states"
+  ]
  },
  {
   "id": "k113f-ch28-03",

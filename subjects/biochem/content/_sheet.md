@@ -376,6 +376,16 @@
 
 **記法**：數量 **2 → 40 → 600**，決定「切誰」的是最多種的 **E3**；E1 和 proteasome 都**耗 ATP**；ubiquitin 76 aa。
 
+## 期末比較｜分泌蛋白：signal vs leader sequence
+@ch ch27
+|  | **真核** | **原核** |
+| --- | --- | --- |
+| 名稱 | signal sequence | leader sequence |
+| 序列 | N 端 Arg、Lys＋疏水段 | 同（鹼性＋疏水） |
+| 誰辨識 | **SRP** → SRP receptor（ER） | **SecB**（chaperone）→ SecA／SecY |
+| 切掉 | signal peptidase | leader peptidase |
+| 能量 | **GTP** | **ATP** |
+
 ## 期末比較｜Negative vs Positive regulation
 @ch ch28
 @fig lac-operon-states
@@ -409,6 +419,25 @@
 | 酵素 | **HAT** 加上；**HDAC** 移除 | **DNA methyltransferase** |
 | 染色質 | 加上 → **open chromatin** | 甲基化 → 更緊密，並招來 HDAC 與 methyl-binding protein |
 | 基因表現 | **↑ 活化**；HDAC 去掉乙醯基 → ↓ | **↓ gene silencing**（基因靜默） |
+
+## 期末比較｜HAT vs HDAC
+@ch ch28
+@fig hat-hdac
+|  | **HAT** | **HDAC** |
+| --- | --- | --- |
+| 做什麼 | 加乙醯基到 histone Lys | 移除乙醯基 |
+| Lys 電荷 | 正電中和 → 鬆開 DNA | 恢復正電 → 緊抓 DNA |
+| 染色質 | euchromatin（open） | heterochromatin（closed） |
+| 轉錄 | **活化** | **抑制**；主要功能＝調控轉錄 |
+| 分類 | | I、II、IV：Zn²⁺；III sirtuin：**NAD⁺** |
+
+## 期末比較｜Catabolite repression 兩條路
+@ch ch28
+@fig catabolite-repression
+| 機制 | 怎麼發生 | 結果 |
+| --- | --- | --- |
+| CRP–cAMP 消失 | 葡萄糖高 → EIIAᴳˡᶜ 去磷酸化 → cAMP ↓ → CRP 接不上 | 正調控沒有，轉錄弱 |
+| Inducer exclusion | 去磷酸化 EIIAᴳˡᶜ 抑制 LacY | 乳糖進不來，repressor 放不掉 |
 
 ## 期末比較｜miRNA vs siRNA
 @ch ch28

@@ -1078,7 +1078,10 @@
    "DNA 甲基化"
   ],
   "pattern": "選正確／單一概念題",
-  "teacher": "施純明"
+  "teacher": "施純明",
+  "figs": [
+   "hat-hdac"
+  ]
  },
  {
   "id": "sfb-32",

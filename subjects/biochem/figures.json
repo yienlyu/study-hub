@@ -1018,5 +1018,25 @@
   ],
   "keywords": "DNA-binding motif helix-turn-helix HTH zinc finger Cys2His2 leucine zipper bZIP helix-loop-helix HLH Max lac repressor Zif268 TFIIIA C/EBP AP-1 major groove snRNP homeodomain",
   "caption": "<strong>HTH、zinc finger</strong> 的名字說的是抓 DNA 的部分；<strong>HLH、leucine zipper</strong> 說的是形成 dimer 的部分。<strong>snRNP</strong> 結合 pre-mRNA 做剪接，不是 DNA-binding motif。"
+ },
+ {
+  "id": "catabolite-repression",
+  "chapter": "ch28",
+  "title": "Catabolite repression：葡萄糖同時關掉兩個開關",
+  "topics": [
+   "Lac operon 與 CRP"
+  ],
+  "keywords": "catabolite repression inducer exclusion EIIA glucose PTS cAMP CRP CAP lactose permease LacY allolactose diauxic growth diauxie lag Monod lac operon",
+  "caption": "葡萄糖存在時：① cAMP ↓、<strong>CRP 接不上</strong>；② <strong>inducer exclusion</strong>：EIIA<sup>Glc</sup> 抑制 LacY，乳糖進不來。兩者合起來讓 lac operon 只能微弱誘導，生長曲線出現 <strong>diauxic growth</strong>。"
+ },
+ {
+  "id": "hat-hdac",
+  "chapter": "ch28",
+  "title": "HAT 與 HDAC：組蛋白乙醯化的開關",
+  "topics": [
+   "真核調控：enhancer、甲基化、RNA"
+  ],
+  "keywords": "HAT HDAC histone acetyltransferase deacetylase acetylation lysine euchromatin heterochromatin bromodomain sirtuin SIRT1 NAD+ zinc vorinostat romidepsin panobinostat valproic acid HDAC6 tubulin",
+  "caption": "<strong>HAT</strong> 加乙醯基 → Lys 正電中和、染色質打開 → 轉錄 ↑；<strong>HDAC</strong> 移除 → 緊縮、基因沉默。Sirtuin（第 III 類）依賴 <strong>NAD⁺</strong>，其餘依賴 Zn²⁺。"
  }
 ]

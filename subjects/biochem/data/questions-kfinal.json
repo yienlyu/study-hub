@@ -444,11 +444,14 @@
   "answer": [
    "A"
   ],
-  "explain": "（考古未附答案，網站依課本判斷）HDAC（histone deacetylase）把組蛋白 Lys 上的乙醯基拿掉 → 恢復正電、和 DNA 纏更緊 → **轉錄下降**。它調控的是轉錄，不影響組蛋白的量、也不管轉譯。109 期末、百十二考古有中文版。",
+  "explain": "**答案 A　Regulating gene transcription。** HDAC（histone deacetylase）移除組蛋白 Lys 上的乙醯基 → 恢復**正電** → 與帶負電的 DNA 吸引力增強 → 染色質壓緊（heterochromatin）→ **轉錄受抑制**。HAT 則相反：加乙醯基 → 中和正電 → euchromatin → 轉錄活化。乙醯化的 Lys 也是 **bromodomain** 蛋白的停泊點，HDAC 同時拆掉停泊點。\n\n| 選項 | 問題 |\n|---|---|\n| B | HDAC 修飾組蛋白，不改變組蛋白數量（由 S 期合成決定） |\n| C | 轉譯調控是 eIF、miRNA、mTOR 的範疇 |\n| D | eIF4G 是 cap 依賴轉譯起始的支架蛋白，與 HDAC 無關 |\n\n補充：HDAC 也去乙醯化**非組蛋白**（HDAC6 → α-tubulin、HSP90；SIRT1 → p53、PGC-1α、FOXO），但 primary function 仍是透過組蛋白調控轉錄。\n\n| 類別 | 成員 | 輔因子 |\n|---|---|---|\n| I、II、IV | HDAC1–11 | **Zn²⁺** |\n| III | **Sirtuin**（SIRT1–7） | **NAD⁺** |\n\n**HDAC 抑制劑**（vorinostat、romidepsin、panobinostat）用於 T 細胞淋巴瘤、多發性骨髓瘤；**valproic acid** 也有 HDAC 抑制活性（致畸機制之一）。📍 Ch28 §7。\n\n示意圖：按下方「看觀念圖」。",
   "topics": [
    "真核調控：enhancer、甲基化、RNA"
   ],
-  "pattern": "選正確／單一概念題"
+  "pattern": "選正確／單一概念題",
+  "figs": [
+   "hat-hdac"
+  ]
  },
  {
   "id": "k114f-45",
