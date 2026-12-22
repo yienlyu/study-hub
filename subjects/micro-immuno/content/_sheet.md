@@ -410,6 +410,17 @@
 | **② 發作期（paroxysmal phase）** | **2–4 週** | **連續咳嗽＋倒抽氣聲（whoop）**，最後嘔吐、筋疲力盡；**< 6 個月嬰兒有呼吸中止風險** |
 | **③ 恢復期（convalescent phase）** | **3 週以上** | 症狀漸退，等**纖毛細胞自行再生** |
 
+## 期末比較｜特殊培養基
+@ch haemophilus
+| 菌 | 培養基 | 關鍵 |
+| --- | --- | --- |
+| **_Haemophilus_** | **chocolate agar**、Levinthal | **X（hemin）＋ V（NAD）**；不長 MacConkey；衛星現象 |
+| **_Pasteurella_** | blood／chocolate agar | 霉味、囊狀菌落 |
+| **_B. pertussis_** | **Regan-Lowe charcoal agar** | 煤灰吸毒物；7–12 天；不可用棉棒 |
+| **_Francisella_** | chocolate／**BCYE ＋ cysteine** | 需 cysteine；> 1 週 |
+| **_Brucella_** | 骨髓、血液（少做） | 慢、部分需 CO₂；靠 SAT |
+| **_Legionella_** | **BCYE ＋ L-cysteine、鐵** | 3–5 天；尿液抗原 |
+
 ## 期末比較｜披衣菌 EB vs RB；血清型；三種披衣菌
 @ch chlamydia-rickettsia
 @fig chlamydia-cycle

@@ -4456,7 +4456,7 @@
     "num": 1,
     "chapter": "haemophilus",
     "type": "mcq",
-    "stem": "Which of the following bacterium is a small gram-negative bacillus with capsule that leads bacterial meningitis in infants before development of its vaccine?",
+    "stem": "（題組 1–2）Which of the following bacterium is a small gram-negative bacillus with capsule that leads bacterial meningitis in infants before development of its vaccine?",
     "options": [
       {
         "k": "A",
@@ -4491,7 +4491,7 @@
     "num": 2,
     "chapter": "haemophilus",
     "type": "mcq",
-    "stem": "In question 1 (the answer is Haemophilus influenzae type b), what structure of this bacterium is used as an antigen to generate antibodies for vaccination?",
+    "stem": "（題組 1–2）In question 1 (the answer is Haemophilus influenzae type b), what structure of this bacterium is used as an antigen to generate antibodies for vaccination?",
     "options": [
       {
         "k": "A",
@@ -4508,13 +4508,16 @@
       {
         "k": "D",
         "t": "Peptidoglycan"
+      },
+      {
+        "k": "E",
+        "t": "Capsular polysaccharide (polyribosylribitol phosphate, PRP)"
       }
     ],
-    "answer": [],
-    "explain": "（113 考古組標示本題無正解）\nHib 疫苗用的是**莢膜多醣 PRP（polyribitol phosphate）**，通常接上蛋白質做成 conjugate vaccine；PRP 不在選項裡，所以四個都不對：\n(A) Pili：幫助附著黏膜，不是疫苗抗原。\n(B) Flagella：H. influenzae 沒有鞭毛（不會運動）。\n(C) Lipopolysaccharides：G(−) 菌都有的內毒素成分（H. influenzae 是 LOS），會引起發炎，但不是疫苗抗原。\n(D) Peptidoglycan：細胞壁成分，不是疫苗抗原。\n補充（考古組）：抗吞噬的多醣體莢膜是 Hib 主要的致病因子，成分 PRP = ribose + ribitol + phosphate，具抗原性，可誘發抗體，所以用來做疫苗。",
+    "answer": ["E"],
+    "explain": "（113 考古原卷四個選項都不對，考古組標示無正解；網站補上選項 E 作為正確答案）\n\n**答案 E。** Hib 疫苗用的抗原是**莢膜多醣 PRP（polyribosylribitol phosphate）**，由 ribose、ribitol、phosphate 組成；**抗 PRP 抗體就具保護力**。單純多醣是 T 細胞非依賴性抗原，18 個月以下幼兒反應差，所以把 PRP 接上**載體蛋白**（白喉類毒素、破傷風類毒素或腦膜炎雙球菌外膜蛋白）做成**結合型疫苗（conjugate vaccine）**，2 個月大就能打。\n\n| 選項 | 對錯 | 原因 |\n|---|---|---|\n| A Pili | ✗ | 幫助附著黏膜，不是疫苗抗原 |\n| B Flagella | ✗ | H. influenzae **沒有鞭毛**（不會動） |\n| C Lipopolysaccharides | ✗ | G− 菌都有的內毒素成分（H. influenzae 是 LOS），引起發炎，但不是疫苗抗原 |\n| D Peptidoglycan | ✗ | 細胞壁成分，不是疫苗抗原 |\n| **E 莢膜多醣 PRP** | ✓ | 抗吞噬的多醣莢膜是 Hib 主要致病因子，也是疫苗抗原 |\n\n📍 haemophilus 章 §3 主要毒力因子、流行病學與疫苗。",
     "topics": ["Haemophilus & other small GNBs"],
-    "pattern": "選正確／單一概念題",
-    "noAnswer": true
+    "pattern": "選正確／單一概念題"
   },
   {
     "id": "k113-w14a-03",

@@ -101,6 +101,7 @@
 - **疫苗發展**：
   - **單純多醣疫苗對 18 個月以下無效** —— **幼兒對多醣抗原的免疫反應成熟得慢**（T 細胞非依賴性抗原）。
   - **Hib 結合型疫苗（conjugate vaccine）**：**PRP ＋ 載體蛋白**（腦膜炎雙球菌外膜蛋白、**白喉類毒素**或破傷風類毒素）→ **2 個月大就能打**。
+    - PRP = ribose + ribitol + phosphate，具抗原性，可誘發抗體，所以用來做疫苗。
   - **1987 年起使用後，侵襲性 Hib 感染下降超過 90%**。
 - 🎙️ **疫苗後的變化**（所有細菌性疫苗的共同現象）：現在看到的多是**其他血清型的有莢膜株**與**無莢膜株（NTHi）**。
 - **Hib 在開發中國家仍是重要病原**（疫苗施打不全面）。
@@ -345,6 +346,22 @@
   - **後三隻都是 intracellular pathogen**；**只有百日咳是產（外）毒素的那一隻**。
 - 🎙️ 課堂小考題：2018 年新聞，**主人的貓先死亡，兩個月後主人出現臉部周邊淋巴結腫大** → 想 **Pasteurella multocida**（貓狗口腔菌，抓咬傷）。
 - 🎙️ **貓抓病（Bartonella）與鼠咬熱**屬於同章其他菌，**老師明說期末考不考**。
+
+## 14. 特殊培養基整理 ⭐⭐⭐
+
+| 菌                                 | 培養基                                                                        | 為什麼要特殊                                                               | 記法                                                                             |
+| ---------------------------------- | ----------------------------------------------------------------------------- | -------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
+| **_Haemophilus_**（H. influenzae） | **巧克力培養基（chocolate agar）**、Levinthal agar                            | 需要 **X factor（hemin）＋ V factor（NAD）**；加熱血瓊脂讓紅血球破裂才釋出 | **不長 MacConkey**；未加熱血瓊脂上只長在 _S. aureus_ 旁 → **衛星現象**           |
+| **_Pasteurella_**                  | blood agar 或 chocolate agar                                                  | 一般 G− 培養基長不好                                                       | indole → 霉味、大型囊狀菌落                                                      |
+| **_Bordetella pertussis_**         | **Regan-Lowe charcoal agar**（馬血、甘油、蛋白腖、**煤灰**）                  | 對培養基中的**有毒物質與代謝產物**敏感 → 煤灰（charcoal）吸附毒物          | 35°C 潮濕、**7–12 天**；**合成纖維拭子、不可用棉棒**；bedside 接種；敏感度約 50% |
+| **_Francisella tularensis_**       | **chocolate agar 或 BCYE agar ＋ cysteine**                                   | 需要 **cysteine**                                                          | 培養超過一週；實驗室感染風險高，診斷以血清學為主                                 |
+| **_Brucella_**                     | 骨髓、血液培養（少做）                                                        | 生長緩慢、部分需 CO₂；**實驗室感染風險高**                                 | 診斷以**血清凝集試驗（SAT）**為主                                                |
+| **_Legionella_**                   | **BCYE agar**（buffered charcoal yeast extract）＋ 抗生素、**L-cysteine、鐵** | 需要 **L-cysteine**（加鐵更好）                                            | 培養 3–5 天；臨床常用**尿液抗原**                                                |
+
+- **兩種含煤灰（charcoal）的培養基**：百日咳的 **Regan-Lowe**、Legionella 的 **BCYE**（charcoal 都是用來吸附毒性物質）。
+- **需要 cysteine 的兩隻**：**Francisella、Legionella**（都可用 BCYE）。
+- **Haemophilus 的關鍵字是 X、V factor**：hemin（X）、NAD（V）；chocolate agar 是「加熱過的血瓊脂」，不是加了巧克力。
+- 四隻絕對需氧（Bordetella、Francisella、Brucella、Legionella）都長得慢：百日咳 7–12 天、Francisella 超過一週、Legionella 3–5 天。
 
 ## 百十二共筆對照
 
