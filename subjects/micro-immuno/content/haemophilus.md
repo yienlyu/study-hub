@@ -143,7 +143,7 @@
 
 - 🎙️ 舊名曾被歸在 Haemophilus，近年重新命名。
 - **A. actinomycetemcomitans**（名字＝「伴隨放線菌」）：
-  - 侷限型青少年牙周炎（localized juvenile periodontitis）最常見的致病菌。
+  - **侷限型青少年牙周炎（localized juvenile periodontitis）最常見的致病菌**。
   - 少數由口腔進入血流 → 附著在受損或人工心瓣膜 → **亞急性心內膜炎** ⭐⭐。
 - **A. aphrophilus**：菌落中央有星狀結構；**生長緩慢（> 5 天）**，實驗室診斷困難；治療用 cephalosporin。
 
@@ -295,7 +295,7 @@
 | **_B. canis_**（canis＝犬） | **狗**、狐狸   |
 
 - **特性**：**無鞭毛不會動**、**絕對需氧**、生長緩慢，部分需 CO₂。
-  - ⭐⭐⭐ **絕對需氧的四隻**：Bordetella、Francisella、Brucella、Legionella（🎙️ 老師在總複習時特別點名）。
+  - ⭐⭐⭐ **絕對需氧的四隻**：**Bordetella、Francisella、Brucella、Legionella**（🎙️ 老師在總複習時特別點名）。
 - **致病機轉**：沒有外毒素、內毒素毒性偏低；**胞內寄生於網狀內皮系統**，抑制溶體融合，隨吞噬細胞移行到**肝、脾、腎、骨髓、淋巴結** → 局部發炎、敗血症、肉芽腫（granuloma）。
 - **流行病學**：
   - 接觸**無症狀帶原動物**的組織或分泌物 → 畜牧業人員高風險。
@@ -345,7 +345,7 @@
   - **四隻都是絕對需氧**：Bordetella、Francisella、Brucella、Legionella。
   - **後三隻都是 intracellular pathogen**；只有百日咳是產（外）毒素的那一隻。
 - 🎙️ 課堂小考題：2018 年新聞，**主人的貓先死亡，兩個月後主人出現臉部周邊淋巴結腫大** → 想 Pasteurella multocida（貓狗口腔菌，抓咬傷）。
-- 🎙️ **貓抓病（Bartonella）與鼠咬熱**屬於同章其他菌，老師明說期末考不考。
+- 🎙️ **貓抓病（Bartonella）與鼠咬熱**屬於同章其他菌，**老師明說期末考不考**。
 
 ## 14. 特殊培養基整理 ⭐⭐⭐
 
@@ -404,12 +404,12 @@
 | p8     | Hib 主要毒力因子   | **抗吞噬多醣莢膜 ＝ PRP（ribose＋ribitol＋phosphate）**                                                                                                                                                 |
 | p9–11  | 臨床疾病           | **腦膜炎（3–18 月）**、會厭炎（2–4 歲，supraglottic 腫脹、可致窒息）、蜂窩性組織炎（臉頰／眼眶周圍紅藍色斑）、**< 2 歲單一大關節炎**、無莢膜株的下呼吸道感染                                    |
 | p10    | 細菌性腦膜炎年齡表 | **新生兒：GBS、E. coli、Listeria**／嬰幼兒：S. pneumoniae、N. meningitidis、Hib／青少年與年輕成人：N. meningitidis、S. pneumoniae／年長者：S. pneumoniae、N. meningitidis、Listeria         |
-| p12–13 | Hib 流行病學與疫苗 | **疫苗前最常見的侵襲性血清型、健康兒童少見**；多醣疫苗對 < 18 個月無效；1987 結合型疫苗 → 下降 > 90%；現在以其他血清型與無莢膜株為主                                                        |
+| p12–13 | Hib 流行病學與疫苗 | **疫苗前最常見的侵襲性血清型、健康兒童少見**；**多醣疫苗對 < 18 個月無效**；1987 結合型疫苗 → 下降 > 90%；現在以其他血清型與無莢膜株為主                                                        |
 | p14    | H. ducreyi         | **軟性下疳**、生殖器潰瘍、非洲與亞洲                                                                                                                                                                    |
 | p15–16 | 其他菌種與流行病學 | **溫暖月份的結膜炎**；**耳鼻感染多在兒童**；肺部疾病多影響 COPD 年長者；H. parainfluenzae 是口腔優勢菌                                                                                          |
 | p17–19 | 實驗室診斷         | **針吸採檢避免口腔汙染**、**下呼吸道痰液**、**CSF**；乳膠凝集測 PRP（僅 Hib）；chocolate／Levinthal agar；**衛星現象**                                                                          |
 | p20    | Aggregatibacter    | **青少年牙周炎**、亞急性心內膜炎                                                                                                                                                                    |
-| p21–23 | Pasteurella        | **動物口咽正常菌 → 抓咬傷／共食**；三種疾病形式；人類傷口最常見的菌；penicillin 有效                                                                                                        |
+| p21–23 | Pasteurella        | **動物口咽正常菌 → 抓咬傷／共食**；**三種疾病形式**；**人類傷口最常見的菌**；penicillin 有效                                                                                                        |
 | p24–25 | Bordetella         | **絕對好氧、極小球桿菌、不會動**；四個菌種與字源                                                                                                                                                        |
 | p26–27 | 致病與黏附因子     | **氣膠 → 黏附纖毛上皮 → 增殖 → 產毒**；pertactin、FHA、fimbria                                                                                                                                      |
 | p28–31 | 毒素               | **Pertussis toxin（A-B，S1 毒性、S2–S5 結合）**、TCT（肽聚糖單體）、adenylate cyclase toxin、dermonecrotic toxin、LPS（lipid A ＋ lipid X）                                             |
@@ -418,7 +418,7 @@
 | p37–38 | 治療與疫苗         | **macrolide**；DTP → DTaP（acellular ＋ FHA ＋ pertactin）                                                                                                                                          |
 | p39–40 | Ch29 其他菌        | **分類上互不相關**，靠共同特徵歸在一起                                                                                                                                                                  |
 | p41–43 | Francisella        | **兔熱病**；dot-like coccobacilli、**脂質莢膜**、絕對需氧、需 cysteine；**胞內寄生、靠 CMI**                                                                                                    |
-| p44–47 | 兔熱病臨床與診斷   | **潰瘍腺型最常見**；**肺型要採血液檢體**；BCYE＋cysteine；**血清學為主**；β-lactamase → penicillin 無效                                                                                         |
+| p44–47 | 兔熱病臨床與診斷   | **潰瘍腺型最常見**；**肺型要採血液檢體**；**BCYE＋cysteine**；**血清學為主**；β-lactamase → penicillin 無效                                                                                         |
 | p48–52 | Brucella           | **牛羊豬狗四菌種**；**胞內寄生網狀內皮系統**；erythritol → 乳房、胎盤、子宮、副睪；**波狀熱**；doxycycline＋rifampin 6 週                                                                       |
 | p53–58 | Legionella         | **1976 退伍軍人聚會、冷卻水塔**；_L. pneumophila_、血清型 1 與 6；Dieterle silver stain；胞內寄生、共生於阿米巴；**無人傳人**；Pontiac fever vs 退伍軍人症；**尿液抗原**；**BCYE agar** |
 | p59–65 | 總複習             | 巴斯德桿菌科與 Ch29 的統整圖；**四隻絕對需氧**、**三隻胞內寄生**、只有百日咳產外毒素                                                                                                                |

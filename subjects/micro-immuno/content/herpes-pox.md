@@ -26,7 +26,7 @@
 |                             | HHV-6 | HHV-6（HBLV） | 淋巴球                   | **T 細胞**                   | 唾液                           | **玫瑰疹（roseola、exanthem subitum）**                           |
 |                             | HHV-7 | HHV-7         | 同 HHV-6                 | **CD4⁺ T 細胞**              | 唾液                           | 玫瑰疹、麻疹樣皮疹（多數嬰兒感染）                                |
 
-- 老師說法：**α = neurotropic、γ = lymphotropic**；分組主要跟潛伏的地方有關。
+- 老師說法：**α = neurotropic、γ = lymphotropic**；分組主要跟**潛伏的地方**有關。
 - 會致癌的是 γ 亞科：**EBV（NPC、Burkitt）、KSHV（Kaposi）**。
 - **TORCH（先天感染）**：T = Toxoplasma、O = Other（梅毒、水痘、腮腺炎、parvovirus B19、HIV）、R = Rubella、**C = CMV**、**H = HSV**。
 
@@ -91,7 +91,7 @@
 ### 抗疱疹藥 ⭐⭐⭐
 
 - 多數是 nucleoside analogue，標的是病毒 DNA polymerase。
-- **Acyclovir（ACV）＝最常開的抗 HSV 藥**：guanosine analogue；先被病毒 thymidine kinase（Tk）磷酸化，再由宿主酵素變成 acyclo-GTP → 當病毒 polymerase 的受質 → **少了 3'-OH，鏈終止**。對病毒 polymerase 的親和力約為人類的 **100 倍** → 毒性低。
+- **Acyclovir（ACV）＝最常開的抗 HSV 藥**：**guanosine analogue**；先被**病毒 thymidine kinase（Tk）**磷酸化，再由宿主酵素變成 acyclo-GTP → 當病毒 polymerase 的受質 → **少了 3'-OH，鏈終止**。對病毒 polymerase 的親和力約為人類的 **100 倍** → 毒性低。
 - **只能壓制，不能清除潛伏感染**（考古：❌「Acyclovir can cure latent HSV」）。
 - **Foscarnet**：pyrophosphate 類似物，佔住 DNA polymerase 的焦磷酸結合位；用在 ACV 抗藥（Tk 突變）的 HSV 與 CMV。
 - FDA 核准藥（Box 53-5）：HSV：acyclovir、penciclovir、valacyclovir、famciclovir、ara-A、trifluridine；VZV：acyclovir、famciclovir、valacyclovir、**VZIG**、活疫苗；**EBV：none**；CMV：**ganciclovir**、valganciclovir、foscarnet、cidofovir。
@@ -138,7 +138,7 @@
 
 - 產生帶**核內與細胞質包含體**的巨細胞；owl's eye（貓頭鷹眼）inclusion body、basophilic inclusion。
 - 傳播：**唾液、呼吸道黏液、母乳、尿、精液、子宮頸分泌物**、輸血、器官移植、胎盤。多數**無症狀、潛伏**於各種組織（單核球、巨噬細胞、T 細胞）。
-- ⭐ 最常見造成先天缺陷的病毒（most common viral cause of congenital defects）。
+- ⭐ **最常見造成先天缺陷的病毒（most common viral cause of congenital defects）**。
 - ⭐ 老師明講考法：「**如果考試問 CMV 的 primary target population**，就回 perinatal（胎兒、新生兒）、免疫低下的 AIDS 病人、移植病人」。
 - **結果高度取決於免疫狀態**：正常人 → 無症狀帶原或 mononucleosis（heterophile Ab 陰性）；血清陰性母親的新生兒 → cytomegalic inclusion disease；AIDS、免疫抑制 → 多部位症狀。
 
@@ -191,63 +191,63 @@
 | **Monkeypox（猴痘）**                      | **全身性疾病**               | **人畜共通：猴、松鼠**                  | **非洲**               |
 | **Molluscum contagiosum（傳染性軟疣）** | **多發性皮膚病灶**              | **人類**                             | **全世界**             |
 
-- **人類痘病毒兩種**：_Variola major_（smallpox，大痘症／天花）、_Variola minor_（alastrim，小痘症／類天花）。
+- **人類痘病毒兩種**：**_Variola major_（smallpox，大痘症／天花）**、_Variola minor_（alastrim，小痘症／類天花）。
 - **動物（人畜共通）痘病毒**：Vaccinia（苗痘）、Cowpox（真牛痘）。
 - ⚠️ **最常考的三個「來源」**：
   - **_Orf_ 的宿主是「羊與山羊」，不是人、也不是猴子**（考古 W11 第 5、32 題的錯誤選項就是把 Orf 說成 _Variola major_／猴子，或說 Orf 的 reservoir 在人類）；
   - **_Vaccinia_ 是「實驗室產物」**（由 cowpox 衍生的實驗室病毒株）；
   - **_Molluscum contagiosum_ 的宿主是「人類」。**
-- ⚠️ **天花「只有一種血清型」** —— Variola major 與 minor 是毒力（virulence）的差別，不是兩個血清型（考古考過這個錯誤選項）。
+- ⚠️ **天花「只有一種血清型」** —— **Variola major 與 minor 是毒力（virulence）的差別，不是兩個血清型**（考古考過這個錯誤選項）。
 - 🎙️ **老師的通則**：**「基本上每種動物都有它自己的痘病毒」** —— cowpox、monkeypox、camelpox、rabbitpox、mousepox、elephantpox。**動物的痘病毒傳到人類時，殺傷力通常不嚴重**；**人類自己的天花才非常嚴重**。
 
 ### 10.2 結構與複製 ⭐⭐⭐
 
-- **痘病毒是已知「體積最大、構造最複雜」的病毒**：約 230 × 300 nm，複雜性來自多層膜與特殊的內部構造。
+- **痘病毒是已知「體積最大、構造最複雜」的病毒**：**約 230 × 300 nm**，複雜性來自多層膜與特殊的內部構造。
 - **屬複合型（complex）病毒**，外觀介於橢圓形（oval）到磚塊狀（brick-shaped）。
-- **基因體：線狀雙股 DNA（linear dsDNA）**，⚠️ 兩端是「共價連接（fused ends）」，不同於一般線狀 DNA 的自由末端。
+- **基因體：線狀雙股 DNA（linear dsDNA）**，⚠️ **兩端是「共價連接（fused ends）」**，不同於一般線狀 DNA 的自由末端。
 - **複製方式是最大考點 —— 它在「細胞質」內完成一切**：
   - **病毒自己攜帶 DNA-dependent RNA polymerase 等轉錄所需的酵素** → 能在細胞質內合成 mRNA；
   - 病毒基因還編碼 DNA 複製、核苷酸取得（nucleotide scavenging）與免疫逃脫所需的蛋白質；
   - **DNA 複製在細胞質中進行，不需要進入細胞核**。
-- **包含體（inclusion body）：痘病毒的叫 Guarnieri bodies**，病毒並從中獲得外膜。
+- **包含體（inclusion body）：痘病毒的叫 Guarnieri bodies**，**病毒並從中獲得外膜**。
 
 ### 10.3 Vaccinia 與疫苗史（Edward Jenner）⭐⭐⭐
 
-- **Edward Jenner 被譽為「疫苗之父」**；🎙️ 老師特別說明：他其實不是第一個用這種方法的人 —— 中東與當時的中國早就用類似概念處理（拿天花病灶的膿液做人痘接種，variolation），Jenner 只是第一個把它 document 下來並發表的人（當時英國醫學正要現代化）。
+- **Edward Jenner 被譽為「疫苗之父」**；🎙️ **老師特別說明：他其實不是第一個用這種方法的人** —— **中東與當時的中國早就用類似概念處理**（**拿天花病灶的膿液做人痘接種，variolation**），Jenner 只是第一個把它 document 下來並發表的人（當時英國醫學正要現代化）。
 - **他的推理與實驗**：
   1. **觀察**：天花死亡率很高，但在農場擠牛奶的女工似乎較少得天花；她們**曾被牛感染牛痘（cowpox）**，通常只在手上長一兩顆病灶、沒有嚴重疾病。
   2. **假設**：先前感染牛痘可能產生對抗天花的保護力。
   3. **實驗**：從女工手上的牛痘病灶萃取組織液 → 接種給一名男孩 → 再讓他接觸天花感染源。
   4. **結果**：**男孩沒有發病** → 1796 年，西方醫學史上第一個活性疫苗。
   - ⚠️ 🎙️ **老師與共筆都特別註明**：這個實驗涉及未成年人、缺乏知情同意、又有高度感染風險，以現代研究倫理標準完全不合格。
-- **背後的免疫學原理（必考）**：Cowpox 與 Variola 具有「相似的抗原決定位（antigenic determinant／epitope）」 → 感染牛痘後產生的抗體也能中和天花病毒 → 交叉保護（cross-protection）。
-- **Vaccine 這個字就是從 _vaccinia_ 來的**；中文「種牛痘」講的就是這件事。
-  - ⚠️ _Vaccinia_ 是「實驗室培養／由 cowpox 衍生的病毒株」，與 Jenner 最初用的 cowpox 並不完全相同。
-- **Vaccinia 當表現載體（expression vector）**：把其他病毒的外來基因導入宿主細胞 → 表現出該病毒的抗原並呈現給免疫系統，就好像那個病毒真的存在一樣 → 可用來開發各種病毒的實驗性疫苗。
+- **背後的免疫學原理（必考）**：Cowpox 與 Variola 具有「相似的抗原決定位（antigenic determinant／epitope）」 → **感染牛痘後產生的抗體也能中和天花病毒** → **交叉保護（cross-protection）**。
+- **Vaccine 這個字就是從 _vaccinia_ 來的**；**中文「種牛痘」講的就是這件事**。
+  - ⚠️ **_Vaccinia_ 是「實驗室培養／由 cowpox 衍生的病毒株」，與 Jenner 最初用的 cowpox 並不完全相同。**
+- **Vaccinia 當表現載體（expression vector）**：把其他病毒的外來基因導入宿主細胞 → 表現出該病毒的抗原並呈現給免疫系統，**就好像那個病毒真的存在一樣** → **可用來開發各種病毒的實驗性疫苗**。
 
 ### 10.4 致病機轉 ⭐⭐⭐
 
-- **傳播**：主要經呼吸道吸入（inhalation），也可經皮膚接觸（skin contact）／結痂（scabs）；🎙️ 老師說「呼吸道這個傳染機率比較高一點」。
-  - ⚠️ **例外**：傳染性軟疣與人畜共通痘病毒「幾乎都是接觸傳染」；傳染性軟疣還可經汙染物品（fomites，如毛巾）傳播。
-- **天花的病程**：呼吸道感染起始 → 經「淋巴系統」與「與細胞結合的病毒血症（cell-associated viremia）」散播全身 → 侵犯皮膚造成皮疹與痘疹 → 發展成明顯的膿皰（pustules）。
+- **傳播**：**主要經呼吸道吸入（inhalation）**，也可經皮膚接觸（skin contact）／結痂（scabs）；🎙️ **老師說「呼吸道這個傳染機率比較高一點」**。
+  - ⚠️ **例外**：**傳染性軟疣與人畜共通痘病毒「幾乎都是接觸傳染」**；傳染性軟疣還可經汙染物品（fomites，如毛巾）傳播。
+- **天花的病程**：**呼吸道感染起始 → 經「淋巴系統」與「與細胞結合的病毒血症（cell-associated viremia）」散播全身 → 侵犯皮膚造成皮疹與痘疹 → 發展成明顯的膿皰（pustules）**。
 - **對宿主細胞的影響**：感染初期可能刺激細胞增生（cell growth），後期造成細胞裂解（cell lysis）。
-- **免疫逃脫**：痘病毒基因編碼多種免疫逃脫蛋白。
+- **免疫逃脫**：**痘病毒基因編碼多種免疫逃脫蛋白**。
 - **康復要靠「細胞媒介免疫與體液免疫兩者都重要」**。
 
 ### 10.5 天花（Smallpox）⭐⭐⭐
 
 - **18 世紀英格蘭約 7–12% 的死亡與它有關。**
 - 🎙️ **歷史插曲**：天花在歐洲流行過，歐洲人殖民南北美洲時把它帶過去，當地印第安人完全沒接觸過 → 人口瞬間急速下降（decimate），尤其在南美。
-- **1980 年 WHO 正式宣布根除** —— 第一個（也是目前唯一）被疫苗接種消滅的人類傳染病。
+- **1980 年 WHO 正式宣布根除** —— **第一個（也是目前唯一）被疫苗接種消滅的人類傳染病**。
   - 🎙️ **老師的解釋**：「病毒需要宿主才能繁殖、繁殖才能擴散；如果沒有任何宿主可以被它感染，它就沒辦法持續下去，這個 disease 就會 die out。」
-  - **現在只存在於特定實驗室** —— ⚠️ 仍有被當作生物武器（bioweapon）的潛在風險。
+  - **現在只存在於特定實驗室** —— ⚠️ **仍有被當作生物武器（bioweapon）的潛在風險**。
   - 🎙️ **WHO 下一個想根除的是 polio virus** —— 快了，但有點困難，因為很多戰爭地區還沒處理完。
 - **症狀**：發燒（fever）、不適（malaise）、極度虛弱疲憊（prostration）＋皮疹（rash）→ 痘疹與膿皰。
 
 |            | **_Variola major_**                                                              | **_Variola minor_（alastrim）** |
 | ---------- | -------------------------------------------------------------------------------- | ------------------------------- |
 | **毒力**   | **高（highly virulent）**                                                     | **較低（less virulent）**       |
-| **併發症** | 毒血症（toxemia）、休克（shock）、血管內凝血（intravascular coagulation） | 較輕                            |
+| **併發症** | **毒血症（toxemia）、休克（shock）、血管內凝血（intravascular coagulation）** | 較輕                            |
 | **死亡率** | **15–40%**                                                                    | **低**                          |
 
 ### 10.6 天花能被根除的原因（最重要的一題）⭐⭐⭐
@@ -261,46 +261,46 @@
 
 **B. 疾病本身的特性**
 
-- **臨床症狀明顯且一致 —— 尤其是容易辨識的「膿皰（pustules）」** → 能快速找出感染者與傳染源，再進行隔離與接種。
+- **臨床症狀明顯且一致 —— 尤其是容易辨識的「膿皰（pustules）」** → **能快速找出感染者與傳染源**，再進行隔離與接種。
 - 🎙️ **老師的說法**：「它不會有那種介於一半的，是 very clear 的 pustules formation，所以 clinical presentation 非常明顯」 → 可以隔離這些 individuals。
 
 **C. 疫苗的特性**
 
-- **多數痘病毒「共用抗原決定位（antigenic sharing）」** → 可以用相對安全的「動物痘病毒」製成活性疫苗來對抗天花。
-  - 🎙️ **老師說這是「也是最重要的」一點**：「你被 cowpox 感染不會造成你死亡，但你產出的抗體也可以去中和掉人類的天花。」
+- **多數痘病毒「共用抗原決定位（antigenic sharing）」** → **可以用相對安全的「動物痘病毒」製成活性疫苗來對抗天花**。
+  - 🎙️ **老師說這是「也是最重要的」一點**：**「你被 cowpox 感染不會造成你死亡，但你產出的抗體也可以去中和掉人類的天花。」**
 - **疫苗穩定、價格低廉、容易施打** → 有利大規模推廣。
-- **接種成功會在皮膚（手臂）留下明顯疤痕** → 可以直接看出這個人有沒有種過牛痘，方便追蹤接種涵蓋率。
+- **接種成功會在皮膚（手臂）留下明顯疤痕** → **可以直接看出這個人有沒有種過牛痘**，方便追蹤接種涵蓋率。
 
 **D. 公共衛生政策**
 
-- WHO 推動全球根除計畫：大規模疫苗接種（vaccination）＋ 隔離檢疫（quarantine）。
+- **WHO 推動全球根除計畫：大規模疫苗接種（vaccination）＋ 隔離檢疫（quarantine）**。
 
 ### 10.7 其他痘病毒 ⭐⭐
 
 - **許多哺乳動物都有自己的痘病毒**：cowpox、rabbitpox、mousepox、elephantpox。
 - **人類會被感染的人畜共通痘病毒：monkeypox 與 cowpox**。
-- **_Orf_（羊痘病毒）**：主要感染綿羊與山羊，人接觸感染動物後也可能受感染，通常造成「局部」皮膚病灶。
+- **_Orf_（羊痘病毒）**：**主要感染綿羊與山羊**，人接觸感染動物後也可能受感染，**通常造成「局部」皮膚病灶**。
   - **講義的圖例是「動物標本剝製師（taxidermist）手指上的病灶」。**
-- **_Monkeypox_ 在人類的症狀**：皮膚痘疹（skin pocks）＋ 發燒 ＋ 淋巴結腫大（swollen lymph nodes）。
+- **_Monkeypox_ 在人類的症狀**：**皮膚痘疹（skin pocks）＋ 發燒 ＋ 淋巴結腫大（swollen lymph nodes）**。
   - 🎙️ 老師提到近年旅遊相關的猴痘疫情（例如韓國曾通報），「travel 的時候自己要稍微注意一下」。
-- **_Cowpox_ 在人類**：少見，病灶通常侷限於「手部」，但也可能出現在其他皮膚部位。
+- **_Cowpox_ 在人類**：**少見，病灶通常侷限於「手部」**，但也可能出現在其他皮膚部位。
 
 ### 10.8 傳染性軟疣（_Molluscum contagiosum_）⭐⭐
 
 - **在盛行地區主要感染「兒童」**。
-- **傳播：直接接觸（direct contact）或汙染物品（fomites，例如毛巾）** —— ⚠️ 這是考古反覆出現的敘述，而且是「正確」的選項。
+- **傳播：直接接觸（direct contact）或汙染物品（fomites，例如毛巾）** —— ⚠️ **這是考古反覆出現的敘述，而且是「正確」的選項**。
 - **病灶**：小而表面平滑的斑點（small, smooth macules），常見於**生殖器周圍與大腿**。
-- ⚠️ **AIDS 病人會出現「非典型」型態**：侵犯臉部皮膚、形成類似腫瘤的增生（tumor-like growths）。
+- ⚠️ **AIDS 病人會出現「非典型」型態**：**侵犯臉部皮膚、形成類似腫瘤的增生（tumor-like growths）**。
 - 治療：冷凍（freezing）、電燒（electrocautery）、化學藥物。
 
 ### 10.9 臨床案例（Clinical Case 54-1：接種者接觸傳染的 Vaccinia 感染）⭐
 
 - **病人**：一名女性因**陰道部位疼痛**到美國阿拉斯加州的公衛門診就醫。
 - **症狀**：陰道撕裂傷持續約 10 天、疼痛加劇；**沒有發燒、搔癢或排尿困難**；檢查見兩處淺層潰瘍、局部發紅與陰道分泌物，**沒有腹股溝淋巴結腫大**。
-- **檢驗**：病灶採檢 PCR → 驗到 Vaccinia「疫苗株」的特徵性 DNA 片段。
-- **原因**：她與一名**新男性伴侶**發生性行為時**保險套破裂**；該男性是美國軍人，且在性行為前 3 天剛接種天花（vaccinia）疫苗。
-- **為什麼軍人還要打**：天花雖已根除、美國也停止一般民眾常規接種，但因為仍有「被當生物武器」的風險，部分軍人與相關人員仍接種 vaccinia 疫苗。
-- ⚠️ **後果**：接種者可能把疫苗株病毒意外傳給未接種者；嬰幼兒與異位性皮膚炎（atopic dermatitis）患者的後果可能更嚴重。
+- **檢驗**：**病灶採檢 PCR → 驗到 Vaccinia「疫苗株」的特徵性 DNA 片段。**
+- **原因**：她與一名**新男性伴侶**發生性行為時**保險套破裂**；該男性是**美國軍人，且在性行為前 3 天剛接種天花（vaccinia）疫苗**。
+- **為什麼軍人還要打**：**天花雖已根除、美國也停止一般民眾常規接種，但因為仍有「被當生物武器」的風險，部分軍人與相關人員仍接種 vaccinia 疫苗。**
+- ⚠️ **後果**：**接種者可能把疫苗株病毒意外傳給未接種者**；嬰幼兒與異位性皮膚炎（atopic dermatitis）患者的後果可能更嚴重。
 
 ## 百十四共筆補充（W9-1）
 
@@ -315,8 +315,8 @@
 - **EBV vs CMV 對照表**：EBV 的 Downey cell 是活化的胞殺型 T 細胞（CTL）；EBV＋免疫抑制 → Burkitt's lymphoma、**EBV＋致癌物＋基因 → 鼻咽癌**；CMV 在健康人多無症狀或**類單核球增多症**，先天感染存活者易有失明、失聰、智能障礙；CMV 藥物（免疫低下者）：ganciclovir、cidofovir、foscarnet。
 - **臨床案例**：百十四共筆的案例段「參考百十一共筆」；22 歲醫學生的案例在百十四共筆標成 _Recurrent genital HSV_，但症狀在**唇緣**，應為 **recurrent oral HSV**（上表寫法正確）。32 歲女性滑雪後復發案例，百十四共筆寫以 **Tzanck smear** 檢出多核巨細胞與 Cowdry A。
 - **痘病毒**：百十四共筆 §十二「Poxviruses」與其後的「Smallpox」、「其他 Poxviruses」（含造成天花絕跡的因素、Molluscum contagiosum、Clinical Case 54-1）**已整理進第 10 節**。百十四比百十三多寫的部分：
-  - **構造寫得更細**：線狀 dsDNA 的「兩端共價連接（fused ends）」、**複合型病毒、橢圓至磚塊狀**、230 × 300 nm；
-  - **複製的三件事**：自備 DNA-dependent RNA polymerase 在細胞質轉錄、自備 DNA 複製／核苷酸取得／免疫逃脫的蛋白、**DNA 複製不需進入細胞核**；
+  - **構造寫得更細**：線狀 dsDNA 的「兩端共價連接（fused ends）」、**複合型病毒、橢圓至磚塊狀**、**230 × 300 nm**；
+  - **複製的三件事**：自備 DNA-dependent RNA polymerase 在細胞質轉錄、**自備 DNA 複製／核苷酸取得／免疫逃脫的蛋白**、**DNA 複製不需進入細胞核**；
   - **Guarnieri bodies 並「從中獲得外膜」**；
   - **Jenner 實驗的倫理評論**（未成年、缺乏知情同意、高感染風險）；
   - **「造成天花絕跡的因素」整理成四大類**（病毒特性／疾病特性／疫苗特性／公共衛生政策），百十三是列在 §十七。
@@ -359,7 +359,7 @@
 | Smallpox              | **18 世紀英格蘭 7–12% 死亡**；1796 年 Jenner 第一個活性疫苗（之前他國已用天花膿液做 variolation）；**1980 年根除**；**僅存實驗室、生物武器風險**；**只感染人**；major 死亡率 15–40%（toxemia、shock、DIC）vs minor 較弱 |
 | 其他痘病毒            | **cowpox、rabbitpox、mousepox、elephantpox**；人可感染 monkeypox 與 cowpox；monkeypox：皮膚痘疹＋發燒＋淋巴結腫大；cowpox 少見、多侷限於手部                                                                        |
 | Molluscum contagiosum | **盛行區以兒童為主**；直接接觸與 fomites（毛巾）；生殖器周圍與大腿的小而平滑斑點；AIDS 病人侵犯臉部、形成類腫瘤增生；**治療：冷凍、電燒、化學藥物**                                                                 |
-| 天花根除的條件        | 單一人類宿主、單一血清型、症狀明顯可辨識（膿皰）、疫苗（抗原共用＋疤痕可追蹤）、隔離與檢疫                                                                                                                               |
+| 天花根除的條件        | **單一人類宿主、單一血清型、症狀明顯可辨識（膿皰）、疫苗（抗原共用＋疤痕可追蹤）、隔離與檢疫**                                                                                                                               |
 
 ## 🎙️ 上課錄影重點（林良宗，2026/11/4）
 
@@ -390,7 +390,7 @@
 - 🎙️ **「一個很重要的重點：為什麼天花可以被 eradicate？」**老師當場講了三點 [41:04]：
   1. **只感染人類 → 沒有其他 reservoir**；
   2. 被感染的人 clinical symptom 非常明顯 → 可以隔離這些 individuals；
-  3. **「也是最重要的」**：這些痘病毒雖然感染不同物種，卻 share very common antigenic determinant → 「你被 cowpox 感染不會造成你死亡，但你產出的抗體也可以去中和掉人類的天花」。
+  3. **「也是最重要的」**：這些痘病毒雖然感染不同物種，卻 share very common antigenic determinant → **「你被 cowpox 感染不會造成你死亡，但你產出的抗體也可以去中和掉人類的天花」**。
 - 🎙️ **Variola major vs minor「就是 virulence 的問題」** [42:12]：major → high virulence、toxemia、shock、intravascular coagulation、high mortality；minor → less virulent。
 - 🎙️ **種過牛痘的人手臂會有疤痕**，可以明顯知道這個人有沒有種過 [42:12]。
 - 🎙️ **Molluscum contagiosum**：經直接接觸與 fomites（毛巾等無生命物體）傳播；AIDS 病人會 suffer 比較嚴重的皮膚侵犯 [42:12]。
@@ -427,17 +427,17 @@
 ## 痘病毒的高頻考點
 
 - **Orf 的宿主是「綿羊與山羊」** —— ⚠️ **不是人、不是猴子**，而且 **Orf ≠ _Variola major_**（W11 第 5、32 題、108 第 54 題、114 期末第 6 題都在考這個錯誤選項）。
-- **Vaccinia 是「由 cowpox 衍生的實驗室病毒株」，用於天花疫苗接種** —— 這個敘述是正確的（反覆當正確選項出現）。
+- **Vaccinia 是「由 cowpox 衍生的實驗室病毒株」，用於天花疫苗接種** —— 這個敘述是**正確**的（反覆當正確選項出現）。
 - **天花「只有一種血清型」** —— ⚠️ **_Variola major_ 與 _minor_ 是毒力差別，不是兩個血清型**（考古的錯誤選項：「Smallpox has 2 serotypes, Variola major and Variola minor」）。
 - **痘病毒是「最大、最複雜」的 DNA 病毒**，⚠️ **不是最小的**；**而且它在「細胞質」複製，不需進入細胞核**（考古的錯誤選項：「the smallest DNA viruses that are able to replicate in both the cytoplasm and the nucleus」）。
-- **天花的慢性帶原者？→ 沒有**；人類是唯一宿主、沒有動物保毒宿主也沒有病媒。
-- **Molluscum contagiosum 經「直接接觸與 fomites」傳播** —— 這個敘述是正確的。
+- **天花的慢性帶原者？→ 沒有**；**人類是唯一宿主、沒有動物保毒宿主也沒有病媒**。
+- **Molluscum contagiosum 經「直接接觸與 fomites」傳播** —— 這個敘述是**正確**的。
 - **人類會被感染的動物痘病毒：monkeypox 與 cowpox。**
-- **天花能被根除的四個理由**：單一宿主（人）、單一血清型、症狀明顯可辨識（膿皰）可隔離、痘病毒共用抗原決定位 → 可用動物痘病毒做安全的活疫苗（＋ WHO 的接種與檢疫政策、接種疤痕可追蹤）。
+- **天花能被根除的四個理由**：**單一宿主（人）、單一血清型、症狀明顯可辨識（膿皰）可隔離、痘病毒共用抗原決定位 → 可用動物痘病毒做安全的活疫苗**（＋ WHO 的接種與檢疫政策、接種疤痕可追蹤）。
 - **Guarnieri bodies ＝ 痘病毒的包含體（在細胞質）**。
-- **Variola major 死亡率 15–40%**；併發 toxemia、shock、intravascular coagulation。
-- Vaccinia 可當 expression vector 開發其他病毒的實驗性疫苗。
-- **Jenner 1796 年用 cowpox 做出第一個活性疫苗**；1980 年 WHO 宣布根除；18 世紀英格蘭 7–12% 的死亡與天花有關。
+- **Variola major 死亡率 15–40%**；併發 **toxemia、shock、intravascular coagulation**。
+- **Vaccinia 可當 expression vector 開發其他病毒的實驗性疫苗。**
+- **Jenner 1796 年用 cowpox 做出第一個活性疫苗**；**1980 年 WHO 宣布根除**；18 世紀英格蘭 7–12% 的死亡與天花有關。
 
 ## ⚠️ 易混點
 

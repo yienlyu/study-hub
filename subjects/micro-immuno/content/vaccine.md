@@ -29,7 +29,7 @@
 
 | 名詞 | 內容 |
 |---|---|
-| **Variolation（人痘接種）** | **十八世紀**，把天花病人病灶的滲出液／組織**直接接種到另一個人的皮膚**。老師強調這是 human to human，屬於 allograft（同種異體） 的概念 |
+| **Variolation（人痘接種）** | **十八世紀**，把天花病人病灶的滲出液／組織**直接接種到另一個人的皮膚**。老師強調這是 **human to human，屬於 allograft（同種異體）** 的概念 |
 | **Vaccination（疫苗接種）** | **Jenner**：接種牛痘（cowpox）預防天花 → **異種交叉保護**<br>**Pasteur**：接種狂犬病毒（rabies virus），經繼代培養使其減毒（attenuated） |
 
 - **vaccine 這個字就來自拉丁文 vacca（牛）**，紀念牛痘。
@@ -49,7 +49,7 @@
 | **Subunit（次單位）** | 只用病原的**一個片段**就能引發免疫反應 | **Acellular pertussis（非細胞性百日咳）**、Recombinant hepatitis B |
 | **Nucleic acid（DNA／核酸）** | 直接打**核酸**，讓宿主自己表現抗原 | **West Nile（馬用）** |
 
-- **減毒 vs 不活化的取捨**：減毒免疫力強、持久、可誘導黏膜免疫，但有回復毒力的風險；不活化**安全**，但免疫力較弱、需多劑。
+- **減毒 vs 不活化的取捨**：減毒免疫力強、持久、可誘導黏膜免疫，但**有回復毒力的風險**；不活化**安全**，但**免疫力較弱、需多劑**。
 - 🎙️ **減毒的做法**：① 不斷繼代培養使感染力下降；② **在不同物種（species）上培養**使其弱化。但老師提醒「**也有可能突然增加感染力**」，所以安全性是命門。
 - ⚠️ **Cutter incident（講義 p.5 原文）**：1955 年 Cutter Laboratories 的疫苗因「不活化不完全（insufficiently killed virus）」，感染約 200 名兒童，多人麻痺、數人死亡。
   - **這是 Salk（不活化）疫苗的事故**，不是減毒疫苗的事故。老師上課口述成「接種 attenuated vaccine 導致 infection」，**以講義原文為準**。
@@ -74,7 +74,7 @@
 | **Chickenpox（水痘）** | **Attenuated** |
 | **Poliomyelitis（小兒麻痺）** | **Killed (inactivated)** |
 
-- **記憶主幹**：MMR ＋ 水痘 ＋ 帶狀疱疹 ＋ 天花 ＋ 鼻噴流感 ＝ 活的減毒；A 肝、狂犬、注射流感、Salk polio ＝ 死的；B 肝、HPV ＝ 次單位（抗原片段）。
+- **記憶主幹**：MMR ＋ 水痘 ＋ 帶狀疱疹 ＋ 天花 ＋ 鼻噴流感 ＝ 活的減毒；**A 肝、狂犬、注射流感、Salk polio ＝ 死的**；**B 肝、HPV ＝ 次單位（抗原片段）**。
 - 🎙️ **為什麼 HAV 用死毒**：它是**高傳播性（食物／糞口）**的病毒，疫苗製備要回歸病原的感染特性——高感染力、高傳播力的就用相對安全的做法。
 - 🎙️ **給藥途徑決定免疫型態**：**口服／鼻噴**疫苗主要誘導**黏膜免疫**，對應黏膜型感染途徑；哪一種留到現在都是**大規模臨床試驗**比出來的，不是因為方便。
 
@@ -90,7 +90,7 @@
 | **Hib meningitis（B 型流感嗜血桿菌腦膜炎）** | *H. influenzae* type b 的 polysaccharide 接合 protein 以增強效果 |
 
 - 🎙️ **為什麼細菌疫苗幾乎都打莢膜多醣**：細菌靠莢膜（capsule polysaccharide）逃脫先天免疫——抑制補體沉積、阻擋抗體作用、抗吞噬。所以疫苗設計就針對這個最關鍵的 component。
-- **DTaP ＝ 白喉（D）＋ 破傷風（T）＋ 非細胞性百日咳（aP）**。注意三者的類型不同：D、T 是 toxoid，aP 是 subunit。
+- **DTaP ＝ 白喉（D）＋ 破傷風（T）＋ 非細胞性百日咳（aP）**。注意三者的類型不同：**D、T 是 toxoid，aP 是 subunit**。
   - 🎙️ 老師補充：百日咳算 **subunit 而不算 toxoid**，因為「沒有針對特定的致病蛋白質去做減毒」，而是把整個菌破碎後取片段。
 - **Hib 疫苗用的是莢膜多醣 PRP（polyribitol phosphate）**，接上載體蛋白成為 conjugate vaccine；台灣五合一疫苗含 Hib，接種時程為 2、4、6、18 個月。
 
@@ -154,7 +154,7 @@ Hepatitis B、DTaP（白／破／百）、Haemophilus influenzae（Hib）、Inac
 | **Cytokines** | **IL-1、IL-2、IL-12** |
 | **Combination** | mineral oil ± mycobacteria ＝ **Freund's complete / incomplete adjuvant** |
 
-- **老師最強調的一句**：「疫苗廠賣的不是抗原——因為大家針對的都是同一種病毒——真正決定 efficacy 的是佐劑。」
+- **老師最強調的一句**：「**疫苗廠賣的不是抗原——因為大家針對的都是同一種病毒——真正決定 efficacy 的是佐劑。**」
 - 🎙️ **打完針紅腫熱痛是正常的**：疫苗本來就該引發免疫活化。「在西方國家打疫苗最重要是有沒有發疹子，發疹子代表這個人一定免疫。」
 - 🎙️ **打完要不要揉？** 要**輕輕揉**：不揉可能侷限在一個點、免疫系統接觸不到；太用力揉則「鳥獸散」、濃度不夠。
 - 🎙️ **拳頭也是佐劑**（老師的玩笑）：捶一拳造成無菌性傷害 → 細胞壞死 → 釋放 DAMP（damage-associated molecular patterns）→ TLR ligand → 免疫活化。這個玩笑其實把佐劑的本質講清楚了。
@@ -202,9 +202,9 @@ Hepatitis B、DTaP（白／破／百）、Haemophilus influenzae（Hib）、Inac
 ### （2）ADE：Antibody-Dependent Enhancement ⭐⭐⭐（p.23–26）
 
 - **Scott B. Halstead**：Father of ADE in DHF/DSS。他在耶魯的早期研究發現重複感染的登革患者有較高風險得到嚴重的登革出血熱，NEJM 上出現 "Halstead Hypothesis" 的討論。
-- 🎙️ 老師說他「打了免疫學界兩巴掌」——主張抗體不見得是保護的，反而可能是致病的。
+- 🎙️ **老師說他「打了免疫學界兩巴掌」——主張抗體不見得是保護的，反而可能是致病的。**
 - **Halstead 怎麼證明（p.25 的 Koch's postulates 就是為此鋪陳）**：他把人類病人的抗體被動輸入恆河猴（rhesus monkey），再接種病毒 → 猴子發展出類似人類的出血性登革熱 → 證明抗體本身具致病性。
-- **ADE 的兩種機轉**
+- **ADE 的兩種機轉** 
   1. **不同血清型之間的交叉結合**：初次感染 serotype 1 產生 anti-type-1 抗體；再遇到 serotype 2 時，抗體**能結合但不能中和** → 形成免疫複合物 → 被帶 **Fc receptor** 的細胞辨識 → **病毒反而被「送進」這些細胞**。
      - 🎙️ 老師的門窗比喻：「type 1 的中和抗體是 anti-door；type 2 的門往左偏到柱子，你的抗體只黏到柱子，就不具中和性。」
   2. **抗體效價太低**：原本需要兩個抗體才能中和一顆病毒，效價掉到不足時 → 一樣結合、一樣形成免疫複合物，但沒有中和效果。
@@ -219,14 +219,14 @@ Hepatitis B、DTaP（白／破／百）、Haemophilus influenzae（Hib）、Inac
 - 於是轉向**非結構蛋白 NS1** 當標靶：登革感染後病人體內有兩大類抗體——**anti-E（有 ADE 風險）**與 anti-NS1（可固定補體、提供保護）。
 - ⚠️ **但 anti-NS1 也出事了**：Falconar（Arch Virol 1997）發現 **anti-NS1 單株抗體會交叉結合人類的 fibrinogen、血小板與血管內皮細胞**（與凝血因子、integrin／adhesin 有共同 epitope），打進小鼠造成**腹腔出血**。
 - **台灣的在地證據**：1998 年 11 月–1999 年 1 月南台灣 **DV3** 流行期間採集的病人血清，確實測到**針對血小板與內皮細胞的自體抗體**（成大的研究；Lin et al., *Viral Immunol.* 2006）。
-- **一句話總結**：anti-E → ADE；anti-NS1 → autoimmunity。 登革疫苗到現在還這麼難做，就是因為兩條路都有坑。
+- **一句話總結**：**anti-E → ADE；anti-NS1 → autoimmunity。** 登革疫苗到現在還這麼難做，就是因為兩條路都有坑。
 - **DHF/DSS 的病理機轉（p.30）**：Viral pathogenesis（直接毒殺、病毒變異、病毒量／ADE）＋ Immunopathogenesis（發炎活化、自體免疫、分子擬態／自體抗原／耐受性崩解）→ 血小板減少、血漿滲漏、出血傾向、肝腫大（hepatomegaly）。
 
 ## 10. COVID-19 疫苗的現實面 ⭐（p.31–33）
 
 - **Coronavirus Vaccine Tracker（NYT）**：大量候選疫苗進入各期試驗。
 - **主要上市疫苗的類型對照**：Pfizer-BioNTech／Moderna ＝ mRNA；Sinopharm／Sinovac（科興）＝ inactivated；Oxford-AstraZeneca／J&J／Gamaleya ＝ 腺病毒載體；**Novavax ＝ 蛋白次單位**。
-- ⚠️ **死毒疫苗的困境**：老師說科興的保護力「聽說已掉到五成以下」——死毒疫苗雖然極度安全，但病毒不斷突變，若還用最 original 的病毒株製備就沒什麼效果。
+- ⚠️ **死毒疫苗的困境**：老師說科興的保護力「聽說已掉到五成以下」——**死毒疫苗雖然極度安全，但病毒不斷突變，若還用最 original 的病毒株製備就沒什麼效果**。
 - **失敗的疫苗（p.33）**：Merck、Sanofi、Imperial College、SK bioscience、CureVac、伊朗等都有失敗案例。
   - 🎙️ **最經典的失敗：澳洲昆士蘭大學（University of Queensland）**。他們用 HIV 的一段蛋白當「分子夾（molecular clamp）」來穩定 spike 的構型，動物實驗與中和抗體表現都很好——**結果受試者驗 HIV 變成陽性**。因為人體把那段 HIV 輔助蛋白視為更強的免疫 epitope。最後因為會誤判 HIV 診斷、觀感不佳而中止。
   - 老師的反問很值得思考：「如果這個疫苗變成 **anti-HIV ＋ anti-COVID**，你會不會打？如果能證明那段 HIV protein 具中和性，它搞不好是多價疫苗的候選人之一。」

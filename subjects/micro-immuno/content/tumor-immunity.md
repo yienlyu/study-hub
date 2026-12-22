@@ -30,7 +30,7 @@
 | **Eutherian Fetoembryonic Defense System** | 可溶性醣蛋白假說：**α-fetoprotein、CA125、glycodelin-A**（老師沒細說） |
 
 - 🎙️ **α-fetoprotein（AFP）**：懷孕時升高而得名，但**男性 AFP 高 → 懷疑癌症**；女性 AFP 高 → 先排除懷孕，再懷疑癌症。老師的重點是：懷孕與癌症都在體內營造「免疫制衡的環境」，所以同一個蛋白兩邊都出現。
-- **跟腫瘤的連結**：胎盤用的這幾招（低 MHC、IDO、IL-10、Treg、suppressor cell），腫瘤後面會**原封不動抄一遍**。老師講胎盤就是為了讓你先看過一次免疫抑制微環境的範本。
+- **跟腫瘤的連結**：胎盤用的這幾招（**低 MHC、IDO、IL-10、Treg、suppressor cell**），腫瘤後面會**原封不動抄一遍**。老師講胎盤就是為了讓你先看過一次免疫抑制微環境的範本。
 
 ## 2. 抗腫瘤免疫仍然遵守 memory 與 specificity ⭐
 
@@ -49,7 +49,7 @@
 - 一旦發生 **mutation** → 胺基酸序列改變 → **new peptide** → 接上 MHC → 若結合位置是好的抗原決定位，就形成 new epitope（neoantigen）。
 - 呈現 self-antigen 的是 **MHC class I** → 由 **CD8⁺ 毒殺性 T 細胞**巡邏查驗。
 - 🎙️ 老師的比喻：「每天都有帶槍的警察在**查身分證（MHC I）**」；沒帶 ID 的第一時間不開槍（T 細胞不認得），**除非 NK 出手**。
-- **觀念重點**：免疫辨識**早在基因變異當下就啟動了**，不是等腫瘤長成才開始。所以腫瘤之所以成為腫瘤，是因為免疫脫逃也在很早期就決定了。
+- **觀念重點**：免疫辨識**早在基因變異當下就啟動了**，不是等腫瘤長成才開始。所以腫瘤之所以成為腫瘤，是因為**免疫脫逃也在很早期就決定了**。
 
 ## 4. 腫瘤抗原的種類與標靶治療 ⭐⭐（講義 p.5–7，Janeway Table 16.16、16.19）
 
@@ -72,7 +72,7 @@
 - **小分子 vs 大分子藥物**：小分子＝化合物（RTK 抑制劑），大分子＝**蛋白質藥物（主要是免疫球蛋白）**。藥物有治療窗，理論上 side effect 較低——但因為標的是 self-antigen，旁邊正常細胞仍會被波及。
 - **RTK 標靶治療的原理與抗藥**：生長因子受體幾乎都是 **RTK**；小分子藥當**競爭型抑制劑**佔住結合位 → 不磷酸化 → 不增生。但 RTK 發生二次／三次突變（gatekeeper mutation）後藥物結合不上 → **產生抗藥性**。
 - **腫瘤組織來源分類**（Table 16.19）：淋巴瘤/白血病用 CD5、idiotype、CD52（CAMPATH1）、CD20；固體瘤用 CEA、mucin-1、Lewis^y、CA-125，生長因子受體用 EGFR、HER-2/neu、IL-2R、VEGF，基質抗原用 FAP-α、tenascin、metalloproteinase。
-- **CD19／CD20 是 B 細胞特有抗原**：得 B 細胞淋巴癌 → 把全部 B 細胞殺光就是治療原則（「寧可錯殺，不可放過」）。
+- **CD19／CD20 是 B 細胞特有抗原**：得 B 細胞淋巴癌 → **把全部 B 細胞殺光**就是治療原則（「寧可錯殺，不可放過」）。
 
 ## 5. 單株抗體療法 ⭐⭐（講義 p.8，Janeway Fig 16.18）
 
@@ -126,10 +126,10 @@
 | **2G** | CD3ζ ＋ **CD28** | 加上共刺激 → **proliferation／cytokine production** |
 | **3G** | CD3ζ ＋ CD28 ＋ **4-1BB、OX40（TNF 受體家族，接 TRAF2）** | 再加 **survival** 訊號，壽命更長 |
 
-- **CAR 的三個零件 = scFv（anti-CD19）＋共刺激域（4-1BB／CD28）＋ CD3ζ**。考古最愛把 CTLA-4 混進選項當錯誤答案——CTLA-4 是 checkpoint，不是 CAR 的零件。
+- **CAR 的三個零件 = scFv（anti-CD19）＋共刺激域（4-1BB／CD28）＋ CD3ζ**。考古最愛把 **CTLA-4** 混進選項當錯誤答案——CTLA-4 是 checkpoint，不是 CAR 的零件。
 - **為什麼選 CD19**：B 細胞淋巴瘤／B-ALL 有現成的通用標靶。
 - **最大限制** ⭐：① 對 **solid tumor 效果差**（liquid tumor 如血癌、淋巴癌才有既定表面分子）；② **找不到專一的 tumor antigen 就沒有 CAR 可做**；③ **貴**——老師說最早一劑約**台幣 3,500 萬**，目標降到 1,000 萬甚至 200 萬，但還很遠。
-- **CRS（cytokine release syndrome，細胞激素釋放症候群）** ：第一代 CAR-T 大量失敗就是因為過度 T 細胞活化 → cytokine storm → 高燒。解法是**雞尾酒療法**：活化的同時監控發炎，用抗細胞激素中和抗體（IL-6 抗體）壓下來。
+- **CRS（cytokine release syndrome，細胞激素釋放症候群）** ：第一代 CAR-T 大量失敗就是因為過度 T 細胞活化 → cytokine storm → 高燒。解法是**雞尾酒療法**：活化的同時監控發炎，用**抗細胞激素中和抗體（IL-6 抗體）**壓下來。
 
 ## 8. 癌症的特徵（Hallmarks of Cancer）⭐（講義 p.14–15）
 
@@ -176,7 +176,7 @@
 **正常細胞 → transformed cell 的上游**（p.17 左半圖）：
 **Carcinogens、radiation、chronic inflammation、遺傳因子、病毒／細菌感染（HBV、HCV、HPV、*H. pylori*）**→ p53、Rb（tumor suppressor）↓、Ras（oncogene）↑ → immortalization / transformation。
 
-- **超過 50% 的惡性癌具有「脫掉 MHC class I」的能力**。老師：「如果要開十六堂課教人怎麼成為腫瘤，第一堂課就是如何丟掉 MHC。」
+- **超過 50% 的惡性癌具有「脫掉 MHC class I」的能力**。老師：「如果要開十六堂課教人怎麼成為腫瘤，**第一堂課就是如何丟掉 MHC**。」
 
 <div data-fig="immunoediting-3e"></div>
 
@@ -204,7 +204,7 @@
 | **不帶 MHC I** | **長得比較快** | **長得比較慢** | **NK 不需要 MHC I**；無 T 的宿主 NK 反而更強 |
 | 把 MHC I 送回去 | 又回到第一組的情形 | — | 可作為**基因療法**（送 mRNA 讓腫瘤重新表現 MHC I）|
 
-- **臨床判讀**：有 MHC 的腫瘤 → 以 T 細胞為主；沒 MHC 的腫瘤 → 以 NK 為主。 這是精準醫療「先了解腫瘤特性再對症下藥」的基礎。
+- **臨床判讀**：**有 MHC 的腫瘤 → 以 T 細胞為主；沒 MHC 的腫瘤 → 以 NK 為主。** 這是精準醫療「先了解腫瘤特性再對症下藥」的基礎。
 
 ## 11. IDO 與 Galectin ⭐⭐（講義 p.22–23）
 
@@ -297,7 +297,7 @@
 ## 14. IFN-γ 的抗癌角色 ⭐⭐⭐（講義 p.33–34）
 
 - **Type II interferon（又稱 immune interferon）**；對照 Type I = IFN-α（所有有核細胞）／IFN-β（偏好 fibroblast），Type III 存在於某些反芻動物。
-- **由誰分泌** ：活化的 T 細胞（Th1）、NK、NKT、dendritic cell；作用於帶 **IFNGR** 的細胞。
+- **由誰分泌** ：**活化的 T 細胞（Th1）、NK、NKT、dendritic cell**；作用於帶 **IFNGR** 的細胞。
 - **三大功能**：
 
 | 類別 | 內容 |
@@ -308,7 +308,7 @@
 
 - ⚠️ **IFN-γ 不是直接毒殺** ⭐：它的角色是**對 priming 中的癌細胞／感染細胞「鋪路」**——上調大量死亡相關基因（蛋白質多半以 **proform** 存在），等真正的執行者（perforin／granzyme B、FasL）下令才動手。老師：「要先鋪好型態，才有辦法砍頭。」
 - 文獻指出 IFN-γ 可誘導**兩三百種**基因。抗癌機轉是上調 IRF1、Fas/FasL、p53（講義 p.34）。
-- **基因剔除實驗** ：IFN-γ knockout 小鼠與 perforin knockout 小鼠都會自發性長出腫瘤 → 兩者都是抗癌不可或缺的角色。
+- **基因剔除實驗** ：**IFN-γ knockout 小鼠與 perforin knockout 小鼠都會自發性長出腫瘤** → 兩者都是抗癌不可或缺的角色。
 - 🎙️ **為什麼臨床不直接用 IFN-γ 治腫瘤**：它會活化全身免疫系統造成迅速高燒，太難控制；真要用也是局部給藥。
 
 ## 15. 癌症免疫雷達圖（Cancer immunogram）⭐（講義 p.35，Science 2016）
@@ -374,7 +374,7 @@
 | **33** | **Type II Immune IFN-γ**：來源與三大功能（immunomodulation／antimicrobial／anticancer） |
 | **34** | **Anticancer IFN-γ**：perforin KO 與 IFN-γ KO 小鼠都自發長瘤；IFN-γ 透過 IRF1、Fas/FasL、p53 抗癌 |
 | 35 | **Cancer Immunogram**（Science 2016）七軸雷達圖 |
-| 37–38 | IFN-γ 的 **JAK/STAT** 訊號與 SOCS1/3、SHP2 負回饋　← **老師明說不考** |
+| 37–38 | IFN-γ 的 **JAK/STAT** 訊號與 **SOCS1/3、SHP2** 負回饋　← **老師明說不考** |
 | 39 | 總結：Concurrently reversing IFN-γ signaling is crucial for cancer |
 
 ## 🎙️ 上課錄影重點（林秋烽，12/16）
@@ -449,7 +449,7 @@
 
 ## 百十二共筆對照
 
-- 百十二分成 **W15-1（前言、妊娠免疫、腫瘤抗原、單株抗體、DC、CAR-T、癌細胞特性、3E、脫逃機制）** 與 W15-2（IDO、galectin、M1/M2、免疫檢查點、IFN-γ、immunogram、IFN-γ signaling、13 題國考題） 兩份，今年老師一堂課講完，內容與順序大致相同。
+- 百十二分成 **W15-1（前言、妊娠免疫、腫瘤抗原、單株抗體、DC、CAR-T、癌細胞特性、3E、脫逃機制）** 與 **W15-2（IDO、galectin、M1/M2、免疫檢查點、IFN-γ、immunogram、IFN-γ signaling、13 題國考題）** 兩份，今年老師一堂課講完，內容與順序大致相同。
 - ⚠️ **百十二 W15-1 把 Treg 回饋 IDO 的分子寫成 CTLA-2，W15-2 已自行更正為 CTLA-4**，抄共筆時要注意。
 - ⚠️ **百十二 W15-2 第 4 節寫「IFN-γ 藉由提升 IRF1、Fas/FasL、p5 的表現量」**，p5 應為 p53（講義 p.34 原文為 IRF1, Fas/FasL, and p53）。
 - 百十二沒有寫到的、今年有講：**2022 Cancer Discovery 的四個新 hallmark**、Tang Prize、CAR 三代的 TRAF2／OX40、台灣健保 PD-L1 給付前須先做 biopsy 染色。
