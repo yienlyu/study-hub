@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 470" role="img" aria-label="單株抗體殺腫瘤的三種打法。一，裸抗體：抗體的 Fab 結合腫瘤表面抗原，Fc 朝外；NK 細胞用 CD16 也就是 FcγRIII 抓住 Fc，釋放 perforin 與 granzyme，這是 ADCC；Fc 也能固定補體 C1q，走古典途徑形成 MAC 打洞，這是 CDC。二，抗體接毒素，也就是 immunotoxin：結合後被腫瘤細胞胞吞，毒素進入細胞內殺死它。三，抗體接放射核種：放射線殺死結合的細胞與周圍腫瘤細胞，效果強但副作用大。考題問裸抗體，只有 ADCC 和 CDC，接毒素是另一種形式，所以答 Both A and B。">
+<defs><marker id="mabthr-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="mabthr-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="mabthr-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="mabthr-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="mabthr-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">單株抗體殺腫瘤的三種打法：裸抗體只有 ADCC＋CDC</text>
+<rect x="14" y="34" width="244" height="48" rx="10" class="bv"/><text x="136" y="55.15" text-anchor="middle" class="tb" style="font-size:14px">① 裸抗體（naked）</text><text x="136" y="70.65" text-anchor="middle" class="ts" style="font-size:11.5px">抗體本身，什麼都沒接</text>
+<rect x="268" y="34" width="244" height="48" rx="10" class="br"/><text x="390" y="55.15" text-anchor="middle" class="tb" style="font-size:14px">② 抗體＋毒素</text><text x="390" y="70.65" text-anchor="middle" class="ts" style="font-size:11.5px">immunotoxin</text>
+<rect x="522" y="34" width="244" height="48" rx="10" class="bw"/><text x="644" y="55.15" text-anchor="middle" class="tb" style="font-size:14px">③ 抗體＋放射核種</text><text x="644" y="70.65" text-anchor="middle" class="ts" style="font-size:11.5px">radionuclide</text>
+<circle cx="112" cy="250" r="44" class="bx"/>
+<text x="112" y="254" text-anchor="middle" class="tb" style="font-size:12px;">腫瘤細胞</text>
+<path d="M83 212 L90 203" class="lv" style="stroke-width:3"/>
+<path d="M97 212 L90 203" class="lv" style="stroke-width:3"/>
+<path d="M90 203 L90 190" class="lv" style="stroke-width:3"/>
+<path d="M127 212 L134 203" class="lv" style="stroke-width:3"/>
+<path d="M141 212 L134 203" class="lv" style="stroke-width:3"/>
+<path d="M134 203 L134 190" class="lv" style="stroke-width:3"/>
+<circle cx="56" cy="146" r="24" class="bg"/>
+<text x="56" y="150" text-anchor="middle" class="tb" style="font-size:13px;">NK</text>
+<path d="M90 190 L68 166" class="lg" style="stroke-width:2"/>
+<text x="36" y="190" text-anchor="middle" class="ts" style="font-size:11px;">CD16</text>
+<text x="36" y="203" text-anchor="middle" class="ts" style="font-size:10px;">(FcγRIII)</text>
+<circle cx="162" cy="154" r="13" class="bw"/>
+<text x="162" y="158" text-anchor="middle" class="ts" style="font-size:10px;">C1q</text>
+<path d="M134 190 L154 165" class="ln" style="stroke-width:2"/>
+<path d="M178 166 L162 232" class="ln" marker-end="url(#mabthr-fk)"/>
+<rect x="146" y="232" width="12" height="8" rx="2" class="fw"/>
+<text x="204" y="206" text-anchor="middle" class="ts" style="font-size:11px;">MAC 打洞</text>
+<rect x="14" y="306" width="244" height="92" rx="10" class="bv"/><text x="136" y="333.3" text-anchor="middle" class="tb" style="font-size:13px">兩條路</text><text x="136" y="348.8" text-anchor="middle" class="ts" style="font-size:11.5px">ADCC：NK 用 CD16 抓 Fc，</text><text x="136" y="364.3" text-anchor="middle" class="ts" style="font-size:11.5px">放 perforin、granzyme（吞噬細胞也可）</text><text x="136" y="379.8" text-anchor="middle" class="ts" style="font-size:11.5px">CDC：Fc 固定補體（古典途徑）→ MAC</text>
+<circle cx="390" cy="250" r="44" class="bx"/>
+<text x="390" y="272" text-anchor="middle" class="tb" style="font-size:12px;">腫瘤細胞</text>
+<path d="M383 212 L390 203" class="lv" style="stroke-width:3"/>
+<path d="M397 212 L390 203" class="lv" style="stroke-width:3"/>
+<path d="M390 203 L390 190" class="lv" style="stroke-width:3"/>
+<circle cx="390" cy="184" r="7" class="fv"/>
+<text x="404" y="180" class="ts" style="font-size:11px;">毒素</text>
+<path d="M404 202 L420 224 L396 238" class="ln" marker-end="url(#mabthr-fk)"/>
+<text x="430" y="216" class="ts" style="font-size:11px;">胞吞</text>
+<circle cx="384" cy="246" r="12" class="bw" style="stroke-dasharray:3 3"/>
+<circle cx="384" cy="246" r="4" class="fv"/>
+<rect x="268" y="306" width="244" height="92" rx="10" class="br"/><text x="390" y="333.3" text-anchor="middle" class="tb" style="font-size:13px">被吞進去才有效</text><text x="390" y="348.8" text-anchor="middle" class="ts" style="font-size:11.5px">結合後被 internalize</text><text x="390" y="364.3" text-anchor="middle" class="ts" style="font-size:11.5px">毒素在細胞內殺死腫瘤</text><text x="390" y="379.8" text-anchor="middle" class="ts" style="font-size:11.5px">（不是裸抗體的機轉）</text>
+<circle cx="644" cy="236" r="30" class="bx"/>
+<text x="644" y="240" text-anchor="middle" class="ts" style="font-size:10.5px;">結合的</text>
+<circle cx="566" cy="266" r="22" class="bx"/>
+<circle cx="722" cy="266" r="22" class="bx"/>
+<text x="644" y="302" text-anchor="middle" class="ts" style="font-size:11px;">周圍的腫瘤細胞也被殺</text>
+<path d="M637 210 L644 201" class="lv" style="stroke-width:3"/>
+<path d="M651 210 L644 201" class="lv" style="stroke-width:3"/>
+<path d="M644 201 L644 188" class="lv" style="stroke-width:3"/>
+<circle cx="644" cy="186" r="6" class="fw"/>
+<text x="656" y="182" class="ts" style="font-size:11px;">放射核種</text>
+<path d="M610.171 223.687 L597.015 218.899" class="lr" style="stroke-width:2"/>
+<path d="M610.171 248.313 L597.015 253.101" class="lr" style="stroke-width:2"/>
+<path d="M677.829 248.313 L690.985 253.101" class="lr" style="stroke-width:2"/>
+<path d="M677.829 223.687 L690.985 218.899" class="lr" style="stroke-width:2"/>
+<rect x="522" y="306" width="244" height="92" rx="10" class="bw"/><text x="644" y="333.3" text-anchor="middle" class="tb" style="font-size:13px">連旁邊一起殺</text><text x="644" y="348.8" text-anchor="middle" class="ts" style="font-size:11.5px">放射線殺死結合的細胞</text><text x="644" y="364.3" text-anchor="middle" class="ts" style="font-size:11.5px">與周圍腫瘤細胞</text><text x="644" y="379.8" text-anchor="middle" class="ts" style="font-size:11.5px">效果強、副作用大</text>
+<rect x="14" y="410" width="752" height="50" rx="10" class="bg"/><text x="390" y="431.8" text-anchor="middle" class="tb" style="font-size:13px">考題「naked 抗體主要靠什麼殺」→ ADCC＋CDC＝Both A and B（不是 All of the above）</text><text x="390" y="447.3" text-anchor="middle" class="ts" style="font-size:11.5px">對照免疫逃脫的「抗原調變」：腫瘤一結合抗體就把它吞掉 → ADCC、CDC 來不及；immunotoxin 反過來利用這個特性</text>
+</svg>

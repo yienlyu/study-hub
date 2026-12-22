@@ -1825,5 +1825,15 @@
   ],
   "keywords": "L form cell wall deficient CWD blebbing tubulation vesiculation replicate binary fission mycoplasma sterol beta-lactam",
   "caption": "失去細胞壁 → 圓球 → 長大變形 → <strong>出芽、管狀延伸、內部小泡</strong>三種不正常分裂；<strong>L form 可以複製</strong>。"
+ },
+ {
+  "id": "mab-three-forms",
+  "chapter": "tumor-immunity",
+  "title": "單株抗體三種打法：裸抗體（ADCC＋CDC）、毒素、放射核種",
+  "topics": [
+   "單株抗體"
+  ],
+  "keywords": "monoclonal antibody naked ADCC NK CD16 FcγRIII CDC complement C1q MAC immunotoxin internalize radionuclide antigenic modulation",
+  "caption": "<strong>裸抗體</strong>只有 <strong>ADCC（NK CD16）＋ CDC（補體）</strong>；接毒素要被<strong>胞吞</strong>；接放射核種連周圍細胞一起殺。"
  }
 ]

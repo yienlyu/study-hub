@@ -3546,7 +3546,10 @@
     "answer": ["D"],
     "explain": "**裸抗體（naked antibody）只有兩條路**：① **NK 經 CD16（FcγRIII）→ ADCC**；② **固定補體 → CDC**。\n\n(C) **接毒素是另一種「形式」的抗體藥物，不是裸抗體的機轉** —— 所以答 (D) 而不是 (E)。這就是老師愛玩的「看清楚問的是哪一種」。\n\n**抗體結合腫瘤抗原後的三種打法（Fig 16.18）**：\n| 形式 | 機轉 |\n|---|---|\n| **裸抗體** | **ADCC（NK／CD16）＋ CDC（補體）** |\n| **抗體–毒素接合（immunotoxin）** | 被腫瘤細胞 **internalize** → 毒素進入 → 毒殺 |\n| **抗體–放射核種（radionuclide）** | 放射線殺死該細胞**與周圍腫瘤細胞**；效果好但副作用大 |\n\n🎙️ 老師補充：**抗體媒介的毒殺不只 NK —— 任何帶 Fc receptor 的細胞（吞噬細胞）都可參與**，還提到 **trogocytosis（胞啃作用）**。\n\n⚠️ **最重要的觀念：抗體不等於抑制** —— 結合抗原後可以是**中和（blocking／neutralizing）**，也可以是**擾動受體而活化（agonistic）**。🎙️「以後看到抗體要先問它是 positive 還是 negative。」\n\n💡 **腫瘤的反制**：**抗原調變（antigenic modulation）** —— 抗體一結合，腫瘤就快速 **endocytosis** 把免疫球蛋白吃掉，**NK 還沒來、補體還沒固定就沒了**。\n\n📍 tumor-immunity 章 §5 單株抗體療法、§10 腫瘤免疫逃脫的五大機制。",
     "topics": ["單株抗體", "ADCC", "CDC"],
-    "pattern": "選正確／單一概念題"
+    "pattern": "選正確／單一概念題",
+    "figs": [
+      "mab-three-forms"
+    ]
   },
   {
     "id": "newf-115",
