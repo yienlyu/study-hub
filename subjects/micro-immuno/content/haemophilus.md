@@ -363,6 +363,22 @@
 - **Haemophilus 的關鍵字是 X、V factor**：hemin（X）、NAD（V）；chocolate agar 是「加熱過的血瓊脂」，不是加了巧克力。
 - 四隻絕對需氧（Bordetella、Francisella、Brucella、Legionella）都長得慢：百日咳 7–12 天、Francisella 超過一週、Legionella 3–5 天。
 
+### 14.1 其他章節的培養基（跨章總整理）
+
+| 菌 | 培養基 | 重點 | 章節 |
+| --- | --- | --- | --- |
+| **_Neisseria gonorrhoeae_** | **chocolate agar**；選擇性 **modified Thayer-Martin**（＋vancomycin、colistin、nystatin、trimethoprim） | **5% CO₂**、怕冷怕乾；blood agar 不長（腦膜炎菌 blood agar 會長） | neisseria |
+| **_Vibrio_** | **TCBS**（thiosulfate-citrate-bile salts-sucrose） | 需要鹽、耐鹼；_V. cholerae_ 發酵 sucrose → 黃色菌落 | enterobacteriaceae |
+| **腸桿菌科** | **MacConkey**（膽鹽抑制 G＋）；**Hektoen**（_Salmonella_、_Shigella_） | MacConkey：乳糖發酵 → 粉紫色；Hektoen：H₂S (＋) → 黑色 | enterobacteriaceae |
+| **_Staphylococcus aureus_** | **mannitol salt agar**；DNase agar | 耐高鹽；_S. aureus_ 發酵 mannitol（變黃），CoNS 不會 | staph-strep |
+| **_Streptococcus_** | **blood agar**（看溶血 α／β／γ） | 肺炎鏈球菌喜 **5–10% CO₂**；需要血液或血清 | staph-strep |
+| **_Corynebacterium diphtheriae_** | **cysteine-tellurite agar**、**Tinsdale** | 還原 tellurite → **黑色菌落**；產毒用 **Elek test** | bacillus |
+| **_Bacteroides fragilis_** | **BBE（Bacteroides bile-esculin）agar**（bile＋gentamicin） | **抗膽汁、水解 esculin → 黑色**；厭氧培養 | clostridium-anaerobes |
+| **_Mycobacterium tuberculosis_** | **Lowenstein-Jensen**（蛋基質＋**孔雀綠**） | 孔雀綠抑制雜菌、不抑制分枝桿菌；**4–6 週**、麵包屑狀菌落 | mycobacteria |
+| **_Nocardia_** | **BCYE**（同 Legionella） | 5–10% CO₂；氣生菌絲 | mycobacteria |
+| **真菌** | **Sabouraud**（一般）；**CHROMagar Candida**；**birdseed agar** | CHROMagar：_C. albicans_ 綠、_C. tropicalis_ 藍、_C. krusei_ 粉紅；birdseed：_Cryptococcus_ 產黑色素 | fungi |
+| **無法人工培養** | — | _M. leprae_（小鼠足掌、犰狳）、_T. pallidum_（兔睪丸）、披衣菌與立克次體（細胞培養） | — |
+
 ## 百十二共筆對照
 
 - **Hib 的補充**：百十二另註 **Hib ＝ biotype I**、疫苗前**侵襲性感染 > 95% 是 type b**。
