@@ -3681,7 +3681,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "（113 考古組詳解）\nMycoplasma 為最小可在胞外生存的微生物，其他都需要寄生在別的細胞才能繁殖。要注意即使如此披衣菌算細菌唷！因為\n(1) 同時有 DNA 和RNA（病毒只會有其中一個）\n(2)有內外膜（格蘭氏陰性菌特性）\n(3)對抗生素敏感（所以不是病毒）\n(4)有原核的核糖體\n(5)可自行合成細菌的脂質、蛋白質、核酸。瞭解一下。立克次體也是細菌。第十題也是類似的題目。Borrelia burgdorferi 也可胞內寄生。",
+    "explain": "（113 考古）**答案 B：*Mycoplasma*。** 黴漿菌是**最小的 free-living 微生物**（0.3–0.5 μm），可以在胞外生存、**可人工培養**（含固醇的培養基，荷包蛋狀菌落），所以不是絕對胞內寄生。沒有細胞壁、膜含**固醇** → β-lactam 無效。\n\n| 選項 | 絕對胞內寄生 | 說明 |\n|---|---|---|\n| A *Chlamydia* | ✓ | EB 感染、RB 複製；不能自己產生 ATP（能量寄生） |\n| **B *Mycoplasma*** | **✗** | 胞外生存、可人工培養 |\n| C *Rickettsia* | ✓ | 在細胞質中複製，節肢動物傳播 |\n| D 病毒 | ✓ | 沒有自己的代謝與合成系統 |\n\n**絕對胞內寄生的有：*Chlamydia*、*Rickettsia*、*Coxiella*、病毒；*Mycoplasma* 與 *Borrelia* 不是。**（老師總整理）\n\n披衣菌、立克次體雖是絕對胞內寄生，仍算細菌：①同時有 DNA 和 RNA ②有內外膜 ③原核核糖體 ④能自行合成蛋白質、核酸、脂質 ⑤對抗生素敏感。\n\n同觀念見 k113-w13-10（答案 *Borrelia*）。📍 chlamydia-rickettsia 章、spiro-myco 章 §5。",
     "topics": ["Treponema & Mycoplasma & Rickettsia & Chlamydia"],
     "pattern": "選錯誤／否定題"
   },
@@ -3805,7 +3805,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "（113 考古組詳解）\n見第六題詳解。Borrelia burgdorferi 和Mycoplasma 都可在胞外存活。\n(C) Coxiella burnetii 有兩種形式：small cell variant (SCV) & large cell variant (LCV)，其中 SCV 對環境壓力存在相當強的抵抗力，可以再胞外存活一年，但嚴格來說，仍然只能行胞內寄生。",
+    "explain": "（113 考古）**答案 D：*Borrelia burgdorferi*。** 萊姆病的螺旋體主要在**細胞外**生存，**可以人工培養（BSK 培養基）**，只是長得慢；偶爾能進入細胞，但**不是絕對**胞內寄生。\n\n| 選項 | 絕對胞內寄生 | 說明 |\n|---|---|---|\n| A *Chlamydia trachomatis* | ✓ | EB 感染、RB 複製，形成包含體 |\n| B *Chlamydophila pneumoniae* | ✓ | 同為披衣菌；非典型肺炎 |\n| C *Coxiella burnetii* | ✓ | 在**吞噬體（phagolysosome）的酸性環境**中複製；SCV 型可在胞外存活很久，但只能在胞內繁殖 |\n| **D *Borrelia burgdorferi*** | **✗** | 胞外菌、可人工培養；硬蜱（*Ixodes*）傳播，一期**遊走性紅斑** |\n\n**絕對胞內寄生的有：*Chlamydia*、*Rickettsia*、*Coxiella*、病毒；*Mycoplasma* 與 *Borrelia* 不是。**（老師總整理）\n\n披衣菌、立克次體雖是絕對胞內寄生，仍算細菌：①同時有 DNA 和 RNA ②有內外膜 ③原核核糖體 ④能自行合成蛋白質、核酸、脂質 ⑤對抗生素敏感。\n\n同觀念見 k113-w13-06（答案 *Mycoplasma*）。📍 chlamydia-rickettsia 章 §4.5、spiro-myco 章。",
     "topics": ["Treponema & Mycoplasma & Rickettsia & Chlamydia"],
     "pattern": "選錯誤／否定題"
   },
