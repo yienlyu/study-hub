@@ -934,7 +934,7 @@
   "answer": [
    "B"
   ],
-  "explain": "**E1 活化（用 ATP）→ E2 接手 → E3 ligase 辨識目標蛋白並接上** → 送到 proteasome 分解。E3 種類最多，負責**認受質**。\n接到 Ch12：cyclin 也是被 ubiquitin 標記後分解。另外記 N 端規則：**Met、Ala、Gly、Ser 等穩定（> 20 小時）；Arg 最不穩定（約 2 分鐘）**。📍 Ch27 §12。\n\n🧑‍🏫 依**施純明**老師的出題習慣與上課提示編寫。",
+  "explain": "答案 **B**：**E3 ligase** 同時抓住帶 ubiquitin 的 E2 和**目標蛋白**，把 ubiquitin 接到受質的 Lys；人類 E3 超過 **600 種**，各認不同受質，所以**受質專一性主要由 E3 決定**。\n\n| 選項 | 對錯 | 說明 |\n|---|---|---|\n| (A) E1 activating | ✗ | 用 **ATP** 活化 ubiquitin、接到自己的 Cys；只有約 2 種，不可能分辨上千種受質 |\n| (B) E3 ligase | ✓ | 認受質並接上 ubiquitin，重複形成 polyubiquitin（K48） |\n| (C) E2 conjugating | ✗ | **攜帶**活化的 ubiquitin（約 40 種）；對 RING 類 E3 決定的是鏈的種類，不是認受質 |\n| (D) 26S proteasome | ✗ | **分解**已標記的蛋白質（耗 ATP），不負責接 ubiquitin |\n\n**記法**：E1 → E2 → E3 數量 2 → 40 → 600，越下游越專一。ubiquitin **76 aa**。連到 Ch12：cyclin 被 E3 標記後分解；p53 的 E3 是 MDM2。N 端規則：Met、Ala、Gly、Ser 等穩定（> 20 小時），Arg 最不穩定（約 2 分鐘）。",
   "topics": [
    "Ubiquitin",
    "蛋白質降解"

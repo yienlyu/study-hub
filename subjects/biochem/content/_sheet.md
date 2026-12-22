@@ -365,6 +365,17 @@
 | **Group II** | **self-splicing（ribozyme）** | intron 內部 **adenosine 的 2'-OH** | **lariat（套索）** |
 | **Spliceosome** | snRNA＋蛋白質 | 同 group II 的 lariat 機制 | **lariat** |
 
+## 期末比較｜Ubiquitin 接力：E1、E2、E3、proteasome
+@ch ch27
+| 步驟 | 酵素 | 做什麼 | 人類約幾種 |
+| --- | --- | --- | --- |
+| 1 | **E1** activating | 用 **ATP** 活化 ubiquitin，接到自己的 Cys（thioester） | **2** |
+| 2 | **E2** conjugating | 從 E1 接手 ubiquitin | 約 **40** |
+| 3 | **E3** ligase | 同時抓 E2～Ub 和**受質**，把 Ub 接到受質的 **Lys** → 重複形成 **polyubiquitin（K48）** | **> 600** |
+| 4 | **26S proteasome** | 認 polyubiquitin、**耗 ATP** 切成小胜肽；ubiquitin 回收 | — |
+
+**記法**：數量 **2 → 40 → 600**，決定「切誰」的是最多種的 **E3**；E1 和 proteasome 都**耗 ATP**；ubiquitin 76 aa。
+
 ## 期末比較｜Negative vs Positive regulation
 @ch ch28
 @fig lac-operon-states
