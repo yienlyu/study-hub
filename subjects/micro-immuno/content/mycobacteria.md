@@ -52,6 +52,9 @@
 - **沒有外膜**（屬於革蘭氏陽性型結構），但與典型 G＋ 菌最大的不同是：**肽聚糖（peptidoglycan）很薄**，外面鑲嵌了大量脂質（**佔細胞壁 60%**）。
 - **由內而外**：**細胞膜 → 肽聚糖（peptidoglycan）→ 阿拉伯半乳聚糖（arabinogalactan）→ 分枝菌酸（mycolic acid，70–90 個碳）→ 表面脂質（cord factor／TDM、PDIM、PAT 等）**。
 - 🔥 **考古 13 題考過這個順序**（由外到內：**cord factor → mycolic acid → arabinogalactan → peptidoglycan**）。
+
+<div data-fig="mtb-cell-wall"></div>
+
 - **mycolic acid 的後果**：
   - **表面疏水** → **crystal violet 結合不良 → 革蘭氏染色無效**。
   - **對消毒劑有抗性**。

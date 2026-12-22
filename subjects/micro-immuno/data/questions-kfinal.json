@@ -5602,9 +5602,12 @@
       }
     ],
     "answer": ["C"],
-    "explain": "（113 考古組詳解）\n請看下圖。另外，Cord factor 是一種在細胞壁最外層的醣脂質，選(C)",
+    "explain": "（113 考古）**答案 C。** 結核菌細胞壁**由外到內**：**cord factor（TDM）→ mycolic acid → arabinogalactan → peptidoglycan** → 細胞膜；**沒有外膜**（G＋ 型結構），LAM 錨在細胞膜上穿出。\n\n| 層次（外 → 內） | 成分 | 重點 |\n|---|---|---|\n| ① | **Cord factor（TDM）**＋表面脂質 | 最外層醣脂質；促進胞內存活、繩索狀生長 |\n| ② | **Mycolic acid** | 70–90 碳長鏈脂肪酸 → 疏水、抗酸性；**INH** 抑制合成 |\n| ③ | **Arabinogalactan** | 連接 mycolic acid 與肽聚糖；**ethambutol** 抑制合成 |\n| ④ | **Peptidoglycan** | 很薄 → β-lactam 效果差 |\n\n| 選項 | 問題 |\n|---|---|\n| A | arabinogalactan 與 mycolic acid 順序顛倒 |\n| B | arabinogalactan 不在最外層 |\n| **C** | ✓ |\n| D | cord factor 才是最外層，不是 mycolic acid |\n\n脂質佔細胞壁 60% → 革蘭氏染色無效、用抗酸染色；對消毒劑有抗性；脂質不含固醇。📍 mycobacteria 章 §1.2 細胞壁結構。\n\n示意圖：按下方「看觀念圖」。",
     "topics": ["Mycobacterium & (Nocardia) & Actinomycetes"],
-    "pattern": "選正確／單一概念題"
+    "pattern": "選正確／單一概念題",
+    "figs": [
+      "mtb-cell-wall"
+    ]
   },
   {
     "id": "k113-w14b-14",

@@ -1805,5 +1805,15 @@
   ],
   "keywords": "vaccine types attenuated inactivated toxoid subunit conjugate nucleic acid mRNA MMR Salk Sabin DTaP Hib HPV VLP 疫苗",
   "caption": "先問打進去的是<strong>整個病原、毒素、片段，還是核酸</strong>。<strong>多醣接上載體蛋白</strong>，才有 T 細胞幫忙、IgG 和記憶。"
+ },
+ {
+  "id": "mtb-cell-wall",
+  "chapter": "mycobacteria",
+  "title": "結核菌細胞壁：由外到內的層次",
+  "topics": [
+   "Mycobacterium & (Nocardia) & Actinomycetes"
+  ],
+  "keywords": "Mycobacterium tuberculosis cell wall cord factor TDM mycolic acid arabinogalactan peptidoglycan LAM acid-fast isoniazid ethambutol",
+  "caption": "由外到內：<strong>cord factor → mycolic acid → arabinogalactan → peptidoglycan</strong> → 細胞膜；沒有外膜，脂質佔 60% → 抗酸性。"
  }
 ]
