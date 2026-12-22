@@ -3441,10 +3441,15 @@
     );
     if (q.short === "0") pool = pool.filter((x) => x.type !== "short");
     if (q.topic) pool = pool.filter((x) => (x.topics || []).includes(q.topic));
-    if (q.filter === "wrong")
-      pool = pool.filter((x) => prog[x.id]?.last === "w");
-    if (q.filter === "new") pool = pool.filter((x) => !prog[x.id]);
-    if (q.filter === "star") pool = pool.filter((x) => stars.has(x.id));
+    const fset = new Set((q.filter || "").split(",").filter(Boolean));
+    if (fset.has("new")) pool = pool.filter((x) => !prog[x.id]);
+    else if (fset.has("wrong") || fset.has("star"))
+      // 答錯過、收藏可以同時選：取兩者的聯集
+      pool = pool.filter(
+        (x) =>
+          (fset.has("wrong") && prog[x.id]?.last === "w") ||
+          (fset.has("star") && stars.has(x.id)),
+      );
     if (kw)
       pool = pool.filter((x) =>
         `${x.stem} ${(x.options || []).map((o) => o.t).join(" ")} ${(x.topics || []).join(" ")} ${x.explain || ""}`
@@ -5334,8 +5339,14 @@
     const L = (o) => `#/s/${sid}/practice?${qs(o)}`;
     const preset = (href, icon, title, sub) =>
       `<a class="card preset" href="${href}"><span class="ico">${ic(icon)}</span><b>${title}</b><span>${sub}</span></a>`;
+    // 篩選的「答錯過」「收藏」可以複選（聯集），其餘選項互斥
+    const MULTI = new Set(["wrong", "star"]);
+    const segOn = (name, v) =>
+      name === "filter" && MULTI.has(v)
+        ? S.filter.split(",").includes(v)
+        : S[name] === v;
     const seg = (name, opts) =>
-      `<div class="seg" role="radiogroup" data-seg="${name}">${opts.map(([v, t]) => `<button type="button" role="radio" data-v="${v}" aria-checked="${S[name] === v}">${t}</button>`).join("")}</div>`;
+      `<div class="seg" role="radiogroup" data-seg="${name}">${opts.map(([v, t]) => `<button type="button" role="${name === "filter" && MULTI.has(v) ? "checkbox" : "radio"}" data-v="${v}" aria-checked="${segOn(name, v)}">${t}</button>`).join("")}</div>`;
     render(
       `
       <div class="wrap">
@@ -5455,9 +5466,15 @@
           g.addEventListener("click", (e) => {
             const b = e.target.closest("button");
             if (!b) return;
-            S[g.dataset.seg] = b.dataset.v;
+            const name = g.dataset.seg;
+            const v = b.dataset.v;
+            if (name === "filter" && MULTI.has(v)) {
+              const cur = new Set(S.filter.split(",").filter((x) => MULTI.has(x)));
+              cur.has(v) ? cur.delete(v) : cur.add(v);
+              S.filter = ["wrong", "star"].filter((x) => cur.has(x)).join(",");
+            } else S[name] = v;
             $$("button", g).forEach((x) => {
-              x.setAttribute("aria-checked", x === b);
+              x.setAttribute("aria-checked", segOn(name, x.dataset.v));
             });
             update();
           }),
@@ -5572,7 +5589,9 @@
     const sid = subj.meta.id;
     if (!pool.length) {
       const msg =
-        q.filter === "wrong"
+        q.filter === "wrong,star" || q.filter === "star,wrong"
+          ? ["沒有錯題也沒有收藏", "目前沒有答錯或收藏的題目。作答時按「收藏」或鍵盤 S 就能加進來。"]
+          : q.filter === "wrong"
           ? ["沒有錯題", "目前沒有答錯的題目，太棒了。去挑戰還沒做過的題目吧。"]
           : q.filter === "star"
             ? ["還沒有收藏", "作答時按「收藏」或鍵盤 S，就能把題目加進這裡。"]

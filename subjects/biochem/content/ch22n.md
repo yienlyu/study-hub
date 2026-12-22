@@ -63,6 +63,21 @@
 - **真核**（eukaryotes）：前三個酵素（CPS II、ATCase、dihydroorotase）在同一條多功能蛋白 **CAD** 上。
 - **調控（細菌）**：**ATCase 被終產物 CTP 抑制、ATP 解除抑制**。催化次單元結合受質、調節次單元結合 CTP；CTP 結合 → 構形改變傳到催化次單元 → 失活。
 
+**調控：人 vs 細菌**（考古 k109f-01：*The major control of de novo pyrimidine synthesis in man* → **CPS II**）
+
+| | **人（真核）** | **細菌（E. coli）** |
+|---|---|---|
+| 主要調控點 | **CPS II**（細胞質，第一步） | **ATCase** |
+| 抑制 | **UTP** | **CTP** |
+| 活化 | **PRPP、ATP** | **ATP**（解除抑制） |
+| 酵素排列 | CPS II、ATCase、dihydroorotase 在同一條 **CAD** | 各自獨立 |
+
+- UTP 對 CPS II 是**別構抑制**；k109f-01 選項寫 competitive，是原題用詞瑕疵，但只有它指向 CPS II。
+- 課本與老師講的是 **E. coli 的 ATCase**（老師：pyrimidine 只記 ATCase）。題目問「in man」選 **CPS II**；問 ATCase 被誰抑制答 **CTP**。
+- 易混：**CPS I** 在粒線體、尿素循環、被 **N-acetylglutamate** 活化；**glutamine-PRPP amidotransferase** 是 **purine** 的 committed step。
+
+<div data-fig="pyrimidine-regulation"></div>
+
 <div data-fig="pyrimidine-denovo"></div>
 
 ## 5. NMP → NDP → NTP

@@ -1048,5 +1048,15 @@
   ],
   "keywords": "enhancer distance-independent orientation-independent bending looping activator mediator HMG Pol II TBP cis-acting upstream downstream intron UAS",
   "caption": "<strong>Enhancer</strong> 是 DNA 序列；activator 結合後 DNA 彎成 loop（HMG、mediator），碰到 promoter 上的 Pol II。所以 <strong>distance-</strong>、<strong>orientation-independent</strong>。"
+ },
+ {
+  "id": "pyrimidine-regulation",
+  "chapter": "ch22n",
+  "title": "Pyrimidine 合成的調控：人看 CPS II、細菌看 ATCase",
+  "topics": [
+   "Pyrimidine 合成"
+  ],
+  "keywords": "pyrimidine de novo regulation CPS II carbamoyl phosphate synthetase II UTP PRPP ATCase aspartate transcarbamoylase CTP CAD dihydroorotase CPS I N-acetylglutamate",
+  "caption": "人：<strong>CPS II</strong>（細胞質、CAD）被 <strong>UTP</strong> 抑制、PRPP 活化；細菌：<strong>ATCase</strong> 被 <strong>CTP</strong> 抑制、ATP 解除。"
  }
 ]

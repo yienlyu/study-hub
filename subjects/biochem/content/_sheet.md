@@ -386,6 +386,16 @@
 | 切掉 | signal peptidase | leader peptidase |
 | 能量 | **GTP** | **ATP** |
 
+## 期末比較｜Pyrimidine 調控：人 vs 細菌
+@ch ch22n
+@fig pyrimidine-regulation
+|  | **人** | **細菌（E. coli）** |
+| --- | --- | --- |
+| 調控點 | **CPS II**（細胞質） | **ATCase** |
+| 抑制 | **UTP** | **CTP** |
+| 活化 | PRPP、ATP | ATP（解除） |
+| 排列 | CAD 三功能蛋白 | 各自獨立 |
+
 ## 期末比較｜Negative vs Positive regulation
 @ch ch28
 @fig lac-operon-states

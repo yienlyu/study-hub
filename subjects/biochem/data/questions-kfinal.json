@@ -519,11 +519,14 @@
   "answer": [
    "E"
   ],
-  "explain": "人的限速步驟是 **CPS II**（細胞質），被 UTP 抑制。\n(A) 是 purine 合成。\n(B) ATCase 是**細菌**的調控點；人的 ATCase 活性很高，不是限速步驟。\n(C) N-acetylglutamate 活化的是粒線體 **CPS I**（尿素循環）。\n原檔提醒：如果考卷沒有 (E)，才選 (B)。",
+  "explain": "**答案 E。** 人類 pyrimidine 從頭合成的主要調控點是第一步的 **CPS II**（細胞質、以 **glutamine** 為氮源）：被終產物 **UTP** 抑制，被 **PRPP、ATP** 活化。人的 CPS II、ATCase、dihydroorotase 在同一條多功能蛋白 **CAD** 上，ATCase 不是限速步驟。\n\n⚠️ UTP 對 CPS II 其實是**別構抑制**，選項寫 competitive 是原題用詞瑕疵；但五個選項只有 E 指向 CPS II（原出處 NetBiochem 題庫答案也是 E）。\n\n| 選項 | 對錯 | 原因 |\n|---|---|---|\n| A Gln-PRPP amidotransferase | ✗ | **purine** 合成的 committed step |\n| B ATCase 回饋抑制 | ✗ | **細菌**的調控點（CTP 抑制、ATP 解除）；在人不是主要調控 |\n| C N-acetylglutamate | ✗ | 活化粒線體 **CPS I**（尿素循環） |\n| D 受質的量 | ✗ | 不是主要調控方式 |\n| **E CPS II 被抑制** | ✓ | 人的調控點 |\n\n| | 人 | 細菌 |\n|---|---|---|\n| 調控點 | **CPS II** | **ATCase** |\n| 抑制 | **UTP** | **CTP** |\n| 活化 | PRPP、ATP | ATP |\n\n課本與老師講的是 E. coli 的 ATCase（被 CTP 抑制）；題目指明「in man」才選 CPS II。原考卷提醒：如果沒有 CPS II 的選項，才選 B。📍 Ch22n §4。\n\n示意圖：按下方「看觀念圖」。",
   "topics": [
    "Pyrimidine 合成"
   ],
-  "pattern": "選正確／單一概念題"
+  "pattern": "選正確／單一概念題",
+  "figs": [
+   "pyrimidine-regulation"
+  ]
  },
  {
   "id": "k109f-02",
