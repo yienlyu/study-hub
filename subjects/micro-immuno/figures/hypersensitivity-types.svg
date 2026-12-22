@@ -1,63 +1,83 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 356" role="img" aria-label="四型過敏反應：第一型由 IgE 與 mast cell 介導、幾分鐘內發生；第二型是 IgG 或 IgM 對細胞表面抗原造成細胞破壞；第三型是免疫複合物沉積引起補體活化；第四型是 T 細胞與 macrophage 介導的遲發型反應，24 到 72 小時。">
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 590" role="img" aria-label="四型過敏反應比較。第一型由 IgE 與 mast cell 介導，抗原是可溶性過敏原，2 到 30 分鐘發作，不用補體，可用血清轉移，例如過敏性鼻炎、氣喘、anaphylaxis。第二型是 IgG 或 IgM 結合細胞或組織表面的抗原，經古典途徑補體、ADCC、調理破壞細胞，數小時發作，例如輸血反應、新生兒溶血、Goodpasture、Graves。第三型是可溶性抗原與 IgG 形成免疫複合物沉積在血管、腎、關節，補體活化招來 neutrophil，數小時發作，例如 Arthus、serum sickness、SLE、RA、farmer&#x27;s lung、持續性感染。第四型由 Th1、CD8 T 細胞與 macrophage 介導，沒有抗體、不用補體，只能轉移 T 細胞，2 到 3 天發作，例如結核菌素試驗、接觸性皮膚炎、肉芽腫。下方整理分辨順序與四個常考陷阱。">
+<defs><marker id="hypers-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="hypers-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="hypers-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="hypers-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="hypers-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
 <text x="10" y="20" class="th">四型過敏 · 前三型靠抗體，第四型靠 T 細胞</text>
-<rect x="10" y="32" width="182" height="296" rx="12" class="bp"/>
-<g class="hot" data-tip="<b>Type I</b>：TH2（IL-4、<b>IL-5</b>、IL-13）→ B 細胞 class switch 成 <b>IgE</b> → 黏在 mast cell 的 FcεRI；再次接觸過敏原交聯 → 去顆粒。氣喘 → IL-5 + IgE（考古）。" data-label="Type I"><rect x="20" y="42" width="162" height="50" rx="9" class="bv"/><text x="32" y="64" class="tb" style="font-size:15px">Type I</text><text x="32" y="82" class="ts">立即型 Immediate</text></g>
-<text x="22" y="114" class="tb" style="font-size:12px">IgE · mast cell</text>
-<text x="22" y="138" class="ts">過敏原交聯 FcεRI 上的 IgE</text>
-<text x="22" y="156" class="ts">→ 去顆粒：histamine、</text>
-<text x="22" y="174" class="ts">　leukotriene、PG</text>
-<text x="22" y="192" class="ts">→ 支氣管收縮、血管舒張</text>
-<text x="22" y="232" class="th">多久出現</text>
-<text x="22" y="250" style="font-size:12px">幾分鐘</text>
-<text x="22" y="278" class="th">例子</text>
-<text x="22" y="296"></text>
-<text x="22" y="296"></text>
-<text x="22" y="296"></text>
-<text x="22" y="296" style="font-size:11.5px">過敏性鼻炎、氣喘</text>
-<text x="22" y="312" style="font-size:11.5px">anaphylaxis</text>
-<rect x="202" y="32" width="182" height="296" rx="12" class="bp"/>
-<g class="hot" data-tip="<b>Type II</b>：抗體直接結合<b>細胞或基質上的抗原</b>。新生兒溶血（Rh）：給 <b>Rh(−) 母親</b>打 anti-RhD 預防。Graves 是刺激型（抗 TSH receptor）。" data-label="Type II"><rect x="212" y="42" width="162" height="50" rx="9" class="bw"/><text x="224" y="64" class="tb" style="font-size:15px">Type II</text><text x="224" y="82" class="ts">抗體毒殺型</text></g>
-<text x="214" y="114" class="tb" style="font-size:12px">IgG／IgM 對細胞表面</text>
-<text x="214" y="138" class="ts">抗體黏在細胞表面抗原</text>
-<text x="214" y="156" class="ts">→ 補體、ADCC、調理</text>
-<text x="214" y="174" class="ts">→ 細胞被破壞</text>
-<text x="214" y="232" class="th">多久出現</text>
-<text x="214" y="250" style="font-size:12px">數小時</text>
-<text x="214" y="278" class="th">例子</text>
-<text x="214" y="296"></text>
-<text x="214" y="296"></text>
-<text x="214" y="296"></text>
-<text x="214" y="296" style="font-size:11.5px">輸血反應、新生兒溶血</text>
-<text x="214" y="312" style="font-size:11.5px">Graves</text>
-<rect x="394" y="32" width="182" height="296" rx="12" class="bp"/>
-<g class="hot" data-tip="<b>Type III</b>：<b>可溶性</b>抗原與抗體形成複合物，沉積在血管壁、腎絲球、關節。Arthus 是局部、serum sickness 是全身；持續性感染也會。" data-label="Type III"><rect x="404" y="42" width="162" height="50" rx="9" class="br"/><text x="416" y="64" class="tb" style="font-size:15px">Type III</text><text x="416" y="82" class="ts">免疫複合體型</text></g>
-<text x="406" y="114" class="tb" style="font-size:12px">Ag–Ab 複合物沉積</text>
-<text x="406" y="138" class="ts">可溶性抗原＋抗體</text>
-<text x="406" y="156" class="ts">→ 複合物沉積在血管、腎</text>
-<text x="406" y="174" class="ts">→ 補體活化 → 發炎</text>
-<text x="406" y="232" class="th">多久出現</text>
-<text x="406" y="250" style="font-size:12px">數小時–天</text>
-<text x="406" y="278" class="th">例子</text>
-<text x="406" y="296"></text>
-<text x="406" y="296"></text>
-<text x="406" y="296"></text>
-<text x="406" y="296"></text>
-<text x="406" y="296" style="font-size:11.5px">Arthus、serum sickness</text>
-<text x="406" y="312" style="font-size:11.5px">PSGN、SLE</text>
-<rect x="586" y="32" width="182" height="296" rx="12" class="bp"/>
-<g class="hot" data-tip="<b>Type IV</b>：<b>不靠抗體</b>。肉芽腫：清不掉的微生物被 <b>epithelioid cells</b>（活化的 macrophage）與多核巨細胞包圍。" data-label="Type IV"><rect x="596" y="42" width="162" height="50" rx="9" class="bg"/><text x="608" y="64" class="tb" style="font-size:15px">Type IV</text><text x="608" y="82" class="ts">遲發型 Delayed</text></g>
-<text x="598" y="114" class="tb" style="font-size:12px">TH1、CD8 T、macrophage</text>
-<text x="598" y="138" class="ts">致敏 T 細胞再遇抗原</text>
-<text x="598" y="156" class="ts">→ IFN-γ 活化 macrophage</text>
-<text x="598" y="174" class="ts">　或 CTL 直接毒殺</text>
-<text x="598" y="232" class="th">多久出現</text>
-<text x="598" y="250" style="font-size:12px">24–72 小時</text>
-<text x="598" y="278" class="th">例子</text>
-<text x="598" y="296"></text>
-<text x="598" y="296"></text>
-<text x="598" y="296"></text>
-<text x="598" y="296" style="font-size:11.5px">結核菌素試驗、接觸性皮膚炎</text>
-<text x="598" y="312" style="font-size:11.5px">肉芽腫</text>
-<text x="10" y="346" class="ts">記法 ACID：Anaphylactic、Cytotoxic、Immune complex、Delayed</text>
+<rect x="10" y="32" width="182" height="380" rx="12" class="bp"/>
+<rect x="20" y="42" width="162" height="48" rx="10" class="bv"/><text x="30" y="63.5" class="tb" style="font-size:15px">Type I</text><text x="30" y="79" class="ts" style="font-size:11.5px">立即型 Immediate</text>
+<text x="22" y="110" class="tb" style="font-size:12.5px;">IgE · mast cell</text>
+<text x="22" y="132" class="th">抗原</text>
+<text x="56" y="132" style="font-size:12px;">可溶性過敏原</text>
+<text x="56" y="148" class="ts" style="font-size:10.5px;">小分子蛋白、水溶、穩定</text>
+<text x="22" y="170" class="ts" style="font-size:11px;">交聯 FcεRI 上的 IgE → 去顆粒</text>
+<text x="22" y="187" class="ts" style="font-size:11px;">histamine、LT、PG</text>
+<text x="22" y="204" class="ts" style="font-size:11px;">→ 支氣管收縮、血管舒張</text>
+<text x="22" y="236" class="th">補體</text>
+<text x="56" y="236" style="font-size:11.5px;">不用</text>
+<text x="22" y="258" class="th">轉移</text>
+<text x="56" y="258" style="font-size:11.5px;">✓ 血清（IgE）</text>
+<text x="22" y="286" class="th">多久出現</text>
+<text x="22" y="304" class="tb" style="font-size:13px;">2–30 分鐘</text>
+<text x="22" y="334" class="th">例子</text>
+<text x="22" y="352" style="font-size:11.5px;">過敏性鼻炎、氣喘</text>
+<text x="22" y="369" style="font-size:11.5px;">anaphylaxis、蕁麻疹</text>
+<rect x="202" y="32" width="182" height="380" rx="12" class="bp"/>
+<rect x="212" y="42" width="162" height="48" rx="10" class="bw"/><text x="222" y="63.5" class="tb" style="font-size:15px">Type II</text><text x="222" y="79" class="ts" style="font-size:11.5px">抗體毒殺型</text>
+<text x="214" y="110" class="tb" style="font-size:12.5px;">IgG／IgM</text>
+<text x="214" y="132" class="th">抗原</text>
+<text x="248" y="132" style="font-size:12px;">細胞或組織表面</text>
+<text x="248" y="148" class="ts" style="font-size:10.5px;">抗原固定在細胞上</text>
+<text x="214" y="170" class="ts" style="font-size:11px;">抗體黏在細胞表面抗原</text>
+<text x="214" y="187" class="ts" style="font-size:11px;">→ 補體、ADCC、調理</text>
+<text x="214" y="204" class="ts" style="font-size:11px;">→ 帶抗原的細胞被破壞</text>
+<text x="214" y="236" class="th">補體</text>
+<text x="248" y="236" style="font-size:11.5px;">古典途徑（MAC）</text>
+<text x="214" y="258" class="th">轉移</text>
+<text x="248" y="258" style="font-size:11.5px;">✓ 血清</text>
+<text x="214" y="286" class="th">多久出現</text>
+<text x="214" y="304" class="tb" style="font-size:13px;">數小時（5–8 h）</text>
+<text x="214" y="334" class="th">例子</text>
+<text x="214" y="352" style="font-size:11.5px;">輸血反應、HDN（Rh）</text>
+<text x="214" y="369" style="font-size:11.5px;">Goodpasture、Graves</text>
+<rect x="394" y="32" width="182" height="380" rx="12" class="bp"/>
+<rect x="404" y="42" width="162" height="48" rx="10" class="br"/><text x="414" y="63.5" class="tb" style="font-size:15px">Type III</text><text x="414" y="79" class="ts" style="font-size:11.5px">免疫複合體型</text>
+<text x="406" y="110" class="tb" style="font-size:12.5px;">Ag–IgG 複合物</text>
+<text x="406" y="132" class="th">抗原</text>
+<text x="440" y="132" style="font-size:12px;">可溶性抗原</text>
+<text x="440" y="148" class="ts" style="font-size:10.5px;">循環中形成複合物</text>
+<text x="406" y="170" class="ts" style="font-size:11px;">複合物沉積在血管、腎、關節</text>
+<text x="406" y="187" class="ts" style="font-size:11px;">→ C3a、C5a 招來 neutrophil</text>
+<text x="406" y="204" class="ts" style="font-size:11px;">→ 發炎（組織不表現該抗原）</text>
+<text x="406" y="236" class="th">補體</text>
+<text x="440" y="236" style="font-size:11.5px;">古典途徑</text>
+<text x="406" y="258" class="th">轉移</text>
+<text x="440" y="258" style="font-size:11.5px;">✓ 血清</text>
+<text x="406" y="286" class="th">多久出現</text>
+<text x="406" y="304" class="tb" style="font-size:13px;">數小時（3–8 h）</text>
+<text x="406" y="334" class="th">例子</text>
+<text x="406" y="352" style="font-size:11.5px;">Arthus、serum sickness</text>
+<text x="406" y="369" style="font-size:11.5px;">SLE、RA、farmer's lung</text>
+<rect x="586" y="32" width="182" height="380" rx="12" class="bp"/>
+<rect x="596" y="42" width="162" height="48" rx="10" class="bg"/><text x="606" y="63.5" class="tb" style="font-size:15px">Type IV</text><text x="606" y="79" class="ts" style="font-size:11.5px">遲發型 Delayed</text>
+<text x="598" y="110" class="tb" style="font-size:12.5px;">Th1、CD8 T、macrophage</text>
+<text x="598" y="132" class="th">抗原</text>
+<text x="632" y="132" style="font-size:12px;">細胞內病原、半抗原</text>
+<text x="632" y="148" class="ts" style="font-size:10.5px;">鎳＋carrier 蛋白</text>
+<text x="598" y="170" class="ts" style="font-size:11px;">致敏 T 細胞再遇抗原</text>
+<text x="598" y="187" class="ts" style="font-size:11px;">→ IFN-γ 活化 macrophage</text>
+<text x="598" y="204" class="ts" style="font-size:11px;">或 CTL 直接毒殺（沒有抗體）</text>
+<text x="598" y="236" class="th">補體</text>
+<text x="632" y="236" style="font-size:11.5px;">不用</text>
+<text x="598" y="258" class="th">轉移</text>
+<text x="632" y="258" style="font-size:11.5px;">✗ 只能轉移 T 細胞</text>
+<text x="598" y="286" class="th">多久出現</text>
+<text x="598" y="304" class="tb" style="font-size:13px;">2–3 天</text>
+<text x="598" y="334" class="th">例子</text>
+<text x="598" y="352" style="font-size:11.5px;">結核菌素、接觸性皮膚炎</text>
+<text x="598" y="369" style="font-size:11.5px;">肉芽腫（21–28 天）</text>
+<text x="10" y="434" class="tb" style="font-size:12.5px;">分辨順序：沒有抗體 → IV；IgE → I；IgG 認「組織本身」→ II；認「可溶性抗原、複合物沉積」→ III</text>
+<rect x="10" y="448" width="182" height="84" rx="10" class="bw"/><text x="101" y="479.375" text-anchor="middle" class="tb" style="font-size:12.5px">Farmer's lung → III</text><text x="101" y="494.375" text-anchor="middle" class="ts" style="font-size:11px">吸入抗原但是 IgG、</text><text x="101" y="509.375" text-anchor="middle" class="ts" style="font-size:11px">4–8 小時才發作（不是 I）</text>
+<rect x="202" y="448" width="182" height="84" rx="10" class="br"/><text x="293" y="479.375" text-anchor="middle" class="tb" style="font-size:12.5px">同樣是腎炎</text><text x="293" y="494.375" text-anchor="middle" class="ts" style="font-size:11px">Goodpasture 抗基底膜 → II</text><text x="293" y="509.375" text-anchor="middle" class="ts" style="font-size:11px">SLE 的 DNA 複合物 → III</text>
+<rect x="394" y="448" width="182" height="84" rx="10" class="bv"/><text x="485" y="479.375" text-anchor="middle" class="tb" style="font-size:12.5px">Rh 不合（每次必考）</text><text x="485" y="494.375" text-anchor="middle" class="ts" style="font-size:11px">過胎盤的是 IgG；</text><text x="485" y="509.375" text-anchor="middle" class="ts" style="font-size:11px">anti-RhD 打給母親</text>
+<rect x="586" y="448" width="182" height="84" rx="10" class="bg"/><text x="677" y="471.875" text-anchor="middle" class="tb" style="font-size:12.5px">皮膚試驗看時間</text><text x="677" y="486.875" text-anchor="middle" class="ts" style="font-size:11px">I 膨疹 5–15 分</text><text x="677" y="501.875" text-anchor="middle" class="ts" style="font-size:11px">III Arthus 4–8 時</text><text x="677" y="516.875" text-anchor="middle" class="ts" style="font-size:11px">IV 硬結 48–72 時</text>
+<text x="10" y="554" class="ts" style="font-size:11.5px;">記法 ACID：Anaphylactic、Cytotoxic、Immune complex、Delayed</text>
+<text x="10" y="574" class="ts" style="font-size:11.5px;">IDDM 的 β 細胞破壞同時有 IV（T 細胞）與 II（自體抗體）；Janeway 把 Th2 媒介的慢性反應也歸進 IV</text>
 </svg>
