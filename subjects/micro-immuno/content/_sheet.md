@@ -5,12 +5,14 @@
 ## 期末｜四型過敏
 @ch hypersensitivity
 @fig hypersensitivity-types, type1-sensitization, rh-hdn
-| 型 | 誰造成 | 抗原 | 例子 |
-|---|---|---|---|
-| **I** 立即型 | **IgE＋mast cell**、TH2 | 過敏原 | 氣喘、過敏性鼻炎、anaphylaxis |
-| **II** 抗體細胞毒 | IgG／IgM | **細胞或組織表面** | 輸血反應、**Rh 溶血**、Goodpasture |
-| **III** 免疫複合體 | IgG 複合物＋補體 | **可溶性** | SLE、RA、farmer's lung、持續感染 |
-| **IV** 遲發型 | **T 細胞**、macrophage | 細胞內、半抗原 | 接觸性皮膚炎、結核菌素、肉芽腫 |
+| 型 | 誰造成 | 抗原 | 補體 | 起始 | 例子 |
+|---|---|---|---|---|---|
+| **I** 立即型 | **IgE＋mast cell**、TH2 | 過敏原 | — | **2–30 分** | 氣喘、過敏性鼻炎、anaphylaxis |
+| **II** 抗體細胞毒 | IgG／IgM | **細胞或組織表面** | 古典途徑 | 5–8 時 | 輸血反應、**Rh 溶血**、Goodpasture |
+| **III** 免疫複合體 | IgG 複合物＋補體、neutrophil | **可溶性** | 古典途徑 | 3–8 時 | SLE、RA、farmer's lung、持續感染、Arthus |
+| **IV** 遲發型 | **T 細胞**、macrophage（不能用血清轉移） | 細胞內、半抗原 | — | **2–3 天** | 接觸性皮膚炎、結核菌素、肉芽腫 |
+
+- 分辨：沒抗體 → IV；IgE → I；IgG 認**組織本身** → II、認**可溶性抗原沉積** → III。
 
 - **Rh 不合每次必考**：**Rh⁻ 母、Rh⁺ 胎兒**；第一胎致敏、**下一胎**發病；生產後打 **anti-RhD 給媽媽**；過胎盤的是 **IgG**。
 - Type IV 三種時間：接觸性 2–3 天、結核菌素 48–72 小時、**肉芽腫 21–28 天（epithelioid、giant cell）**。
