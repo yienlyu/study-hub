@@ -555,14 +555,6 @@
       "slides": true
     },
     {
-      "id": "hypersensitivity",
-      "title": "過敏反應",
-      "en": "Hypersensitivity",
-      "teacher": "李岳倫",
-      "week": "W14-2（12/11）",
-      "slides": true
-    },
-    {
       "id": "autoimmunity",
       "title": "自體免疫",
       "en": "Autoimmunity",
@@ -576,6 +568,14 @@
       "en": "Transplantation Immunity and Rejection",
       "teacher": "賴傳穎",
       "week": "W14–W15（12/9–12/18）",
+      "slides": true
+    },
+    {
+      "id": "hypersensitivity",
+      "title": "過敏反應",
+      "en": "Hypersensitivity",
+      "teacher": "李岳倫",
+      "week": "W14-2（12/11）",
       "slides": true
     },
     {
