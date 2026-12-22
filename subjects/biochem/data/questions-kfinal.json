@@ -1625,11 +1625,15 @@
   "answer": [
    "B"
   ],
-  "explain": "mRNA 3′ 端是加 **poly(A) tail**（polyadenylation），不是磷酸化。",
+  "explain": "**答案 B（選錯誤的）。** 真核 mRNA 的 3′ 端做的是 **polyadenylation（加 poly(A) tail）**，不是磷酸化：**AAUAAA** 下游約 11–30 nt 被 endonuclease 切斷 → **poly(A) polymerase**（不需模板、用 ATP）加上一串 A。poly(A) 結合 **PABP**，擋住 3′→5′ exonuclease 而穩定 mRNA；poly(A) 縮短（deadenylation）後 mRNA 就被分解。PABP 也和 eIF4G 結合讓 mRNA 頭尾成環，幫助轉譯起始。\n\n| 選項 | 對錯 | 說明 |\n|---|---|---|\n| A mRNA 由 Pol II 負責 | ✓ | Pol I → rRNA；**Pol II → mRNA**；Pol III → tRNA、5S rRNA、U6 |\n| **B 3′ 端磷酸化** | **✗** | 是 **poly(A) tail**；磷酸化是蛋白質修飾或 Pol II CTD 的事 |\n| C CpG island 甲基化 → 不表現 | ✓ | DNA 甲基化 → gene silencing |\n| D histone 乙醯化影響表現 | ✓ | HAT 乙醯化 → 打開；HDAC → 關閉 |\n\n老師：poly(A)「也是國考常考」；「乙醯化開、DNA 甲基化關」國考題都考過。5′ 端加的是 **cap**（m⁷G，5′–5′ 三磷酸鍵），別和「3′ 端磷酸化」搞混。📍 Ch26 5′ cap vs poly(A)、Ch28 §7。\n\n示意圖：按下方「看觀念圖」。",
   "topics": [
    "真核調控：enhancer、甲基化、RNA"
   ],
-  "pattern": "選錯誤／否定題"
+  "pattern": "選錯誤／否定題",
+  "figs": [
+   "mrna-ends",
+   "hat-hdac"
+  ]
  },
  {
   "id": "g112-36",
