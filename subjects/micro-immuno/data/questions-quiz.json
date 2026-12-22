@@ -738,9 +738,9 @@
         "t": "菸醯胺腺嘌呤雙核酸（nicotinamide adenine dinucleotide）"
       }
     ],
-    "answer": ["D"],
+    "answer": ["A", "D"],
     "pattern": "選正確／單一概念題",
-    "explain": "本題A或D都是正確答案。\n\n這題是**衛星現象（satellite phenomenon）**。\n\n**_Haemophilus influenzae_ 需要兩個生長因子**：🔥 **X factor ＝ hemin（磷血紅素）**、🔥 **V factor ＝ NAD（菸醯胺腺嘌呤雙核酸）**。\n\n- **在「血液」培養盤上，X factor（hemin）本身耐熱、血中原本就有**；\n- 🔥 **真正缺的是 V factor（NAD）—— 它被包在完整的紅血球裡，而且會被血瓊脂中的 NADase 分解**；\n- **_S. aureus_ 的溶血毒素把紅血球溶掉並釋出 NAD** → _H. influenzae_ **只長在金黃色葡萄球菌菌落周圍的小菌落**。\n\n→ 所以**標準答案取 (D) NAD**；不過嚴格說溶血也會釋出 hemin，(A) 亦有道理，這也是本題被列為「A 或 D 都正確」的原因。\n\n⚠️ 其餘：(B) **siderophores 是細菌搶鐵用的螯合劑**；(C) **L-cysteine 是 _Legionella_ 與 _Francisella_ 的需求**。\n\n💡 同理 → **巧克力培養基（chocolate agar）**：把血**加熱**破壞紅血球（同時使 NADase 失活）後釋出 X、V factor。\n\n📍 haemophilus 章 §2 嗜血桿菌屬總論、§5 實驗室診斷。",
+    "explain": "**答案 A 或 D 都算對**（I'm@TMU 練習題官方說明：「本題A或D都是正確答案」）。\n\n這題是**衛星現象（satellite phenomenon）**：在未加熱的血瓊脂上先種 _S. aureus_，_H. influenzae_ 只長在它菌落周圍（小菌落）。\n\n**_H. influenzae_ 需要兩個生長因子**：**X factor ＝ hemin（磷血紅素）**、**V factor ＝ NAD（菸醯胺腺嘌呤雙核酸）**。\n\n| 選項 | 對錯 | 原因 |\n|---|---|---|\n| **A hemin（X factor）** | ✓（官方也算對） | _S. aureus_ 的溶血毒素讓紅血球破裂，課堂與共筆寫法是「釋出 X 與 V factor」 |\n| B siderophores | ✗ | 細菌搶鐵用的螯合劑 |\n| C L-cysteine | ✗ | _Legionella_、_Francisella_ 的需求 |\n| **D NAD（V factor）** | ✓（教科書標準答案） | 血瓊脂缺的是 V factor：NAD 包在完整紅血球裡、又會被 NADase 分解；_S. aureus_ 溶血並分泌 NAD → 擴散到周圍 |\n\n**為什麼兩個都算**：多數教科書與微生物檢驗把衛星試驗當成 **V factor 試驗**（hemin 在血瓊脂中本來就拿得到），所以最精確是 D；但溶血同時也會放出 hemin，老師的 slides 與共筆寫「釋出 X factor 與 V factor」，所以 A 也接受。若考題只能選一個，選 **D（NAD）**。\n\n同理：**巧克力培養基（chocolate agar）**＝把血**加熱**破壞紅血球（也讓 NADase 失活），釋出 X、V factor。📍 haemophilus 章 §2、§5、§14 特殊培養基整理。",
     "topics": ["嗜血桿菌與其他 G(−) 桿菌"]
   },
   {
