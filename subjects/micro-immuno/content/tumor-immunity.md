@@ -5,6 +5,7 @@
 > 老師把標題寫成 **Tumor (+/−) Immunology**：腫瘤需不需要免疫？**兩者都要**。免疫會辨識並清除變異細胞（−），但腫瘤發展過程中**又需要部分免疫反應幫它造橋鋪路**（發炎、血管新生、Treg 進駐）（＋）。整章就是在講這個加減。
 
 ## 來源
+
 - [講義] 醫學系 腫瘤免疫 20261216.pdf（林秋烽，39 頁）
 - [共筆] 百十二 W15-1、W15-2 腫瘤免疫（百十三期末共筆 BOOK3 p.28–46 收同一份）
 - 百十三考古 W16「免疫療法」、108 期末考古 Q33–38、1141 期末記題
@@ -18,16 +19,16 @@
 - 胎盤是**免疫特權區（immunologically privileged site）**：不是「沒有免疫」，而是有一整套強力的免疫抑制機制。
 - **這些機制全部都是媽媽的，不是 baby 的**（當時的胎兒根本還沒有免疫能力）。
 
-| 機制 | 內容 |
-|---|---|
-| **Trophoblast（滋胚層）** ⭐⭐ | **不表現 MHC I／II** → 不引起 T 細胞反應；但表現 **HLA-G** → **不引起 NK 反應**（補掉 missing-self 的漏洞） |
-| **Anti-A/B IgM** | 血型抗體是 **IgM**，分子量大、**過不了胎盤** → 避免 ABO 超急性排斥 |
-| **IDO**（indoleamine 2,3-dioxygenase） | 分解必需胺基酸 **tryptophan** → T 細胞缺乏增殖原料 → 抑制 proliferation |
-| **Neurokinin B** | 免疫逃脫 |
-| **Regulatory T cell** | 大量進駐胎盤，分泌 **IL-10** → peripheral tolerance；分 thymus 來的 natural 與周邊誘導的 inducible |
-| **Small lymphocytic suppressor** | 抑制毒殺性 T 細胞 |
-| **Syncytium structure** | 合胞體結構，限制物質交換（老師沒細說） |
-| **Eutherian Fetoembryonic Defense System** | 可溶性醣蛋白假說：**α-fetoprotein、CA125、glycodelin-A**（老師沒細說） |
+| 機制                                       | 內容                                                                                                        |
+| ------------------------------------------ | ----------------------------------------------------------------------------------------------------------- |
+| **Trophoblast（滋胚層）** ⭐⭐             | **不表現 MHC I／II** → 不引起 T 細胞反應；但表現 **HLA-G** → **不引起 NK 反應**（補掉 missing-self 的漏洞） |
+| **Anti-A/B IgM**                           | 血型抗體是 **IgM**，分子量大、**過不了胎盤** → 避免 ABO 超急性排斥                                          |
+| **IDO**（indoleamine 2,3-dioxygenase）     | 分解必需胺基酸 **tryptophan** → T 細胞缺乏增殖原料 → 抑制 proliferation                                     |
+| **Neurokinin B**                           | 免疫逃脫                                                                                                    |
+| **Regulatory T cell**                      | 大量進駐胎盤，分泌 **IL-10** → peripheral tolerance；分 thymus 來的 natural 與周邊誘導的 inducible          |
+| **Small lymphocytic suppressor**           | 抑制毒殺性 T 細胞                                                                                           |
+| **Syncytium structure**                    | 合胞體結構，限制物質交換（老師沒細說）                                                                      |
+| **Eutherian Fetoembryonic Defense System** | 可溶性醣蛋白假說：**α-fetoprotein、CA125、glycodelin-A**（老師沒細說）                                      |
 
 - 🎙️ **α-fetoprotein（AFP）**：懷孕時升高而得名，但**男性 AFP 高 → 懷疑癌症**；女性 AFP 高 → 先排除懷孕，再懷疑癌症。老師的重點是：懷孕與癌症都在體內營造「免疫制衡的環境」，所以同一個蛋白兩邊都出現。
 - **跟腫瘤的連結**：胎盤用的這幾招（**低 MHC、IDO、IL-10、Treg、suppressor cell**），腫瘤後面會**原封不動抄一遍**。老師講胎盤就是為了讓你先看過一次免疫抑制微環境的範本。
@@ -51,21 +52,21 @@
 - 🎙️ 老師的比喻：「每天都有帶槍的警察在**查身分證（MHC I）**」；沒帶 ID 的第一時間不開槍（T 細胞不認得），**除非 NK 出手**。
 - **觀念重點**：免疫辨識**早在基因變異當下就啟動了**，不是等腫瘤長成才開始。所以腫瘤之所以成為腫瘤，是因為**免疫脫逃也在很早期就決定了**。
 
-## 4. 腫瘤抗原的種類與標靶治療 ⭐⭐（講義 p.5–7，Janeway Table 16.16、16.19）
+## 4. 腫瘤抗原的種類與標靶治療 ⭐⭐
 
-| 類別 | 代表抗原 | 性質 | 腫瘤 |
-|---|---|---|---|
-| **突變的 oncogene／tumor suppressor** | **Cyclin-dependent kinase 4** | 細胞週期調控 | Melanoma |
-| | **β-Catenin** | 訊號傳遞 / 轉錄因子 | Melanoma |
-| | **Caspase 8** | 凋亡調控（tumor suppressor） | Squamous cell carcinoma |
-| | Surface Ig / idiotype | B 細胞重組後的特異抗體 | Lymphoma |
-| **Cancer-testis antigen** | **MAGE-1／MAGE-3／NY-ESO-1** | 正常睪丸蛋白 | Melanoma、Breast、Glioma |
-| **Differentiation antigen** | **Tyrosinase（酪胺酸酶）** | 黑色素合成酵素 | **Melanoma** |
-| **異常基因表現** | **HER-2/neu** | **Receptor tyrosine kinase** | **Breast、Ovary** |
-| | Wilms' tumor | 轉錄因子 | Leukemia |
-| **異常轉譯後修飾** | **MUC-1** | 低度醣化的 mucin | Breast、Pancreas |
-| **異常轉錄後修飾** | GP100、TRP2 | mRNA 保留 intron | Melanoma |
-| **Oncoviral protein** ⭐⭐ | **HPV type 16 的 E6、E7** | 病毒轉型蛋白 | **Cervical carcinoma** |
+| 類別                                  | 代表抗原                      | 性質                         | 腫瘤                     |
+| ------------------------------------- | ----------------------------- | ---------------------------- | ------------------------ |
+| **突變的 oncogene／tumor suppressor** | **Cyclin-dependent kinase 4** | 細胞週期調控                 | Melanoma                 |
+|                                       | **β-Catenin**                 | 訊號傳遞 / 轉錄因子          | Melanoma                 |
+|                                       | **Caspase 8**                 | 凋亡調控（tumor suppressor） | Squamous cell carcinoma  |
+|                                       | Surface Ig / idiotype         | B 細胞重組後的特異抗體       | Lymphoma                 |
+| **Cancer-testis antigen**             | **MAGE-1／MAGE-3／NY-ESO-1**  | 正常睪丸蛋白                 | Melanoma、Breast、Glioma |
+| **Differentiation antigen**           | **Tyrosinase（酪胺酸酶）**    | 黑色素合成酵素               | **Melanoma**             |
+| **異常基因表現**                      | **HER-2/neu**                 | **Receptor tyrosine kinase** | **Breast、Ovary**        |
+|                                       | Wilms' tumor                  | 轉錄因子                     | Leukemia                 |
+| **異常轉譯後修飾**                    | **MUC-1**                     | 低度醣化的 mucin             | Breast、Pancreas         |
+| **異常轉錄後修飾**                    | GP100、TRP2                   | mRNA 保留 intron             | Melanoma                 |
+| **Oncoviral protein** ⭐⭐            | **HPV type 16 的 E6、E7**     | 病毒轉型蛋白                 | **Cervical carcinoma**   |
 
 - **為什麼大多數腫瘤做不出疫苗**：這些抗原絕大多數是 self-antigen，拿來做疫苗等於教免疫系統攻擊自己，風險太大。
 - **Oncoviral protein 是例外** ⭐⭐：**E6／E7 是外來抗原**，所以 **HPV 疫苗**可行。老師：「這是一個好對付的腫瘤。」但大部分臟器的腫瘤沒有 oncoviral／oncobacterial protein，所以到現在還在找候選抗原。
@@ -74,44 +75,44 @@
 - **腫瘤組織來源分類**（Table 16.19）：淋巴瘤/白血病用 CD5、idiotype、CD52（CAMPATH1）、CD20；固體瘤用 CEA、mucin-1、Lewis^y、CA-125，生長因子受體用 EGFR、HER-2/neu、IL-2R、VEGF，基質抗原用 FAP-α、tenascin、metalloproteinase。
 - **CD19／CD20 是 B 細胞特有抗原**：得 B 細胞淋巴癌 → **把全部 B 細胞殺光**就是治療原則（「寧可錯殺，不可放過」）。
 
-## 5. 單株抗體療法 ⭐⭐（講義 p.8，Janeway Fig 16.18）
+## 5. 單株抗體療法 ⭐⭐
 
 抗體結合腫瘤抗原後有**三種打法**：
 
-| 形式 | 機轉 |
-|---|---|
+| 形式                                  | 機轉                                                    |
+| ------------------------------------- | ------------------------------------------------------- |
 | **裸抗體（tumor-specific antibody）** | ① **NK 經 CD16（Fc receptor）→ ADCC**；② 固定補體 → CDC |
-| **抗體–毒素接合（immunotoxin）** | 抗體被腫瘤細胞 **internalize** → 毒素進入 → 毒殺 |
-| **抗體–放射核種（radionuclide）** | 放射線殺死該細胞**與周圍腫瘤細胞**；效果好但副作用大 |
+| **抗體–毒素接合（immunotoxin）**      | 抗體被腫瘤細胞 **internalize** → 毒素進入 → 毒殺        |
+| **抗體–放射核種（radionuclide）**     | 放射線殺死該細胞**與周圍腫瘤細胞**；效果好但副作用大    |
 
 - 🎙️ 老師補充：放射／螢光標定也能做**術中分子診斷**——告訴外科醫師「哪裡該切、哪裡不該切」，不必全靠經驗判讀組織形態。
 - 🎙️ 抗體媒介的毒殺不只 NK：**任何帶 Fc receptor 的細胞**（吞噬細胞）都可參與；老師還提到 **trogocytosis（胞啃作用）**——細胞互相啃咬交換表面分子，啃得嚴重對方就死掉。
 - ⚠️ **抗體不等於抑制** ⭐：抗體結合抗原後可以是中和（neutralizing／blocking），也可以是擾動受體而活化（agonistic）。以後看到抗體要先問它是 positive 還是 negative。
 
-### 臨床用的單株抗體（講義 p.9–10，Table 16.7）
+### 臨床用的單株抗體
 
-| 藥名 | 標靶 | 機轉 / 適應症 |
-|---|---|---|
-| **Rituximab** | **Anti-CD20** | 清除 B 細胞；**non-Hodgkin's lymphoma**、自體免疫 |
-| Alemtuzumab (Campath-1H) | Anti-CD52 | 清除淋巴球；chronic myeloid leukemia |
-| Muromonab (OKT3) | **Anti-CD3** | 抑制 T 細胞活化；**腎移植排斥** |
-| Daclizumab / Basiliximab | Anti-IL-2R | 減少 T 細胞活化；腎移植 |
-| Infliximab / Adalimumab 等 | **Anti-TNF-α** | Crohn's disease、**RA** |
-| Tocilizumab | **Anti-IL-6R** | 阻斷 IL-6 發炎（**也用於 CAR-T 的 CRS**） |
-| **Omalizumab** | **Anti-IgE** | 移除 IgE；**慢性氣喘**（台灣華裔學者開發） |
-| **Ipilimumab** | **Anti-CTLA-4** | **增加 CD4 T 細胞反應；轉移性黑色素瘤** |
-| Denosumab | Anti-RANK-L | 抑制蝕骨細胞；骨質流失 |
-| Ustekinumab | Anti-IL-12/23 | 乾癬 |
+| 藥名                       | 標靶            | 機轉 / 適應症                                     |
+| -------------------------- | --------------- | ------------------------------------------------- |
+| **Rituximab**              | **Anti-CD20**   | 清除 B 細胞；**non-Hodgkin's lymphoma**、自體免疫 |
+| Alemtuzumab (Campath-1H)   | Anti-CD52       | 清除淋巴球；chronic myeloid leukemia              |
+| Muromonab (OKT3)           | **Anti-CD3**    | 抑制 T 細胞活化；**腎移植排斥**                   |
+| Daclizumab / Basiliximab   | Anti-IL-2R      | 減少 T 細胞活化；腎移植                           |
+| Infliximab / Adalimumab 等 | **Anti-TNF-α**  | Crohn's disease、**RA**                           |
+| Tocilizumab                | **Anti-IL-6R**  | 阻斷 IL-6 發炎（**也用於 CAR-T 的 CRS**）         |
+| **Omalizumab**             | **Anti-IgE**    | 移除 IgE；**慢性氣喘**（台灣華裔學者開發）        |
+| **Ipilimumab**             | **Anti-CTLA-4** | **增加 CD4 T 細胞反應；轉移性黑色素瘤**           |
+| Denosumab                  | Anti-RANK-L     | 抑制蝕骨細胞；骨質流失                            |
+| Ustekinumab                | Anti-IL-12/23   | 乾癬                                              |
 
 - **cytokine 可以標靶 ligand 也可以標靶 receptor**（anti-TNF vs anti-IL-6R 的差別），這是出題常玩的點。
 
-## 6. 樹突細胞療法與 2011 諾貝爾 ⭐（講義 p.11–12）
+## 6. 樹突細胞療法與 2011 諾貝爾 ⭐
 
 - **2011 諾貝爾生理醫學獎**：Bruce Beutler、Jules Hoffmann（**先天免疫 / PRR**）＋ Ralph M. Steinman（發現 dendritic cell 及其在後天免疫中的角色，獨得一半） ⭐⭐
 - 🎙️ **Steinman 本人死於胰臟癌**，並接受過自己開發的 DC vaccination。
 - **DC therapy 流程**：抽病人血 → 分離 **monocyte** → 體外分化成 **immature DC** → 用腫瘤抗原（如 WT-1 peptide）教育 → 成熟 DC → **每兩週皮下回輸** → 在淋巴結活化 T 細胞。
 
-## 7. CAR-T 細胞療法 ⭐⭐⭐（講義 p.13）
+## 7. CAR-T 細胞療法 ⭐⭐⭐
 
 **CAR = Chimeric Antigen Receptor**（別名 chimeric immunoreceptor、chimeric T cell receptor、artificial T cell receptor），把**單株抗體的專一性嫁接到 T 細胞上**，屬於 **adoptive cell transfer**。
 
@@ -120,18 +121,18 @@
 
 ### 三代 CAR 的演進（高頻考點）
 
-| 世代 | 胞內構造 | 解決的問題 |
-|---|---|---|
-| **1G** | **CD3ζ** | 有**毒殺能力**，但 T 細胞用完就死（activation-induced cell death） |
-| **2G** | CD3ζ ＋ **CD28** | 加上共刺激 → **proliferation／cytokine production** |
-| **3G** | CD3ζ ＋ CD28 ＋ **4-1BB、OX40（TNF 受體家族，接 TRAF2）** | 再加 **survival** 訊號，壽命更長 |
+| 世代   | 胞內構造                                                  | 解決的問題                                                         |
+| ------ | --------------------------------------------------------- | ------------------------------------------------------------------ |
+| **1G** | **CD3ζ**                                                  | 有**毒殺能力**，但 T 細胞用完就死（activation-induced cell death） |
+| **2G** | CD3ζ ＋ **CD28**                                          | 加上共刺激 → **proliferation／cytokine production**                |
+| **3G** | CD3ζ ＋ CD28 ＋ **4-1BB、OX40（TNF 受體家族，接 TRAF2）** | 再加 **survival** 訊號，壽命更長                                   |
 
 - **CAR 的三個零件 = scFv（anti-CD19）＋共刺激域（4-1BB／CD28）＋ CD3ζ**。考古最愛把 **CTLA-4** 混進選項當錯誤答案——CTLA-4 是 checkpoint，不是 CAR 的零件。
 - **為什麼選 CD19**：B 細胞淋巴瘤／B-ALL 有現成的通用標靶。
 - **最大限制** ⭐：① 對 **solid tumor 效果差**（liquid tumor 如血癌、淋巴癌才有既定表面分子）；② **找不到專一的 tumor antigen 就沒有 CAR 可做**；③ **貴**——老師說最早一劑約**台幣 3,500 萬**，目標降到 1,000 萬甚至 200 萬，但還很遠。
 - **CRS（cytokine release syndrome，細胞激素釋放症候群）** ：第一代 CAR-T 大量失敗就是因為過度 T 細胞活化 → cytokine storm → 高燒。解法是**雞尾酒療法**：活化的同時監控發炎，用**抗細胞激素中和抗體（IL-6 抗體）**壓下來。
 
-## 8. 癌症的特徵（Hallmarks of Cancer）⭐（講義 p.14–15）
+## 8. 癌症的特徵（Hallmarks of Cancer）⭐
 
 **2011 年 Hanahan & Weinberg（Cell 144）八大 hallmark**，老師用「時鐘」來講：
 
@@ -151,23 +152,23 @@
 
 **2022 年 Cancer Discovery 的四個新增 hallmark**（十年一更新）：
 
-| 新增項目 | 內容 |
-|---|---|
-| **Senescent cells（衰老細胞）** | 衰老細胞失去 DNA 修補能力 → 基因體不穩定↑；同時**免疫衰老** → 監控力↓。老師：免疫力與癌症發生率在 **60–65 歲出現死亡交叉** |
-| **Unlocking phenotypic plasticity** | 分化可塑性解鎖 → **EMT（epithelial-mesenchymal transition）** → 上皮細胞變間質樣、到處亂跑 → 侵襲轉移 |
-| **Nonmutational epigenetic reprogramming** | 不靠突變、靠表觀遺傳做壞；反過來說**也可能被「教化」回來** → reprogramming 是新的治療方向 |
-| **Polymorphic microbiomes** | 首度把**微生物菌叢**納入；年輕菌叢移植到老鼠身上 → 老鼠變年輕（菌叢調控抗老化免疫力） |
+| 新增項目                                   | 內容                                                                                                                       |
+| ------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------- |
+| **Senescent cells（衰老細胞）**            | 衰老細胞失去 DNA 修補能力 → 基因體不穩定↑；同時**免疫衰老** → 監控力↓。老師：免疫力與癌症發生率在 **60–65 歲出現死亡交叉** |
+| **Unlocking phenotypic plasticity**        | 分化可塑性解鎖 → **EMT（epithelial-mesenchymal transition）** → 上皮細胞變間質樣、到處亂跑 → 侵襲轉移                      |
+| **Nonmutational epigenetic reprogramming** | 不靠突變、靠表觀遺傳做壞；反過來說**也可能被「教化」回來** → reprogramming 是新的治療方向                                  |
+| **Polymorphic microbiomes**                | 首度把**微生物菌叢**納入；年輕菌叢移植到老鼠身上 → 老鼠變年輕（菌叢調控抗老化免疫力）                                      |
 
-## 9. 免疫監控與免疫編輯：3E 理論 ⭐⭐⭐（講義 p.16–17、21、24、36，Janeway Fig 16.12 ＋ Immunity 2004）
+## 9. 免疫監控與免疫編輯：3E 理論 ⭐⭐⭐
 
 - **Cancer immunosurveillance（免疫監控）**：1957 年 Burnet 與 Thomas 提出，免疫系統持續監控變異細胞。
 - **Cancer immunoediting（免疫編輯）**：腫瘤為了存活而改寫免疫，從抑制癌症變成促進癌症 → 3E theory。
 
-| 階段 | 發生什麼 |
-|---|---|
-| **Elimination（清除）** | **絕大多數腫瘤停在這一期**。腫瘤抗原經 APC 呈現 → 招集 CD4、CD8、γδ T、NKT、NK、macrophage、neutrophil → 形成抗癌環境。老師：「正在讀書的各位，身體都可能正處於這個 phase。」 |
+| 階段                    | 發生什麼                                                                                                                                                                              |
+| ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Elimination（清除）** | **絕大多數腫瘤停在這一期**。腫瘤抗原經 APC 呈現 → 招集 CD4、CD8、γδ T、NKT、NK、macrophage、neutrophil → 形成抗癌環境。老師：「正在讀書的各位，身體都可能正處於這個 phase。」         |
 | **Equilibrium（平衡）** | 變異持續累積，**該死的死、不該死的留下**。腫瘤**失去 MHC I 呈現**、生長變慢（**senescence**）→ 不易被發現；NK 仍可辨識無 MHC 的細胞，但腫瘤也發展出保護手段 → 相安無事的 stable stage |
-| **Escape（脫逃）** | 累積出極度 malignant 的 genotype → **MHC I↓、IFN-γ 反應↓**、招募 **Treg、MDSC** → 數百至數千個細胞脫逃 → 大量增生、轉移 |
+| **Escape（脫逃）**      | 累積出極度 malignant 的 genotype → **MHC I↓、IFN-γ 反應↓**、招募 **Treg、MDSC** → 數百至數千個細胞脫逃 → 大量增生、轉移                                                               |
 
 ### 殺手階段用的四種武器（Elimination phase）
 
@@ -180,33 +181,33 @@
 
 <div data-fig="immunoediting-3e"></div>
 
-## 10. 腫瘤免疫逃脫的五大機制 ⭐⭐⭐（講義 p.18，Janeway 16-14）
+## 10. 腫瘤免疫逃脫的五大機制 ⭐⭐⭐
 
-| 機制 | 內容 |
-|---|---|
-| **① 低免疫原性（low immunogenicity）** | 沒有 **MHC I**（失去 **signal 1**，T 細胞根本看不到 → 老師：「叫鬼細胞」）、沒有 **B7**（失去 **signal 2** → T 細胞 **anergy** 甚至 apoptosis）、沒有黏附分子 |
-| **② 被當成自身（tumor treated as self）** | 腫瘤釋放 self-antigen 營造 tolerance 環境 |
-| **③ 抗原調變 / 高度胞吞（antigenic modulation）** | 抗體一結合表面蛋白，腫瘤就快速 **endocytosis** 把免疫球蛋白吃掉 → **NK 還沒來、Fc 還沒固定就沒了** → 阻斷 ADCC 與補體固定 |
-| **④ 腫瘤誘導免疫抑制（tumor-induced immunosuppression）** | 分泌 **IDO、TGF-β、IL-10**；表現 PD-L1 接上 T 細胞的 PD-1 → T 細胞「關機」 |
-| **⑤ 腫瘤誘導豁免位置（tumor-induced privileged site）** | 伴隨 **EMT** 與 **fibrosis** 形成 barrier → 免疫細胞無法浸潤 |
+| 機制                                                      | 內容                                                                                                                                                          |
+| --------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **① 低免疫原性（low immunogenicity）**                    | 沒有 **MHC I**（失去 **signal 1**，T 細胞根本看不到 → 老師：「叫鬼細胞」）、沒有 **B7**（失去 **signal 2** → T 細胞 **anergy** 甚至 apoptosis）、沒有黏附分子 |
+| **② 被當成自身（tumor treated as self）**                 | 腫瘤釋放 self-antigen 營造 tolerance 環境                                                                                                                     |
+| **③ 抗原調變 / 高度胞吞（antigenic modulation）**         | 抗體一結合表面蛋白，腫瘤就快速 **endocytosis** 把免疫球蛋白吃掉 → **NK 還沒來、Fc 還沒固定就沒了** → 阻斷 ADCC 與補體固定                                     |
+| **④ 腫瘤誘導免疫抑制（tumor-induced immunosuppression）** | 分泌 **IDO、TGF-β、IL-10**；表現 PD-L1 接上 T 細胞的 PD-1 → T 細胞「關機」                                                                                    |
+| **⑤ 腫瘤誘導豁免位置（tumor-induced privileged site）**   | 伴隨 **EMT** 與 **fibrosis** 形成 barrier → 免疫細胞無法浸潤                                                                                                  |
 
 🎙️ **為什麼腫瘤明明是硬塊、老師卻說癌細胞很軟？** 癌細胞本身 cytoskeleton 一直在變動、非常軟才好 migrate；硬的是它用**組織纖維化**做出來的保護鞘（sheath），而這層纖維化正好擋住免疫細胞浸潤。
 
-### MHC I 流失的實例與對策 ⭐⭐（講義 p.19–20）
+### MHC I 流失的實例與對策 ⭐⭐
 
 - **前列腺癌染色圖**：紫色是細胞核，紅棕色是 MHC class I。大部分癌細胞周圍**完全沒有紅棕色** → 已丟掉 MHC I。
 - 🎙️ **這解釋了為什麼免疫療法後會「先消後復發」**：活化的 T 細胞只殺得掉還留著 MHC I 的那一群，沒 MHC 的留下來 → 復發。關鍵詞是腫瘤的異質性（heterogeneity）。
 - **植入實驗**（nude mice vs normal mice）
 
-| 植入的腫瘤 | normal mice（有 T） | nude mice（無胸腺、無 T） | 解讀 |
-|---|---|---|---|
-| **帶 MHC I** | 先長後消（T 細胞清掉） | **一路長大** | **CTL 需要 MHC I** |
-| **不帶 MHC I** | **長得比較快** | **長得比較慢** | **NK 不需要 MHC I**；無 T 的宿主 NK 反而更強 |
-| 把 MHC I 送回去 | 又回到第一組的情形 | — | 可作為**基因療法**（送 mRNA 讓腫瘤重新表現 MHC I）|
+| 植入的腫瘤      | normal mice（有 T）    | nude mice（無胸腺、無 T） | 解讀                                               |
+| --------------- | ---------------------- | ------------------------- | -------------------------------------------------- |
+| **帶 MHC I**    | 先長後消（T 細胞清掉） | **一路長大**              | **CTL 需要 MHC I**                                 |
+| **不帶 MHC I**  | **長得比較快**         | **長得比較慢**            | **NK 不需要 MHC I**；無 T 的宿主 NK 反而更強       |
+| 把 MHC I 送回去 | 又回到第一組的情形     | —                         | 可作為**基因療法**（送 mRNA 讓腫瘤重新表現 MHC I） |
 
 - **臨床判讀**：**有 MHC 的腫瘤 → 以 T 細胞為主；沒 MHC 的腫瘤 → 以 NK 為主。** 這是精準醫療「先了解腫瘤特性再對症下藥」的基礎。
 
-## 11. IDO 與 Galectin ⭐⭐（講義 p.22–23）
+## 11. IDO 與 Galectin ⭐⭐
 
 ### IDO（indoleamine-pyrrole 2,3-dioxygenase，INDO）
 
@@ -223,52 +224,53 @@
 - 許多癌細胞**異常表達 galectin** → 精準攻擊 T 細胞（誘導凋亡）→ 免疫抑制；也能**穩定 oncogene BCL2** 使其過度表現。
 - ⚠️ **galectin family 同時有 pro-tumor 與 anti-tumor 成員**（放火的跟滅火的都有）；部分可作為 tumor rejection antigen 與藥物標的。
 
-## 12. 腫瘤微環境（TME）⭐⭐⭐（講義 p.25–26）
+## 12. 腫瘤微環境（TME）⭐⭐⭐
 
 **TME = tumor microenvironment**。老師：「這個字一定要記起來，TME 決定了癌化的環境。」浸潤進來的免疫細胞會被 TME 影響而為虎作倀。
 
 ### 免疫抑制性的細胞（考古最愛考）
 
-| 細胞 | 關鍵內容 |
-|---|---|
-| **Treg** | **CD3⁺ CD4⁺ CD25⁺ FOXP3⁺、CD127（IL-7R）⁻**；分泌 IL-10、TGF-β。癌症病人高表達；自體免疫病人低表達 |
-| **MDSC**（myeloid-derived suppressor cell） | 骨髓來源的抑制細胞，概念等同胎盤的 small lymphocytic suppressor cell |
-| **TAM**（tumor-associated macrophage）＝ **M2** | 見下表 |
-| N2 neutrophil | 嗜中性球也分 **N1（抗腫瘤）／N2（促腫瘤）** |
+| 細胞                                            | 關鍵內容                                                                                           |
+| ----------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| **Treg**                                        | **CD3⁺ CD4⁺ CD25⁺ FOXP3⁺、CD127（IL-7R）⁻**；分泌 IL-10、TGF-β。癌症病人高表達；自體免疫病人低表達 |
+| **MDSC**（myeloid-derived suppressor cell）     | 骨髓來源的抑制細胞，概念等同胎盤的 small lymphocytic suppressor cell                               |
+| **TAM**（tumor-associated macrophage）＝ **M2** | 見下表                                                                                             |
+| N2 neutrophil                                   | 嗜中性球也分 **N1（抗腫瘤）／N2（促腫瘤）**                                                        |
 
 - 🎙️ 老師的比喻：毒殺型 T 細胞是**荷槍的霹靂小組**，但 **Treg 就是坐在裡面喝茶的督導**——沒有命令不能攻堅，甚至會下反派命令。「越惡質的腫瘤，越喜歡用自己人打自己人。」
 - 🎙️ Treg 的諾貝爾背景：日本學者（坂口志文）發現缺少這群細胞的小鼠**自發性自體免疫**；美國團隊發現轉錄因子 **FOXP3** 的突變。
 
 ### 巨噬細胞極化（macrophage polarization）⭐⭐
 
-| | **M1（Type 1，抗腫瘤）** | **M2 ＝ TAM（Type 2，促腫瘤）** |
-|---|---|---|
-| 誘導 | **IFN-γ**、LPS、GM-CSF | **IL-10**、IL-4、IL-13、M-CSF、corticosteroid |
-| 分泌 | TNF-α、IL-1、**IL-12、IL-23**、CXCL10、**ROI** | **IL-10**、IL-1ra、IL-1R decoy、CCL17／18／22 |
-| 功能 | 抗菌、**腫瘤抑制**、免疫刺激 | **組織修復與血管新生**、促進腫瘤、下調 M1 與專一性免疫 |
+|      | **M1（Type 1，抗腫瘤）**                       | **M2 ＝ TAM（Type 2，促腫瘤）**                        |
+| ---- | ---------------------------------------------- | ------------------------------------------------------ |
+| 誘導 | **IFN-γ**、LPS、GM-CSF                         | **IL-10**、IL-4、IL-13、M-CSF、corticosteroid          |
+| 分泌 | TNF-α、IL-1、**IL-12、IL-23**、CXCL10、**ROI** | **IL-10**、IL-1ra、IL-1R decoy、CCL17／18／22          |
+| 功能 | 抗菌、**腫瘤抑制**、免疫刺激                   | **組織修復與血管新生**、促進腫瘤、下調 M1 與專一性免疫 |
 
 - TME 中較多 **IL-10、TGF-β** → monocyte 偏向分化成 **M2** → 抑制 M1 與專一性免疫 → 促進腫瘤生長。
 - ⚠️ **M2 本身不是壞東西**：原本的任務是 tissue repair 與 angiogenesis，只是**發生在腫瘤**就變成幫兇。
 - 🎙️ **治療方向：reprogramming**——用 enzyme inhibitor 等手段改造 TME，把 **M2 轉回 M1**。實驗室做法：把癌細胞培養液（含 IL-10）加到 macrophage 上就能做出 M2；加 IFN-γ 則變 M1。
 - 同理：**IDO 有抑制劑、IL-10／TGF-β 有中和抗體、Treg 也有抑制劑**，都可以用來逆轉 TME。
 
-## 13. 免疫檢查點（Immune Checkpoint）⭐⭐⭐（講義 p.27–30）
+## 13. 免疫檢查點（Immune Checkpoint）⭐⭐⭐
 
 **定義**：T 細胞活化的 signal 1 = TCR、signal 2 = 共刺激／共抑制、signal 3 = cytokine。把 signal 2 統稱為 checkpoint——檢查「要不要活化」。活化訊號 > 抑制訊號就活化，反之則否。
 
 **沒有 B7 的腫瘤**（p.27，Janeway 16-18）：即使腫瘤帶著 MHC I 和 tumor rejection antigen，只要不表現 B7，CD28 就空著 → signal 2 傳不出去 → T 細胞 anergy 甚至 apoptosis → 小鼠仍然死掉。把 **B7 基因送回腫瘤細胞**，腫瘤就長不出來了。
+
 > 這正是考古題「把什麼基因 transfect 進腫瘤細胞可刺激抗腫瘤免疫」的答案：**B7 與 GM-CSF**。
 
 ### 兩個主角 ⭐⭐⭐
 
-| | **CTLA-4（CD152）** | **PD-1（CD279）** |
-|---|---|---|
-| 發現者 | **James P. Allison**（MD Anderson） | **本庶佑 Tasuku Honjo**（京都大學） |
-| 配體 | **B7（CD80／CD86）**，與 CD28 搶同一個位置，親和力高 >20 倍 | **PD-L1**（APC、腫瘤、發炎組織）、PD-L2 |
-| naïve T 上 | 不表現 | **不表現**（要抗原刺激後才快速上升） |
-| 作用時機 | 活化**早期**、淋巴結 **priming**；Treg 大量表現 | 作用期（effector）、周邊組織／腫瘤旁 |
-| 結果 | 搶走 B7 → **anergy** | 傳遞抑制訊號 → **activation-induced cell death**、exhaustion |
-| 藥物 | anti-CTLA-4：**ipilimumab（Yervoy）** | anti-PD-1：**pembrolizumab（Keytruda）、nivolumab（Opdivo）**；anti-PD-L1：atezolizumab |
+|            | **CTLA-4（CD152）**                                         | **PD-1（CD279）**                                                                       |
+| ---------- | ----------------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| 發現者     | **James P. Allison**（MD Anderson）                         | **本庶佑 Tasuku Honjo**（京都大學）                                                     |
+| 配體       | **B7（CD80／CD86）**，與 CD28 搶同一個位置，親和力高 >20 倍 | **PD-L1**（APC、腫瘤、發炎組織）、PD-L2                                                 |
+| naïve T 上 | 不表現                                                      | **不表現**（要抗原刺激後才快速上升）                                                    |
+| 作用時機   | 活化**早期**、淋巴結 **priming**；Treg 大量表現             | 作用期（effector）、周邊組織／腫瘤旁                                                    |
+| 結果       | 搶走 B7 → **anergy**                                        | 傳遞抑制訊號 → **activation-induced cell death**、exhaustion                            |
+| 藥物       | anti-CTLA-4：**ipilimumab（Yervoy）**                       | anti-PD-1：**pembrolizumab（Keytruda）、nivolumab（Opdivo）**；anti-PD-L1：atezolizumab |
 
 - **PD-1 的字面意義**：programmed death-1，**effector T 做完事就該死**，PD-L1 就是來驅動它死的。
 - **腫瘤的利用方式**：腫瘤**高度表現 PD-L1** → 抑制活化的 T 細胞 → 免疫脫逃。
@@ -277,16 +279,16 @@
 - **2018 諾貝爾生理醫學獎**；兩人在得諾貝爾之前先拿了台灣的唐獎（Tang Prize）生技醫藥獎。🎙️ 老師：「唐獎現在是諾貝爾生理醫學獎的前哨站。」
 - **副作用**：煞車放掉 → **自體免疫**（irAE）。老師：怎麼解決這個副作用，可能是新療法的啟發點。
 
-### 共刺激 vs 共抑制分子總表（p.29） ⭐
+### 共刺激 vs 共抑制分子總表⭐
 
-| | **共刺激（co-stimulatory，油門）** | **共抑制（co-inhibitory，煞車）** |
-|---|---|---|
-| 分子 | **CD28、OX40、GITR、CD137（4-1BB）、CD27** | **CTLA-4、PD-1、TIM-3、VISTA** |
-| 抗腫瘤要用的抗體 | **Agonistic antibody（刺激型）** | **Blocking／neutralizing antibody（中和型）** |
+|                  | **共刺激（co-stimulatory，油門）**         | **共抑制（co-inhibitory，煞車）**             |
+| ---------------- | ------------------------------------------ | --------------------------------------------- |
+| 分子             | **CD28、OX40、GITR、CD137（4-1BB）、CD27** | **CTLA-4、PD-1、TIM-3、VISTA**                |
+| 抗腫瘤要用的抗體 | **Agonistic antibody（刺激型）**           | **Blocking／neutralizing antibody（中和型）** |
 
 - **方向要跟著疾病換**：目標是**抗腫瘤 → 活化 T**（刺激共刺激因子 ＋ 中和共抑制因子）；目標是**自體免疫或抑制移植排斥 → 抑制 T**（整組反過來用）。這張圖「有很大很大的商機」。
 
-### 免疫療法的限制 ⭐⭐（p.30）
+### 免疫療法的限制 ⭐⭐
 
 - **整體只有約 20%（五分之一）的病人有效**。老師：「再多的飛彈天空飛，壞蛋只要躲得好好的，打哪裡都沒有用。」
 - Allison 發表在 Cell 的 anti-CTLA-4 資料：**約三分之二是 non-responder**。基因定序發現 responder 與 non-responder 的差別在 IFN-γ pathway 基因的表現——non-responder 的 IFN-γ 路徑基因低表現，負向抑制基因反而上調。
@@ -294,36 +296,36 @@
 
 <div data-fig="checkpoint-blockade"></div>
 
-## 14. IFN-γ 的抗癌角色 ⭐⭐⭐（講義 p.33–34）
+## 14. IFN-γ 的抗癌角色 ⭐⭐⭐
 
 - **Type II interferon（又稱 immune interferon）**；對照 Type I = IFN-α（所有有核細胞）／IFN-β（偏好 fibroblast），Type III 存在於某些反芻動物。
 - **由誰分泌** ：**活化的 T 細胞（Th1）、NK、NKT、dendritic cell**；作用於帶 **IFNGR** 的細胞。
 - **三大功能**：
 
-| 類別 | 內容 |
-|---|---|
+| 類別                 | 內容                                                                                 |
+| -------------------- | ------------------------------------------------------------------------------------ |
 | **Immunomodulation** | **Macrophage-activating factor**（monocyte → M1）、增加抗原呈現與 MHC、促進 Th1 分化 |
-| **Antimicrobial** | 抑制病毒複製、**autophagy 殺微生物**（結核、沙門氏菌） |
-| **Anticancer** | **抑制腫瘤生長、促進 apoptosis、增加 MHC、抑制移動、增加藥物敏感性** |
+| **Antimicrobial**    | 抑制病毒複製、**autophagy 殺微生物**（結核、沙門氏菌）                               |
+| **Anticancer**       | **抑制腫瘤生長、促進 apoptosis、增加 MHC、抑制移動、增加藥物敏感性**                 |
 
 - ⚠️ **IFN-γ 不是直接毒殺** ⭐：它的角色是**對 priming 中的癌細胞／感染細胞「鋪路」**——上調大量死亡相關基因（蛋白質多半以 **proform** 存在），等真正的執行者（perforin／granzyme B、FasL）下令才動手。老師：「要先鋪好型態，才有辦法砍頭。」
 - 文獻指出 IFN-γ 可誘導**兩三百種**基因。抗癌機轉是上調 IRF1、Fas/FasL、p53（講義 p.34）。
 - **基因剔除實驗** ：**IFN-γ knockout 小鼠與 perforin knockout 小鼠都會自發性長出腫瘤** → 兩者都是抗癌不可或缺的角色。
 - 🎙️ **為什麼臨床不直接用 IFN-γ 治腫瘤**：它會活化全身免疫系統造成迅速高燒，太難控制；真要用也是局部給藥。
 
-## 15. 癌症免疫雷達圖（Cancer immunogram）⭐（講義 p.35，Science 2016）
+## 15. 癌症免疫雷達圖（Cancer immunogram）⭐
 
 做精準免疫療法前，先測病人的免疫狀態，再決定用什麼藥。七個軸：
 
-| 軸 | 檢測什麼 |
-|---|---|
-| **Tumor foreignness** | 基因定序看突變負荷（單一型 or 複雜型） |
-| **General immune status** | 抽血看**淋巴球數量** |
-| **Immune cell infiltration** | T 細胞有沒有浸潤進腫瘤 → **hot tumor（有浸潤、PD-L1 多）vs cold tumor（無浸潤）** |
-| **Absence of checkpoint** | **有沒有 PD-L1**（沒有靶就別給藥） |
-| **Absence of soluble inhibitors** | **IL-6、CRP** 等發炎指標 |
-| **Absence of inhibitory tumor metabolism** | **LDH、glucose** → 腫瘤處於高度增殖還是 silence |
-| **Tumor sensitivity to immune effectors** | **MHC 表現**與 IFN-γ 敏感性 |
+| 軸                                         | 檢測什麼                                                                          |
+| ------------------------------------------ | --------------------------------------------------------------------------------- |
+| **Tumor foreignness**                      | 基因定序看突變負荷（單一型 or 複雜型）                                            |
+| **General immune status**                  | 抽血看**淋巴球數量**                                                              |
+| **Immune cell infiltration**               | T 細胞有沒有浸潤進腫瘤 → **hot tumor（有浸潤、PD-L1 多）vs cold tumor（無浸潤）** |
+| **Absence of checkpoint**                  | **有沒有 PD-L1**（沒有靶就別給藥）                                                |
+| **Absence of soluble inhibitors**          | **IL-6、CRP** 等發炎指標                                                          |
+| **Absence of inhibitory tumor metabolism** | **LDH、glucose** → 腫瘤處於高度增殖還是 silence                                   |
+| **Tumor sensitivity to immune effectors**  | **MHC 表現**與 IFN-γ 敏感性                                                       |
 
 - 🎙️ **台灣的實務**：衛福部要求打 anti-PD-1／PD-L1 前**先做 biopsy 做免疫病理染色**，確認有 PD-L1 表現才給健保給付，否則自費。（原本一療程約 25 萬）
 - 🎙️ 另一個重點是**兵要在**：化療本身會把淋巴系統殺掉，所以「治療無效的病人多，是因為免疫力已經不全了」→ **確診腫瘤後應越早介入免疫療法**。
@@ -343,39 +345,39 @@
 
 ## 📑 講義重點（39 頁，逐頁對照）
 
-| 頁 | 內容 |
-|---|---|
-| 1 | 標題 **Tumor (+/−) Immunology** |
-| **2** | **Immune tolerance in pregnancy**：胎盤九大機制（trophoblast 無 MHC I／II 但有 **HLA-G**、anti-A/B IgM、**IDO**、neurokinin B、Treg/IL-10、small lymphocytic suppressor、syncytium、EFDS） |
-| **3–4** | 16-13 小鼠移植瘤實驗（**memory + specificity**）；Fig 16.17 點突變產生 new peptide / new epitope |
-| **5–6** | 16-15 **Table 16.16 腫瘤抗原總表**（CDK4、β-catenin、caspase 8、MAGE/NY-ESO-1、**tyrosinase**、**HER-2/neu**、MUC-1、GP100/TRP2、**HPV E6/E7**） |
-| 7 | Table 16.19 依**腫瘤組織來源**分類的抗原（CD20、CEA、CA-125、EGFR、VEGF、FAP-α…） |
-| **8** | 16-16 **Fig 16.18 單株抗體三種打法**：裸抗體（NK CD16 → ADCC）／接 toxin／接 radionuclide |
-| 9–10 | **Table 16.7 臨床單株抗體清單**（rituximab、OKT3、infliximab、tocilizumab、omalizumab、ipilimumab…） |
-| **11** | **2011 諾貝爾**：Beutler、Hoffmann（innate／PRR）＋ Steinman（dendritic cell） |
-| 12 | **DC vaccination** 實驗室製程（monocyte → DC → 教育抗原 → 回輸） |
-| **13** | **CAR 構造與 1G／2G／3G**：scFv → CD3ζ → ＋CD28 → ＋4-1BB、OX40（TRAF2） |
-| 14 | **Hallmarks of Cancer: The Next Generation**（Cell 144, 2011，Hanahan & Weinberg）八大特徵 |
-| 15 | **Cancer Discov. 2022** 四個新增：senescent cells、phenotypic plasticity、epigenetic reprogramming、polymorphic microbiomes |
-| **16** | **Fig 16.12 3E**：elimination → equilibrium → escape |
-| **17 / 21 / 24 / 36** | **同一張 Immunity 2004 大圖**（Burnet & Thomas 1957）反覆出現當地圖：左半是致癌因子 → p53/Rb↓、Ras↑ → transformed；右半是 3E，殺手武器 **IFN-γ／perforin／TRAIL** |
-| 18 | 16-14 腫瘤被 **edited** 的各種脫逃方式（低免疫原性、抗原調變、免疫抑制、privileged site） |
-| **19** | **前列腺癌 MHC I 染色**：紫＝細胞核，紅棕＝MHC I，癌細胞周圍無紅棕 |
-| **20** | 失去全部 MHC I 的腫瘤**更容易被 NK 殺死**（nude vs normal mice 生長曲線） |
-| 22 | **IDO**：L-tryptophan → N-formylkynurenine（J Clin Invest 2007） |
-| 23 | **Galectins** as modulators of tumour progression（Nat Rev Cancer 2005） |
-| 25 | Nature 2011 Fig 1 **抗腫瘤免疫的產生與調控**（DC→淋巴結→T 浸潤殺腫瘤；PD-1／PD-L1、Treg 造成 immunosuppression） |
-| **26** | **Polarization of macrophage function**：M1 vs M2 完整對照（Solinas, J Leukoc Biol 2009） |
-| **27** | 16-18 **Checkpoint blockade**；沒有 B7 的腫瘤 → T 細胞不活化 |
-| 28 | **唐獎**頒給 Allison 與 Honjo |
-| **29** | Immune checkpoint therapy：**共刺激 vs 共抑制分子總表**＋agonistic／blocking antibody |
-| **30** | **Limitations of Immune Therapy**：PD-L1 +/−，只有約 20% 有效 |
-| 31–32 | **Escape from IFN-γ immunosurveillance**（Allison 的 responder／non-responder 基因表現） |
-| **33** | **Type II Immune IFN-γ**：來源與三大功能（immunomodulation／antimicrobial／anticancer） |
-| **34** | **Anticancer IFN-γ**：perforin KO 與 IFN-γ KO 小鼠都自發長瘤；IFN-γ 透過 IRF1、Fas/FasL、p53 抗癌 |
-| 35 | **Cancer Immunogram**（Science 2016）七軸雷達圖 |
-| 37–38 | IFN-γ 的 **JAK/STAT** 訊號與 **SOCS1/3、SHP2** 負回饋　← **老師明說不考** |
-| 39 | 總結：Concurrently reversing IFN-γ signaling is crucial for cancer |
+| 頁                    | 內容                                                                                                                                                                                       |
+| --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| 1                     | 標題 **Tumor (+/−) Immunology**                                                                                                                                                            |
+| **2**                 | **Immune tolerance in pregnancy**：胎盤九大機制（trophoblast 無 MHC I／II 但有 **HLA-G**、anti-A/B IgM、**IDO**、neurokinin B、Treg/IL-10、small lymphocytic suppressor、syncytium、EFDS） |
+| **3–4**               | 16-13 小鼠移植瘤實驗（**memory + specificity**）；Fig 16.17 點突變產生 new peptide / new epitope                                                                                           |
+| **5–6**               | 16-15 **Table 16.16 腫瘤抗原總表**（CDK4、β-catenin、caspase 8、MAGE/NY-ESO-1、**tyrosinase**、**HER-2/neu**、MUC-1、GP100/TRP2、**HPV E6/E7**）                                           |
+| 7                     | Table 16.19 依**腫瘤組織來源**分類的抗原（CD20、CEA、CA-125、EGFR、VEGF、FAP-α…）                                                                                                          |
+| **8**                 | 16-16 **Fig 16.18 單株抗體三種打法**：裸抗體（NK CD16 → ADCC）／接 toxin／接 radionuclide                                                                                                  |
+| 9–10                  | **Table 16.7 臨床單株抗體清單**（rituximab、OKT3、infliximab、tocilizumab、omalizumab、ipilimumab…）                                                                                       |
+| **11**                | **2011 諾貝爾**：Beutler、Hoffmann（innate／PRR）＋ Steinman（dendritic cell）                                                                                                             |
+| 12                    | **DC vaccination** 實驗室製程（monocyte → DC → 教育抗原 → 回輸）                                                                                                                           |
+| **13**                | **CAR 構造與 1G／2G／3G**：scFv → CD3ζ → ＋CD28 → ＋4-1BB、OX40（TRAF2）                                                                                                                   |
+| 14                    | **Hallmarks of Cancer: The Next Generation**（Cell 144, 2011，Hanahan & Weinberg）八大特徵                                                                                                 |
+| 15                    | **Cancer Discov. 2022** 四個新增：senescent cells、phenotypic plasticity、epigenetic reprogramming、polymorphic microbiomes                                                                |
+| **16**                | **Fig 16.12 3E**：elimination → equilibrium → escape                                                                                                                                       |
+| **17 / 21 / 24 / 36** | **同一張 Immunity 2004 大圖**（Burnet & Thomas 1957）反覆出現當地圖：左半是致癌因子 → p53/Rb↓、Ras↑ → transformed；右半是 3E，殺手武器 **IFN-γ／perforin／TRAIL**                          |
+| 18                    | 16-14 腫瘤被 **edited** 的各種脫逃方式（低免疫原性、抗原調變、免疫抑制、privileged site）                                                                                                  |
+| **19**                | **前列腺癌 MHC I 染色**：紫＝細胞核，紅棕＝MHC I，癌細胞周圍無紅棕                                                                                                                         |
+| **20**                | 失去全部 MHC I 的腫瘤**更容易被 NK 殺死**（nude vs normal mice 生長曲線）                                                                                                                  |
+| 22                    | **IDO**：L-tryptophan → N-formylkynurenine（J Clin Invest 2007）                                                                                                                           |
+| 23                    | **Galectins** as modulators of tumour progression（Nat Rev Cancer 2005）                                                                                                                   |
+| 25                    | Nature 2011 Fig 1 **抗腫瘤免疫的產生與調控**（DC→淋巴結→T 浸潤殺腫瘤；PD-1／PD-L1、Treg 造成 immunosuppression）                                                                           |
+| **26**                | **Polarization of macrophage function**：M1 vs M2 完整對照（Solinas, J Leukoc Biol 2009）                                                                                                  |
+| **27**                | 16-18 **Checkpoint blockade**；沒有 B7 的腫瘤 → T 細胞不活化                                                                                                                               |
+| 28                    | **唐獎**頒給 Allison 與 Honjo                                                                                                                                                              |
+| **29**                | Immune checkpoint therapy：**共刺激 vs 共抑制分子總表**＋agonistic／blocking antibody                                                                                                      |
+| **30**                | **Limitations of Immune Therapy**：PD-L1 +/−，只有約 20% 有效                                                                                                                              |
+| 31–32                 | **Escape from IFN-γ immunosurveillance**（Allison 的 responder／non-responder 基因表現）                                                                                                   |
+| **33**                | **Type II Immune IFN-γ**：來源與三大功能（immunomodulation／antimicrobial／anticancer）                                                                                                    |
+| **34**                | **Anticancer IFN-γ**：perforin KO 與 IFN-γ KO 小鼠都自發長瘤；IFN-γ 透過 IRF1、Fas/FasL、p53 抗癌                                                                                          |
+| 35                    | **Cancer Immunogram**（Science 2016）七軸雷達圖                                                                                                                                            |
+| 37–38                 | IFN-γ 的 **JAK/STAT** 訊號與 **SOCS1/3、SHP2** 負回饋　← **老師明說不考**                                                                                                                  |
+| 39                    | 總結：Concurrently reversing IFN-γ signaling is crucial for cancer                                                                                                                         |
 
 ## 🎙️ 上課錄影重點（林秋烽，12/16）
 
@@ -424,28 +426,28 @@
 ## 📝 出題模式
 
 - 林秋烽老師的題目**幾乎都是英文、選項固定五個（A–E），而且大量使用 "All of the above"／"None of the above"**。看到這種格式先想「是不是全都對」。
-- 題幹常直接抄投影片標題句，例如 *"Cancer cells edit immunity to make microenvironment for tumorigenesis. Please answer which strategy is used for facilitating immune editing"*——**同一句題幹在 113 與 108 期末各出現過，只有選項換掉**。
+- 題幹常直接抄投影片標題句，例如 _"Cancer cells edit immunity to make microenvironment for tumorigenesis. Please answer which strategy is used for facilitating immune editing"_——**同一句題幹在 113 與 108 期末各出現過，只有選項換掉**。
 - 共筆特別註明「**國考題每年這邊都會出至少兩題**」，所以百十二 W15-2 末尾那 13 題國考題值得整套看過。
 - 本章也常被拆到其他章節出題（先天免疫的 NK vs CTL、T 細胞發育的 signal 2、移植免疫的 belatacept）。
 
 ## ⚠️ 陷阱整理
 
-| ✗ 錯誤敘述 | ✓ 正確 |
-|---|---|
-| 腫瘤細胞累積突變後會**表現 CTLA-4** 抑制 T 細胞 | CTLA-4 在 **T 細胞／Treg** 上；腫瘤表現的是 **PD-L1** |
-| anti-CTLA-4／anti-PD-1 是**活化劑** | 是 **blockade（解除煞車）**，讓 T 細胞 reactivate |
-| CAR-T 是取**健康人**的 T 細胞改造後打回病人 | 是取**病人自己**的 T 細胞（autologous） |
-| CTLA-4 是 CAR 的組成之一 | CAR = **scFv ＋ 4-1BB/CD28 ＋ CD3ζ**；CTLA-4 是 checkpoint |
-| Tumor immunoediting 會**促進 T 細胞毒殺、使腫瘤縮小** | immunoediting 的結果是**腫瘤脫逃**；會導致突變、抗原消失、細胞特性改變 |
-| NK 細胞**有抗原特異性** | **沒有**（靠活化／抑制受體的平衡）；CTL 才有 |
-| 腫瘤靠**提高 MHC I／增強體液免疫**來逃脫 | 靠**降低 MHC I**（並下調 TAP、LMP2/7、tapasin） |
-| **IFN-γ 直接毒殺腫瘤細胞** | IFN-γ 是**鋪路（priming）**，上調 IRF1／Fas-FasL／p53；直接毒殺靠 perforin、granzyme、FasL |
-| Treg **過度活化**造成自體免疫 | 是 Treg **功能不足**（FOXP3 突變 → IPEX）；癌症病人反而 Treg 高 |
-| Treg 都在周邊分化而成 | 有 **thymus 來的 nTreg** 與周邊誘導的 iTreg 兩種 |
-| 第二訊號是 CTLA-4 | 第二訊號是 **CD28–B7**；CTLA-4 也接 B7 但傳抑制訊號 |
-| IDO 只出現在腫瘤 | 最早在 **APC（DC）**上發現，屬正常免疫恆定；胎盤也有；腫瘤是偷來用 |
-| Galectin 全都促癌 | 有 **pro-tumor 也有 anti-tumor** 成員 |
-| M2 macrophage 本質上是壞的 | 本來負責 **tissue repair／angiogenesis**，只是發生在腫瘤就成幫兇 |
+| ✗ 錯誤敘述                                            | ✓ 正確                                                                                     |
+| ----------------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| 腫瘤細胞累積突變後會**表現 CTLA-4** 抑制 T 細胞       | CTLA-4 在 **T 細胞／Treg** 上；腫瘤表現的是 **PD-L1**                                      |
+| anti-CTLA-4／anti-PD-1 是**活化劑**                   | 是 **blockade（解除煞車）**，讓 T 細胞 reactivate                                          |
+| CAR-T 是取**健康人**的 T 細胞改造後打回病人           | 是取**病人自己**的 T 細胞（autologous）                                                    |
+| CTLA-4 是 CAR 的組成之一                              | CAR = **scFv ＋ 4-1BB/CD28 ＋ CD3ζ**；CTLA-4 是 checkpoint                                 |
+| Tumor immunoediting 會**促進 T 細胞毒殺、使腫瘤縮小** | immunoediting 的結果是**腫瘤脫逃**；會導致突變、抗原消失、細胞特性改變                     |
+| NK 細胞**有抗原特異性**                               | **沒有**（靠活化／抑制受體的平衡）；CTL 才有                                               |
+| 腫瘤靠**提高 MHC I／增強體液免疫**來逃脫              | 靠**降低 MHC I**（並下調 TAP、LMP2/7、tapasin）                                            |
+| **IFN-γ 直接毒殺腫瘤細胞**                            | IFN-γ 是**鋪路（priming）**，上調 IRF1／Fas-FasL／p53；直接毒殺靠 perforin、granzyme、FasL |
+| Treg **過度活化**造成自體免疫                         | 是 Treg **功能不足**（FOXP3 突變 → IPEX）；癌症病人反而 Treg 高                            |
+| Treg 都在周邊分化而成                                 | 有 **thymus 來的 nTreg** 與周邊誘導的 iTreg 兩種                                           |
+| 第二訊號是 CTLA-4                                     | 第二訊號是 **CD28–B7**；CTLA-4 也接 B7 但傳抑制訊號                                        |
+| IDO 只出現在腫瘤                                      | 最早在 **APC（DC）**上發現，屬正常免疫恆定；胎盤也有；腫瘤是偷來用                         |
+| Galectin 全都促癌                                     | 有 **pro-tumor 也有 anti-tumor** 成員                                                      |
+| M2 macrophage 本質上是壞的                            | 本來負責 **tissue repair／angiogenesis**，只是發生在腫瘤就成幫兇                           |
 
 ## 百十二共筆對照
 
