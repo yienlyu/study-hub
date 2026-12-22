@@ -2191,7 +2191,7 @@
       }
     ],
     "answer": ["E"],
-    "explain": "🔥🔥 🎙️ **老師上課直接預告這個題型**：**「搞不好期末就會出一題 ——『請問下面哪一種 toxin 不是 AB toxin』，我就把這個表格隨便抓三隻出來，再配合另外一隻不是 AB toxin 的。」**\n\n**A-B toxin 的結構**：**Subunit A ＝ 毒性（有酵素活性）**；**Subunit B ＝ 負責與目標細胞結合**。\n\n(A)–(D) 都在 A-B toxin 總表裡：\n\n| 毒素 | 菌 | 機制 |\n|---|---|---|\n| **Diphtheria toxin** | _C. diphtheriae_ | **阻斷 EF-2** |\n| **Cholera toxin** | _V. cholerae_ | **cAMP ↑ → 水瀉** |\n| **Botulinum toxin** | _C. botulinum_ | **ACh ↓ → 弛緩性麻痺** |\n| **Tetanospasmin** | _C. tetani_ | **GABA ↓、ACh ↑ → 痙攣** |\n\n(E) ⚠️ **_C. difficile_ 的 toxin A 與 toxin B 是「兩個獨立的毒素」，不是一個 A-B toxin 的兩個次單元** —— 這正是老師反覆提醒的陷阱。\n\n💡 其他常考的 A-B toxin：**anthrax toxin（LF／EF＋PA）、pertussis toxin、LT（ETEC）、Pseudomonas exotoxin A、Shiga toxin、Shiga-like toxin**。\n\n📍 clostridium-anaerobes 章 §9 🔥 A-B toxin 總整理（老師說期末會考）。",
+    "explain": "老師上課說搞不好期末就會出一題：請問下面哪一種 toxin 不是 AB toxin，把表格隨便抓三隻出來，再配合另外一隻不是 AB toxin**\n\n**A-B toxin 的結構**：**Subunit A ＝ 毒性（有酵素活性）**；**Subunit B ＝ 負責與目標細胞結合**。\n\n(A)–(D) 都在 A-B toxin 總表裡：\n\n| 毒素 | 菌 | 機制 |\n|---|---|---|\n| **Diphtheria toxin** | _C. diphtheriae_ | **阻斷 EF-2** |\n| **Cholera toxin** | _V. cholerae_ | **cAMP ↑ → 水瀉** |\n| **Botulinum toxin** | _C. botulinum_ | **ACh ↓ → 弛緩性麻痺** |\n| **Tetanospasmin** | _C. tetani_ | **GABA ↓、ACh ↑ → 痙攣** |\n\n(E) ⚠️ **_C. difficile_ 的 toxin A 與 toxin B 是「兩個獨立的毒素」，不是一個 A-B toxin 的兩個次單元** —— 這正是老師反覆提醒的陷阱。\n\n💡 其他常考的 A-B toxin：**anthrax toxin（LF／EF＋PA）、pertussis toxin、LT（ETEC）、Pseudomonas exotoxin A、Shiga toxin、Shiga-like toxin**。\n\n📍 clostridium-anaerobes 章 §9 🔥 A-B toxin 總整理（老師說期末會考）。",
     "topics": ["A-B toxin", "毒素總整理"],
     "pattern": "選錯誤／否定題"
   },
