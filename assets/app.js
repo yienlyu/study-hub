@@ -152,7 +152,11 @@
     }
     return out + fmt(t.slice(last));
   };
-  const optTxt = (t) => withMath(String(t ?? ""), escHtml);
+  // 選項只轉 _斜體_（學名）；不轉 * 與 **，避免程式碼選項（b*5、DRB1*0301）被誤判
+  const optTxt = (t) =>
+    withMath(String(t ?? ""), (x) =>
+      escHtml(x).replace(/(^|[^\w])_(?![\s_])([^_\n]+?)(?<!\s)_(?!\w)/g, "$1<em>$2</em>"),
+    );
   const rich = (s) => {
     const esc = (t) => withMath(t, (x) => inlineMd(escHtml(x)));
     const isRow = (l) => l.trim().startsWith("|");
