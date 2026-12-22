@@ -4239,7 +4239,7 @@
       }
     ],
     "answer": ["C"],
-    "explain": "（113 考古組詳解）\nYaws：熱帶肉芽腫，由 Treponema pertenue（Treponema pallidum 的亞種）所導致，但是是透過直接皮膚接觸傳染，為非性行為傳染（non-venereal infection）",
+    "explain": "（113 考古）**答案 C。** 梅毒和雅司病（yaws，熱帶肉芽腫）是**同一種螺旋體的不同亞種**：梅毒＝*T. pallidum* subsp. **pallidum**，雅司病＝subsp. **pertenue**。真正的差別是**傳染途徑**：梅毒經**性行為**（及垂直）傳染；雅司病經**直接皮膚接觸**傳染（非性病），好發於熱帶地區兒童，生殖器病灶少見。\n\n| 選項 | 能否區分 | 原因 |\n|---|---|---|\n| A 由螺旋體造成 | ✗ | 兩者都是 *T. pallidum* 的亞種 |\n| B 有一、二、三期 | ✗ | 雅司病也分早期與晚期（晚期破壞骨頭、皮膚） |\n| **C 經性行為傳染** | ✓ | 雅司病靠皮膚接觸 |\n| D 用抗生素治療 | ✗ | 都用 **penicillin**；雅司病 WHO 首選單次口服 **azithromycin** |\n| E 慢性、逐漸進展 | ✗ | 兩者都是 |\n\n相關考點：**梅毒血清學（VDRL／RPR、treponemal test）分不出兩者**，雅司病患者也會陽性。地方性密螺旋體病三種都非性傳染：yaws（*pertenue*）、bejel（*endemicum*）、pinta（*T. carateum*）。📍 spiro-myco 章。",
     "topics": ["Treponema & Mycoplasma & Rickettsia & Chlamydia"],
     "pattern": "選正確／單一概念題"
   },
@@ -7355,9 +7355,12 @@
       }
     ],
     "answer": ["D"],
-    "explain": "（113 考古組詳解，108 期末考古）\nL form 細菌複製方法如右圖。",
+    "explain": "（108 期末考古）**答案 D（選錯誤的）。** **L form 細菌可以複製**。它沒有細胞壁和細胞骨架，無法正常二分裂（binary fission），改用三種不正常的方式分裂，產生**大小不一**的子細胞：\n\n- **Blebbing（出芽）**：表面冒出小泡，脫落成子細胞。\n- **Tubulation（管狀延伸）**：拉出細管，再斷成小泡。\n- **Vesiculation（內部小泡）**：細胞內形成小泡，母細胞破裂後釋出。\n\n| 選項 | 對錯 | 說明 |\n|---|---|---|\n| A L form 沒有細胞壁（肽聚醣） | ✓ | L form＝正常細菌在特殊環境下缺乏細胞壁（CWD）的**型態**，不是一種菌 |\n| B 黴漿菌的細胞膜含固醇 | ✓ | 黴漿菌有 sterol；**L form 沒有** |\n| C 兩者都抗 β-lactam | ✓ | 都沒有肽聚醣，β-lactam 沒有作用目標 |\n| **D L form 無法複製** | **✗** | 可以複製，只是方式不正常 |\n\n延伸：**unstable L form** 在有無細胞壁之間切換，可以**變回有細胞壁**；黴漿菌天生沒有細胞壁，變不回來。老師說 L form「純粹因為是國考題才教」。📍 spiro-myco 章 §5.2。\n\n示意圖：按下方「看觀念圖」。",
     "topics": ["108 期末考古"],
-    "pattern": "選正確／單一概念題"
+    "pattern": "選正確／單一概念題",
+    "figs": [
+      "lform-division"
+    ]
   },
   {
     "id": "k108f-27",

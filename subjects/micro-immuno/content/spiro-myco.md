@@ -223,6 +223,9 @@
 
 - **指正常細菌在特殊環境下沒有細胞壁（cell wall-deficient, CWD）的現象** —— 🔥 **是細菌的一種「型態」，不是細菌的「種類」**。
 - **大多數細菌靠二分裂（binary fission）分裂，需要細胞壁與細胞骨架**；**L form 沒有這兩種結構**，因此產生**不正常分裂：blebbing、tubulation、vesiculation**，產生的細胞**有大有小**。
+
+<div data-fig="lform-division"></div>
+
 - **兩種分類方式**
   - **Unstable L-form（在有無細胞壁間切換）／Stable L-form（一直沒有細胞壁）**；
   - **Natural（天然產生）／Artificial（實驗室抑制肽聚醣後形成）**。

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 430" role="img" aria-label="L form 細菌的分裂方式。正常細菌有細胞壁，靠二分裂；失去細胞壁後先變成圓球，再長大變形成不規則形，接著用三種不正常的方式產生大小不一的子細胞：blebbing 出芽，從表面冒出小泡；tubulation 管狀延伸，拉出細管再斷成小泡；vesiculation 內部形成小泡，母細胞破裂後釋出。L form 可以複製，unstable 型還能變回有細胞壁。">
+<defs><marker id="lformd-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="lformd-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="lformd-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="lformd-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="lformd-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">L form 細菌怎麼複製：沒有細胞壁 → 不正常分裂，子細胞大小不一</text>
+<rect x="24" y="168" width="96" height="48" rx="24" class="bw" style="stroke-width:3"/>
+<rect x="32" y="176" width="80" height="32" rx="16" class="bv"/>
+<text x="72" y="240" text-anchor="middle" class="tb" style="font-size:12.5px;">正常細菌</text>
+<text x="72" y="256" text-anchor="middle" class="ts" style="font-size:11px;">黃框＝細胞壁 → 二分裂</text>
+<path d="M128 192 L168 192" class="ln" marker-end="url(#lformd-fk)"/>
+<text x="148" y="176" text-anchor="middle" class="ts">失去細胞壁</text>
+<circle cx="200" cy="192" r="26" class="bv"/>
+<text x="200" y="240" text-anchor="middle" class="tb" style="font-size:12.5px;">圓球</text>
+<text x="200" y="256" text-anchor="middle" class="ts" style="font-size:11px;">對滲透壓敏感</text>
+<path d="M232 192 L272 192" class="ln" marker-end="url(#lformd-fk)"/>
+<text x="252" y="176" text-anchor="middle" class="ts">長大、變形</text>
+<path d="M344.0 192.0 L348.1 196.7 L348.4 201.7 L344.7 205.6 L339.7 208.0 L335.8 210.2 L333.2 213.2 L330.8 216.6 L328.0 219.7 L324.6 222.5 L320.8 224.9 L316.4 225.7 L312.0 224.0 L308.3 220.3 L305.2 217.5 L301.4 217.5 L296.0 219.7 L289.8 220.9 L285.4 218.6 L283.9 213.6 L284.3 208.0 L284.3 203.5 L283.1 199.8 L281.3 196.0 L280.0 192.0 L279.2 187.7 L279.1 183.2 L280.6 179.0 L284.3 176.0 L289.3 174.6 L293.4 173.4 L295.2 170.1 L296.0 164.3 L298.1 158.4 L302.3 155.6 L307.4 156.9 L312.0 160.0 L315.9 162.3 L319.8 163.1 L323.8 163.4 L328.0 164.3 L332.1 165.8 L336.1 167.9 L339.0 171.3 L339.7 176.0 L338.4 181.1 L337.5 185.2 L339.4 188.4 Z" class="bv"/>
+<text x="312" y="240" text-anchor="middle" class="tb" style="font-size:12.5px;">不規則形</text>
+<path d="M352 192 L420 84" class="ln" marker-end="url(#lformd-fk)"/>
+<path d="M352 192 L420 192" class="ln" marker-end="url(#lformd-fk)"/>
+<path d="M352 192 L420 300" class="ln" marker-end="url(#lformd-fk)"/>
+<path d="M496.5 84.0 L496.6 88.6 L492.4 92.1 L487.6 94.6 L485.2 97.4 L484.6 101.3 L483.5 105.5 L480.9 108.7 L477.5 110.8 L473.6 111.9 L469.5 111.9 L465.6 111.4 L462.0 112.2 L457.9 115.1 L453.1 117.4 L448.9 115.7 L446.9 110.2 L446.2 104.6 L444.1 101.9 L439.6 101.2 L434.7 99.7 L432.1 96.4 L431.8 92.1 L432.4 87.9 L432.9 84.0 L433.4 80.2 L433.5 76.4 L433.0 72.0 L433.2 67.4 L436.1 64.1 L441.5 63.5 L446.6 64.0 L449.4 62.2 L450.9 57.1 L453.4 51.9 L457.6 50.2 L462.0 52.2 L465.8 55.1 L469.3 56.6 L473.1 57.2 L477.0 58.1 L480.8 59.4 L484.4 61.6 L486.6 65.1 L486.7 69.7 L486.0 74.1 L487.6 77.1 L492.2 80.0 Z" class="bv"/>
+<circle cx="506" cy="58" r="8" class="bv"/>
+<circle cx="522" cy="76" r="6" class="bv"/>
+<circle cx="514" cy="96" r="5" class="bv"/>
+<rect x="560" y="52" width="206" height="64" rx="10" class="bp"/><text x="663" y="81.05" text-anchor="middle" class="tb" style="font-size:13px">① Blebbing（出芽）</text><text x="663" y="96.05" text-anchor="middle" class="ts" style="font-size:11px">表面冒出小泡，脫落成子細胞</text>
+<path d="M480.3 192.0 L477.3 195.6 L473.5 198.3 L471.0 200.7 L470.3 203.7 L470.0 207.4 L468.8 210.8 L466.4 213.4 L463.4 215.3 L460.1 216.4 L456.6 216.5 L453.1 215.8 L450.0 215.4 L446.8 216.6 L442.8 218.8 L438.4 219.9 L434.9 218.2 L433.2 213.9 L432.8 209.2 L432.0 205.8 L429.7 203.7 L426.7 201.7 L424.3 198.9 L423.2 195.5 L423.1 192.0 L423.8 188.6 L425.5 185.4 L427.8 182.8 L429.7 180.3 L430.3 176.9 L430.4 172.4 L431.6 168.0 L434.9 165.8 L439.4 166.5 L443.7 168.5 L447.0 169.5 L450.0 168.6 L453.3 166.9 L456.9 166.3 L460.3 167.0 L463.4 168.7 L466.1 171.1 L467.9 174.1 L469.1 177.4 L470.3 180.3 L472.9 182.5 L476.8 184.8 L480.0 188.1 Z" class="bv"/>
+<path d="M474 188 L536 186 L536 192 L474 196 Z" class="bv"/>
+<circle cx="546" cy="189" r="5" class="bv"/>
+<circle cx="562" cy="189" r="5" class="bv"/>
+<circle cx="578" cy="189" r="5" class="bv"/>
+<rect x="600" y="160" width="166" height="64" rx="10" class="bv"/><text x="683" y="189.05" text-anchor="middle" class="tb" style="font-size:13px">② Tubulation</text><text x="683" y="204.05" text-anchor="middle" class="ts" style="font-size:11px">拉出細管，再斷成小泡</text>
+<path d="M490.8 300.0 L493.2 304.9 L490.5 309.2 L485.1 312.1 L481.2 314.5 L479.5 318.0 L478.3 322.3 L476.0 326.0 L472.6 328.7 L468.6 330.3 L464.2 330.5 L459.9 329.4 L456.0 329.0 L451.9 331.1 L446.8 334.3 L441.6 334.7 L438.5 330.3 L437.7 323.8 L436.8 319.2 L433.4 317.3 L428.4 316.0 L424.6 313.0 L423.4 308.7 L423.7 304.2 L424.6 300.0 L425.6 296.0 L426.4 292.1 L426.2 287.6 L425.7 282.5 L427.4 278.1 L432.4 276.4 L438.5 277.2 L442.9 277.3 L445.1 273.7 L447.4 267.9 L451.3 264.3 L456.0 265.0 L460.2 267.9 L464.0 270.3 L467.7 271.7 L471.7 272.8 L475.8 274.2 L479.9 276.1 L483.0 279.3 L483.8 284.0 L482.4 289.0 L482.1 293.0 L485.5 296.1 Z" class="bv"/>
+<circle cx="446" cy="292" r="7" class="fv"/>
+<circle cx="466" cy="304" r="6" class="fv"/>
+<circle cx="452" cy="314" r="5" class="fv"/>
+<path d="M496 300 L528 300" class="ln" marker-end="url(#lformd-fk)"/>
+<path d="M600.8 300.0 L603.2 304.9 L600.5 309.2 L595.1 312.1 L591.2 314.5 L589.5 318.0 L588.3 322.3 L586.0 326.0 L582.6 328.7 L578.6 330.3 L574.2 330.5 L569.9 329.4 L566.0 329.0 L561.9 331.1 L556.8 334.3 L551.6 334.7 L548.5 330.3 L547.7 323.8 L546.8 319.2 L543.4 317.3 L538.4 316.0 L534.6 313.0 L533.4 308.7 L533.7 304.2 L534.6 300.0 L535.6 296.0 L536.4 292.1 L536.2 287.6 L535.7 282.5 L537.4 278.1 L542.4 276.4 L548.5 277.2 L552.9 277.3 L555.1 273.7 L557.4 267.9 L561.3 264.3 L566.0 265.0 L570.2 267.9 L574.0 270.3 L577.7 271.7 L581.7 272.8 L585.8 274.2 L589.9 276.1 L593.0 279.3 L593.8 284.0 L592.4 289.0 L592.1 293.0 L595.5 296.1 Z" class="bx" style="stroke-dasharray:4 4"/>
+<circle cx="556" cy="292" r="7" class="fv"/>
+<circle cx="576" cy="304" r="6" class="fv"/>
+<circle cx="562" cy="314" r="5" class="fv"/>
+<rect x="612" y="268" width="154" height="64" rx="10" class="bg"/><text x="689" y="289.55" text-anchor="middle" class="tb" style="font-size:13px">③ Vesiculation</text><text x="689" y="304.55" text-anchor="middle" class="ts" style="font-size:11px">內部形成小泡，</text><text x="689" y="319.55" text-anchor="middle" class="ts" style="font-size:11px">母細胞破裂釋出</text>
+<rect x="14" y="352" width="752" height="66" rx="10" class="bw"/><text x="390" y="374.05" text-anchor="middle" class="tb" style="font-size:13px">考點：L form 可以複製（考古「L form cannot replicate」是錯的）</text><text x="390" y="389.55" text-anchor="middle" class="ts" style="font-size:11.5px">沒有細胞壁與細胞骨架 → 無法正常二分裂，改用上面三種方式，子細胞有大有小</text><text x="390" y="405.05" text-anchor="middle" class="ts" style="font-size:11.5px">unstable 型可變回有細胞壁；黴漿菌不行。L form 膜上沒有固醇，黴漿菌有。兩者都抗 β-lactam</text>
+</svg>

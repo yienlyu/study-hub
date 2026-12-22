@@ -1815,5 +1815,15 @@
   ],
   "keywords": "Mycobacterium tuberculosis cell wall cord factor TDM mycolic acid arabinogalactan peptidoglycan LAM acid-fast isoniazid ethambutol",
   "caption": "由外到內：<strong>cord factor → mycolic acid → arabinogalactan → peptidoglycan</strong> → 細胞膜；沒有外膜，脂質佔 60% → 抗酸性。"
+ },
+ {
+  "id": "lform-division",
+  "chapter": "spiro-myco",
+  "title": "L form 細菌的分裂：blebbing、tubulation、vesiculation",
+  "topics": [
+   "108 期末考古"
+  ],
+  "keywords": "L form cell wall deficient CWD blebbing tubulation vesiculation replicate binary fission mycoplasma sterol beta-lactam",
+  "caption": "失去細胞壁 → 圓球 → 長大變形 → <strong>出芽、管狀延伸、內部小泡</strong>三種不正常分裂；<strong>L form 可以複製</strong>。"
  }
 ]
