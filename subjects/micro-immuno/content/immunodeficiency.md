@@ -116,7 +116,7 @@
 === exam ===
 # 考點分析
 
-## 🔥 高頻考點（預測）
+## 高頻考點（預測）
 1. **SCID 的 T／B／NK 配對**（最好出題、最容易混）。
 2. **XLA = BTK、卡 pre-B、T 正常**；**hyper-IgM = CD40L、只有 IgM、伺機性感染**。
 3. **感染型態 ↔ 缺陷**對照表（化膿菌、Neisseria、伺機性、mycobacteria、Candida）。

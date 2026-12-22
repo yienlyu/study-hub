@@ -2092,7 +2092,7 @@
       }
     ],
     "answer": ["C"],
-    "explain": "🔥 🎙️ 老師明說這是國考題：**「在臨床上還是要用抗生素 —— 用萬古黴素 vancomycin。如果連 vancomycin 都沒有效的時候，才去做 fecal transplantation。」**\n\n- ⚠️ **penicillin 已經沒用**；_C. difficile_ 對 **clindamycin、ampicillin、amoxicillin、cephalosporins、fluoroquinolones** 本來就有抗性 —— 這些抗生素把腸道好菌殺光，它才大量繁殖。\n- **抗生素相關腹瀉 ＝ 偽膜性腸炎**（🎙️ 老師說這兩個可以劃等號）。\n\n**糞菌移植（rePOOPulate）的細節也考過**：\n- **要從肛門灌入（大腸水療），不能吃下去**（有胃酸）；\n- 要**先把毒素等壞東西移除**，留下細菌與**細菌代謝物**（現在認為是代謝物在調節免疫）；\n- **2017 年第一例**（弟弟移植哥哥的腸道菌叢）；\n- ⚠️ **約 2020 年 RePOOPulate 的捐贈者帶有出血性大腸桿菌（EHEC），三位受贈者死亡** → 台灣腸胃科學會規定**限三等親（至多五等親）內、病危時才做**。\n\n📍 clostridium-anaerobes 章 §2 _Clostridium difficile_。",
+    "explain": "🎙️ 老師明說這是國考題：**「在臨床上還是要用抗生素 —— 用萬古黴素 vancomycin。如果連 vancomycin 都沒有效的時候，才去做 fecal transplantation。」**\n\n- ⚠️ **penicillin 已經沒用**；_C. difficile_ 對 **clindamycin、ampicillin、amoxicillin、cephalosporins、fluoroquinolones** 本來就有抗性 —— 這些抗生素把腸道好菌殺光，它才大量繁殖。\n- **抗生素相關腹瀉 ＝ 偽膜性腸炎**（🎙️ 老師說這兩個可以劃等號）。\n\n**糞菌移植（rePOOPulate）的細節也考過**：\n- **要從肛門灌入（大腸水療），不能吃下去**（有胃酸）；\n- 要**先把毒素等壞東西移除**，留下細菌與**細菌代謝物**（現在認為是代謝物在調節免疫）；\n- **2017 年第一例**（弟弟移植哥哥的腸道菌叢）；\n- ⚠️ **約 2020 年 RePOOPulate 的捐贈者帶有出血性大腸桿菌（EHEC），三位受贈者死亡** → 台灣腸胃科學會規定**限三等親（至多五等親）內、病危時才做**。\n\n📍 clostridium-anaerobes 章 §2 _Clostridium difficile_。",
     "topics": ["C. difficile", "糞菌移植", "治療"],
     "pattern": "臨床情境題"
   },
@@ -2125,7 +2125,7 @@
       }
     ],
     "answer": ["C"],
-    "explain": "🔥 🎙️ 老師原話：**「所有的 type 裡面都有 alpha 這個 toxin，它就是一個卵磷脂酶 —— 你只要給我記得這個就好了。這要記得，這也是國考題。」**\n\n**Alpha toxin ＝ lecithinase ＝ phospholipase C**：裂解細胞膜 → **大量溶血、血管通透性增加與出血、組織破壞、肝毒性、心肌功能障礙** → 🔥 **氣性壞疽的主因**。\n\n各選項錯在哪：\n- (A) **五型全都有**，不是只有 A 型。另一個必記數字：**有 beta toxin 的只有 B 跟 C 兩型**（老師也說是國考題）。\n- (B) ⚠️ 陷阱題：**_C. septicum_ 也有一個叫 alpha toxin 的毒素，但它是 pore-forming toxin，與本菌的卵磷脂酶完全無關**。\n- (D) 那是 **enterotoxin**（主要由 **type A** 產生的**超級抗原**）。\n- (E) 那是 _C. tetani_ 的 **tetanospasmin**。\n\n📍 clostridium-anaerobes 章 §3 _Clostridium perfringens_、§4 _Clostridium septicum_。",
+    "explain": "🎙️ 老師原話：**「所有的 type 裡面都有 alpha 這個 toxin，它就是一個卵磷脂酶 —— 你只要給我記得這個就好了。這要記得，這也是國考題。」**\n\n**Alpha toxin ＝ lecithinase ＝ phospholipase C**：裂解細胞膜 → **大量溶血、血管通透性增加與出血、組織破壞、肝毒性、心肌功能障礙** → **氣性壞疽的主因**。\n\n各選項錯在哪：\n- (A) **五型全都有**，不是只有 A 型。另一個必記數字：**有 beta toxin 的只有 B 跟 C 兩型**（老師也說是國考題）。\n- (B) ⚠️ 陷阱題：**_C. septicum_ 也有一個叫 alpha toxin 的毒素，但它是 pore-forming toxin，與本菌的卵磷脂酶完全無關**。\n- (D) 那是 **enterotoxin**（主要由 **type A** 產生的**超級抗原**）。\n- (E) 那是 _C. tetani_ 的 **tetanospasmin**。\n\n📍 clostridium-anaerobes 章 §3 _Clostridium perfringens_、§4 _Clostridium septicum_。",
     "topics": ["C. perfringens", "Alpha toxin"],
     "pattern": "選正確／單一概念題"
   },
@@ -2158,7 +2158,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "國考考 C type：下列哪一種 type 是造成壞死性腸炎的主因**\n\n| Type | 毒素 | 疾病 |\n|---|---|---|\n| **A** | **Alpha** | **大部分人類感染**：蜂窩性組織炎、**氣性壞疽**、食物中毒 |\n| **C** | **Alpha ＋ Beta** | 🔥 **壞死性腸炎** |\n\n- 🔥 **只有 A 與 C 兩型發生在人類**；**B、D、E 都是動物型**。\n- **Beta toxin** 在細胞膜上**形成孔洞** → 造成壞死性腸炎的壞死性傷害。\n- 🎙️ **為什麼是地瓜**：當地人吃不熟的豬肉**還要加地瓜一起煮**，而**地瓜含有酵素會抑制消化液對孢子的破壞** → 「一個很完美的讓 _C. perfringens_ 長起來的狀況」。\n\n📍 clostridium-anaerobes 章 §3 _Clostridium perfringens_。",
+    "explain": "國考考 C type：下列哪一種 type 是造成壞死性腸炎的主因**\n\n| Type | 毒素 | 疾病 |\n|---|---|---|\n| **A** | **Alpha** | **大部分人類感染**：蜂窩性組織炎、**氣性壞疽**、食物中毒 |\n| **C** | **Alpha ＋ Beta** | **壞死性腸炎** |\n\n- **只有 A 與 C 兩型發生在人類**；**B、D、E 都是動物型**。\n- **Beta toxin** 在細胞膜上**形成孔洞** → 造成壞死性腸炎的壞死性傷害。\n- 🎙️ **為什麼是地瓜**：當地人吃不熟的豬肉**還要加地瓜一起煮**，而**地瓜含有酵素會抑制消化液對孢子的破壞** → 「一個很完美的讓 _C. perfringens_ 長起來的狀況」。\n\n📍 clostridium-anaerobes 章 §3 _Clostridium perfringens_。",
     "topics": ["C. perfringens", "壞死性腸炎", "毒素分型"],
     "pattern": "臨床情境題"
   },
@@ -2191,7 +2191,7 @@
       }
     ],
     "answer": ["E"],
-    "explain": "老師上課說搞不好期末就會出一題：請問下面哪一種 toxin 不是 AB toxin，把表格隨便抓三隻出來，再配合另外一隻不是 AB toxin**\n\n**A-B toxin 的結構**：**Subunit A ＝ 毒性（有酵素活性）**；**Subunit B ＝ 負責與目標細胞結合**。\n\n(A)–(D) 都在 A-B toxin 總表裡：\n\n| 毒素 | 菌 | 機制 |\n|---|---|---|\n| **Diphtheria toxin** | _C. diphtheriae_ | **阻斷 EF-2** |\n| **Cholera toxin** | _V. cholerae_ | **cAMP ↑ → 水瀉** |\n| **Botulinum toxin** | _C. botulinum_ | **ACh ↓ → 弛緩性麻痺** |\n| **Tetanospasmin** | _C. tetani_ | **GABA ↓、ACh ↑ → 痙攣** |\n\n(E) ⚠️ **_C. difficile_ 的 toxin A 與 toxin B 是「兩個獨立的毒素」，不是一個 A-B toxin 的兩個次單元** —— 這正是老師反覆提醒的陷阱。\n\n💡 其他常考的 A-B toxin：**anthrax toxin（LF／EF＋PA）、pertussis toxin、LT（ETEC）、Pseudomonas exotoxin A、Shiga toxin、Shiga-like toxin**。\n\n📍 clostridium-anaerobes 章 §9 🔥 A-B toxin 總整理（老師說期末會考）。",
+    "explain": "老師上課說搞不好期末就會出一題：請問下面哪一種 toxin 不是 AB toxin，把表格隨便抓三隻出來，再配合另外一隻不是 AB toxin**\n\n**A-B toxin 的結構**：**Subunit A ＝ 毒性（有酵素活性）**；**Subunit B ＝ 負責與目標細胞結合**。\n\n(A)–(D) 都在 A-B toxin 總表裡：\n\n| 毒素 | 菌 | 機制 |\n|---|---|---|\n| **Diphtheria toxin** | _C. diphtheriae_ | **阻斷 EF-2** |\n| **Cholera toxin** | _V. cholerae_ | **cAMP ↑ → 水瀉** |\n| **Botulinum toxin** | _C. botulinum_ | **ACh ↓ → 弛緩性麻痺** |\n| **Tetanospasmin** | _C. tetani_ | **GABA ↓、ACh ↑ → 痙攣** |\n\n(E) ⚠️ **_C. difficile_ 的 toxin A 與 toxin B 是「兩個獨立的毒素」，不是一個 A-B toxin 的兩個次單元** —— 這正是老師反覆提醒的陷阱。\n\n💡 其他常考的 A-B toxin：**anthrax toxin（LF／EF＋PA）、pertussis toxin、LT（ETEC）、Pseudomonas exotoxin A、Shiga toxin、Shiga-like toxin**。\n\n📍 clostridium-anaerobes 章 §9 A-B toxin 總整理（老師說期末會考）。",
     "topics": ["A-B toxin", "毒素總整理"],
     "pattern": "選錯誤／否定題"
   },
@@ -2224,7 +2224,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "🔥 🎙️ 老師說 **_C. septicum_「要跟 _perfringens_ 一起記」**，差別就在**感染途徑**：\n\n| | **_C. perfringens_** | **_C. septicum_** |\n|---|---|---|\n| **途徑** | **外源性（外傷、吃東西）** | 🔥 **內源性（非創傷性／自發性）** |\n| **原因** | 傷口被孢子污染 | **本來就是腸胃道正常菌叢** |\n| **移動** | — | 🔥 **環鞭毛 → swarming** |\n| **Alpha toxin** | **卵磷脂酶** | **pore-forming（兩者無關）** |\n\n- 🔥 **好發族群：隱性結腸癌、急性白血病、糖尿病** —— 🎙️「免疫已經低下，還有腸子又破個洞的人」。\n- 🔥 🎙️ **swarming 要跟 _Proteus mirabilis_ 一起記**（兩者都因鞭毛極多而在培養基上游動、無法形成菌落）。⚠️ 課堂上有人答李斯特菌，老師更正：**李斯特菌是端鞭毛、只是很會動，不是 swarming**。\n- **致死率極高，發生後 1–2 天內死亡**。\n\n🎙️ 老師說這隻是**「近年國考多出，所以我多教這隻」**。\n\n📍 clostridium-anaerobes 章 §4 _Clostridium septicum_。",
+    "explain": "🎙️ 老師說 **_C. septicum_「要跟 _perfringens_ 一起記」**，差別就在**感染途徑**：\n\n| | **_C. perfringens_** | **_C. septicum_** |\n|---|---|---|\n| **途徑** | **外源性（外傷、吃東西）** | **內源性（非創傷性／自發性）** |\n| **原因** | 傷口被孢子污染 | **本來就是腸胃道正常菌叢** |\n| **移動** | — | **環鞭毛 → swarming** |\n| **Alpha toxin** | **卵磷脂酶** | **pore-forming（兩者無關）** |\n\n- **好發族群：隱性結腸癌、急性白血病、糖尿病** —— 🎙️「免疫已經低下，還有腸子又破個洞的人」。\n- 🎙️ **swarming 要跟 _Proteus mirabilis_ 一起記**（兩者都因鞭毛極多而在培養基上游動、無法形成菌落）。⚠️ 課堂上有人答李斯特菌，老師更正：**李斯特菌是端鞭毛、只是很會動，不是 swarming**。\n- **致死率極高，發生後 1–2 天內死亡**。\n\n🎙️ 老師說這隻是**「近年國考多出，所以我多教這隻」**。\n\n📍 clostridium-anaerobes 章 §4 _Clostridium septicum_。",
     "topics": ["C. septicum", "氣性壞疽", "swarming"],
     "pattern": "臨床情境題"
   },
@@ -2257,7 +2257,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "老師說這兩個都會互考\n\n| | **破傷風（_C. tetani_）** | **肉毒中毒（_C. botulinum_）** |\n|---|---|---|\n| **診斷** | 🔥 **症狀診斷**（漸進式痙攣） | 🔥 **偵測毒素**（血清／血漿、糞便、胃液或自製罐頭） |\n| **為什麼** | 🎙️「它是嬌生慣養、很難養的細菌，所以臨床上都不會肖想想要去 isolate 它」 | 毒素驗得到 |\n\n- 🔥🔥 破傷風靠症狀診斷這點**講義上沒有、只在錄影裡**，老師明說**「而且我會考」**。🎙️ 情境：**「只要看到有一個人對著你進來一直笑、不自覺地痙攣，然後跟你講說我前陣子不小心被釘子釘到 —— 這個就是破傷風。」**\n- 肉毒的檢體處理也考過：🔥 **加熱 80 °C、10 分鐘殺死所有不產孢的細菌，再培養孢子**。\n- (E) **Regan-Lowe charcoal agar 是百日咳（_B. pertussis_）的培養基**，不是肉毒。\n\n📍 clostridium-anaerobes 章 §5 _Clostridium tetani_、§6 _Clostridium botulinum_。",
+    "explain": "老師說這兩個都會互考\n\n| | **破傷風（_C. tetani_）** | **肉毒中毒（_C. botulinum_）** |\n|---|---|---|\n| **診斷** | **症狀診斷**（漸進式痙攣） | **偵測毒素**（血清／血漿、糞便、胃液或自製罐頭） |\n| **為什麼** | 🎙️「它是嬌生慣養、很難養的細菌，所以臨床上都不會肖想想要去 isolate 它」 | 毒素驗得到 |\n\n- 破傷風靠症狀診斷這點**講義上沒有、只在錄影裡**，老師明說**「而且我會考」**。🎙️ 情境：**「只要看到有一個人對著你進來一直笑、不自覺地痙攣，然後跟你講說我前陣子不小心被釘子釘到 —— 這個就是破傷風。」**\n- 肉毒的檢體處理也考過：**加熱 80 °C、10 分鐘殺死所有不產孢的細菌，再培養孢子**。\n- (E) **Regan-Lowe charcoal agar 是百日咳（_B. pertussis_）的培養基**，不是肉毒。\n\n📍 clostridium-anaerobes 章 §5 _Clostridium tetani_、§6 _Clostridium botulinum_。",
     "topics": ["破傷風", "肉毒中毒", "診斷"],
     "pattern": "選正確／單一概念題"
   },
@@ -2290,7 +2290,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "🔥🔥 🎙️ 老師特別強調，而且是**與 _C. perfringens_ 的對照**：\n\n> **「沒有疫苗不是因為它到處有，是因為這個 neurotoxin 它『天生沒有抗原性』，所以人體本身沒有辦法產生抗體去中和它。」**\n\n⚠️ (A) **「到處都有所以不做疫苗」講的是 _C. perfringens_**：🎙️「因為到處都有，而且很少人為了食物中毒去開發 vaccine，因為一天到晚食物中毒。」——**兩隻菌沒有疫苗的理由不一樣，這是老師自己點出來的對照**。\n\n**所以肉毒中毒只能靠**：\n- **治療**：🔥 **呼吸支持（呼吸器 3–6 個月，等新突觸再生）＋ metronidazole／penicillin ＋ 三價抗毒素（對抗 A、B、E 型）**；\n- **預防**：**不要給 1 歲以下嬰兒吃蜂蜜**、**罐頭用高壓蒸氣除孢子**、**酸性 pH 或 ≤ 4 °C 防孢子萌發**、**加熱破壞已形成的毒素**。\n\n⚠️ **破傷風相反 —— 它是「唯二可以用疫苗做治療」的病**（另一個是狂犬病）：類毒素疫苗＝主動免疫，人類免疫球蛋白＝被動免疫。\n\n📍 clostridium-anaerobes 章 §6 _Clostridium botulinum_、§5 _Clostridium tetani_。",
+    "explain": "🎙️ 老師特別強調，而且是**與 _C. perfringens_ 的對照**：\n\n> **「沒有疫苗不是因為它到處有，是因為這個 neurotoxin 它『天生沒有抗原性』，所以人體本身沒有辦法產生抗體去中和它。」**\n\n⚠️ (A) **「到處都有所以不做疫苗」講的是 _C. perfringens_**：🎙️「因為到處都有，而且很少人為了食物中毒去開發 vaccine，因為一天到晚食物中毒。」——**兩隻菌沒有疫苗的理由不一樣，這是老師自己點出來的對照**。\n\n**所以肉毒中毒只能靠**：\n- **治療**：**呼吸支持（呼吸器 3–6 個月，等新突觸再生）＋ metronidazole／penicillin ＋ 三價抗毒素（對抗 A、B、E 型）**；\n- **預防**：**不要給 1 歲以下嬰兒吃蜂蜜**、**罐頭用高壓蒸氣除孢子**、**酸性 pH 或 ≤ 4 °C 防孢子萌發**、**加熱破壞已形成的毒素**。\n\n⚠️ **破傷風相反 —— 它是「唯二可以用疫苗做治療」的病**（另一個是狂犬病）：類毒素疫苗＝主動免疫，人類免疫球蛋白＝被動免疫。\n\n📍 clostridium-anaerobes 章 §6 _Clostridium botulinum_、§5 _Clostridium tetani_。",
     "topics": ["肉毒中毒", "疫苗"],
     "pattern": "選正確／單一概念題"
   },
@@ -2323,7 +2323,7 @@
       }
     ],
     "answer": ["C"],
-    "explain": "🔥🔥 🎙️ 鍾老師說這隻**「國考十年考了四年，至少」**、**「所有細節都要記」**，並且點名**培養基、capsule、那個 enzyme、abscess、怎麼治療「全部都考過」**。\n\n(C) 錯在哪：🔥 🎙️ **「它是革蘭氏陰性菌所以一定有 LPS，但它的 endotoxin activity 比較低」** —— **主要致病力不是 LPS，而是**：\n- 🔥 **heat-labile zinc metalloprotease toxin（B. fragilis toxin）**：破壞組織、造成自限性水瀉；\n- 🔥 **多醣莢膜 → 抗吞噬**。\n\n**疾病**：🔥 **各器官的膿瘍（abscess）** —— 胸肺、腹腔、生殖道、皮膚軟組織（如**肝膿瘍**）。🎙️ **「它用 protease 破壞組織、讓附近的細胞壞死，它就躲在裡面，因為它自己製造了一個絕對厭氧環境。」** 國考題：**「絕對厭氧菌喜歡造成身體哪樣的症狀？」→ abscess**。\n\n**治療**：🔥 **metronidazole**（🎙️ 有一年考「為什麼可以用 metronidazole 治療 _B. fragilis_？」答案就是**「因為它是厭氧菌」**）；另有 carbapenem、β-lactam／β-lactamase 抑制劑合劑。⚠️ **抗 penicillin，約 25% 菌株也抗 clindamycin**。\n\n📍 clostridium-anaerobes 章 §8.1 _Bacteroides fragilis_。",
+    "explain": "🎙️ 鍾老師說這隻**「國考十年考了四年，至少」**、**「所有細節都要記」**，並且點名**培養基、capsule、那個 enzyme、abscess、怎麼治療「全部都考過」**。\n\n(C) 錯在哪：🎙️ **「它是革蘭氏陰性菌所以一定有 LPS，但它的 endotoxin activity 比較低」** —— **主要致病力不是 LPS，而是**：\n- **heat-labile zinc metalloprotease toxin（B. fragilis toxin）**：破壞組織、造成自限性水瀉；\n- **多醣莢膜 → 抗吞噬**。\n\n**疾病**：**各器官的膿瘍（abscess）** —— 胸肺、腹腔、生殖道、皮膚軟組織（如**肝膿瘍**）。🎙️ **「它用 protease 破壞組織、讓附近的細胞壞死，它就躲在裡面，因為它自己製造了一個絕對厭氧環境。」** 國考題：**「絕對厭氧菌喜歡造成身體哪樣的症狀？」→ abscess**。\n\n**治療**：**metronidazole**（🎙️ 有一年考「為什麼可以用 metronidazole 治療 _B. fragilis_？」答案就是**「因為它是厭氧菌」**）；另有 carbapenem、β-lactam／β-lactamase 抑制劑合劑。⚠️ **抗 penicillin，約 25% 菌株也抗 clindamycin**。\n\n📍 clostridium-anaerobes 章 §8.1 _Bacteroides fragilis_。",
     "topics": ["B. fragilis", "厭氧菌"],
     "pattern": "選錯誤／否定題"
   },
@@ -2356,7 +2356,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "這是 **衛星現象（satellite phenomenon）**。\n\n_Haemophilus_（屬名意思就是**「嗜血」**）有**兩個必需生長因子**：\n- 🔥 **X factor ＝ hemin（氧化血紅素）**\n- 🔥 **V factor ＝ NAD**\n\n完整的紅血球**把這兩個因子包在裡面**，所以在未加熱的血瓊脂上長不起來；_S. aureus_ 的**溶血毒素把紅血球溶掉**，X、V factor 才釋放出來 → _H. influenzae_ **只長在金黃色葡萄球菌菌落周圍**（像衛星繞著行星）。\n\n**同樣的道理 → 巧克力培養基（chocolate agar）**：把血**加熱**破壞紅血球後釋出 X、V factor，顏色像巧克力牛奶。\n\n⚠️ 易混：**X ＝ hemin（X 想成血紅素的「血」）、V ＝ NAD**，別記反了。另外 _Haemophilus_ **不能在 MacConkey agar 上生長**（不發酵乳糖又太挑剔）。\n\n📍 haemophilus 章 §2 嗜血桿菌屬總論、§5 Haemophilus 的實驗室診斷。",
+    "explain": "這是 **衛星現象（satellite phenomenon）**。\n\n_Haemophilus_（屬名意思就是**「嗜血」**）有**兩個必需生長因子**：\n- **X factor ＝ hemin（氧化血紅素）**\n- **V factor ＝ NAD**\n\n完整的紅血球**把這兩個因子包在裡面**，所以在未加熱的血瓊脂上長不起來；_S. aureus_ 的**溶血毒素把紅血球溶掉**，X、V factor 才釋放出來 → _H. influenzae_ **只長在金黃色葡萄球菌菌落周圍**（像衛星繞著行星）。\n\n**同樣的道理 → 巧克力培養基（chocolate agar）**：把血**加熱**破壞紅血球後釋出 X、V factor，顏色像巧克力牛奶。\n\n⚠️ 易混：**X ＝ hemin（X 想成血紅素的「血」）、V ＝ NAD**，別記反了。另外 _Haemophilus_ **不能在 MacConkey agar 上生長**（不發酵乳糖又太挑剔）。\n\n📍 haemophilus 章 §2 嗜血桿菌屬總論、§5 Haemophilus 的實驗室診斷。",
     "topics": ["Haemophilus", "X／V factor", "衛星現象"],
     "pattern": "選正確／單一概念題"
   },
@@ -2422,7 +2422,7 @@
       }
     ],
     "answer": ["E"],
-    "explain": "🎙️ 老師在總複習時特別點名 **Ch29 四隻全都是絕對需氧**：🔥 **Bordetella、Francisella、Brucella、Legionella**。\n\n(E) **_Haemophilus_ 是兼性厭氧（facultative anaerobe）、可發酵醣類** —— 和前面巴斯德桿菌科一樣，與 Ch29 這四隻相反。\n\n**Ch29 四隻的其他共同點（老師整理）**：\n- 🔥 **只有百日咳（_B. pertussis_）會產外毒素**；\n- 🔥 **後三隻（Francisella、Brucella、Legionella）都是胞內寄生菌**，靠**細胞媒介免疫（CMI）**對抗；\n- **Francisella 與 Brucella** 還是**人畜共通、第三級管制微生物（BSL-3）、革蘭氏陰性小球桿菌、fastidious 且生長極慢、對人類永遠具致病性**。\n\n⚠️ 但**親緣其實很遠**：**Brucella 屬 α-Proteobacteria**（與 Rickettsia、Ehrlichia 較近）；**Francisella 屬 γ-Proteobacteria**（與 Legionella、Pasteurella、Pseudomonas 較近）。\n\n📍 haemophilus 章 §9 Francisella 與 Brucella 的共同點、§13 老師的總複習。",
+    "explain": "🎙️ 老師在總複習時特別點名 **Ch29 四隻全都是絕對需氧**：**Bordetella、Francisella、Brucella、Legionella**。\n\n(E) **_Haemophilus_ 是兼性厭氧（facultative anaerobe）、可發酵醣類** —— 和前面巴斯德桿菌科一樣，與 Ch29 這四隻相反。\n\n**Ch29 四隻的其他共同點（老師整理）**：\n- **只有百日咳（_B. pertussis_）會產外毒素**；\n- **後三隻（Francisella、Brucella、Legionella）都是胞內寄生菌**，靠**細胞媒介免疫（CMI）**對抗；\n- **Francisella 與 Brucella** 還是**人畜共通、第三級管制微生物（BSL-3）、革蘭氏陰性小球桿菌、fastidious 且生長極慢、對人類永遠具致病性**。\n\n⚠️ 但**親緣其實很遠**：**Brucella 屬 α-Proteobacteria**（與 Rickettsia、Ehrlichia 較近）；**Francisella 屬 γ-Proteobacteria**（與 Legionella、Pasteurella、Pseudomonas 較近）。\n\n📍 haemophilus 章 §9 Francisella 與 Brucella 的共同點、§13 老師的總複習。",
     "topics": ["絕對需氧", "Ch29 小型 G− 桿菌"],
     "pattern": "選錯誤／否定題"
   },
@@ -2455,7 +2455,7 @@
       }
     ],
     "answer": ["A"],
-    "explain": "**百日咳三期（潛伏期 7–10 天後）**：\n\n| 期別 | 時間 | 特徵 |\n|---|---|---|\n| 🔥 **① 黏膜期（卡他期）** | **1–2 週** | 🔥 **傳染力最高（黏液中菌量最多）**，但症狀像一般感冒（低燒、打噴嚏、流鼻水、厭食），**無法與普通上呼吸道感染區分** |\n| **② 發作期** | **2–4 週** | **連續咳嗽 ＋ 倒抽氣聲（whoop）**、嘔吐、筋疲力盡；**< 6 個月嬰兒有呼吸中止風險** |\n| **③ 恢復期** | **3 週以上** | 症狀漸退，等**纖毛細胞自行再生** |\n\n🎙️ **為什麼百日咳會散開**：傳染力最高的黏膜期**症狀不明顯、病人不會去看醫生**；**等到發作期才就醫時，菌量已經下降**，這時吃抗生素幫助有限（所以發作期與恢復期**以支持性照護為主**，早期才用 macrolide）。\n\n⚠️ 🎙️ **老師說這題考過、還特別澄清**：傳染力是一條**上升後慢慢下降的曲線**，**黏膜期是「最強」**，但**發作期前期仍有傳染力，不是突然歸零**。\n\n🔥 **人類是唯一宿主 → 一定是人傳人**，沒有動物或環境保毒窩。\n\n📍 haemophilus 章 §8 博德氏菌屬（Bordetella）。",
+    "explain": "**百日咳三期（潛伏期 7–10 天後）**：\n\n| 期別 | 時間 | 特徵 |\n|---|---|---|\n| **① 黏膜期（卡他期）** | **1–2 週** | **傳染力最高（黏液中菌量最多）**，但症狀像一般感冒（低燒、打噴嚏、流鼻水、厭食），**無法與普通上呼吸道感染區分** |\n| **② 發作期** | **2–4 週** | **連續咳嗽 ＋ 倒抽氣聲（whoop）**、嘔吐、筋疲力盡；**< 6 個月嬰兒有呼吸中止風險** |\n| **③ 恢復期** | **3 週以上** | 症狀漸退，等**纖毛細胞自行再生** |\n\n🎙️ **為什麼百日咳會散開**：傳染力最高的黏膜期**症狀不明顯、病人不會去看醫生**；**等到發作期才就醫時，菌量已經下降**，這時吃抗生素幫助有限（所以發作期與恢復期**以支持性照護為主**，早期才用 macrolide）。\n\n⚠️ 🎙️ **老師說這題考過、還特別澄清**：傳染力是一條**上升後慢慢下降的曲線**，**黏膜期是「最強」**，但**發作期前期仍有傳染力，不是突然歸零**。\n\n**人類是唯一宿主 → 一定是人傳人**，沒有動物或環境保毒窩。\n\n📍 haemophilus 章 §8 博德氏菌屬（Bordetella）。",
     "topics": ["百日咳", "三期病程", "傳染力"],
     "pattern": "選正確／單一概念題"
   },
@@ -2488,7 +2488,7 @@
       }
     ],
     "answer": ["E"],
-    "explain": "(E) 錯。**絲狀血球凝集素（FHA）是黏附因子（adhesin），不是外毒素**：負責讓菌黏在纖毛上皮上，也是 **DTaP 疫苗的成分**。讓纖毛上皮死亡、被擠出的是**氣管細胞毒素（TCT）**，而 TCT 是肽聚醣片段、也不是蛋白質外毒素。\n\n**百日咳的毒素整理（其餘選項都對）**：\n\n| 毒素 | 作用 |\n|---|---|\n| 🔥 **Pertussis toxin（S1 毒性，S2–S5 結合）** | **A-B toxin，五個次單元**；活化 adenylate cyclase：**ATP → cAMP** → **氣管黏液分泌 ↑ → 陣發性咳嗽**。S2 結合呼吸上皮的 lactosylceramide、S3 結合吞噬細胞 |\n| 🔥 **氣管細胞毒素（TCT）** | ⚠️ **低分子量肽聚醣單體，不是蛋白質**；抑制纖毛上皮修復 → 細胞**擠出（extrusion）** → 咳嗽；促 **IL-1 → 發燒** |\n| **Adenylate cyclase toxin／hemolysin** | 由 **calmodulin 活化**，ATP → cAMP；**抑制白血球趨化與吞噬** |\n| **壞死性毒素** | **熱不穩定**，功能未明 |\n| **LPS** | 一般的 **lipid A** ＋ _B. pertussis_ 特有的 **lipid X** |\n\n**黏附因子**：**pertactin、絲狀血球凝集素（FHA）、纖毛（fimbria）** —— 前兩個也是 **DTaP** 的成分（DTaP ＝ 去活化百日咳毒素 ＋ FHA ＋ pertactin；**DTP 才是整隻去活化的菌**）。\n\n📍 haemophilus 章 §8 博德氏菌屬（Bordetella）。",
+    "explain": "(E) 錯。**絲狀血球凝集素（FHA）是黏附因子（adhesin），不是外毒素**：負責讓菌黏在纖毛上皮上，也是 **DTaP 疫苗的成分**。讓纖毛上皮死亡、被擠出的是**氣管細胞毒素（TCT）**，而 TCT 是肽聚醣片段、也不是蛋白質外毒素。\n\n**百日咳的毒素整理（其餘選項都對）**：\n\n| 毒素 | 作用 |\n|---|---|\n| **Pertussis toxin（S1 毒性，S2–S5 結合）** | **A-B toxin，五個次單元**；活化 adenylate cyclase：**ATP → cAMP** → **氣管黏液分泌 ↑ → 陣發性咳嗽**。S2 結合呼吸上皮的 lactosylceramide、S3 結合吞噬細胞 |\n| **氣管細胞毒素（TCT）** | ⚠️ **低分子量肽聚醣單體，不是蛋白質**；抑制纖毛上皮修復 → 細胞**擠出（extrusion）** → 咳嗽；促 **IL-1 → 發燒** |\n| **Adenylate cyclase toxin／hemolysin** | 由 **calmodulin 活化**，ATP → cAMP；**抑制白血球趨化與吞噬** |\n| **壞死性毒素** | **熱不穩定**，功能未明 |\n| **LPS** | 一般的 **lipid A** ＋ _B. pertussis_ 特有的 **lipid X** |\n\n**黏附因子**：**pertactin、絲狀血球凝集素（FHA）、纖毛（fimbria）** —— 前兩個也是 **DTaP** 的成分（DTaP ＝ 去活化百日咳毒素 ＋ FHA ＋ pertactin；**DTP 才是整隻去活化的菌**）。\n\n📍 haemophilus 章 §8 博德氏菌屬（Bordetella）。",
     "topics": ["百日咳", "Pertussis toxin", "TCT"],
     "pattern": "選錯誤／否定題"
   },
@@ -2521,7 +2521,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "🔥 **肺型兔熱病是「經血流感染到肺」，不是吸入後原發於呼吸道** → ⚠️ **要採「血液」檢體，而不是呼吸道檢體**。\n\n**兔熱病（tularemia／rabbit fever／tick fever）的臨床型**：\n\n| 型 | 說明 |\n|---|---|\n| 🔥 **潰瘍腺型（ulceroglandular）** | **最常見**；叮咬處丘疹、潰瘍或壞死 ＋ **周邊淋巴結腫大** |\n| **眼腺型（oculoglandular）** | 接觸感染動物後揉眼 → 結膜炎 ＋ 淋巴結腫大 |\n| **口咽／腸胃道型** | 較少見 |\n| **腸傷寒型（typhoidal）** | 系統性、類敗血症 |\n| 🔥 **肺型（pneumonic）** | **經血流到肺、死亡率高** → **採血液** |\n\n**其他重點**：\n- 🎙️ 記法：**Francisella ＝ 法蘭西（法國）**，法國名菜有**兔肉**；**tularensis 開頭就是「兔」**。\n- **極小（像英文句點）→ dot-like coccobacilli**；⚠️ **薄的「脂質」莢膜**（一般莢膜是多醣，脂質很少見）；**絕對需氧，培養需加 cysteine**（chocolate agar 或 BCYE agar）。\n- **胞內寄生、不與溶體結合**，宿主靠 **CMI（IFN-γ、TNF-α 活化巨噬細胞）**。\n- **血清學是臨床主要鑑別方式**，⚠️ **可能與 Brucella 交叉反應**。\n- 🔥 **治療：gentamicin（較常用）或 streptomycin**；⚠️ **會產 β-lactamase → penicillin 與 cephalosporin 無效**；**目前無有效疫苗**。\n\n📍 haemophilus 章 §10 法蘭西斯桿菌屬（Francisella）。",
+    "explain": "**肺型兔熱病是「經血流感染到肺」，不是吸入後原發於呼吸道** → ⚠️ **要採「血液」檢體，而不是呼吸道檢體**。\n\n**兔熱病（tularemia／rabbit fever／tick fever）的臨床型**：\n\n| 型 | 說明 |\n|---|---|\n| **潰瘍腺型（ulceroglandular）** | **最常見**；叮咬處丘疹、潰瘍或壞死 ＋ **周邊淋巴結腫大** |\n| **眼腺型（oculoglandular）** | 接觸感染動物後揉眼 → 結膜炎 ＋ 淋巴結腫大 |\n| **口咽／腸胃道型** | 較少見 |\n| **腸傷寒型（typhoidal）** | 系統性、類敗血症 |\n| **肺型（pneumonic）** | **經血流到肺、死亡率高** → **採血液** |\n\n**其他重點**：\n- 🎙️ 記法：**Francisella ＝ 法蘭西（法國）**，法國名菜有**兔肉**；**tularensis 開頭就是「兔」**。\n- **極小（像英文句點）→ dot-like coccobacilli**；⚠️ **薄的「脂質」莢膜**（一般莢膜是多醣，脂質很少見）；**絕對需氧，培養需加 cysteine**（chocolate agar 或 BCYE agar）。\n- **胞內寄生、不與溶體結合**，宿主靠 **CMI（IFN-γ、TNF-α 活化巨噬細胞）**。\n- **血清學是臨床主要鑑別方式**，⚠️ **可能與 Brucella 交叉反應**。\n- **治療：gentamicin（較常用）或 streptomycin**；⚠️ **會產 β-lactamase → penicillin 與 cephalosporin 無效**；**目前無有效疫苗**。\n\n📍 haemophilus 章 §10 法蘭西斯桿菌屬（Francisella）。",
     "topics": ["兔熱病", "Francisella", "檢體採集"],
     "pattern": "臨床情境題"
   },
@@ -2554,7 +2554,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "🔥 **_Brucella_ 需要赤藻糖醇（erythritol）**，而**乳房、胎盤、子宮、副睪**這些部位含量高 → 細菌大量聚集 → 所以**流產的胎盤與生乳是重要感染來源**。\n\n**四種常見菌種各對應一種動物**（🎙️ 口訣：**布魯斯家的農場養了牛、羊、豬、狗**）：\n\n| 菌種 | 動物 |\n|---|---|\n| **_B. abortus_** | **牛** |\n| **_B. melitensis_** | **綿羊、山羊** |\n| **_B. suis_**（suis＝豬） | **豬**、馴鹿 |\n| **_B. canis_**（canis＝犬） | **狗**、狐狸 |\n\n**疾病：布氏桿菌症**（＝ Brucellosis／Bang's disease／**波狀熱 undulant fever**／馬爾他熱）\n- 🔥 **典型是「下午發燒、夜晚退燒」的波狀熱**，伴虛弱、不適、乾咳；嚴重時**肉芽腫、腸胃道症狀（70%）、蝕骨病灶（20–60%）**。\n- 嚴重度：**_B. melitensis_ 最嚴重** ＞ _B. suis_ ＞ _B. abortus_、_B. canis_。\n- ⚠️ **沒有外毒素、內毒素毒性也低**；靠**胞內寄生於網狀內皮系統**（抑制溶體融合）致病。\n- **診斷：血清凝集試驗（SAT），單一效價 > 1:160 或四倍上升**。\n- **治療：doxycycline（tetracycline）＋ rifampin 至少 6 週**，仍易復發；**沒有人用疫苗但有動物疫苗**。\n- **台灣多為境外移入，沒有本土案例**。\n\n📍 haemophilus 章 §11 布氏桿菌屬（Brucella）。",
+    "explain": "**_Brucella_ 需要赤藻糖醇（erythritol）**，而**乳房、胎盤、子宮、副睪**這些部位含量高 → 細菌大量聚集 → 所以**流產的胎盤與生乳是重要感染來源**。\n\n**四種常見菌種各對應一種動物**（🎙️ 口訣：**布魯斯家的農場養了牛、羊、豬、狗**）：\n\n| 菌種 | 動物 |\n|---|---|\n| **_B. abortus_** | **牛** |\n| **_B. melitensis_** | **綿羊、山羊** |\n| **_B. suis_**（suis＝豬） | **豬**、馴鹿 |\n| **_B. canis_**（canis＝犬） | **狗**、狐狸 |\n\n**疾病：布氏桿菌症**（＝ Brucellosis／Bang's disease／**波狀熱 undulant fever**／馬爾他熱）\n- **典型是「下午發燒、夜晚退燒」的波狀熱**，伴虛弱、不適、乾咳；嚴重時**肉芽腫、腸胃道症狀（70%）、蝕骨病灶（20–60%）**。\n- 嚴重度：**_B. melitensis_ 最嚴重** ＞ _B. suis_ ＞ _B. abortus_、_B. canis_。\n- ⚠️ **沒有外毒素、內毒素毒性也低**；靠**胞內寄生於網狀內皮系統**（抑制溶體融合）致病。\n- **診斷：血清凝集試驗（SAT），單一效價 > 1:160 或四倍上升**。\n- **治療：doxycycline（tetracycline）＋ rifampin 至少 6 週**，仍易復發；**沒有人用疫苗但有動物疫苗**。\n- **台灣多為境外移入，沒有本土案例**。\n\n📍 haemophilus 章 §11 布氏桿菌屬（Brucella）。",
     "topics": ["Brucella", "波狀熱", "erythritol"],
     "pattern": "選正確／單一概念題"
   },
@@ -2587,7 +2587,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "病原菌是 **_Legionella pneumophila_（退伍軍人桿菌）**，(D) 錯。\n\n🔥 🎙️ 老師特別強調：**「Legionella 沒有人傳人 —— 它的飛沫來自環境的水，不是人呼出來的。」** 也**不是動物傳人**。感染源是**大樓水冷式空調的冷卻水塔**等受汙染水源的氣膠。\n\n**其他重點**：\n- **1976 年一場退伍軍人聚會**後爆發群聚肺炎、**29 人死亡**，在**空調冷卻水塔**找到此菌。🎙️ **Legion 指退伍軍人**，台灣翻「退伍軍人桿菌」比中國的「軍團桿菌」合理。\n- **只有一個重要菌種 _L. pneumophila_**（pneumo＝肺、philia＝喜歡）；**血清型 1、6 造成 90% 的退伍軍人症**。\n- **專性需氧、fastidious（需 L-cysteine，加鐵更好）**；**胞內寄生、抑制溶體融合**，宿主靠 **IFN-γ 與細胞免疫** → **免疫力高低決定臨床表現**。\n- **三種表現**：**無症狀（大部分）**／**Pontiac fever（像感冒、不引起肺炎、自限性）**／**退伍軍人症（嚴重肺炎、多葉性實質化與微膿腫）**。\n- 🔥 **診斷要記尿液抗原檢驗**（偵測尿中 _Legionella_ 特有的 **LPS 抗原**）。\n- **治療：macrolide、fluoroquinolone**；**預防靠水源監控**（清理空調、**加熱到 80 °C 再降溫**或加氯）。\n\n📍 haemophilus 章 §12 退伍軍人桿菌屬（Legionella）。",
+    "explain": "病原菌是 **_Legionella pneumophila_（退伍軍人桿菌）**，(D) 錯。\n\n🎙️ 老師特別強調：**「Legionella 沒有人傳人 —— 它的飛沫來自環境的水，不是人呼出來的。」** 也**不是動物傳人**。感染源是**大樓水冷式空調的冷卻水塔**等受汙染水源的氣膠。\n\n**其他重點**：\n- **1976 年一場退伍軍人聚會**後爆發群聚肺炎、**29 人死亡**，在**空調冷卻水塔**找到此菌。🎙️ **Legion 指退伍軍人**，台灣翻「退伍軍人桿菌」比中國的「軍團桿菌」合理。\n- **只有一個重要菌種 _L. pneumophila_**（pneumo＝肺、philia＝喜歡）；**血清型 1、6 造成 90% 的退伍軍人症**。\n- **專性需氧、fastidious（需 L-cysteine，加鐵更好）**；**胞內寄生、抑制溶體融合**，宿主靠 **IFN-γ 與細胞免疫** → **免疫力高低決定臨床表現**。\n- **三種表現**：**無症狀（大部分）**／**Pontiac fever（像感冒、不引起肺炎、自限性）**／**退伍軍人症（嚴重肺炎、多葉性實質化與微膿腫）**。\n- **診斷要記尿液抗原檢驗**（偵測尿中 _Legionella_ 特有的 **LPS 抗原**）。\n- **治療：macrolide、fluoroquinolone**；**預防靠水源監控**（清理空調、**加熱到 80 °C 再降溫**或加氯）。\n\n📍 haemophilus 章 §12 退伍軍人桿菌屬（Legionella）。",
     "topics": ["Legionella", "退伍軍人症"],
     "pattern": "選錯誤／否定題"
   },
@@ -2653,7 +2653,7 @@
       }
     ],
     "answer": ["A"],
-    "explain": "**由內而外**是：**細胞膜 → peptidoglycan → arabinogalactan → mycolic acid（70–90 碳）→ 表面脂質（cord factor／TDM、PDIM、PAT）**，所以**由外而內**就是 (A)。🔥 **考古 13 題考過這個順序。**\n\n**重點後果**：\n- **沒有外膜**（屬 G＋ 型結構），但**肽聚醣很薄**，外面鑲嵌大量脂質（**佔細胞壁 60%**）；\n- **mycolic acid 使表面疏水** → **crystal violet 結合不良 → 革蘭氏染色無效**、**對消毒劑有抗性**；\n- 🎙️ **β-lactam 對分枝桿菌沒用，因為 peptidoglycan 極薄、沒什麼靶可打** → 用藥完全是另一套（**RIPE**）；\n- **LAM（lipoarabinomannan）** 錨在細胞膜上、**具抗原性**，🎙️ **角色類似革蘭氏陰性菌 LPS 的 O antigen**。\n\n⚠️ **考古 21 題**：細胞壁脂質含**磷脂、脂肪酸、蠟質（wax）、cord factor**，**但不含固醇（sterol）**。\n\n📍 mycobacteria 章 §1.2 細胞壁結構。",
+    "explain": "**由內而外**是：**細胞膜 → peptidoglycan → arabinogalactan → mycolic acid（70–90 碳）→ 表面脂質（cord factor／TDM、PDIM、PAT）**，所以**由外而內**就是 (A)。**考古 13 題考過這個順序。**\n\n**重點後果**：\n- **沒有外膜**（屬 G＋ 型結構），但**肽聚醣很薄**，外面鑲嵌大量脂質（**佔細胞壁 60%**）；\n- **mycolic acid 使表面疏水** → **crystal violet 結合不良 → 革蘭氏染色無效**、**對消毒劑有抗性**；\n- 🎙️ **β-lactam 對分枝桿菌沒用，因為 peptidoglycan 極薄、沒什麼靶可打** → 用藥完全是另一套（**RIPE**）；\n- **LAM（lipoarabinomannan）** 錨在細胞膜上、**具抗原性**，🎙️ **角色類似革蘭氏陰性菌 LPS 的 O antigen**。\n\n⚠️ **考古 21 題**：細胞壁脂質含**磷脂、脂肪酸、蠟質（wax）、cord factor**，**但不含固醇（sterol）**。\n\n📍 mycobacteria 章 §1.2 細胞壁結構。",
     "topics": ["結核分枝桿菌", "細胞壁", "mycolic acid"],
     "pattern": "選正確／單一概念題"
   },
@@ -2686,7 +2686,7 @@
       }
     ],
     "answer": ["C"],
-    "explain": "🔥 **本菌不分泌可辨識的外毒素**；**毒力因子就是細胞壁成分 —— mycolic acid／mycosides／cord factor**。⚠️ **考古 7、14 題都在考這一點**（致病物質基礎是**菌體成分**，不是內毒素也不是外毒素）。\n\n**胞內病原菌**：吸入後被**肺泡巨噬細胞吞噬**，在其中存活繁殖：\n- **抑制 phagosome 與 lysosome 融合**（sulfatides 阻斷橋接分子 **EEA1**）；\n- **與其他胞內囊泡融合取得養分**；\n- **逃避巨噬細胞的氧化性殺菌**。\n\n**Cord factor（TDM, trehalose-6,6′-dimycolate）**：細胞壁最外層的醣脂質，**促進胞內存活**，造成培養時的 **corded growth（繩索狀生長）**。\n\n🔥 **抗體無效**，宿主免疫靠**細胞媒介免疫（CMI）**：巨噬細胞分泌 **IL-12、TNF-α** → 招募 T 與 NK → **T<sub>H</sub>1 分泌 IFN-γ** → 活化巨噬細胞的胞內殺菌。\n\n**肉芽腫的兩種結局**：小 → 清除細菌；大 → **乾酪性壞死**＋纖維包裹（可見**蘭氏巨細胞與類上皮細胞**）→ 細菌**休眠 ＝ 潛伏結核**，未來可能再活化。\n\n📍 mycobacteria 章 §2.2 致病機轉。",
+    "explain": "**本菌不分泌可辨識的外毒素**；**毒力因子就是細胞壁成分 —— mycolic acid／mycosides／cord factor**。⚠️ **考古 7、14 題都在考這一點**（致病物質基礎是**菌體成分**，不是內毒素也不是外毒素）。\n\n**胞內病原菌**：吸入後被**肺泡巨噬細胞吞噬**，在其中存活繁殖：\n- **抑制 phagosome 與 lysosome 融合**（sulfatides 阻斷橋接分子 **EEA1**）；\n- **與其他胞內囊泡融合取得養分**；\n- **逃避巨噬細胞的氧化性殺菌**。\n\n**Cord factor（TDM, trehalose-6,6′-dimycolate）**：細胞壁最外層的醣脂質，**促進胞內存活**，造成培養時的 **corded growth（繩索狀生長）**。\n\n**抗體無效**，宿主免疫靠**細胞媒介免疫（CMI）**：巨噬細胞分泌 **IL-12、TNF-α** → 招募 T 與 NK → **T<sub>H</sub>1 分泌 IFN-γ** → 活化巨噬細胞的胞內殺菌。\n\n**肉芽腫的兩種結局**：小 → 清除細菌；大 → **乾酪性壞死**＋纖維包裹（可見**蘭氏巨細胞與類上皮細胞**）→ 細菌**休眠 ＝ 潛伏結核**，未來可能再活化。\n\n📍 mycobacteria 章 §2.2 致病機轉。",
     "topics": ["結核分枝桿菌", "致病機轉", "細胞媒介免疫"],
     "pattern": "選正確／單一概念題"
   },
@@ -2719,7 +2719,7 @@
       }
     ],
     "answer": ["E"],
-    "explain": "(E) 錯。⚠️ **TST 與 IGRA 兩者都只代表「曾經／近期感染（接觸過）」，都無法確認病灶是否為活動性結核。**\n\n| | **TST（Mantoux）** | **IGRA** |\n|---|---|---|\n| 做法 | 🔥 **皮內注射 PPD 5 單位** | **抽全血**，以 **ESAT-6、CFP-10** 刺激 |\n| 判讀 | 🔥 **48–72 小時看硬塊（induration），不是紅斑** | 測 **IFN-γ** 分泌量 |\n| 閾值 | **≥ 5 mm**（HIV／近期接觸者／纖維化 CXR／免疫抑制）、**≥ 10 mm**（高風險）、**≥ 15 mm**（一般低風險） | — |\n| 機制 | 🔥 **第四型（遲發型）過敏反應** | T 細胞再活化 |\n| 缺點 | ⚠️ **BCG 接種者可能偽陽性** | **昂貴、需儀器**；✓ **不受 BCG 影響** |\n\n**TB 診斷三步**：①**胸部 X 光**（**Ghon's complex ＝ 原發病灶＋淋巴結鈣化**，或空洞）②**TST 或 IGRA** ③**實驗室**（抹片抗酸染色**最快、特異性 > 95% 但敏感度僅約 50%**；培養 **Lowenstein-Jensen 蛋基質 4–6 週**；**Xpert MTB/RIF 約 1 小時 45 分鐘同時判 TB 與 rifampin 抗藥性**）。\n\n⚠️ **考古 20 題**：結核菌素試驗是**皮內注射**。⚠️ **考古 24 題 D**：**Lowenstein-Jensen 的孔雀綠只抑制其他細菌，不會抑制分枝桿菌**。\n\n📍 mycobacteria 章 §2.5 實驗室診斷。",
+    "explain": "(E) 錯。⚠️ **TST 與 IGRA 兩者都只代表「曾經／近期感染（接觸過）」，都無法確認病灶是否為活動性結核。**\n\n| | **TST（Mantoux）** | **IGRA** |\n|---|---|---|\n| 做法 | **皮內注射 PPD 5 單位** | **抽全血**，以 **ESAT-6、CFP-10** 刺激 |\n| 判讀 | **48–72 小時看硬塊（induration），不是紅斑** | 測 **IFN-γ** 分泌量 |\n| 閾值 | **≥ 5 mm**（HIV／近期接觸者／纖維化 CXR／免疫抑制）、**≥ 10 mm**（高風險）、**≥ 15 mm**（一般低風險） | — |\n| 機制 | **第四型（遲發型）過敏反應** | T 細胞再活化 |\n| 缺點 | ⚠️ **BCG 接種者可能偽陽性** | **昂貴、需儀器**；✓ **不受 BCG 影響** |\n\n**TB 診斷三步**：①**胸部 X 光**（**Ghon's complex ＝ 原發病灶＋淋巴結鈣化**，或空洞）②**TST 或 IGRA** ③**實驗室**（抹片抗酸染色**最快、特異性 > 95% 但敏感度僅約 50%**；培養 **Lowenstein-Jensen 蛋基質 4–6 週**；**Xpert MTB/RIF 約 1 小時 45 分鐘同時判 TB 與 rifampin 抗藥性**）。\n\n⚠️ **考古 20 題**：結核菌素試驗是**皮內注射**。⚠️ **考古 24 題 D**：**Lowenstein-Jensen 的孔雀綠只抑制其他細菌，不會抑制分枝桿菌**。\n\n📍 mycobacteria 章 §2.5 實驗室診斷。",
     "topics": ["結核菌素試驗", "IGRA", "診斷"],
     "pattern": "選錯誤／否定題"
   },
@@ -2752,7 +2752,7 @@
       }
     ],
     "answer": ["E"],
-    "explain": "**第一線 ＝ RIPE ＋ streptomycin**：**Rifampin、Isoniazid、Pyrazinamide、Ethambutol**。\n⚠️ **amikacin、kanamycin、capreomycin、fluoroquinolone 都是第二線** —— 🔥 **考古 15 題**考過這點。\n\n**療程（因生長慢又會休眠，至少 6 個月）**：\n| 階段 | 用藥 |\n|---|---|\n| **初始期（2 個月）** | **RMP ＋ INH ＋ PZA ＋ EMB** |\n| **持續期（4 個月）** | **RMP ＋ INH ＋ EMB** |\n\n**2025 WHO 新方案**：持續期把 **EMB 換成 moxifloxacin**，總療程縮短到 **4 個月**。\n\n**抗藥性定義（要會）**：\n- 🔥 **MDR-TB ＝ 對 RMP 與 INH 皆抗藥**；\n- 🔥 **XDR-TB ＝ MDR ＋ 氟奎諾酮抗藥 ＋ 三種注射藥（KM／AM／CAP）至少一種抗藥**（**台灣目前沒有 XDR 病例**）。\n\n📌 **範圍提示（百十四共筆）**：🔥 **抗結核藥物的「作用機轉」期末不考**，但**藥名、兩期療程、MDR／XDR 定義仍要會**。（供國考記：INH→抑制 mycolic acid 合成、**周邊神經病變（缺 B6）**；RMP→抑制 RNA polymerase、**尿液橘紅**、**也治麻風**；PZA→**能進巨噬細胞**、高尿酸血症；EMB→抑制 arabinogalactan 合成、**視神經病變**。）\n\n📍 mycobacteria 章 §2.6 治療、§8 百十四共筆補充。",
+    "explain": "**第一線 ＝ RIPE ＋ streptomycin**：**Rifampin、Isoniazid、Pyrazinamide、Ethambutol**。\n⚠️ **amikacin、kanamycin、capreomycin、fluoroquinolone 都是第二線** —— **考古 15 題**考過這點。\n\n**療程（因生長慢又會休眠，至少 6 個月）**：\n| 階段 | 用藥 |\n|---|---|\n| **初始期（2 個月）** | **RMP ＋ INH ＋ PZA ＋ EMB** |\n| **持續期（4 個月）** | **RMP ＋ INH ＋ EMB** |\n\n**2025 WHO 新方案**：持續期把 **EMB 換成 moxifloxacin**，總療程縮短到 **4 個月**。\n\n**抗藥性定義（要會）**：\n- **MDR-TB ＝ 對 RMP 與 INH 皆抗藥**；\n- **XDR-TB ＝ MDR ＋ 氟奎諾酮抗藥 ＋ 三種注射藥（KM／AM／CAP）至少一種抗藥**（**台灣目前沒有 XDR 病例**）。\n\n📌 **範圍提示（百十四共筆）**：**抗結核藥物的「作用機轉」期末不考**，但**藥名、兩期療程、MDR／XDR 定義仍要會**。（供國考記：INH→抑制 mycolic acid 合成、**周邊神經病變（缺 B6）**；RMP→抑制 RNA polymerase、**尿液橘紅**、**也治麻風**；PZA→**能進巨噬細胞**、高尿酸血症；EMB→抑制 arabinogalactan 合成、**視神經病變**。）\n\n📍 mycobacteria 章 §2.6 治療、§8 百十四共筆補充。",
     "topics": ["抗結核藥物", "第一線用藥", "MDR-TB"],
     "pattern": "選錯誤／否定題"
   },
@@ -2785,7 +2785,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "🔥 **_M. leprae_ 是本章（甚至整個分枝桿菌屬）唯一「完全無法人工培養」的** —— **考古 18 題**。研究要**接種活體小鼠的足掌（footpad）**；**犰狳（armadillo）為自然宿主**。它也是**所有分枝桿菌中生長最慢的**，在宿主細胞內以**大包裹狀（globi）**繁殖。\n\n各選項錯在哪：\n- (A) ⚠️ **考古 5 題 B 的陷阱**：盛行率下降是**因為有效的「治療」，不是疫苗** —— **目前沒有有效疫苗**（WHO 仍在試驗）。\n- (C) 🔥 **lepromin 只能確認「類結核型」**；**結節型對 lepromin 無反應**。\n- (E) 侵犯**源自外胚層的組織 —— 皮膚與周邊神經**（寄生在皮膚巨噬細胞與周邊神經的 **Schwann cell**），**侷限在身體較涼的部位（皮膚、鼻、上呼吸道），很少侵犯內臟**。潛伏期 **2–5 年**。\n\n🔥 **兩型對照（取決於宿主免疫反應）**：\n| | **類結核型（少菌）** | **結節型（多菌）** |\n|---|---|---|\n| 皮膚 | 少數紅斑／脫色斑塊 | **大量結節、組織破壞嚴重** |\n| 神經 | **完全失去感覺、神經腫大** | 斑塊狀感覺喪失、**神經不腫大** |\n| 組織 | 淋巴細胞浸潤、**有 Langhans 細胞**、**菌很少** | **泡沫狀巨噬細胞**、**無 Langhans**、**大量抗酸性菌** |\n| **傳染力** | **低** | **高** |\n| lepromin | **陽性** | **無反應** |\n\n🔥 **漢生桿菌（Hansen bacillus）＝ _M. leprae_**（考古 22 題）。\n\n📍 mycobacteria 章 §3 麻風病與 _M. leprae_。",
+    "explain": "**_M. leprae_ 是本章（甚至整個分枝桿菌屬）唯一「完全無法人工培養」的** —— **考古 18 題**。研究要**接種活體小鼠的足掌（footpad）**；**犰狳（armadillo）為自然宿主**。它也是**所有分枝桿菌中生長最慢的**，在宿主細胞內以**大包裹狀（globi）**繁殖。\n\n各選項錯在哪：\n- (A) ⚠️ **考古 5 題 B 的陷阱**：盛行率下降是**因為有效的「治療」，不是疫苗** —— **目前沒有有效疫苗**（WHO 仍在試驗）。\n- (C) **lepromin 只能確認「類結核型」**；**結節型對 lepromin 無反應**。\n- (E) 侵犯**源自外胚層的組織 —— 皮膚與周邊神經**（寄生在皮膚巨噬細胞與周邊神經的 **Schwann cell**），**侷限在身體較涼的部位（皮膚、鼻、上呼吸道），很少侵犯內臟**。潛伏期 **2–5 年**。\n\n**兩型對照（取決於宿主免疫反應）**：\n| | **類結核型（少菌）** | **結節型（多菌）** |\n|---|---|---|\n| 皮膚 | 少數紅斑／脫色斑塊 | **大量結節、組織破壞嚴重** |\n| 神經 | **完全失去感覺、神經腫大** | 斑塊狀感覺喪失、**神經不腫大** |\n| 組織 | 淋巴細胞浸潤、**有 Langhans 細胞**、**菌很少** | **泡沫狀巨噬細胞**、**無 Langhans**、**大量抗酸性菌** |\n| **傳染力** | **低** | **高** |\n| lepromin | **陽性** | **無反應** |\n\n**漢生桿菌（Hansen bacillus）＝ _M. leprae_**（考古 22 題）。\n\n📍 mycobacteria 章 §3 麻風病與 _M. leprae_。",
     "topics": ["麻風病", "M. leprae"],
     "pattern": "選正確／單一概念題"
   },
@@ -2818,7 +2818,7 @@
       }
     ],
     "answer": ["C"],
-    "explain": "🔥 這張對照表是**必考**：\n\n| | **_Nocardia_** | **_Actinomyces_** |\n|---|---|---|\n| **mycolic acid** | **有（50–62 碳，較短）** | **無** |\n| **抗酸性染色** | 🔥 **弱陽性** | 🔥 **陰性（典型 G＋）** |\n| **氧氣需求** | 🔥 **絕對需氧** | 🔥 **厭氧** |\n| **存在** | **環境（土壤）中普遍存在** | **人體正常菌叢**（上呼吸道、腸胃道、女性生殖道，⚠️ **不含皮膚**）|\n| **感染模式** | 🔥 **外源性（exogenous）** | 🔥 **內源性（endogenous）** |\n| **宿主** | **免疫抑制者（T 細胞缺損）** | **免疫健全者也會**（條件是組織受傷：外傷、手術、牙科處理、IUD）|\n| **菌落** | **氣生菌絲（aerial hyphae）** | **臼齒狀（molar tooth）** |\n| **招牌病灶** | 🔥 **足菌腫（mycetoma）、腦膿瘍** | 🔥 **硫磺顆粒（sulfur granules）** |\n| **治療** | 🔥 **sulfadiazine／TMP-SMX**（⚠️ **penicillin 不行，會產 β-lactamase**）| 🔥 **penicillin 有效** |\n\n- (D) ⚠️ **考古 17 題直接考「硫磺顆粒 → 放線菌屬（_Actinomyces_）」** —— 黃／橘色，是**大量絲狀菌體被磷酸鈣黏結**的團塊。\n- (E) 🎙️ 顯微鏡下像黴菌菌絲，**但它們是細菌（原核、無細胞核）**，**會被抗菌藥抑制、不受抗真菌藥影響**。\n\n⚠️ 另一個易混：**Actinomycetes（類／門，連 _Mycobacterium_ 都在其下）≠ Actinomyces（屬）**；**Actinomycetes 主要生長在土壤（考古 9 題），是大部分天然抗生素的來源**。\n\n📍 mycobacteria 章 §5.2 _Nocardia_、§6.1 _Actinomyces_、§6.2 對照表。",
+    "explain": "這張對照表是**必考**：\n\n| | **_Nocardia_** | **_Actinomyces_** |\n|---|---|---|\n| **mycolic acid** | **有（50–62 碳，較短）** | **無** |\n| **抗酸性染色** | **弱陽性** | **陰性（典型 G＋）** |\n| **氧氣需求** | **絕對需氧** | **厭氧** |\n| **存在** | **環境（土壤）中普遍存在** | **人體正常菌叢**（上呼吸道、腸胃道、女性生殖道，⚠️ **不含皮膚**）|\n| **感染模式** | **外源性（exogenous）** | **內源性（endogenous）** |\n| **宿主** | **免疫抑制者（T 細胞缺損）** | **免疫健全者也會**（條件是組織受傷：外傷、手術、牙科處理、IUD）|\n| **菌落** | **氣生菌絲（aerial hyphae）** | **臼齒狀（molar tooth）** |\n| **招牌病灶** | **足菌腫（mycetoma）、腦膿瘍** | **硫磺顆粒（sulfur granules）** |\n| **治療** | **sulfadiazine／TMP-SMX**（⚠️ **penicillin 不行，會產 β-lactamase**）| **penicillin 有效** |\n\n- (D) ⚠️ **考古 17 題直接考「硫磺顆粒 → 放線菌屬（_Actinomyces_）」** —— 黃／橘色，是**大量絲狀菌體被磷酸鈣黏結**的團塊。\n- (E) 🎙️ 顯微鏡下像黴菌菌絲，**但它們是細菌（原核、無細胞核）**，**會被抗菌藥抑制、不受抗真菌藥影響**。\n\n⚠️ 另一個易混：**Actinomycetes（類／門，連 _Mycobacterium_ 都在其下）≠ Actinomyces（屬）**；**Actinomycetes 主要生長在土壤（考古 9 題），是大部分天然抗生素的來源**。\n\n📍 mycobacteria 章 §5.2 _Nocardia_、§6.1 _Actinomyces_、§6.2 對照表。",
     "topics": ["Nocardia", "Actinomyces", "抗酸性染色"],
     "pattern": "選正確／單一概念題"
   },
@@ -2851,7 +2851,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "(D) 錯。🔥 **NTM 的用藥與結核不同**（**考古 4 題 D 就是在考這點**），而且**各 Runyon 群也不一樣**：\n- **MAC**：**clarithromycin（或 azithromycin）＋ ethambutol ＋ rifabutin**；\n- **快速生長群（第 IV 群）**：對常用抗分枝桿菌藥抗藥，但對 🎙️ **五種（背起來）—— amikacin、imipenem、clarithromycin、cefoxitin、sulfonamide** 敏感；\n- **_M. kansasii_** 比較例外，**可用抗結核藥（INH＋RIF＋EMB）**。\n\n🔥 **Runyon 分類（以固態培養基上 5 天為界）**：\n| 群 | 名稱 | 色素 | 代表菌 |\n|---|---|---|---|\n| **I** | **Photochromogens** | **有光才產色素** | **_M. kansasii_、_M. marinum_** |\n| **II** | **Scotochromogens** | **無光也產色素** | **_M. scrofulaceum_**（頸部淋巴結炎）|\n| **III** | **Nonchromogens** | **都不產色素** | **_M. avium_、_M. intracellulare_** |\n| **IV** | **Rapid growers（< 5 天）** | — | **_M. fortuitum_、_M. chelonae_、_M. abscessus_** |\n\n🎙️ 口訣：**Photo ＝ 要照光才有色；Scoto ＝ 黑暗（scotopic）也有色；Non ＝ 都沒色；IV ＝ 快**。\n\n**其他招牌**：**_M. marinum_ → 游泳池肉芽腫（只在 34 °C 生長）**；**_M. ulcerans_ → Buruli ulcer（不能在 33 °C 以上生長，非洲特有）**；**MAC → 肺部疾病、Lady Windermere syndrome、孤立性肺結節**。**台灣 NTM 發生率持續上升，MAC 佔 30.0%、_M. abscessus_ 17.5%**。\n\n📍 mycobacteria 章 §4 非結核性分枝桿菌（NTM）。",
+    "explain": "(D) 錯。**NTM 的用藥與結核不同**（**考古 4 題 D 就是在考這點**），而且**各 Runyon 群也不一樣**：\n- **MAC**：**clarithromycin（或 azithromycin）＋ ethambutol ＋ rifabutin**；\n- **快速生長群（第 IV 群）**：對常用抗分枝桿菌藥抗藥，但對 🎙️ **五種（背起來）—— amikacin、imipenem、clarithromycin、cefoxitin、sulfonamide** 敏感；\n- **_M. kansasii_** 比較例外，**可用抗結核藥（INH＋RIF＋EMB）**。\n\n**Runyon 分類（以固態培養基上 5 天為界）**：\n| 群 | 名稱 | 色素 | 代表菌 |\n|---|---|---|---|\n| **I** | **Photochromogens** | **有光才產色素** | **_M. kansasii_、_M. marinum_** |\n| **II** | **Scotochromogens** | **無光也產色素** | **_M. scrofulaceum_**（頸部淋巴結炎）|\n| **III** | **Nonchromogens** | **都不產色素** | **_M. avium_、_M. intracellulare_** |\n| **IV** | **Rapid growers（< 5 天）** | — | **_M. fortuitum_、_M. chelonae_、_M. abscessus_** |\n\n🎙️ 口訣：**Photo ＝ 要照光才有色；Scoto ＝ 黑暗（scotopic）也有色；Non ＝ 都沒色；IV ＝ 快**。\n\n**其他招牌**：**_M. marinum_ → 游泳池肉芽腫（只在 34 °C 生長）**；**_M. ulcerans_ → Buruli ulcer（不能在 33 °C 以上生長，非洲特有）**；**MAC → 肺部疾病、Lady Windermere syndrome、孤立性肺結節**。**台灣 NTM 發生率持續上升，MAC 佔 30.0%、_M. abscessus_ 17.5%**。\n\n📍 mycobacteria 章 §4 非結核性分枝桿菌（NTM）。",
     "topics": ["NTM", "Runyon 分類", "MAC"],
     "pattern": "選錯誤／否定題"
   },
@@ -2884,7 +2884,7 @@
       }
     ],
     "answer": ["E"],
-    "explain": "🔥 **微厭氧菌（需約 5% 氧氣）四隻要一起記**：**_Campylobacter_、_Helicobacter_、_Treponema_、_Borrelia_**。\n\n🎙️ 老師原話：**「超過 5% 不行，氧氣太高不行、太低不行，會死掉、會養不起來。這些都是要一起記的。」**\n\n(E) ⚠️ **_M. pneumoniae_ 是「絕對需氧（strict aerobe）」** —— 這是**黴漿菌屬的例外**（屬本身是**兼性厭氧**），🔥 **考古第 1 題就考這個！**\n- 🎙️ 老師給的普遍規律：**「肺部的就是好氧，一定是好氧。」**\n\n⚠️ 🎙️ **老師說期末的選項可能會放期中出現過的比較** —— **微厭氧菌、A-B toxin、以人為唯一宿主的菌**這三組都要回去複習。\n\n📍 spiro-myco 章 §2.1 _T. pallidum_ 特性、§5.3 _Mycoplasma pneumoniae_。",
+    "explain": "**微厭氧菌（需約 5% 氧氣）四隻要一起記**：**_Campylobacter_、_Helicobacter_、_Treponema_、_Borrelia_**。\n\n🎙️ 老師原話：**「超過 5% 不行，氧氣太高不行、太低不行，會死掉、會養不起來。這些都是要一起記的。」**\n\n(E) ⚠️ **_M. pneumoniae_ 是「絕對需氧（strict aerobe）」** —— 這是**黴漿菌屬的例外**（屬本身是**兼性厭氧**），**考古第 1 題就考這個！**\n- 🎙️ 老師給的普遍規律：**「肺部的就是好氧，一定是好氧。」**\n\n⚠️ 🎙️ **老師說期末的選項可能會放期中出現過的比較** —— **微厭氧菌、A-B toxin、以人為唯一宿主的菌**這三組都要回去複習。\n\n📍 spiro-myco 章 §2.1 _T. pallidum_ 特性、§5.3 _Mycoplasma pneumoniae_。",
     "topics": ["微厭氧菌", "氧氣需求"],
     "pattern": "選錯誤／否定題"
   },
@@ -2917,7 +2917,7 @@
       }
     ],
     "answer": ["C"],
-    "explain": "🔥🔥 🎙️ 老師說**這是最常考的觀念**：\n\n> **「因為你感染以後會終身帶抗體，所以驗那個（treponemal）抗體並不表示你好了或沒好。但 VDRL 跟 RPR 是可以用來檢驗你是否已經好了 —— 它是用 titer 去驗的。」**\n\n🎙️ 例：一開始 **1:1024**，治療後降到 **1:8 或 1:4**，就表示治好了。\n\n| | **Non-treponemal test** | **Treponemal test** |\n|---|---|---|\n| **功能** | 🔥 **初步篩檢** ＋ **追蹤療效** | 🔥 **確診** |\n| **抗原** | 🔥 **牛心脂（cardiolipin）** | 🔥 **_T. pallidum_ 本身** |\n| **原理** | 偵測感染後產生的**非特異性 anti-cardiolipin 抗體** | 直接偵測 **specific anti-_T. pallidum_ Ab** |\n| **種類** | 🔥 **VDRL、RPR** | 🔥 **FTA-Abs、TPPA／TPHA** |\n| **特性** | **SLE、毒品注射、懷孕容易偽陽性**；AIDS 容易偽陰性 | **偽陽性率僅 1–2%**，⚠️ **抗體終生存在** |\n\n⚠️ (E) **Weil-Felix test 是驗立克次體的，不是梅毒**（抗原是 _Proteus_ 的 **OX2／OX19／OXK**）—— **考古 9 題的陷阱**。\n\n🎙️ **VDRL 的來歷**：一、二次世界大戰時阿兵哥返營要篩檢梅毒，發現病人會產生攻擊細胞膜 **cardiolipin** 的非特異性自體免疫抗體；**心臟上有很多這種脂質**，可從牛等大型屠宰動物身上分離來當篩檢工具（故稱**牛心脂**）。也因為是自體免疫抗體，所以**偽陽性率高（SLE、anti-cardiolipin syndrome、孕婦）**。\n\n📍 spiro-myco 章 §2.5 診斷。",
+    "explain": "🎙️ 老師說**這是最常考的觀念**：\n\n> **「因為你感染以後會終身帶抗體，所以驗那個（treponemal）抗體並不表示你好了或沒好。但 VDRL 跟 RPR 是可以用來檢驗你是否已經好了 —— 它是用 titer 去驗的。」**\n\n🎙️ 例：一開始 **1:1024**，治療後降到 **1:8 或 1:4**，就表示治好了。\n\n| | **Non-treponemal test** | **Treponemal test** |\n|---|---|---|\n| **功能** | **初步篩檢** ＋ **追蹤療效** | **確診** |\n| **抗原** | **牛心脂（cardiolipin）** | **_T. pallidum_ 本身** |\n| **原理** | 偵測感染後產生的**非特異性 anti-cardiolipin 抗體** | 直接偵測 **specific anti-_T. pallidum_ Ab** |\n| **種類** | **VDRL、RPR** | **FTA-Abs、TPPA／TPHA** |\n| **特性** | **SLE、毒品注射、懷孕容易偽陽性**；AIDS 容易偽陰性 | **偽陽性率僅 1–2%**，⚠️ **抗體終生存在** |\n\n⚠️ (E) **Weil-Felix test 是驗立克次體的，不是梅毒**（抗原是 _Proteus_ 的 **OX2／OX19／OXK**）—— **考古 9 題的陷阱**。\n\n🎙️ **VDRL 的來歷**：一、二次世界大戰時阿兵哥返營要篩檢梅毒，發現病人會產生攻擊細胞膜 **cardiolipin** 的非特異性自體免疫抗體；**心臟上有很多這種脂質**，可從牛等大型屠宰動物身上分離來當篩檢工具（故稱**牛心脂**）。也因為是自體免疫抗體，所以**偽陽性率高（SLE、anti-cardiolipin syndrome、孕婦）**。\n\n📍 spiro-myco 章 §2.5 診斷。",
     "topics": ["梅毒", "VDRL／RPR", "血清學診斷"],
     "pattern": "選正確／單一概念題"
   },
@@ -2950,7 +2950,7 @@
       }
     ],
     "answer": ["C"],
-    "explain": "🔥 🎙️ 老師明說**「國考題就是『性行為是唯一的傳染途徑』—— 錯！」**\n\n**除性行為外還有：體液、血液、輸血、打針，以及 🔥 垂直傳染（媽媽生小孩）** → **所以懷孕婦女在早、中、晚期都要驗梅毒**。\n\n🔥🔥 **三期的感染力（國考題）**：**第一、二期最強** —— 🎙️ **「因為一期跟二期都是外放型的；三期就躲進去了，就不太具有感染力了。」**\n\n🔥🔥 **空窗期（老師說這是「未來的醫生們的基本常識」）**：**梅毒一個月、愛滋三個月**。\n- 🎙️ 理由：**「它其實沒有什麼 virulence factor，就是跟人類共存，所以人類要很久才能發現『我有外來物了』。」**\n- 🎙️ 懷疑有危險性行為 → **直接去打 penicillin**（老師每年都舉《華爾街之狼》：李奧納多蜜月前先打兩針 penicillin）。\n\n**病程招牌**：\n| 期 | 時間 | 招牌 |\n|---|---|---|\n| **第一期** | 接觸後 **10–90 天** | 🔥 **無痛的硬性下疳（chancre）** |\n| **第二期** | **6–8 週後** | **全身紅疹 ＋ flu-like**，🔥 **此時已是菌血症**；**扁平濕疣（condylomata lata）** |\n| **潛伏期** | **10–40 年** | 未治療者約 **1/3** 進入第三期 |\n| **第三期** | | **梅毒瘤、神經性梅毒、心血管性梅毒** |\n\n⚠️ (E) **Hutchinson's triad（間質性角膜炎 ＋ 神經性失聰 ＋ 牙齒骨骼畸形）是「先天性梅毒」，不是第二期** —— **考古 23 題**。\n\n🔥 **治療 ＝ penicillin！！！** 🎙️「penicillin 目前在臨床上幾乎已經沒有效了，唯一有效的只剩梅毒。」\n\n📍 spiro-myco 章 §2.3 梅毒的病程、§2.4 治療。",
+    "explain": "🎙️ 老師明說**「國考題就是『性行為是唯一的傳染途徑』—— 錯！」**\n\n**除性行為外還有：體液、血液、輸血、打針，以及 垂直傳染（媽媽生小孩）** → **所以懷孕婦女在早、中、晚期都要驗梅毒**。\n\n**三期的感染力（國考題）**：**第一、二期最強** —— 🎙️ **「因為一期跟二期都是外放型的；三期就躲進去了，就不太具有感染力了。」**\n\n**空窗期（老師說這是「未來的醫生們的基本常識」）**：**梅毒一個月、愛滋三個月**。\n- 🎙️ 理由：**「它其實沒有什麼 virulence factor，就是跟人類共存，所以人類要很久才能發現『我有外來物了』。」**\n- 🎙️ 懷疑有危險性行為 → **直接去打 penicillin**（老師每年都舉《華爾街之狼》：李奧納多蜜月前先打兩針 penicillin）。\n\n**病程招牌**：\n| 期 | 時間 | 招牌 |\n|---|---|---|\n| **第一期** | 接觸後 **10–90 天** | **無痛的硬性下疳（chancre）** |\n| **第二期** | **6–8 週後** | **全身紅疹 ＋ flu-like**，**此時已是菌血症**；**扁平濕疣（condylomata lata）** |\n| **潛伏期** | **10–40 年** | 未治療者約 **1/3** 進入第三期 |\n| **第三期** | | **梅毒瘤、神經性梅毒、心血管性梅毒** |\n\n⚠️ (E) **Hutchinson's triad（間質性角膜炎 ＋ 神經性失聰 ＋ 牙齒骨骼畸形）是「先天性梅毒」，不是第二期** —— **考古 23 題**。\n\n**治療 ＝ penicillin！！！** 🎙️「penicillin 目前在臨床上幾乎已經沒有效了，唯一有效的只剩梅毒。」\n\n📍 spiro-myco 章 §2.3 梅毒的病程、§2.4 治療。",
     "topics": ["梅毒", "傳染途徑", "病程"],
     "pattern": "選正確／單一概念題"
   },
@@ -2983,7 +2983,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "🔥 **原因是快速的抗原變異（antigenic variation）**。🎙️ 老師完整演了一遍機制：\n\n> 細菌進入體內 → 免疫系統發燒、要清除它 → **它把抗原變異掉** → 身體覺得「東西不見了，是不是被清除掉了」就**退燒** → 沒多久又發現「新的」抗原（其實根本沒有新的感染）→ **又發燒**。\n\n🔥 **「只要抗原變異一次，就會再發燒一次」** → 所以**媒介不同，發作次數就不同**：\n\n| 媒介 | 結果 |\n|---|---|\n| 🔥 **體蝨（body louse）** | **迴歸熱 1–2 次**（只變異一次） |\n| 🔥 **軟蜱（soft tick）** | **迴歸熱 > 10 次**（可不斷變異） |\n| 🔥 **硬蜱（hard tick）** | **萊姆病（Lyme disease）** |\n\n⚠️ 🎙️ **老師明說媒介可能會考**（百十二共筆也有勘誤提醒）；**護理系已經考過抗原變異，老師警告醫學系要小心**。\n\n**其他重點**：迴歸熱**症狀是突發發燒（2–9 天）、寒顫、頭痛、肌肉或關節痛、噁心**，叮咬後 **2–15 天**發作；🔥 **診斷以顯微鏡檢為主**（比萊姆病容易看到）。\n\n⚠️ **_Borrelia_ 無法用革蘭氏染色**，要用**鹼性／苯胺染劑：Giemsa stain、Wright stain**。\n\n📍 spiro-myco 章 §3.2 _Borrelia burgdorferi_（迴歸熱）。",
+    "explain": "**原因是快速的抗原變異（antigenic variation）**。🎙️ 老師完整演了一遍機制：\n\n> 細菌進入體內 → 免疫系統發燒、要清除它 → **它把抗原變異掉** → 身體覺得「東西不見了，是不是被清除掉了」就**退燒** → 沒多久又發現「新的」抗原（其實根本沒有新的感染）→ **又發燒**。\n\n**「只要抗原變異一次，就會再發燒一次」** → 所以**媒介不同，發作次數就不同**：\n\n| 媒介 | 結果 |\n|---|---|\n| **體蝨（body louse）** | **迴歸熱 1–2 次**（只變異一次） |\n| **軟蜱（soft tick）** | **迴歸熱 > 10 次**（可不斷變異） |\n| **硬蜱（hard tick）** | **萊姆病（Lyme disease）** |\n\n⚠️ 🎙️ **老師明說媒介可能會考**（百十二共筆也有勘誤提醒）；**護理系已經考過抗原變異，老師警告醫學系要小心**。\n\n**其他重點**：迴歸熱**症狀是突發發燒（2–9 天）、寒顫、頭痛、肌肉或關節痛、噁心**，叮咬後 **2–15 天**發作；**診斷以顯微鏡檢為主**（比萊姆病容易看到）。\n\n⚠️ **_Borrelia_ 無法用革蘭氏染色**，要用**鹼性／苯胺染劑：Giemsa stain、Wright stain**。\n\n📍 spiro-myco 章 §3.2 _Borrelia burgdorferi_（迴歸熱）。",
     "topics": ["Borrelia", "迴歸熱", "抗原變異"],
     "pattern": "選正確／單一概念題"
   },
@@ -3016,7 +3016,7 @@
       }
     ],
     "answer": ["C"],
-    "explain": "(C) 錯，而且錯兩處：\n- ⚠️ **不是病媒昆蟲傳播** —— 是**接觸被（鼠）尿汙染的溪流、河川、積水、潮濕土壤**，🔥 **經完整黏膜或皮膚的小傷口／擦傷滲透**。病原在這些地方**可存活達 6 週**。\n- ⚠️ 🔥 **沒有人傳人的紀錄**。\n\n💡 常見考法就是**「下列何種感染不是由病媒（vector）傳播？」→ 鉤端螺旋體病**。\n\n🔥🔥 🎙️ **老師的核心記法：「看到問號鉤端螺旋體，拜託請想到尿液。」** → 腎臟產生尿液、膀胱儲存尿液 → **「所以你就要記得它就是腎臟跟膀胱的疾病」**。路徑：**寄生在動物腎臟 → 排尿 → 人的傷口接觸 → 鑽到人的腎臟 → 再攻擊旁邊的肝臟**。\n\n🔥🔥 **Weil disease（老師說國考已經考了很多遍）＝ 黃疸型**：**黃疸 ＋ 腎衰竭 ＋ 出血**；約佔症狀性感染的 **10%**、死亡率 **10–15%**；⚠️ **有明顯黃疸但看不到肝壞死**，**存活者不留永久肝損傷、腎功能多可恢復**。\n\n**兩類宿主**：**Reservoir host（齧齒動物，無症狀、定植腎小管、大量排菌）** vs **Incidental host（狗、農場動物、人類，不會慢性帶原）**。\n\n**其他**：**絕對需氧、最適 28–30 °C、一端或兩端有鉤（故名「問號」）**；**治療 IV penicillin 或 doxycycline**（doxycycline 也可預防）。🎙️ **台灣 2006–2009 年颱風淹水時曾大流行** —— ⚠️ 老師當場追問**「近三年淹水後大爆發的是哪一支？」→ 類鼻疽（_Burkholderia pseudomallei_）**，**颱風污水要把這兩支一起想**。\n\n📍 spiro-myco 章 §4 _Leptospira interrogans_。",
+    "explain": "(C) 錯，而且錯兩處：\n- ⚠️ **不是病媒昆蟲傳播** —— 是**接觸被（鼠）尿汙染的溪流、河川、積水、潮濕土壤**，**經完整黏膜或皮膚的小傷口／擦傷滲透**。病原在這些地方**可存活達 6 週**。\n- ⚠️ **沒有人傳人的紀錄**。\n\n💡 常見考法就是**「下列何種感染不是由病媒（vector）傳播？」→ 鉤端螺旋體病**。\n\n🎙️ **老師的核心記法：「看到問號鉤端螺旋體，拜託請想到尿液。」** → 腎臟產生尿液、膀胱儲存尿液 → **「所以你就要記得它就是腎臟跟膀胱的疾病」**。路徑：**寄生在動物腎臟 → 排尿 → 人的傷口接觸 → 鑽到人的腎臟 → 再攻擊旁邊的肝臟**。\n\n**Weil disease（老師說國考已經考了很多遍）＝ 黃疸型**：**黃疸 ＋ 腎衰竭 ＋ 出血**；約佔症狀性感染的 **10%**、死亡率 **10–15%**；⚠️ **有明顯黃疸但看不到肝壞死**，**存活者不留永久肝損傷、腎功能多可恢復**。\n\n**兩類宿主**：**Reservoir host（齧齒動物，無症狀、定植腎小管、大量排菌）** vs **Incidental host（狗、農場動物、人類，不會慢性帶原）**。\n\n**其他**：**絕對需氧、最適 28–30 °C、一端或兩端有鉤（故名「問號」）**；**治療 IV penicillin 或 doxycycline**（doxycycline 也可預防）。🎙️ **台灣 2006–2009 年颱風淹水時曾大流行** —— ⚠️ 老師當場追問**「近三年淹水後大爆發的是哪一支？」→ 類鼻疽（_Burkholderia pseudomallei_）**，**颱風污水要把這兩支一起想**。\n\n📍 spiro-myco 章 §4 _Leptospira interrogans_。",
     "topics": ["Leptospira", "Weil disease", "鉤端螺旋體病"],
     "pattern": "臨床情境題"
   },
@@ -3049,7 +3049,7 @@
       }
     ],
     "answer": ["C"],
-    "explain": "老師說這是國考題，而且也有考過期末考。\n\n🔥 **細胞膜含固醇的只有三者**：**①哺乳動物細胞（mammalian cell）②真菌（fungi）③黴漿菌（mycoplasma）** —— **隨便其他細菌都沒有 sterol**。\n\n**為什麼黴漿菌要有**：🔥 **它沒有細胞壁**，所以**靠細胞膜上的固醇來維持細胞形狀** → **培養時培養基要加膽固醇（cholesterol）**。\n\n**黴漿菌的其他必考特性**：\n- 🔥 **最小的 free-living bacteria（0.3–0.5 μm）** → **可穿過孔徑 0.2–0.45 μm 的過濾器** → 🎙️ **常造成細胞培養的汙染**；\n- 🔥 **菌落像荷包蛋（fried-egg）**；\n- 🔥 **沒有細胞壁、沒有肽聚醣** → **β-lactam（penicillin、cefuroxime）與 vancomycin 完全無效**，要用**作用在蛋白質合成**的 **erythromycin、tetracycline、clindamycin**；\n- ⚠️ 反過來，**培養時可在培養基裡加 penicillin 當選擇性培養基**（抑制其他細菌）—— **考古 16 題**；\n- 🔥 **染色呈 Gram (−)**（沒有 peptidoglycan 抓不住 crystal violet），**但 16S rRNA 分類上與低 G＋C 的 Gram (＋)（_Clostridium_、_Lactobacillus_、_Streptococcus_）親近** —— 🎙️ 老師的比喻：**「這一支就是蛞蝓 —— 沒有蝸牛殼的那種蝸牛。它的祖先忘了做 cell wall 了。」**\n\n🎙️ 老師補充：**接下來的 mycoplasma、立克次體、披衣菌「都沒有辦法用 β-lactam 來做治療，因為它們都不太具有 cell wall」。**\n\n📍 spiro-myco 章 §5.1 黴漿菌總論。",
+    "explain": "老師說這是國考題，而且也有考過期末考。\n\n**細胞膜含固醇的只有三者**：**①哺乳動物細胞（mammalian cell）②真菌（fungi）③黴漿菌（mycoplasma）** —— **隨便其他細菌都沒有 sterol**。\n\n**為什麼黴漿菌要有**：**它沒有細胞壁**，所以**靠細胞膜上的固醇來維持細胞形狀** → **培養時培養基要加膽固醇（cholesterol）**。\n\n**黴漿菌的其他必考特性**：\n- **最小的 free-living bacteria（0.3–0.5 μm）** → **可穿過孔徑 0.2–0.45 μm 的過濾器** → 🎙️ **常造成細胞培養的汙染**；\n- **菌落像荷包蛋（fried-egg）**；\n- **沒有細胞壁、沒有肽聚醣** → **β-lactam（penicillin、cefuroxime）與 vancomycin 完全無效**，要用**作用在蛋白質合成**的 **erythromycin、tetracycline、clindamycin**；\n- ⚠️ 反過來，**培養時可在培養基裡加 penicillin 當選擇性培養基**（抑制其他細菌）—— **考古 16 題**；\n- **染色呈 Gram (−)**（沒有 peptidoglycan 抓不住 crystal violet），**但 16S rRNA 分類上與低 G＋C 的 Gram (＋)（_Clostridium_、_Lactobacillus_、_Streptococcus_）親近** —— 🎙️ 老師的比喻：**「這一支就是蛞蝓 —— 沒有蝸牛殼的那種蝸牛。它的祖先忘了做 cell wall 了。」**\n\n🎙️ 老師補充：**接下來的 mycoplasma、立克次體、披衣菌「都沒有辦法用 β-lactam 來做治療，因為它們都不太具有 cell wall」。**\n\n📍 spiro-myco 章 §5.1 黴漿菌總論。",
     "topics": ["Mycoplasma", "固醇", "細胞壁"],
     "pattern": "選正確／單一概念題"
   },
@@ -3082,7 +3082,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "(D) 錯。🔥 **L form 是細菌的一種「型態」（細胞壁缺損狀態，cell wall-deficient, CWD），不是細菌的「種類」** —— 🎙️ 老師的例子：**「正常的細菌，但是沒有細胞壁 —— 例如 _Bacillus_，有一天它忘記製造 cell wall 了。」**\n\n🎙️ 老師說她**純粹因為這是國考題才教**（「這個在臨床上我幾乎沒看過」），並逐條講了**三個考點**：\n\n| | **相同** | **相異** |\n|---|---|---|\n| | 🔥 **都沒有肽聚醣** → **都對 β-lactam 有抗性** | 🔥 **unstable L form 可以「uptake 製造 peptidoglycan 的基因」恢復成正常細菌；_Mycoplasma_ 是一輩子的事，永遠不會有 cell wall**<br>🔥 **L form 沒有 sterol；_Mycoplasma_ 有 sterol** |\n\n🎙️ **老師明說的考法**：**「下列何者選項是錯誤的 —— L-form 的細菌跟 Mycoplasma 有什麼差別。」**\n\n**L form 的兩種分類方式**：**Unstable（在有無細胞壁間切換）／Stable（一直沒有）**；**Natural（天然產生）／Artificial（實驗室抑制肽聚醣後形成）**。因為**缺細胞壁與細胞骨架**，無法正常二分裂 → **blebbing、tubulation、vesiculation**，產生的細胞大小不一。\n\n📍 spiro-myco 章 §5.2 L form bacteria。",
+    "explain": "(D) 錯。**L form 是細菌的一種「型態」（細胞壁缺損狀態，cell wall-deficient, CWD），不是細菌的「種類」** —— 🎙️ 老師的例子：**「正常的細菌，但是沒有細胞壁 —— 例如 _Bacillus_，有一天它忘記製造 cell wall 了。」**\n\n🎙️ 老師說**純粹因為這是國考題才教**，並逐條講了**三個考點**：\n\n| | **相同** | **相異** |\n|---|---|---|\n| | **都沒有肽聚醣** → **都對 β-lactam 有抗性** | **unstable L form 可以「uptake 製造 peptidoglycan 的基因」恢復成正常細菌；_Mycoplasma_ 是一輩子的事，永遠不會有 cell wall**<br>**L form 沒有 sterol；_Mycoplasma_ 有 sterol** |\n\n🎙️ **老師明說的考法**：**「下列何者選項是錯誤的 —— L-form 的細菌跟 Mycoplasma 有什麼差別。」**\n\n**L form 的兩種分類方式**：**Unstable（在有無細胞壁間切換）／Stable（一直沒有）**；**Natural（天然產生）／Artificial（實驗室抑制肽聚醣後形成）**。因為**缺細胞壁與細胞骨架**，無法正常二分裂 → **blebbing、tubulation、vesiculation**，產生的細胞大小不一。\n\n📍 spiro-myco 章 §5.2 L form bacteria。",
     "topics": ["L form", "Mycoplasma"],
     "pattern": "選錯誤／否定題"
   },
@@ -3115,7 +3115,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "典型的 **_Mycoplasma pneumoniae_**：🔥 **別名「Walking pneumonia（行走的肺炎）」** —— 🎙️「這個人得了肺炎還會走路，不會就是發燒不舒服。」\n\n⚠️ 🔥 **老師強調的「臨床盲點」**（講了很長並舉真實例子）：門診常用**「有沒有膿痰」**二分（**有膿痰 → 細菌 → 開抗生素**；**沒膿痰 → 病毒 → 只做症狀治療**），而**黴漿菌正好是「沒有膿痰的細菌感染」** → **久燒不退（可達數週）卻一直當病毒處理**；🎙️ 老師小孩同學**發燒三個禮拜**，進醫院一驗是黴漿菌，**吃三天抗生素就好了**。\n\n🔥 **致病過程**：**細胞膜上的 P1 adhesin 黏附呼吸道上皮的纖毛** → 吸取養分造成**纖毛壞死** → 宿主細胞壞死 → 細菌進入下呼吸道造成肺炎。🔥 **診斷最有效的方法是偵測 P1 adhesin**。另有**超級抗原** → 強烈免疫反應。\n\n🔥 **典型 vs 非典型肺炎（必考）**：\n| | **典型** | **非典型** |\n|---|---|---|\n| **病原** | **_S. pneumoniae_** | **_M. pneumoniae_、_Chlamydia_、病毒** |\n| **痰** | **多膿痰** | **少膿痰** |\n| **X 光** | **大葉性（lobar）** | **瀰漫性／斑狀浸潤** |\n| **WBC** | **增加** | **無明顯增加** |\n\n⚠️ 🔥 **非典型肺炎的 X 光嚴重程度通常比理學檢查／臨床症狀嚴重**（不成正比）—— **考古 22 題**。\n\n💡 延伸考點：**黴漿菌感染後的自體免疫性溶血性貧血**源於🔥 **分子類似性（molecular mimicry）** → 恢復期大量產生的 **IgM 冷凝集素**在低溫下與紅血球結合（考古 18 題）；⚠️ **它只感染人類，沒有鳥類保毒宿主**（考古 26 題）。\n\n📍 spiro-myco 章 §5.3 _Mycoplasma pneumoniae_。",
+    "explain": "典型的 **_Mycoplasma pneumoniae_**：**別名「Walking pneumonia（行走的肺炎）」** —— 🎙️「這個人得了肺炎還會走路，不會就是發燒不舒服。」\n\n⚠️ **老師強調的「臨床盲點」**（講了很長並舉真實例子）：門診常用**「有沒有膿痰」**二分（**有膿痰 → 細菌 → 開抗生素**；**沒膿痰 → 病毒 → 只做症狀治療**），而**黴漿菌正好是「沒有膿痰的細菌感染」** → **久燒不退（可達數週）卻一直當病毒處理**；🎙️ 老師小孩同學**發燒三個禮拜**，進醫院一驗是黴漿菌，**吃三天抗生素就好了**。\n\n**致病過程**：**細胞膜上的 P1 adhesin 黏附呼吸道上皮的纖毛** → 吸取養分造成**纖毛壞死** → 宿主細胞壞死 → 細菌進入下呼吸道造成肺炎。**診斷最有效的方法是偵測 P1 adhesin**。另有**超級抗原** → 強烈免疫反應。\n\n**典型 vs 非典型肺炎（必考）**：\n| | **典型** | **非典型** |\n|---|---|---|\n| **病原** | **_S. pneumoniae_** | **_M. pneumoniae_、_Chlamydia_、病毒** |\n| **痰** | **多膿痰** | **少膿痰** |\n| **X 光** | **大葉性（lobar）** | **瀰漫性／斑狀浸潤** |\n| **WBC** | **增加** | **無明顯增加** |\n\n⚠️ **非典型肺炎的 X 光嚴重程度通常比理學檢查／臨床症狀嚴重**（不成正比）—— **考古 22 題**。\n\n💡 延伸考點：**黴漿菌感染後的自體免疫性溶血性貧血**源於**分子類似性（molecular mimicry）** → 恢復期大量產生的 **IgM 冷凝集素**在低溫下與紅血球結合（考古 18 題）；⚠️ **它只感染人類，沒有鳥類保毒宿主**（考古 26 題）。\n\n📍 spiro-myco 章 §5.3 _Mycoplasma pneumoniae_。",
     "topics": ["M. pneumoniae", "非典型肺炎", "P1 adhesin"],
     "pattern": "臨床情境題"
   },
@@ -3148,7 +3148,7 @@
       }
     ],
     "answer": ["E"],
-    "explain": "(E) 錯 —— **萊姆病是 _Borrelia burgdorferi_；_Treponema pallidum_ 造成梅毒。**\n\n🔥🔥 🎙️ 老師說**英文學名一定要背，而且是「連續兩年的國考題」**：\n- 一年考「下列何者**正確**」，選項寫「**Lyme disease 的 pathogen 是 _Treponema pallidum_**」；\n- 下一年考「下列何者**錯誤**」，選項寫「**造成梅毒的致病菌是 _Borrelia burgdorferi_**」。\n- 🎙️ **「它直接考英文，不是寫中文 —— 因為寫中文很白痴嘛。所以這個英文大家要記起來。」**\n\n🔥 **三屬總整理**：\n| | **_T. pallidum_** | **_B. burgdorferi_** | **_L. interrogans_** |\n|---|---|---|---|\n| **疾病** | **梅毒** | **萊姆病** | **鉤端螺旋體病** |\n| **宿主** | **人（唯一宿主）** | 鼠、鹿、人、蜱 | 大鼠、狗、野生哺乳動物 |\n| **傳播** | **性行為、體液（含垂直）** | **硬蜱叮咬** | **鼠尿 → 水 → 傷口** |\n| **招牌** | **無痛下疳 → 紅疹 → 梅毒瘤／神經／心血管** | **遊走性紅斑（牛眼）** | **Weil disease** |\n\n其餘選項都對：\n- (A)(B) 🔥 🎙️ **「它的 axial filament 在 outer membrane 跟 inner membrane 中間 —— 所以它是革蘭氏陰性細菌，所以它也有 LPS。只要是革蘭氏陰性細菌都有 LPS，不要忘記。」** 🎙️ 運動方式**像螺絲釘順時針旋轉**（「這很像誰啊？很像 _H. pylori_」）。\n- (C) **_Leptospira_ 2014 年才被獨立出去**（自成一目），所以性質較遠但外型仍像螺旋體。\n- (D) **_B. burgdorferi_ 是大螺旋體（0.2–0.5 × 8–30 μm）**，🎙️「在血液裡面是染得到色的」，但仍需 **Giemsa／Wright stain** 而非革蘭氏染色。\n\n📍 spiro-myco 章 §1 螺旋體總論、§3.2 _Borrelia burgdorferi_。",
+    "explain": "(E) 錯 —— **萊姆病是 _Borrelia burgdorferi_；_Treponema pallidum_ 造成梅毒。**\n\n🎙️ 老師說**英文學名一定要背，而且是「連續兩年的國考題」**：\n- 一年考「下列何者**正確**」，選項寫「**Lyme disease 的 pathogen 是 _Treponema pallidum_**」；\n- 下一年考「下列何者**錯誤**」，選項寫「**造成梅毒的致病菌是 _Borrelia burgdorferi_**」。\n- 🎙️ **「它直接考英文，不是寫中文 —— 因為寫中文很白痴嘛。所以這個英文大家要記起來。」**\n\n**三屬總整理**：\n| | **_T. pallidum_** | **_B. burgdorferi_** | **_L. interrogans_** |\n|---|---|---|---|\n| **疾病** | **梅毒** | **萊姆病** | **鉤端螺旋體病** |\n| **宿主** | **人（唯一宿主）** | 鼠、鹿、人、蜱 | 大鼠、狗、野生哺乳動物 |\n| **傳播** | **性行為、體液（含垂直）** | **硬蜱叮咬** | **鼠尿 → 水 → 傷口** |\n| **招牌** | **無痛下疳 → 紅疹 → 梅毒瘤／神經／心血管** | **遊走性紅斑（牛眼）** | **Weil disease** |\n\n其餘選項都對：\n- (A)(B) 🎙️ **「它的 axial filament 在 outer membrane 跟 inner membrane 中間 —— 所以它是革蘭氏陰性細菌，所以它也有 LPS。只要是革蘭氏陰性細菌都有 LPS，不要忘記。」** 🎙️ 運動方式**像螺絲釘順時針旋轉**（「這很像誰啊？很像 _H. pylori_」）。\n- (C) **_Leptospira_ 2014 年才被獨立出去**（自成一目），所以性質較遠但外型仍像螺旋體。\n- (D) **_B. burgdorferi_ 是大螺旋體（0.2–0.5 × 8–30 μm）**，🎙️「在血液裡面是染得到色的」，但仍需 **Giemsa／Wright stain** 而非革蘭氏染色。\n\n📍 spiro-myco 章 §1 螺旋體總論、§3.2 _Borrelia burgdorferi_。",
     "topics": ["螺旋體", "學名", "endoflagella"],
     "pattern": "選錯誤／否定題"
   },
@@ -3181,7 +3181,7 @@
       }
     ],
     "answer": ["E"],
-    "explain": "🔥🔥 🎙️ 老師原話：**界定為「細菌」的五個要素「適用於披衣菌，也適用於立克次體，因為國考都考過」。**\n\n**五個理由**：\n1. **有內膜與外膜**（革蘭氏陰性菌特性，**有 LPS**）；\n2. 🔥 **同時具有 DNA 與 RNA**（**病毒只有其中一種**）；\n3. **有原核細胞的核糖體（50S 與 30S；真核是 40S 與 60S）**；\n4. **可自行合成細菌蛋白質、核酸、脂質**；\n5. 🔥 **對抗生素敏感**。\n\n(E) ⚠️ **「必須在宿主細胞內才能複製」正是它「像病毒」的地方**，不能用來證明它是細菌 —— 這就是題目要抓的點。\n\n**其他重點**：\n- **細胞壁缺乏肽聚醣** → **對 β-lactam 類有抗性**。🎙️ 老師說：**「抗生素我不會考（你們還沒學），但我會考 β-lactam —— 因為這個藥很重要，前面很多性質都跟它有關。」**\n- ⚠️ 🎙️ 肽聚醣其實是**有爭議的**：**「國考考『下列披衣菌的敘述何者錯誤』，第一個是『沒有 peptidoglycan』—— 你們就可以抓著這個去跟國考吵」**（它其實「有」，但是 transient 的）。\n- **LPS 內毒素活性弱、不易造成敗血症**；⚠️ **沒有 O antigen → 抗原性差**；**LPS 抗原為 _Chlamydia_ 與 _Chlamydophila_ 共有**。\n- 🔥 **種特異性抗原 ＝ 外膜蛋白**（也是分屬的依據）。\n\n📍 chlamydia-rickettsia 章 §1 披衣菌總論。",
+    "explain": "🎙️ 老師原話：**界定為「細菌」的五個要素「適用於披衣菌，也適用於立克次體，因為國考都考過」。**\n\n**五個理由**：\n1. **有內膜與外膜**（革蘭氏陰性菌特性，**有 LPS**）；\n2. **同時具有 DNA 與 RNA**（**病毒只有其中一種**）；\n3. **有原核細胞的核糖體（50S 與 30S；真核是 40S 與 60S）**；\n4. **可自行合成細菌蛋白質、核酸、脂質**；\n5. **對抗生素敏感**。\n\n(E) ⚠️ **「必須在宿主細胞內才能複製」正是它「像病毒」的地方**，不能用來證明它是細菌 —— 這就是題目要抓的點。\n\n**其他重點**：\n- **細胞壁缺乏肽聚醣** → **對 β-lactam 類有抗性**。🎙️ 老師說：**「抗生素我不會考（你們還沒學），但我會考 β-lactam —— 因為這個藥很重要，前面很多性質都跟它有關。」**\n- ⚠️ 🎙️ 肽聚醣其實是**有爭議的**：**「國考考『下列披衣菌的敘述何者錯誤』，第一個是『沒有 peptidoglycan』—— 你們就可以抓著這個去跟國考吵」**（它其實「有」，但是 transient 的）。\n- **LPS 內毒素活性弱、不易造成敗血症**；⚠️ **沒有 O antigen → 抗原性差**；**LPS 抗原為 _Chlamydia_ 與 _Chlamydophila_ 共有**。\n- **種特異性抗原 ＝ 外膜蛋白**（也是分屬的依據）。\n\n📍 chlamydia-rickettsia 章 §1 披衣菌總論。",
     "topics": ["Chlamydia", "細菌 vs 病毒"],
     "pattern": "選錯誤／否定題"
   },
@@ -3214,7 +3214,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "🔥🔥 🎙️ 老師原話：**「所以你要記得這個 EB 跟 RB —— 這個會考喔，我會考，國考也會考，都會考。」**\n\n**生長週期**：\n1. 🔥 **類孢子的 EB 負責感染** —— 黏附宿主細胞受體並刺激細胞將其攝入；\n2. 胞吞進入後**轉變為 RB 負責複製**；\n3. 以**二分裂**在細胞內形成大量**包含體（inclusion body）**；\n4. 包含體內的 **RB 再轉回 EB** 並被釋出；\n5. **釋出方式：裂解（lysis）或反胞吞（reverse endocytosis）**。\n\n| 特性 | **EB** | **RB** |\n|---|---|---|\n| **角色** | 🔥 **感染** | 🔥 **複製** |\n| **大小** | **0.2–0.3 μm** | **1 μm** |\n| **形態** | **electron dense core、堅硬** | **脆弱、多形態** |\n| **感染性** | **有** | **無** |\n| **RNA : DNA** | **1 : 1** | **3 : 1** |\n| **代謝活性** | **較低** | **高** |\n| **Trypsin 消化** | ✓ **有抗性** | **敏感** |\n\n(D) 正好說反了。\n\n(E) ⚠️ 🔥🔥 🎙️ **inclusion body 也是國考題**：**「考法是『披衣菌感染的週期裡會有一個 inclusion body，它是什麼東西？』—— 它本身就是『菌體』。」**（不是宿主的溶體，也不是病毒包涵體那種蛋白聚集。）\n\n📍 chlamydia-rickettsia 章 §1.1 生長週期。",
+    "explain": "**生長週期**：\n1. **類孢子的 EB 負責感染** —— 黏附宿主細胞受體並刺激細胞將其攝入；\n2. 胞吞進入後**轉變為 RB 負責複製**；\n3. 以**二分裂**在細胞內形成大量**包含體（inclusion body）**；\n4. 包含體內的 **RB 再轉回 EB** 並被釋出；\n5. **釋出方式：裂解（lysis）或反胞吞（reverse endocytosis）**。\n\n| 特性 | **EB** | **RB** |\n|---|---|---|\n| **角色** | **感染** | **複製** |\n| **大小** | **0.2–0.3 μm** | **1 μm** |\n| **形態** | **electron dense core、堅硬** | **脆弱、多形態** |\n| **感染性** | **有** | **無** |\n| **RNA : DNA** | **1 : 1** | **3 : 1** |\n| **代謝活性** | **較低** | **高** |\n| **Trypsin 消化** | ✓ **有抗性** | **敏感** |\n\n(D) 正好說反了。\n\n(E) ⚠️ 🎙️ **inclusion body 也是國考題**：**「考法是『披衣菌感染的週期裡會有一個 inclusion body，它是什麼東西？』—— 它本身就是『菌體』。」**（不是宿主的溶體，也不是病毒包涵體那種蛋白聚集。）\n\n📍 chlamydia-rickettsia 章 §1.1 生長週期。",
     "topics": ["Chlamydia", "EB／RB", "包含體"],
     "pattern": "選正確／單一概念題"
   },
@@ -3247,7 +3247,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "🔥🔥 🎙️ 老師說**這三種 serovar 是國考題（護理系先考，隔一兩年醫學系也考了）**：**「雖然沙眼披衣菌會造成這麼多疾病，但這三種疾病是由不同的 serovar 造成的 —— 這要記得，因為這是國考題。」**\n\n| 血清型 | 疾病 |\n|---|---|\n| 🔥 **Ab, B, Ba, C** | **砂眼（trachoma）→ 慢性肉芽腫發炎、可能失明** |\n| 🔥 **D–K** | **尿道炎、骨盆腔發炎（PID）、子宮外孕、新生兒肺炎、新生兒結膜炎、肝周炎、輸卵管阻塞 → 不孕** |\n| 🔥 **L1, L2, L3** | **性病性淋巴肉芽腫（LGV）** |\n\n🔥🔥 🎙️ **「拜託未來的醫生們，看到披衣菌要想到『性病』。披衣菌是美國盛行率最高的性病」**、**「比那些什麼梅毒、淋病、愛滋還要高。」** 🎙️ 老師也說**近年國考超常考這一隻**（「有一年的第一次跟第二次都考它」）。\n\n🔥 🎙️ **小朋友的肺炎是國考題**（老師叫大家把黃字圈起來）：**「考法就是『下列何者不是披衣菌會造成的疾病』—— 第一個沙眼、第二個性病，這兩個都是廢話；第三個就是『小朋友的肺炎』，而這個是對的。」**\n\n**LGV 的表現**：**腹股溝淋巴結腫大並粘連成塊**、生殖器與肛門部的**瘺管**、淋巴道阻塞；**治療用 doxycycline 21 天**。\n\n📍 chlamydia-rickettsia 章 §2.4 血清型總整理。",
+    "explain": "🎙️ 老師說**這三種 serovar 是國考題（護理系先考，隔一兩年醫學系也考了）**：**「雖然沙眼披衣菌會造成這麼多疾病，但這三種疾病是由不同的 serovar 造成的 —— 這要記得，因為這是國考題。」**\n\n| 血清型 | 疾病 |\n|---|---|\n| **Ab, B, Ba, C** | **砂眼（trachoma）→ 慢性肉芽腫發炎、可能失明** |\n| **D–K** | **尿道炎、骨盆腔發炎（PID）、子宮外孕、新生兒肺炎、新生兒結膜炎、肝周炎、輸卵管阻塞 → 不孕** |\n| **L1, L2, L3** | **性病性淋巴肉芽腫（LGV）** |\n\n🎙️ **「拜託未來的醫生們，看到披衣菌要想到『性病』。披衣菌是美國盛行率最高的性病」**、**「比那些什麼梅毒、淋病、愛滋還要高。」** 🎙️ 老師也說**近年國考超常考這一隻**（「有一年的第一次跟第二次都考它」）。\n\n🎙️ **小朋友的肺炎是國考題**（老師叫大家把黃字圈起來）：**「考法就是『下列何者不是披衣菌會造成的疾病』—— 第一個沙眼、第二個性病，這兩個都是廢話；第三個就是『小朋友的肺炎』，而這個是對的。」**\n\n**LGV 的表現**：**腹股溝淋巴結腫大並粘連成塊**、生殖器與肛門部的**瘺管**、淋巴道阻塞；**治療用 doxycycline 21 天**。\n\n📍 chlamydia-rickettsia 章 §2.4 血清型總整理。",
     "topics": ["C. trachomatis", "血清型", "砂眼／LGV"],
     "pattern": "選正確／單一概念題"
   },
@@ -3280,7 +3280,7 @@
       }
     ],
     "answer": ["E"],
-    "explain": "(E) 錯。**培養雖然「高度專一」但相對「不敏感」**；🔥 **核酸檢測（NAATs）敏感度 90–98% 且非常專一 → 美國 CDC 推薦**。抗體與抗原檢測（免疫螢光、ELISA）🎙️ **都不夠敏感**。\n\n🔥 **分泌物的鑑別（slides 特別標、百十四補上）**：⚠️ **分泌物清澈／黏液狀（mucoid, clear）＝ 披衣菌；不清澈（膿狀）＝ 淋病。**\n\n**_C. trachomatis_ 泌尿生殖道感染**：\n- **男性**：🔥 **非淋菌性尿道炎（NGU）**，🔥 **> 50% 無症狀**；**副睪炎**；🔥 **Reiter's syndrome ＝ 關節炎 ＋ 尿道炎 ＋ 結膜炎**（又稱**反應性關節炎**）。\n- **女性**：**子宮頸炎、尿道炎（大部分無症狀）**、**PID**、🔥 **肝周炎 ＝ Fitz-Hugh-Curtis syndrome**（⚠️ **淋病雙球菌也會引起**）、🔥 **輸卵管發炎阻塞 → 不孕**（🎙️ 只能做試管嬰兒）。\n\n**治療**：🔥 **doxycycline 或 tetracycline**；**9 歲以下兒童、孕婦 → erythromycin**；眼睛或生殖器感染 → **azithromycin 或 doxycycline**。\n\n📍 chlamydia-rickettsia 章 §2.2 泌尿生殖系統感染、§3.1 診斷、§3.2 治療。",
+    "explain": "(E) 錯。**培養雖然「高度專一」但相對「不敏感」**；**核酸檢測（NAATs）敏感度 90–98% 且非常專一 → 美國 CDC 推薦**。抗體與抗原檢測（免疫螢光、ELISA）🎙️ **都不夠敏感**。\n\n**分泌物的鑑別（slides 特別標、百十四補上）**：⚠️ **分泌物清澈／黏液狀（mucoid, clear）＝ 披衣菌；不清澈（膿狀）＝ 淋病。**\n\n**_C. trachomatis_ 泌尿生殖道感染**：\n- **男性**：**非淋菌性尿道炎（NGU）**，**> 50% 無症狀**；**副睪炎**；**Reiter's syndrome ＝ 關節炎 ＋ 尿道炎 ＋ 結膜炎**（又稱**反應性關節炎**）。\n- **女性**：**子宮頸炎、尿道炎（大部分無症狀）**、**PID**、**肝周炎 ＝ Fitz-Hugh-Curtis syndrome**（⚠️ **淋病雙球菌也會引起**）、**輸卵管發炎阻塞 → 不孕**（🎙️ 只能做試管嬰兒）。\n\n**治療**：**doxycycline 或 tetracycline**；**9 歲以下兒童、孕婦 → erythromycin**；眼睛或生殖器感染 → **azithromycin 或 doxycycline**。\n\n📍 chlamydia-rickettsia 章 §2.2 泌尿生殖系統感染、§3.1 診斷、§3.2 治療。",
     "topics": ["C. trachomatis", "NGU", "Reiter's syndrome"],
     "pattern": "選錯誤／否定題"
   },
@@ -3313,7 +3313,7 @@
       }
     ],
     "answer": ["E"],
-    "explain": "🎙️ 記法：**_C. trachomatis_ 三個「有」（plasmid、glycogen、對 sulfonamide 敏感）＋ 單一個圓形包含體**；**_C. pneumoniae_ 三個「無」＋ 梨形 EB**。\n\n| 性質 | **_C. trachomatis_** | **_C. pneumoniae_** | **_C. psittaci_** |\n|---|---|---|---|\n| **宿主範圍** | 主要感染人類 | 主要感染人類 | 🔥 **主要感染鳥類**／偶爾人類 |\n| **Biovars** | **LGV and trachoma** | 🔥 **TWAR** | 多 |\n| **疾病** | LGV、砂眼、眼—生殖道、嬰兒肺炎 | **支氣管炎、肺炎、鼻竇炎、咽炎、冠狀動脈疾病** | **肺炎** |\n| **EB 型態** | 圓形、narrow periplasmic space | 🔥 **梨形、large periplasmic space** | 圓形、narrow |\n| **包含體** | 🔥 **圓形、每個細胞「單一個」** | 多個、大小一致 | 多個、大小不一致 |\n| **Plasmid DNA** | **有** | **無** | **有** |\n| **碘染 glycogen** | **有** | **無** | — |\n| **對 sulfonamide** | **敏感** | **不敏感** | **不敏感** |\n\n**_C. pneumoniae_ 的延伸考點**：🔥 **與動脈粥狀硬化（atherosclerosis）／冠狀動脈疾病有關**（肺炎造成血管發炎形成斑塊，**實際因果仍有爭議**）；也是**非典型肺炎**的病原之一。\n\n**_C. psittaci_（鸚鵡披衣菌）**：字源 **psittakos（希臘文「鸚鵡」）**；從無症狀到**嚴重支氣管肺炎**，造成**發炎細胞浸潤、壞死、出血**。\n\n📍 chlamydia-rickettsia 章 §3 _Chlamydophila_ 屬、三種披衣菌的鑑別表。",
+    "explain": "🎙️ 記法：**_C. trachomatis_ 三個「有」（plasmid、glycogen、對 sulfonamide 敏感）＋ 單一個圓形包含體**；**_C. pneumoniae_ 三個「無」＋ 梨形 EB**。\n\n| 性質 | **_C. trachomatis_** | **_C. pneumoniae_** | **_C. psittaci_** |\n|---|---|---|---|\n| **宿主範圍** | 主要感染人類 | 主要感染人類 | **主要感染鳥類**／偶爾人類 |\n| **Biovars** | **LGV and trachoma** | **TWAR** | 多 |\n| **疾病** | LGV、砂眼、眼—生殖道、嬰兒肺炎 | **支氣管炎、肺炎、鼻竇炎、咽炎、冠狀動脈疾病** | **肺炎** |\n| **EB 型態** | 圓形、narrow periplasmic space | **梨形、large periplasmic space** | 圓形、narrow |\n| **包含體** | **圓形、每個細胞「單一個」** | 多個、大小一致 | 多個、大小不一致 |\n| **Plasmid DNA** | **有** | **無** | **有** |\n| **碘染 glycogen** | **有** | **無** | — |\n| **對 sulfonamide** | **敏感** | **不敏感** | **不敏感** |\n\n**_C. pneumoniae_ 的延伸考點**：**與動脈粥狀硬化（atherosclerosis）／冠狀動脈疾病有關**（肺炎造成血管發炎形成斑塊，**實際因果仍有爭議**）；也是**非典型肺炎**的病原之一。\n\n**_C. psittaci_（鸚鵡披衣菌）**：字源 **psittakos（希臘文「鸚鵡」）**；從無症狀到**嚴重支氣管肺炎**，造成**發炎細胞浸潤、壞死、出血**。\n\n📍 chlamydia-rickettsia 章 §3 _Chlamydophila_ 屬、三種披衣菌的鑑別表。",
     "topics": ["Chlamydophila", "披衣菌鑑別"],
     "pattern": "選正確／單一概念題"
   },
@@ -3346,7 +3346,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "🔥 **eschar（洞穿式皮膚潰瘍型焦痂）是恙蟲病最重要的招牌**，加上**蘭嶼**就幾乎可以確定。\n\n⭐⭐⭐ **_Orientia tsutsugamushi_（恙蟲東方體）—— 老師特別點名**：\n- **字源：日文 tsutsuga（病）＋ mushi（蟲）**；疾病 ＝ **叢林型斑疹傷寒／恙蟲病（scrub typhus）**。\n- 🔥 **台灣有病例**，🎙️ **多流行於本島花東、高雄柴山／壽山、蘭嶼**（蘭嶼有**紅蟎**；紅蟎是八足生物、蜘蛛的近親）。\n- **帶原宿主：蟎、齧齒動物**；**媒介：蟎（mite）、恙蟲（chigger，紅蟎）**。\n- **症狀**：頭痛、發燒、肌肉痛、咳嗽、腸胃道症狀；🔥 **麻疹樣紅疹（morbilliform rash）**；🔥 **eschar**；**脾腫大、淋巴結腫大**；出血與血管內凝血。\n- 🔥 **分期**：**早期白血球低下、肝功能異常**；**晚期肺炎、腦炎、心肌炎**。🔥 **可能致命。**\n- 🔥 **Weil-Felix test：只有 OXK 是 ＋＋＋**（其他三隻 OXK 都是 −）。\n\n🔥🔥🔥 🎙️ **老師明說她會怎麼考**：**「我大概不太會考細菌名 —— 除了這一隻『恙蟲東方體』。我只會考『疾病名字』對到它的 reservoir（宿主）是誰、還有它的媒介是誰就好了。」**（但她隨即補充**「國考好像也是會考細菌名耶……你們是醫學系，你們全部都要記啊」**。）\n\n🔥 另外：**那張斑疹傷寒群總表「拜託全部都要記 —— 除了 Weil-Felix 結果不用記，那大概是醫技系的範圍」**（老師自己說 Weil-Felix 不是考試重點）。\n\n📍 chlamydia-rickettsia 章 §4.2 斑疹傷寒群必背表、§4.3 _Orientia tsutsugamushi_。",
+    "explain": "**eschar（洞穿式皮膚潰瘍型焦痂）是恙蟲病最重要的招牌**，加上**蘭嶼**就幾乎可以確定。\n\n⭐⭐⭐ **_Orientia tsutsugamushi_（恙蟲東方體）—— 老師特別點名**：\n- **字源：日文 tsutsuga（病）＋ mushi（蟲）**；疾病 ＝ **叢林型斑疹傷寒／恙蟲病（scrub typhus）**。\n- **台灣有病例**，🎙️ **多流行於本島花東、高雄柴山／壽山、蘭嶼**（蘭嶼有**紅蟎**；紅蟎是八足生物、蜘蛛的近親）。\n- **帶原宿主：蟎、齧齒動物**；**媒介：蟎（mite）、恙蟲（chigger，紅蟎）**。\n- **症狀**：頭痛、發燒、肌肉痛、咳嗽、腸胃道症狀；**麻疹樣紅疹（morbilliform rash）**；**eschar**；**脾腫大、淋巴結腫大**；出血與血管內凝血。\n- **分期**：**早期白血球低下、肝功能異常**；**晚期肺炎、腦炎、心肌炎**。**可能致命。**\n- **Weil-Felix test：只有 OXK 是 ＋＋＋**（其他三隻 OXK 都是 −）。\n\n🎙️ **老師明說她會怎麼考**：**「我大概不太會考細菌名 —— 除了這一隻『恙蟲東方體』。我只會考『疾病名字』對到它的 reservoir（宿主）是誰、還有它的媒介是誰就好了。」**（但她隨即補充**「國考好像也是會考細菌名耶……你們是醫學系，你們全部都要記啊」**。）\n\n另外：**那張斑疹傷寒群總表「拜託全部都要記 —— 除了 Weil-Felix 結果不用記，那大概是醫技系的範圍」**（老師自己說 Weil-Felix 不是考試重點）。\n\n📍 chlamydia-rickettsia 章 §4.2 斑疹傷寒群必背表、§4.3 _Orientia tsutsugamushi_。",
     "topics": ["Orientia tsutsugamushi", "恙蟲病", "eschar"],
     "pattern": "臨床情境題"
   },
@@ -3379,7 +3379,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "🔥🔥 🎙️ **老師教的記法**：**「什麼樣子的動物才會『帶領流行』？」→ 只有人類。** → 🔥 **所以 _R. prowazekii_ 造成的「流行性」斑疹傷寒，帶原宿主就是人類**，媒介是**體蝨（louse）**。\n\n| | **_R. rickettsii_** | **_R. prowazekii_** | **_R. typhi_** | **_O. tsutsugamushi_** |\n|---|---|---|---|---|\n| **疾病** | **落磯山斑疹熱** | **流行性斑疹傷寒** | **地方性／鼠型斑疹傷寒** | **恙蟲病** |\n| **帶原宿主** | **野生齧齒動物** | 🔥 **人** | **貓、齧齒動物** | **蟎、齧齒動物** |\n| **媒介** | 🔥 **蜱（tick）** | 🔥 **體蝨（louse）** | 🔥 **跳蚤（flea）** | 🔥 **蟎／恙蟲（mite）** |\n\n**四者共同點**：🔥 **都有 flu-like syndrome（頭痛、發燒、肌肉痛）**、🔥 **都會造成血管炎（vasculitis）**。\n\n🔥🔥 🎙️ **為什麼叫「斑疹」（老師最強調的機制）**：**「它最大最大的特色就是它會住在血管的上皮細胞（endothelial cell）裡面，然後去破壞這個血管 → 造成血管炎 → 所以才會有全身紅斑。」**\n- **複製位置的差別**：**_R. rickettsii_ 在內皮細胞的「細胞質與細胞核」中複製**（紅疹主要分布在**手腕、前臂、腳踝、腳掌**，美國最常見）；**_R. prowazekii_ 只在「細胞質」中複製**。\n\n**立克次體目共同特性**：**革蘭氏陰性桿菌**、🔥 **絕對胞內寄生**、🔥 **絕對需氧**、🔥 **由節肢動物傳播**、染色用 **Giemsa 或 Gimenez stain**、🔥 **治療用 tetracycline 或 doxycycline**（⚠️ **不能用 β-lactam**）。\n\n🎙️ **共筆大綱提醒：寄生蟲學及實驗的期末筆試也很有機會考傳染媒介！**\n\n📍 chlamydia-rickettsia 章 §4.1 共同特性、§4.2 斑疹傷寒群必背表。",
+    "explain": "🎙️ **老師教的記法**：**「什麼樣子的動物才會『帶領流行』？」→ 只有人類。** → **所以 _R. prowazekii_ 造成的「流行性」斑疹傷寒，帶原宿主就是人類**，媒介是**體蝨（louse）**。\n\n| | **_R. rickettsii_** | **_R. prowazekii_** | **_R. typhi_** | **_O. tsutsugamushi_** |\n|---|---|---|---|---|\n| **疾病** | **落磯山斑疹熱** | **流行性斑疹傷寒** | **地方性／鼠型斑疹傷寒** | **恙蟲病** |\n| **帶原宿主** | **野生齧齒動物** | **人** | **貓、齧齒動物** | **蟎、齧齒動物** |\n| **媒介** | **蜱（tick）** | **體蝨（louse）** | **跳蚤（flea）** | **蟎／恙蟲（mite）** |\n\n**四者共同點**：**都有 flu-like syndrome（頭痛、發燒、肌肉痛）**、**都會造成血管炎（vasculitis）**。\n\n🎙️ **為什麼叫「斑疹」（老師最強調的機制）**：**「它最大最大的特色就是它會住在血管的上皮細胞（endothelial cell）裡面，然後去破壞這個血管 → 造成血管炎 → 所以才會有全身紅斑。」**\n- **複製位置的差別**：**_R. rickettsii_ 在內皮細胞的「細胞質與細胞核」中複製**（紅疹主要分布在**手腕、前臂、腳踝、腳掌**，美國最常見）；**_R. prowazekii_ 只在「細胞質」中複製**。\n\n**立克次體目共同特性**：**革蘭氏陰性桿菌**、**絕對胞內寄生**、**絕對需氧**、**由節肢動物傳播**、染色用 **Giemsa 或 Gimenez stain**、**治療用 tetracycline 或 doxycycline**（⚠️ **不能用 β-lactam**）。\n\n🎙️ **共筆大綱提醒：寄生蟲學及實驗的期末筆試也很有機會考傳染媒介！**\n\n📍 chlamydia-rickettsia 章 §4.1 共同特性、§4.2 斑疹傷寒群必背表。",
     "topics": ["立克次體", "斑疹傷寒", "媒介與宿主"],
     "pattern": "選正確／單一概念題"
   },
@@ -3412,7 +3412,7 @@
       }
     ],
     "answer": ["A"],
-    "explain": "🔥🔥 🎙️ **老師直接預告考法**：**「我們今天教過了幾隻蜱，所以我考蜱你們就知道會怎麼考 ——『下列何者疾病是由蜱當媒介傳染的』，有包括萊姆病、洛磯山斑疹熱、還有這個（ehrlichiosis／anaplasmosis）。蜱很厲害哦，蜱可以帶很多菌。」**\n\n**蜱（tick）傳播的**：\n- **萊姆病（_B. burgdorferi_）—— 硬蜱**；**迴歸熱 —— 軟蜱（或體蝨）**；\n- **落磯山斑疹熱（_R. rickettsii_）**；\n- **_Ehrlichia_／_Anaplasma_（軟蜱）**。\n\n**_Ehrlichia_ 與 _Anaplasma_**（🎙️「以前就只有前五個，後來發現國考還是會考 Ehrlichia 跟 Anaplasma，所以又放進來了」）：\n- 🔥 **感染對象：單核球（monocytes）與顆粒性白血球（granulocytes）**；\n- **_E. chaffeensis_ → human monocytic ehrlichiosis**；**_E. ewingii_ → human granulocytic ehrlichiosis**；**_A. phagocytophilum_ → human granulocytic anaplasmosis**；\n- **帶原宿主：鹿、狗、齧齒動物、綿羊**；**Weil-Felix 全為 −**；\n- 🔥 **實驗室變化：白血球低下、血小板減少、轉胺酶上升、低血鈉症**；\n- 🔥 **治療 doxycycline**；⚠️ **目前無疫苗**。\n\n⚠️ 其他選項的媒介：**流行性斑疹傷寒 ＝ 體蝨**、**地方性斑疹傷寒 ＝ 跳蚤**、**恙蟲病 ＝ 蟎**、**鉤端螺旋體病 ＝ 沒有病媒（接觸鼠尿汙染的水）**、**Q fever ＝ 沒有 vector（吸入含 SCV 的汙染塵土）**、**砂眼 ＝ 接觸傳染**。\n\n📍 chlamydia-rickettsia 章 §4.2 斑疹傷寒群必背表、§4.4 _Ehrlichia_ 與 _Anaplasma_。",
+    "explain": "🎙️ **老師直接預告考法**：**「我們今天教過了幾隻蜱，所以我考蜱你們就知道會怎麼考 ——『下列何者疾病是由蜱當媒介傳染的』，有包括萊姆病、洛磯山斑疹熱、還有這個（ehrlichiosis／anaplasmosis）。蜱很厲害哦，蜱可以帶很多菌。」**\n\n**蜱（tick）傳播的**：\n- **萊姆病（_B. burgdorferi_）—— 硬蜱**；**迴歸熱 —— 軟蜱（或體蝨）**；\n- **落磯山斑疹熱（_R. rickettsii_）**；\n- **_Ehrlichia_／_Anaplasma_（軟蜱）**。\n\n**_Ehrlichia_ 與 _Anaplasma_**（🎙️「以前就只有前五個，後來發現國考還是會考 Ehrlichia 跟 Anaplasma，所以又放進來了」）：\n- **感染對象：單核球（monocytes）與顆粒性白血球（granulocytes）**；\n- **_E. chaffeensis_ → human monocytic ehrlichiosis**；**_E. ewingii_ → human granulocytic ehrlichiosis**；**_A. phagocytophilum_ → human granulocytic anaplasmosis**；\n- **帶原宿主：鹿、狗、齧齒動物、綿羊**；**Weil-Felix 全為 −**；\n- **實驗室變化：白血球低下、血小板減少、轉胺酶上升、低血鈉症**；\n- **治療 doxycycline**；⚠️ **目前無疫苗**。\n\n⚠️ 其他選項的媒介：**流行性斑疹傷寒 ＝ 體蝨**、**地方性斑疹傷寒 ＝ 跳蚤**、**恙蟲病 ＝ 蟎**、**鉤端螺旋體病 ＝ 沒有病媒（接觸鼠尿汙染的水）**、**Q fever ＝ 沒有 vector（吸入含 SCV 的汙染塵土）**、**砂眼 ＝ 接觸傳染**。\n\n📍 chlamydia-rickettsia 章 §4.2 斑疹傷寒群必背表、§4.4 _Ehrlichia_ 與 _Anaplasma_。",
     "topics": ["立克次體", "蜱", "媒介"],
     "pattern": "選正確／單一概念題"
   },
@@ -3445,7 +3445,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "(D) 錯。⚠️ 🔥 **嚴格來說 _Coxiella_ 不是立克次體** —— 它屬於 **Gammaproteobacteria 綱**，而**立克次體是 Alphaproteobacteria 綱**。\n\n🔥🔥 🎙️ 老師說它和立克次體**「完全不像」**：**「早期認為它跟立克次體是同一個 lineage，結果發現它們其實不像 —— 因為它『沒有 vector』，沒有蟲蟲的傳染，它是靠它自己的。」** 反而因為有 **SCV／LCV 兩型**而比較像披衣菌。\n\n**兩種型態（電子顯微鏡下）**：\n- 🔥 **Small cell variant（SCV）：抗環境壓力**，**感染途徑就是吸入含類孢子 SCV 的汙染塵土**；\n- **Large cell variant（LCV）：代謝活躍**。\n\n🔥🔥🔥 🎙️ **Phase I／Phase II 是國考題**（老師開場就說「你們要仔細聽喔，耳朵張開喔，不然又跑來問我了」、**「這個是會考的，不要小看它 —— 它就考 Phase I 跟 Phase II 的抗體」**）：\n- **Phase I：完整的 LPS（抗原性差）**；\n- **Phase II：缺乏 O-antigen**；\n- 🔥 **急性期只驗到 phase II 抗體**；🔥 **慢性期 phase I 與 phase II 兩者兼具** —— **考古 12 題**。\n\n**臨床**：**急性 Q fever** ＝ 突發發燒、倦怠、大量出汗、嚴重頭痛、肌肉關節痛、乾咳、胸膜痛、意識混亂、腸胃道症狀；🔥 **不治療進入慢性期 → 非典型肺炎、肝炎、心內膜炎**（較嚴重）。\n\n🔥 **潛在生物恐攻武器**；⚠️ **目前沒有疫苗**。帶原宿主是**哺乳類、鳥禽（農場動物）**。\n\n📍 chlamydia-rickettsia 章 §4.5 _Coxiella burnetii_ 與 Q fever。",
+    "explain": "(D) 錯。⚠️ **嚴格來說 _Coxiella_ 不是立克次體** —— 它屬於 **Gammaproteobacteria 綱**，而**立克次體是 Alphaproteobacteria 綱**。\n\n🎙️ 老師說它和立克次體**「完全不像」**：**「早期認為它跟立克次體是同一個 lineage，結果發現它們其實不像 —— 因為它『沒有 vector』，沒有蟲蟲的傳染，它是靠它自己的。」** 反而因為有 **SCV／LCV 兩型**而比較像披衣菌。\n\n**兩種型態（電子顯微鏡下）**：\n- **Small cell variant（SCV）：抗環境壓力**，**感染途徑就是吸入含類孢子 SCV 的汙染塵土**；\n- **Large cell variant（LCV）：代謝活躍**。\n\nPhase I／Phase II 是國考題：\n- **Phase I：完整的 LPS（抗原性差）**；\n- **Phase II：缺乏 O-antigen**；\n- **急性期只驗到 phase II 抗體**；**慢性期 phase I 與 phase II 兩者兼具** —— **考古 12 題**。\n\n**臨床**：**急性 Q fever** ＝ 突發發燒、倦怠、大量出汗、嚴重頭痛、肌肉關節痛、乾咳、胸膜痛、意識混亂、腸胃道症狀；**不治療進入慢性期 → 非典型肺炎、肝炎、心內膜炎**（較嚴重）。\n\n**潛在生物恐攻武器**；⚠️ **目前沒有疫苗**。帶原宿主是**哺乳類、鳥禽（農場動物）**。\n\n📍 chlamydia-rickettsia 章 §4.5 _Coxiella burnetii_ 與 Q fever。",
     "topics": ["Coxiella burnetii", "Q fever", "Phase I／II"],
     "pattern": "選錯誤／否定題"
   },
@@ -3511,7 +3511,7 @@
       }
     ],
     "answer": ["A"],
-    "explain": "(A) 正確。🔥 **腫瘤抗原絕大多數是 self-antigen**（突變的 oncogene／tumor suppressor、differentiation antigen、異常醣化的 MUC-1 等），**拿來做疫苗風險太大**；也因為標的是 self-antigen，**標靶藥物旁邊的正常細胞仍會被波及**。\n\n🔥 **Oncoviral protein 是例外**：**HPV type 16 的 E6、E7 是「外來抗原」** → 🎙️ 老師說**「這是一個好對付的腫瘤」**。但**大部分臟器的腫瘤沒有 oncoviral／oncobacterial protein**，所以到現在還在找候選抗原。\n\n🔥 **腫瘤抗原總表（講義 p.5–7，Table 16.16）**：\n| 類別 | 代表抗原 | 腫瘤 |\n|---|---|---|\n| 突變的 oncogene／tumor suppressor | **CDK4、β-catenin、caspase 8** | Melanoma、Squamous cell ca. |\n| **Cancer-testis antigen** | **MAGE-1／MAGE-3／NY-ESO-1** | Melanoma、Breast、Glioma |\n| **Differentiation antigen** | **Tyrosinase** | **Melanoma** |\n| 異常基因表現 | **HER-2/neu（receptor tyrosine kinase）** | **Breast、Ovary** |\n| 異常轉譯後修飾 | **MUC-1**（低度醣化的 mucin） | Breast、Pancreas |\n| 🔥 **Oncoviral protein** | **HPV-16 E6／E7** | **Cervical carcinoma** |\n\n💡 **E6 → 降解 p53；E7 → 綁 Rb**（和病毒章一起記）。\n\n📍 tumor-immunity 章 §4 腫瘤抗原的種類與標靶治療。",
+    "explain": "(A) 正確。**腫瘤抗原絕大多數是 self-antigen**（突變的 oncogene／tumor suppressor、differentiation antigen、異常醣化的 MUC-1 等），**拿來做疫苗風險太大**；也因為標的是 self-antigen，**標靶藥物旁邊的正常細胞仍會被波及**。\n\n**Oncoviral protein 是例外**：**HPV type 16 的 E6、E7 是「外來抗原」** → 🎙️ 老師說**「這是一個好對付的腫瘤」**。但**大部分臟器的腫瘤沒有 oncoviral／oncobacterial protein**，所以到現在還在找候選抗原。\n\n**腫瘤抗原總表（講義 p.5–7，Table 16.16）**：\n| 類別 | 代表抗原 | 腫瘤 |\n|---|---|---|\n| 突變的 oncogene／tumor suppressor | **CDK4、β-catenin、caspase 8** | Melanoma、Squamous cell ca. |\n| **Cancer-testis antigen** | **MAGE-1／MAGE-3／NY-ESO-1** | Melanoma、Breast、Glioma |\n| **Differentiation antigen** | **Tyrosinase** | **Melanoma** |\n| 異常基因表現 | **HER-2/neu（receptor tyrosine kinase）** | **Breast、Ovary** |\n| 異常轉譯後修飾 | **MUC-1**（低度醣化的 mucin） | Breast、Pancreas |\n| **Oncoviral protein** | **HPV-16 E6／E7** | **Cervical carcinoma** |\n\n💡 **E6 → 降解 p53；E7 → 綁 Rb**（和病毒章一起記）。\n\n📍 tumor-immunity 章 §4 腫瘤抗原的種類與標靶治療。",
     "topics": ["腫瘤抗原", "HPV", "腫瘤疫苗"],
     "pattern": "選正確／單一概念題"
   },
@@ -3544,7 +3544,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "**裸抗體（naked antibody）只有兩條路**：🔥 ① **NK 經 CD16（FcγRIII）→ ADCC**；② **固定補體 → CDC**。\n\n(C) **接毒素是另一種「形式」的抗體藥物，不是裸抗體的機轉** —— 所以答 (D) 而不是 (E)。這就是老師愛玩的「看清楚問的是哪一種」。\n\n🔥 **抗體結合腫瘤抗原後的三種打法（Fig 16.18）**：\n| 形式 | 機轉 |\n|---|---|\n| **裸抗體** | **ADCC（NK／CD16）＋ CDC（補體）** |\n| **抗體–毒素接合（immunotoxin）** | 被腫瘤細胞 **internalize** → 毒素進入 → 毒殺 |\n| **抗體–放射核種（radionuclide）** | 放射線殺死該細胞**與周圍腫瘤細胞**；效果好但副作用大 |\n\n🎙️ 老師補充：**抗體媒介的毒殺不只 NK —— 任何帶 Fc receptor 的細胞（吞噬細胞）都可參與**，還提到 **trogocytosis（胞啃作用）**。\n\n⚠️ 🔥 **最重要的觀念：抗體不等於抑制** —— 結合抗原後可以是**中和（blocking／neutralizing）**，也可以是**擾動受體而活化（agonistic）**。🎙️「以後看到抗體要先問它是 positive 還是 negative。」\n\n💡 **腫瘤的反制**：🔥 **抗原調變（antigenic modulation）** —— 抗體一結合，腫瘤就快速 **endocytosis** 把免疫球蛋白吃掉，**NK 還沒來、補體還沒固定就沒了**。\n\n📍 tumor-immunity 章 §5 單株抗體療法、§10 腫瘤免疫逃脫的五大機制。",
+    "explain": "**裸抗體（naked antibody）只有兩條路**：① **NK 經 CD16（FcγRIII）→ ADCC**；② **固定補體 → CDC**。\n\n(C) **接毒素是另一種「形式」的抗體藥物，不是裸抗體的機轉** —— 所以答 (D) 而不是 (E)。這就是老師愛玩的「看清楚問的是哪一種」。\n\n**抗體結合腫瘤抗原後的三種打法（Fig 16.18）**：\n| 形式 | 機轉 |\n|---|---|\n| **裸抗體** | **ADCC（NK／CD16）＋ CDC（補體）** |\n| **抗體–毒素接合（immunotoxin）** | 被腫瘤細胞 **internalize** → 毒素進入 → 毒殺 |\n| **抗體–放射核種（radionuclide）** | 放射線殺死該細胞**與周圍腫瘤細胞**；效果好但副作用大 |\n\n🎙️ 老師補充：**抗體媒介的毒殺不只 NK —— 任何帶 Fc receptor 的細胞（吞噬細胞）都可參與**，還提到 **trogocytosis（胞啃作用）**。\n\n⚠️ **最重要的觀念：抗體不等於抑制** —— 結合抗原後可以是**中和（blocking／neutralizing）**，也可以是**擾動受體而活化（agonistic）**。🎙️「以後看到抗體要先問它是 positive 還是 negative。」\n\n💡 **腫瘤的反制**：**抗原調變（antigenic modulation）** —— 抗體一結合，腫瘤就快速 **endocytosis** 把免疫球蛋白吃掉，**NK 還沒來、補體還沒固定就沒了**。\n\n📍 tumor-immunity 章 §5 單株抗體療法、§10 腫瘤免疫逃脫的五大機制。",
     "topics": ["單株抗體", "ADCC", "CDC"],
     "pattern": "選正確／單一概念題"
   },
@@ -3577,7 +3577,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "(D) 錯。🔥 **CTLA-4 是 immune checkpoint（煞車），不是 CAR 的零件** —— **考古最愛把 CTLA-4 混進選項當錯誤答案**（113 w16、111 期中都考過）。\n\n🔥 **CAR 的三個零件 ＝ scFv（anti-CD19）＋ 共刺激域（4-1BB／CD28）＋ CD3ζ**。\n\n| 世代 | 胞內構造 | 解決的問題 |\n|---|---|---|\n| **1G** | **CD3ζ** | 有**毒殺能力**，但 T 細胞用完就死（**activation-induced cell death**） |\n| **2G** | CD3ζ ＋ **CD28** | 加上共刺激 → **proliferation／cytokine production** |\n| **3G** | CD3ζ ＋ CD28 ＋ **4-1BB、OX40（TNF 受體家族，接 TRAF2）** | 再加 **survival** 訊號，壽命更長 |\n\n💡 一句話記：**1G 毒殺 → 2G 增殖／細胞激素 → 3G 存活**。問「next generation 的優勢」就答 **All of the above**。\n\n**其他必考細節**：\n- 🔥 **專一性來自「抗體的單鏈可變區 scFv」**（不是 TCRα、不是 CD28、不是 CD3ζ、不是 MHC）—— 1141 記題第 61 題。scFv 把重鏈與輕鏈可變區接成單鏈，**只有一個 Fab**。\n- 🔥 **取「病人自己」的 T 細胞（autologous）**，用**病毒載體**送入 CAR 基因後回輸，屬 **adoptive cell transfer**。\n- 🔥 **最具代表性的急性副作用 ＝ CRS（cytokine release syndrome）** → 用 **IL-6 抗體（tocilizumab）** 處理（1141 記題第 62 題）。\n- **限制**：**對 solid tumor 效果差**（液態腫瘤才有現成表面分子）、**找不到專一抗原就沒有 CAR 可做**、**貴**（🎙️ 最早一劑約台幣 3,500 萬）。\n\n📍 tumor-immunity 章 §7 CAR-T 細胞療法。",
+    "explain": "(D) 錯。**CTLA-4 是 immune checkpoint（煞車），不是 CAR 的零件** —— **考古最愛把 CTLA-4 混進選項當錯誤答案**（113 w16、111 期中都考過）。\n\n**CAR 的三個零件 ＝ scFv（anti-CD19）＋ 共刺激域（4-1BB／CD28）＋ CD3ζ**。\n\n| 世代 | 胞內構造 | 解決的問題 |\n|---|---|---|\n| **1G** | **CD3ζ** | 有**毒殺能力**，但 T 細胞用完就死（**activation-induced cell death**） |\n| **2G** | CD3ζ ＋ **CD28** | 加上共刺激 → **proliferation／cytokine production** |\n| **3G** | CD3ζ ＋ CD28 ＋ **4-1BB、OX40（TNF 受體家族，接 TRAF2）** | 再加 **survival** 訊號，壽命更長 |\n\n💡 一句話記：**1G 毒殺 → 2G 增殖／細胞激素 → 3G 存活**。問「next generation 的優勢」就答 **All of the above**。\n\n**其他必考細節**：\n- **專一性來自「抗體的單鏈可變區 scFv」**（不是 TCRα、不是 CD28、不是 CD3ζ、不是 MHC）—— 1141 記題第 61 題。scFv 把重鏈與輕鏈可變區接成單鏈，**只有一個 Fab**。\n- **取「病人自己」的 T 細胞（autologous）**，用**病毒載體**送入 CAR 基因後回輸，屬 **adoptive cell transfer**。\n- **最具代表性的急性副作用 ＝ CRS（cytokine release syndrome）** → 用 **IL-6 抗體（tocilizumab）** 處理（1141 記題第 62 題）。\n- **限制**：**對 solid tumor 效果差**（液態腫瘤才有現成表面分子）、**找不到專一抗原就沒有 CAR 可做**、**貴**（🎙️ 最早一劑約台幣 3,500 萬）。\n\n📍 tumor-immunity 章 §7 CAR-T 細胞療法。",
     "topics": ["CAR-T", "scFv", "CRS"],
     "pattern": "選錯誤／否定題"
   },
@@ -3610,7 +3610,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "🔥 **3E theory（Burnet & Thomas 1957 的免疫監控 → immunoediting）**：\n\n| 階段 | 發生什麼 |\n|---|---|\n| **Elimination（清除）** | 🔥 **絕大多數腫瘤停在這一期**（(A) 錯在「most tumors 在 equilibrium 被清除」—— 清除是在 elimination）。招集 **CD4、CD8、γδ T、NKT、NK、macrophage、neutrophil**。🎙️「正在讀書的各位，身體都可能正處於這個 phase。」 |\n| **Equilibrium（平衡）** | ✓ 變異持續累積、**該死的死、不該死的留下**；腫瘤**失去 MHC I 呈現**、生長變慢（senescence）→ 不易被發現；NK 仍可辨識無 MHC 的細胞，但腫瘤也發展出保護手段 → **相安無事的 stable stage** |\n| **Escape（脫逃）** | **MHC I↓、IFN-γ 反應↓**、招募 **Treg、MDSC** → 數百至數千個細胞脫逃 → 大量增生、轉移（(C) 描述的是這一期） |\n\n🔥 **Elimination 期的四種武器**：**IFN-γ、Perforin、TRAIL、FasL**（FasL 結合 **CD95**；TRAIL 屬 TNF superfamily）。\n\n🔥 **超過 50% 的惡性癌具有「脫掉 MHC class I」的能力** —— 🎙️ 老師：**「如果要開十六堂課教人怎麼成為腫瘤，第一堂課就是如何丟掉 MHC。」**\n\n⚠️ **最經典的陷阱**：**immunoediting 的結果是「腫瘤脫逃」，不是「促進 T 細胞毒殺使腫瘤縮小」。**\n\n📍 tumor-immunity 章 §9 免疫監控與免疫編輯：3E 理論。",
+    "explain": "**3E theory（Burnet & Thomas 1957 的免疫監控 → immunoediting）**：\n\n| 階段 | 發生什麼 |\n|---|---|\n| **Elimination（清除）** | **絕大多數腫瘤停在這一期**（(A) 錯在「most tumors 在 equilibrium 被清除」—— 清除是在 elimination）。招集 **CD4、CD8、γδ T、NKT、NK、macrophage、neutrophil**。🎙️「正在讀書的各位，身體都可能正處於這個 phase。」 |\n| **Equilibrium（平衡）** | ✓ 變異持續累積、**該死的死、不該死的留下**；腫瘤**失去 MHC I 呈現**、生長變慢（senescence）→ 不易被發現；NK 仍可辨識無 MHC 的細胞，但腫瘤也發展出保護手段 → **相安無事的 stable stage** |\n| **Escape（脫逃）** | **MHC I↓、IFN-γ 反應↓**、招募 **Treg、MDSC** → 數百至數千個細胞脫逃 → 大量增生、轉移（(C) 描述的是這一期） |\n\n**Elimination 期的四種武器**：**IFN-γ、Perforin、TRAIL、FasL**（FasL 結合 **CD95**；TRAIL 屬 TNF superfamily）。\n\n**超過 50% 的惡性癌具有「脫掉 MHC class I」的能力** —— 🎙️ 老師：**「如果要開十六堂課教人怎麼成為腫瘤，第一堂課就是如何丟掉 MHC。」**\n\n⚠️ **最經典的陷阱**：**immunoediting 的結果是「腫瘤脫逃」，不是「促進 T 細胞毒殺使腫瘤縮小」。**\n\n📍 tumor-immunity 章 §9 免疫監控與免疫編輯：3E 理論。",
     "topics": ["免疫編輯", "3E theory"],
     "pattern": "選正確／單一概念題"
   },
@@ -3643,7 +3643,7 @@
       }
     ],
     "answer": ["A"],
-    "explain": "🔥 **這組植入實驗的對照一定要記熟**：\n\n| 植入的腫瘤 | **normal mice（有 T）** | **nude mice（無胸腺、無 T）** | 解讀 |\n|---|---|---|---|\n| **帶 MHC I** | **先長後消**（T 細胞清掉） | **一路長大** | 🔥 **CTL 需要 MHC I** |\n| **不帶 MHC I** | **長得比較快** | **長得比較慢** | 🔥 **NK 不需要 MHC I**；無 T 的宿主 **NK 反而更強** |\n| 把 MHC I 送回去 | 又回到第一組情形 | — | 可作為**基因療法** |\n\n各選項錯在哪：\n- (B) ⚠️ **裸鼠沒有 T 細胞 → 帶 MHC I 的腫瘤「一路長大」**，不會先長後消。\n- (C) ⚠️ 🔥 **裸鼠（FOXN1 突變）無胸腺 → 只缺 T 細胞免疫**；**macrophage 與 NK 不受影響（NK 反而更發達）**。\n- (D) ⚠️ 送回 MHC I 會**恢復 T 細胞毒殺** → 腫瘤被清掉。\n- (E) ⚠️ 剛好相反 —— **NK 走的是 missing self：缺 MHC I 時毒殺「更好」**。\n\n🔥 **臨床判讀**：**有 MHC 的腫瘤 → 以 T 細胞為主；沒 MHC 的腫瘤 → 以 NK 為主。** 這是精準醫療的基礎。\n\n🎙️ **也解釋了免疫療法為何「先消後復發」**：活化的 T 細胞**只殺得掉還留著 MHC I 的那一群**，沒 MHC 的留下來 → 復發。關鍵詞是**腫瘤的異質性（heterogeneity）**。\n\n📍 tumor-immunity 章 §10 MHC I 流失的實例與對策。",
+    "explain": "**這組植入實驗的對照一定要記熟**：\n\n| 植入的腫瘤 | **normal mice（有 T）** | **nude mice（無胸腺、無 T）** | 解讀 |\n|---|---|---|---|\n| **帶 MHC I** | **先長後消**（T 細胞清掉） | **一路長大** | **CTL 需要 MHC I** |\n| **不帶 MHC I** | **長得比較快** | **長得比較慢** | **NK 不需要 MHC I**；無 T 的宿主 **NK 反而更強** |\n| 把 MHC I 送回去 | 又回到第一組情形 | — | 可作為**基因療法** |\n\n各選項錯在哪：\n- (B) ⚠️ **裸鼠沒有 T 細胞 → 帶 MHC I 的腫瘤「一路長大」**，不會先長後消。\n- (C) ⚠️ **裸鼠（FOXN1 突變）無胸腺 → 只缺 T 細胞免疫**；**macrophage 與 NK 不受影響（NK 反而更發達）**。\n- (D) ⚠️ 送回 MHC I 會**恢復 T 細胞毒殺** → 腫瘤被清掉。\n- (E) ⚠️ 剛好相反 —— **NK 走的是 missing self：缺 MHC I 時毒殺「更好」**。\n\n**臨床判讀**：**有 MHC 的腫瘤 → 以 T 細胞為主；沒 MHC 的腫瘤 → 以 NK 為主。** 這是精準醫療的基礎。\n\n🎙️ **也解釋了免疫療法為何「先消後復發」**：活化的 T 細胞**只殺得掉還留著 MHC I 的那一群**，沒 MHC 的留下來 → 復發。關鍵詞是**腫瘤的異質性（heterogeneity）**。\n\n📍 tumor-immunity 章 §10 MHC I 流失的實例與對策。",
     "topics": ["MHC class I", "NK", "nude mice"],
     "pattern": "選正確／單一概念題"
   },
@@ -3676,7 +3676,7 @@
       }
     ],
     "answer": ["A"],
-    "explain": "| | **CTLA-4（CD152）** | **PD-1（CD279）** |\n|---|---|---|\n| 發現者 | **James P. Allison** | **本庶佑 Tasuku Honjo** |\n| 配體 | 🔥 **B7（CD80／CD86）**，與 **CD28 搶同一個位置**，親和力**高 >20 倍** | **PD-L1**（APC、腫瘤、發炎組織）、PD-L2 |\n| naïve T 上 | 不表現 | **不表現**（要抗原刺激後才上升） |\n| 作用時機 | 🔥 **活化早期、淋巴結 priming**；**Treg 大量表現** | **作用期（effector）、周邊組織／腫瘤旁** |\n| 結果 | 搶走 B7 → **anergy** | **activation-induced cell death、exhaustion** |\n| 藥物 | **ipilimumab（Yervoy）** | **pembrolizumab（Keytruda）、nivolumab（Opdivo）**；anti-PD-L1：atezolizumab |\n\n各選項錯在哪：\n- (B) ⚠️ 🔥 **最經典的錯誤選項** —— **CTLA-4 在 T 細胞（活化後）與 Treg 上，不在腫瘤細胞上；腫瘤表現的是 PD-L1。**\n- (C) ⚠️ **PD-1 在 naïve T 上不表現**，要**抗原刺激後**才快速上升。\n- (D) ⚠️ 🔥 **關鍵觀念：ICI 是「解除煞車（blockade）」，不是直接活化劑。**\n- (E) ⚠️ 藥物配對寫反了。\n\n💡 **2018 諾貝爾生理醫學獎**給 Allison 與 Honjo；🎙️ 兩人**在得諾貝爾之前先拿了台灣的唐獎** —— 老師：「唐獎現在是諾貝爾生理醫學獎的前哨站。」\n**副作用**：煞車放掉 → **自體免疫（irAE）**。\n\n📍 tumor-immunity 章 §13 免疫檢查點。",
+    "explain": "| | **CTLA-4（CD152）** | **PD-1（CD279）** |\n|---|---|---|\n| 發現者 | **James P. Allison** | **本庶佑 Tasuku Honjo** |\n| 配體 | **B7（CD80／CD86）**，與 **CD28 搶同一個位置**，親和力**高 >20 倍** | **PD-L1**（APC、腫瘤、發炎組織）、PD-L2 |\n| naïve T 上 | 不表現 | **不表現**（要抗原刺激後才上升） |\n| 作用時機 | **活化早期、淋巴結 priming**；**Treg 大量表現** | **作用期（effector）、周邊組織／腫瘤旁** |\n| 結果 | 搶走 B7 → **anergy** | **activation-induced cell death、exhaustion** |\n| 藥物 | **ipilimumab（Yervoy）** | **pembrolizumab（Keytruda）、nivolumab（Opdivo）**；anti-PD-L1：atezolizumab |\n\n各選項錯在哪：\n- (B) ⚠️ **最經典的錯誤選項** —— **CTLA-4 在 T 細胞（活化後）與 Treg 上，不在腫瘤細胞上；腫瘤表現的是 PD-L1。**\n- (C) ⚠️ **PD-1 在 naïve T 上不表現**，要**抗原刺激後**才快速上升。\n- (D) ⚠️ **關鍵觀念：ICI 是「解除煞車（blockade）」，不是直接活化劑。**\n- (E) ⚠️ 藥物配對寫反了。\n\n💡 **2018 諾貝爾生理醫學獎**給 Allison 與 Honjo；🎙️ 兩人**在得諾貝爾之前先拿了台灣的唐獎** —— 老師：「唐獎現在是諾貝爾生理醫學獎的前哨站。」\n**副作用**：煞車放掉 → **自體免疫（irAE）**。\n\n📍 tumor-immunity 章 §13 免疫檢查點。",
     "topics": ["免疫檢查點", "CTLA-4", "PD-1"],
     "pattern": "選正確／單一概念題"
   },
@@ -3709,7 +3709,7 @@
       }
     ],
     "answer": ["C"],
-    "explain": "(C) 錯。⚠️ 🔥 **M2 本身不是壞東西** —— 它原本的任務是**組織修復（tissue repair）與血管新生（angiogenesis）**，**只是「發生在腫瘤」就變成幫兇**。\n\n| | **M1（抗腫瘤）** | **M2 ＝ TAM（促腫瘤）** |\n|---|---|---|\n| 誘導 | 🔥 **IFN-γ**、LPS、GM-CSF | 🔥 **IL-10**、IL-4、IL-13、M-CSF、corticosteroid |\n| 分泌 | TNF-α、IL-1、**IL-12、IL-23**、CXCL10、**ROI** | **IL-10**、IL-1ra、CCL17／18／22 |\n| 功能 | 抗菌、**腫瘤抑制**、免疫刺激 | **組織修復與血管新生**、**促進腫瘤** |\n\n🔥 **TME 中的免疫抑制細胞（考古最愛考）＝ Treg、MDSC、TAM（M2）**（＋N2 嗜中性球）。⚠️ **CTL 與 IFN-γ 不是** —— 問「哪個不是免疫抑制細胞」而選項是 Treg／MDSC／TAM，就答 **None of the above**。\n🔥 **維持免疫抑制的可溶性因子 ＝ IL-10、TGF-β、IDO（＋PD-L1）**，答 **All of the above**。\n\n**Treg 的表面標記要背**：🔥 **CD3⁺ CD4⁺ CD25⁺ FOXP3⁺、CD127（IL-7R）⁻**；分泌 **IL-10、TGF-β**（⚠️ **不是 IFN-γ**）。🔥 **癌症病人高表達；自體免疫病人低表達**（FOXP3 突變 → **IPEX**）。\n🎙️ 老師的比喻：毒殺型 T 細胞是**荷槍的霹靂小組**，**Treg 就是坐在裡面喝茶的督導** ——「**越惡質的腫瘤，越喜歡用自己人打自己人。**」\n\n🎙️ **TME 這個字一定要記起來**；逆轉 TME 的手段：**IDO 抑制劑、IL-10／TGF-β 中和抗體、Treg 抑制劑、把 M2 轉回 M1**。\n\n📍 tumor-immunity 章 §12 腫瘤微環境（TME）。",
+    "explain": "(C) 錯。⚠️ **M2 本身不是壞東西** —— 它原本的任務是**組織修復（tissue repair）與血管新生（angiogenesis）**，**只是「發生在腫瘤」就變成幫兇**。\n\n| | **M1（抗腫瘤）** | **M2 ＝ TAM（促腫瘤）** |\n|---|---|---|\n| 誘導 | **IFN-γ**、LPS、GM-CSF | **IL-10**、IL-4、IL-13、M-CSF、corticosteroid |\n| 分泌 | TNF-α、IL-1、**IL-12、IL-23**、CXCL10、**ROI** | **IL-10**、IL-1ra、CCL17／18／22 |\n| 功能 | 抗菌、**腫瘤抑制**、免疫刺激 | **組織修復與血管新生**、**促進腫瘤** |\n\n**TME 中的免疫抑制細胞（考古最愛考）＝ Treg、MDSC、TAM（M2）**（＋N2 嗜中性球）。⚠️ **CTL 與 IFN-γ 不是** —— 問「哪個不是免疫抑制細胞」而選項是 Treg／MDSC／TAM，就答 **None of the above**。\n**維持免疫抑制的可溶性因子 ＝ IL-10、TGF-β、IDO（＋PD-L1）**，答 **All of the above**。\n\n**Treg 的表面標記要背**：**CD3⁺ CD4⁺ CD25⁺ FOXP3⁺、CD127（IL-7R）⁻**；分泌 **IL-10、TGF-β**（⚠️ **不是 IFN-γ**）。**癌症病人高表達；自體免疫病人低表達**（FOXP3 突變 → **IPEX**）。\n🎙️ 老師的比喻：毒殺型 T 細胞是**荷槍的霹靂小組**，**Treg 就是坐在裡面喝茶的督導** ——「**越惡質的腫瘤，越喜歡用自己人打自己人。**」\n\n🎙️ **TME 這個字一定要記起來**；逆轉 TME 的手段：**IDO 抑制劑、IL-10／TGF-β 中和抗體、Treg 抑制劑、把 M2 轉回 M1**。\n\n📍 tumor-immunity 章 §12 腫瘤微環境（TME）。",
     "topics": ["腫瘤微環境", "M1／M2", "Treg"],
     "pattern": "選錯誤／否定題"
   },
@@ -3742,7 +3742,7 @@
       }
     ],
     "answer": ["C"],
-    "explain": "(C) 正確。⚠️ 🔥 **IFN-γ 不是直接毒殺** —— 🎙️ 老師：**「要先鋪好型態，才有辦法砍頭。」** 它的角色是**對 priming 中的癌細胞「鋪路」**：上調大量死亡相關基因（蛋白質多半以 **proform** 存在），等真正的執行者（**perforin／granzyme B、FasL**）下令才動手。抗癌機轉是上調 🔥 **IRF1、Fas/FasL、p53**。\n\n⚠️ **這裡有兩題看似矛盾、要看清楚問什麼**：\n- 問「**分泌**抗癌 IFN-γ 的細胞」→ **NK、CTL、NKT（＋Th1、DC）＝ All of the above**；\n- 問「IFN-γ 與 CTL 的**直接毒殺作用**」→ **沒有直接關聯**。\n\n各選項錯在哪：\n- (B) ⚠️ **IFN-γ 是 type II interferon（又稱 immune interferon）**；**type I ＝ IFN-α（所有有核細胞）／IFN-β（偏好 fibroblast）**。\n- (D) ⚠️ 🔥 **IFN-γ knockout 小鼠與 perforin knockout 小鼠「都會」自發性長出腫瘤** → 兩者都是抗癌不可或缺的角色。\n- (E) ⚠️ 🎙️ **臨床不直接用 IFN-γ 治腫瘤**：它會活化全身免疫系統造成**迅速高燒**，太難控制；真要用也是**局部給藥**。\n\n**IFN-γ 的三大功能**：**Immunomodulation（macrophage-activating factor → M1、增加 MHC 與抗原呈現、促 Th1）／Antimicrobial（抑制病毒複製、autophagy 殺結核與沙門氏菌）／Anticancer（抑制生長、促凋亡、增加 MHC、抑制移動、增加藥物敏感性）**。\n\n📌 **範圍提示**：🎙️ **IFN-γ 的 JAK/STAT 訊號與 SOCS1/3、SHP2 負回饋，老師當場明說「不列入考試範圍」。**\n\n📍 tumor-immunity 章 §14 IFN-γ 的抗癌角色、§16（不考）。",
+    "explain": "(C) 正確。⚠️ **IFN-γ 不是直接毒殺** —— 🎙️ 老師：**「要先鋪好型態，才有辦法砍頭。」** 它的角色是**對 priming 中的癌細胞「鋪路」**：上調大量死亡相關基因（蛋白質多半以 **proform** 存在），等真正的執行者（**perforin／granzyme B、FasL**）下令才動手。抗癌機轉是上調 **IRF1、Fas/FasL、p53**。\n\n⚠️ **這裡有兩題看似矛盾、要看清楚問什麼**：\n- 問「**分泌**抗癌 IFN-γ 的細胞」→ **NK、CTL、NKT（＋Th1、DC）＝ All of the above**；\n- 問「IFN-γ 與 CTL 的**直接毒殺作用**」→ **沒有直接關聯**。\n\n各選項錯在哪：\n- (B) ⚠️ **IFN-γ 是 type II interferon（又稱 immune interferon）**；**type I ＝ IFN-α（所有有核細胞）／IFN-β（偏好 fibroblast）**。\n- (D) ⚠️ **IFN-γ knockout 小鼠與 perforin knockout 小鼠「都會」自發性長出腫瘤** → 兩者都是抗癌不可或缺的角色。\n- (E) ⚠️ 🎙️ **臨床不直接用 IFN-γ 治腫瘤**：它會活化全身免疫系統造成**迅速高燒**，太難控制；真要用也是**局部給藥**。\n\n**IFN-γ 的三大功能**：**Immunomodulation（macrophage-activating factor → M1、增加 MHC 與抗原呈現、促 Th1）／Antimicrobial（抑制病毒複製、autophagy 殺結核與沙門氏菌）／Anticancer（抑制生長、促凋亡、增加 MHC、抑制移動、增加藥物敏感性）**。\n\n📌 **範圍提示**：🎙️ **IFN-γ 的 JAK/STAT 訊號與 SOCS1/3、SHP2 負回饋，老師當場明說「不列入考試範圍」。**\n\n📍 tumor-immunity 章 §14 IFN-γ 的抗癌角色、§16（不考）。",
     "topics": ["IFN-γ", "抗腫瘤免疫"],
     "pattern": "選正確／單一概念題"
   },
@@ -3775,7 +3775,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "🎙️ **老師給的記法（說國考就這樣準備）**：**「大部分是器官專一性，只要記少數的非器官專一性 —— SLE、RA，其他大概都是器官專一性。」**\n\n| **器官專一性（organ-specific）** | **非器官專一性（全身性）** |\n|---|---|\n| **橋本氏甲狀腺炎**（甲狀腺） | 🔥 **全身性紅斑性狼瘡（SLE）** |\n| **Graves' disease**（甲狀腺） | 🔥 **類風濕性關節炎（RA）** |\n| **重症肌無力**（神經肌肉接合處） | |\n| **胰島素依賴型糖尿病（IDDM／type 1 DM）**（胰臟 β 細胞） | |\n| **多發性硬化症**（中樞神經髓鞘） | |\n\n**為什麼 SLE 是全身性**：它的自體抗體認的是**細胞內的共通成分（DNA、RNA、histone 等 nucleosome 成分）** —— 每顆細胞都有，所以形成的**免疫複合物會沉積到全身各處（腎、皮膚、關節、脈絡叢）**，不侷限單一器官。\n\n💡 **講義原本就有這題例題**，題幹是「下列何者**並非**針對單一器官？」→ 答 **SLE**。\n\n🎙️ 另外要知道：**自體免疫疾病會重疊（overlap）** —— 同一位病人可能同時有 RA 和 SLE，代表他的**耐受機制整體**出問題；成因是**先天基因（HLA-DR2／DR3／DR4）＋ 後天環境（感染、受傷、發炎）**。\n\n📍 autoimmunity 章 §2 分類：器官專一性 vs 非器官專一性。",
+    "explain": "🎙️ **老師給的記法（說國考就這樣準備）**：**「大部分是器官專一性，只要記少數的非器官專一性 —— SLE、RA，其他大概都是器官專一性。」**\n\n| **器官專一性（organ-specific）** | **非器官專一性（全身性）** |\n|---|---|\n| **橋本氏甲狀腺炎**（甲狀腺） | **全身性紅斑性狼瘡（SLE）** |\n| **Graves' disease**（甲狀腺） | **類風濕性關節炎（RA）** |\n| **重症肌無力**（神經肌肉接合處） | |\n| **胰島素依賴型糖尿病（IDDM／type 1 DM）**（胰臟 β 細胞） | |\n| **多發性硬化症**（中樞神經髓鞘） | |\n\n**為什麼 SLE 是全身性**：它的自體抗體認的是**細胞內的共通成分（DNA、RNA、histone 等 nucleosome 成分）** —— 每顆細胞都有，所以形成的**免疫複合物會沉積到全身各處（腎、皮膚、關節、脈絡叢）**，不侷限單一器官。\n\n💡 **講義原本就有這題例題**，題幹是「下列何者**並非**針對單一器官？」→ 答 **SLE**。\n\n🎙️ 另外要知道：**自體免疫疾病會重疊（overlap）** —— 同一位病人可能同時有 RA 和 SLE，代表他的**耐受機制整體**出問題；成因是**先天基因（HLA-DR2／DR3／DR4）＋ 後天環境（感染、受傷、發炎）**。\n\n📍 autoimmunity 章 §2 分類：器官專一性 vs 非器官專一性。",
     "topics": ["自體免疫疾病分類"],
     "pattern": "選正確／單一概念題"
   },
@@ -3808,7 +3808,7 @@
       }
     ],
     "answer": ["C"],
-    "explain": "這是 **Graves' disease（突眼性甲狀腺腫）**，自體抗體是 🔥 **anti-TSH receptor（刺激型，模仿 TSH）**。\n\n🎙️ 機轉：**抗體結合 TSH receptor 後「持續刺激」，而且不受負回饋控制** → 甲狀腺素過量 → **亢進 ＋ 突眼**。這屬於**抗體媒介（type II 的一種，但是「刺激型」而非破壞型）**。\n\n⚠️ 🔥 **最常考的對照 —— 同一個器官、方向相反**：\n| | **Hashimoto's thyroiditis** | **Graves' disease** |\n|---|---|---|\n| **功能** | 🔥 **低下（hypothyroidism）＋ 甲狀腺腫（goiter）** | 🔥 **亢進（hyperthyroidism）＋ 突眼** |\n| **自體抗體** | **anti-thyroglobulin、anti-thyroid peroxidase（TPO）** | **anti-TSH receptor（刺激型）** |\n| 機轉 | 🎙️ 抗體清掉 thyroglobulin 與 TPO → **碘利用不足 → 做不出 T3／T4** | 持續刺激 TSH receptor |\n| 病理 | 腺體有**單核吞噬細胞、T 淋巴球、plasma cell 浸潤** | — |\n| 族群 | **中年女性**最常見 | — |\n\n⚠️ 其餘選項：(D) **抗 AChR 抗體 → 重症肌無力**；(E) **ANA → SLE**。\n\n💡 延伸：🔥 **母親的 IgG 自體抗體可經胎盤（FcRn）進入胎兒** → **新生兒 Graves、新生兒重症肌無力**；出生後母體抗體下降，症狀可消退。\n\n📍 autoimmunity 章 §3 器官專一性疾病。",
+    "explain": "這是 **Graves' disease（突眼性甲狀腺腫）**，自體抗體是 **anti-TSH receptor（刺激型，模仿 TSH）**。\n\n🎙️ 機轉：**抗體結合 TSH receptor 後「持續刺激」，而且不受負回饋控制** → 甲狀腺素過量 → **亢進 ＋ 突眼**。這屬於**抗體媒介（type II 的一種，但是「刺激型」而非破壞型）**。\n\n⚠️ **最常考的對照 —— 同一個器官、方向相反**：\n| | **Hashimoto's thyroiditis** | **Graves' disease** |\n|---|---|---|\n| **功能** | **低下（hypothyroidism）＋ 甲狀腺腫（goiter）** | **亢進（hyperthyroidism）＋ 突眼** |\n| **自體抗體** | **anti-thyroglobulin、anti-thyroid peroxidase（TPO）** | **anti-TSH receptor（刺激型）** |\n| 機轉 | 🎙️ 抗體清掉 thyroglobulin 與 TPO → **碘利用不足 → 做不出 T3／T4** | 持續刺激 TSH receptor |\n| 病理 | 腺體有**單核吞噬細胞、T 淋巴球、plasma cell 浸潤** | — |\n| 族群 | **中年女性**最常見 | — |\n\n⚠️ 其餘選項：(D) **抗 AChR 抗體 → 重症肌無力**；(E) **ANA → SLE**。\n\n💡 延伸：**母親的 IgG 自體抗體可經胎盤（FcRn）進入胎兒** → **新生兒 Graves、新生兒重症肌無力**；出生後母體抗體下降，症狀可消退。\n\n📍 autoimmunity 章 §3 器官專一性疾病。",
     "topics": ["Graves' disease", "甲狀腺自體免疫"],
     "pattern": "臨床情境題"
   },
@@ -3841,7 +3841,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "🔥 **RF ＝ IgM 自體抗體，對抗「IgG 的 Fc 區」**。\n\n🎙️ 老師的說法：**「IgG 也是自己身體做的產物，所以可以當自體抗原」** —— 身體做出**認 IgG 的 IgM**，形成 **IgM–IgG 免疫複合物**沉積在關節 → **活化補體** → 🔥 **第三型（type III）過敏反應**。\n\n**RA 的其他重點**：常見於 **40–60 歲女性**；主要症狀是**關節慢性發炎**。講義例題：RF 價數高 → RF 是**自體抗體（autoantibody）**。\n\n⚠️ 🔥 **疾病 ↔ 過敏反應型別（必考對照）**：\n| 疾病 | 型別 | 關鍵 |\n|---|---|---|\n| **SLE、RA** | 🔥 **Type III** | **免疫複合物沉積** |\n| **IDDM（β 細胞破壞）** | 🔥 **Type IV**（＋抗體經補體／ADCC 的 type II） | 自體反應 T 細胞 |\n| **Graves** | **Type II（刺激型）** | anti-TSH receptor |\n\n⚠️ (E) **RA 的標記是 RF（與 anti-CCP）；SLE 的是 ANA（抗核抗體）**，兩者不同。\n\n📍 autoimmunity 章 §4 非器官專一性疾病。",
+    "explain": "**RF ＝ IgM 自體抗體，對抗「IgG 的 Fc 區」**。\n\n🎙️ 老師的說法：**「IgG 也是自己身體做的產物，所以可以當自體抗原」** —— 身體做出**認 IgG 的 IgM**，形成 **IgM–IgG 免疫複合物**沉積在關節 → **活化補體** → **第三型（type III）過敏反應**。\n\n**RA 的其他重點**：常見於 **40–60 歲女性**；主要症狀是**關節慢性發炎**。講義例題：RF 價數高 → RF 是**自體抗體（autoantibody）**。\n\n⚠️ **疾病 ↔ 過敏反應型別（必考對照）**：\n| 疾病 | 型別 | 關鍵 |\n|---|---|---|\n| **SLE、RA** | **Type III** | **免疫複合物沉積** |\n| **IDDM（β 細胞破壞）** | **Type IV**（＋抗體經補體／ADCC 的 type II） | 自體反應 T 細胞 |\n| **Graves** | **Type II（刺激型）** | anti-TSH receptor |\n\n⚠️ (E) **RA 的標記是 RF（與 anti-CCP）；SLE 的是 ANA（抗核抗體）**，兩者不同。\n\n📍 autoimmunity 章 §4 非器官專一性疾病。",
     "topics": ["類風濕性關節炎", "rheumatoid factor"],
     "pattern": "選正確／單一概念題"
   },
@@ -3874,7 +3874,7 @@
       }
     ],
     "answer": ["E"],
-    "explain": "病人是 **SLE（全身性紅斑性狼瘡）**，(E) 錯 —— 🔥 **SLE 與 RA 是「非器官專一性（全身性）」的兩個代表**。\n\n**致病機轉**：🎙️ 抗體認的是**細胞內成分（DNA、RNA、histone）**，**細胞受傷或死亡釋放後形成「循環中的免疫複合物」** → **沉積** → 🔥 **type III**。\n\n**其餘選項都對**：\n- (A) ✓ **20–40 歲女性，女：男 ＝ 10：1**\n- (B) ✓ **與 DNA 及其他 nucleosome 成分（如 histone）形成「會固定補體」的複合物**\n- (C) ✓ 沉積在 🔥 **腎、皮膚、關節、脈絡叢（choroid plexus）** —— 這四個部位要記\n- (D) ✓ 🔥 **抗核抗體（antinuclear antibody, ANA）**；也可驗 anti-DNA、anti-histone 效價\n\n**臨床**：發燒、虛弱、**關節炎、皮疹（蝴蝶斑 butterfly rash）、肋膜炎、腎功能異常**；🔥 **腎絲球腎炎**，病人可能**死於尿毒症（uremia）**。\n\n📍 autoimmunity 章 §4 非器官專一性疾病（SLE）。",
+    "explain": "病人是 **SLE（全身性紅斑性狼瘡）**，(E) 錯 —— **SLE 與 RA 是「非器官專一性（全身性）」的兩個代表**。\n\n**致病機轉**：🎙️ 抗體認的是**細胞內成分（DNA、RNA、histone）**，**細胞受傷或死亡釋放後形成「循環中的免疫複合物」** → **沉積** → **type III**。\n\n**其餘選項都對**：\n- (A) ✓ **20–40 歲女性，女：男 ＝ 10：1**\n- (B) ✓ **與 DNA 及其他 nucleosome 成分（如 histone）形成「會固定補體」的複合物**\n- (C) ✓ 沉積在 **腎、皮膚、關節、脈絡叢（choroid plexus）** —— 這四個部位要記\n- (D) ✓ **抗核抗體（antinuclear antibody, ANA）**；也可驗 anti-DNA、anti-histone 效價\n\n**臨床**：發燒、虛弱、**關節炎、皮疹（蝴蝶斑 butterfly rash）、肋膜炎、腎功能異常**；**腎絲球腎炎**，病人可能**死於尿毒症（uremia）**。\n\n📍 autoimmunity 章 §4 非器官專一性疾病（SLE）。",
     "topics": ["SLE", "第三型過敏反應"],
     "pattern": "選錯誤／否定題"
   },
@@ -3907,7 +3907,7 @@
       }
     ],
     "answer": ["A"],
-    "explain": "🎙️🔥 **老師明說四大途徑「大家一定要知道，因為我考試一定會考」。**\n\n(A) **隱蔽性抗原釋放**：這些組織**和循環隔離**，發育中的 T 細胞**在胸腺沒看過**它們 → **沒有建立耐受** → 認它的 T 細胞存活下來、平常碰不到；**一旦受傷把抗原放出來就被活化**。\n- 🔥 **兩個標準例子：眼睛受傷後釋放水晶體蛋白、心肌梗塞後釋放心肌抗原。**\n\n🔥 **四種機制總表**：\n| 機制 | 說明 | 例子 |\n|---|---|---|\n| **① 隱蔽性抗原釋放** | 胸腺沒看過 → 沒建立耐受 | 🔥 **水晶體蛋白、心肌梗塞** |\n| **② 分子擬態** | 微生物抗原決定位與宿主成分**相同或相似** → 交叉反應 | 🔥 **狂犬病疫苗後腦炎**（🎙️ 舊製程用**兔腦**培養病毒，混入的兔腦成分與人腦相似） |\n| **③ Class II MHC 不當表現** | 原本不表現 class II 的細胞大量表現 → 把 Th 對自身胜肽致敏 | 🔥 **IDDM 的 β 細胞同時高表現 class I 與 class II**（🎙️ 發炎時 T 細胞放 **IFN-γ** 所致 → β 細胞變得像 APC，活化自體反應 **Th1**） |\n| **④ 多株 B 細胞活化** | **LPS 或 EBV** 直接刺激 B 細胞，部分 clone 產生自體抗體 | 🔥 **LPS、Epstein-Barr virus** |\n\n⚠️ **常考的反向題**：「微生物感染引起自體免疫的機轉」→ **分子擬態**（⚠️ **不是** HLA 表現改變、不是 central deletion）。\n\n📍 autoimmunity 章 §5 誘發自體免疫的四種機制。",
+    "explain": "🎙️**老師明說四大途徑「大家一定要知道，因為我考試一定會考」。**\n\n(A) **隱蔽性抗原釋放**：這些組織**和循環隔離**，發育中的 T 細胞**在胸腺沒看過**它們 → **沒有建立耐受** → 認它的 T 細胞存活下來、平常碰不到；**一旦受傷把抗原放出來就被活化**。\n- **兩個標準例子：眼睛受傷後釋放水晶體蛋白、心肌梗塞後釋放心肌抗原。**\n\n**四種機制總表**：\n| 機制 | 說明 | 例子 |\n|---|---|---|\n| **① 隱蔽性抗原釋放** | 胸腺沒看過 → 沒建立耐受 | **水晶體蛋白、心肌梗塞** |\n| **② 分子擬態** | 微生物抗原決定位與宿主成分**相同或相似** → 交叉反應 | **狂犬病疫苗後腦炎**（🎙️ 舊製程用**兔腦**培養病毒，混入的兔腦成分與人腦相似） |\n| **③ Class II MHC 不當表現** | 原本不表現 class II 的細胞大量表現 → 把 Th 對自身胜肽致敏 | **IDDM 的 β 細胞同時高表現 class I 與 class II**（🎙️ 發炎時 T 細胞放 **IFN-γ** 所致 → β 細胞變得像 APC，活化自體反應 **Th1**） |\n| **④ 多株 B 細胞活化** | **LPS 或 EBV** 直接刺激 B 細胞，部分 clone 產生自體抗體 | **LPS、Epstein-Barr virus** |\n\n⚠️ **常考的反向題**：「微生物感染引起自體免疫的機轉」→ **分子擬態**（⚠️ **不是** HLA 表現改變、不是 central deletion）。\n\n📍 autoimmunity 章 §5 誘發自體免疫的四種機制。",
     "topics": ["自體免疫誘發機制", "隱蔽性抗原"],
     "pattern": "選正確／單一概念題"
   },
@@ -3940,7 +3940,7 @@
       }
     ],
     "answer": ["E"],
-    "explain": "(E) 錯，和 (B)(C) 直接矛盾。\n\n🔥 **多株 B 細胞活化的特徵**：**LPS 或 EBV 直接刺激 B 細胞**（🎙️「直接刺激、沒有選擇性」），其中**部分 clone 剛好會產生自體抗體**。\n\n⚠️ 關鍵在於**沒有 T 細胞幫忙**：\n- **不做 class switch → 以 IgM 為主**；\n- **沒有親和力成熟 → 低效價、低親和力**。\n\n(D) 也正確：**活化的 B 細胞本身是 APC**，可能把**自體抗原呈現給 naive 的自體反應 T 細胞**，把事情擴大。\n\n🎙️ 小提醒：**講義下方講效價的那一段老師說不重要**，但「**低效價、低親和力、IgM**」這個方向要記得。\n\n💡 **同樣是 EBV**，它在不同章節的角色別搞混：這裡是**多株 B 細胞活化 → 自體抗體**；病毒章則是**感染 B 細胞（受體 CD21／CR2）、傳染性單核球增多症、Burkitt 淋巴瘤與鼻咽癌**。\n\n📍 autoimmunity 章 §5 誘發自體免疫的四種機制。",
+    "explain": "(E) 錯，和 (B)(C) 直接矛盾。\n\n**多株 B 細胞活化的特徵**：**LPS 或 EBV 直接刺激 B 細胞**（🎙️「直接刺激、沒有選擇性」），其中**部分 clone 剛好會產生自體抗體**。\n\n⚠️ 關鍵在於**沒有 T 細胞幫忙**：\n- **不做 class switch → 以 IgM 為主**；\n- **沒有親和力成熟 → 低效價、低親和力**。\n\n(D) 也正確：**活化的 B 細胞本身是 APC**，可能把**自體抗原呈現給 naive 的自體反應 T 細胞**，把事情擴大。\n\n🎙️ 小提醒：**講義下方講效價的那一段老師說不重要**，但「**低效價、低親和力、IgM**」這個方向要記得。\n\n💡 **同樣是 EBV**，它在不同章節的角色別搞混：這裡是**多株 B 細胞活化 → 自體抗體**；病毒章則是**感染 B 細胞（受體 CD21／CR2）、傳染性單核球增多症、Burkitt 淋巴瘤與鼻咽癌**。\n\n📍 autoimmunity 章 §5 誘發自體免疫的四種機制。",
     "topics": ["多株 B 細胞活化", "EBV"],
     "pattern": "選錯誤／否定題"
   },
@@ -3973,7 +3973,7 @@
       }
     ],
     "answer": ["E"],
-    "explain": "(E) 錯。🔥 **正常人體內「仍然有」自體反應 T、B 細胞**，只是被中樞與周邊耐受機制**壓住**。這也正是為什麼只要耐受機制出一點問題，就可能發病。\n\n**達成耐受的機制（考古答 All of the above）**：\n\n| 層次 | 機制 |\n|---|---|\n| **中樞耐受（central）** | **clonal deletion**（發育中反應過強的 T／B 細胞被刪除）、**胸腺部分 CD4 T 細胞分化成 Treg（nTreg）**、**未成熟 B 細胞受體編輯（receptor editing）** |\n| **周邊耐受（peripheral）** | **Treg 主動抑制（iTreg）**、**辨認抗原但缺乏共刺激 → anergy** |\n| **免疫特權部位** | **腦、眼、睪丸**：屏障 ＋ **局部主動抑制** |\n\n(A) 也要記：🔥 **免疫耐受「具抗原專一性」** —— 不是全面免疫低下，而是只對特定抗原不反應。\n\n💡 **延伸考點（講義沒有、考古有考）**：\n- 🔥 **HLA 與疾病關聯：HLA-B27 ↔ 僵直性脊椎炎**（⚠️ **帶 B27 不代表一定發病**）；🎙️ 另有 **HLA-DR2、DR3、DR4** 與某些自體免疫疾病風險相關。\n- 🔥 **新生兒自體免疫病**：**母親的 IgG 自體抗體經胎盤（FcRn）**進入胎兒 → 新生兒出現同樣症狀（新生兒 Graves、新生兒重症肌無力）；**出生後母體抗體下降，症狀可消退**。\n- ⚠️ 和腫瘤免疫對照：**癌症病人 Treg 高表達；自體免疫病人 Treg 低表達**（FOXP3 突變 → **IPEX**）。\n\n📍 autoimmunity 章 §6 考古補充：耐受性與 HLA 關聯。",
+    "explain": "(E) 錯。**正常人體內「仍然有」自體反應 T、B 細胞**，只是被中樞與周邊耐受機制**壓住**。這也正是為什麼只要耐受機制出一點問題，就可能發病。\n\n**達成耐受的機制（考古答 All of the above）**：\n\n| 層次 | 機制 |\n|---|---|\n| **中樞耐受（central）** | **clonal deletion**（發育中反應過強的 T／B 細胞被刪除）、**胸腺部分 CD4 T 細胞分化成 Treg（nTreg）**、**未成熟 B 細胞受體編輯（receptor editing）** |\n| **周邊耐受（peripheral）** | **Treg 主動抑制（iTreg）**、**辨認抗原但缺乏共刺激 → anergy** |\n| **免疫特權部位** | **腦、眼、睪丸**：屏障 ＋ **局部主動抑制** |\n\n(A) 也要記：**免疫耐受「具抗原專一性」** —— 不是全面免疫低下，而是只對特定抗原不反應。\n\n💡 **延伸考點（講義沒有、考古有考）**：\n- **HLA 與疾病關聯：HLA-B27 ↔ 僵直性脊椎炎**（⚠️ **帶 B27 不代表一定發病**）；🎙️ 另有 **HLA-DR2、DR3、DR4** 與某些自體免疫疾病風險相關。\n- **新生兒自體免疫病**：**母親的 IgG 自體抗體經胎盤（FcRn）**進入胎兒 → 新生兒出現同樣症狀（新生兒 Graves、新生兒重症肌無力）；**出生後母體抗體下降，症狀可消退**。\n- ⚠️ 和腫瘤免疫對照：**癌症病人 Treg 高表達；自體免疫病人 Treg 低表達**（FOXP3 突變 → **IPEX**）。\n\n📍 autoimmunity 章 §6 考古補充：耐受性與 HLA 關聯。",
     "topics": ["免疫耐受", "HLA 關聯"],
     "pattern": "選錯誤／否定題"
   },
@@ -4006,7 +4006,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "(B) 正確。🔥 **未致敏病人移植後的「初期」排斥，主要來自捐贈者的樹突細胞（直接辨識）。**\n\n| | **直接（direct）** | **間接（indirect）** |\n|---|---|---|\n| **APC** | 🔥 **供者 APC** —— 移植物裡的樹突細胞，即「**過客白血球（passenger leukocytes）**」 | 🔥 **受者 APC** |\n| **T 細胞看到的** | **完整的供者胜肽–MHC** | **處理過的供者胜肽**（含供者 MHC 片段）放在**受者自己的 MHC class II** 上 |\n| **功能** | 可活化異體反應的 **CD4 與 CD8** T 細胞 | 提供 **CD4 T 細胞幫助、支持異體抗體（alloantibody）產生** |\n\n各選項錯在哪：\n- (A) **直接與間接的 APC 來源寫反了。**\n- (C) 🔥 **間接辨識走的是受者的 class II → 活化 CD4 → 幫助 B 細胞做異體抗體**，和抗體大有關係（慢性排斥也靠它）。\n- (D) ⚠️ **兩條路徑可以同時進行**，共同造成排斥。\n- (E) **初期是「直接」為主。**\n\n🎙️ 老師補充的臨床細節：**器官移植前會 flushing（灌洗），盡量沖掉供者的 APC，但常駐的樹突細胞黏在基質上，沖不乾淨** —— 這就是直接辨識難以避免的原因。\n\n📍 transplant 章 §5 直接與間接異體辨識。",
+    "explain": "(B) 正確。**未致敏病人移植後的「初期」排斥，主要來自捐贈者的樹突細胞（直接辨識）。**\n\n| | **直接（direct）** | **間接（indirect）** |\n|---|---|---|\n| **APC** | **供者 APC** —— 移植物裡的樹突細胞，即「**過客白血球（passenger leukocytes）**」 | **受者 APC** |\n| **T 細胞看到的** | **完整的供者胜肽–MHC** | **處理過的供者胜肽**（含供者 MHC 片段）放在**受者自己的 MHC class II** 上 |\n| **功能** | 可活化異體反應的 **CD4 與 CD8** T 細胞 | 提供 **CD4 T 細胞幫助、支持異體抗體（alloantibody）產生** |\n\n各選項錯在哪：\n- (A) **直接與間接的 APC 來源寫反了。**\n- (C) **間接辨識走的是受者的 class II → 活化 CD4 → 幫助 B 細胞做異體抗體**，和抗體大有關係（慢性排斥也靠它）。\n- (D) ⚠️ **兩條路徑可以同時進行**，共同造成排斥。\n- (E) **初期是「直接」為主。**\n\n🎙️ 老師補充的臨床細節：**器官移植前會 flushing（灌洗），盡量沖掉供者的 APC，但常駐的樹突細胞黏在基質上，沖不乾淨** —— 這就是直接辨識難以避免的原因。\n\n📍 transplant 章 §5 直接與間接異體辨識。",
     "topics": ["異體辨識", "過客白血球"],
     "pattern": "臨床情境題"
   },
@@ -4039,7 +4039,7 @@
       }
     ],
     "answer": ["C"],
-    "explain": "🔥 **這是本章最高頻的考點**（考古至少 4 題換句話問）：**HLA 配對相同還不夠。**\n\n**minor H 抗原**是由**多型性的「細胞內蛋白」**衍生的胜肽，由**供受者共有的 MHC** 呈現出來 —— 既然 MHC 一樣，這些胜肽就照樣被當成外來物。\n\n🔥 **經典例子 ＝ H-Y 抗原**（男性 Y 染色體所編碼的蛋白）→ **男捐女**的移植。🎙️ 老師：**「男性器官給女性，女性沒有 Y 染色體蛋白，就把它當成外來抗原。」** 本題正是弟弟（男）捐給姊姊（女）。\n\n⚠️ 一句話記：🔥 **HLA 配對降低排斥風險，但無法消除對 minor H 抗原的反應** → **MHC 完全相同的人之間移植仍會排斥**；**相容只降低風險，不保證永久接受。**\n\n💡 **延伸計算題（考古考過）**：**同父同母兄弟姊妹 HLA 完全相同的機率 ＝ 1/2 × 1/2 ＝ 25%** —— 因為 HLA 單倍型從父母**各繼承一套**、而且是**共顯性表現（codominant）**，子代**同時表現**父母雙方的 MHC。\n\n⚠️ **GVHD 也一樣**：**即使 HLA 配對，minor H 差異仍可造成 GVHD。**\n\n📍 transplant 章 §4 次要組織相容性抗原、§12 HLA 遺傳。",
+    "explain": "**這是本章最高頻的考點**（考古至少 4 題換句話問）：**HLA 配對相同還不夠。**\n\n**minor H 抗原**是由**多型性的「細胞內蛋白」**衍生的胜肽，由**供受者共有的 MHC** 呈現出來 —— 既然 MHC 一樣，這些胜肽就照樣被當成外來物。\n\n**經典例子 ＝ H-Y 抗原**（男性 Y 染色體所編碼的蛋白）→ **男捐女**的移植。🎙️ 老師：**「男性器官給女性，女性沒有 Y 染色體蛋白，就把它當成外來抗原。」** 本題正是弟弟（男）捐給姊姊（女）。\n\n⚠️ 一句話記：**HLA 配對降低排斥風險，但無法消除對 minor H 抗原的反應** → **MHC 完全相同的人之間移植仍會排斥**；**相容只降低風險，不保證永久接受。**\n\n💡 **延伸計算題（考古考過）**：**同父同母兄弟姊妹 HLA 完全相同的機率 ＝ 1/2 × 1/2 ＝ 25%** —— 因為 HLA 單倍型從父母**各繼承一套**、而且是**共顯性表現（codominant）**，子代**同時表現**父母雙方的 MHC。\n\n⚠️ **GVHD 也一樣**：**即使 HLA 配對，minor H 差異仍可造成 GVHD。**\n\n📍 transplant 章 §4 次要組織相容性抗原、§12 HLA 遺傳。",
     "topics": ["minor H 抗原", "H-Y", "HLA 配對"],
     "pattern": "臨床情境題"
   },
@@ -4072,7 +4072,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "(D) 錯。⚠️ 🔥 **既存抗體（preformed antibody）造成的是「超急性」排斥**；**慢性是「反覆的」異體免疫傷害（T 細胞與供者專一性抗體）＋ 非免疫因素**。\n\n| 型態 | 時間 | 主要作用者 | 特徵傷害 |\n|---|---|---|---|\n| 🔥 **超急性** | **數分鐘–數小時** | **既存抗體 ＋ 補體** | **微血管血栓、缺血** |\n| 🔥 **急性** | 常在**數天–數週** | **T 細胞和／或抗體** | 實質與微血管**發炎** |\n| 🔥 **慢性** | **數月–數年** | **免疫 ＋ 非免疫**因素 | **動脈內膜增厚、纖維化** |\n\n**超急性的來源**：**抗 ABO 抗體**，或因**致敏（懷孕、輸血、先前移植）**產生的**抗 HLA 抗體** → 結合移植物**血管內皮** → 活化**補體與凝血** → 血栓 → 缺血 → 移植物迅速衰竭。\n🎙️ 老師提醒的臨床情境：**母親懷過孩子，可能已有針對孩子 HLA 的抗體 → 孩子捐器官給母親容易被排斥**，所以一定要先篩檢。\n\n**急性的兩條路可單獨或同時發生**：**CD8 T 細胞（perforin／granzyme）＋ CD4 活化巨噬細胞** vs **DSA 結合內皮 → 補體與白血球 → 血管發炎**。\n\n**慢性的病理**：🔥 **血管平滑肌細胞增生、內膜增厚、間質纖維化** → 血流減少 → 缺血（⚠️ **不是血小板凝集，那是超急性**）。\n\n(E) 也要記 —— 🎙️ 老師強調：**「時間只是線索，不決定機制」**，要認的是**特徵型態**。\n\n📍 transplant 章 §6 排斥的三種型態與作用機制。",
+    "explain": "(D) 錯。⚠️ **既存抗體（preformed antibody）造成的是「超急性」排斥**；**慢性是「反覆的」異體免疫傷害（T 細胞與供者專一性抗體）＋ 非免疫因素**。\n\n| 型態 | 時間 | 主要作用者 | 特徵傷害 |\n|---|---|---|---|\n| **超急性** | **數分鐘–數小時** | **既存抗體 ＋ 補體** | **微血管血栓、缺血** |\n| **急性** | 常在**數天–數週** | **T 細胞和／或抗體** | 實質與微血管**發炎** |\n| **慢性** | **數月–數年** | **免疫 ＋ 非免疫**因素 | **動脈內膜增厚、纖維化** |\n\n**超急性的來源**：**抗 ABO 抗體**，或因**致敏（懷孕、輸血、先前移植）**產生的**抗 HLA 抗體** → 結合移植物**血管內皮** → 活化**補體與凝血** → 血栓 → 缺血 → 移植物迅速衰竭。\n🎙️ 老師提醒的臨床情境：**母親懷過孩子，可能已有針對孩子 HLA 的抗體 → 孩子捐器官給母親容易被排斥**，所以一定要先篩檢。\n\n**急性的兩條路可單獨或同時發生**：**CD8 T 細胞（perforin／granzyme）＋ CD4 活化巨噬細胞** vs **DSA 結合內皮 → 補體與白血球 → 血管發炎**。\n\n**慢性的病理**：**血管平滑肌細胞增生、內膜增厚、間質纖維化** → 血流減少 → 缺血（⚠️ **不是血小板凝集，那是超急性**）。\n\n(E) 也要記 —— 🎙️ 老師強調：**「時間只是線索，不決定機制」**，要認的是**特徵型態**。\n\n📍 transplant 章 §6 排斥的三種型態與作用機制。",
     "topics": ["移植排斥", "超急性／急性／慢性"],
     "pattern": "選錯誤／否定題"
   },
@@ -4105,7 +4105,7 @@
       }
     ],
     "answer": ["A"],
-    "explain": "🔥 **交叉配對（crossmatch）＝ 受者「血清」（抗體）＋ 供者「白血球」（HLA 抗原）** —— 問的是：**受者血清裡有沒有會和「這位供者」反應的抗體？**\n\n- 🔥 **陽性 → 抗體媒介排斥（含超急性）的風險上升。**\n- 考古的問法：**「預測超急性排斥用哪個檢驗」→ 既存抗體偵測／crossmatch。**\n- **會誘發抗 HLA 抗體的三件事要背**：🔥 **懷孕、輸血、先前移植。**\n\n(B) 方向寫反了：排斥超急性的是**受者體內的抗體攻擊供者組織**，所以要驗的是受者的血清。\n\n⚠️ 其餘檢驗各有各的用途，別混：\n| 檢驗 | 用途 |\n|---|---|\n| **Crossmatch** | 🔥 **預測抗體媒介／超急性排斥** |\n| **混合淋巴球反應（MLR）** | 看 T 細胞受異體 APC 刺激後的**增生** → 評估 **GVHD 可能性**（單向 MLR：供者 T 細胞 vs 受者 APC） |\n| **PCR** | **HLA 基因分型** |\n| **NMR** | ⚠️ **與移植無關** |\n\n💡 **HLA 配對最重視的兩種移植**：🔥 **造血幹細胞移植與腎臟移植**（🎙️ 老師：腎臟 HLA 表現明顯、血流量大）。另外 **ABO 醣類抗原也會表現在移植物內皮**，所以 ABO 不合也能引發超急性血管傷害。\n\n📍 transplant 章 §8 移植前抗體篩檢與交叉配對、§12 檢驗方法。",
+    "explain": "**交叉配對（crossmatch）＝ 受者「血清」（抗體）＋ 供者「白血球」（HLA 抗原）** —— 問的是：**受者血清裡有沒有會和「這位供者」反應的抗體？**\n\n- **陽性 → 抗體媒介排斥（含超急性）的風險上升。**\n- 考古的問法：**「預測超急性排斥用哪個檢驗」→ 既存抗體偵測／crossmatch。**\n- **會誘發抗 HLA 抗體的三件事要背**：**懷孕、輸血、先前移植。**\n\n(B) 方向寫反了：排斥超急性的是**受者體內的抗體攻擊供者組織**，所以要驗的是受者的血清。\n\n⚠️ 其餘檢驗各有各的用途，別混：\n| 檢驗 | 用途 |\n|---|---|\n| **Crossmatch** | **預測抗體媒介／超急性排斥** |\n| **混合淋巴球反應（MLR）** | 看 T 細胞受異體 APC 刺激後的**增生** → 評估 **GVHD 可能性**（單向 MLR：供者 T 細胞 vs 受者 APC） |\n| **PCR** | **HLA 基因分型** |\n| **NMR** | ⚠️ **與移植無關** |\n\n💡 **HLA 配對最重視的兩種移植**：**造血幹細胞移植與腎臟移植**（🎙️ 老師：腎臟 HLA 表現明顯、血流量大）。另外 **ABO 醣類抗原也會表現在移植物內皮**，所以 ABO 不合也能引發超急性血管傷害。\n\n📍 transplant 章 §8 移植前抗體篩檢與交叉配對、§12 檢驗方法。",
     "topics": ["crossmatch", "超急性排斥", "抗體篩檢"],
     "pattern": "選正確／單一概念題"
   },
@@ -4138,7 +4138,7 @@
       }
     ],
     "answer": ["C"],
-    "explain": "(C) 錯。⚠️ 🔥 **rapamycin 結合 FKBP12 沒錯，但它抑制的是 mTOR（mTORC1），不是 calcineurin。** 這是本章最經典的陷阱題。\n\n💡 一句話記：**rapamycin 與 tacrolimus「綁同一個 FKBP12」，但下游完全不同** —— **tacrolimus → calcineurin；rapamycin → mTOR**。\n\n🔥 **沿著 T 細胞活化路徑排一遍（老師上課的順序）**：\n| 階段 | 標的 | 藥物 |\n|---|---|---|\n| **T 細胞活化** | **共刺激（CD80/86–CD28）** | **belatacept（CTLA-4-Ig）** |\n| | **T 細胞表面** | **anti-CD52、anti-CD3（muromonab）** |\n| | 🔥 **calcineurin** | 🔥 **cyclosporine（綁 cyclophilin）、tacrolimus／FK506（綁 FKBP12）** |\n| **增生** | **IL-2 受體（CD25）** | **basiliximab** |\n| | 🔥 **mTOR** | 🔥 **sirolimus（rapamycin）** |\n| | **核苷酸合成** | **mycophenolate、azathioprine** |\n\n**calcineurin 抑制劑的機轉**：複合體抑制 calcineurin → **NFAT 保持磷酸化、進不了核** → **IL-2 轉錄↓** → T 細胞增生↓。（活化的 T 細胞靠**自分泌 IL-2** 促進自身增生。）\n\n⚠️ 其他常考細節：\n- 🔥 **cyclosporine 長期副作用 ＝ 腎毒性**：入球小動脈收縮、小動脈玻璃樣變、腎小管萎縮與**間質纖維化** → 所以**「抑制間質纖維化」不是它的藥效**。\n- **anti-CD16 不是移植免疫抑制藥**（CD16 是 NK 做 ADCC 的 Fc 受體）。\n- 抗排斥可阻斷的標的：**IL-2、IL-2R、CD3 都可以**（108 期末答 All of the above）。\n- **代價：廣泛抑制 → 容易感染、惡性腫瘤風險上升。**\n\n📍 transplant 章 §9 免疫抑制藥物的作用標的、§12 免疫抑制藥的細節。",
+    "explain": "(C) 錯。⚠️ **rapamycin 結合 FKBP12 沒錯，但它抑制的是 mTOR（mTORC1），不是 calcineurin。** 這是本章最經典的陷阱題。\n\n💡 一句話記：**rapamycin 與 tacrolimus「綁同一個 FKBP12」，但下游完全不同** —— **tacrolimus → calcineurin；rapamycin → mTOR**。\n\n**沿著 T 細胞活化路徑排一遍（老師上課的順序）**：\n| 階段 | 標的 | 藥物 |\n|---|---|---|\n| **T 細胞活化** | **共刺激（CD80/86–CD28）** | **belatacept（CTLA-4-Ig）** |\n| | **T 細胞表面** | **anti-CD52、anti-CD3（muromonab）** |\n| | **calcineurin** | **cyclosporine（綁 cyclophilin）、tacrolimus／FK506（綁 FKBP12）** |\n| **增生** | **IL-2 受體（CD25）** | **basiliximab** |\n| | **mTOR** | **sirolimus（rapamycin）** |\n| | **核苷酸合成** | **mycophenolate、azathioprine** |\n\n**calcineurin 抑制劑的機轉**：複合體抑制 calcineurin → **NFAT 保持磷酸化、進不了核** → **IL-2 轉錄↓** → T 細胞增生↓。（活化的 T 細胞靠**自分泌 IL-2** 促進自身增生。）\n\n⚠️ 其他常考細節：\n- **cyclosporine 長期副作用 ＝ 腎毒性**：入球小動脈收縮、小動脈玻璃樣變、腎小管萎縮與**間質纖維化** → 所以**「抑制間質纖維化」不是它的藥效**。\n- **anti-CD16 不是移植免疫抑制藥**（CD16 是 NK 做 ADCC 的 Fc 受體）。\n- 抗排斥可阻斷的標的：**IL-2、IL-2R、CD3 都可以**（108 期末答 All of the above）。\n- **代價：廣泛抑制 → 容易感染、惡性腫瘤風險上升。**\n\n📍 transplant 章 §9 免疫抑制藥物的作用標的、§12 免疫抑制藥的細節。",
     "topics": ["免疫抑制藥", "calcineurin", "mTOR"],
     "pattern": "選錯誤／否定題"
   },
@@ -4171,7 +4171,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "(D) 錯。⚠️ 🔥 **T-cell depletion（去除 T 細胞）雖可減少 GVHD，但「可能削弱 GVL」** —— 這是本章最愛考的權衡。\n\n🔥 **GVL 與 GVHD 是「供者 T 細胞活性的兩種不同結果」，可以各自發生**：\n| 有益：**GVL** | 有害：**GVHD** |\n|---|---|\n| 供者 T 細胞辨識並清除**殘存的受者白血病細胞** | 供者 T 細胞傷害受者**健康組織** |\n| 是異體 HSCT **抗腫瘤效果**的來源之一 | 需要免疫抑制處理 |\n\n🔥 **HVG vs GVH 的方向一定要記清楚（最常見的錯誤選項）**：\n| | **HVG（宿主抗移植物）** | **GVH（移植物抗宿主）** |\n|---|---|---|\n| **作用者** | **受者** T 細胞／抗體 | 🔥 **供者 T 細胞** |\n| **標的** | **供者移植物** | 🔥 **受者組織（皮膚、腸道、肝臟）** |\n| **典型情境** | 實體器官移植；HSCT 的**植入失敗** | 🔥 **異體 HSCT（骨髓／造血幹細胞移植）** |\n\n⚠️ 常見陷阱：**「GVHD 是受者淋巴球攻擊移植物」是錯的**（那是 HVG／排斥）；**「GVHD 常見於腎臟、心臟移植」也是錯的**（典型在骨髓／異體造血幹細胞移植）。\n\n🎙️ 老師講的機制：移植物混有**成熟 T 細胞** → 跑到受者淋巴結被**當地 APC 活化** → 再攻擊**皮膚、腸胃道、肝**。\n\n📍 transplant 章 §11 造血幹細胞移植（HSCT）：兩個方向的異體障礙。",
+    "explain": "(D) 錯。⚠️ **T-cell depletion（去除 T 細胞）雖可減少 GVHD，但「可能削弱 GVL」** —— 這是本章最愛考的權衡。\n\n**GVL 與 GVHD 是「供者 T 細胞活性的兩種不同結果」，可以各自發生**：\n| 有益：**GVL** | 有害：**GVHD** |\n|---|---|\n| 供者 T 細胞辨識並清除**殘存的受者白血病細胞** | 供者 T 細胞傷害受者**健康組織** |\n| 是異體 HSCT **抗腫瘤效果**的來源之一 | 需要免疫抑制處理 |\n\n**HVG vs GVH 的方向一定要記清楚（最常見的錯誤選項）**：\n| | **HVG（宿主抗移植物）** | **GVH（移植物抗宿主）** |\n|---|---|---|\n| **作用者** | **受者** T 細胞／抗體 | **供者 T 細胞** |\n| **標的** | **供者移植物** | **受者組織（皮膚、腸道、肝臟）** |\n| **典型情境** | 實體器官移植；HSCT 的**植入失敗** | **異體 HSCT（骨髓／造血幹細胞移植）** |\n\n⚠️ 常見陷阱：**「GVHD 是受者淋巴球攻擊移植物」是錯的**（那是 HVG／排斥）；**「GVHD 常見於腎臟、心臟移植」也是錯的**（典型在骨髓／異體造血幹細胞移植）。\n\n🎙️ 老師講的機制：移植物混有**成熟 T 細胞** → 跑到受者淋巴結被**當地 APC 活化** → 再攻擊**皮膚、腸胃道、肝**。\n\n📍 transplant 章 §11 造血幹細胞移植（HSCT）：兩個方向的異體障礙。",
     "topics": ["GVHD", "GVL", "造血幹細胞移植"],
     "pattern": "選錯誤／否定題"
   },
@@ -4204,7 +4204,7 @@
       }
     ],
     "answer": ["A"],
-    "explain": "🔥 **first-set ＝ 10–13 天（初次反應）；second-set ＝ 6–8 天（加速反應）。**（🎙️ 老師口頭說約 10–14 天，講義寫 10–13 天。）\n\n**怎麼證明排斥是免疫反應、而且由 T 細胞媒介？**\n- 🔥 把**已致敏的 T 細胞（sensitized T cells）轉移給未移植過的動物，也能轉移加速排斥** → 證明排斥**由 T 細胞媒介**，並具**專一性與記憶**。（所以 (B)(C) 都錯。）\n\n🔥 **為什麼異體反應這麼強（講義 p.4）**：\n- **異體反應 T 細胞前驅細胞的頻率很高 —— 約 1–10%**，遠高於對一般外來胜肽的 T 細胞（所以 (D) 錯）；\n- **TCR 可以「交叉辨識」非自身的胜肽–MHC 複合體**（所以 (E) 錯）。\n\n**MHC 作為異體抗原的基本盤**：\n| | **MHC class I** | **MHC class II** |\n|---|---|---|\n| 基因 | **HLA-A、-B、-C** | **HLA-DR、-DQ、-DP** |\n| 分布 | **所有有核細胞** | 主要在**專業抗原呈現細胞** |\n| 辨識者 | **CD8 T 細胞** | **CD4 T 細胞** |\n\n💡 **移植物種類（🎙️ 老師給的例子）**：**autograft ＝ 植髮**；**syngeneic ＝ 同卵雙胞胎、近交品系老鼠**；**allograft ＝ 臨床異體免疫反應的主角**；**xenograft ＝ 基因改造豬腎移植到人，連醣類抗原都不同、障礙最大**（🔥 人類**已有抗 α-Gal 抗體** → **超急性排斥**）。\n\n📍 transplant 章 §1 移植物的種類、§2 排斥的專一性與記憶、§3 MHC 多型性與異體反應。",
+    "explain": "**first-set ＝ 10–13 天（初次反應）；second-set ＝ 6–8 天（加速反應）。**（🎙️ 老師口頭說約 10–14 天，講義寫 10–13 天。）\n\n**怎麼證明排斥是免疫反應、而且由 T 細胞媒介？**\n- 把**已致敏的 T 細胞（sensitized T cells）轉移給未移植過的動物，也能轉移加速排斥** → 證明排斥**由 T 細胞媒介**，並具**專一性與記憶**。（所以 (B)(C) 都錯。）\n\n**為什麼異體反應這麼強（講義 p.4）**：\n- **異體反應 T 細胞前驅細胞的頻率很高 —— 約 1–10%**，遠高於對一般外來胜肽的 T 細胞（所以 (D) 錯）；\n- **TCR 可以「交叉辨識」非自身的胜肽–MHC 複合體**（所以 (E) 錯）。\n\n**MHC 作為異體抗原的基本盤**：\n| | **MHC class I** | **MHC class II** |\n|---|---|---|\n| 基因 | **HLA-A、-B、-C** | **HLA-DR、-DQ、-DP** |\n| 分布 | **所有有核細胞** | 主要在**專業抗原呈現細胞** |\n| 辨識者 | **CD8 T 細胞** | **CD4 T 細胞** |\n\n💡 **移植物種類（🎙️ 老師給的例子）**：**autograft ＝ 植髮**；**syngeneic ＝ 同卵雙胞胎、近交品系老鼠**；**allograft ＝ 臨床異體免疫反應的主角**；**xenograft ＝ 基因改造豬腎移植到人，連醣類抗原都不同、障礙最大**（人類**已有抗 α-Gal 抗體** → **超急性排斥**）。\n\n📍 transplant 章 §1 移植物的種類、§2 排斥的專一性與記憶、§3 MHC 多型性與異體反應。",
     "topics": ["first-set／second-set", "異體反應", "免疫記憶"],
     "pattern": "選正確／單一概念題"
   },
@@ -4237,7 +4237,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "| | **免疫抑制** | **移植耐受** |\n|---|---|---|\n| 範圍 | 🔥 **廣泛**抑制免疫活化 | 🔥 **只對供者**不反應（**donor-specific unresponsiveness**），**保留對其他抗原的保護力** |\n| 用藥 | 通常要**長期維持** | 目標：🔥 **不需維持用藥**也能接受移植物 |\n| 代價 | 🔥 **增加感染與惡性腫瘤風險** | — |\n| 清除供者反應細胞？ | ⚠️ **不一定能清除供者反應細胞或記憶** | — |\n\n所以 (A)（不是只差劑量，差在「專一性」）、(C)（免疫抑制**不一定**能清除）、(D)（耐受的定義就是**不需維持用藥**）、(E)（感染與腫瘤風險正是最大代價）都錯。\n\n💡 **延伸：免疫特權部位（immunologically privileged sites）**——**腦、眼睛（前房）、睪丸**（以及懷孕子宮／胎兒）：**組織屏障 ＋ 局部主動抑制訊號**。⚠️ **心臟不是**免疫特權器官（考古考過）。\n\n💡 **懷孕是「半異體移植物」的天然耐受範例**：母胎界面用 **IL-10（抑制發炎）、IDO（分解色胺酸、限制 T 細胞增生）、Neurokinin B** 等機制（考古答 **All of the above**）—— 和腫瘤免疫章 §1 的胎盤那一節可以對著看。\n\n📍 transplant 章 §10 免疫抑制 vs 移植耐受、§12 免疫特權部位與懷孕的免疫耐受。",
+    "explain": "| | **免疫抑制** | **移植耐受** |\n|---|---|---|\n| 範圍 | **廣泛**抑制免疫活化 | **只對供者**不反應（**donor-specific unresponsiveness**），**保留對其他抗原的保護力** |\n| 用藥 | 通常要**長期維持** | 目標：**不需維持用藥**也能接受移植物 |\n| 代價 | **增加感染與惡性腫瘤風險** | — |\n| 清除供者反應細胞？ | ⚠️ **不一定能清除供者反應細胞或記憶** | — |\n\n所以 (A)（不是只差劑量，差在「專一性」）、(C)（免疫抑制**不一定**能清除）、(D)（耐受的定義就是**不需維持用藥**）、(E)（感染與腫瘤風險正是最大代價）都錯。\n\n💡 **延伸：免疫特權部位（immunologically privileged sites）**——**腦、眼睛（前房）、睪丸**（以及懷孕子宮／胎兒）：**組織屏障 ＋ 局部主動抑制訊號**。⚠️ **心臟不是**免疫特權器官（考古考過）。\n\n💡 **懷孕是「半異體移植物」的天然耐受範例**：母胎界面用 **IL-10（抑制發炎）、IDO（分解色胺酸、限制 T 細胞增生）、Neurokinin B** 等機制（考古答 **All of the above**）—— 和腫瘤免疫章 §1 的胎盤那一節可以對著看。\n\n📍 transplant 章 §10 免疫抑制 vs 移植耐受、§12 免疫特權部位與懷孕的免疫耐受。",
     "topics": ["移植耐受", "免疫抑制"],
     "pattern": "選正確／單一概念題"
   }

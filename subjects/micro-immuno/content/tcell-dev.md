@@ -265,7 +265,7 @@
 
 # 考點分析
 
-## 🔥 高頻考點（去年考古）
+## 高頻考點（去年考古）
 
 1. **Negative selection 機制**：辨識 self-antigen → **主動誘發凋亡**（apoptosis）；T、B 細胞都有。Positive selection 才決定 MHC restriction。
 2. **Positive selection 與 self-tolerance「最不相關」**（它和 MHC restriction 有關）。

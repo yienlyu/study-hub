@@ -157,7 +157,7 @@
 
 # 考點分析
 
-## 🔥 高頻考點（混合蟲卵跑台）
+## 高頻考點（混合蟲卵跑台）
 
 - **鞭蟲卵**（_Trichuris trichiura_ egg）（Trichuris egg）（桶狀＋兩端極塞）、**蛔蟲卵**（_Ascaris lumbricoides_ egg）（蛋白質外套膜；受精 vs 未受精）是必考的「重修卵」。
 - 蟯蟲卵（_Enterobius vermicularis_ egg）（不對稱、內有幼蟲）、鉤蟲卵（薄殼透明，寫 hookworm）。

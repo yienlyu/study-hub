@@ -166,7 +166,7 @@
 === exam ===
 # 考點分析
 
-## 🔥 高頻考點
+## 高頻考點
 - **發生率 vs 盛行率**（incidence vs prevalence）：分子（新個案 vs 新＋舊）、分母（at risk vs 全族群）、用途（風險 vs 負擔）。
 - **計算**：扣掉已經有病的人當發生率分母；人時計算；P = I × D 換算。
 - **passive vs active surveillance** 的優缺點與例子。

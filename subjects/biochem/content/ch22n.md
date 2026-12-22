@@ -224,7 +224,7 @@
 
 # 考點分析
 
-## 🔥 高頻考點（百十三共筆 Ch22，47 題）
+## 高頻考點（百十三共筆 Ch22，47 題）
 
 1. **Ribonucleotide reductase**（約 7 題）：一個酵素還原四種 NDP；**dATP 抑制**；TDP、dADP 不是受質。
 2. **dTMP 合成**（約 6 題）：thymidylate synthase + **5,10-methylene-THF** + DHFR；thymidine kinase 不需要。

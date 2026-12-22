@@ -302,7 +302,7 @@
 
 # 考點分析
 
-## 🔥 高頻考點（68 題，含 111 期中 5 題）
+## 高頻考點（68 題，含 111 期中 5 題）
 
 1. **細胞壁成分 chitin + β-1,3-glucan**（出 4 次，選項常換成 α、1-4、peptidoglycan）。
 2. **Cryptococcus**（出 10+ 次）：鴿糞、腦膜炎、India ink、厚莢膜、Basidiomycetes、吸入、無假菌絲。

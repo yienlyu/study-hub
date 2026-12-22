@@ -131,7 +131,7 @@
 
 # 考點分析
 
-## 🔥 高頻考點
+## 高頻考點
 
 - **宿主的定義**（definition of hosts）：final host vs reservoir host vs intermediate host vs paratenic host。
 - **診斷期 vs 感染期**（以中華肝吸蟲 _Clonorchis sinensis_ 為例）。

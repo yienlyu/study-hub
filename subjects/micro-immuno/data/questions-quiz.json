@@ -89,7 +89,7 @@
     ],
     "answer": ["A"],
     "pattern": "選正確／單一概念題",
-    "explain": "🔥 **MAC（_M. avium_ complex）的標準治療 ＝ clarithromycin（或 azithromycin）＋ ethambutol ＋ rifabutin**，所以題目問「搭配 EMB 與 rifabutin 的第三支藥」，答案是**巨環內酯類的 azithromycin**。\n\n⚠️ 其餘都不是抗分枝桿菌藥：\n- (B) **metronidazole → 厭氧菌**（_B. fragilis_、_C. difficile_）與部分原蟲\n- (C) **clavulanic acid 是 β-lactamase 抑制劑**（配 amoxicillin），對缺乏肽聚醣靶點的分枝桿菌沒用\n- (D) **echinocandin 是抗真菌藥**（抑制 β-glucan 合成）\n\n🔥 **MAC 是 AIDS 病人的第三大死因**（講義明寫，要背）；⚠️ **NTM 的用藥與結核不同**（考古 4 題 D 就在考這點）。\n\n📍 mycobacteria 章 §4 非結核性分枝桿菌（NTM）。",
+    "explain": "**MAC（_M. avium_ complex）的標準治療 ＝ clarithromycin（或 azithromycin）＋ ethambutol ＋ rifabutin**，所以題目問「搭配 EMB 與 rifabutin 的第三支藥」，答案是**巨環內酯類的 azithromycin**。\n\n⚠️ 其餘都不是抗分枝桿菌藥：\n- (B) **metronidazole → 厭氧菌**（_B. fragilis_、_C. difficile_）與部分原蟲\n- (C) **clavulanic acid 是 β-lactamase 抑制劑**（配 amoxicillin），對缺乏肽聚醣靶點的分枝桿菌沒用\n- (D) **echinocandin 是抗真菌藥**（抑制 β-glucan 合成）\n\n**MAC 是 AIDS 病人的第三大死因**（講義明寫，要背）；⚠️ **NTM 的用藥與結核不同**（考古 4 題 D 就在考這點）。\n\n📍 mycobacteria 章 §4 非結核性分枝桿菌（NTM）。",
     "topics": ["分枝桿菌"]
   },
   {
@@ -120,7 +120,7 @@
     ],
     "answer": ["C"],
     "pattern": "選正確／單一概念題",
-    "explain": "**第一線抗結核藥 ＝ RIPE（Rifampin、Isoniazid、Pyrazinamide、Ethambutol）＋ streptomycin**，所以 (1) isoniazid 與 (4) ethambutol 都對 → **(C) 1、4**。\n\n⚠️ 另外兩個根本不是抗細菌藥：\n- (2) **melarsoprol（硫胂密胺）是治非洲錐蟲病（昏睡病）的含砷藥**\n- (3) **amphotericin B 是抗真菌藥**\n\n**療程**：初始期 **RIPE 2 個月** → 持續期 **RIE 4 個月**，🔥 **至少 6 個月**（因生長慢又會休眠）。**2025 WHO 新方案**把持續期的 EMB 換成 **moxifloxacin**，總療程縮短到 **4 個月**。\n\n⚠️ **amikacin、kanamycin、capreomycin、fluoroquinolone 都是第二線**（考古 15 題）。\n\n📌 範圍提示：**抗結核藥物的「作用機轉」期末不考**，但**藥名與療程要會**。\n\n📍 mycobacteria 章 §2.6 治療。",
+    "explain": "**第一線抗結核藥 ＝ RIPE（Rifampin、Isoniazid、Pyrazinamide、Ethambutol）＋ streptomycin**，所以 (1) isoniazid 與 (4) ethambutol 都對 → **(C) 1、4**。\n\n⚠️ 另外兩個根本不是抗細菌藥：\n- (2) **melarsoprol（硫胂密胺）是治非洲錐蟲病（昏睡病）的含砷藥**\n- (3) **amphotericin B 是抗真菌藥**\n\n**療程**：初始期 **RIPE 2 個月** → 持續期 **RIE 4 個月**，**至少 6 個月**（因生長慢又會休眠）。**2025 WHO 新方案**把持續期的 EMB 換成 **moxifloxacin**，總療程縮短到 **4 個月**。\n\n⚠️ **amikacin、kanamycin、capreomycin、fluoroquinolone 都是第二線**（考古 15 題）。\n\n📌 範圍提示：**抗結核藥物的「作用機轉」期末不考**，但**藥名與療程要會**。\n\n📍 mycobacteria 章 §2.6 治療。",
     "topics": ["分枝桿菌"]
   },
   {
@@ -151,7 +151,7 @@
     ],
     "answer": ["D"],
     "pattern": "選正確／單一概念題",
-    "explain": "(D) 錯。🔥 **結核分枝桿菌引起的是 T<sub>H</sub>1 型（細胞媒介）免疫反應，不是 T<sub>H</sub>2。**\n\n機轉：**巨噬細胞分泌 IL-12、TNF-α** → 招募 T 與 NK 細胞 → 誘導 **T<sub>H</sub>1 分泌 IFN-γ** → **活化巨噬細胞的胞內殺菌機制**。\n🔥 **抗體對它無效**（它躲在巨噬細胞裡），所以宿主完全靠 **CMI**。\n\n其餘選項都正確：\n- (A) ✓ **抗酸性染色強陽性**（碳酸復紅染成粉紅／紅色，不被酸性酒精脫色）\n- (B) ✓ **G＋C 含量高（60–70%）**，比大腸桿菌（約 50%）高\n- (C) ✓ **細胞壁富含 mycolic acid（70–90 碳）**，脂質佔細胞壁 60%\n\n💡 延伸：**TST 屬第四型（遲發型）過敏反應**，也是 T<sub>H</sub>1／CMI 的表現。\n\n📍 mycobacteria 章 §1 總論、§2.2 致病機轉。",
+    "explain": "(D) 錯。**結核分枝桿菌引起的是 T<sub>H</sub>1 型（細胞媒介）免疫反應，不是 T<sub>H</sub>2。**\n\n機轉：**巨噬細胞分泌 IL-12、TNF-α** → 招募 T 與 NK 細胞 → 誘導 **T<sub>H</sub>1 分泌 IFN-γ** → **活化巨噬細胞的胞內殺菌機制**。\n**抗體對它無效**（它躲在巨噬細胞裡），所以宿主完全靠 **CMI**。\n\n其餘選項都正確：\n- (A) ✓ **抗酸性染色強陽性**（碳酸復紅染成粉紅／紅色，不被酸性酒精脫色）\n- (B) ✓ **G＋C 含量高（60–70%）**，比大腸桿菌（約 50%）高\n- (C) ✓ **細胞壁富含 mycolic acid（70–90 碳）**，脂質佔細胞壁 60%\n\n💡 延伸：**TST 屬第四型（遲發型）過敏反應**，也是 T<sub>H</sub>1／CMI 的表現。\n\n📍 mycobacteria 章 §1 總論、§2.2 致病機轉。",
     "topics": ["分枝桿菌"]
   },
   {
@@ -182,7 +182,7 @@
     ],
     "answer": ["B"],
     "pattern": "選正確／單一概念題",
-    "explain": "🔥 **麻風病的兩型取決於「宿主的細胞免疫強弱」**：**類結核型（tuberculoid）＝ CMI 強 → 菌少（paucibacillary）**；**結節型（lepromatous）＝ CMI 弱 → 菌多（multibacillary）**。所以 (B) 正確。\n\n| | **類結核型** | **結節型** |\n|---|---|---|\n| **細胞免疫** | 🔥 **強** | 🔥 **弱** |\n| 組織病理 | **淋巴細胞浸潤、有 Langhans 細胞**；**抗酸性菌很少** | 🔥 **泡沫狀（foamy）巨噬細胞**、淋巴細胞少；**大量抗酸性菌** |\n| **傳染力** | 🔥 **低** | 🔥 **高** |\n| **lepromin 試驗** | 🔥 **陽性**（遲發型過敏反應） | 🔥 **無反應** |\n| 免疫球蛋白 | 正常 | **高免疫球蛋白血症** |\n| Erythema nodosum | 無 | **通常有** |\n\n所以 (A)（foamy macrophage 是結節型的）、(C)（傳染力是結節型高）、(D)（結節型對 lepromin 無反應）全都說反了。\n\n🔥 **lepromin 皮膚試驗只能確認類結核型。**\n\n📍 mycobacteria 章 §3 麻風病與 _M. leprae_。",
+    "explain": "**麻風病的兩型取決於「宿主的細胞免疫強弱」**：**類結核型（tuberculoid）＝ CMI 強 → 菌少（paucibacillary）**；**結節型（lepromatous）＝ CMI 弱 → 菌多（multibacillary）**。所以 (B) 正確。\n\n| | **類結核型** | **結節型** |\n|---|---|---|\n| **細胞免疫** | **強** | **弱** |\n| 組織病理 | **淋巴細胞浸潤、有 Langhans 細胞**；**抗酸性菌很少** | **泡沫狀（foamy）巨噬細胞**、淋巴細胞少；**大量抗酸性菌** |\n| **傳染力** | **低** | **高** |\n| **lepromin 試驗** | **陽性**（遲發型過敏反應） | **無反應** |\n| 免疫球蛋白 | 正常 | **高免疫球蛋白血症** |\n| Erythema nodosum | 無 | **通常有** |\n\n所以 (A)（foamy macrophage 是結節型的）、(C)（傳染力是結節型高）、(D)（結節型對 lepromin 無反應）全都說反了。\n\n**lepromin 皮膚試驗只能確認類結核型。**\n\n📍 mycobacteria 章 §3 麻風病與 _M. leprae_。",
     "topics": ["分枝桿菌"]
   },
   {
@@ -213,7 +213,7 @@
     ],
     "answer": ["A"],
     "pattern": "選正確／單一概念題",
-    "explain": "(A) 正確：**結節型（lepromatous）麻風屬「多菌型（multibacillary）」**，所以**皮膚、鼻分泌物、組織檢體的抹片中可以找到大量抗酸性桿菌** —— 這正是它的診斷依據（類結核型反而很少或找不到菌）。\n\n其餘選項錯在哪：\n- (B) ⚠️ 🔥 **_M. leprae_ 完全無法人工培養**（無細胞培養基或細胞培養都不行）—— **考古 18 題**；研究只能**接種活體小鼠足掌（footpad）**或**九帶犰狳**。\n- (C) ⚠️ 它是**所有分枝桿菌中生長最慢的**，**潛伏期 2–5 年**。\n- (D) ⚠️ 它**是**抗酸性桿菌（**弱抗酸的是 _Nocardia_ 與 _Rhodococcus_**）。\n\n💡 **漢生桿菌（Hansen bacillus）＝ _M. leprae_**（考古 22 題），1873 年由挪威 Hansen 醫師發現。\n\n📍 mycobacteria 章 §3 麻風病與 _M. leprae_。",
+    "explain": "(A) 正確：**結節型（lepromatous）麻風屬「多菌型（multibacillary）」**，所以**皮膚、鼻分泌物、組織檢體的抹片中可以找到大量抗酸性桿菌** —— 這正是它的診斷依據（類結核型反而很少或找不到菌）。\n\n其餘選項錯在哪：\n- (B) ⚠️ **_M. leprae_ 完全無法人工培養**（無細胞培養基或細胞培養都不行）—— **考古 18 題**；研究只能**接種活體小鼠足掌（footpad）**或**九帶犰狳**。\n- (C) ⚠️ 它是**所有分枝桿菌中生長最慢的**，**潛伏期 2–5 年**。\n- (D) ⚠️ 它**是**抗酸性桿菌（**弱抗酸的是 _Nocardia_ 與 _Rhodococcus_**）。\n\n💡 **漢生桿菌（Hansen bacillus）＝ _M. leprae_**（考古 22 題），1873 年由挪威 Hansen 醫師發現。\n\n📍 mycobacteria 章 §3 麻風病與 _M. leprae_。",
     "topics": ["分枝桿菌"]
   },
   {
@@ -244,7 +244,7 @@
     ],
     "answer": ["D"],
     "pattern": "選正確／單一概念題",
-    "explain": "問「優點**不包括**」→ 答 **(D)**：🔥 **分子檢測目前「無法精確且完整」判讀抗藥性。**\n\n- **Cepheid Xpert MTB/RIF** 從痰液約 **1 小時 45 分鐘**就能同時判定 **TB 與 rifampin 抗藥性** —— 但它**只看 rifampin（rpoB 基因）這一個藥**。\n- 🔥 **完整的藥物敏感性試驗仍然「必須先培養出來才能做」**，這是傳統培養無可取代的價值。\n\n其餘三項確實是分子檢測的優點：(A) **菌種鑑定專一性高**（抗酸染色陽性只能說是「分枝桿菌屬」，不能定種）；(B) **敏感度較高**（抹片敏感度僅約 50%）；(C) **快速**（培養要 4–8 週）。\n\n🎙️ 老師也說**治療前要先知道抗藥性，否則吃了也是白吃**（考古 12 題）。\n\n📍 mycobacteria 章 §2.5 實驗室診斷。",
+    "explain": "問「優點**不包括**」→ 答 **(D)**：**分子檢測目前「無法精確且完整」判讀抗藥性。**\n\n- **Cepheid Xpert MTB/RIF** 從痰液約 **1 小時 45 分鐘**就能同時判定 **TB 與 rifampin 抗藥性** —— 但它**只看 rifampin（rpoB 基因）這一個藥**。\n- **完整的藥物敏感性試驗仍然「必須先培養出來才能做」**，這是傳統培養無可取代的價值。\n\n其餘三項確實是分子檢測的優點：(A) **菌種鑑定專一性高**（抗酸染色陽性只能說是「分枝桿菌屬」，不能定種）；(B) **敏感度較高**（抹片敏感度僅約 50%）；(C) **快速**（培養要 4–8 週）。\n\n🎙️ 老師也說**治療前要先知道抗藥性，否則吃了也是白吃**（考古 12 題）。\n\n📍 mycobacteria 章 §2.5 實驗室診斷。",
     "topics": ["分枝桿菌"]
   },
   {
@@ -275,7 +275,7 @@
     ],
     "answer": ["C"],
     "pattern": "選正確／單一概念題",
-    "explain": "(C) 正確：🔥 **_Nocardia_ 是「絕對需氧」的細菌，細胞壁含有中等長度（50–62 碳）的 mycolic acid** —— 正因 mycolic acid 較短，它的**抗酸性染色是「弱」陽性**（_Mycobacterium_ 是強陽性）。\n\n其餘選項錯在哪：\n- (A) ⚠️ **_Nocardia_ 是革蘭氏「陽性」桿菌**（呈 beaded filamentous 串珠狀）。\n- (B) ⚠️ 它**主要就是引起肺部與皮膚感染**：**支氣管肺部疾病（壞死與膿瘍）**，約 **50% 肺部病例會播散到中樞神經或皮膚**（**腦膿瘍**最常見）；皮膚三型為**足菌腫（mycetoma）**、淋巴皮膚型、蜂窩性組織炎與皮下膿瘍。\n- (D) ⚠️ 🔥 **它「會」產生 cord factor（TDM）** —— 用來**抑制 phagosome-lysosome 融合、阻止 phagosome 酸化**，才能在巨噬細胞內存活。\n\n💡 **其他必記**：**土壤環境菌 → 外源性感染**（⚠️ 內源性的是 _Actinomyces_）、**主要經呼吸道進入**、好發於 **T 細胞功能缺損者**、**_N. asteroides_ 是最主要菌種**、**菌落有氣生菌絲（aerial hyphae）**、**BCYE agar（與 Legionella 相同）**、🔥 **首選 sulfadiazine／TMP-SMX**（⚠️ **penicillin 不行，會產 β-lactamase**）。\n\n📍 mycobacteria 章 §5.2 _Nocardia_、§6.2 Nocardia vs Actinomyces 對照表。",
+    "explain": "(C) 正確：**_Nocardia_ 是「絕對需氧」的細菌，細胞壁含有中等長度（50–62 碳）的 mycolic acid** —— 正因 mycolic acid 較短，它的**抗酸性染色是「弱」陽性**（_Mycobacterium_ 是強陽性）。\n\n其餘選項錯在哪：\n- (A) ⚠️ **_Nocardia_ 是革蘭氏「陽性」桿菌**（呈 beaded filamentous 串珠狀）。\n- (B) ⚠️ 它**主要就是引起肺部與皮膚感染**：**支氣管肺部疾病（壞死與膿瘍）**，約 **50% 肺部病例會播散到中樞神經或皮膚**（**腦膿瘍**最常見）；皮膚三型為**足菌腫（mycetoma）**、淋巴皮膚型、蜂窩性組織炎與皮下膿瘍。\n- (D) ⚠️ **它「會」產生 cord factor（TDM）** —— 用來**抑制 phagosome-lysosome 融合、阻止 phagosome 酸化**，才能在巨噬細胞內存活。\n\n💡 **其他必記**：**土壤環境菌 → 外源性感染**（⚠️ 內源性的是 _Actinomyces_）、**主要經呼吸道進入**、好發於 **T 細胞功能缺損者**、**_N. asteroides_ 是最主要菌種**、**菌落有氣生菌絲（aerial hyphae）**、**BCYE agar（與 Legionella 相同）**、**首選 sulfadiazine／TMP-SMX**（⚠️ **penicillin 不行，會產 β-lactamase**）。\n\n📍 mycobacteria 章 §5.2 _Nocardia_、§6.2 Nocardia vs Actinomyces 對照表。",
     "topics": ["分枝桿菌"]
   },
   {
@@ -306,7 +306,7 @@
     ],
     "answer": ["C"],
     "pattern": "選正確／單一概念題",
-    "explain": "(C) 正確：**EEA1（early endosomal autoantigen 1）是 phagosome 與 lysosome 融合時的「橋接分子」**，結核菌的 **sulfatides 會阻斷 EEA1** → 🔥 **phagosome 無法與 lysosome 融合** → 細菌就能安穩地在**肺泡巨噬細胞**裡存活繁殖。\n\n這是結核菌三大胞內存活策略之一：\n1. 🔥 **抑制 phagosome–lysosome 融合（阻斷 EEA1）**；\n2. **與其他胞內囊泡融合取得養分**；\n3. **逃避巨噬細胞的氧化性殺菌**。\n\n⚠️ 其餘選項是別的機制：(B) **cAMP ↑ 是 cholera toxin／pertussis toxin／anthrax EF** 的作用；(D) **抑制 GABA 釋放是 tetanospasmin（破傷風）**。\n\n💡 同樣會抑制溶體融合的還有 **_Nocardia_（靠 cord factor）、_Francisella_、_Brucella_、_Legionella_** —— 胞內寄生菌的共同套路。\n\n📍 mycobacteria 章 §2.2 致病機轉。",
+    "explain": "(C) 正確：**EEA1（early endosomal autoantigen 1）是 phagosome 與 lysosome 融合時的「橋接分子」**，結核菌的 **sulfatides 會阻斷 EEA1** → **phagosome 無法與 lysosome 融合** → 細菌就能安穩地在**肺泡巨噬細胞**裡存活繁殖。\n\n這是結核菌三大胞內存活策略之一：\n1. **抑制 phagosome–lysosome 融合（阻斷 EEA1）**；\n2. **與其他胞內囊泡融合取得養分**；\n3. **逃避巨噬細胞的氧化性殺菌**。\n\n⚠️ 其餘選項是別的機制：(B) **cAMP ↑ 是 cholera toxin／pertussis toxin／anthrax EF** 的作用；(D) **抑制 GABA 釋放是 tetanospasmin（破傷風）**。\n\n💡 同樣會抑制溶體融合的還有 **_Nocardia_（靠 cord factor）、_Francisella_、_Brucella_、_Legionella_** —— 胞內寄生菌的共同套路。\n\n📍 mycobacteria 章 §2.2 致病機轉。",
     "topics": ["分枝桿菌"]
   },
   {
@@ -337,7 +337,7 @@
     ],
     "answer": ["B"],
     "pattern": "選正確／單一概念題",
-    "explain": "三個關鍵字合起來就是 **_M. tuberculosis_**：\n- 🔥 **生長緩慢**（doubling time 約 20 小時、培養 4–8 週）；\n- 🔥 **菌落不產色素**（或淡褐色）—— **_M. tuberculosis_ complex 的特徵，NTM 常有色素**；菌落**粗糙、像麵包屑（rough buff, breadcrumb-like）**；\n- 🔥 **顯微鏡下聚集 ＝ corded growth（繩索狀生長）**，由**細胞壁最外層的 cord factor（TDM, trehalose-6,6′-dimycolate）**造成；\n- 🔥 **抗酸性桿菌**。\n\n⚠️ 其餘選項都不是抗酸性菌：(A) _S. aureus_ 是 G＋ 球菌；(C) _P. aeruginosa_ 是 G− 桿菌；(D) _B. fragilis_ 是絕對厭氧 G− 桿菌。\n\n📍 mycobacteria 章 §1.3 分類、§2.2 致病機轉（cord factor）。",
+    "explain": "三個關鍵字合起來就是 **_M. tuberculosis_**：\n- **生長緩慢**（doubling time 約 20 小時、培養 4–8 週）；\n- **菌落不產色素**（或淡褐色）—— **_M. tuberculosis_ complex 的特徵，NTM 常有色素**；菌落**粗糙、像麵包屑（rough buff, breadcrumb-like）**；\n- **顯微鏡下聚集 ＝ corded growth（繩索狀生長）**，由**細胞壁最外層的 cord factor（TDM, trehalose-6,6′-dimycolate）**造成；\n- **抗酸性桿菌**。\n\n⚠️ 其餘選項都不是抗酸性菌：(A) _S. aureus_ 是 G＋ 球菌；(C) _P. aeruginosa_ 是 G− 桿菌；(D) _B. fragilis_ 是絕對厭氧 G− 桿菌。\n\n📍 mycobacteria 章 §1.3 分類、§2.2 致病機轉（cord factor）。",
     "topics": ["分枝桿菌"]
   },
   {
@@ -368,7 +368,7 @@
     ],
     "answer": ["B"],
     "pattern": "選正確／單一概念題",
-    "explain": "(B) 正確：🔥 **_M. avium_ complex（MAC）是 AIDS 病人的第三大死因**，是典型的**伺機性病原菌**（在鳥類造成類似結核的疾病，在人類要免疫低下才發病）。\n\n其餘選項錯在哪：\n- (A) ⚠️ **_M. bovis_ 會感染人類**（牛型結核；**BCG 疫苗就是 _M. bovis_ 的活性減毒株**），過去喝未消毒牛奶可造成**扁桃腺、頸部淋巴結與腸結核**。\n- (C) ⚠️ **_M. kansasii_ 會致病** —— 造成**類似結核的肺部與全身性疾病**（Runyon 第 I 群，**有光才產色素**），而且**治療反而可用抗結核藥（INH＋RIF＋EMB）**。\n- (D) ⚠️ **_M. marinum_ 會感染人類** —— **水生菌、只在 34 °C 生長**，在**游泳池水泥刮傷後發病**，造成**肺外潰瘍性病灶「游泳池肉芽腫」**。\n\n📍 mycobacteria 章 §4 非結核性分枝桿菌（NTM）。",
+    "explain": "(B) 正確：**_M. avium_ complex（MAC）是 AIDS 病人的第三大死因**，是典型的**伺機性病原菌**（在鳥類造成類似結核的疾病，在人類要免疫低下才發病）。\n\n其餘選項錯在哪：\n- (A) ⚠️ **_M. bovis_ 會感染人類**（牛型結核；**BCG 疫苗就是 _M. bovis_ 的活性減毒株**），過去喝未消毒牛奶可造成**扁桃腺、頸部淋巴結與腸結核**。\n- (C) ⚠️ **_M. kansasii_ 會致病** —— 造成**類似結核的肺部與全身性疾病**（Runyon 第 I 群，**有光才產色素**），而且**治療反而可用抗結核藥（INH＋RIF＋EMB）**。\n- (D) ⚠️ **_M. marinum_ 會感染人類** —— **水生菌、只在 34 °C 生長**，在**游泳池水泥刮傷後發病**，造成**肺外潰瘍性病灶「游泳池肉芽腫」**。\n\n📍 mycobacteria 章 §4 非結核性分枝桿菌（NTM）。",
     "topics": ["分枝桿菌"]
   },
   {
@@ -399,7 +399,7 @@
     ],
     "answer": ["A"],
     "pattern": "選正確／單一概念題",
-    "explain": "問「最**不適當**」→ 答 **(A)**：⚠️ 🔥 **只有類結核型對 lepromin 有反應（陽性）；結節型對 lepromin「無反應」。**\n\n原因：**lepromin 皮膚試驗測的是細胞媒介免疫（遲發型過敏反應）**，而結節型麻風正是**CMI 低下**才會變成多菌型。🔥 **所以 lepromin 只能確認類結核型。**\n\n其餘選項都正確：\n- (B) ✓ 類結核型**免疫球蛋白量正常**（結節型才是**高免疫球蛋白血症** —— CMI 差、體液免疫代償）\n- (C) ✓ **結節型通常有結節性紅斑（erythema nodosum leprosum）**\n- (D) ✓ **結節型傳染力高**（菌量多）\n\n💡 和 §3 的兩型對照表一起背，這組題在考古裡反覆出現（本份練習題第 7、14、16 題都在考麻風病兩型）。\n\n📍 mycobacteria 章 §3 麻風病與 _M. leprae_。",
+    "explain": "問「最**不適當**」→ 答 **(A)**：⚠️ **只有類結核型對 lepromin 有反應（陽性）；結節型對 lepromin「無反應」。**\n\n原因：**lepromin 皮膚試驗測的是細胞媒介免疫（遲發型過敏反應）**，而結節型麻風正是**CMI 低下**才會變成多菌型。**所以 lepromin 只能確認類結核型。**\n\n其餘選項都正確：\n- (B) ✓ 類結核型**免疫球蛋白量正常**（結節型才是**高免疫球蛋白血症** —— CMI 差、體液免疫代償）\n- (C) ✓ **結節型通常有結節性紅斑（erythema nodosum leprosum）**\n- (D) ✓ **結節型傳染力高**（菌量多）\n\n💡 和 §3 的兩型對照表一起背，這組題在考古裡反覆出現（本份練習題第 7、14、16 題都在考麻風病兩型）。\n\n📍 mycobacteria 章 §3 麻風病與 _M. leprae_。",
     "topics": ["分枝桿菌"]
   },
   {
@@ -430,7 +430,7 @@
     ],
     "answer": ["A"],
     "pattern": "選正確／單一概念題",
-    "explain": "(A) 錯，而且錯兩處：🔥 **_Actinomyces_ 生長「緩慢」（約 2 週），而且是「厭氧」菌**（不需要、也不耐有氧環境）。\n\n其餘選項都正確：\n- (B) ✓ 🔥 **硫磺顆粒（sulfur granules）是放線菌症的診斷依據** —— **黃／橘色**，是**大量絲狀菌體被磷酸鈣黏結**的團塊，周圍纖維化使表面呈**硬／木質感**（**考古 17 題**）\n- (C) ✓ **頸顏面型最常見**（口腔衛生不良、牙科侵入性處理或口腔外傷後）\n- (D) ✓ 五型為**頸顏面、胸（嗆入）、腹（腸胃道手術或外傷）、骨盆（IUD）、中樞神經（血行播散）**\n\n🔥 **與 _Nocardia_ 的對照（必考）**：\n| | **_Nocardia_** | **_Actinomyces_** |\n|---|---|---|\n| 氧氣 | **絕對需氧** | **厭氧** |\n| 抗酸性 | **弱陽性** | **陰性** |\n| 存在 | **土壤（外源性）** | **人體正常菌叢（內源性）** |\n| 菌落 | **氣生菌絲** | **臼齒狀（molar tooth）** |\n| 治療 | **sulfadiazine**（penicillin 不行） | **penicillin 有效** |\n\n⚠️ 它雖有菌絲外觀，**但是細菌（原核）**：**penicillin 有效、抗真菌藥無效**。\n\n📍 mycobacteria 章 §6.1 _Actinomyces_、§6.2 對照表。",
+    "explain": "(A) 錯，而且錯兩處：**_Actinomyces_ 生長「緩慢」（約 2 週），而且是「厭氧」菌**（不需要、也不耐有氧環境）。\n\n其餘選項都正確：\n- (B) ✓ **硫磺顆粒（sulfur granules）是放線菌症的診斷依據** —— **黃／橘色**，是**大量絲狀菌體被磷酸鈣黏結**的團塊，周圍纖維化使表面呈**硬／木質感**（**考古 17 題**）\n- (C) ✓ **頸顏面型最常見**（口腔衛生不良、牙科侵入性處理或口腔外傷後）\n- (D) ✓ 五型為**頸顏面、胸（嗆入）、腹（腸胃道手術或外傷）、骨盆（IUD）、中樞神經（血行播散）**\n\n**與 _Nocardia_ 的對照（必考）**：\n| | **_Nocardia_** | **_Actinomyces_** |\n|---|---|---|\n| 氧氣 | **絕對需氧** | **厭氧** |\n| 抗酸性 | **弱陽性** | **陰性** |\n| 存在 | **土壤（外源性）** | **人體正常菌叢（內源性）** |\n| 菌落 | **氣生菌絲** | **臼齒狀（molar tooth）** |\n| 治療 | **sulfadiazine**（penicillin 不行） | **penicillin 有效** |\n\n⚠️ 它雖有菌絲外觀，**但是細菌（原核）**：**penicillin 有效、抗真菌藥無效**。\n\n📍 mycobacteria 章 §6.1 _Actinomyces_、§6.2 對照表。",
     "topics": ["分枝桿菌"]
   },
   {
@@ -461,7 +461,7 @@
     ],
     "answer": ["C"],
     "pattern": "選正確／單一概念題",
-    "explain": "(C) 正確：🔥 **結節型（lepromatous）麻風會造成臉部損害變形。**\n\n原因：結節型屬**多菌型**、**CMI 低下**，皮膚出現**大量紅色斑／丘疹／結節**並造成**嚴重的組織破壞 —— 鼻軟骨、骨骼、耳朵**都會被侵蝕，形成典型的**獅面（leonine facies）**。\n\n⚠️ **類結核型（tuberculoid）**只有**少數紅斑或脫色斑塊**（中央平坦、邊緣隆起清楚），主要表現是**周邊神經受損、完全失去感覺、神經腫大**，不會造成臉部毀形。\n\n💡 麻風菌**侷限在身體較涼的部位（皮膚、鼻、上呼吸道）**，寄生在**皮膚巨噬細胞與周邊神經的 Schwann cell** 內 —— 這就是為什麼病灶集中在體表與末梢。\n\n📍 mycobacteria 章 §3 麻風病與 _M. leprae_。",
+    "explain": "(C) 正確：**結節型（lepromatous）麻風會造成臉部損害變形。**\n\n原因：結節型屬**多菌型**、**CMI 低下**，皮膚出現**大量紅色斑／丘疹／結節**並造成**嚴重的組織破壞 —— 鼻軟骨、骨骼、耳朵**都會被侵蝕，形成典型的**獅面（leonine facies）**。\n\n⚠️ **類結核型（tuberculoid）**只有**少數紅斑或脫色斑塊**（中央平坦、邊緣隆起清楚），主要表現是**周邊神經受損、完全失去感覺、神經腫大**，不會造成臉部毀形。\n\n💡 麻風菌**侷限在身體較涼的部位（皮膚、鼻、上呼吸道）**，寄生在**皮膚巨噬細胞與周邊神經的 Schwann cell** 內 —— 這就是為什麼病灶集中在體表與末梢。\n\n📍 mycobacteria 章 §3 麻風病與 _M. leprae_。",
     "topics": ["分枝桿菌"]
   },
   {
@@ -492,7 +492,7 @@
     ],
     "answer": ["D"],
     "pattern": "選正確／單一概念題",
-    "explain": "(D) 錯：🔥 **分枝桿菌的染色體 G＋C 比例「高」（60–70%）**，比大腸桿菌（約 50%）還高。\n\n其餘選項都是分枝桿菌屬的正字標記：\n- (A) ✓ **細胞壁有 mycolic acid（70–90 碳）**，脂質佔細胞壁 **60%** → 表面疏水 → **革蘭氏染色染不上、對消毒劑有抗性、β-lactam 效果差**\n- (B) ✓ **生長慢**（doubling time 約 **20 小時**，培養 **4–8 週**）→ 多為慢性感染\n- (C) ✓ **抗酸性染色（acid-fast stain）**：**carbolfuchsin 初染 → 酸性酒精不脫色 → 亞甲藍複染**，陽性 ＝ **粉紅／紅色桿菌**\n\n**其他共同特徵**：**需氧、不會動、不產孢、fastidious、對一般抗生素有抗性（需數月多重藥物）、對實驗室與醫院人員具危害性**。\n\n📍 mycobacteria 章 §1 分枝桿菌屬總論。",
+    "explain": "(D) 錯：**分枝桿菌的染色體 G＋C 比例「高」（60–70%）**，比大腸桿菌（約 50%）還高。\n\n其餘選項都是分枝桿菌屬的正字標記：\n- (A) ✓ **細胞壁有 mycolic acid（70–90 碳）**，脂質佔細胞壁 **60%** → 表面疏水 → **革蘭氏染色染不上、對消毒劑有抗性、β-lactam 效果差**\n- (B) ✓ **生長慢**（doubling time 約 **20 小時**，培養 **4–8 週**）→ 多為慢性感染\n- (C) ✓ **抗酸性染色（acid-fast stain）**：**carbolfuchsin 初染 → 酸性酒精不脫色 → 亞甲藍複染**，陽性 ＝ **粉紅／紅色桿菌**\n\n**其他共同特徵**：**需氧、不會動、不產孢、fastidious、對一般抗生素有抗性（需數月多重藥物）、對實驗室與醫院人員具危害性**。\n\n📍 mycobacteria 章 §1 分枝桿菌屬總論。",
     "topics": ["分枝桿菌"]
   },
   {
@@ -523,7 +523,7 @@
     ],
     "answer": ["C"],
     "pattern": "選正確／單一概念題",
-    "explain": "(C) 錯：🔥 **_Legionella_ 是胞內寄生菌，宿主主要靠「細胞媒介免疫（IFN-γ 與 T 細胞）」，不是抗莢膜抗體。**\n\n正因為靠 CMI，所以**免疫力的高低直接決定臨床表現**：\n- **無症狀感染**（大部分）\n- **Pontiac fever**：像一般感冒（頭痛、不適、疲倦），**不引起肺炎、自限性**\n- **退伍軍人症**：免疫力較低者的**嚴重肺炎**，**多葉性實質化與微膿腫**\n\n其餘選項都正確：\n- (A) ✓ 🔥 **共生在水中的阿米巴原蟲內**（所以難以清除，對高溫與低濃度消毒劑有抗性）\n- (B) ✓ **fastidious：培養需 L-cysteine，加鐵更好**（BCYE agar，3–5 天）\n- (D) ✓ **治療用 macrolide 或 fluoroquinolone**\n\n💡 **診斷要記尿液抗原檢驗**（偵測尿中 _Legionella_ 特有的 **LPS 抗原**）；**肺組織用 Dieterle silver stain**；🔥 **沒有人傳人**，來自受汙染環境水的氣膠。\n\n📍 haemophilus 章 §12 退伍軍人桿菌屬（Legionella）。",
+    "explain": "(C) 錯：**_Legionella_ 是胞內寄生菌，宿主主要靠「細胞媒介免疫（IFN-γ 與 T 細胞）」，不是抗莢膜抗體。**\n\n正因為靠 CMI，所以**免疫力的高低直接決定臨床表現**：\n- **無症狀感染**（大部分）\n- **Pontiac fever**：像一般感冒（頭痛、不適、疲倦），**不引起肺炎、自限性**\n- **退伍軍人症**：免疫力較低者的**嚴重肺炎**，**多葉性實質化與微膿腫**\n\n其餘選項都正確：\n- (A) ✓ **共生在水中的阿米巴原蟲內**（所以難以清除，對高溫與低濃度消毒劑有抗性）\n- (B) ✓ **fastidious：培養需 L-cysteine，加鐵更好**（BCYE agar，3–5 天）\n- (D) ✓ **治療用 macrolide 或 fluoroquinolone**\n\n💡 **診斷要記尿液抗原檢驗**（偵測尿中 _Legionella_ 特有的 **LPS 抗原**）；**肺組織用 Dieterle silver stain**；**沒有人傳人**，來自受汙染環境水的氣膠。\n\n📍 haemophilus 章 §12 退伍軍人桿菌屬（Legionella）。",
     "topics": ["嗜血桿菌與其他 G(−) 桿菌"]
   },
   {
@@ -554,7 +554,7 @@
     ],
     "answer": ["A"],
     "pattern": "選正確／單一概念題",
-    "explain": "**_Haemophilus ducreyi_ ＝ 軟性下疳（chancroid）**，是**性傳染病**，所以主要感染**生殖器**（與肛周）。\n\n- 暴露後 **5–7 天**出現**有壓痛、紅斑基底的丘疹** → 約 2 天後**潰瘍並疼痛**，伴**腹股溝淋巴結腫大**。\n- 多見於**非洲與亞洲（東南亞）**，**台灣少見**。\n\n⚠️ 🔥 **與梅毒鑑別（最常考）**：\n| | **軟性下疳 chancroid** | **硬性下疳 chancre** |\n|---|---|---|\n| 病原 | **_H. ducreyi_** | **_Treponema pallidum_** |\n| **痛** | 🔥 **會痛** | 🔥 **不痛** |\n\n⚠️ 其餘部位對應的是別隻嗜血桿菌：**(B) 眼部 → _H. aegyptius_（急性化膿性結膜炎，🎙️ 記法「埃及壁畫的眼睛都很大」）**；**(C) 鼻咽部 → _H. influenzae_／_H. parainfluenzae_**；(D) 腸胃道不是嗜血桿菌的地盤。\n\n📍 haemophilus 章 §4 其他 Haemophilus。",
+    "explain": "**_Haemophilus ducreyi_ ＝ 軟性下疳（chancroid）**，是**性傳染病**，所以主要感染**生殖器**（與肛周）。\n\n- 暴露後 **5–7 天**出現**有壓痛、紅斑基底的丘疹** → 約 2 天後**潰瘍並疼痛**，伴**腹股溝淋巴結腫大**。\n- 多見於**非洲與亞洲（東南亞）**，**台灣少見**。\n\n⚠️ **與梅毒鑑別（最常考）**：\n| | **軟性下疳 chancroid** | **硬性下疳 chancre** |\n|---|---|---|\n| 病原 | **_H. ducreyi_** | **_Treponema pallidum_** |\n| **痛** | **會痛** | **不痛** |\n\n⚠️ 其餘部位對應的是別隻嗜血桿菌：**(B) 眼部 → _H. aegyptius_（急性化膿性結膜炎，🎙️ 記法「埃及壁畫的眼睛都很大」）**；**(C) 鼻咽部 → _H. influenzae_／_H. parainfluenzae_**；(D) 腸胃道不是嗜血桿菌的地盤。\n\n📍 haemophilus 章 §4 其他 Haemophilus。",
     "topics": ["嗜血桿菌與其他 G(−) 桿菌"]
   },
   {
@@ -585,7 +585,7 @@
     ],
     "answer": ["D"],
     "pattern": "選正確／單一概念題",
-    "explain": "問「最**不適當**」→ 答 **(D)**：⚠️ 🔥 **_Legionella_ 對生長條件非常挑剔（fastidious）**，**一般血瓊脂長不出來** —— 必須用 **BCYE agar（buffered charcoal yeast extract）並補充 L-cysteine 與鐵**，培養 3–5 天。\n\n其餘選項都正確：\n- (A) ✓ **雖是革蘭氏陰性桿菌，但臨床檢體不易以常規染劑染色** → 肺組織要用 🔥 **Dieterle silver stain**\n- (B) ✓ **胞內寄生、可在巨噬細胞內複製並抑制溶體融合**\n- (C) ✓ 🔥 **生活在水中 → 全世界都有**：天然湖泊、人工供水系統、**大樓水冷式空調的冷卻水塔**（1976 年退伍軍人聚會群聚案就是冷卻水塔）\n\n📍 haemophilus 章 §12 退伍軍人桿菌屬（Legionella）。",
+    "explain": "問「最**不適當**」→ 答 **(D)**：⚠️ **_Legionella_ 對生長條件非常挑剔（fastidious）**，**一般血瓊脂長不出來** —— 必須用 **BCYE agar（buffered charcoal yeast extract）並補充 L-cysteine 與鐵**，培養 3–5 天。\n\n其餘選項都正確：\n- (A) ✓ **雖是革蘭氏陰性桿菌，但臨床檢體不易以常規染劑染色** → 肺組織要用 **Dieterle silver stain**\n- (B) ✓ **胞內寄生、可在巨噬細胞內複製並抑制溶體融合**\n- (C) ✓ **生活在水中 → 全世界都有**：天然湖泊、人工供水系統、**大樓水冷式空調的冷卻水塔**（1976 年退伍軍人聚會群聚案就是冷卻水塔）\n\n📍 haemophilus 章 §12 退伍軍人桿菌屬（Legionella）。",
     "topics": ["嗜血桿菌與其他 G(−) 桿菌"]
   },
   {
@@ -616,7 +616,7 @@
     ],
     "answer": ["B"],
     "pattern": "選正確／單一概念題",
-    "explain": "🔥 **_Legionella pneumophila_ 初次分離培養需要補充 L-cysteine（加鐵更好）** —— 這是它 fastidious 的標誌，也是 **BCYE agar** 的關鍵成分。\n\n💡 **「需要 cysteine」的兩隻要一起記**：🔥 **_Legionella_ 與 _Francisella tularensis_**（後者培養也要加 cysteine，可用 chocolate agar 或 BCYE agar）。\n\n⚠️ 其餘選項是別隻菌的需求：\n- (C) **菸鹼酸** —— 想到 _Haemophilus_ 的 **V factor ＝ NAD（菸鹼醯胺腺嘌呤二核苷酸）**，另一個 **X factor ＝ hemin**\n- (D) **甘油** —— **Regan-Lowe charcoal agar（百日咳）**含馬血、**甘油**、蛋白腖與煤灰\n- (A) 橄欖油 → 實驗室培養**親脂性的 _Malassezia_（馬拉色菌）**才會用油覆蓋，與此無關\n\n📍 haemophilus 章 §12 Legionella、§10 Francisella。",
+    "explain": "**_Legionella pneumophila_ 初次分離培養需要補充 L-cysteine（加鐵更好）** —— 這是它 fastidious 的標誌，也是 **BCYE agar** 的關鍵成分。\n\n💡 **「需要 cysteine」的兩隻要一起記**：**_Legionella_ 與 _Francisella tularensis_**（後者培養也要加 cysteine，可用 chocolate agar 或 BCYE agar）。\n\n⚠️ 其餘選項是別隻菌的需求：\n- (C) **菸鹼酸** —— 想到 _Haemophilus_ 的 **V factor ＝ NAD（菸鹼醯胺腺嘌呤二核苷酸）**，另一個 **X factor ＝ hemin**\n- (D) **甘油** —— **Regan-Lowe charcoal agar（百日咳）**含馬血、**甘油**、蛋白腖與煤灰\n- (A) 橄欖油 → 實驗室培養**親脂性的 _Malassezia_（馬拉色菌）**才會用油覆蓋，與此無關\n\n📍 haemophilus 章 §12 Legionella、§10 Francisella。",
     "topics": ["嗜血桿菌與其他 G(−) 桿菌"]
   },
   {
@@ -647,7 +647,7 @@
     ],
     "answer": ["C"],
     "pattern": "選正確／單一概念題",
-    "explain": "兔熱病（tularemia）的病原是 **_Francisella tularensis_**，(C) 正確：🔥 **它是胞內寄生菌，能在吞噬細胞內存活複製（不與溶體結合）**，**脂質莢膜**還保護它不被補體作用。\n\n→ 所以宿主**靠細胞媒介免疫（CMI）而非先天免疫**：**IFN-γ 與 TNF-α 活化巨噬細胞**控制早期複製，**T 細胞調控的巨噬細胞**負責後期清除。\n\n其餘選項錯在哪：\n- (A) ⚠️ **不產孢** —— 會產內孢子的只有 **_Bacillus_ 與 _Clostridium_**\n- (B) ⚠️ **絕對需氧（strictly aerobic）**。🎙️ **Ch29 四隻全是絕對需氧：Bordetella、Francisella、Brucella、Legionella**；微嗜氧的是 **_Campylobacter_、_Helicobacter_、_Treponema_、_Borrelia_**\n- (D) ⚠️ **最常見的是「潰瘍腺型」（叮咬處潰瘍 ＋ 周邊淋巴結腫大）**，口咽／腸胃道型較少見；高風險族群是**獵人、實驗室人員、接觸節肢動物者**\n\n💡 **肺型兔熱病是「經血流到肺」→ 要採血液檢體，不是呼吸道檢體**（常考）。**治療 gentamicin／streptomycin**，⚠️ **會產 β-lactamase → penicillin 無效**。\n\n📍 haemophilus 章 §10 法蘭西斯桿菌屬（Francisella）。",
+    "explain": "兔熱病（tularemia）的病原是 **_Francisella tularensis_**，(C) 正確：**它是胞內寄生菌，能在吞噬細胞內存活複製（不與溶體結合）**，**脂質莢膜**還保護它不被補體作用。\n\n→ 所以宿主**靠細胞媒介免疫（CMI）而非先天免疫**：**IFN-γ 與 TNF-α 活化巨噬細胞**控制早期複製，**T 細胞調控的巨噬細胞**負責後期清除。\n\n其餘選項錯在哪：\n- (A) ⚠️ **不產孢** —— 會產內孢子的只有 **_Bacillus_ 與 _Clostridium_**\n- (B) ⚠️ **絕對需氧（strictly aerobic）**。🎙️ **Ch29 四隻全是絕對需氧：Bordetella、Francisella、Brucella、Legionella**；微嗜氧的是 **_Campylobacter_、_Helicobacter_、_Treponema_、_Borrelia_**\n- (D) ⚠️ **最常見的是「潰瘍腺型」（叮咬處潰瘍 ＋ 周邊淋巴結腫大）**，口咽／腸胃道型較少見；高風險族群是**獵人、實驗室人員、接觸節肢動物者**\n\n💡 **肺型兔熱病是「經血流到肺」→ 要採血液檢體，不是呼吸道檢體**（常考）。**治療 gentamicin／streptomycin**，⚠️ **會產 β-lactamase → penicillin 無效**。\n\n📍 haemophilus 章 §10 法蘭西斯桿菌屬（Francisella）。",
     "topics": ["嗜血桿菌與其他 G(−) 桿菌"]
   },
   {
@@ -678,7 +678,7 @@
     ],
     "answer": ["B"],
     "pattern": "選正確／單一概念題",
-    "explain": "這是 **_Legionella pneumophila_（退伍軍人桿菌）的發現史**：🔥 **1976 年費城一場退伍軍人協會聚會後爆發群聚肺炎**，調查後在**飯店空調的冷卻水塔**中找到此菌。\n\n- 菌種名 **pneumophila ＝ pneumo（肺）＋ philia（喜歡）→ 嗜肺性**；\n- **血清型 1、6 常見，造成 90% 的退伍軍人症**。\n\n⚠️ 其餘三個雖然都會造成肺炎，但與這起事件無關：(A) **_S. pneumoniae_ ＝ 典型（大葉性）肺炎**；(C) **_C. pneumoniae_ ＝ 非典型肺炎、與動脈粥狀硬化有關**；(D) **_H. influenzae_** 的下呼吸道感染多見於 **COPD 年長者**（且多由無莢膜株引起）。\n\n📍 haemophilus 章 §12 退伍軍人桿菌屬（Legionella）。",
+    "explain": "這是 **_Legionella pneumophila_（退伍軍人桿菌）的發現史**：**1976 年費城一場退伍軍人協會聚會後爆發群聚肺炎**，調查後在**飯店空調的冷卻水塔**中找到此菌。\n\n- 菌種名 **pneumophila ＝ pneumo（肺）＋ philia（喜歡）→ 嗜肺性**；\n- **血清型 1、6 常見，造成 90% 的退伍軍人症**。\n\n⚠️ 其餘三個雖然都會造成肺炎，但與這起事件無關：(A) **_S. pneumoniae_ ＝ 典型（大葉性）肺炎**；(C) **_C. pneumoniae_ ＝ 非典型肺炎、與動脈粥狀硬化有關**；(D) **_H. influenzae_** 的下呼吸道感染多見於 **COPD 年長者**（且多由無莢膜株引起）。\n\n📍 haemophilus 章 §12 退伍軍人桿菌屬（Legionella）。",
     "topics": ["嗜血桿菌與其他 G(−) 桿菌"]
   },
   {
@@ -709,7 +709,7 @@
     ],
     "answer": ["C"],
     "pattern": "選正確／單一概念題",
-    "explain": "(C) 錯：🔥 **細菌量最多（傳染力最高）的是「卡他期／黏膜期（catarrhal stage）」，不是陣發期。**\n\n| 期別 | 時間 | 特徵 |\n|---|---|---|\n| 🔥 **① 卡他期** | **1–2 週** | 🔥 **菌量最多、傳染力最高**，但症狀像一般感冒 |\n| **② 陣發期** | **2–4 週** | **連續咳嗽 ＋ 倒抽氣聲（whoop）**，此時**菌量已下降** |\n| **③ 恢復期** | **3 週以上** | 等**纖毛細胞再生** |\n\n🎙️ **這正是百日咳難防的原因**：傳染力最高的卡他期症狀不明顯、病人不會就醫；**等到陣發期才就醫時菌量已降，抗生素幫助有限**。\n⚠️ 🎙️ 老師補充：傳染力是**上升後慢慢下降的曲線**，卡他期是「最強」，但**陣發期前期仍有傳染力，不是突然歸零**。\n\n其餘選項都正確：(A) ✓ **PCR 敏感度 80–100%**（培養只有約 50%）；(B) ✓ 卡他期症狀像感冒；(D) ✓ 早期確診可用 **macrolide（erythromycin、azithromycin、clarithromycin）**，家庭照護者用 **azithromycin 預防性投藥**。\n\n📍 haemophilus 章 §8 博德氏菌屬（Bordetella）。",
+    "explain": "(C) 錯：**細菌量最多（傳染力最高）的是「卡他期／黏膜期（catarrhal stage）」，不是陣發期。**\n\n| 期別 | 時間 | 特徵 |\n|---|---|---|\n| **① 卡他期** | **1–2 週** | **菌量最多、傳染力最高**，但症狀像一般感冒 |\n| **② 陣發期** | **2–4 週** | **連續咳嗽 ＋ 倒抽氣聲（whoop）**，此時**菌量已下降** |\n| **③ 恢復期** | **3 週以上** | 等**纖毛細胞再生** |\n\n🎙️ **這正是百日咳難防的原因**：傳染力最高的卡他期症狀不明顯、病人不會就醫；**等到陣發期才就醫時菌量已降，抗生素幫助有限**。\n⚠️ 🎙️ 老師補充：傳染力是**上升後慢慢下降的曲線**，卡他期是「最強」，但**陣發期前期仍有傳染力，不是突然歸零**。\n\n其餘選項都正確：(A) ✓ **PCR 敏感度 80–100%**（培養只有約 50%）；(B) ✓ 卡他期症狀像感冒；(D) ✓ 早期確診可用 **macrolide（erythromycin、azithromycin、clarithromycin）**，家庭照護者用 **azithromycin 預防性投藥**。\n\n📍 haemophilus 章 §8 博德氏菌屬（Bordetella）。",
     "topics": ["嗜血桿菌與其他 G(−) 桿菌"]
   },
   {
@@ -771,7 +771,7 @@
     ],
     "answer": ["B"],
     "pattern": "選正確／單一概念題",
-    "explain": "問「何者為**誤**」→ 答 **(B)**：⚠️ 🔥 **_Brucella_「可以」被巴氏德滅菌法（pasteurization）殺死** —— 這正是為什麼**喝「經過滅菌」的乳製品就安全**，而**生乳與未滅菌乳製品（含高量 _B. melitensis_）才是感染來源**。\n\n其餘選項都正確：\n- (A) ✓ 🔥 **不同菌種對應不同動物宿主**（🎙️ 口訣：布魯斯家的農場養了牛、羊、豬、狗）：**_B. abortus_ → 牛**、**_B. melitensis_ → 綿羊／山羊**、**_B. suis_ → 豬**、**_B. canis_ → 狗**\n- (C) ✓ 🔥 **胞內寄生於網狀內皮系統**（抑制溶體融合），隨吞噬細胞移行到**肝、脾、腎、骨髓、淋巴結**形成**肉芽腫**\n- (D) ✓ **接觸無症狀帶原動物的組織或分泌物 → 畜牧業、屠宰場、獸醫高風險**（🔥 此菌需要**赤藻糖醇 erythritol**，好聚集在**乳房、胎盤、子宮、副睪**）\n\n💡 **疾病 ＝ 布氏桿菌症（波狀熱 undulant fever）**：典型**下午發燒、夜晚退燒**；**診斷用血清凝集試驗（SAT），> 1:160 或四倍上升**；**治療 doxycycline ＋ rifampin 至少 6 週**。**台灣多為境外移入。**\n\n📍 haemophilus 章 §11 布氏桿菌屬（Brucella）。",
+    "explain": "問「何者為**誤**」→ 答 **(B)**：⚠️ **_Brucella_「可以」被巴氏德滅菌法（pasteurization）殺死** —— 這正是為什麼**喝「經過滅菌」的乳製品就安全**，而**生乳與未滅菌乳製品（含高量 _B. melitensis_）才是感染來源**。\n\n其餘選項都正確：\n- (A) ✓ **不同菌種對應不同動物宿主**（🎙️ 口訣：布魯斯家的農場養了牛、羊、豬、狗）：**_B. abortus_ → 牛**、**_B. melitensis_ → 綿羊／山羊**、**_B. suis_ → 豬**、**_B. canis_ → 狗**\n- (C) ✓ **胞內寄生於網狀內皮系統**（抑制溶體融合），隨吞噬細胞移行到**肝、脾、腎、骨髓、淋巴結**形成**肉芽腫**\n- (D) ✓ **接觸無症狀帶原動物的組織或分泌物 → 畜牧業、屠宰場、獸醫高風險**（此菌需要**赤藻糖醇 erythritol**，好聚集在**乳房、胎盤、子宮、副睪**）\n\n💡 **疾病 ＝ 布氏桿菌症（波狀熱 undulant fever）**：典型**下午發燒、夜晚退燒**；**診斷用血清凝集試驗（SAT），> 1:160 或四倍上升**；**治療 doxycycline ＋ rifampin 至少 6 週**。**台灣多為境外移入。**\n\n📍 haemophilus 章 §11 布氏桿菌屬（Brucella）。",
     "topics": ["嗜血桿菌與其他 G(−) 桿菌"]
   },
   {
@@ -802,7 +802,7 @@
     ],
     "answer": ["B"],
     "pattern": "選正確／單一概念題",
-    "explain": "(B) 錯：🔥 **百日咳毒素是典型的 A-B toxin，不是打洞（pore-forming）的毒素。**\n\n**機制**：**五個次單元** —— 🔥 **S1 是毒性次單元**（S2–S5 負責結合：S2 結合呼吸上皮的 lactosylceramide、S3 結合吞噬細胞）；**S1 活化 adenylate cyclase 把 ATP 變成 cAMP** → 🔥 **氣管黏液分泌增加 → 陣發性咳嗽**。\n\n其餘選項都正確：\n- (A) ✓ **是外毒素（蛋白質）**。🎙️ 老師說：**「今天教的所有細菌裡，只有百日咳會產外毒素」**（Ch29 其餘三隻都是胞內寄生菌）\n- (C) ✓ **增加呼吸道黏液分泌**\n- (D) ✓ 🔥 **是疫苗成分**：**DTaP ＝ 去活化的百日咳毒素（acellular）＋ FHA ＋ pertactin**（⚠️ **DTP 才是整隻未活化的菌**，併發症多）\n\n💡 **會在細胞膜上打洞的是別的毒素**：_C. perfringens_ 的 **beta toxin**、_C. septicum_ 的 **alpha toxin**、_S. aureus_ 的 **α-hemolysin** 等。\n\n📍 haemophilus 章 §8 博德氏菌屬（Bordetella）。",
+    "explain": "(B) 錯：**百日咳毒素是典型的 A-B toxin，不是打洞（pore-forming）的毒素。**\n\n**機制**：**五個次單元** —— **S1 是毒性次單元**（S2–S5 負責結合：S2 結合呼吸上皮的 lactosylceramide、S3 結合吞噬細胞）；**S1 活化 adenylate cyclase 把 ATP 變成 cAMP** → **氣管黏液分泌增加 → 陣發性咳嗽**。\n\n其餘選項都正確：\n- (A) ✓ **是外毒素（蛋白質）**。🎙️ 老師說：**「今天教的所有細菌裡，只有百日咳會產外毒素」**（Ch29 其餘三隻都是胞內寄生菌）\n- (C) ✓ **增加呼吸道黏液分泌**\n- (D) ✓ **是疫苗成分**：**DTaP ＝ 去活化的百日咳毒素（acellular）＋ FHA ＋ pertactin**（⚠️ **DTP 才是整隻未活化的菌**，併發症多）\n\n💡 **會在細胞膜上打洞的是別的毒素**：_C. perfringens_ 的 **beta toxin**、_C. septicum_ 的 **alpha toxin**、_S. aureus_ 的 **α-hemolysin** 等。\n\n📍 haemophilus 章 §8 博德氏菌屬（Bordetella）。",
     "topics": ["嗜血桿菌與其他 G(−) 桿菌"]
   },
   {
@@ -833,7 +833,7 @@
     ],
     "answer": ["B"],
     "pattern": "選正確／單一概念題",
-    "explain": "問「**不是**特性」→ 答 **(B)**：⚠️ 🔥 **_Pasteurella multocida_ 不需要任何病媒（壁蝨／tick）** —— 它的感染途徑是**直接被貓狗抓傷、咬傷或共食**。\n\n🔥 **它的來源最特別**：⚠️ **健康「動物」口咽的正常菌叢（不是人）**。🎙️ 老師特別提到**共食**：毛小孩上餐桌、你一口我一口；健康人多半沒事，但**有慢性病或在用免疫抑制劑的人要避免**。\n\n其餘選項都正確：\n- (A) ✓ **與動物咬傷有關**（🎙️ 課堂案例：主人的貓先死亡，兩個月後主人出現臉部周邊淋巴結腫大 → 想 _P. multocida_）\n- (C) ✓ **可在血液培養基（或 chocolate agar）生長**，一般 G− 培養基長不好；**產生 indole 而有霉味**、大型囊狀菌落\n- (D) ✓ **oxidase (＋) 與 catalase (＋)**\n\n💡 **臨床**：健康人 → 傷口處**蜂窩性組織炎 ＋ 淋巴結腫大**；免疫不全（尤其肝病）→ **全身系統性感染**。**治療：一般 penicillin 就有效**（抗藥性問題少），和本章其他菌很不一樣。\n\n⚠️ 真正「以壁蝨為媒介」的是**萊姆病、落磯山斑疹熱、_Ehrlichia_／_Anaplasma_**（下一章）。\n\n📍 haemophilus 章 §7 巴斯德菌屬（Pasteurella）。",
+    "explain": "問「**不是**特性」→ 答 **(B)**：⚠️ **_Pasteurella multocida_ 不需要任何病媒（壁蝨／tick）** —— 它的感染途徑是**直接被貓狗抓傷、咬傷或共食**。\n\n**它的來源最特別**：⚠️ **健康「動物」口咽的正常菌叢（不是人）**。🎙️ 老師特別提到**共食**：毛小孩上餐桌、你一口我一口；健康人多半沒事，但**有慢性病或在用免疫抑制劑的人要避免**。\n\n其餘選項都正確：\n- (A) ✓ **與動物咬傷有關**（🎙️ 課堂案例：主人的貓先死亡，兩個月後主人出現臉部周邊淋巴結腫大 → 想 _P. multocida_）\n- (C) ✓ **可在血液培養基（或 chocolate agar）生長**，一般 G− 培養基長不好；**產生 indole 而有霉味**、大型囊狀菌落\n- (D) ✓ **oxidase (＋) 與 catalase (＋)**\n\n💡 **臨床**：健康人 → 傷口處**蜂窩性組織炎 ＋ 淋巴結腫大**；免疫不全（尤其肝病）→ **全身系統性感染**。**治療：一般 penicillin 就有效**（抗藥性問題少），和本章其他菌很不一樣。\n\n⚠️ 真正「以壁蝨為媒介」的是**萊姆病、落磯山斑疹熱、_Ehrlichia_／_Anaplasma_**（下一章）。\n\n📍 haemophilus 章 §7 巴斯德菌屬（Pasteurella）。",
     "topics": ["嗜血桿菌與其他 G(−) 桿菌"]
   },
   {
@@ -864,7 +864,7 @@
     ],
     "answer": ["C"],
     "pattern": "選正確／單一概念題",
-    "explain": "(C) 正確：🔥 **_Bordetella pertussis_ 對乾燥極度敏感，無法在宿主外或一般培養基存活。**\n\n這直接影響採檢方式（常考）：\n- 取**鼻咽吸出物**，⚠️ 🔥 **必須用合成纖維拭子 —— 不可用棉棒**（棉花的**脂肪酸對 _B. pertussis_ 有毒**）；\n- 最好 **at bedside 立即接種**或用專用 transport medium；\n- 接種 🔥 **Regan-Lowe charcoal agar**（馬血、甘油、蛋白腖、**煤灰** —— 煤灰用來吸附培養基中的毒性物質與代謝產物），**35 °C 潮濕環境培養 7–12 天**；\n- **敏感度只有約 50%**。\n\n其餘選項錯在哪：\n- (A) ⚠️ **絕對好氧（strictly aerobic）** → 所以引起**上呼吸道**疾病；而且**不會動（nonmotile）**\n- (B) ⚠️ 🔥 **它是本章唯一「會產外毒素」的菌**（pertussis toxin、TCT、adenylate cyclase toxin、dermonecrotic toxin）\n- (D) ⚠️ 🔥 **人類是唯一宿主 → 一定是人傳人**（氣膠吸入），**沒有昆蟲媒介、也沒有動物或環境保毒窩**\n\n📍 haemophilus 章 §8 博德氏菌屬（Bordetella）。",
+    "explain": "(C) 正確：**_Bordetella pertussis_ 對乾燥極度敏感，無法在宿主外或一般培養基存活。**\n\n這直接影響採檢方式（常考）：\n- 取**鼻咽吸出物**，⚠️ **必須用合成纖維拭子 —— 不可用棉棒**（棉花的**脂肪酸對 _B. pertussis_ 有毒**）；\n- 最好 **at bedside 立即接種**或用專用 transport medium；\n- 接種 **Regan-Lowe charcoal agar**（馬血、甘油、蛋白腖、**煤灰** —— 煤灰用來吸附培養基中的毒性物質與代謝產物），**35 °C 潮濕環境培養 7–12 天**；\n- **敏感度只有約 50%**。\n\n其餘選項錯在哪：\n- (A) ⚠️ **絕對好氧（strictly aerobic）** → 所以引起**上呼吸道**疾病；而且**不會動（nonmotile）**\n- (B) ⚠️ **它是本章唯一「會產外毒素」的菌**（pertussis toxin、TCT、adenylate cyclase toxin、dermonecrotic toxin）\n- (D) ⚠️ **人類是唯一宿主 → 一定是人傳人**（氣膠吸入），**沒有昆蟲媒介、也沒有動物或環境保毒窩**\n\n📍 haemophilus 章 §8 博德氏菌屬（Bordetella）。",
     "topics": ["嗜血桿菌與其他 G(−) 桿菌"]
   },
   {
@@ -895,7 +895,7 @@
     ],
     "answer": ["A"],
     "pattern": "選正確／單一概念題",
-    "explain": "(A) 正確：🔥 **BCYE agar（buffered charcoal yeast extract agar）是分離 _Legionella_ 的培養基** —— 還要**補充 L-cysteine 與鐵**，培養 3–5 天。\n\n💡 **BCYE 也用來培養 _Nocardia_**（兩者共用，一起記）。\n\n⚠️ 其餘三個是別隻菌的選擇性培養基：\n| 培養基 | 目標菌 |\n|---|---|\n| **Regan-Lowe（charcoal）agar** | 🔥 **_Bordetella pertussis_（百日咳）** |\n| **Cystine-tellurite agar** | 🔥 **_Corynebacterium diphtheriae_（白喉）** —— 菌落呈黑色 |\n| **Caffeic acid agar** | **_Cryptococcus neoformans_**（產黑色素 → 褐色菌落） |\n\n💡 本章其他要記的培養基：**chocolate agar（_Haemophilus_，加熱血釋出 X、V factor）**、**Bacteroides bile-esculin agar（_B. fragilis_）**、**Lowenstein-Jensen（分枝桿菌，含孔雀綠）**。\n\n📍 haemophilus 章 §12 Legionella、§5 Haemophilus 的實驗室診斷。",
+    "explain": "(A) 正確：**BCYE agar（buffered charcoal yeast extract agar）是分離 _Legionella_ 的培養基** —— 還要**補充 L-cysteine 與鐵**，培養 3–5 天。\n\n💡 **BCYE 也用來培養 _Nocardia_**（兩者共用，一起記）。\n\n⚠️ 其餘三個是別隻菌的選擇性培養基：\n| 培養基 | 目標菌 |\n|---|---|\n| **Regan-Lowe（charcoal）agar** | **_Bordetella pertussis_（百日咳）** |\n| **Cystine-tellurite agar** | **_Corynebacterium diphtheriae_（白喉）** —— 菌落呈黑色 |\n| **Caffeic acid agar** | **_Cryptococcus neoformans_**（產黑色素 → 褐色菌落） |\n\n💡 本章其他要記的培養基：**chocolate agar（_Haemophilus_，加熱血釋出 X、V factor）**、**Bacteroides bile-esculin agar（_B. fragilis_）**、**Lowenstein-Jensen（分枝桿菌，含孔雀綠）**。\n\n📍 haemophilus 章 §12 Legionella、§5 Haemophilus 的實驗室診斷。",
     "topics": ["嗜血桿菌與其他 G(−) 桿菌"]
   },
   {
@@ -926,7 +926,7 @@
     ],
     "answer": ["C"],
     "pattern": "選正確／單一概念題",
-    "explain": "(C) 錯：⚠️ 🔥 **棲居在正常人上呼吸道的，主要是「無莢膜株（NTHi）」與 _H. parainfluenzae_，不是有莢膜株。**\n\n🔥 **反過來說：Hib 在健康兒童的上呼吸道很少分離得到 → 分離到就代表感染** —— 這點反而凸顯它的毒力。\n\n其餘選項都正確：\n- (A) ✓ **Hib 造成嬰幼兒腦膜炎（3–18 個月）**，另有**會厭炎（2–4 歲）、蜂窩性組織炎、< 2 歲單一大關節炎**\n- (B) ✓ 🔥 **需要「加熱過」的血液 ＝ 巧克力培養基（chocolate agar）**，因為紅血球被破壞後才釋出 **X factor（hemin）與 V factor（NAD）**\n- (D) ✓ **已有 b 血清型（Hib）的結合型疫苗**：**PRP ＋ 載體蛋白**，**1987 年起使用後侵襲性 Hib 感染下降超過 90%**\n\n💡 🎙️ **疫苗後的變化（所有細菌性疫苗的共同現象）**：**「凡是打了疫苗的細菌，後來流行的都會變成非疫苗型」** → 現在的侵襲性嗜血桿菌感染多是**其他血清型與無莢膜株（NTHi）**，下呼吸道感染尤其好發於**有 COPD 的年長者**。\n\n📍 haemophilus 章 §3 H. influenzae type b（Hib）、§4 其他 Haemophilus。",
+    "explain": "(C) 錯：⚠️ **棲居在正常人上呼吸道的，主要是「無莢膜株（NTHi）」與 _H. parainfluenzae_，不是有莢膜株。**\n\n**反過來說：Hib 在健康兒童的上呼吸道很少分離得到 → 分離到就代表感染** —— 這點反而凸顯它的毒力。\n\n其餘選項都正確：\n- (A) ✓ **Hib 造成嬰幼兒腦膜炎（3–18 個月）**，另有**會厭炎（2–4 歲）、蜂窩性組織炎、< 2 歲單一大關節炎**\n- (B) ✓ **需要「加熱過」的血液 ＝ 巧克力培養基（chocolate agar）**，因為紅血球被破壞後才釋出 **X factor（hemin）與 V factor（NAD）**\n- (D) ✓ **已有 b 血清型（Hib）的結合型疫苗**：**PRP ＋ 載體蛋白**，**1987 年起使用後侵襲性 Hib 感染下降超過 90%**\n\n💡 🎙️ **疫苗後的變化（所有細菌性疫苗的共同現象）**：**「凡是打了疫苗的細菌，後來流行的都會變成非疫苗型」** → 現在的侵襲性嗜血桿菌感染多是**其他血清型與無莢膜株（NTHi）**，下呼吸道感染尤其好發於**有 COPD 的年長者**。\n\n📍 haemophilus 章 §3 H. influenzae type b（Hib）、§4 其他 Haemophilus。",
     "topics": ["嗜血桿菌與其他 G(−) 桿菌"]
   },
   {

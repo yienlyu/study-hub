@@ -120,7 +120,7 @@
 
 # 考點分析
 
-## 🔥 高頻考點
+## 高頻考點
 
 - 三種 STH 的**感染方式**（吃卵 vs 鑽皮膚）、**成蟲部位**（小腸 vs 大腸）、**有沒有肺部移行**。
 - 最常見（蛔蟲 _Ascaris lumbricoides_）、第二（鉤蟲 hookworm）、第三（鞭蟲 _Trichuris trichiura_）。

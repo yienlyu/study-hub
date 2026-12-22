@@ -140,7 +140,7 @@
 
 # 考點分析
 
-## 🔥 高頻考點
+## 高頻考點
 
 - **S1 = resuspension、S2 = lysis、S3 = neutralize**（114 連考三題）。
 - **RNase A 加在 S1**；elution 用 **TE pH 8.0**。

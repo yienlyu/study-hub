@@ -177,7 +177,7 @@
 
 # 考點分析
 
-## 🔥 高頻考點
+## 高頻考點
 
 - **死亡率 vs 致死率 vs 比例死亡**：分子分母各是什麼；比例死亡是 proportion。
 - **比例死亡的陷阱**（pitfalls of proportionate mortality）：比例不同，率可能相同；比例相同，率可能不同。

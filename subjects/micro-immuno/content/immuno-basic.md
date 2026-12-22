@@ -90,7 +90,7 @@
 - **Modified mRNA vaccine**（2021 Lasker：Karikó、Weissman）→ COVID-19。
 - COVID-19 Dashboard（2022 Lasker：Lauren Gardner）。
 - **CAR-T**（Carl June）：retroviral vector 把 CAR 基因送入 T 細胞，**不受 MHC 限制**，直接辨識抗原；**Kymriah**（2017.8 Novartis，anti-CD19，兒童與青年 B-ALL、DLBCL）、**Yescarta**（2017.10 Gilead，DLBCL、PMBCL、FL）；第一位治癒的兒童 **Emily Whitehead**（CRS、IL-6 飆高 → IL-6 抑制劑後好轉，多年後 CAR-T 仍在體內）；CAR = 抗體 scFv（如 **anti-CD19**）+ 共刺激域（**4-1BB**）+ **CD3ζ**；繞過 MHC 限制。
-  - 🔥 **高頻考點**：CAR 的三個零件 = **scFv（anti-CD19）+ 4-1BB + CD3ζ**；考古常把 **CTLA-4**（checkpoint）混進選項當錯誤答案。最常見副作用 = **CRS**（用 IL-6 抗體處理）。
+  - **高頻考點**：CAR 的三個零件 = **scFv（anti-CD19）+ 4-1BB + CD3ζ**；考古常把 **CTLA-4**（checkpoint）混進選項當錯誤答案。最常見副作用 = **CRS**（用 IL-6 抗體處理）。
 
 <div data-fig="car-t-production"></div>
 
@@ -170,7 +170,7 @@
 === exam ===
 # 考點分析
 
-## 🔥 高頻考點
+## 高頻考點
 1. **先天免疫成員**：B 細胞、T 細胞「不是」先天免疫（考過 3 次）；NK、DC、macrophage、補體是。
 2. **連接先天與後天的細胞 = Dendritic cell**（111 考古）。
 3. **CD 標記**：CD3（T）、CD4/CD8 配 MHC II/I、CD16/56（NK）、CD19/20（B）。

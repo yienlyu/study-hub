@@ -4,61 +4,61 @@
 
 ## 0. 先建立三個分級 ⭐⭐⭐
 
-- **大小以受精蛔蟲卵（_Ascaris lumbricoides_ egg） 60 µm 當尺**：**大型 ≈ 2 倍、中大型 ≈ 1.5 倍、中小型 ≈ 1/2、小型 ≈ 1/4**。
-- 🔥 **有沒有卵蓋（operculum）** 是第一刀：**吸蟲卵與假葉目絛蟲卵有卵蓋**；**線蟲卵與圓葉目絛蟲卵沒有**。
-- 🔥 **「中型偏大 ＋ 有卵蓋」＝ 假葉目絛蟲** —— **吸蟲卵沒有「中型偏大」這一級，所以不會搞混**。
+- **大小以受精蛔蟲卵（_Ascaris lumbricoides_ egg） 60 µm 當尺**：大型 ≈ 2 倍、中大型 ≈ 1.5 倍、中小型 ≈ 1/2、小型 ≈ 1/4。
+- **有沒有卵蓋（operculum）** 是第一刀：吸蟲卵與假葉目絛蟲卵有卵蓋；線蟲卵與圓葉目絛蟲卵沒有。
+- **「中型偏大 ＋ 有卵蓋」＝ 假葉目絛蟲** —— 吸蟲卵沒有「中型偏大」這一級，所以不會搞混。
 
 ## 1. 線蟲蟲卵 ⭐⭐⭐
 
 | 蟲卵                                 | 辨識要點                                                                                       |
 | ------------------------------------ | ---------------------------------------------------------------------------------------------- |
-| **_Ascaris lumbricoides_（受孕）**   | **橢圓形、中型**；🔥 **內容物較集中**；**金黃色蛋白膜**，**蛋白膜會脫落，脫落後可見雙層殼**    |
-| **_Ascaris lumbricoides_（未受孕）** | 🔥 **狹長、中大型**；🔥 **內容物充滿**整顆；**蛋白膜較不規則、卵殼較薄**，可能看到**脂肪顆粒** |
-| **_Toxocara_ spp.**                  | 🔥 **高爾夫球狀**（表面多凹陷）；**表面有小亮點**；**中大型**，內容物為**胚細胞或捲曲的幼蟲**  |
-| **_Trichuris trichiura_**            | 🔥 **梭型、中小型**；⚠️ **無放射紋**；**顏色不定**，**卵塞不一定突出**                         |
-| **_Capillaria hepatica_**            | **圓橢圓形、中小型**；🔥 **放射狀紋明顯**                                                      |
-| **_Capillaria philippinensis_**      | 🔥 **香腸型、中小型**；**放射狀紋較不易看**                                                    |
-| **Hookworm（鉤蟲）**                 | **中型**；🔥 **卵殼薄、不易看**；內有**胚細胞（桑葚形）或幼蟲**，⚠️ **易與雜質搞混**           |
-| **_Strongyloides stercoralis_**      | **中小型**；🔥 **卵殼薄且不明顯**；🔥 **內容物為對折的幼蟲**（發育快）                         |
-| **_Enterobius vermicularis_**        | 🔥 **米粒狀**，**轉動可能會變對稱**；**長度同受孕蛔蟲卵（_Ascaris lumbricoides_ egg），但寬只有一半**；**內容物為對折幼蟲**  |
+| **_Ascaris lumbricoides_（受孕）**   | **橢圓形、中型**；**內容物較集中**；金黃色蛋白膜，蛋白膜會脫落，脫落後可見雙層殼    |
+| **_Ascaris lumbricoides_（未受孕）** | **狹長、中大型**；內容物充滿整顆；蛋白膜較不規則、卵殼較薄，可能看到**脂肪顆粒** |
+| **_Toxocara_ spp.**                  | **高爾夫球狀**（表面多凹陷）；表面有小亮點；**中大型**，內容物為胚細胞或捲曲的幼蟲  |
+| **_Trichuris trichiura_**            | **梭型、中小型**；⚠️ 無放射紋；顏色不定，卵塞不一定突出                         |
+| **_Capillaria hepatica_**            | **圓橢圓形、中小型**；放射狀紋明顯                                                      |
+| **_Capillaria philippinensis_**      | **香腸型、中小型**；放射狀紋較不易看                                                    |
+| **Hookworm（鉤蟲）**                 | **中型**；卵殼薄、不易看；內有胚細胞（桑葚形）或幼蟲，⚠️ **易與雜質搞混**           |
+| **_Strongyloides stercoralis_**      | **中小型**；卵殼薄且不明顯；內容物為對折的幼蟲（發育快）                         |
+| **_Enterobius vermicularis_**        | **米粒狀**，**轉動可能會變對稱**；長度同受孕蛔蟲卵（_Ascaris lumbricoides_ egg），但寬只有一半；**內容物為對折幼蟲**  |
 
-### 🔥 線蟲卵最容易混的三組
+### 線蟲卵最容易混的三組
 
-1. **受孕 vs 未受孕蛔蟲卵**（_Ascaris lumbricoides_ egg）（fertilized vs unfertilized Ascaris egg）：**受孕＝橢圓、內容物集中**；**未受孕＝狹長、內容物充滿、可見脂肪顆粒**。⚠️ **作答要註明（受孕／未受孕）或（F／UF），老師算兩種卵。**
-2. **鉤蟲卵（hookworm egg） vs 脫去蛋白膜的受孕蛔蟲卵**：**蛔蟲卵有兩層厚殼**，鉤蟲卵殼薄。
-3. 🔥 **兩種 _Capillaria_**：**hepatica 是「圓橢圓 ＋ 放射紋明顯」**；**philippinensis 是「香腸型 ＋ 放射紋不易看」**。
-4. **蟯蟲卵（_Enterobius vermicularis_ egg） vs 糞小桿線蟲卵**（_Strongyloides stercoralis_ egg）：都有對折幼蟲，但**蟯蟲是米粒狀、不對稱**，**糞小桿線蟲卵殼極薄到幾乎看不見**。
+1. **受孕 vs 未受孕蛔蟲卵**（_Ascaris lumbricoides_ egg）（fertilized vs unfertilized Ascaris egg）：**受孕＝橢圓、內容物集中**；未受孕＝狹長、內容物充滿、可見脂肪顆粒。⚠️ 作答要註明（受孕／未受孕）或（F／UF），老師算兩種卵。
+2. **鉤蟲卵（hookworm egg） vs 脫去蛋白膜的受孕蛔蟲卵**：蛔蟲卵有兩層厚殼，鉤蟲卵殼薄。
+3. **兩種 _Capillaria_**：hepatica 是「圓橢圓 ＋ 放射紋明顯」；philippinensis 是「香腸型 ＋ 放射紋不易看」。
+4. **蟯蟲卵（_Enterobius vermicularis_ egg） vs 糞小桿線蟲卵**（_Strongyloides stercoralis_ egg）：都有對折幼蟲，但蟯蟲是米粒狀、不對稱，糞小桿線蟲卵殼極薄到幾乎看不見。
 
 ## 2. 吸蟲蟲卵 ⭐⭐⭐
 
-> ⚠️ 🔥 **考試不會有**：槍狀肝吸蟲（_Dicrocoelium dendriticum_）、泰國肝吸蟲（_Opisthorchis viverrini_）、貓肝吸蟲（_Opisthorchis felineus_）。
+> ⚠️ **考試不會有**：槍狀肝吸蟲（_Dicrocoelium dendriticum_）、泰國肝吸蟲（_Opisthorchis viverrini_）、貓肝吸蟲（_Opisthorchis felineus_）。
 
 ### 小型蟲卵（只有這兩顆）
 
 | 蟲卵                                    | 辨識要點                                                                                           |
 | --------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| **_Clonorchis sinensis_（中華肝吸蟲）** | 🔥 **卵蓋接縫處有突起（肩峰）**；形狀左右對稱（但角度會影響）；🔥 **背景乾淨時，表面顏色「髒亂」** |
-| **_Metagonimus yokogawai_（橫川吸蟲）** | 🔥 **卵蓋接縫處無突起、平滑**；形狀左右對稱（角度會影響）；🔥 **背景乾淨時，表面較「整齊」**       |
+| **_Clonorchis sinensis_（中華肝吸蟲）** | **卵蓋接縫處有突起（肩峰）**；形狀左右對稱（但角度會影響）；背景乾淨時，表面顏色「髒亂」 |
+| **_Metagonimus yokogawai_（橫川吸蟲）** | **卵蓋接縫處無突起、平滑**；形狀左右對稱（角度會影響）；背景乾淨時，表面較「整齊」       |
 
-- 🔥 **分法只看「卵蓋端有沒有肩峰」與「表面乾淨度」** —— ⚠️ **不要用尾端的小突起分，兩者都有。**
+- **分法只看「卵蓋端有沒有肩峰」與「表面乾淨度」** —— ⚠️ 不要用尾端的小突起分，兩者都有。
 
 ### 中小型與中大型
 
 | 蟲卵                                   | 辨識要點                                                                       |
 | -------------------------------------- | ------------------------------------------------------------------------------ |
-| **_Eurytrema_ spp.（胰臟吸蟲 _Eurytrema pancreaticum_）**       | **中小型**；🔥 **殼厚、顏色深**；**有卵蓋，但卵蓋沒破裂時看不清楚**            |
-| **_Paragonimus westermani_（肺吸蟲）** | **中大型**；🔥 **金黃色**；🔥 **底部增厚、卵蓋看起來「蓋不下去」、左右不對稱** |
+| **_Eurytrema_ spp.（胰臟吸蟲 _Eurytrema pancreaticum_）**       | **中小型**；**殼厚、顏色深**；有卵蓋，但卵蓋沒破裂時看不清楚            |
+| **_Paragonimus westermani_（肺吸蟲）** | **中大型**；**金黃色**；底部增厚、卵蓋看起來「蓋不下去」、左右不對稱 |
 
-- 🔥 **中大型的吸蟲卵只有肺吸蟲（_Paragonimus_）這一顆。**
-- 🔥 **胰臟吸蟲卵（_Eurytrema pancreaticum_ egg） vs 豎起來的鞭蟲卵**（_Trichuris trichiura_ egg）：細調看頂底 —— **一個圈＝卵蓋（胰臟吸蟲）**、**兩個圈＝卵塞（鞭蟲）**。
+- **中大型的吸蟲卵只有肺吸蟲（_Paragonimus_）這一顆。**
+- **胰臟吸蟲卵（_Eurytrema pancreaticum_ egg） vs 豎起來的鞭蟲卵**（_Trichuris trichiura_ egg）：細調看頂底 —— 一個圈＝卵蓋（胰臟吸蟲）、兩個圈＝卵塞（鞭蟲）。
 
-### 🔥 三顆大型蟲卵（經典比較題）
+### 三顆大型蟲卵（經典比較題）
 
 | 蟲卵                                  | 大小順位                  | 顏色與形狀                        | 內容物                |
 | ------------------------------------- | ------------------------- | --------------------------------- | --------------------- |
-| **_Fasciola hepatica_（牛羊肝吸蟲）** | 🔥 **大型蟲卵中「最大」** | **金黃、狹長**                    | **細緻**              |
+| **_Fasciola hepatica_（牛羊肝吸蟲）** | **大型蟲卵中「最大」** | **金黃、狹長**                    | **細緻**              |
 | **_Fasciolopsis buski_（薑片蟲）**    | **大型蟲卵中「中等」**    | **淡黃、圓胖**                    | **細緻**              |
-| **_Echinostoma_ spp.（棘口吸蟲）**    | 🔥 **大型蟲卵中「最小」** | **正黃**，🔥 **有些表面可能龜裂** | 🔥 **粗（顆粒不一）** |
+| **_Echinostoma_ spp.（棘口吸蟲）**    | **大型蟲卵中「最小」** | **正黃**，有些表面可能龜裂 | **粗（顆粒不一）** |
 
 - 🎙️ 記法：**最大最金黃最狹長＝牛羊肝；圓胖淡黃＝薑片；最小、顆粒粗、會龜裂＝棘口。**
 
@@ -66,11 +66,11 @@
 
 | 蟲卵                          | 大小                              | 刺                                                             |
 | ----------------------------- | --------------------------------- | -------------------------------------------------------------- |
-| **_Schistosoma haematobium_** | **大型**                          | 🔥 **尾刺，一體成形、較細長**                                  |
-| **_Schistosoma mansoni_**     | **大型**                          | 🔥 **側刺粗大**；⚠️ **旋轉角度後可能看起來像尾刺，但仍可區分** |
-| **_Schistosoma japonicum_**   | 🔥 **中型到中大型**（三者中最小） | 🔥 **小側刺，不好找**                                          |
+| **_Schistosoma haematobium_** | **大型**                          | **尾刺，一體成形、較細長**                                  |
+| **_Schistosoma mansoni_**     | **大型**                          | **側刺粗大**；⚠️ 旋轉角度後可能看起來像尾刺，但仍可區分 |
+| **_Schistosoma japonicum_**   | **中型到中大型**（三者中最小） | **小側刺，不好找**                                          |
 
-- 🎙️ 記法：**haematobium 尾刺（膀胱／尿）、mansoni 大側刺、japonicum 小側刺＋體型較小。**
+- 🎙️ 記法：haematobium 尾刺（膀胱／尿）、mansoni 大側刺、japonicum 小側刺＋體型較小。
 
 ## 3. 絛蟲蟲卵 ⭐⭐⭐
 
@@ -78,10 +78,10 @@
 
 | 蟲卵                                           | 辨識要點                                                      |
 | ---------------------------------------------- | ------------------------------------------------------------- |
-| **_Diphyllobothrium latum_（廣節裂頭絛蟲）**   | 🔥 **較圓鈍**；**出現機率較低**                               |
-| **_Diphyllobothrium mansoni_（曼氏裂頭絛蟲）** | 🔥 **較尖，有時左右不對稱**；**出現機率通常比 _D. latum_ 高** |
+| **_Diphyllobothrium latum_（廣節裂頭絛蟲）**   | **較圓鈍**；出現機率較低                               |
+| **_Diphyllobothrium mansoni_（曼氏裂頭絛蟲）** | **較尖，有時左右不對稱**；出現機率通常比 _D. latum_ 高 |
 
-- 🔥 **「兩者主要差異是形狀，內容物、末端突起皆不是判斷依據。」**
+- **「兩者主要差異是形狀，內容物、末端突起皆不是判斷依據。」**
 
 ### 圓葉目：**沒卵蓋、中小型～大型**
 
@@ -89,20 +89,20 @@
 
 | 蟲卵                                       | 辨識要點                                                                                                                                                |
 | ------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **_Hymenolepis diminuta_（縮小包膜絛蟲）** | 🔥 **中大型**；**容易破掉變成「開口笑」**；**卵殼有放射狀紋路**，與 _Taenia_ 的胎蟲被殼相比**較小、較不明顯**                                           |
-| **_Hymenolepis nana_（短小包膜絛蟲）**     | 🔥 **中小型**；🔥 **裡面有檸檬狀小突起**（受角度影響，不一定看得到）；**顏色比較透亮**                                                                  |
-| **_Taenia_ sp.（絛蟲屬）**                 | **中小型**；🔥 **胎蟲被殼有放射狀紋路**；⚠️ **數量很多，基本上每片都有它們**                                                                            |
-| **_Dipylidium caninum_（犬複殖器絛蟲）**   | 🔥 **盡量找「一坨在一起」的（卵囊）**，比較不會誤判；**沒有放射狀紋路的才是它**；⚠️ **單顆容易與躺平的 _H. nana_ 搞混，但 _D. caninum_ 顏色比較「髒」** |
+| **_Hymenolepis diminuta_（縮小包膜絛蟲）** | **中大型**；容易破掉變成「開口笑」；卵殼有放射狀紋路，與 _Taenia_ 的胎蟲被殼相比**較小、較不明顯**                                           |
+| **_Hymenolepis nana_（短小包膜絛蟲）**     | **中小型**；裡面有檸檬狀小突起（受角度影響，不一定看得到）；**顏色比較透亮**                                                                  |
+| **_Taenia_ sp.（絛蟲屬）**                 | **中小型**；胎蟲被殼有放射狀紋路；⚠️ 數量很多，基本上每片都有它們                                                                            |
+| **_Dipylidium caninum_（犬複殖器絛蟲）**   | **盡量找「一坨在一起」的（卵囊）**，比較不會誤判；**沒有放射狀紋路的才是它**；⚠️ 單顆容易與躺平的 _H. nana_ 搞混，但 _D. caninum_ 顏色比較「髒」 |
 
-- 🔥 **兩個 _Hymenolepis_ 的區分重點在「大小」**。
-- ⚠️ **會看到一坨 _Taenia_ 擠在一起**，這時**要靠「有沒有放射狀紋路」**跟 _D. caninum_ 的卵囊分開。
+- **兩個 _Hymenolepis_ 的區分重點在「大小」**。
+- ⚠️ **會看到一坨 _Taenia_ 擠在一起**，這時要靠「有沒有放射狀紋路」跟 _D. caninum_ 的卵囊分開。
 
 ## 4. 作答時的提醒 ⭐⭐
 
 - **寫學名全名**（混合蟲卵、填空、問答都一樣）。
 - **蛔蟲卵（_Ascaris lumbricoides_ egg）要註明受孕／未受孕**，老師算兩種卵。
-- 🔥 **不要寫片子裡沒有的蟲**：只有 **_Taenia_ sp.**（沒有 _Echinococcus_）；肝吸蟲（liver fluke）類**只有中華肝吸蟲**（_Clonorchis sinensis_）；**只有胰臟吸蟲**（_Eurytrema pancreaticum_）（沒有槍狀肝吸蟲 _Dicrocoelium dendriticum_）；**只有橫川吸蟲**（_Metagonimus yokogawai_）（沒有異形異形吸蟲 _Heterophyes heterophyes_）。
-- **有放射狀紋的**：**_C. hepatica_、_C. philippinensis_、縮小包膜絛蟲（_Hymenolepis diminuta_）、_Taenia_** —— ⚠️ **鳥類鞭蟲卵（avian _Capillaria_ egg）算雜質，寫了沒分**。
+- **不要寫片子裡沒有的蟲**：只有 **_Taenia_ sp.**（沒有 _Echinococcus_）；肝吸蟲（liver fluke）類**只有中華肝吸蟲**（_Clonorchis sinensis_）；**只有胰臟吸蟲**（_Eurytrema pancreaticum_）（沒有槍狀肝吸蟲 _Dicrocoelium dendriticum_）；**只有橫川吸蟲**（_Metagonimus yokogawai_）（沒有異形異形吸蟲 _Heterophyes heterophyes_）。
+- **有放射狀紋的**：_C. hepatica_、_C. philippinensis_、縮小包膜絛蟲（_Hymenolepis diminuta_）、_Taenia_ —— ⚠️ 鳥類鞭蟲卵（avian _Capillaria_ egg）算雜質，寫了沒分。
 - **會被誤認為蟲卵的**：花粉粒、保衛細胞、真菌孢子、雜質、氣泡。
 
 === slides ===
@@ -112,14 +112,14 @@
 | 段落                 | 製稿   | 涵蓋                                                                                  |
 | -------------------- | ------ | ------------------------------------------------------------------------------------- |
 | **一、線蟲蟲卵辨識** | 林冠宇 | **蛔蟲（_Ascaris lumbricoides_）（受孕／未受孕）、_Toxocara_、鞭蟲（_Trichuris trichiura_）、兩種 _Capillaria_、鉤蟲（hookworm）、糞小桿線蟲（_Strongyloides stercoralis_）、蟯蟲**（_Enterobius vermicularis_） |
-| **二、吸蟲蟲卵辨識** | 蔡孟軒 | **中華肝吸蟲（_Clonorchis sinensis_）、橫川吸蟲（_Metagonimus yokogawai_）、胰臟吸蟲（_Eurytrema pancreaticum_）、肺吸蟲（_Paragonimus_）、薑片蟲（_Fasciolopsis buski_）、牛羊肝吸蟲（_Fasciola hepatica_）、棘口吸蟲（_Echinostoma_）、三種血吸蟲**（_Schistosoma_）  |
+| **二、吸蟲蟲卵辨識** | 蔡孟軒 | 中華肝吸蟲（_Clonorchis sinensis_）、橫川吸蟲（_Metagonimus yokogawai_）、胰臟吸蟲（_Eurytrema pancreaticum_）、肺吸蟲（_Paragonimus_）、薑片蟲（_Fasciolopsis buski_）、牛羊肝吸蟲（_Fasciola hepatica_）、棘口吸蟲（_Echinostoma_）、三種血吸蟲（_Schistosoma_）  |
 | **三、絛蟲蟲卵辨識** | 許誠恩 | **假葉目兩種、圓葉目四種**                                                            |
 
 - 🎙️ **「成對比較」** —— 每一顆卵都寫「**跟最像的那一顆怎麼分**」，背的時候要**成對背**，不要單獨背。
 - 🎙️ **卵蓋是第一刀**：有卵蓋 → 吸蟲或假葉目絛蟲；沒卵蓋 → 線蟲或圓葉目絛蟲。
 - 🎙️ **「中型偏大 ＋ 有卵蓋」就是假葉目**，因為吸蟲卵沒有這一級。
 - 🎙️ **中華肝吸蟲（_Clonorchis sinensis_） vs 橫川吸蟲（_Metagonimus yokogawai_）只看卵蓋端的肩峰與表面乾淨度**，尾端小突起兩者都有、不能當依據。
-- 🎙️ **三顆大型吸蟲卵按大小排：牛羊肝 > 薑片 > 棘口**；棘口還會**龜裂、內容物顆粒粗**。
+- 🎙️ **三顆大型吸蟲卵按大小排：牛羊肝 > 薑片 > 棘口**；棘口還會龜裂、內容物顆粒粗。
 - 🎙️ **血吸蟲（_Schistosoma_）的刺會因旋轉角度而改變外觀**，_S. mansoni_ 的粗側刺轉起來可能像尾刺。
 - 🎙️ **_Taenia_ 幾乎每片都有**，看到一堆有放射紋的小圓球先想它。
 - 🎙️ **_D. caninum_ 要找「一坨」的卵囊**，單顆很容易誤判成躺平的 _H. nana_（靠顏色較髒區分）。
@@ -129,27 +129,27 @@
 
 # 考點分析
 
-## 🔥 高頻考點
+## 高頻考點
 
-- 🔥 **有卵蓋 vs 無卵蓋**（operculated vs non-operculated）：**吸蟲＋假葉目有**；**線蟲＋圓葉目沒有**。
-- 🔥 **「中型偏大 ＋ 有卵蓋」＝ 假葉目絛蟲。**
-- 🔥 **受孕蛔蟲卵（_Ascaris lumbricoides_ egg）（橢圓、內容物集中）vs 未受孕（狹長、內容物充滿、脂肪顆粒）** —— **要分別作答**。
-- 🔥 **_Toxocara_ ＝ 高爾夫球狀。**
-- 🔥 **兩種 _Capillaria_**：**hepatica 圓橢圓＋放射紋明顯**；**philippinensis 香腸型＋放射紋不易看**。
-- 🔥 **中華肝吸蟲（_Clonorchis sinensis_）（卵蓋有肩峰、表面髒亂）vs 橫川吸蟲（_Metagonimus yokogawai_）（卵蓋平滑、表面整齊）**。
-- 🔥 **肺吸蟲（_Paragonimus_） ＝ 唯一的中大型吸蟲卵**（金黃、底部增厚、不對稱）。
-- 🔥 **三顆大型吸蟲卵的大小順序：牛羊肝 > 薑片 > 棘口。**
-- 🔥 **三種血吸蟲（_Schistosoma_）的刺**（spines of the three schistosomes）：**haematobium 尾刺細長**、**mansoni 側刺粗大**、**japonicum 小側刺＋體型較小**。
-- 🔥 **兩種 _Diphyllobothrium_ 只看形狀**（latum 圓鈍、mansoni 較尖不對稱）。
-- 🔥 **兩個 _Hymenolepis_ 看大小**；**_H. nana_ 有檸檬狀小突起、顏色透亮**。
-- 🔥 **_D. caninum_ 的卵「一坨在一起」、沒有放射紋。**
+- **有卵蓋 vs 無卵蓋**（operculated vs non-operculated）：**吸蟲＋假葉目有**；**線蟲＋圓葉目沒有**。
+- **「中型偏大 ＋ 有卵蓋」＝ 假葉目絛蟲。**
+- **受孕蛔蟲卵（_Ascaris lumbricoides_ egg）（橢圓、內容物集中）vs 未受孕（狹長、內容物充滿、脂肪顆粒）** —— 要分別作答。
+- **_Toxocara_ ＝ 高爾夫球狀。**
+- **兩種 _Capillaria_**：hepatica 圓橢圓＋放射紋明顯；philippinensis 香腸型＋放射紋不易看。
+- 中華肝吸蟲（_Clonorchis sinensis_）（卵蓋有肩峰、表面髒亂）vs 橫川吸蟲（_Metagonimus yokogawai_）（卵蓋平滑、表面整齊）。
+- **肺吸蟲（_Paragonimus_） ＝ 唯一的中大型吸蟲卵**（金黃、底部增厚、不對稱）。
+- **三顆大型吸蟲卵的大小順序：牛羊肝 > 薑片 > 棘口。**
+- **三種血吸蟲（_Schistosoma_）的刺**（spines of the three schistosomes）：haematobium 尾刺細長、**mansoni 側刺粗大**、japonicum 小側刺＋體型較小。
+- **兩種 _Diphyllobothrium_ 只看形狀**（latum 圓鈍、mansoni 較尖不對稱）。
+- **兩個 _Hymenolepis_ 看大小**；_H. nana_ 有檸檬狀小突起、顏色透亮。
+- **_D. caninum_ 的卵「一坨在一起」、沒有放射紋。**
 
 ## 📝 出題模式
 
 - 「卵蓋接縫處有突起的小型吸蟲卵」→ **_Clonorchis sinensis_**。
 - 「金黃色、底部增厚、卵蓋蓋不下去、左右不對稱的中大型卵」→ **_Paragonimus westermani_**。
-- 「大型、金黃、狹長、內容物細緻」→ **_Fasciola hepatica_**；「淡黃、圓胖」→ **_Fasciolopsis buski_**；「最小、顆粒粗、表面龜裂」→ **_Echinostoma_ spp.**。
-- 「大型卵、有細長的尾刺」→ **_Schistosoma haematobium_**；「粗大側刺」→ **_S. mansoni_**；「小側刺、體型較小」→ **_S. japonicum_**。
+- 「大型、金黃、狹長、內容物細緻」→ **_Fasciola hepatica_**；「淡黃、圓胖」→ _Fasciolopsis buski_；「最小、顆粒粗、表面龜裂」→ **_Echinostoma_ spp.**。
+- 「大型卵、有細長的尾刺」→ **_Schistosoma haematobium_**；「粗大側刺」→ _S. mansoni_；「小側刺、體型較小」→ _S. japonicum_。
 - 「中型偏大、有卵蓋、形狀較圓鈍」→ **_Diphyllobothrium latum_**。
 - 「中小型、無卵蓋、裡面有檸檬狀小突起、顏色透亮」→ **_Hymenolepis nana_**。
 - 「一坨黏在一起、沒有放射狀紋路的卵」→ **_Dipylidium caninum_**。
@@ -159,15 +159,15 @@
 
 | 容易選錯                                           | 正確                                                                                          |
 | -------------------------------------------------- | --------------------------------------------------------------------------------------------- |
-| ✗ 用尾端的小突起分中華肝吸蟲（_Clonorchis sinensis_）與橫川吸蟲（_Metagonimus yokogawai_）             | ✓ 🔥 **兩者都有**；要看**卵蓋端的肩峰**與**表面乾淨度**                                       |
-| ✗ 鞭蟲卵（_Trichuris trichiura_ egg）有放射紋                                   | ✓ 🔥 **鞭蟲卵「無」放射紋**；有放射紋的是**兩種 *Capillaria*、縮小包膜絛蟲（_Hymenolepis diminuta_）、*Taenia***        |
+| ✗ 用尾端的小突起分中華肝吸蟲（_Clonorchis sinensis_）與橫川吸蟲（_Metagonimus yokogawai_）             | ✓ **兩者都有**；要看卵蓋端的肩峰與表面乾淨度                                       |
+| ✗ 鞭蟲卵（_Trichuris trichiura_ egg）有放射紋                                   | ✓ **鞭蟲卵「無」放射紋**；有放射紋的是**兩種 *Capillaria*、縮小包膜絛蟲（_Hymenolepis diminuta_）、*Taenia***        |
 | ✗ 鞭蟲卵的卵塞一定突出                             | ✓ **不一定突出**，顏色也不定                                                                  |
 | ✗ 把豎起來的鞭蟲卵當成胰臟吸蟲卵（_Eurytrema pancreaticum_ egg）                   | ✓ 細調看頂底：**一個圈＝卵蓋（胰臟吸蟲）、兩個圈＝卵塞（鞭蟲）**                              |
 | ✗ 把脫去蛋白膜的受孕蛔蟲卵（_Ascaris lumbricoides_ egg）當成鉤蟲卵               | ✓ **蛔蟲卵有兩層厚殼**；鉤蟲卵（hookworm egg）殼薄                                                            |
-| ✗ 蛔蟲卵只要寫 _Ascaris lumbricoides_ 就好         | ✓ 🔥 **要註明受孕／未受孕（F／UF）**，老師算兩種卵                                            |
-| ✗ 片子裡有泰國肝吸蟲（_Opisthorchis viverrini_）或貓肝吸蟲（_Opisthorchis felineus_）                     | ✓ 🔥 **考試不會有**，肝吸蟲（liver fluke）類**只有中華肝吸蟲**                                               |
+| ✗ 蛔蟲卵只要寫 _Ascaris lumbricoides_ 就好         | ✓ **要註明受孕／未受孕（F／UF）**，老師算兩種卵                                            |
+| ✗ 片子裡有泰國肝吸蟲（_Opisthorchis viverrini_）或貓肝吸蟲（_Opisthorchis felineus_）                     | ✓ **考試不會有**，肝吸蟲（liver fluke）類**只有中華肝吸蟲**                                               |
 | ✗ 片子裡有 _Echinococcus_ 的卵                     | ✓ **只有 _Taenia_ sp.**                                                                       |
 | ✗ _S. mansoni_ 看到像尾刺就改寫成 _S. haematobium_ | ✓ **粗大側刺旋轉後會像尾刺**，仍可區分（haematobium 的尾刺細長且一體成形）                    |
-| ✗ 兩個 _Hymenolepis_ 靠「有沒有突起」區分          | ✓ 🔥 **主要靠大小**（diminuta 中大型、nana 中小型）；檸檬狀小突起**受角度影響、不一定看得到** |
-| ✗ 看到一坨卵就寫 _Dipylidium caninum_              | ✓ 也可能是**一坨 *Taenia***；🔥 **有放射狀紋路的是 _Taenia_，沒有的才是 _D. caninum_**        |
+| ✗ 兩個 _Hymenolepis_ 靠「有沒有突起」區分          | ✓ **主要靠大小**（diminuta 中大型、nana 中小型）；檸檬狀小突起**受角度影響、不一定看得到** |
+| ✗ 看到一坨卵就寫 _Dipylidium caninum_              | ✓ 也可能是**一坨 *Taenia***；**有放射狀紋路的是 _Taenia_，沒有的才是 _D. caninum_**        |
 | ✗ 鳥類鞭蟲卵（avian _Capillaria_ egg）也要寫上去                             | ✓ **算雜質，寫了沒分**                                                                        |

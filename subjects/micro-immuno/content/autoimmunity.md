@@ -146,7 +146,7 @@
 - **四大途徑「大家一定要知道，因為我考試一定會考」**：孤立抗原釋放、分子擬態、class II MHC 不當表現、多株 B 細胞活化。
 - 器官專一 vs 非器官專一：記 **SLE、RA** 是非器官專一性。
 
-## 🔥 高頻考點
+## 高頻考點
 
 1. **器官專一 vs 非器官專一**：SLE、RA 是全身性；其餘（橋本、Graves、重症肌無力、IDDM、MS）是器官專一。
 2. **疾病 ↔ 自體抗原／抗體**：Hashimoto（thyroglobulin、TPO，低下）、Graves（**TSH receptor，亢進**）、SLE（**ANA**、DNA／histone）、RA（**RF = IgM 抗 IgG Fc**）、IDDM（β 細胞）。

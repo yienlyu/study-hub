@@ -175,7 +175,7 @@ pGEM-T TMU 全長 **4164 bp**（已含 TMU gene 1139 bp）。切位：EcoRI 53�
 - **RE map test 會考**（百十四共筆）：今年 10/15 課堂測驗的題目與解法在內容整理第 7 節。
 - 學習單（I'm@TMU）問的數字：總體積 20 µL、spin down、**37 °C 水浴 45–60 分鐘**、上樣前加 **loading dye**。
 
-## 🔥 高頻考點
+## 高頻考點
 
 - **EcoRI 屬 Type II**（手寫題）。
 - **畫限制酶圖譜**（drawing a restriction map）：114 考三題（pTest 15.6 kb 線狀、一張 16 道雙切膠圖、一張 11 道雙切膠圖），都要先判斷線狀或環狀。

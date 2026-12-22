@@ -303,16 +303,16 @@
 百十四 week12 共筆（115. Nov.23）把原蟲總論到陰道滴蟲（_Trichomonas vaginalis_）又重寫了一次（內容與 W10-2 一致），**另外補上本章最後兩節**——以下是其中值得補記的：
 
 - **大腸纖毛蟲**（Balantidium coli）
-  - 🔥 **活動體（trophozoite）靠「快速擺動纖毛」但「緩慢移動」**；**囊體沒有纖毛**（這是活動體與囊體最好認的差別）。
-  - **兩個核的分工**：🔥 **大核（macronucleus）負責營養代謝、像體細胞**（染色後才看得到，也比較容易看到）；**小核（micronucleus）帶遺傳物質、與基因和細胞複製有關、像生殖細胞**。
-  - ⚠️ 🔥 **首選藥是 tetracycline，不是 metronidazole** —— 共筆特別註明「metronidazole 通常不是首選藥物，這點比較特別」（大部分腸腔道原蟲都是 metronidazole 當首選，只有它例外）。
+  - **活動體（trophozoite）靠「快速擺動纖毛」但「緩慢移動」**；**囊體沒有纖毛**（這是活動體與囊體最好認的差別）。
+  - **兩個核的分工**：**大核（macronucleus）負責營養代謝、像體細胞**（染色後才看得到，也比較容易看到）；**小核（micronucleus）帶遺傳物質、與基因和細胞複製有關、像生殖細胞**。
+  - ⚠️ **首選藥是 tetracycline，不是 metronidazole** —— 共筆特別註明「metronidazole 通常不是首選藥物，這點比較特別」（大部分腸腔道原蟲都是 metronidazole 當首選，只有它例外）。
   - **沒有血清學或分子生物學的檢測方法**，只能鏡檢糞便找**活動性強的活動體（trophozoite）**。
 - **人芽囊原蟲**（Blastocystis hominis）
-  - 🔥 **增殖方式是有絲分裂（mitosis）與裂體生殖（schizogony）**，⚠️ **不同於痢疾阿米巴（_Entamoeba histolytica_）的二分裂**。
+  - **增殖方式是有絲分裂（mitosis）與裂體生殖（schizogony）**，⚠️ **不同於痢疾阿米巴（_Entamoeba histolytica_）的二分裂**。
   - **生活史與孢子蟲相似，確切過程仍待釐清**。
   - **空泡型是主要的增殖型**（vacuolar form is the main replicative form）：**液泡脹滿整個細胞，其他胞器被擠到邊緣**；**顆粒型較少見，與代謝和生殖有關**；**類阿米巴型是過渡型態**。
   - **多空泡型 → 薄壁囊體破裂釋出更多液泡狀蟲體 → 重複感染（類似 autoinfection）**。
-  - 🔥 **沒有標準治療用藥**，但通常仍建議用 **metronidazole**。
+  - **沒有標準治療用藥**，但通常仍建議用 **metronidazole**。
   - 流行：**近年在外籍移工中有出現腹瀉的病例**。
 
 > 血液鞭毛蟲（非洲錐蟲 _Trypanosoma brucei_、美洲錐蟲 _Trypanosoma cruzi_）也在這份 week12 共筆裡，整理在「**血液與組織鞭毛蟲**（blood and tissue flagellates）」那一章。
@@ -374,7 +374,7 @@
 
 # 考點分析
 
-## 🔥 高頻考點
+## 高頻考點
 
 - **阿米巴囊體核數**（nuclei in amoebic cysts）：痢疾 4、_E. coli_ 8、嗜碘 1（大肝糖泡）、微小 4（無周邊染色質）。
 - **痢疾阿米巴**（Entamoeba histolytica）：感染期囊體；Gal/GalNAc lectin；**燒瓶狀潰瘍**（flask-shaped ulcer）；**amoeboma 誤診大腸癌**；**肝膿瘍右葉**；活動體（trophozoite）吞紅血球；和 _E. dispar_ 形態無法區分。

@@ -221,7 +221,7 @@ _E. coli_ 表現重組蛋白：lane 1 全部蛋白（total protein）→ lane 2 
 - 上、下膠裡 APS、TEMED 以外的化學物質也可能會考（百十四共筆 W11）。
 - 問答題的藥劑名要寫**英文**（期末考須知）：SDS、glycerol、β-mercaptoethanol、bromophenol blue、Tris-HCl、acrylamide、bis-acrylamide、APS、TEMED、Coomassie brilliant blue。
 
-## 🔥 高頻考點（114 鄭嘉雄老師部分共 43 題，是生化實驗考古最大宗）
+## 高頻考點（114 鄭嘉雄老師部分共 43 題，是生化實驗考古最大宗）
 
 - **APS 提供自由基、TEMED 傳電子、acrylamide 是主結構、bis 交聯**。
 - **β-ME 打斷雙硫鍵**（β-ME breaks disulfide bonds）；**SDS 變性並給負電**；**glycerol 讓樣品下沉**。

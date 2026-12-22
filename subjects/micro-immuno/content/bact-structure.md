@@ -223,7 +223,7 @@
 
 # 考點分析
 
-## 🔥 高頻考點（依去年考古出現次數）
+## 高頻考點（依去年考古出現次數）
 
 1. **G(+) vs G(−) 獨有成分**：Lipid A / LPS → 只在 G−；Teichoic / lipoteichoic acid → 只在 G+；Porin → G− 外膜「蛋白質」（常被改成多醣、內膜來出錯）。
 2. **構造 ↔ 功能配對**：Fimbriae = 黏附（不是運動）；Flagella = 運動；Inclusion = 儲存（不是蛋白質合成）；Plasmid = 基因交換 / 抗藥性。

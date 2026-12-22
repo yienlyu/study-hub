@@ -100,7 +100,7 @@
 === exam ===
 # 考點分析
 
-## 🔥 高頻考點
+## 高頻考點
 1. **Endotoxin vs Exotoxin**：Endotoxin = LPS（非蛋白、G−）；Exotoxin 常在質體 / 噬菌體（111 考古正解）。
 2. **Superantigen**：非專一活化 T 細胞、大量 cytokine、**不需 APC 處理**（最常考的錯誤敘述）、結合 MHC II。
 3. **A-B toxin**：A = 酵素、B = 結合；G+ / G− 都有；不只腹瀉。

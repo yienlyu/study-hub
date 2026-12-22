@@ -176,7 +176,7 @@
 === exam ===
 # 考點分析
 
-## 🔥 高頻考點（期中配分 7%，約 7 題；依共筆標示與老師強調預測）
+## 高頻考點（期中配分 7%，約 7 題；依共筆標示與老師強調預測）
 1. **AMPs**（老師「一定要記得」）：12–50 aa、**正電**、pore forming、defensin（**Paneth cell α-defensin**）、cathelicidin、dermcidin；也有免疫調節功能。
 2. **NOX 結構與 CGD**：膜上 gp91、p22；胞質 p40、p47、p67；**gp91（X-linked）最常見**；catalase(+) 菌與真菌；granuloma。
 3. **吞噬受體**（老師「務必記起來」）：mannose receptor、complement receptor、**CD36**、scavenger receptor、Dectin-1（β-glucan）、fMLP receptor。

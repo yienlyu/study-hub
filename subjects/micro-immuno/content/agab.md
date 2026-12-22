@@ -136,7 +136,7 @@
 === exam ===
 # 考點分析
 
-## 🔥 高頻考點
+## 高頻考點
 1. **IgA**：黏液 / 唾液 / 淚液、抑制流感入侵呼吸道、secretory component 由上皮製造、poly-Ig receptor（出 6+ 次）。
 2. **IgE**：過敏、氣喘、寄生蟲、FcεRI（5+ 次）。
 3. **IgM**：pentamer、J chain、初次反應、current infection、最佳補體活化者、IgM 不是 dimer。

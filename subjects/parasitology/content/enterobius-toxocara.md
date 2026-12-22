@@ -94,7 +94,7 @@
 === exam ===
 # 考點分析
 
-## 🔥 高頻考點
+## 高頻考點
 - **蟯蟲（_Enterobius vermicularis_）診斷用肛圍擦拭法**（Enterobius: perianal Scotch tape test）（早上、排便前），不是糞便檢查。
 - 蟯蟲治療 **pyrantel pamoate**；全家一起治療。
 - 蟯蟲卵**不對稱**（asymmetric）、內含幼蟲。

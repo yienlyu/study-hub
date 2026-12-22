@@ -97,7 +97,7 @@
 
 # 考點分析
 
-## 🔥 高頻考點
+## 高頻考點
 
 - Gel filtration 又稱 **size exclusion chromatography**。
 - 要收**最小**分子 → 選**最晚**的峰；最大分子 → 最早的峰。

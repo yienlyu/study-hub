@@ -402,7 +402,7 @@
 
 # 考點分析
 
-## 🔥 高頻考點（百十三 w5~6 Trematodes 考古）
+## 高頻考點（百十三 w5~6 Trematodes 考古）
 
 - **發育順序**（miracidium → sporocyst → redia → cercaria → metacercaria）。
 - **血吸蟲（_Schistosoma_）的例外**：雌雄異體、無卵蓋、一個中間宿主、尾蚴鑽皮膚、沒有雷蚴與囊蚴。

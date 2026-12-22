@@ -152,7 +152,7 @@
 
 # 考點分析
 
-## 🔥 高頻考點
+## 高頻考點
 
 - **病媒配對**（蚊、黑蠅 black fly, _Simulium_、蠓 biting midge, _Culicoides_、斑虻 deer fly, _Chrysops_）——國考常考。
 - 所有絲蟲的感染期都是 **L3**；雌蟲產微絲蚴。

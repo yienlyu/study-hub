@@ -199,7 +199,7 @@
 
 # 考點分析
 
-## 🔥 高頻考點（27 題）
+## 高頻考點（27 題）
 
 1. **B. anthracis 毒素組成**：PA + EF = edema、PA + LF = lethal；**PA 單獨毒性最強**是錯的；**疫苗抗原 = PA**。
 2. **Anthrax 感染途徑**：皮膚最常見（「最罕見」是錯的）、草食動物吃孢子、生物武器吸入；**flagella 不是毒力因子**（virulence factor）。

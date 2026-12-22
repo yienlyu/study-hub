@@ -132,7 +132,7 @@
 
 # 考點分析
 
-## 🔥 高頻考點
+## 高頻考點
 
 - **旋毛蟲**（Trichinella spiralis）：小腸交配、**卵胎生**（ovoviviparous）（產幼蟲）、FH = IH、橫紋肌包囊、眼眶水腫＋肌肉痛＋嗜酸性球增多；_T. pseudospiralis_ 不形成包囊。
 - **嗜酸性腦膜炎最常見的病因 = _A. cantonensis_**；中間宿主是螺、蛞蝓（slug）；保幼宿主是蝦、蟹、蛙。

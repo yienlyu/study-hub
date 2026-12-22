@@ -1047,7 +1047,7 @@
       }
     ],
     "answer": ["A"],
-    "explain": "🔥 **罕見疾病假設（rare disease assumption）**：$a \\ll b$、$c \\ll d$ → $a+b \\approx b$、$c+d \\approx d$：\n\n$$RR = \\frac{a/(a+b)}{c/(c+d)} \\approx \\frac{a/b}{c/d} = \\frac{ad}{bc} = OR$$\n\n所以**疾病罕見時 OR 可近似 RR** → 敘述正確（A）。\n精確關係是 $OR = RR \\times \\dfrac{1-P_0}{1-P_1}$（$P_1$、$P_0$ 為暴露組與未暴露組的風險）；兩個風險都很小時，後面的分數 ≈ 1。\n📍 measure-assoc 章 §6 罕見疾病假設：OR ≈ RR。",
+    "explain": "**罕見疾病假設（rare disease assumption）**：$a \\ll b$、$c \\ll d$ → $a+b \\approx b$、$c+d \\approx d$：\n\n$$RR = \\frac{a/(a+b)}{c/(c+d)} \\approx \\frac{a/b}{c/d} = \\frac{ad}{bc} = OR$$\n\n所以**疾病罕見時 OR 可近似 RR** → 敘述正確（A）。\n精確關係是 $OR = RR \\times \\dfrac{1-P_0}{1-P_1}$（$P_1$、$P_0$ 為暴露組與未暴露組的風險）；兩個風險都很小時，後面的分數 ≈ 1。\n📍 measure-assoc 章 §6 罕見疾病假設：OR ≈ RR。",
     "topics": ["OR 與 RR"],
     "pattern": "選正確／單一概念題"
   },

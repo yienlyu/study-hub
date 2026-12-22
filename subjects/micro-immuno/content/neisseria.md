@@ -165,7 +165,7 @@
 
 # 考點分析
 
-## 🔥 高頻考點（29 題）
+## 高頻考點（29 題）
 
 1. **H. pylori**：urease（診斷、breath test）、VacA、人唯一宿主、microaerophilic、胃潰瘍 / 胃癌、診斷金標準 = 組織學、血清學不宜第一線（出 6+ 次）。
 2. **Neisseria**：疫苗 = capsule（N. meningitidis）、毒力因子「不包括 flagella」、Opa 是 N. gonorrhoeae 專屬、pili phase vs antigenic variation、淋病 → 不孕 / PID、診斷不靠抗體上升。

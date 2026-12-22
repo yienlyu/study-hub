@@ -118,7 +118,7 @@
 === exam ===
 # 考點分析
 
-## 🔥 高頻考點
+## 高頻考點
 1. **HGT 定義與構造配對**：Conjugation / sex pili（最常考）；Transduction = 噬菌體（題目問「需與 virus 接觸」）；Transformation = 環境 DNA、competence。
 2. **Frameshift 計算題**：每年都有「coding region X nt，在 Y 位置刪除」→ 判斷影響哪些 aa。記住 in-frame（3 nt）只少一個 aa。
 3. **細菌基因表現特色**：轉錄轉譯同時、operon 一起轉錄、多數基因為 constitutive。

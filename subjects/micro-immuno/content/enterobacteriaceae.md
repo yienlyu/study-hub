@@ -213,7 +213,7 @@
 
 # 考點分析
 
-## 🔥 高頻考點（32 題）
+## 高頻考點（32 題）
 
 1. **E. coli 致病型配對**：HUS / Shiga-like toxin → **EHEC**（考 5 次）；LT ≈ cholera toxin（考 3 次）；UPEC P pili；EPEC 不破壞腸細胞。
 2. **Salmonella vs Shigella 感染劑量**（<100 CFU 是 Shigella；考 3 次，常當錯誤選項）。

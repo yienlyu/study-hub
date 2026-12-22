@@ -187,7 +187,7 @@ Macrophage（血中 monocyte 進入組織發育而成，也是 APC（antigen-pre
 === exam ===
 # 考點分析
 
-## 🔥 高頻考點（本章是去年考古**題數最多的免疫章節**，63 題）
+## 高頻考點（本章是去年考古**題數最多的免疫章節**，63 題）
 | 考點 | 出現次數（約） | 典型問法 |
 |---|---|---|
 | 補體 C3 convertase（C4b2a / C3bBb） | 10+ | 「Which is the C3 convertase of the alternative pathway?」 |

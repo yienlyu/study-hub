@@ -109,7 +109,7 @@
 === exam ===
 # 考點分析
 
-## 🔥 高頻考點
+## 高頻考點
 - ***C. hepatica* 糞便有卵 = 過誤性寄生**；確診要靠肝臟切片。
 - *C. philippinensis*：自體感染、蛋白質流失性腸病。
 - **糞小桿線蟲**（Strongyloides stercoralis）：兼性寄生、孤雌生殖、**自體感染**（autoinfection）、免疫抑制者的 **hyperinfection／disseminated**（合併革蘭氏陰性菌敗血症）。

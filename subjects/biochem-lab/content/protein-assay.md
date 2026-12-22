@@ -96,7 +96,7 @@
 
 # 考點分析
 
-## 🔥 高頻考點
+## 高頻考點
 
 - **Pipetman 讀數**：P-100 讀 0-6-3 = 63 µL、P-1000 讀 0-6-3 = 630 µL。
 - **Lowry 的 Folin reagent 含 phosphomolybdic acid**（114 連續兩題）。
