@@ -5570,8 +5570,8 @@
         "t": "Shall directly apply treatment whenever possible"
       }
     ],
-    "answer": ["B"],
-    "explain": "（113 考古組詳解）\n在知道細菌的抗藥性之後就可以開始進行多管齊下的治療了，選(E)\n(A) (B) 初始治療時期就是 first-line drug 四管齊下，持續治療兩個月\n(C) 這些藥是 for active TB 的，對 chronic 跟 arrested 的 TB 應該沒有用\n(D) 沒那麼短，Initiation 是 R、I、P、E 持續兩個月；Continuation 是 R、I、E 再四個月\n(E) 盡早治療的條件是知道這隻 TB 有沒有一些亂七八糟的抗藥性，不然吃了藥也是白吃",
+    "answer": ["E"],
+    "explain": "（113 考古）**答案 E。**（原題庫標 B，但原詳解第一行就寫「選(E)」；依指引更正為 E。）\n\n「directly」指 **DOT／DOTS（直接觀察治療）**：醫護人員看著病人吃下每一劑藥。療程至少 6 個月，病人常在症狀改善後自行停藥 → 治療失敗、復發、產生 **MDR／XDR**。台灣 DOTS：「送藥到口、服藥入口、吃了再走」；CDC／ATS 指引也強烈建議 DOT。\n\n| 選項 | 對錯 | 原因 |\n|---|---|---|\n| A 一開始只用一種第一線藥 | ✗ | 要**四種藥合用**（RMP、INH、PZA、EMB）；單一藥物很快產生抗藥性 |\n| B 等藥物敏感性試驗結果才開始 | ✗ | 培養要 4–8 週，不能等：高度懷疑就**先經驗性四藥治療**，結果出來再調整（如兩主藥敏感可停 EMB） |\n| C 對慢性或停止活動的結節最有效 | ✗ | 藥物對**分裂中的活動性細菌**最有效；乾酪性、纖維包裹病灶內的休眠菌效果差 |\n| D 療程 2–3 週 | ✗ | **至少 6 個月**：初始期 2 個月四藥，持續期 4 個月 |\n| **E 盡可能直接觀察治療** | ✓ | DOT 確保完整服藥 |\n\n相關考點：第一線藥 R、I、P、E（＋streptomycin）；amikacin、kanamycin、capreomycin、fluoroquinolone 是第二線。MDR-TB＝RMP＋INH 皆抗藥；XDR-TB＝MDR＋fluoroquinolone 抗藥＋至少一種注射用二線藥抗藥。作用機轉期末不考，但藥名、兩期療程、MDR／XDR 定義要會。📍 mycobacteria 章（治療、DOTS）。",
     "topics": ["Mycobacterium & (Nocardia) & Actinomycetes"],
     "pattern": "選正確／單一概念題"
   },
