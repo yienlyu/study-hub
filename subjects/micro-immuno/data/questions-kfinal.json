@@ -4732,7 +4732,7 @@
       }
     ],
     "answer": ["C"],
-    "explain": "（113 考古組詳解）\n參考第 2 題詳解PRP (polyribitol phosphate) = ribose + ribitol + phosphate",
+    "explain": "（113 考古）**答案 C。** Hib 莢膜是 **PRP（polyribosylribitol phosphate）**，重複單位是 **ribose–ribitol–phosphate**（三者等莫耳），沒有 xylose。\n\n| 選項 | 是否為 PRP 成分 | 說明 |\n|---|---|---|\n| A Ribose | ✓ | 五碳醣 |\n| B Phosphate | ✓ | 以磷酸雙酯鍵串起重複單位 |\n| **C Xylose** | **✗** | 同為五碳醣的干擾選項，PRP 裡沒有 |\n| D Ribitol | ✓ | ribose 還原而成的糖醇 |\n\n**記法**：poly-**ribos**yl-**ribitol** **phosphate**，名字裡的三個字就是三個成分。\n\n相關考點：PRP 莢膜**抗吞噬**，是 Hib 最主要的毒力因子；**抗 PRP 抗體有保護力** → PRP 是疫苗抗原，接上載體蛋白做成**結合型疫苗**（2 個月大可打）；乳膠凝集試驗用抗 PRP 抗體偵測莢膜抗原，**只用於 Hib**。同題組見 k113-w14a-02。📍 haemophilus 章 §3 主要毒力因子、流行病學與疫苗。",
     "topics": ["Haemophilus & other small GNBs"],
     "pattern": "選正確／單一概念題"
   },
