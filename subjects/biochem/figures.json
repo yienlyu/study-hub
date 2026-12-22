@@ -1038,5 +1038,15 @@
   ],
   "keywords": "HAT HDAC histone acetyltransferase deacetylase acetylation lysine euchromatin heterochromatin bromodomain sirtuin SIRT1 NAD+ zinc vorinostat romidepsin panobinostat valproic acid HDAC6 tubulin",
   "caption": "<strong>HAT</strong> 加乙醯基 → Lys 正電中和、染色質打開 → 轉錄 ↑；<strong>HDAC</strong> 移除 → 緊縮、基因沉默。Sirtuin（第 III 類）依賴 <strong>NAD⁺</strong>，其餘依賴 Zn²⁺。"
+ },
+ {
+  "id": "enhancer-looping",
+  "chapter": "ch28",
+  "title": "Enhancer：DNA 彎成 loop，距離、方向都不限",
+  "topics": [
+   "真核調控：enhancer、甲基化、RNA"
+  ],
+  "keywords": "enhancer distance-independent orientation-independent bending looping activator mediator HMG Pol II TBP cis-acting upstream downstream intron UAS",
+  "caption": "<strong>Enhancer</strong> 是 DNA 序列；activator 結合後 DNA 彎成 loop（HMG、mediator），碰到 promoter 上的 Pol II。所以 <strong>distance-</strong>、<strong>orientation-independent</strong>。"
  }
 ]

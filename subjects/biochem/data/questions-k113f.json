@@ -4866,7 +4866,10 @@
   "topics": [
    "真核調控：enhancer、甲基化、RNA"
   ],
-  "pattern": "選正確／單一概念題"
+  "pattern": "選正確／單一概念題",
+  "figs": [
+   "enhancer-looping"
+  ]
  },
  {
   "id": "k113f-ch28-07",
@@ -5045,11 +5048,15 @@
   "answer": [
    "B"
   ],
-  "explain": "Spliceosome（剪接體）主要在真核細胞的細胞核內，由 snRNA 和蛋白質組裝而成的大型且複雜的分子。剪接體從轉錄出的 mRNA 中去除 intron（內含子）。",
+  "explain": "**答案 B。** **Spliceosome（剪接體）**＝**snRNA＋蛋白質**：U1、U2、U4、U5、U6（沒有 U3）各自和蛋白質組成 **snRNP**，再加上許多蛋白質組成；在**真核細胞核**把 pre-mRNA 的 intron 切掉、形成 lariat。U1、U2 認 5′ splice site 與 branch site，U2、U5、U6 組成催化核心。\n易混：spliceosome 是 RNA＋蛋白質；peptidyl transferase（E）是 rRNA 本身當酵素；proteasome（D）分解的是蛋白質。📍 Ch26 Spliceosome 小節。\n\n**整組對照（題組 11–15）**\n\n| 選項 | 敘述 | 配對 |\n|---|---|---|\n| A | 小 RNA，抑制轉譯或促進 mRNA 分解 | **miRNA**（15） |\n| B | RNA＋蛋白質複合體，做 mRNA 剪接 | **Spliceosome**（11） |\n| C | 促進基因表現的 DNA 序列 | Enhancer（本組沒用到） |\n| D | 分解受損或不需要蛋白質的超分子複合體 | **Proteasome**（12） |\n| E | ribozyme，大次單元 rRNA 的一部分 | **Peptidyl transferase**（13） |\n| F | 調控基因的 RNA 序列，功能是轉錄終止子 | **Attenuator**（14） |\n\n示意圖：按下方「看觀念圖」。",
   "topics": [
    "真核調控：enhancer、甲基化、RNA"
   ],
-  "pattern": "配對題"
+  "pattern": "配對題",
+  "figs": [
+   "splicing-types",
+   "mrna-processing"
+  ]
  },
  {
   "id": "k113f-ch28-12",
@@ -5088,7 +5095,7 @@
   "answer": [
    "D"
   ],
-  "explain": "Proteasome（蛋白酶體）存於真核細胞的細胞核和細胞質中，為 lysosome（溶體）外的蛋白水解構造，是細胞調控特定數量蛋白質和除去錯誤摺疊蛋白質的場所。",
+  "explain": "**答案 D。** **Proteasome（26S 蛋白酶體）**：溶體以外最主要的蛋白質分解構造，在細胞核與細胞質；認得 **polyubiquitin（K48）** 標記的蛋白質，**耗 ATP** 切成小胜肽，ubiquitin 回收。標記由 E1 → E2 → E3 完成，受質專一性主要由 **E3** 決定。\n易混：spliceosome（B）剪的是 RNA。📍 Ch27 §12。\n\n**整組對照（題組 11–15）**\n\n| 選項 | 敘述 | 配對 |\n|---|---|---|\n| A | 小 RNA，抑制轉譯或促進 mRNA 分解 | **miRNA**（15） |\n| B | RNA＋蛋白質複合體，做 mRNA 剪接 | **Spliceosome**（11） |\n| C | 促進基因表現的 DNA 序列 | Enhancer（本組沒用到） |\n| D | 分解受損或不需要蛋白質的超分子複合體 | **Proteasome**（12） |\n| E | ribozyme，大次單元 rRNA 的一部分 | **Peptidyl transferase**（13） |\n| F | 調控基因的 RNA 序列，功能是轉錄終止子 | **Attenuator**（14） |",
   "topics": [
    "真核調控：enhancer、甲基化、RNA"
   ],
@@ -5131,11 +5138,14 @@
   "answer": [
    "E"
   ],
-  "explain": "Peptidyl transferase 是 23S rRNA（大次單位）的活性，屬於 ribozyme，催化肽鍵形成。",
+  "explain": "**答案 E。** **Peptidyl transferase**：elongation 第二步形成 peptide bond 的活性，由大次單元的 **23S rRNA**（真核 28S）催化，是 **ribozyme**；**不消耗高能鍵**（老師 12/17）。\n易混：spliceosome（B）是 RNA＋蛋白質複合體，不是單純的 rRNA。📍 Ch27 §7。\n\n**整組對照（題組 11–15）**\n\n| 選項 | 敘述 | 配對 |\n|---|---|---|\n| A | 小 RNA，抑制轉譯或促進 mRNA 分解 | **miRNA**（15） |\n| B | RNA＋蛋白質複合體，做 mRNA 剪接 | **Spliceosome**（11） |\n| C | 促進基因表現的 DNA 序列 | Enhancer（本組沒用到） |\n| D | 分解受損或不需要蛋白質的超分子複合體 | **Proteasome**（12） |\n| E | ribozyme，大次單元 rRNA 的一部分 | **Peptidyl transferase**（13） |\n| F | 調控基因的 RNA 序列，功能是轉錄終止子 | **Attenuator**（14） |\n\n示意圖：按下方「看觀念圖」。",
   "topics": [
    "真核調控：enhancer、甲基化、RNA"
   ],
-  "pattern": "配對題"
+  "pattern": "配對題",
+  "figs": [
+   "translation-elongation"
+  ]
  },
  {
   "id": "k113f-ch28-14",
@@ -5174,12 +5184,15 @@
   "answer": [
    "F"
   ],
-  "explain": "Attenuator 是 operon leader 區的一段 RNA 序列，能形成終止子 hairpin 提早結束轉錄（如 trp operon）。",
+  "explain": "**答案 F。** **Attenuator（衰減子）**：trp operon leader mRNA 上的 **3:4 GC-rich hairpin＋一串 U**，就是 ρ-independent terminator。**Trp 多**時核糖體蓋住第 2 段 → 3:4 配對 → **轉錄提早終止**；Trp 少時核糖體卡在 Trp codon → 2:3 配對 → 繼續轉錄。\n注意：它是 **RNA 序列**（F），enhancer 才是 DNA 序列（C）。📍 Ch28 §4。\n\n**整組對照（題組 11–15）**\n\n| 選項 | 敘述 | 配對 |\n|---|---|---|\n| A | 小 RNA，抑制轉譯或促進 mRNA 分解 | **miRNA**（15） |\n| B | RNA＋蛋白質複合體，做 mRNA 剪接 | **Spliceosome**（11） |\n| C | 促進基因表現的 DNA 序列 | Enhancer（本組沒用到） |\n| D | 分解受損或不需要蛋白質的超分子複合體 | **Proteasome**（12） |\n| E | ribozyme，大次單元 rRNA 的一部分 | **Peptidyl transferase**（13） |\n| F | 調控基因的 RNA 序列，功能是轉錄終止子 | **Attenuator**（14） |\n\n示意圖：按下方「看觀念圖」。",
   "note": "原卷這個選項的代號是 (AB)，本站改成 (F)。",
   "topics": [
    "Trp operon 與 attenuation"
   ],
-  "pattern": "配對題"
+  "pattern": "配對題",
+  "figs": [
+   "trp-attenuation"
+  ]
  },
  {
   "id": "k113f-ch28-15",
@@ -5218,10 +5231,13 @@
   "answer": [
    "A"
   ],
-  "explain": "miRNA 是約 22 nt 的小 RNA，與目標 mRNA 結合後抑制轉譯或促使 mRNA 分解（gene silencing）。",
+  "explain": "**答案 A。** **miRNA**：約 22 nt，由自己基因轉錄的 hairpin precursor 經 **Dicer** 切出，裝進 **RISC**；和目標 mRNA **不完全配對** → 主要**抑制轉譯**，也促進分解（gene silencing）。siRNA 則完全互補、由 Ago2 切斷 mRNA。📍 Ch28 §7 RNAi。\n\n**整組對照（題組 11–15）**\n\n| 選項 | 敘述 | 配對 |\n|---|---|---|\n| A | 小 RNA，抑制轉譯或促進 mRNA 分解 | **miRNA**（15） |\n| B | RNA＋蛋白質複合體，做 mRNA 剪接 | **Spliceosome**（11） |\n| C | 促進基因表現的 DNA 序列 | Enhancer（本組沒用到） |\n| D | 分解受損或不需要蛋白質的超分子複合體 | **Proteasome**（12） |\n| E | ribozyme，大次單元 rRNA 的一部分 | **Peptidyl transferase**（13） |\n| F | 調控基因的 RNA 序列，功能是轉錄終止子 | **Attenuator**（14） |\n\n示意圖：按下方「看觀念圖」。",
   "topics": [
    "真核調控：enhancer、甲基化、RNA"
   ],
-  "pattern": "配對題"
+  "pattern": "配對題",
+  "figs": [
+   "mirna-sirna"
+  ]
  }
 ]

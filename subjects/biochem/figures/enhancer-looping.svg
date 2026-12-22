@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 470" role="img" aria-label="增強子是真核的 DNA 序列。activator 結合增強子後，HMG 蛋白讓 DNA 彎成 loop，activator 透過 mediator 碰到 promoter 上的 TBP、TFII 與 RNA 聚合酶 II，促進 mRNA 轉錄。因為靠彎曲，增強子有兩個特性：distance-independent，離 promoter 幾 kb 到幾百 kb 都有效；orientation-independent，放在上游、下游或 intron，序列方向反過來也有效。錯誤說法：增強子位於 poly(A) tail、一定要特定方向、只位於 intron。">
+<defs><marker id="enhanc-fk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fk"/></marker><marker id="enhanc-fv" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fv"/></marker><marker id="enhanc-fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fr"/></marker><marker id="enhanc-fg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fg"/></marker><marker id="enhanc-fm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" class="fm"/></marker></defs>
+<text x="14" y="20" class="th">Enhancer：DNA 彎成 loop，距離、方向都不限</text>
+<path d="M 30 180 L 160 180 C 170 310, 330 310, 340 180 L 740 180" class="lv" style="fill:none;stroke-width:5"/>
+<rect x="70" y="168" width="90" height="24" rx="10" class="bp"/>
+<text x="115" y="185" text-anchor="middle" class="tb" style="font-size:12px;">enhancer</text>
+<text x="115" y="212" text-anchor="middle" class="ts" style="font-size:10.5px;">DNA 序列（cis）</text>
+<circle cx="115" cy="130" r="30" class="fr"/>
+<text x="115" y="134" text-anchor="middle" class="tb" style="font-size:10.5px;">activator</text>
+<rect x="152" y="112" width="186" height="36" rx="10" class="bv"/>
+<text x="245" y="135" text-anchor="middle" class="tb" style="font-size:12px;">mediator</text>
+<rect x="350" y="168" width="120" height="24" rx="10" class="bg"/>
+<text x="410" y="185" text-anchor="middle" class="tb" style="font-size:11px;">TATA／promoter</text>
+<rect x="346" y="72" width="220" height="80" rx="10" class="bx"/>
+<text x="456" y="102" text-anchor="middle" class="ts" style="font-size:11px;">TBP、TFIIB…＋</text>
+<text x="456" y="126" text-anchor="middle" class="tb" style="font-size:12.5px;">RNA polymerase II</text>
+<circle cx="250" cy="262" r="13" class="fm"/>
+<text x="350" y="262" class="ts" style="font-size:10.5px;">HMG：讓 DNA 彎成 loop（中間可以很長）</text>
+<path d="M490 208 L720 208" class="lg" marker-end="url(#enhanc-fg)"/>
+<text x="605" y="228" text-anchor="middle" class="ts">轉錄 → mRNA</text>
+<text x="30" y="162" class="ts" style="font-size:11px;">5′</text>
+<text x="740" y="166" text-anchor="end" class="ts" style="font-size:11px;">3′</text>
+<rect x="14" y="300" width="240" height="156" rx="10" class="bg"/><text x="134" y="359.475" text-anchor="middle" class="tb" style="font-size:13.5px">① Distance-independent</text><text x="134" y="374.975" text-anchor="middle" class="ts" style="font-size:11.5px">離 promoter 幾 kb 到幾百 kb 都有效</text><text x="134" y="390.475" text-anchor="middle" class="ts" style="font-size:11.5px">能彎過來就好</text><text x="134" y="405.975" text-anchor="middle" class="ts" style="font-size:11.5px">太近反而彎不過來（老師）</text>
+<rect x="268" y="300" width="240" height="156" rx="10" class="bg"/><text x="388" y="359.475" text-anchor="middle" class="tb" style="font-size:13.5px">② Orientation-independent</text><text x="388" y="374.975" text-anchor="middle" class="ts" style="font-size:11.5px">上游、下游、intron 裡都可以</text><text x="388" y="390.475" text-anchor="middle" class="ts" style="font-size:11.5px">序列方向反過來也有效</text><text x="388" y="405.975" text-anchor="middle" class="ts" style="font-size:11.5px">→ k109f-30 選 C</text>
+<rect x="522" y="300" width="244" height="156" rx="10" class="br"/><text x="644" y="351.725" text-anchor="middle" class="tb" style="font-size:13.5px">✗ 常見錯誤選項</text><text x="644" y="367.225" text-anchor="middle" class="ts" style="font-size:11.5px">位於 poly(A) tail（那是 mRNA）</text><text x="644" y="382.725" text-anchor="middle" class="ts" style="font-size:11.5px">一定要特定方向</text><text x="644" y="398.225" text-anchor="middle" class="ts" style="font-size:11.5px">只位於 intron</text><text x="644" y="413.725" text-anchor="middle" class="ts" style="font-size:11.5px">enhancer 是蛋白質（是 DNA）</text>
+</svg>

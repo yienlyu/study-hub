@@ -1211,11 +1211,14 @@
   "answer": [
    "C"
   ],
-  "explain": "**答案 C。** 增強子（enhancer）是真核的 **DNA 序列（cis-acting element）**，activator 結合後靠 **bending mechanism** 讓 DNA 彎成 loop，遠處的 activator 才碰得到 promoter 上的轉錄機器，所以有兩個特性：**distance-independent**（幾 kb 到幾百 kb 都有效）、**orientation-independent**（上游、下游都可，序列反過來也有效）。\n\n| 選項 | 對錯 | 原因 |\n|---|---|---|\n| A 位於 poly(A) tail | ✗ | poly(A) tail 是轉錄後加在 mRNA 3′ 端的 A，不是 DNA 序列 |\n| B 位於 intron | ✗ | intron 裡**可以**有增強子，但它也可以在上游、下游；把一種可能寫成定義 |\n| **C** | ✓ | 就是 distance-＋orientation-independent |\n| D 序列需一定方向 | ✗ | 正好相反，不受方向限制 |\n\n老師 12/17：兩個 independent「課本沒有特別說明，考試會考」；enhancer 促進的是 **Pol II（mRNA）**。英文版見 k113f-ch28-06。📍 Ch28 §7。",
+  "explain": "**答案 C。** 增強子（enhancer）是真核的 **DNA 序列（cis-acting element）**，activator 結合後靠 **bending mechanism** 讓 DNA 彎成 loop，遠處的 activator 才碰得到 promoter 上的轉錄機器，所以有兩個特性：**distance-independent**（幾 kb 到幾百 kb 都有效）、**orientation-independent**（上游、下游都可，序列反過來也有效）。\n\n| 選項 | 對錯 | 原因 |\n|---|---|---|\n| A 位於 poly(A) tail | ✗ | poly(A) tail 是轉錄後加在 mRNA 3′ 端的 A，不是 DNA 序列 |\n| B 位於 intron | ✗ | intron 裡**可以**有增強子，但它也可以在上游、下游；把一種可能寫成定義 |\n| **C** | ✓ | 就是 distance-＋orientation-independent |\n| D 序列需一定方向 | ✗ | 正好相反，不受方向限制 |\n\n老師 12/17：兩個 independent「課本沒有特別說明，考試會考」；enhancer 促進的是 **Pol II（mRNA）**。英文版見 k113f-ch28-06。📍 Ch28 §7。\n\n示意圖：按下方「看觀念圖」。",
   "topics": [
    "真核調控：enhancer、甲基化、RNA"
   ],
-  "pattern": "選正確／單一概念題"
+  "pattern": "選正確／單一概念題",
+  "figs": [
+   "enhancer-looping"
+  ]
  },
  {
   "id": "k109f-32",
