@@ -1015,7 +1015,7 @@
   "answer": [
    "B"
   ],
-  "explain": "**答案 B：①③。** 會在人體造成**自體感染（autoinfection）**的絛蟲是**有鉤絛蟲**和**短小包膜絛蟲**。\n\n| 絛蟲 | 自體感染 | 說明 |\n|---|---|---|\n| **① 有鉤絛蟲 *Taenia solium*** | **✓** | 腸內成蟲的孕節或蟲卵因逆蠕動回到胃、孵出六鉤蚴 → **囊尾蚴症（cysticercosis）** |\n| ② 廣節裂頭絛蟲 *D. latum* | ✗ | 要經過兩個中間宿主（劍水蚤 → 魚），蟲卵要在水中發育 |\n| **③ 短小包膜絛蟲 *H. nana*** | **✓** | 唯一不需中間宿主的絛蟲，蟲卵可在腸內直接孵化、發育 |\n| ④ 顆粒性包生絛蟲 *E. granulosus* | ✗ | 人是**中間宿主**（吃到狗糞中的蟲卵），成蟲在狗腸內 |\n\n**會自體感染的寄生蟲口訣（百九）**：「**菲短桿蟯，有隱**」＝菲律賓毛線蟲、短小包膜絛蟲、糞小桿線蟲、蟯蟲、有鉤絛蟲、隱孢子蟲（見第 23 題）。",
+  "explain": "**答案 B：①③。** 會在人體造成**自體感染（autoinfection）**的絛蟲是**有鉤絛蟲**（_Taenia solium_）和**短小包膜絛蟲**（_Hymenolepis nana_）。\n\n| 絛蟲 | 自體感染 | 說明 |\n|---|---|---|\n| **① 有鉤絛蟲 *Taenia solium*** | **✓** | 腸內成蟲的孕節或蟲卵因逆蠕動回到胃、孵出六鉤蚴 → **囊尾蚴症（cysticercosis）** |\n| ② 廣節裂頭絛蟲 *D. latum* | ✗ | 要經過兩個中間宿主（劍水蚤 copepod, _Cyclops_ → 魚），蟲卵要在水中發育 |\n| **③ 短小包膜絛蟲 *H. nana*** | **✓** | 唯一不需中間宿主的絛蟲，蟲卵可在腸內直接孵化、發育 |\n| ④ 顆粒性包生絛蟲 *E. granulosus* | ✗ | 人是**中間宿主**（吃到狗糞中的蟲卵），成蟲在狗腸內 |\n\n**會自體感染的寄生蟲口訣（百九）**：「**菲短桿蟯，有隱**」＝菲律賓毛線蟲（_Capillaria philippinensis_）、短小包膜絛蟲、糞小桿線蟲（_Strongyloides stercoralis_）、蟯蟲（_Enterobius vermicularis_）、有鉤絛蟲、隱孢子蟲（_Cryptosporidium_）（見第 23 題）。",
   "topics": [
    "圓葉目絛蟲"
   ],
@@ -3858,7 +3858,7 @@
   "answer": [
    "E"
   ],
-  "explain": "**答案 E：以上皆對。**\n\n| 選項 | 對錯 | 說明 |\n|---|---|---|\n| A 由瘧蚊（*Anopheles*）傳播 | ✓ | 雌瘧蚊吸血時注入**孢子體（sporozoite）** |\n| B *P. vivax* 會形成休眠子（hypnozoite），造成慢性感染 | ✓ | 休眠子留在**肝細胞**內，日後**復發（relapse）**；*P. ovale* 也會。治療要加 **primaquine** 清除休眠子 |\n| C *P. malariae* 會造成腎臟症候群 | ✓ | 免疫複合體沉積 → **腎病症候群（nephrotic syndrome）**；72 小時發燒一次（四日瘧） |\n| D 有性生殖在病媒的中腸進行 | ✓ | 配子體被蚊子吸入 → 在**蚊子中腸**結合成合子 → 動合子 → 卵囊 → 孢子體移到唾腺 |\n| **E 以上皆對** | ✓ | |\n\n**人 vs 蚊**：人體內是**無性生殖**（肝期＋紅血球期），人是**中間宿主**；蚊子體內是**有性生殖**，蚊子是**最終宿主**。",
+  "explain": "**答案 E：以上皆對。**\n\n| 選項 | 對錯 | 說明 |\n|---|---|---|\n| A 由瘧蚊（*Anopheles*）傳播 | ✓ | 雌瘧蚊吸血時注入**孢子體（sporozoite）** |\n| B *P. vivax* 會形成休眠子（hypnozoite），造成慢性感染 | ✓ | 休眠子留在**肝細胞**內，日後**復發（relapse）**；*P. ovale* 也會。治療要加 **primaquine** 清除休眠子 |\n| C *P. malariae* 會造成腎臟症候群 | ✓ | 免疫複合體沉積 → **腎病症候群（nephrotic syndrome）**；72 小時發燒一次（四日瘧） |\n| D 有性生殖在病媒的中腸進行 | ✓ | 配子體被蚊子（mosquito）吸入 → 在**蚊子中腸**結合成合子 → 動合子 → 卵囊 → 孢子體移到唾腺 |\n| **E 以上皆對** | ✓ | |\n\n**人 vs 蚊**：人體內是**無性生殖**（肝期＋紅血球期），人是**中間宿主**；蚊子體內是**有性生殖**，蚊子（mosquito）是**最終宿主**。",
   "topics": [
    "孢子蟲"
   ],
@@ -4430,7 +4430,7 @@
   "answer": [
    "A"
   ],
-  "explain": "**答案 A：地方性斑疹傷寒（endemic／murine typhus）。** 由 *Rickettsia typhi* 引起，以**鼠蚤**為病媒，從鼠傳給人。\n\n| 選項 | 病媒 |\n|---|---|\n| **A 地方性斑疹傷寒** | **蚤（鼠蚤）** |\n| B 流行性斑疹傷寒 | **體蝨**（*Pediculus humanus corporis*） |\n| C 恙蟲病（叢林斑疹傷寒） | **恙蟎**（Trombiculid mite 幼蟲） |\n| D 洛磯山斑疹熱 | **硬蜱**（*Dermacentor*），只分布在美洲 |\n\n**蚤還會傳播**：鼠疫（plague，黑死病）；也是 *H. diminuta*、*H. nana*、*D. caninum* 的中間宿主。\n**體蝨還會傳播**：回歸熱、戰壕熱。同主題見第 23 題（鼠蚤 → 地方性斑疹傷寒）。",
+  "explain": "**答案 A：地方性斑疹傷寒（endemic／murine typhus）。** 由 *Rickettsia typhi* 引起，以**鼠蚤**（rat flea）為病媒，從鼠傳給人。\n\n| 選項 | 病媒 |\n|---|---|\n| **A 地方性斑疹傷寒**（endemic (murine) typhus） | **蚤（flea）（鼠蚤 rat flea）** |\n| B 流行性斑疹傷寒（epidemic typhus） | **體蝨**（*Pediculus humanus corporis*） |\n| C 恙蟲病（scrub typhus）（叢林斑疹傷寒） | **恙蟎**（Trombiculid mite 幼蟲） |\n| D 洛磯山斑疹熱（Rocky Mountain spotted fever） | **硬蜱**（*Dermacentor*），只分布在美洲 |\n\n**蚤還會傳播**：鼠疫（plague，黑死病）；也是 *H. diminuta*、*H. nana*、*D. caninum* 的中間宿主。\n**體蝨（body louse, _Pediculus humanus corporis_）還會傳播**：回歸熱（relapsing fever）、戰壕熱（trench fever）。同主題見第 23 題（鼠蚤 → 地方性斑疹傷寒）。",
   "topics": [
    "醫學節肢動物"
   ],
