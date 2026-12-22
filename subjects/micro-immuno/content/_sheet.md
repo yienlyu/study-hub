@@ -59,11 +59,13 @@
 ## 期末｜腫瘤免疫
 @ch tumor-immunity
 @fig immunoediting-3e, checkpoint-blockade
-| 3E | 重點 |
-|---|---|
-| **Elimination** | NK、CTL 清除；IFN-γ、perforin、TRAIL、FasL |
-| **Equilibrium** | 持續突變、慢慢失去 MHC I |
-| **Escape** | MHC I ↓、招募 **Treg、MDSC** |
+| 3E | 腫瘤狀態 | 重點 |
+|---|---|---|
+| **Elimination** | 被清除（**大多數停在這期**） | NK、CTL；IFN-γ、perforin、TRAIL、FasL |
+| **Equilibrium** | **休眠、長得慢、失去 MHC I**，穩定對峙 | 挑掉敏感的、留下耐打的 |
+| **Escape** | 增生、轉移（臨床癌症） | MHC I ↓、IFN-γ 反應↓、招募 **Treg、MDSC** |
+
+- 轉形（致癌物、慢性發炎、病毒）是 3E **之前**的步驟，不屬於任何一期。
 
 - **有 MHC I → CTL 殺；沒有 MHC I → NK 殺**。
 - 抑制環境：**Treg（CD4⁺CD25⁺FOXP3⁺）、MDSC、M2（TAM）、IDO、TGF-β、IL-10**。

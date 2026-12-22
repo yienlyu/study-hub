@@ -172,6 +172,18 @@
 | **Equilibrium（平衡）** | 變異持續累積，**該死的死、不該死的留下**。腫瘤**失去 MHC I 呈現**、生長變慢（**senescence**）→ 不易被發現；NK 仍可辨識無 MHC 的細胞，但腫瘤也發展出保護手段 → 相安無事的 stable stage |
 | **Escape（脫逃）**      | 累積出極度 malignant 的 genotype → **MHC I↓、IFN-γ 反應↓**、招募 **Treg、MDSC** → 數百至數千個細胞脫逃 → 大量增生、轉移                                                               |
 
+### 三期對照（考題怎麼分辨）
+
+|  | Elimination（清除） | Equilibrium（平衡） | Escape（脫逃） |
+|---|---|---|---|
+| 發生什麼 | 免疫細胞殺光變異細胞 | 免疫系統**挑掉敏感的、留下耐打的**；雙方對峙 | 腫瘤長出免疫系統壓不住的特性 |
+| 腫瘤狀態 | 被清除（**絕大多數停在這期**） | **休眠（dormancy）**、長得慢（senescence）、**失去 MHC I** → 不易被發現 | 大量增生、轉移 → **臨床上看得到的癌症** |
+| 免疫這邊 | CD4、CD8、γδ T、NKT、NK、巨噬細胞、嗜中性球；**IFN-γ、perforin、TRAIL、FasL** | NK 仍可辨識無 MHC 的細胞，但腫瘤也發展出保護手段 | **Treg、MDSC** 大量招募；IFN-γ 反應↓；數百到數千個細胞脫逃 |
+| 考題關鍵字 | most tumors eradicated | stable stand-off、lose MHC I、slow growth | Treg／MDSC recruited、disseminate |
+
+- **轉形不屬於 3E**：致癌物、輻射、慢性發炎、HBV／HPV／*H. pylori* 讓正常細胞轉形（p53、Rb↓，Ras↑）是 3E **之前**的步驟。
+- 三期不一定照順序走：腫瘤也可能直接進入平衡期或脫逃期。
+
 ### 殺手階段用的四種武器（Elimination phase）
 
 **IFN-γ、Perforin、TRAIL、FasL**（FasL 結合 **CD95** 傳遞死亡訊號；TRAIL 屬 TNF superfamily）。

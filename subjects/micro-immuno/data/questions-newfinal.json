@@ -3613,9 +3613,12 @@
       }
     ],
     "answer": ["B"],
-    "explain": "**3E theory（Burnet & Thomas 1957 的免疫監控 → immunoediting）**：\n\n| 階段 | 發生什麼 |\n|---|---|\n| **Elimination（清除）** | **絕大多數腫瘤停在這一期**（(A) 錯在「most tumors 在 equilibrium 被清除」—— 清除是在 elimination）。招集 **CD4、CD8、γδ T、NKT、NK、macrophage、neutrophil**。🎙️「正在讀書的各位，身體都可能正處於這個 phase。」 |\n| **Equilibrium（平衡）** | ✓ 變異持續累積、**該死的死、不該死的留下**；腫瘤**失去 MHC I 呈現**、生長變慢（senescence）→ 不易被發現；NK 仍可辨識無 MHC 的細胞，但腫瘤也發展出保護手段 → **相安無事的 stable stage** |\n| **Escape（脫逃）** | **MHC I↓、IFN-γ 反應↓**、招募 **Treg、MDSC** → 數百至數千個細胞脫逃 → 大量增生、轉移（(C) 描述的是這一期） |\n\n**Elimination 期的四種武器**：**IFN-γ、Perforin、TRAIL、FasL**（FasL 結合 **CD95**；TRAIL 屬 TNF superfamily）。\n\n**超過 50% 的惡性癌具有「脫掉 MHC class I」的能力** —— 🎙️ 老師：**「如果要開十六堂課教人怎麼成為腫瘤，第一堂課就是如何丟掉 MHC。」**\n\n⚠️ **最經典的陷阱**：**immunoediting 的結果是「腫瘤脫逃」，不是「促進 T 細胞毒殺使腫瘤縮小」。**\n\n📍 tumor-immunity 章 §9 免疫監控與免疫編輯：3E 理論。",
+    "explain": "**答案 B。** **Equilibrium（平衡期）** 是免疫系統和腫瘤「相安無事」的階段：突變持續累積，免疫系統**挑掉敏感的、留下耐打的**；留下的細胞**失去 MHC I 呈現**、生長變慢（**senescence**）→ CD8 T 細胞不容易發現；NK 仍可辨識無 MHC 的細胞，但腫瘤也發展出保護手段 → 穩定對峙、腫瘤**休眠（dormancy）**，可持續多年。\n\n| 選項 | 對錯 | 這是哪一期 |\n|---|---|---|\n| A 大部分腫瘤被 CD8 T、NK 完全清除 | ✗ | **Elimination（清除期）**：老師說「絕大多數腫瘤停在這一期」 |\n| **B 失去 MHC I、生長變慢、穩定對峙** | ✓ | **Equilibrium（平衡期）** |\n| C 大量招募 Treg、MDSC，數千個細胞擴散 | ✗ | **Escape（脫逃期）**：MHC I↓、IFN-γ 反應↓ → 脫逃、轉移 |\n| D 致癌物、慢性發炎讓正常細胞初次轉形 | ✗ | 3E **之前**的轉形步驟（p53、Rb↓，Ras↑），不屬於任何一期 |\n| E None of the above | ✗ | B 正確 |\n\n**三期對照**\n\n| | Elimination | Equilibrium | Escape |\n|---|---|---|---|\n| 腫瘤狀態 | 被清除（大多數停在這期） | 休眠、長得慢、失去 MHC I | 增生、轉移（臨床癌症） |\n| 關鍵字 | IFN-γ、perforin、TRAIL、FasL | senescence、stable stage | Treg、MDSC、IFN-γ 反應↓ |\n\n**相關考點**\n- 老師：「如果要開十六堂課教人怎麼成為腫瘤，**第一堂課就是如何丟掉 MHC**。」超過 50% 的惡性腫瘤能丟掉 MHC I。\n- 最經典的陷阱：immunoediting 的結果是**腫瘤脫逃**，不是「促進 T 細胞毒殺使腫瘤縮小」。\n- 三期不一定照順序走，腫瘤也可能直接進入平衡或脫逃期。\n\n📍 腫瘤免疫章 §9「三期對照」。",
     "topics": ["免疫編輯", "3E theory"],
-    "pattern": "選正確／單一概念題"
+    "pattern": "選正確／單一概念題",
+    "figs": [
+      "immunoediting-3e"
+    ]
   },
   {
     "id": "newf-117",
