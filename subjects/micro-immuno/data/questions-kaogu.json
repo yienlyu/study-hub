@@ -8182,7 +8182,7 @@
       }
     ],
     "answer": ["A"],
-    "explain": "(A) 這個是李斯特菌的敘述\n(B) 參考第 3 題詳解\n(C) 參考第 3 題詳解\n(D) 參考老師 PPT「Severe pneumonia: Capsule-producing strains」",
+    "explain": "**答案 A（選錯誤的）。** 「需要特殊培養、低溫增菌（cold enrichment）」是 ***Listeria monocytogenes*** 的特徵（4°C 仍能生長），不是 *Bacillus cereus*。\n\n| 選項 | 對錯 | 說明 |\n|---|---|---|\n| **A 需特殊培養基、低溫培養較好** | **✗** | 這是李斯特菌 |\n| B heat-stable、耐蛋白酶的腸毒素 → 嘔吐 | ✓ | **嘔吐型（emetic）**：耐熱，潛伏期 < 6 小時，典型來源是**炒飯、米飯** |\n| C heat-labile 腸毒素 → 腹瀉 | ✓ | **腹瀉型（diarrheal）**：不耐熱，潛伏期 > 6 小時，來源是肉、蔬菜、醬汁 |\n| D 宿主體內形成莢膜的菌株可造成肺炎 | ✓ | 老師 PPT：「Severe pneumonia: capsule-producing strains」 |\n\n【小比較】金黃色葡萄球菌的腸毒素也是 heat-stable，而且是超級抗原。同主題見第 3 題（嘔吐型 → 米飯）。📍 bacillus 章。",
     "topics": ["Bacillus cereus"],
     "pattern": "選錯誤（否定）題"
   },
@@ -8865,7 +8865,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "(A) Pseudomonas aeruginosa 是好氧（aerobic）、葛蘭氏陰性桿菌，但在缺氧環境可利用硝酸鹽作為電子受體進行厭氧呼吸。\n(B) cystic fibrosis 囊狀纖維化，老師上課有做補充，其患者容易受 Pseudomonas aeruginosa 和金黃色葡萄球菌感染\n(C) 見 12 題的(A)\n(E) Exoenzyme S 和 T：透過第三型分泌系統（Type III secretion system）破壞上皮細胞 Exotoxin A 才是 Pseudomonas aeruginosa 影響蛋白質合成的毒素",
+    "explain": "**答案 D（選錯誤的）。** Exoenzyme S（和 T）是經由**第三型分泌系統（type III secretion system）**注入宿主細胞、破壞上皮細胞骨架的毒素，**不是**蛋白質合成抑制劑。綠膿桿菌抑制蛋白質合成的是 **exotoxin A**（ADP-ribosylate **EF-2**，機轉同白喉毒素）。\n\n| 選項 | 對錯 | 說明 |\n|---|---|---|\n| A 需氧的革蘭氏陰性桿菌 | ✓ | 缺氧時可用硝酸鹽當電子受體進行厭氧呼吸 |\n| B 囊狀纖維化病人肺炎的主要病原 | ✓ | CF 病人常被 *P. aeruginosa* 與金黃色葡萄球菌感染 |\n| C Pyocyanin 是主要毒素之一 | ✓ | 藍綠色色素，產生自由基（超氧化物）破壞組織、刺激 IL-8 |\n| **D Exoenzyme S 抑制蛋白質合成** | **✗** | 抑制蛋白質合成的是 **exotoxin A** |\n\n同主題見第 12 題（綠膿桿菌毒力因子）。📍 neisseria 章 *Pseudomonas*。",
     "topics": ["Pseudomonas"],
     "pattern": "選錯誤（否定）題"
   },
@@ -9748,11 +9748,14 @@
       }
     ],
     "answer": ["B"],
-    "explain": "孢子從保齡球狀的菌絲頂投出，可參考第 8 題詳解附圖，選(B)",
+    "explain": "**答案 B：Conidia（phialospore）。** 圖中孢子是從**保齡球狀（瓶狀）菌絲頂端的瓶梗（phialide）**一顆顆生出、成串排列，是**分生孢子／瓶孢子**，典型如 *Aspergillus*、*Penicillium*。\n\n| 選項 | 孢子 | 特徵 |\n|---|---|---|\n| A Blastospore（芽生孢子） | 非囊狀、投射型 | 酵母出芽（*Candida*） |\n| **B Conidia／phialospore（瓶孢子）** | **非囊狀、投射型** | **瓶梗頂端成串生出** |\n| C Sporangiospore（囊孢子） | 囊狀 | 包在孢子囊內（*Mucor*、*Rhizopus*） |\n| D Arthrospore（分節孢子） | 菌體型 | 菌絲斷成一節一節（*Coccidioides*） |\n| E Chlamydospore（厚膜孢子） | 菌體型 | 菌絲局部或末端膨大、壁變厚（*Candida albicans*） |\n\n示意圖：按下方「看觀念圖」。",
     "topics": ["其他"],
     "pattern": "選正確／單一概念題",
     "img": ["figures/questions/k113-fungi-10.webp"],
-    "explainImg": ["figures/questions/k113-fungi-08-ex.webp", "figures/questions/k113-fungi-08-ex-b.webp"]
+    "explainImg": ["figures/questions/k113-fungi-08-ex.webp", "figures/questions/k113-fungi-08-ex-b.webp"],
+    "figs": [
+      "fungal-forms"
+    ]
   },
   {
     "id": "k113-fungi-11",
@@ -9983,11 +9986,14 @@
       }
     ],
     "answer": ["C"],
-    "explain": "孢子從保齡球狀的菌絲頂投出，也很像倒著的掃把，可參考第 8 題詳解附圖，選(C)",
+    "explain": "**答案 C：Phialospore（瓶孢子）。** 孢子從**瓶狀（保齡球狀）的瓶梗頂端**成串生出，整體像倒過來的掃把（如 *Penicillium*）。\n\n| 選項 | 孢子 | 特徵 |\n|---|---|---|\n| A Arthrospore（分節孢子） | 菌體型 | 菌絲斷成一節一節（*Coccidioides*） |\n| B Chlamydospore（厚膜孢子） | 菌體型 | 菌絲局部膨大、壁變厚（*C. albicans*） |\n| **C Phialospore（瓶孢子）** | **投射型** | **瓶梗頂端成串生出** |\n| D Blastospore（芽生孢子） | 投射型 | 酵母出芽（*Candida*） |\n\n另有 sporangiospore（囊孢子）：包在孢子囊內（*Mucor*、*Rhizopus*）。\n\n示意圖：按下方「看觀念圖」。",
     "topics": ["其他"],
     "pattern": "選正確／單一概念題",
     "img": ["figures/questions/k113-fungi-17.webp"],
-    "explainImg": ["figures/questions/k113-fungi-08-ex.webp", "figures/questions/k113-fungi-08-ex-b.webp"]
+    "explainImg": ["figures/questions/k113-fungi-08-ex.webp", "figures/questions/k113-fungi-08-ex-b.webp"],
+    "figs": [
+      "fungal-forms"
+    ]
   },
   {
     "id": "k113-fungi-18",

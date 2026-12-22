@@ -2231,7 +2231,7 @@
   "answer": [
    "A"
   ],
-  "explain": "見第 2 題",
+  "explain": "**答案 A。** 灌好下膠（running gel）後，在上方輕輕加一層 ddH₂O，目的是**把膠面壓平**（form a horizontal gel），讓上下膠的交界是一條水平線，跑出來的條帶才會整齊。\n\n等下膠凝固後倒掉 ddH₂O，再灌上膠。也可以用**異丙醇**代替水壓膠，聚合更快。加水同時能隔絕空氣中的氧（氧會抑制 acrylamide 聚合），但題目問的主要目的是壓平。\n\n| 選項 | 對錯 | 說明 |\n|---|---|---|\n| **A 壓平下膠** | ✓ | 主要目的：膠面水平 |\n| B 防止下膠乾掉 | ✗ | 不是主要目的 |\n| C 防止玻璃乾掉 | ✗ | 無意義 |\n\n同觀念的英文題：第 2 題（k114-cheng-02，answer「form a horizontal gel」）。",
   "topics": [
    "鑄膠：acrylamide、bis、APS、TEMED",
    "Stacking 與 pH（6.8／8.8／8.3）"

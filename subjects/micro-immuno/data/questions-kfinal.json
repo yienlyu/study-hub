@@ -4309,7 +4309,7 @@
       }
     ],
     "answer": ["A"],
-    "explain": "（113 考古組詳解）\n(A)只傳人類",
+    "explain": "（113 考古）**答案 A（選錯誤的）。** ***Mycoplasma pneumoniae* 只感染人類**，人是唯一宿主，經飛沫人傳人，**沒有鳥類儲存宿主**。以鳥類為儲存宿主的是 ***Chlamydophila psittaci***（鸚鵡熱）。\n\n| 選項 | 對錯 | 說明 |\n|---|---|---|\n| **A 以鳥類為儲存宿主** | **✗** | 只傳人類；鳥類 → 鸚鵡熱披衣菌 |\n| B 常見發燒、倦怠、喉嚨痛、頭痛 | ✓ | 起病緩慢，像感冒 |\n| C 原發性非典型肺炎的病因 | ✓ | 「walking pneumonia」，好發於學齡兒童、青少年 |\n| D 2–3 週後出現乾咳、耳痛 | ✓ | **乾咳（無痰）**，可合併中耳炎、鼓膜炎 |\n| E 沒有細胞壁的細菌 | ✓ | **沒有細胞壁** → β-lactam 無效，用 macrolide；細胞膜含**固醇** |\n\n延伸：冷凝集素（cold agglutinin，IgM）可能陽性。📍 黴漿菌章。",
     "topics": ["Treponema & Mycoplasma & Rickettsia & Chlamydia"],
     "pattern": "選錯誤／否定題"
   },
@@ -4639,7 +4639,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "（113 考古組詳解）\n同第 3 題，軟性下疳病原即 Haemophilus ducreyi",
+    "explain": "（113 考古）**答案 B。** 軟性下疳（chancroid）的病原是 ***Haemophilus ducreyi***（杜克氏嗜血桿菌）：性傳染，生殖器出現**柔軟、有痛感、邊緣不整的潰瘍**，常伴隨腹股溝淋巴結化膿腫大（bubo）。\n\n| 選項 | 對錯 | 說明 |\n|---|---|---|\n| A *Acinetobacter* | ✗ | 院內感染（呼吸器肺炎）、多重抗藥 |\n| **B *Haemophilus*** | ✓ | *H. ducreyi* |\n| C *Bordetella* | ✗ | 百日咳 |\n| D *Brucella* | ✗ | 布氏桿菌症（波狀熱），人畜共通 |\n\n**嗜血桿菌小整理**：*H. influenzae* type b → 幼兒腦膜炎；無莢膜株 → 中耳炎、鼻竇炎；*H. parainfluenzae* → 口腔正常菌叢；*H. aegyptius* → 急性結膜炎；*H. ducreyi* → 軟性下疳。\n⚠️ 對照：**梅毒**的硬下疳**無痛**（*Treponema pallidum*，用 VDRL／RPR 篩檢）；軟性下疳**會痛**。同主題見第 3、14 題。📍 haemophilus 章。",
     "topics": ["Haemophilus & other small GNBs"],
     "pattern": "選正確／單一概念題"
   },
@@ -4856,7 +4856,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "（113 考古組詳解）\n同第 12 題，Haemophilus influenzae 可造成小兒上呼吸道感染及腦膜炎",
+    "explain": "（113 考古）**答案 B。** *Haemophilus influenzae* 可造成**小兒上呼吸道感染**（中耳炎、鼻竇炎、會厭炎）及**腦膜炎**（type b，Hib）。\n\n| 選項 | 對錯 | 說明 |\n|---|---|---|\n| A 小兒風濕性心臟病 | ✗ | A 群鏈球菌（*S. pyogenes*）感染後的併發症 |\n| **B 小兒上呼吸道感染及腦膜炎** | ✓ | Hib 是疫苗普及前幼兒細菌性腦膜炎的主因 |\n| C 化膿性咽喉炎 | ✗ | 典型是 A 群鏈球菌 |\n| D 非典型肺炎 | ✗ | *Mycoplasma*、*Chlamydophila*、*Legionella* |\n\n⚠️ 名字有 influenzae，但**不會引起流行性感冒**（流感是病毒）。Hib 的毒力來自**莢膜（PRP）與 LPS**，沒有外毒素（見第 12 題）。📍 haemophilus 章。",
     "topics": ["Haemophilus & other small GNBs"],
     "pattern": "選正確／單一概念題"
   },
@@ -4887,7 +4887,7 @@
       }
     ],
     "answer": ["C"],
-    "explain": "（113 考古組詳解）\n同第 3 題，軟性下疳病原即 Haemophilus ducreyi",
+    "explain": "（113 考古）**答案 C：杜克氏嗜血桿菌（*Haemophilus ducreyi*）。** 軟性下疳是性傳染病，生殖器出現**柔軟、有痛感的潰瘍**，常伴隨腹股溝淋巴結化膿腫大。\n\n| 選項 | 對錯 | 說明 |\n|---|---|---|\n| A 博德氏桿菌 *Bordetella* | ✗ | 百日咳 |\n| B 布魯氏桿菌 *Brucella* | ✗ | 波狀熱，人畜共通 |\n| **C 杜克氏嗜血桿菌** | ✓ | 軟性下疳 |\n| D 法蘭西氏桿菌 *Francisella* | ✗ | 兔熱病，人畜共通 |\n\n⚠️ 對照：梅毒的硬下疳**無痛**、軟性下疳**會痛**。嗜血桿菌各種對應疾病見第 6 題的小整理。📍 haemophilus 章。",
     "topics": ["Haemophilus & other small GNBs"],
     "pattern": "選正確／單一概念題"
   },
@@ -4918,7 +4918,7 @@
       }
     ],
     "answer": ["C"],
-    "explain": "（113 考古組詳解）\n應為 b 型",
+    "explain": "（113 考古）**答案 C（選不正確的）。** 引起最嚴重感染（腦膜炎、會厭炎、敗血症）的是 **b 型（Hib）**，不是 a 型。Hib 的莢膜是 **PRP**，抗吞噬能力最強。\n\n| 選項 | 對錯 | 說明 |\n|---|---|---|\n| A 革蘭氏陰性桿菌 | ✓ | 小型、多形性的 G− 球桿菌 |\n| B 引起小孩腦膜炎的重要病原菌之一 | ✓ | 疫苗普及前，Hib 是 5 歲以下幼兒細菌性腦膜炎主因 |\n| **C 以 A 型引起的感染最嚴重** | **✗** | 是 **b 型** |\n| D 已有用菌體製作的死疫苗 | ✓（依原答案） | ⚠️ 嚴格說，Hib 疫苗是用**莢膜多醣 PRP 接上載體蛋白**的**結合型疫苗**，屬次單位疫苗，不是整個菌體的死菌疫苗；但它不含活菌，原卷把它當成正確敘述 |\n\n📍 haemophilus 章（莢膜分型、疫苗）。",
     "topics": ["Haemophilus & other small GNBs"],
     "pattern": "選正確／單一概念題"
   },
@@ -5698,7 +5698,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "（113 考古組詳解）\n炭疽桿菌（B. Anthrax）不是非抗酸性細菌，選(B)",
+    "explain": "（113 考古）**答案 B：*Bacillus anthracis*（炭疽桿菌）。** 題目問哪一個**不是**抗酸性細菌。炭疽桿菌是**典型的革蘭氏陽性、會產孢的大型桿菌**，細胞壁沒有 mycolic acid，抗酸染色是陰性。\n\n| 選項 | 抗酸性 | 說明 |\n|---|---|---|\n| A *Mycobacterium leprae* | **強陽性** | 細胞壁含長鏈 mycolic acid（70–90 碳） |\n| **B *Bacillus anthracis*** | **陰性** | ✓ 典型 G＋ 產孢桿菌 |\n| C *Nocardia asteroides* | **弱陽性** | mycolic acid 較短（50–62 碳），要用改良式（較弱的酸）脫色 |\n| D 以上皆屬抗酸性細菌 | ✗ | B 不是 |\n\n**抗酸性整理**：*Mycobacterium* 強陽性 > *Nocardia*、*Rhodococcus* 弱陽性；*Actinomyces*、*Cutibacterium* 陰性。（題目把 Nocardia 拼成 Norcardia，原卷如此。）📍 mycobacteria 章。",
     "topics": ["Mycobacterium & (Nocardia) & Actinomycetes"],
     "pattern": "選正確／單一概念題"
   },
@@ -5822,7 +5822,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "（113 考古組詳解）\n國考答案給(B)",
+    "explain": "（113 考古）**答案 B：皮內注射。** 結核菌素試驗（TST，Mantoux test）是在**前臂掌側皮內**注射 **0.1 mL（5 TU）的 PPD**（純化蛋白衍生物），打出一個小丘疹；**48–72 小時後**量**硬結（induration）直徑**，不是量紅斑。\n\n| 選項 | 對錯 | 說明 |\n|---|---|---|\n| A 皮下注射 | ✗ | 打太深，抗原散開，看不出局部反應 |\n| **B 皮內注射** | ✓ | 抗原停在真皮，才看得到局部的遲發型反應 |\n| C 肌肉注射 | ✗ | 一般疫苗的打法 |\n| D 靜脈注射 | ✗ | 不適用 |\n\n**原理**：曾感染（或接種 BCG）的人有記憶 T 細胞，再次碰到 PPD 時引起 **第 IV 型（遲發型）過敏反應**，由 Th1 細胞和巨噬細胞造成硬結。\n**判讀陷阱**：打過 BCG 的人可能**偽陽性**；免疫低下（AIDS）、粟粒性結核可能**偽陰性**。**IGRA**（抽血驗 IFN-γ）不受 BCG 影響。📍 mycobacteria 章（TST vs IGRA 比較表）。",
     "topics": ["Mycobacterium & (Nocardia) & Actinomycetes"],
     "pattern": "選正確／單一概念題"
   },
@@ -6008,7 +6008,7 @@
       }
     ],
     "answer": ["B"],
-    "explain": "（113 考古組詳解）\n(C) 就是因為抗酸性細菌不會被酒精洗掉，才會呈紅色，參考第 2 題的詳解\n(D) 參考第 21 題詳解",
+    "explain": "（113 考古）**答案 B（選錯誤的）。** **痲瘋分枝桿菌（*M. leprae*）無法在人工培養基或細胞培養中生長**，研究要接種在**小鼠足掌**或犰狳身上。\n\n| 選項 | 對錯 | 說明 |\n|---|---|---|\n| A 為絕對好氧桿菌 | ✓ | 需氧、不會動、不產孢 |\n| **B 痲瘋分枝桿菌可在培養基上形成菌落** | **✗** | 無法人工培養 |\n| C 一旦染色，連 3% 鹽酸酒精都不易脫色 | ✓ | 這就是**抗酸性**：carbolfuchsin 初染 → 酸性酒精脫色（抗酸菌不脫色，呈紅色）→ methylene blue 複染（其他菌呈藍色） |\n| D 細胞壁含大量脂質 | ✓ | 脂質佔細胞壁約 60%（mycolic acid、cord factor、蠟質、磷脂；**不含固醇**） |\n\n📍 mycobacteria 章 §1.2 細胞壁結構、抗酸染色。",
     "topics": ["Mycobacterium & (Nocardia) & Actinomycetes"],
     "pattern": "選錯誤／否定題"
   },
@@ -6101,7 +6101,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "（113 考古組詳解）\n參考第 23 題的詳解，答案選(D)",
+    "explain": "（113 考古）**答案 D（選錯誤的）。** 1944 年問世、開啟結核病治療新里程碑的是 **streptomycin（鏈黴素）**，不是 erythromycin。Erythromycin（1952 年）是 macrolide，用於呼吸道、皮膚、披衣菌感染等，**不是抗結核藥**。\n\n| 選項 | 對錯 | 說明 |\n|---|---|---|\n| A 細胞壁含許多脂質和蛋白質 | ✓ | 脂質佔細胞壁約 60% |\n| B 不具鞭毛，沒有移動性 | ✓ | 需氧、不會動、不產孢 |\n| C 病人大多是潛伏菌再活化，而非新感染 | ✓ | 潛伏到再活化可相隔數十年 |\n| **D 1944 年 erythromycin 問世開啟治療新里程碑** | **✗** | 是 **streptomycin** |\n\n同一個錯誤敘述也出現在第 23 題。📍 mycobacteria 章（治療、潛伏再活化）。",
     "topics": ["Mycobacterium & (Nocardia) & Actinomycetes"],
     "pattern": "選錯誤／否定題"
   },
@@ -7870,7 +7870,7 @@
       }
     ],
     "answer": ["A"],
-    "explain": "（114 考古組詳解）\n見第 4 題：免疫耐受（Immune tolerance）是指免疫系統對特定抗原（Antigen specific）的特異性無應答狀態",
+    "explain": "（114 考古）**答案 A：Yes。** **免疫耐受（immunological tolerance）具有抗原專一性**：免疫系統只對**特定抗原**（例如自身抗原、胎兒抗原）不反應，對其他抗原仍能正常反應。\n\n- 中樞耐受：胸腺、骨髓中，對自身抗原反應強的 T、B 細胞被刪除（negative selection）。\n- 周邊耐受：anergy、調節性 T 細胞（Treg）、IL-10、TGF-β 等。\n- 例子：懷孕時母體對胎兒耐受（IDO、IL-10 參與，見第 4 題），但母親仍能對抗病原體。\n\n如果耐受沒有專一性，就等於全面免疫抑制，那是免疫缺陷，不是耐受。",
     "topics": ["耐受性與自體免疫疾病、移植免疫和排斥"],
     "pattern": "選正確／單一概念題",
     "note": "出題老師是林秋烽（今年改由賴傳穎授課移植、李岳倫授課自體免疫），題目參考用。"
@@ -9008,7 +9008,7 @@
       }
     ],
     "answer": ["D"],
-    "explain": "（113 考古組詳解）\n（原詳解只有答案）",
+    "explain": "（113 考古）**答案 D：以上皆是。** 腫瘤的**免疫編輯（immunoediting）**分三階段：**清除（elimination）→ 平衡（equilibrium）→ 逃脫（escape）**。腫瘤細胞在逃脫期用多種策略躲過免疫系統，三個選項都是：\n\n| 選項 | 策略 | 例子 |\n|---|---|---|\n| A 低免疫原性（low immunogenicity） | 讓 T 細胞看不到 | **MHC I 表現下降**、抗原處理缺陷（TAP 突變）、缺乏共刺激分子（B7） |\n| B 抗原調變（antigenic modulation） | 抗體結合後腫瘤抗原被內吞或脫落 | 腫瘤抗原表現消失或改變，逃過抗體與 T 細胞 |\n| C 免疫抑制（immunosuppression） | 讓微環境抑制免疫 | 分泌 **TGF-β、IL-10**；表現 **PD-L1**；招募 **Treg、MDSC** |\n| **D 以上皆是** | ✓ | |\n\n延伸：**免疫檢查點抑制劑**（抗 PD-1／PD-L1、抗 CTLA-4）就是在對付 C 這類免疫抑制。📍 腫瘤免疫章。",
     "topics": ["免疫療法"],
     "pattern": "選正確／單一概念題",
     "note": "原檔「免疫療法」第 39 題（出題老師林秋烽）。原詳解只有答案。"
