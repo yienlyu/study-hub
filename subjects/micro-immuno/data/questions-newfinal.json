@@ -2906,13 +2906,13 @@
       },
       {
         "k": "E",
-        "t": "本章（Ch24 與 Ch29）所有細菌都會分泌外毒素，百日咳只是其中之一"
+        "t": "絲狀血球凝集素（FHA）是百日咳的主要外毒素，會直接殺死纖毛上皮細胞"
       }
     ],
     "answer": [
       "E"
     ],
-    "explain": "(E) 錯。🎙️ 老師原話：**「今天教的所有細菌裡，只有百日咳會產外毒素。」** —— Ch29 的 **Francisella、Brucella、Legionella 都是胞內寄生菌，靠在細胞內存活致病**；**Brucella 甚至沒有外毒素、內毒素毒性也偏低**。\n\n**百日咳的毒素整理（其餘選項都對）**：\n\n| 毒素 | 作用 |\n|---|---|\n| 🔥 **Pertussis toxin（S1 毒性，S2–S5 結合）** | **A-B toxin，五個次單元**；活化 adenylate cyclase：**ATP → cAMP** → **氣管黏液分泌 ↑ → 陣發性咳嗽**。S2 結合呼吸上皮的 lactosylceramide、S3 結合吞噬細胞 |\n| 🔥 **氣管細胞毒素（TCT）** | ⚠️ **低分子量肽聚醣單體，不是蛋白質**；抑制纖毛上皮修復 → 細胞**擠出（extrusion）** → 咳嗽；促 **IL-1 → 發燒** |\n| **Adenylate cyclase toxin／hemolysin** | 由 **calmodulin 活化**，ATP → cAMP；**抑制白血球趨化與吞噬** |\n| **壞死性毒素** | **熱不穩定**，功能未明 |\n| **LPS** | 一般的 **lipid A** ＋ _B. pertussis_ 特有的 **lipid X** |\n\n**黏附因子**：**pertactin、絲狀血球凝集素（FHA）、纖毛（fimbria）** —— 前兩個也是 **DTaP** 的成分（DTaP ＝ 去活化百日咳毒素 ＋ FHA ＋ pertactin；**DTP 才是整隻去活化的菌**）。\n\n📍 haemophilus 章 §8 博德氏菌屬（Bordetella）。",
+    "explain": "(E) 錯。**絲狀血球凝集素（FHA）是黏附因子（adhesin），不是外毒素**：負責讓菌黏在纖毛上皮上，也是 **DTaP 疫苗的成分**。讓纖毛上皮死亡、被擠出的是**氣管細胞毒素（TCT）**，而 TCT 是肽聚醣片段、也不是蛋白質外毒素。\n\n**百日咳的毒素整理（其餘選項都對）**：\n\n| 毒素 | 作用 |\n|---|---|\n| 🔥 **Pertussis toxin（S1 毒性，S2–S5 結合）** | **A-B toxin，五個次單元**；活化 adenylate cyclase：**ATP → cAMP** → **氣管黏液分泌 ↑ → 陣發性咳嗽**。S2 結合呼吸上皮的 lactosylceramide、S3 結合吞噬細胞 |\n| 🔥 **氣管細胞毒素（TCT）** | ⚠️ **低分子量肽聚醣單體，不是蛋白質**；抑制纖毛上皮修復 → 細胞**擠出（extrusion）** → 咳嗽；促 **IL-1 → 發燒** |\n| **Adenylate cyclase toxin／hemolysin** | 由 **calmodulin 活化**，ATP → cAMP；**抑制白血球趨化與吞噬** |\n| **壞死性毒素** | **熱不穩定**，功能未明 |\n| **LPS** | 一般的 **lipid A** ＋ _B. pertussis_ 特有的 **lipid X** |\n\n**黏附因子**：**pertactin、絲狀血球凝集素（FHA）、纖毛（fimbria）** —— 前兩個也是 **DTaP** 的成分（DTaP ＝ 去活化百日咳毒素 ＋ FHA ＋ pertactin；**DTP 才是整隻去活化的菌**）。\n\n📍 haemophilus 章 §8 博德氏菌屬（Bordetella）。",
     "topics": [
       "百日咳",
       "Pertussis toxin",
